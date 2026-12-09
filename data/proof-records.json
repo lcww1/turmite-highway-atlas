@@ -1,0 +1,1773 @@
+[
+  {
+    "rule": "LLLLLLLLLLLR",
+    "kind": "Survey certificate",
+    "period": 180,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "e565b9d0675cb041e74c0587bc260ce79ab88e81b5b2654cb34487ad0c7f9fdf"
+  },
+  {
+    "rule": "LLLLLLLLLLR",
+    "kind": "Survey certificate",
+    "period": 164,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "65fcdde9d45e575c9967316824ebc3c2dfeb12b14ccb12cc7fc82b66422ac9b6"
+  },
+  {
+    "rule": "LLLLLLLLRRR",
+    "kind": "Survey certificate",
+    "period": 156,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "8a9b86840d5c320cd746581e3f589923f128a9f540ec71c7f456fe51911c4051"
+  },
+  {
+    "rule": "LLLLLLLRL",
+    "kind": "Survey certificate",
+    "period": 452,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 1000000000,
+    "archived_source_sha256": "d8382cc2096d3d41ba3337dbe01d25b4dc99d68f08e5eb79c9149988f350e0bc"
+  },
+  {
+    "rule": "LLLLLLLRLLLLLLLR",
+    "kind": "Prefix theorem",
+    "period": 116,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 175,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLLLLLRLLLLLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLLLRLLLLLLR",
+    "kind": "Prefix theorem",
+    "period": 100,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 151,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLLLLRLLLLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLLLRLLRRLR",
+    "kind": "Survey certificate",
+    "period": 340,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 535078144,
+    "archived_source_sha256": "39d0d8c51497e9da92ae7d71b67391858e644962f2cd8d610a8d3fb73373a118"
+  },
+  {
+    "rule": "LLLLLLRLRLR",
+    "kind": "Survey certificate",
+    "period": 82,
+    "dx": 1,
+    "dy": 1,
+    "certified_from": 100000000,
+    "archived_source_sha256": "9f9b27af570b711997778a327b3cface1a37394b507ed86a1b88c5d43ac9ba5b"
+  },
+  {
+    "rule": "LLLLLLRLRR",
+    "kind": "Survey certificate",
+    "period": 544,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 1000000000,
+    "archived_source_sha256": "29b4050f8561fe6ad543be3a34c5d95f3f77b1191d92b0c26cf78a8dcf9066b9"
+  },
+  {
+    "rule": "LLLLLLRLRRL",
+    "kind": "Survey certificate",
+    "period": 152,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "4fc71d7ebeb4cf9c541a75474fd4970a25b54da5a1c45bc33238fa53f8281f6a"
+  },
+  {
+    "rule": "LLLLLLRLRRLLLLLR",
+    "kind": "Prefix theorem",
+    "period": 132,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 175,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLLLLRLRRLLLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLLLRRLRL",
+    "kind": "Survey certificate",
+    "period": 148,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "f62b1c724647bdaf3b971d633503100bd31868dac39f2d8fa7c7c3ab340cb9c9"
+  },
+  {
+    "rule": "LLLLLLRRLRRR",
+    "kind": "Survey certificate",
+    "period": 98,
+    "dx": 1,
+    "dy": 1,
+    "certified_from": 100000000,
+    "archived_source_sha256": "f0991cdb4fd2531144beb92b59d8f5b32ce8ccfde9f147e32630e2c8efc10b4a"
+  },
+  {
+    "rule": "LLLLLLRRRLL",
+    "kind": "Survey certificate",
+    "period": 144,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "154ec054c649e24aa25224d659f9720c349ee656525de10ce54f6e64ea4a999a"
+  },
+  {
+    "rule": "LLLLLLRRRLLLLLLR",
+    "kind": "Prefix theorem",
+    "period": 124,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 147,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLLLLRRRLLLLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLLLRRRRLRL",
+    "kind": "Survey certificate",
+    "period": 180,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 10000000,
+    "archived_source_sha256": "25df814cc0ae50884440e9964aa88d296c59ddb6b66e4e5174bcc47269c76995"
+  },
+  {
+    "rule": "LLLLLLRRRRR",
+    "kind": "Survey certificate",
+    "period": 78,
+    "dx": 1,
+    "dy": 1,
+    "certified_from": 100000000,
+    "archived_source_sha256": "1ecf44e6a01686b4886d432049c912a6229edb69a162c286befe05f5b93ffe6f"
+  },
+  {
+    "rule": "LLLLLRLLLLLR",
+    "kind": "Prefix theorem",
+    "period": 84,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 127,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLLLRLLLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLLRLLLLLR",
+    "kind": "Survey certificate",
+    "period": 84,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "d484ba3059c96434994803934af26784e5704349bdf92000f9620afd50070c27"
+  },
+  {
+    "rule": "LLLLLRLRLRL",
+    "kind": "Survey certificate",
+    "period": 196,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "64202472d53920b59975714cd443d2efd5830c9f4a17bca04925502765e36da1"
+  },
+  {
+    "rule": "LLLLLRLRLRLLLLLR",
+    "kind": "Prefix theorem",
+    "period": 148,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 193,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLLLRLRLRLLLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLLRLRRLLLLR",
+    "kind": "Prefix theorem",
+    "period": 58,
+    "dx": 1,
+    "dy": 1,
+    "certified_from": 159,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLLLRLRRLLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLLRLRRLLRR",
+    "kind": "Survey certificate",
+    "period": 324,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 882722816,
+    "archived_source_sha256": "95c4525746e8505bab7fa1df85410e426291cb5d4c944ed4656c8c73bf7d7190"
+  },
+  {
+    "rule": "LLLLLRRLLRLL",
+    "kind": "Survey certificate",
+    "period": 74,
+    "dx": 1,
+    "dy": 1,
+    "certified_from": 100000000,
+    "archived_source_sha256": "f4d34e1a6250d0dee598657ddc21ac4907e71bdf6e060b5148d501f2a03c1565"
+  },
+  {
+    "rule": "LLLLLRRLRLLLLLLR",
+    "kind": "Prefix theorem",
+    "period": 132,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 161,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLLLRRLRLLLLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLLRRLRRLR",
+    "kind": "Survey certificate",
+    "period": 110,
+    "dx": -1,
+    "dy": 1,
+    "certified_from": 100000000,
+    "archived_source_sha256": "ad9429b5fe93cf09d653db74713625536315c2f2d4b6c4996b3bdc3af54a1355"
+  },
+  {
+    "rule": "LLLLLRRRLLL",
+    "kind": "Survey certificate",
+    "period": 136,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "6880f7a3f8b664b5b166b85f3bf5787b743780e5977a946010de47a26bab1364"
+  },
+  {
+    "rule": "LLLLLRRRLLLL",
+    "kind": "Survey certificate",
+    "period": 144,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "2dc6db004fc8311cf0c546f186377b96b34c8b927234e4acce6bf0d8ef6ffcb2"
+  },
+  {
+    "rule": "LLLLLRRRLLLLLR",
+    "kind": "Prefix theorem",
+    "period": 108,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 131,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLLLRRRLLLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLLRRRRRLLLLLR",
+    "kind": "Prefix theorem",
+    "period": 140,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 189,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLLLRRRRRLLLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLRLLLLR",
+    "kind": "Prefix theorem",
+    "period": 68,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 103,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLLRLLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLRLLRRLLL",
+    "kind": "Survey certificate",
+    "period": 404,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "d7fcd122ed7e917234cf8f70b207853ae3c08c67baf4c9d785be6b2ee7393d88"
+  },
+  {
+    "rule": "LLLLRLLRRR",
+    "kind": "Survey certificate",
+    "period": 940,
+    "dx": -4,
+    "dy": 4,
+    "certified_from": 769681152,
+    "archived_source_sha256": "77c52af2b65ad0647ddfc2afb3ea521763bbafa1a6ad96499d4c21dfd17572e1"
+  },
+  {
+    "rule": "LLLLRLRLLRL",
+    "kind": "Survey certificate",
+    "period": 148,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "5b55dd221924d05a3f17e804df80eeb6e71fdef6158ae1c163ad3588b371abff"
+  },
+  {
+    "rule": "LLLLRLRLRLLR",
+    "kind": "Survey certificate",
+    "period": 66,
+    "dx": -1,
+    "dy": 1,
+    "certified_from": 100000000,
+    "archived_source_sha256": "1cb20d0bb414d1e8816d7c5e39e62bfcf7804153b71484a12c5e4a234014c5e9"
+  },
+  {
+    "rule": "LLLLRLRRLLL",
+    "kind": "Survey certificate",
+    "period": 372,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "486041c010e496429d32ab214171a6f3668202ffbf4bd7ea2107dd522940f442"
+  },
+  {
+    "rule": "LLLLRLRRLLR",
+    "kind": "Survey certificate",
+    "period": 148,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "396578f93ce49abb8651618e9f03f5da3f7f85614553e2141c6a1fcc9a1c3ddd"
+  },
+  {
+    "rule": "LLLLRLRRLLRLLRLL",
+    "kind": "Prefix theorem",
+    "period": 120,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 227,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLLRLRRLLRLLRLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLRLRRLLRLRLL",
+    "kind": "Prefix theorem",
+    "period": 116,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 175,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLLRLRRLLRLRLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLRLRRLLRLRLRR",
+    "kind": "Prefix theorem",
+    "period": 128,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 271,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLLRLRRLLRLRLRR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLRRLLRLL",
+    "kind": "Survey certificate",
+    "period": 132,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "328d1a3d1bb98b82bb74fc3359ff0f420867b34ba06339ec0b92ea9c5ed8f157"
+  },
+  {
+    "rule": "LLLLRRLLRLLLLLLR",
+    "kind": "Prefix theorem",
+    "period": 132,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 171,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLLRRLLRLLLLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLRRLRLLLLLR",
+    "kind": "Prefix theorem",
+    "period": 58,
+    "dx": 1,
+    "dy": 1,
+    "certified_from": 145,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLLRRLRLLLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLRRLRRLR",
+    "kind": "Survey certificate",
+    "period": 98,
+    "dx": -1,
+    "dy": 1,
+    "certified_from": 100000000,
+    "archived_source_sha256": "f46aee095ce1be659c3d2ddd647ef0b6db0ff9de5e459bdcf87f7d4e9497d786"
+  },
+  {
+    "rule": "LLLLRRLRRRL",
+    "kind": "Survey certificate",
+    "period": 140,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "a3250b2eff2f7ace11ba8c8a43bc093c6be34f791861a6175607f44330705202"
+  },
+  {
+    "rule": "LLLLRRRLLLLR",
+    "kind": "Prefix theorem",
+    "period": 92,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 115,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLLRRRLLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLRRRLLLRLRRRR",
+    "kind": "Prefix theorem",
+    "period": 124,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 217,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLLRRRLLLRLRRRR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLRRRLLLRRLRLR",
+    "kind": "Prefix theorem",
+    "period": 124,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 183,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLLRRRLLLRRLRLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLRRRRLLLRLLL",
+    "kind": "Survey certificate",
+    "period": 70,
+    "dx": -1,
+    "dy": 1,
+    "certified_from": 100000000,
+    "archived_source_sha256": "3ad8580fcd556d1c94fb62e90fed4933d5f89173b3b5ac09552ce220347bdf65"
+  },
+  {
+    "rule": "LLLLRRRRLRL",
+    "kind": "Survey certificate",
+    "period": 148,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "61dd5ef74e9e9b5b2f7728b16a0a45995a5c3693f4d804b447a2890e33270cf8"
+  },
+  {
+    "rule": "LLLLRRRRRLRRL",
+    "kind": "Survey certificate",
+    "period": 70,
+    "dx": -1,
+    "dy": 1,
+    "certified_from": 10000000,
+    "archived_source_sha256": "ac88ef5cf533734172e6ec16f14920c27bf1bb2dcad836fcaff970bb9b2dc7e3"
+  },
+  {
+    "rule": "LLLRLLLR",
+    "kind": "Prefix theorem",
+    "period": 52,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 79,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLRLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLRLLRLLRLRL",
+    "kind": "Survey certificate",
+    "period": 292,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 683509248,
+    "archived_source_sha256": "ef656826ee6bb90dcd04d8ed94c8323f42e74f1bd257baf70e3850c156603b93"
+  },
+  {
+    "rule": "LLLRLLRRLLLLRRR",
+    "kind": "Survey certificate",
+    "period": 124,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "e944ac42be3e9a688657a09de2e8f9ce2cb1a2a562724d33622d1cf633ece69b"
+  },
+  {
+    "rule": "LLLRLLRRLLRRLRLL",
+    "kind": "Prefix theorem",
+    "period": 128,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 273,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLRLLRRLLRRLRLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLRLLRRLLRRLRR",
+    "kind": "Prefix theorem",
+    "period": 128,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 265,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLRLLRRLLRRLRR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLRLLRRLRL",
+    "kind": "Survey certificate",
+    "period": 1068,
+    "dx": 6,
+    "dy": 6,
+    "certified_from": 593405184,
+    "archived_source_sha256": "8ed124de61dbec7777be2d99db838c0b085412e9f8b24db2593a7d7c66c5672d"
+  },
+  {
+    "rule": "LLLRLLRRLRLLLRLR",
+    "kind": "Survey certificate",
+    "period": 1440,
+    "dx": 6,
+    "dy": 6,
+    "certified_from": 1000000000,
+    "archived_source_sha256": "bc9260d626409bb609089593ec1351610c0a027f128ff8c3c6f56301101fcf14"
+  },
+  {
+    "rule": "LLLRLLRRLRRLLLLL",
+    "kind": "Prefix theorem",
+    "period": 112,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 80,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLRLLRRLRRLLLLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLRLLRRLRRLLLR",
+    "kind": "Prefix theorem",
+    "period": 108,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 80,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLRLLRRLRRLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLRLLRRLRRLLR",
+    "kind": "Prefix theorem",
+    "period": 96,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 80,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLRLLRRLRRLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLRLRRLRRLR",
+    "kind": "Survey certificate",
+    "period": 46,
+    "dx": -1,
+    "dy": 1,
+    "certified_from": 100000000,
+    "archived_source_sha256": "c51b1ca621befc7c653666de143251b4aac17cd1c20f771c6e0b6b561ac85168"
+  },
+  {
+    "rule": "LLLRRLRLLLLR",
+    "kind": "Prefix theorem",
+    "period": 100,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 129,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLRRLRLLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLRRLRLRLRLLRR",
+    "kind": "Survey certificate",
+    "period": 74,
+    "dx": 1,
+    "dy": 1,
+    "certified_from": 100000000,
+    "archived_source_sha256": "8cdcfb71dfd40da464cb570345a529f84f7e3da415be554ab6220eb98cb8eb11"
+  },
+  {
+    "rule": "LLLRRLRRRLRLRRL",
+    "kind": "Survey certificate",
+    "period": 196,
+    "dx": -2,
+    "dy": 0,
+    "certified_from": 1000000000,
+    "archived_source_sha256": "6e49a0e9177ca5a35152f3208b4ec6cfc9749aed894442ceeca788390f242046"
+  },
+  {
+    "rule": "LLLRRRLLLR",
+    "kind": "Prefix theorem",
+    "period": 38,
+    "dx": 1,
+    "dy": 1,
+    "certified_from": 99,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLRRRLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLRRRLLRLLRLRL",
+    "kind": "Prefix theorem",
+    "period": 120,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 203,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLRRRLLRLLRLRL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLRRRLLRLLRLRRL",
+    "kind": "Prefix theorem",
+    "period": 124,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 203,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLRRRLLRLLRLRRL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLRRRLLRLRLRRR",
+    "kind": "Prefix theorem",
+    "period": 144,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 437,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLRRRLLRLRLRRR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLRRRLLRLRRRR",
+    "kind": "Prefix theorem",
+    "period": 104,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 181,
+    "declaration": "TurmiteLean.Highways.Atlas.LLLRRRLLRLRRRR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRLLLLLLLRLLLLR",
+    "kind": "East-frontier theorem",
+    "period": 440,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 3724160642,
+    "declaration": "TurmiteLean.Highways.EastHighways.LLRLLLLLLLRLLLLR.fromBlank",
+    "archived_source_sha256": "66557871ea68a608c788b7679b19110abf031ff9f4e1c9deebeee302813e478b",
+    "no_highway_through": 2147483648
+  },
+  {
+    "rule": "LLRLLLLLLLRRRLLL",
+    "kind": "East-frontier theorem",
+    "period": 228,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 1647,
+    "declaration": "TurmiteLean.Highways.EastHighways.LLRLLLLLLLRRRLLL.fromBlank",
+    "archived_source_sha256": "bc7e58f3ce54323a69d9bd60269e0ff919d901f58d1c0c4526afbe7053b51c21"
+  },
+  {
+    "rule": "LLRLLLLLLRLLLR",
+    "kind": "East-frontier theorem",
+    "period": 396,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 157445295,
+    "declaration": "TurmiteLean.Highways.EastHighways.LLRLLLLLLRLLLR.fromBlank",
+    "archived_source_sha256": "bc7e58f3ce54323a69d9bd60269e0ff919d901f58d1c0c4526afbe7053b51c21"
+  },
+  {
+    "rule": "LLRLLLLLLRRRLLL",
+    "kind": "East-frontier theorem",
+    "period": 208,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 11183,
+    "declaration": "TurmiteLean.Highways.EastHighways.LLRLLLLLLRRRLLL.fromBlank",
+    "archived_source_sha256": "bc7e58f3ce54323a69d9bd60269e0ff919d901f58d1c0c4526afbe7053b51c21"
+  },
+  {
+    "rule": "LLRLLLLLRRLRLRRR",
+    "kind": "East-frontier theorem",
+    "period": 140,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 104841,
+    "declaration": "TurmiteLean.Highways.EastHighways.LLRLLLLLRRLRLRRR.fromBlank",
+    "archived_source_sha256": "bc7e58f3ce54323a69d9bd60269e0ff919d901f58d1c0c4526afbe7053b51c21"
+  },
+  {
+    "rule": "LLRLLLLRLLRLLRR",
+    "kind": "East-frontier theorem",
+    "period": 796,
+    "dx": 6,
+    "dy": 6,
+    "certified_from": 1685122,
+    "declaration": "TurmiteLean.Highways.EastHighways.LLRLLLLRLLRLLRR.fromBlank",
+    "archived_source_sha256": "bc7e58f3ce54323a69d9bd60269e0ff919d901f58d1c0c4526afbe7053b51c21"
+  },
+  {
+    "rule": "LLRLLLLRLLRLLRRL",
+    "kind": "East-frontier theorem",
+    "period": 228,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 544490557,
+    "declaration": "TurmiteLean.Highways.EastHighways.LLRLLLLRLLRLLRRL.fromBlank",
+    "archived_source_sha256": "bc7e58f3ce54323a69d9bd60269e0ff919d901f58d1c0c4526afbe7053b51c21"
+  },
+  {
+    "rule": "LLRLLLLRLLRLLRRR",
+    "kind": "East-frontier theorem",
+    "period": 2788,
+    "dx": -8,
+    "dy": -8,
+    "certified_from": 126547684,
+    "declaration": "TurmiteLean.Highways.EastHighways.LLRLLLLRLLRLLRRR.fromBlank",
+    "archived_source_sha256": "bc7e58f3ce54323a69d9bd60269e0ff919d901f58d1c0c4526afbe7053b51c21"
+  },
+  {
+    "rule": "LLRLLLLRLLRLRR",
+    "kind": "East-frontier theorem",
+    "period": 1888,
+    "dx": -10,
+    "dy": 10,
+    "certified_from": 3250037234,
+    "declaration": "TurmiteLean.Highways.EastHighways.LLRLLLLRLLRLRR.fromBlank",
+    "archived_source_sha256": "66557871ea68a608c788b7679b19110abf031ff9f4e1c9deebeee302813e478b",
+    "no_highway_through": 2147483648
+  },
+  {
+    "rule": "LLRLLLLRLLRRRL",
+    "kind": "East-frontier theorem",
+    "period": 500,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 2459482392,
+    "declaration": "TurmiteLean.Highways.EastHighways.LLRLLLLRLLRRRL.fromBlank",
+    "archived_source_sha256": "66557871ea68a608c788b7679b19110abf031ff9f4e1c9deebeee302813e478b",
+    "no_highway_through": 2147483648
+  },
+  {
+    "rule": "LLRLLLLRLLRRRR",
+    "kind": "East-frontier theorem",
+    "period": 6244,
+    "dx": 12,
+    "dy": -12,
+    "certified_from": 2743486042,
+    "declaration": "TurmiteLean.Highways.EastHighways.LLRLLLLRLLRRRR.fromBlank",
+    "archived_source_sha256": "66557871ea68a608c788b7679b19110abf031ff9f4e1c9deebeee302813e478b",
+    "no_highway_through": 2147483648
+  },
+  {
+    "rule": "LLRLLLLRLLRRRRL",
+    "kind": "East-frontier theorem",
+    "period": 396,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 38564458,
+    "declaration": "TurmiteLean.Highways.EastHighways.LLRLLLLRLLRRRRL.fromBlank",
+    "archived_source_sha256": "bc7e58f3ce54323a69d9bd60269e0ff919d901f58d1c0c4526afbe7053b51c21"
+  },
+  {
+    "rule": "LLRLLLLRLLRRRRLL",
+    "kind": "East-frontier theorem",
+    "period": 35592,
+    "dx": -68,
+    "dy": -68,
+    "certified_from": 185707599,
+    "declaration": "TurmiteLean.Highways.EastHighways.LLRLLLLRLLRRRRLL.fromBlank",
+    "archived_source_sha256": "bc7e58f3ce54323a69d9bd60269e0ff919d901f58d1c0c4526afbe7053b51c21"
+  },
+  {
+    "rule": "LLRLLLLRLLRRRRRL",
+    "kind": "East-frontier theorem",
+    "period": 396,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 2658402,
+    "declaration": "TurmiteLean.Highways.EastHighways.LLRLLLLRLLRRRRRL.fromBlank",
+    "archived_source_sha256": "bc7e58f3ce54323a69d9bd60269e0ff919d901f58d1c0c4526afbe7053b51c21"
+  },
+  {
+    "rule": "LLRLLLLRLRL",
+    "kind": "East-frontier theorem",
+    "period": 332,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 2128421619,
+    "declaration": "TurmiteLean.Highways.EastHighways.LLRLLLLRLRL.fromBlank",
+    "archived_source_sha256": "66557871ea68a608c788b7679b19110abf031ff9f4e1c9deebeee302813e478b",
+    "no_highway_through": 1073741824
+  },
+  {
+    "rule": "LLRLLLLRLRLLLRLL",
+    "kind": "East-frontier theorem",
+    "period": 268,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 793603573,
+    "declaration": "TurmiteLean.Highways.EastHighways.LLRLLLLRLRLLLRLL.fromBlank",
+    "archived_source_sha256": "bc7e58f3ce54323a69d9bd60269e0ff919d901f58d1c0c4526afbe7053b51c21"
+  },
+  {
+    "rule": "LLRLLLRL",
+    "kind": "Survey certificate",
+    "period": 384,
+    "dx": 4,
+    "dy": 4,
+    "certified_from": 100000000,
+    "archived_source_sha256": "3dafb4c3a226d95e9a1f166f81b3c194eaa4cfe48467e7f267876626f5091d29"
+  },
+  {
+    "rule": "LLRLLR",
+    "kind": "Prefix theorem",
+    "period": 18,
+    "dx": -1,
+    "dy": -1,
+    "certified_from": 55,
+    "declaration": "TurmiteLean.Highways.Atlas.LLRLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRLLRLRRRRRLR",
+    "kind": "Survey certificate",
+    "period": 18,
+    "dx": -1,
+    "dy": -1,
+    "certified_from": 10000000,
+    "archived_source_sha256": "235f6f68374198f9d3cbda8200700c81d7b09146f209f48e8f9188474ccfdfb6"
+  },
+  {
+    "rule": "LLRLLRRLRRLLRR",
+    "kind": "Survey certificate",
+    "period": 18,
+    "dx": -1,
+    "dy": -1,
+    "certified_from": 10000000,
+    "archived_source_sha256": "75144beb09d830fab4b8c77eec1e3d80c1c3dced363400df5f4509959a00b63b"
+  },
+  {
+    "rule": "LLRLRLLLRLLLLL",
+    "kind": "Survey certificate",
+    "period": 1812,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 10000000,
+    "archived_source_sha256": "db05dd4ce0037e95d3ccb20cfda0a356ac2a2d0b8911413ee7e3ffd61262bfa9"
+  },
+  {
+    "rule": "LLRLRLRRLL",
+    "kind": "Survey certificate",
+    "period": 332,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 1000000000,
+    "archived_source_sha256": "a88f6b728b1d6d48682c78dde3902d5dbc684c5a0eda63f2b74814823c2fd27d"
+  },
+  {
+    "rule": "LLRLRRLLRRLR",
+    "kind": "Survey certificate",
+    "period": 152,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "f146a97da097334f68ca9ffc357fa88927141d4f444d789288c433c0be013384"
+  },
+  {
+    "rule": "LLRLRRLRLLRRRLR",
+    "kind": "Survey certificate",
+    "period": 936,
+    "dx": -6,
+    "dy": -6,
+    "certified_from": 756967168,
+    "archived_source_sha256": "b68503b296612d2c636c23ddf3a49b5139377a6d0b2f29233d3ed44ddb998d30"
+  },
+  {
+    "rule": "LLRRLLLRLLL",
+    "kind": "Survey certificate",
+    "period": 78,
+    "dx": -1,
+    "dy": 1,
+    "certified_from": 100000000,
+    "archived_source_sha256": "ecca2a16d167b860764b16c9fa15c09eb85e8524457efeb5cf1f93480f3fd8ce"
+  },
+  {
+    "rule": "LLRRLLLRLRR",
+    "kind": "Survey certificate",
+    "period": 62,
+    "dx": -1,
+    "dy": 1,
+    "certified_from": 100000000,
+    "archived_source_sha256": "e4ff3e109b7ef76037768a6bb285822527dbdc5a04515e1560889ca2c0ae65a5"
+  },
+  {
+    "rule": "LLRRLLRLLLRRRRRR",
+    "kind": "Survey certificate",
+    "period": 536,
+    "dx": 4,
+    "dy": -4,
+    "certified_from": 10000000,
+    "archived_source_sha256": "ef7f7980636ca4092cca512a22e56bcfcbcf831e2eb40ec74bbf73bc3f547b04"
+  },
+  {
+    "rule": "LLRRLRLLLL",
+    "kind": "Survey certificate",
+    "period": 204,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 1000000000,
+    "archived_source_sha256": "157c7929629e8495f85d2781909c3164c0468d870cf11a2ea607353b19ef545c"
+  },
+  {
+    "rule": "LLRRLRLLLLRR",
+    "kind": "Survey certificate",
+    "period": 108,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "8299553449d4f354c4318245052b7a455ead54317dc999e9fe19864e3ef89221"
+  },
+  {
+    "rule": "LLRRLRLLLLRRLLRR",
+    "kind": "Survey certificate",
+    "period": 108,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "b42ceb077a78ecf5923ef93ef166be827d8fb2d5a637025d4094c0999057bb06"
+  },
+  {
+    "rule": "LLRRLRLLLRRLLL",
+    "kind": "Prefix theorem",
+    "period": 42,
+    "dx": -1,
+    "dy": -1,
+    "certified_from": 297,
+    "declaration": "TurmiteLean.Highways.Atlas.LLRRLRLLLRRLLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRRLRLLLRRLLRLL",
+    "kind": "Prefix theorem",
+    "period": 42,
+    "dx": 1,
+    "dy": 1,
+    "certified_from": 389,
+    "declaration": "TurmiteLean.Highways.Atlas.LLRRLRLLLRRLLRLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRRLRLLLRRLLRR",
+    "kind": "Prefix theorem",
+    "period": 42,
+    "dx": -1,
+    "dy": -1,
+    "certified_from": 337,
+    "declaration": "TurmiteLean.Highways.Atlas.LLRRLRLLLRRLLRR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRRLRLLLRRLRLL",
+    "kind": "Prefix theorem",
+    "period": 42,
+    "dx": -1,
+    "dy": -1,
+    "certified_from": 301,
+    "declaration": "TurmiteLean.Highways.Atlas.LLRRLRLLLRRLRLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRRLRLLLRRLRLR",
+    "kind": "Prefix theorem",
+    "period": 42,
+    "dx": -1,
+    "dy": -1,
+    "certified_from": 323,
+    "declaration": "TurmiteLean.Highways.Atlas.LLRRLRLLLRRLRLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRRLRLLLRRLRRLL",
+    "kind": "Prefix theorem",
+    "period": 42,
+    "dx": -1,
+    "dy": -1,
+    "certified_from": 337,
+    "declaration": "TurmiteLean.Highways.Atlas.LLRRLRLLLRRLRRLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRRLRLLLRRLRRLR",
+    "kind": "Prefix theorem",
+    "period": 42,
+    "dx": -1,
+    "dy": -1,
+    "certified_from": 359,
+    "declaration": "TurmiteLean.Highways.Atlas.LLRRLRLLLRRLRRLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRRLRLLRLRLLLL",
+    "kind": "Survey certificate",
+    "period": 716,
+    "dx": 6,
+    "dy": -6,
+    "certified_from": 472040448,
+    "archived_source_sha256": "94cf2b50de33a363df6c65ffddfa16eea7477b28f4d25376368b8b7e17edda04"
+  },
+  {
+    "rule": "LLRRLRLRLRLR",
+    "kind": "Survey certificate",
+    "period": 78,
+    "dx": -1,
+    "dy": 1,
+    "certified_from": 100000000,
+    "archived_source_sha256": "88b13a234784d70caed2f8a226c1ad63fd75caa584dc06ea45d995bdfc1c0071"
+  },
+  {
+    "rule": "LLRRLRLRRLL",
+    "kind": "Survey certificate",
+    "period": 46,
+    "dx": 1,
+    "dy": 1,
+    "certified_from": 100000000,
+    "archived_source_sha256": "db10080105623469f62d385cf2a88abe1c6c8e276df8de5c9de10dc8dcc417b1"
+  },
+  {
+    "rule": "LLRRLRLRRLLL",
+    "kind": "Survey certificate",
+    "period": 46,
+    "dx": 1,
+    "dy": 1,
+    "certified_from": 100000000,
+    "archived_source_sha256": "e97ea2a500206c43627e97eff06e45c8f1360071bcd38d57cf7e1204f5f4365e"
+  },
+  {
+    "rule": "LLRRLRLRRLLR",
+    "kind": "Survey certificate",
+    "period": 46,
+    "dx": -1,
+    "dy": -1,
+    "certified_from": 100000000,
+    "archived_source_sha256": "bdeb29eccc4e4b6e1607a83c5af5570d2b0791c7bc3633b35a5a3aa732bff4c3"
+  },
+  {
+    "rule": "LLRRLRLRRLRL",
+    "kind": "Survey certificate",
+    "period": 58,
+    "dx": 1,
+    "dy": -1,
+    "certified_from": 100000000,
+    "archived_source_sha256": "d59d43493a31e9b74cb27bbfc96249fbb4347ef50deb1082d8fb72f4bedee56d"
+  },
+  {
+    "rule": "LLRRLRRLRLR",
+    "kind": "Survey certificate",
+    "period": 108,
+    "dx": 0,
+    "dy": 2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "b09905e088149b9fd7fcd4f4839d3a40e6184dd864ced9b6a200f1c504ef3781"
+  },
+  {
+    "rule": "LLRRLRRLRLRLR",
+    "kind": "Survey certificate",
+    "period": 116,
+    "dx": 0,
+    "dy": -2,
+    "certified_from": 10000000,
+    "archived_source_sha256": "f13d995ae41f581071084c3b73c6e2d5a26f1a0dcfebfe3594ca8bdb4b297a2d"
+  },
+  {
+    "rule": "LLRRLRRRLRLLL",
+    "kind": "Survey certificate",
+    "period": 2632,
+    "dx": 0,
+    "dy": -12,
+    "certified_from": 10000000,
+    "archived_source_sha256": "fe0f6baf9231f80c714605693ab23f886f6da13d146f7d58b76ee0a1a29b90c1"
+  },
+  {
+    "rule": "LLRRRLLLLLRLR",
+    "kind": "Survey certificate",
+    "period": 50,
+    "dx": 1,
+    "dy": -1,
+    "certified_from": 10000000,
+    "archived_source_sha256": "4b49fcb181bd1b14424be1997c51b23bdbf8e9b7e6ab7a869922da532677e8e7"
+  },
+  {
+    "rule": "LLRRRLLLLRLLR",
+    "kind": "Survey certificate",
+    "period": 148,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 10000000,
+    "archived_source_sha256": "6f6c0142fbad4f0e4564da117eae742ece63ec55690f7ce02b410c4f9e25813c"
+  },
+  {
+    "rule": "LLRRRLLLLRRR",
+    "kind": "Survey certificate",
+    "period": 120,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "b129b43a2e7d0a4d540a311a631ae12557df108323b4f1cfdd4c805e2261b9a8"
+  },
+  {
+    "rule": "LLRRRLRLLRLRL",
+    "kind": "Prefix theorem",
+    "period": 206,
+    "dx": -5,
+    "dy": -5,
+    "certified_from": 167,
+    "declaration": "TurmiteLean.Highways.Atlas.LLRRRLRLLRLRL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRRRLRLLRLRRL",
+    "kind": "Prefix theorem",
+    "period": 206,
+    "dx": -5,
+    "dy": -5,
+    "certified_from": 179,
+    "declaration": "TurmiteLean.Highways.Atlas.LLRRRLRLLRLRRL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRRRLRLLRLRRRLL",
+    "kind": "Prefix theorem",
+    "period": 206,
+    "dx": 5,
+    "dy": 5,
+    "certified_from": 304,
+    "declaration": "TurmiteLean.Highways.Atlas.LLRRRLRLLRLRRRLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRRRLRLLRLRRRR",
+    "kind": "Prefix theorem",
+    "period": 206,
+    "dx": -5,
+    "dy": -5,
+    "certified_from": 195,
+    "declaration": "TurmiteLean.Highways.Atlas.LLRRRLRLLRLRRRR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRRRLRLLRRRL",
+    "kind": "Prefix theorem",
+    "period": 42,
+    "dx": 1,
+    "dy": 1,
+    "certified_from": 118,
+    "declaration": "TurmiteLean.Highways.Atlas.LLRRRLRLLRRRL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRRRLRLLRRRRLL",
+    "kind": "Prefix theorem",
+    "period": 50,
+    "dx": 1,
+    "dy": 1,
+    "certified_from": 169,
+    "declaration": "TurmiteLean.Highways.Atlas.LLRRRLRLLRRRRLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRRRLRLLRRRRLRR",
+    "kind": "Prefix theorem",
+    "period": 50,
+    "dx": 1,
+    "dy": 1,
+    "certified_from": 185,
+    "declaration": "TurmiteLean.Highways.Atlas.LLRRRLRLLRRRRLRR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRRRLRLR",
+    "kind": "Long-period certificate",
+    "period": 17552,
+    "dx": -42,
+    "dy": -42,
+    "certified_from": 81400137461,
+    "archived_source_sha256": "1713a410a7353d7978e2b9bccbc98243af6d411cc77a8ac2496fe839b2965fc2"
+  },
+  {
+    "rule": "LLRRRLRLRLLRRRLL",
+    "kind": "Prefix theorem",
+    "period": 442,
+    "dx": 7,
+    "dy": 7,
+    "certified_from": 201,
+    "declaration": "TurmiteLean.Highways.Atlas.LLRRRLRLRLLRRRLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRRRLRLRLRRLRLL",
+    "kind": "Prefix theorem",
+    "period": 252,
+    "dx": 4,
+    "dy": 4,
+    "certified_from": 197,
+    "declaration": "TurmiteLean.Highways.Atlas.LLRRRLRLRLRRLRLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRRRLRLRRRRL",
+    "kind": "Prefix theorem",
+    "period": 38,
+    "dx": -1,
+    "dy": -1,
+    "certified_from": 118,
+    "declaration": "TurmiteLean.Highways.Atlas.LLRRRLRLRRRRL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRRRLRLRRRRRLLR",
+    "kind": "Prefix theorem",
+    "period": 38,
+    "dx": 1,
+    "dy": 1,
+    "certified_from": 308,
+    "declaration": "TurmiteLean.Highways.Atlas.LLRRRLRLRRRRRLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLRRRLRRLLRLLRR",
+    "kind": "Survey certificate",
+    "period": 1196,
+    "dx": 8,
+    "dy": 8,
+    "certified_from": 426951680,
+    "archived_source_sha256": "dbc8bed8610e82bf7bd41e864479b6e2589a8445ff5d9166db76d0e6411870ba"
+  },
+  {
+    "rule": "LR",
+    "kind": "Classical reference",
+    "period": 104,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 10288
+  },
+  {
+    "rule": "LRLLRRLRLRRLRR",
+    "kind": "Prefix theorem",
+    "period": 148,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 479,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLLRRLRLRRLRR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLLRRRLR",
+    "kind": "Survey certificate",
+    "period": 520,
+    "dx": -4,
+    "dy": -4,
+    "certified_from": 441435136,
+    "archived_source_sha256": "f5b4df34ed50b0fa0a9f6e864c5426826d784f46bea396c4d4491ac9b48d98b7"
+  },
+  {
+    "rule": "LRLR",
+    "kind": "Survey certificate",
+    "period": 104,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "b0ab54b292737879e2536851ac18d3dfb03551e9882f8841308dfc878fac6272"
+  },
+  {
+    "rule": "LRLRLR",
+    "kind": "Survey certificate",
+    "period": 104,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "561d7d26aa1c7cbbc0cbd145379aa09d8bda22ad81fcbe47f172ff8a7e5ca10b"
+  },
+  {
+    "rule": "LRLRLRLLLLLLRLLL",
+    "kind": "Prefix theorem",
+    "period": 88,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 1686,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLLLLLLRLLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLLLLLLRRLR",
+    "kind": "Prefix theorem",
+    "period": 88,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 3999,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLLLLLLRRLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLLLLLR",
+    "kind": "Survey certificate",
+    "period": 88,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "982463e02b64b73f0db4433d2179f38e2828477cccd3340f0e04aa3c0d974318"
+  },
+  {
+    "rule": "LRLRLRLLLLLRRLLL",
+    "kind": "Prefix theorem",
+    "period": 88,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 3167,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLLLLLRRLLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLLLLLRRLR",
+    "kind": "Prefix theorem",
+    "period": 88,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 4031,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLLLLLRRLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLLLLRL",
+    "kind": "Survey certificate",
+    "period": 88,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "c320fd77fa1be85bf54adfbaf69e10012561f3b54ccde4837cb668d34edde14e"
+  },
+  {
+    "rule": "LRLRLRLLLLRRLLLR",
+    "kind": "Prefix theorem",
+    "period": 88,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 2652,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLLLLRRLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLLLLRRLLRR",
+    "kind": "Prefix theorem",
+    "period": 88,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 755,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLLLLRRLLRR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLLLLRRLRRL",
+    "kind": "Prefix theorem",
+    "period": 88,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 755,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLLLLRRLRRL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLLLLRRRLLL",
+    "kind": "Prefix theorem",
+    "period": 88,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 640,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLLLLRRRLLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLLLRL",
+    "kind": "Survey certificate",
+    "period": 88,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "f1dea39b751079c54dc63cefc004976e8ec96134de9953d1b0795f7d1ef0e986"
+  },
+  {
+    "rule": "LRLRLRLLLRLLLR",
+    "kind": "Prefix theorem",
+    "period": 88,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 819,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLLLRLLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLLLRLLRRL",
+    "kind": "Prefix theorem",
+    "period": 88,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 824,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLLLRLLRRL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLLLRLRRRRR",
+    "kind": "Prefix theorem",
+    "period": 88,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 1628,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLLLRLRRRRR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLLLRRLLRRR",
+    "kind": "Prefix theorem",
+    "period": 88,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 1830,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLLLRRLLRRR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLLLRRR",
+    "kind": "Survey certificate",
+    "period": 88,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "d0510c7d92436252831992ba18476f6951bf23c41187923cc4320c1d8d57d1c1"
+  },
+  {
+    "rule": "LRLRLRLR",
+    "kind": "Survey certificate",
+    "period": 104,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "70087d9d6014bb4458a3745c6b96d46d1b3a35f532f0a82407929c2d3cea2681"
+  },
+  {
+    "rule": "LRLRLRLRLLRL",
+    "kind": "Survey certificate",
+    "period": 108,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "20006786f97469d63691917ee927aed31354f899bbc029c494ee5dea870957c5"
+  },
+  {
+    "rule": "LRLRLRLRLLRLRRRR",
+    "kind": "Prefix theorem",
+    "period": 108,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 1117,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLRLLRLRRRR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLRLLRRLLLL",
+    "kind": "Prefix theorem",
+    "period": 108,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 849,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLRLLRRLLLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLRLLRRLRLL",
+    "kind": "Prefix theorem",
+    "period": 108,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 896,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLRLLRRLRLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLRLLRRRLLL",
+    "kind": "Prefix theorem",
+    "period": 108,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 873,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLRLLRRRLLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLRLLRRRRLL",
+    "kind": "Prefix theorem",
+    "period": 108,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 880,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLRLLRRRRLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLRLR",
+    "kind": "Survey certificate",
+    "period": 104,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "d1c20f3ecefda010897aa6aca470627156ba76090437df15ef069a69d1c06aad"
+  },
+  {
+    "rule": "LRLRLRLRLRLLL",
+    "kind": "Prefix theorem",
+    "period": 104,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 570,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLRLRLLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLRLRLLRL",
+    "kind": "Prefix theorem",
+    "period": 104,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 872,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLRLRLLRL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLRLRLLRR",
+    "kind": "Prefix theorem",
+    "period": 104,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 586,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLRLRLLRR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLRLRLR",
+    "kind": "Survey certificate",
+    "period": 104,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "ac6276efdde7176b43dbe560ab34f43fb2a6d20a55b575d82116cbb4ff4730d4"
+  },
+  {
+    "rule": "LRLRLRLRLRLRRLLR",
+    "kind": "Prefix theorem",
+    "period": 104,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 1383,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLRLRLRRLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLRLRLRRRLR",
+    "kind": "Prefix theorem",
+    "period": 104,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 670,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLRLRLRRRLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLRLRRL",
+    "kind": "Survey certificate",
+    "period": 104,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "7144c0bb71dc13fdd9c7d07d0b3ec8d97be62b954c853c83d18e727d261c965e"
+  },
+  {
+    "rule": "LRLRLRLRLRRRLL",
+    "kind": "Prefix theorem",
+    "period": 104,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 1097,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLRLRRRLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLRLRRRRRR",
+    "kind": "Prefix theorem",
+    "period": 192,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 1489,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLRLRRRRRR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRRLLLRRLRR",
+    "kind": "Prefix theorem",
+    "period": 468,
+    "dx": 0,
+    "dy": 8,
+    "certified_from": 684,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRRLLLRRLRR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRRLRLLRLRL",
+    "kind": "Prefix theorem",
+    "period": 138,
+    "dx": 3,
+    "dy": -1,
+    "certified_from": 1426,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRRLRLLRLRL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRRLRLLRLRRR",
+    "kind": "Prefix theorem",
+    "period": 138,
+    "dx": 3,
+    "dy": -1,
+    "certified_from": 1430,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRRLRLLRLRRR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRRLRRLRLLRL",
+    "kind": "Prefix theorem",
+    "period": 320,
+    "dx": -4,
+    "dy": -4,
+    "certified_from": 3326,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRLRRLRRLRLLRL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRRLRRLLLLRLLR",
+    "kind": "Prefix theorem",
+    "period": 100,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 784,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRRLRRLLLLRLLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRRLRRLLLLRLR",
+    "kind": "Prefix theorem",
+    "period": 100,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 780,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRRLRRLLLLRLR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRRLRRLLLLRR",
+    "kind": "Prefix theorem",
+    "period": 100,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 776,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRRLRRLLLLRR",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRRLRRLLLR",
+    "kind": "Survey certificate",
+    "period": 100,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 100000000,
+    "archived_source_sha256": "9ee1f924c3920156f05e799a783ed6a1daefd356e7427e3e87d1cc9db4afee50"
+  },
+  {
+    "rule": "LRLRRLRRLRRLLRRL",
+    "kind": "Prefix theorem",
+    "period": 556,
+    "dx": 6,
+    "dy": 4,
+    "certified_from": 408,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRRLRRLRRLLRRL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRRLRRRLLL",
+    "kind": "Survey certificate",
+    "period": 314,
+    "dx": 3,
+    "dy": -1,
+    "certified_from": 100000000,
+    "archived_source_sha256": "716f7ebc4aef2628008c361541ac82e6c663a08c1bde63b33cc1b74b94a160be"
+  },
+  {
+    "rule": "LRLRRLRRRLRRLRL",
+    "kind": "Prefix theorem",
+    "period": 210,
+    "dx": 1,
+    "dy": 3,
+    "certified_from": 1677,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRRLRRRLRRLRL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRRLRRRLRRLRRL",
+    "kind": "Prefix theorem",
+    "period": 210,
+    "dx": 1,
+    "dy": 3,
+    "certified_from": 1681,
+    "declaration": "TurmiteLean.Highways.Atlas.LRLRRLRRRLRRLRRL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRRLRLRRLRLL",
+    "kind": "Survey certificate",
+    "period": 308,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 895109120,
+    "archived_source_sha256": "927cd37129585900fb75514048b9f1cee208fdc0c5509e3b60add85d904293bc"
+  },
+  {
+    "rule": "LRRRLLRLRLLLLLLL",
+    "kind": "Prefix theorem",
+    "period": 80,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 201,
+    "declaration": "TurmiteLean.Highways.Atlas.LRRRLLRLRLLLLLLL",
+    "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRRRLRRRR",
+    "kind": "Survey certificate",
+    "period": 832,
+    "dx": 4,
+    "dy": -4,
+    "certified_from": 33357532160,
+    "archived_source_sha256": "dd4f31191b2b00403df67810a8cae1d77478353fac8a6e6554bece20a1e743eb"
+  }
+]

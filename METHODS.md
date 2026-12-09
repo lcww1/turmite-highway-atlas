@@ -1,0 +1,44 @@
+# How to read and check a highway
+
+## The walk
+
+The first letter is the turn on symbol 0. At each move the ant reads its cell, turns left or right through 90°, writes the successor of the old symbol modulo the literal word length, and advances one cell. Time 0 is the untouched lattice. Time *t* means that exactly *t* moves have finished. The ant begins at (0, 0) facing north. Positive x points east and positive y north. Headings 0, 1, 2 and 3 are north, east, south and west.
+
+A highway translates a periodic sequence of head positions by a fixed, nonzero lattice vector. Its painted trail can accumulate behind it. The plates draw the edges traversed by the head. A line may have been traversed many times. Both panels have equal horizontal and vertical scale, with a separate lattice scale bar for each enlargement.
+
+## Three onset steps
+
+Fix the certified least period *p* and drift *D*. The **path onset** is the first time from which every position at *t + p* equals the position at *t* plus *D*. The **pose onset** also requires equal incoming headings. The **full-event onset** additionally requires equal old symbols. For a fixed literal rule, the old symbol determines the new symbol and the turn. These clocks can differ considerably. The period-1,888 east-frontier rule has path onset 3,250,032,716 and full-event onset 3,250,033,458. [Its plate and evidence](rules/14/LLRLLLLRLLRLRR.md)
+
+Each `data/traces/WORD.csv` starts at the full-event onset. Its rows are departures, indexed from phase 0. The move following the final row lands at the phase-0 position translated by *D*, facing the phase-0 heading. A suffix-covered word uses the file named by its `trace_rule`. Its write at any departure is `(read + 1) % length` for its own literal length.
+
+## Checking an infinite tail from finite data
+
+1. Replay the literal word from blank through a proposed entrance and one further period. Record the initial and final tapes, plus every preshift departure cell of that block.
+2. Check that the final head is at the translated initial position with the same heading. From each departure cell *z*, inspect all future translates *z + kD*, for integers *k ≥ 0*. On their union, the initial symbol at each cell must equal the final symbol one displacement farther forward.
+3. This union contains a whole block and is closed under forward translation. The equality makes every read in the next block agree with its predecessor after translation. Its writes and moves therefore agree as well. Induction gives every future copy. The ray comparison is finite because both measured tapes have finite support.
+4. Compare the direction cycle against every proper divisor of *p*. An eventual positional translation must preserve the cyclic sequence of unit edges. A primitive direction cycle forces any such lag to be a multiple of *p*.
+5. Reverse the deterministic history from the sufficient entrance. Moving back one edge recovers the previous cell. Decrementing its symbol and undoing its turn recovers the previous heading. For each clock, the first mismatch encountered against the event one period ahead identifies the last failed comparison. Its successor is the exact onset. If comparison holds all the way back, that onset is zero. The checker then repeats the forward-ray test at the recovered full-event onset.
+
+The C++ checker uses a 32,768-square zero-initialized allocation and checks its guard before advancing. The finite replay must fit in this allocation. Outside the replayed support the initial and final tapes are blank. The ray induction describes the unbounded lattice. All listed replays completed inside the allocation.
+
+For a rule page with period `P`, signed drift `DX DY` and full-event onset `T`, run the command below. Standard error gives the three onsets in path, pose and full-event order. Standard output is the complete period CSV. Run times depend primarily on the blank-start clock. The latest case replays over 81 billion moves.
+
+```sh
+c++ -O3 -std=c++17 tools/replay.cpp -o replay
+./replay RULE P DX DY T > period.csv
+```
+
+## Prefix families
+
+There are 86 proved openings. In a prefix certificate, store the raw number of departures from each cell and check that every symbol used to choose a turn is less than the length of the opening. At the certified entrance and one period later, the future-ray equality holds for raw counts. Thus all future reads stay within the opening too. Any finite suffix gives the same position, heading and read sequence from blank. Its symbol written on the last departure from a site can depend on the suffix length.
+
+The standalone Python checker verifies this raw-count induction and all three onset steps for each of the 86 families. It also checks the complete set of suffixes through length 16, the primitive direction cycles, the trace geometry and every catalogue-to-plate mapping. [Run or inspect the checker](tools/verify.py)
+
+## Cross-checks against the archived work
+
+The original 81 survey cases passed two finite propagation checkers, with separately checked blank-start ancestry. The sixteen east-frontier records and the 86 prefix entries have Lean declarations. The period-17,552 corroboration has a separate translated-trace certificate. The public C++ checker supplies a common, independent way to check the mathematical result directly from each literal start. The archived source digests identify the earlier evidence, which can start much later than the exact onset. For prefix records the digest identifies the Lean atlas module, for east-frontier records the certified-rule table, and for survey and long-period records the original per-rule certificate.
+
+For this edition, 184 literal representatives were replayed from blank. Two separately replayed suffix members agreed with their shared prefix plate, leaving 182 distinct plates. We compared every archived survey and long-period witness departure with the new trace at its original physical clock and coordinates. All 50,840 archived departures for the sixteen east-frontier cases also matched. Native Golly 5.0 independently reproduced the head and every nonzero cell at three short blank-start endpoints. The endpoint checks measure the instantaneous lattice. [Validation counts and Golly endpoints](data/validation.json) · [Original proof records](data/proof-records.json)
+
+To regenerate every plate, install Pillow and run `python3 tools/render.py`. To regenerate one, append its literal word to the command.

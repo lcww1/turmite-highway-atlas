@@ -1,0 +1,43 @@
+# Turmite Highway Atlas
+
+A public archive of **3,254 blank-start turmite rules** with proved highways. Each rule has an illustrated record, its exact onset in physical moves, its least period and signed displacement, and a source-checked account of who had already reported it.
+
+**[Browse the interactive atlas](https://lcww1.github.io/turmite-highway-atlas/) · [Browse on GitHub](catalogue/) · [Download the complete table](data/highways.csv)**
+
+[![Twelve periods of the 1,440-move highway, with its last period enlarged](images/LLLRLLRRLRLLLRLR.png)](rules/16/LLLRLLRRLRLLLRLR.md)
+
+The ant following `LLLRLLRRLRLLLRLR` starts repeating its path after **827,033,189 moves**. Its incoming heading and the colour under its head join the cycle one move later. Every 1,440 moves it advances six cells east and six north. The two panels show the actual unit lattice edges of the head path. [Explore this rule](rules/16/LLLRLLRRLRLLLRLR.md)
+
+## Four highways to compare
+
+| Literal rule | First periodic position | First full event | Least period | Drift (east, north) | Prior determination |
+|---|---:|---:|---:|---:|---|
+| [LLRLLR](rules/06/LLRLLR.md) | 38 | 55 | 18 | (−1, −1) | Previously reported. The first six letters determine the path for every suffix. |
+| [LLLLLRLRRLLRR](rules/13/LLLLLRLRRLLRR.md) | 468,006,390 | 468,006,404 | 324 | (−2, +2) | Apparently novel in the checked sources. |
+| [LLRLLLLRLLRRRRLL](rules/16/LLRLLLLRLLRRRRLL.md) | 185,636,413 | 185,636,415 | 35,592 | (−68, −68) | Apparently novel in the checked sources. |
+| [LLRRRLRLR](rules/09/LLRRRLRLR.md) | 81,400,137,460 | 81,400,137,461 | 17,552 | (−42, −42) | Tim McNamara reported the mirrored blank start and its path onset. |
+
+## Where the results come from
+
+The survey uses L-first words of lengths 1–16, with one ant facing north at the origin of an all-zero square lattice. Its 86 proved opening words account for 3,158 literal rules in that range. Each opening theorem also covers every longer finite suffix. Rules sharing a proved path and read sequence link to the same plate. The pictured interval begins at the first repeating full event.
+
+The archive combines those families, 81 individually certified survey cases, 16 east-frontier Lean results, the independently corroborated period-17,552 case, and the classical `LR` reference. Three survey cases also belong to prefix families. Each literal word appears once. Evidence for an observed episode alone does not qualify a rule for this collection. [Original proof records](data/proof-records.json) · [Methods and reproduction](METHODS.md)
+
+## Prior reports
+
+**3,226** rules have an earlier rule-level report in the checked sources. **Two** more are covered by a published family description. **One** had an earlier unclassified escape flag. For **25** literal blank starts, the review located no earlier highway determination. “Apparently novel” refers to that rule and starting condition. Thirteen of the 25 have an older example of the same path shape under another rule. The individual records credit those examples. [The 25 rule records](catalogue/apparently-novel.md) · [Sources and scope of the review](SOURCES.md)
+
+The [Turmite Field Atlas](https://github.com/lcww1/turmite-field-atlas) provides the companion illustrated field studies. This archive includes exact path, pose and full-event onset steps for all five of its billion-move late-highway examples. [The original five bounds and theorem names](https://github.com/lcww1/turmite-field-atlas/blob/262992a554f574884663c53778823889687d74f0/data/late-highways/certified-rules.csv)
+
+## Reproduce a record
+
+From a checkout, run the catalogue and prefix-family checks with Python 3. The C++17 checker replays a specified literal word from blank, checks infinite propagation, finds the earliest onsets and writes its physical period trace.
+
+```sh
+python3 tools/verify.py
+c++ -O3 -std=c++17 tools/replay.cpp -o replay
+./replay LLRLLR 18 -1 -1 55 > period.csv
+diff -u data/traces/LLRLLR.csv period.csv
+```
+
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.0.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.0.0)

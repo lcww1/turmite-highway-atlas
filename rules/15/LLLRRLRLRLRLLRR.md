@@ -1,0 +1,18 @@
+# LLLRRLRLRLRLLRR
+
+![Head path of LLLRRLRLRLRLLRR over twelve periods and an enlargement of one period](../../images/LLLRRLRLRLRLLRR.png)
+
+| From the blank start | Physical moves |
+|---|---:|
+| First periodic position | 9,287,079 |
+| First periodic position and incoming heading | 9,287,080 |
+| First periodic position, heading and read/write event | 9,287,081 |
+| Least period | 74 |
+
+Every 74 moves the ant advances **(+1, +1)** in (east, north) coordinates. The orange path is one period. Open and filled circles mark the start and finish of each panel.
+
+**Previously reported.** The volunteer rule map assigns this literal start (or its whole-word mirror) to highway 1,396 by June 2023. [Langton’s Ant Project · rule 25,944, highway 1,396](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=25944&fields=895)
+
+**Proof.** Survey certificate. The first full event above passes the forward-ray check from a blank replay. [Proof records](../../data/proof-records.json) · [Verification method](../../METHODS.md) · [Every departure of one period](../../data/traces/LLLRRLRLRLRLLRR.csv)
+
+[Open this rule in the atlas](https://lcww1.github.io/turmite-highway-atlas/#LLLRRLRLRLRLLRR) · [Browse the catalogue](../../catalogue/)

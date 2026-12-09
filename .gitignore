@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+/replay
+/period.csv
+.DS_Store

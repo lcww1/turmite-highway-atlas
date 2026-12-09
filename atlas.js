@@ -1,0 +1,88 @@
+"use strict";
+const rows = atlasRows.map(values => Object.fromEntries(atlasFields.map((key,i) => [key,values[i]])));
+const byWord = new Map(rows.map(row => [row.rule,row]));
+const el = id => document.getElementById(id);
+const fmt = n => n.toLocaleString("en-US");
+const sign = n => n > 0 ? "+"+n : n < 0 ? "−"+Math.abs(n) : "0";
+const sourceRepo = "https://github.com/lcww1/turmite-highway-atlas/blob/main/";
+const featured = "LLLRLLRRLRLLLRLR";
+const perPage = 24;
+let page = 0;
+let selected = "";
+function link(url,label) {
+    const a=document.createElement("a");
+    a.href=url;
+    a.textContent=label;
+    return a;
+}
+function showRule(word) {
+    const row=byWord.get(word);
+    if (!row) return;
+    selected=word;
+    document.title=word+" · Turmite Highway Atlas";
+    el("rule-name").textContent=word;
+    el("collection").textContent=word.length+"-letter rule";
+    const image="images/"+row.trace_rule+".png";
+    el("plate").src=image;
+    el("plate").alt=word+" highway: twelve translated periods and a close view of one period";
+    el("full-plate").href=image;
+    el("permalink").href=sourceRepo+"rules/"+String(word.length).padStart(2,"0")+"/"+word+".md";
+    const drift="("+sign(row.dx)+", "+sign(row.dy)+")";
+    const measurements=[["Path onset",fmt(row.path_onset)],["Pose onset",fmt(row.pose_onset)],
+        ["Full-event onset",fmt(row.full_onset)],["Least period",fmt(row.least_period)],["Drift (east, north)",drift]];
+    el("metrics").replaceChildren(...measurements.map(([label,value])=>{
+        const item=document.createElement("div"), key=document.createElement("small"), number=document.createElement("strong");
+        key.textContent=label;number.textContent=value;item.append(key,number);return item;
+    }));
+    el("prior-title").textContent=row.prior_status;
+    el("prior-note").textContent=row.source_note;
+    el("prior-links").replaceChildren(link(row.source,row.source_label));
+    if (row.second_source) el("prior-links").append(" · ",link(row.second_source,row.second_label));
+    el("shape").textContent=row.geometry_note;
+    if (row.geometry_source) el("shape").append(" ",link(row.geometry_source,"Geometry source"));
+    el("trace").href="data/traces/"+row.trace_rule+".csv";
+    el("proof-note").textContent=row.proof.includes("Prefix theorem")
+        ? "The opening "+row.trace_rule+" fixes the head path and every read for any finite suffix. The matching rules share this plate."
+        : row.proof+". The recorded period starts at the first repeating full event. Each trace row gives the physical position, incoming heading and symbol read.";
+}
+function renderList() {
+    const query=el("search").value.trim().toUpperCase(), status=el("priority").value;
+    const filtered=rows.filter(r=>(!status || r.prior_status===status) && r.rule.includes(query));
+    const order=el("order").value;
+    filtered.sort((a,b)=>{
+        if (query && (a.rule===query)!==(b.rule===query)) return a.rule===query ? -1 : 1;
+        const diff=order==="late" ? b.path_onset-a.path_onset : order==="early" ? a.path_onset-b.path_onset :
+            order==="period" ? b.least_period-a.least_period : 0;
+        return diff || a.rule.length-b.rule.length || a.rule.localeCompare(b.rule);
+    });
+    const pages=Math.ceil(filtered.length/perPage);
+    page=Math.min(page,Math.max(0,pages-1));
+    const visible=filtered.slice(page*perPage,(page+1)*perPage);
+    el("count").textContent=filtered.length ? fmt(filtered.length)+" matching rules" : "No matching rules. Try a shorter word or another assessment.";
+    el("list").replaceChildren(...visible.map(r=>{
+        const tr=document.createElement("tr");
+        if(r.rule===selected) tr.className="selected";
+        const first=tr.insertCell();
+        const a=link("#"+r.rule,r.rule);
+        a.addEventListener("click",()=>{if(location.hash==="#"+r.rule)el("specimen").scrollIntoView();});
+        first.append(a);
+        for (const value of [fmt(r.path_onset),fmt(r.least_period),"("+sign(r.dx)+", "+sign(r.dy)+")",r.prior_status])
+            tr.insertCell().textContent=value;
+        return tr;
+    }));
+    el("page").textContent=pages ? "Page "+(page+1)+" of "+pages : "";
+    el("previous").disabled=page===0;
+    el("next").disabled=page+1>=pages;
+}
+function route(scroll) {
+    const word=location.hash.slice(1).toUpperCase();
+    if(byWord.has(word)){showRule(word);if(scroll)el("specimen").scrollIntoView();}
+    else if(!selected)showRule(featured);
+    renderList();
+}
+for(const id of ["search","order","priority"])
+    el(id).addEventListener(id==="search"?"input":"change",()=>{page=0;renderList();});
+el("previous").addEventListener("click",()=>{page--;renderList();el("catalogue").scrollIntoView();});
+el("next").addEventListener("click",()=>{page++;renderList();el("catalogue").scrollIntoView();});
+window.addEventListener("hashchange",()=>route(true));
+route(false);

@@ -1,0 +1,18 @@
+# LRLRLRRLLLRRLRRL
+
+![Head path of LRLRLRRLLLRRLRRL over twelve periods and an enlargement of one period](../../images/LRLRLRRLLLRRLRR.png)
+
+| From the blank start | Physical moves |
+|---|---:|
+| First periodic position | 681 |
+| First periodic position and incoming heading | 682 |
+| First periodic position, heading and read/write event | 684 |
+| Least period | 468 |
+
+Every 468 moves the ant advances **(+0, +8)** in (east, north) coordinates. The orange path is one period. Open and filled circles mark the start and finish of each panel.
+
+**Previously reported.** The volunteer rule map assigns this literal start (or its whole-word mirror) to highway 1,887 by June 2023. [Langton’s Ant Project · rule 37,781, highway 1,887](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=37781&fields=895)
+
+**Proof.** Prefix theorem. The opening `LRLRLRRLLLRRLRR` determines the position, heading and old symbol for every finite suffix. The first full event above passes the forward-ray check from a blank replay. [Proof records](../../data/proof-records.json) · [Verification method](../../METHODS.md) · [Every departure of one period](../../data/traces/LRLRLRRLLLRRLRR.csv)
+
+[Open this rule in the atlas](https://lcww1.github.io/turmite-highway-atlas/#LRLRLRRLLLRRLRRL) · [Browse the catalogue](../../catalogue/)

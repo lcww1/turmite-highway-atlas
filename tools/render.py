@@ -1,0 +1,75 @@
+"""Render atlas plates from first-full-onset physical traces. Requires Pillow."""
+import argparse
+import csv
+from math import ceil
+from pathlib import Path
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = Path(__file__).resolve().parents[1]
+PAPER = "#f8f6ef"
+INK = "#172c2e"
+BLUE = "#27676d"
+ORANGE = "#bd4826"
+MUTED = "#596865"
+GRID = "#e2e4db"
+S = 2
+
+def render(trace_name, period, dx, dy, target):
+    with (ROOT / "data/traces" / (trace_name + ".csv")).open() as stream:
+        points = [(int(r["x"]), int(r["y"])) for r in csv.DictReader(stream)]
+    assert len(points) == period
+    points.append((points[0][0] + dx, points[0][1] + dy))
+    image = Image.new("RGB", (1000*S, 470*S), PAPER)
+    draw = ImageDraw.Draw(image)
+    def text(x, y, s, size, color=INK):
+        draw.text((x*S, y*S), s, font=ImageFont.load_default(size=size*S), fill=color)
+    def line(coords, color, width=1):
+        draw.line([(round(x*S),round(y*S)) for x,y in coords], fill=color, width=max(1,round(width*S)))
+    def panel(left, right, copies):
+        xmin=min(x for x,y in points)+min(0,(copies-1)*dx)
+        xmax=max(x for x,y in points)+max(0,(copies-1)*dx)
+        ymin=min(y for x,y in points)+min(0,(copies-1)*dy)
+        ymax=max(y for x,y in points)+max(0,(copies-1)*dy)
+        scale=min((right-left-40)/max(xmax-xmin,1), (319-36)/max(ymax-ymin,1))
+        cx=(left+right)/2; cy=228
+        def project(x,y):
+            return (cx+(x-(xmin+xmax)/2)*scale, cy-(y-(ymin+ymax)/2)*scale)
+        # A grid in physical lattice units, aligned to the actual origin.
+        unit=next(n*10**k for k in range(6) for n in (1,2,5) if n*10**k*scale>=28)
+        gx=(xmin+xmax)/2-(cx-left)/scale
+        gy=(ymin+ymax)/2-(387-cy)/scale
+        for i in range(ceil(gx/unit),ceil((gx+(right-left)/scale)/unit)):
+            xx=project(i*unit,0)[0];line([(xx,70),(xx,387)],GRID,0.6)
+        for i in range(ceil(gy/unit),ceil((gy+317/scale)/unit)):
+            yy=project(0,i*unit)[1];line([(left,yy),(right,yy)],GRID,0.6)
+        for k in range(copies):
+            path=[project(x+k*dx,y+k*dy) for x,y in points]
+            line(path, ORANGE if k==copies-1 else BLUE, min(3.2,max(0.85,scale*0.32)))
+        for point, fill in ((project(*points[0]),PAPER),(project(points[-1][0]+(copies-1)*dx,points[-1][1]+(copies-1)*dy),INK)):
+            xx,yy=point; rad=3.6
+            draw.ellipse([(int((xx-rad)*S),int((yy-rad)*S)),(int((xx+rad)*S),int((yy+rad)*S))],fill=fill,outline=INK,width=S)
+        xx=left+3; yy=414; n=unit*scale
+        line([(xx,yy-3),(xx,yy),(xx+n,yy),(xx+n,yy-3)],MUTED)
+        text(xx,yy+5,f"{unit} lattice cell"+("s" if unit!=1 else ""),13,MUTED)
+    text(27,19,"Twelve consecutive periods",23)
+    text(658,19,"One period",23)
+    line([(634,14),(634,448)],GRID)
+    panel(25,610,12)
+    panel(655,978,1)
+    text(840,426,"North is up",14,MUTED)
+    image.resize((1000,470),Image.Resampling.LANCZOS).save(target,optimize=True)
+
+if __name__=="__main__":
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("word",nargs="?")
+    args=parser.parse_args()
+    with (ROOT/"data/highways.csv").open() as f:
+        rows=list(csv.DictReader(f))
+    selected=[r for r in rows if not args.word or r["rule"]==args.word]
+    if not selected:parser.error("unknown rule")
+    seen=set()
+    for row in selected:
+        name=row["trace_rule"]
+        if name not in seen:
+            render(name,int(row["least_period"]),int(row["dx"]),int(row["dy"]),ROOT/"images"/(name+".png"))
+            seen.add(name)

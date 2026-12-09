@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-09",
+  "representatives_replayed_from_blank": 184,
+  "survey_and_long_period_witnesses_compared": 82,
+  "east_frontier_departures_compared": 50840,
+  "independent_golly_version": "5.0",
+  "golly_blank_endpoints": [
+    {
+      "rule": "LR",
+      "step": 10500,
+      "head": [
+        26,
+        -2,
+        2
+      ],
+      "nonzero_cells": 774,
+      "canonical_sha256": "cff5e3fb8b3e325f97673fbee246d7234a4a4b8a988a1ff12c742af9cfce28bd"
+    },
+    {
+      "rule": "LLRLLR",
+      "step": 159,
+      "head": [
+        -6,
+        -7,
+        3
+      ],
+      "nonzero_cells": 30,
+      "canonical_sha256": "d6ca875c300d3bbd825f3aeb72a469416648478dd8d1cf8e74e3b606613b429f"
+    },
+    {
+      "rule": "LLLRLLLR",
+      "step": 391,
+      "head": [
+        -10,
+        -13,
+        1
+      ],
+      "nonzero_cells": 50,
+      "canonical_sha256": "21dd94ee7aa007913d02b48c7f93941ca635c4c2cf2547dda5613a01d8980cbc"
+    }
+  ]
+}

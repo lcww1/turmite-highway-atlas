@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turmite Highway Atlas</title>
+<meta name="description" content="Exact onset times, illustrated paths and prior reports for 3,254 proved blank-start turmite highways.">
+<link rel="stylesheet" href="atlas.css"><script defer src="data/atlas.js"></script><script defer src="atlas.js"></script>
+</head>
+<body>
+<header><div class="wrap mast"><a href="./">Turmite research</a><nav><a href="#catalogue">Catalogue</a><a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/METHODS.md">Methods</a><a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></nav></div></header>
+<main class="wrap">
+<section class="intro"><h1>Highway atlas</h1><p>One ant starts on a blank lattice. These <strong>3,254 rules</strong> eventually build a path that repeats forever, shifted by a fixed number of cells on every period.</p></section>
+<noscript><p>Browse the illustrated <a href="https://github.com/lcww1/turmite-highway-atlas/tree/main/catalogue">Markdown catalogue</a>.</p></noscript>
+<section id="specimen" aria-labelledby="rule-name">
+<div class="rule-top"><div><div class="category" id="collection"></div><h2 id="rule-name"></h2></div><a id="permalink" href="#specimen">Rule record ↗</a></div>
+<div class="plate"><a id="full-plate" aria-label="Open full-size highway plate"><img id="plate" alt="Highway path" width="1000" height="470"></a></div>
+<p class="caption">Orange marks one complete period. Each panel follows the head from the open circle to the filled circle.</p>
+<div class="metrics" id="metrics"></div>
+<div class="notes"><div><h3 id="prior-title"></h3><p id="prior-note"></p><p class="sources" id="prior-links"></p><p id="shape"></p></div><div><h3>Proof and trace</h3><p id="proof-note"></p><p class="sources"><a id="trace">Download period CSV</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/METHODS.md">Check the proof</a></p></div></div>
+</section>
+<section id="catalogue"><div class="catalogue-title"><h2>Rule catalogue</h2><a href="data/highways.csv" download>Download CSV ↓</a></div>
+<div class="controls"><label>Find a rule<input id="search" type="search" placeholder="Enter an L/R word" autocomplete="off" spellcheck="false"></label><label>Prior report<select id="priority"><option value="">All assessments</option><option>Apparently novel</option><option>Previously reported</option><option>Previously reported family</option><option>Earlier escape flag</option></select></label><label>Order<select id="order"><option value="late">Latest onset first</option><option value="early">Earliest onset first</option><option value="period">Longest period first</option><option value="word">Word length, then A–Z</option></select></label></div>
+<p id="count" class="count" aria-live="polite"></p>
+<div class="scroller"><table><thead><tr><th>Literal rule</th><th>Path onset</th><th>Period</th><th>Drift (E, N)</th><th>Prior report</th></tr></thead><tbody id="list"></tbody></table></div>
+<div class="pager"><button id="previous" type="button">← Previous</button><span id="page"></span><button id="next" type="button">Next →</button></div>
+</section>
+</main><footer><div class="wrap">9 December 2026 · Blank start, one north-facing ant · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources and attribution</a></div></footer>
+</body></html>

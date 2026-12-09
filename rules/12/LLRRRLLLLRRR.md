@@ -1,0 +1,18 @@
+# LLRRRLLLLRRR
+
+![Head path of LLRRRLLLLRRR over twelve periods and an enlargement of one period](../../images/LLRRRLLLLRRR.png)
+
+| From the blank start | Physical moves |
+|---|---:|
+| First periodic position | 1,660 |
+| First periodic position and incoming heading | 1,661 |
+| First periodic position, heading and read/write event | 1,673 |
+| Least period | 120 |
+
+Every 120 moves the ant advances **(-2, -2)** in (east, north) coordinates. The orange path is one period. Open and filled circles mark the start and finish of each panel.
+
+**Previously reported.** The earlier record for the mirror RRLLLRRRRLLL gives period 120 and the corresponding signed displacement. [McNamara · rectangle certificate](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-decider/results/decide_all.csv#L1935)
+
+**Proof.** Survey certificate. The first full event above passes the forward-ray check from a blank replay. [Proof records](../../data/proof-records.json) · [Verification method](../../METHODS.md) · [Every departure of one period](../../data/traces/LLRRRLLLLRRR.csv)
+
+[Open this rule in the atlas](https://lcww1.github.io/turmite-highway-atlas/#LLRRRLLLLRRR) · [Browse the catalogue](../../catalogue/)
