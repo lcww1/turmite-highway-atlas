@@ -11,9 +11,9 @@
 
 Every 1,196 moves the ant advances **(+8, +8)** in (east, north) coordinates. The orange path is one period. Open and filled circles mark the start and finish of each panel.
 
-**Apparently novel.** No earlier blank-start highway determination for this literal word or its mirror was located in the sources reviewed. [Volunteer rule 25,820 · ID 0](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=25820&fields=895)
+**Rule determination. Apparently novel.** No earlier blank-start highway determination for this literal word or its mirror was located in the sources reviewed. [Volunteer rule 25,820 · ID 0](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=25820&fields=895)
 
-The same ordered path, up to phase and reflection, occurs under volunteer rule 309,224,668. Its assignment was present in the 2026-09-24 release. [Geometry source](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=309224668&fields=895)
+**Drawing.** Earlier footprint. **Ordered traversal.** Earlier traversal. Langton’s Ant Project recorded rule 309,224,668 on 2024-11-20. Its certified replay follows the same 1,196 turns per period, allowing a change of starting step and a mirror. [Earlier numbered rule](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=309224668&fields=895) [Shape comparison and scope](../../SHAPES.md)
 
 **Proof.** Survey certificate. The first full event above passes the forward-ray check from a blank replay. [Proof records](../../data/proof-records.json) · [Verification method](../../METHODS.md) · [Every departure of one period](../../data/traces/LLRRRLRRLLRLLRR.csv)
 

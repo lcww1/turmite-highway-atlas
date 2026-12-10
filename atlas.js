@@ -5,7 +5,7 @@ const el = id => document.getElementById(id);
 const fmt = n => n.toLocaleString("en-US");
 const sign = n => n > 0 ? "+"+n : n < 0 ? "−"+Math.abs(n) : "0";
 const sourceRepo = "https://github.com/lcww1/turmite-highway-atlas/blob/main/";
-const featured = "LLLRLLRRLRLLLRLR";
+const featured = "LLRLLLLRLLRLLRRR";
 const perPage = 24;
 let page = 0;
 let selected = "";
@@ -38,8 +38,10 @@ function showRule(word) {
     el("prior-note").textContent=row.source_note;
     el("prior-links").replaceChildren(link(row.source,row.source_label));
     if (row.second_source) el("prior-links").append(" · ",link(row.second_source,row.second_label));
+    el("shape-title").textContent=row.shape_status;
+    el("order-title").textContent=row.traversal_status;
     el("shape").textContent=row.geometry_note;
-    if (row.geometry_source) el("shape").append(" ",link(row.geometry_source,"Geometry source"));
+    if (row.geometry_source) el("shape").append(" ",link(row.geometry_source,"Earlier rule record"));
     el("trace").href="data/traces/"+row.trace_rule+".csv";
     el("proof-note").textContent=row.proof.includes("Prefix theorem")
         ? "The opening "+row.trace_rule+" fixes the head path and every read for any finite suffix. The matching rules share this plate."
@@ -47,7 +49,10 @@ function showRule(word) {
 }
 function renderList() {
     const query=el("search").value.trim().toUpperCase(), status=el("priority").value;
-    const filtered=rows.filter(r=>(!status || r.prior_status===status) && r.rule.includes(query));
+    const shape=el("shape-filter").value, traversal=el("traversal-filter").value;
+    const filtered=rows.filter(r=>(!status || r.prior_status===status) &&
+        (!shape || r.shape_status===shape) && (!traversal || r.traversal_status===traversal) &&
+        r.rule.includes(query));
     const order=el("order").value;
     filtered.sort((a,b)=>{
         if (query && (a.rule===query)!==(b.rule===query)) return a.rule===query ? -1 : 1;
@@ -58,7 +63,7 @@ function renderList() {
     const pages=Math.ceil(filtered.length/perPage);
     page=Math.min(page,Math.max(0,pages-1));
     const visible=filtered.slice(page*perPage,(page+1)*perPage);
-    el("count").textContent=filtered.length ? fmt(filtered.length)+" matching rules" : "No matching rules. Try a shorter word or another assessment.";
+    el("count").textContent=filtered.length ? fmt(filtered.length)+(filtered.length===1?" matching rule":" matching rules") : "No matching rules. Try a shorter word or another assessment.";
     el("list").replaceChildren(...visible.map(r=>{
         const tr=document.createElement("tr");
         if(r.rule===selected) tr.className="selected";
@@ -66,7 +71,7 @@ function renderList() {
         const a=link("#"+r.rule,r.rule);
         a.addEventListener("click",()=>{if(location.hash==="#"+r.rule)el("specimen").scrollIntoView();});
         first.append(a);
-        for (const value of [fmt(r.path_onset),fmt(r.least_period),"("+sign(r.dx)+", "+sign(r.dy)+")",r.prior_status])
+        for (const value of [fmt(r.path_onset),fmt(r.least_period),"("+sign(r.dx)+", "+sign(r.dy)+")",r.prior_status,r.shape_status,r.traversal_status])
             tr.insertCell().textContent=value;
         return tr;
     }));
@@ -80,9 +85,15 @@ function route(scroll) {
     else if(!selected)showRule(featured);
     renderList();
 }
-for(const id of ["search","order","priority"])
+for(const id of ["search","order","priority","shape-filter","traversal-filter"])
     el(id).addEventListener(id==="search"?"input":"change",()=>{page=0;renderList();});
 el("previous").addEventListener("click",()=>{page--;renderList();el("catalogue").scrollIntoView();});
 el("next").addEventListener("click",()=>{page++;renderList();el("catalogue").scrollIntoView();});
 window.addEventListener("hashchange",()=>route(true));
+const initialView=new URLSearchParams(location.search).get("view");
+if (["determinations","traversals","footprints"].includes(initialView)) {
+    el("priority").value="Apparently novel";
+    if (initialView==="traversals") el("traversal-filter").value="Apparently new traversal";
+    if (initialView==="footprints") el("shape-filter").value="Apparently new footprint";
+}
 route(false);

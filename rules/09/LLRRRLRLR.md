@@ -11,7 +11,9 @@
 
 Every 17,552 moves the ant advances **(-42, -42)** in (east, north) coordinates. The orange path is one period. Open and filled circles mark the start and finish of each panel.
 
-**Previously reported.** The earlier record for the mirror RRLLLRLRL gives period 17,552 and the corresponding signed displacement. [McNamara · larger-board replay](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-b5-late-highways/results/confirm_p17552_grid65536.csv#L2)
+**Rule determination. Previously reported.** The earlier record for the mirror RRLLLRLRL gives period 17,552 and the corresponding signed displacement. [McNamara · larger-board replay](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-b5-late-highways/results/confirm_p17552_grid65536.csv#L2)
+
+**Drawing.** Earlier rule report. **Ordered traversal.** Earlier rule report. The cited report identifies the same deterministic blank start or a proved opening that fixes its path. This row credits that report for the highway.
 
 **Proof.** Long-period certificate. The first full event above passes the forward-ray check from a blank replay. [Proof records](../../data/proof-records.json) · [Verification method](../../METHODS.md) · [Every departure of one period](../../data/traces/LLRRRLRLR.csv)
 

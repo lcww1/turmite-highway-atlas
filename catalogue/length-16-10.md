@@ -2,133 +2,133 @@
 
 [All lengths](README.md)
 
-| Rule | Path onset | Full onset | Period | Drift (E, N) | Prior report |
-|---|---:|---:|---:|---:|---|
-| [LLRLLRRLRLLRLRRR](../rules/16/LLRLLRRLRLLRLRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLLRRLLL](../rules/16/LLRLLRRLRLLRRLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLLRRLLR](../rules/16/LLRLLRRLRLLRRLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLLRRLRL](../rules/16/LLRLLRRLRLLRRLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLLRRLRR](../rules/16/LLRLLRRLRLLRRLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLLRRRLL](../rules/16/LLRLLRRLRLLRRRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLLRRRLR](../rules/16/LLRLLRRLRLLRRRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLLRRRRL](../rules/16/LLRLLRRLRLLRRRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLLRRRRR](../rules/16/LLRLLRRLRLLRRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRLLLLL](../rules/16/LLRLLRRLRLRLLLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRLLLLR](../rules/16/LLRLLRRLRLRLLLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRLLLRL](../rules/16/LLRLLRRLRLRLLLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRLLLRR](../rules/16/LLRLLRRLRLRLLLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRLLRLL](../rules/16/LLRLLRRLRLRLLRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRLLRLR](../rules/16/LLRLLRRLRLRLLRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRLLRRL](../rules/16/LLRLLRRLRLRLLRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRLLRRR](../rules/16/LLRLLRRLRLRLLRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRLRLLL](../rules/16/LLRLLRRLRLRLRLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRLRLLR](../rules/16/LLRLLRRLRLRLRLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRLRLRL](../rules/16/LLRLLRRLRLRLRLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRLRLRR](../rules/16/LLRLLRRLRLRLRLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRLRRLL](../rules/16/LLRLLRRLRLRLRRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRLRRLR](../rules/16/LLRLLRRLRLRLRRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRLRRRL](../rules/16/LLRLLRRLRLRLRRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRLRRRR](../rules/16/LLRLLRRLRLRLRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRRLLLL](../rules/16/LLRLLRRLRLRRLLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRRLLLR](../rules/16/LLRLLRRLRLRRLLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRRLLRL](../rules/16/LLRLLRRLRLRRLLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRRLLRR](../rules/16/LLRLLRRLRLRRLLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRRLRLL](../rules/16/LLRLLRRLRLRRLRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRRLRLR](../rules/16/LLRLLRRLRLRRLRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRRLRRL](../rules/16/LLRLLRRLRLRRLRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRRLRRR](../rules/16/LLRLLRRLRLRRLRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRRRLLL](../rules/16/LLRLLRRLRLRRRLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRRRLLR](../rules/16/LLRLLRRLRLRRRLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRRRLRL](../rules/16/LLRLLRRLRLRRRLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRRRLRR](../rules/16/LLRLLRRLRLRRRLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRRRRLL](../rules/16/LLRLLRRLRLRRRRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRRRRLR](../rules/16/LLRLLRRLRLRRRRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRRRRRL](../rules/16/LLRLLRRLRLRRRRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRLRRRRRR](../rules/16/LLRLLRRLRLRRRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLLLLLL](../rules/16/LLRLLRRLRRLLLLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLLLLLR](../rules/16/LLRLLRRLRRLLLLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLLLLRL](../rules/16/LLRLLRRLRRLLLLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLLLLRR](../rules/16/LLRLLRRLRRLLLLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLLLRLL](../rules/16/LLRLLRRLRRLLLRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLLLRLR](../rules/16/LLRLLRRLRRLLLRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLLLRRL](../rules/16/LLRLLRRLRRLLLRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLLLRRR](../rules/16/LLRLLRRLRRLLLRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLLRLLL](../rules/16/LLRLLRRLRRLLRLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLLRLLR](../rules/16/LLRLLRRLRRLLRLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLLRLRL](../rules/16/LLRLLRRLRRLLRLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLLRLRR](../rules/16/LLRLLRRLRRLLRLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLLRRLL](../rules/16/LLRLLRRLRRLLRRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLLRRLR](../rules/16/LLRLLRRLRRLLRRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLLRRRL](../rules/16/LLRLLRRLRRLLRRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLLRRRR](../rules/16/LLRLLRRLRRLLRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLRLLLL](../rules/16/LLRLLRRLRRLRLLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLRLLLR](../rules/16/LLRLLRRLRRLRLLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLRLLRL](../rules/16/LLRLLRRLRRLRLLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLRLLRR](../rules/16/LLRLLRRLRRLRLLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLRLRLL](../rules/16/LLRLLRRLRRLRLRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLRLRLR](../rules/16/LLRLLRRLRRLRLRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLRLRRL](../rules/16/LLRLLRRLRRLRLRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLRLRRR](../rules/16/LLRLLRRLRRLRLRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLRRLLL](../rules/16/LLRLLRRLRRLRRLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLRRLLR](../rules/16/LLRLLRRLRRLRRLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLRRLRL](../rules/16/LLRLLRRLRRLRRLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLRRLRR](../rules/16/LLRLLRRLRRLRRLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLRRRLL](../rules/16/LLRLLRRLRRLRRRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLRRRLR](../rules/16/LLRLLRRLRRLRRRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLRRRRL](../rules/16/LLRLLRRLRRLRRRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRLRRRRR](../rules/16/LLRLLRRLRRLRRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRLLLLL](../rules/16/LLRLLRRLRRRLLLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRLLLLR](../rules/16/LLRLLRRLRRRLLLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRLLLRL](../rules/16/LLRLLRRLRRRLLLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRLLLRR](../rules/16/LLRLLRRLRRRLLLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRLLRLL](../rules/16/LLRLLRRLRRRLLRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRLLRLR](../rules/16/LLRLLRRLRRRLLRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRLLRRL](../rules/16/LLRLLRRLRRRLLRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRLLRRR](../rules/16/LLRLLRRLRRRLLRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRLRLLL](../rules/16/LLRLLRRLRRRLRLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRLRLLR](../rules/16/LLRLLRRLRRRLRLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRLRLRL](../rules/16/LLRLLRRLRRRLRLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRLRLRR](../rules/16/LLRLLRRLRRRLRLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRLRRLL](../rules/16/LLRLLRRLRRRLRRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRLRRLR](../rules/16/LLRLLRRLRRRLRRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRLRRRL](../rules/16/LLRLLRRLRRRLRRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRLRRRR](../rules/16/LLRLLRRLRRRLRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRRLLLL](../rules/16/LLRLLRRLRRRRLLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRRLLLR](../rules/16/LLRLLRRLRRRRLLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRRLLRL](../rules/16/LLRLLRRLRRRRLLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRRLLRR](../rules/16/LLRLLRRLRRRRLLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRRLRLL](../rules/16/LLRLLRRLRRRRLRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRRLRLR](../rules/16/LLRLLRRLRRRRLRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRRLRRL](../rules/16/LLRLLRRLRRRRLRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRRLRRR](../rules/16/LLRLLRRLRRRRLRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRRRLLL](../rules/16/LLRLLRRLRRRRRLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRRRLLR](../rules/16/LLRLLRRLRRRRRLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRRRLRL](../rules/16/LLRLLRRLRRRRRLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRRRLRR](../rules/16/LLRLLRRLRRRRRLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRRRRLL](../rules/16/LLRLLRRLRRRRRRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRRRRLR](../rules/16/LLRLLRRLRRRRRRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRRRRRL](../rules/16/LLRLLRRLRRRRRRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRLRRRRRRRR](../rules/16/LLRLLRRLRRRRRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLLLLLL](../rules/16/LLRLLRRRLLLLLLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLLLLLR](../rules/16/LLRLLRRRLLLLLLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLLLLRL](../rules/16/LLRLLRRRLLLLLLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLLLLRR](../rules/16/LLRLLRRRLLLLLLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLLLRLL](../rules/16/LLRLLRRRLLLLLRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLLLRLR](../rules/16/LLRLLRRRLLLLLRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLLLRRL](../rules/16/LLRLLRRRLLLLLRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLLLRRR](../rules/16/LLRLLRRRLLLLLRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLLRLLL](../rules/16/LLRLLRRRLLLLRLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLLRLLR](../rules/16/LLRLLRRRLLLLRLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLLRLRL](../rules/16/LLRLLRRRLLLLRLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLLRLRR](../rules/16/LLRLLRRRLLLLRLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLLRRLL](../rules/16/LLRLLRRRLLLLRRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLLRRLR](../rules/16/LLRLLRRRLLLLRRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLLRRRL](../rules/16/LLRLLRRRLLLLRRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLLRRRR](../rules/16/LLRLLRRRLLLLRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLRLLLL](../rules/16/LLRLLRRRLLLRLLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLRLLLR](../rules/16/LLRLLRRRLLLRLLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLRLLRL](../rules/16/LLRLLRRRLLLRLLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLRLLRR](../rules/16/LLRLLRRRLLLRLLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLRLRLL](../rules/16/LLRLLRRRLLLRLRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLRLRLR](../rules/16/LLRLLRRRLLLRLRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
-| [LLRLLRRRLLLRLRRL](../rules/16/LLRLLRRRLLLRLRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported |
+| Rule | Path onset | Full onset | Period | Drift (E, N) | Rule determination | Drawing | Traversal |
+|---|---:|---:|---:|---:|---|---|---|
+| [LLRLLRRLRLLRLRRR](../rules/16/LLRLLRRLRLLRLRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLLRRLLL](../rules/16/LLRLLRRLRLLRRLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLLRRLLR](../rules/16/LLRLLRRLRLLRRLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLLRRLRL](../rules/16/LLRLLRRLRLLRRLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLLRRLRR](../rules/16/LLRLLRRLRLLRRLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLLRRRLL](../rules/16/LLRLLRRLRLLRRRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLLRRRLR](../rules/16/LLRLLRRLRLLRRRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLLRRRRL](../rules/16/LLRLLRRLRLLRRRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLLRRRRR](../rules/16/LLRLLRRLRLLRRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRLLLLL](../rules/16/LLRLLRRLRLRLLLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRLLLLR](../rules/16/LLRLLRRLRLRLLLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRLLLRL](../rules/16/LLRLLRRLRLRLLLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRLLLRR](../rules/16/LLRLLRRLRLRLLLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRLLRLL](../rules/16/LLRLLRRLRLRLLRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRLLRLR](../rules/16/LLRLLRRLRLRLLRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRLLRRL](../rules/16/LLRLLRRLRLRLLRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRLLRRR](../rules/16/LLRLLRRLRLRLLRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRLRLLL](../rules/16/LLRLLRRLRLRLRLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRLRLLR](../rules/16/LLRLLRRLRLRLRLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRLRLRL](../rules/16/LLRLLRRLRLRLRLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRLRLRR](../rules/16/LLRLLRRLRLRLRLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRLRRLL](../rules/16/LLRLLRRLRLRLRRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRLRRLR](../rules/16/LLRLLRRLRLRLRRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRLRRRL](../rules/16/LLRLLRRLRLRLRRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRLRRRR](../rules/16/LLRLLRRLRLRLRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRRLLLL](../rules/16/LLRLLRRLRLRRLLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRRLLLR](../rules/16/LLRLLRRLRLRRLLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRRLLRL](../rules/16/LLRLLRRLRLRRLLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRRLLRR](../rules/16/LLRLLRRLRLRRLLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRRLRLL](../rules/16/LLRLLRRLRLRRLRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRRLRLR](../rules/16/LLRLLRRLRLRRLRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRRLRRL](../rules/16/LLRLLRRLRLRRLRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRRLRRR](../rules/16/LLRLLRRLRLRRLRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRRRLLL](../rules/16/LLRLLRRLRLRRRLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRRRLLR](../rules/16/LLRLLRRLRLRRRLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRRRLRL](../rules/16/LLRLLRRLRLRRRLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRRRLRR](../rules/16/LLRLLRRLRLRRRLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRRRRLL](../rules/16/LLRLLRRLRLRRRRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRRRRLR](../rules/16/LLRLLRRLRLRRRRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRRRRRL](../rules/16/LLRLLRRLRLRRRRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRLRRRRRR](../rules/16/LLRLLRRLRLRRRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLLLLLL](../rules/16/LLRLLRRLRRLLLLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLLLLLR](../rules/16/LLRLLRRLRRLLLLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLLLLRL](../rules/16/LLRLLRRLRRLLLLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLLLLRR](../rules/16/LLRLLRRLRRLLLLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLLLRLL](../rules/16/LLRLLRRLRRLLLRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLLLRLR](../rules/16/LLRLLRRLRRLLLRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLLLRRL](../rules/16/LLRLLRRLRRLLLRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLLLRRR](../rules/16/LLRLLRRLRRLLLRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLLRLLL](../rules/16/LLRLLRRLRRLLRLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLLRLLR](../rules/16/LLRLLRRLRRLLRLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLLRLRL](../rules/16/LLRLLRRLRRLLRLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLLRLRR](../rules/16/LLRLLRRLRRLLRLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLLRRLL](../rules/16/LLRLLRRLRRLLRRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLLRRLR](../rules/16/LLRLLRRLRRLLRRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLLRRRL](../rules/16/LLRLLRRLRRLLRRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLLRRRR](../rules/16/LLRLLRRLRRLLRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLRLLLL](../rules/16/LLRLLRRLRRLRLLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLRLLLR](../rules/16/LLRLLRRLRRLRLLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLRLLRL](../rules/16/LLRLLRRLRRLRLLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLRLLRR](../rules/16/LLRLLRRLRRLRLLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLRLRLL](../rules/16/LLRLLRRLRRLRLRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLRLRLR](../rules/16/LLRLLRRLRRLRLRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLRLRRL](../rules/16/LLRLLRRLRRLRLRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLRLRRR](../rules/16/LLRLLRRLRRLRLRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLRRLLL](../rules/16/LLRLLRRLRRLRRLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLRRLLR](../rules/16/LLRLLRRLRRLRRLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLRRLRL](../rules/16/LLRLLRRLRRLRRLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLRRLRR](../rules/16/LLRLLRRLRRLRRLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLRRRLL](../rules/16/LLRLLRRLRRLRRRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLRRRLR](../rules/16/LLRLLRRLRRLRRRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLRRRRL](../rules/16/LLRLLRRLRRLRRRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRLRRRRR](../rules/16/LLRLLRRLRRLRRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRLLLLL](../rules/16/LLRLLRRLRRRLLLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRLLLLR](../rules/16/LLRLLRRLRRRLLLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRLLLRL](../rules/16/LLRLLRRLRRRLLLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRLLLRR](../rules/16/LLRLLRRLRRRLLLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRLLRLL](../rules/16/LLRLLRRLRRRLLRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRLLRLR](../rules/16/LLRLLRRLRRRLLRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRLLRRL](../rules/16/LLRLLRRLRRRLLRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRLLRRR](../rules/16/LLRLLRRLRRRLLRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRLRLLL](../rules/16/LLRLLRRLRRRLRLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRLRLLR](../rules/16/LLRLLRRLRRRLRLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRLRLRL](../rules/16/LLRLLRRLRRRLRLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRLRLRR](../rules/16/LLRLLRRLRRRLRLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRLRRLL](../rules/16/LLRLLRRLRRRLRRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRLRRLR](../rules/16/LLRLLRRLRRRLRRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRLRRRL](../rules/16/LLRLLRRLRRRLRRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRLRRRR](../rules/16/LLRLLRRLRRRLRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRRLLLL](../rules/16/LLRLLRRLRRRRLLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRRLLLR](../rules/16/LLRLLRRLRRRRLLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRRLLRL](../rules/16/LLRLLRRLRRRRLLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRRLLRR](../rules/16/LLRLLRRLRRRRLLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRRLRLL](../rules/16/LLRLLRRLRRRRLRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRRLRLR](../rules/16/LLRLLRRLRRRRLRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRRLRRL](../rules/16/LLRLLRRLRRRRLRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRRLRRR](../rules/16/LLRLLRRLRRRRLRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRRRLLL](../rules/16/LLRLLRRLRRRRRLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRRRLLR](../rules/16/LLRLLRRLRRRRRLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRRRLRL](../rules/16/LLRLLRRLRRRRRLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRRRLRR](../rules/16/LLRLLRRLRRRRRLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRRRRLL](../rules/16/LLRLLRRLRRRRRRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRRRRLR](../rules/16/LLRLLRRLRRRRRRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRRRRRL](../rules/16/LLRLLRRLRRRRRRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRLRRRRRRRR](../rules/16/LLRLLRRLRRRRRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLLLLLL](../rules/16/LLRLLRRRLLLLLLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLLLLLR](../rules/16/LLRLLRRRLLLLLLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLLLLRL](../rules/16/LLRLLRRRLLLLLLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLLLLRR](../rules/16/LLRLLRRRLLLLLLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLLLRLL](../rules/16/LLRLLRRRLLLLLRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLLLRLR](../rules/16/LLRLLRRRLLLLLRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLLLRRL](../rules/16/LLRLLRRRLLLLLRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLLLRRR](../rules/16/LLRLLRRRLLLLLRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLLRLLL](../rules/16/LLRLLRRRLLLLRLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLLRLLR](../rules/16/LLRLLRRRLLLLRLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLLRLRL](../rules/16/LLRLLRRRLLLLRLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLLRLRR](../rules/16/LLRLLRRRLLLLRLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLLRRLL](../rules/16/LLRLLRRRLLLLRRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLLRRLR](../rules/16/LLRLLRRRLLLLRRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLLRRRL](../rules/16/LLRLLRRRLLLLRRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLLRRRR](../rules/16/LLRLLRRRLLLLRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLRLLLL](../rules/16/LLRLLRRRLLLRLLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLRLLLR](../rules/16/LLRLLRRRLLLRLLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLRLLRL](../rules/16/LLRLLRRRLLLRLLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLRLLRR](../rules/16/LLRLLRRRLLLRLLRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLRLRLL](../rules/16/LLRLLRRRLLLRLRLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLRLRLR](../rules/16/LLRLLRRRLLLRLRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLLRRRLLLRLRRL](../rules/16/LLRLLRRRLLLRLRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |

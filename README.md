@@ -8,6 +8,8 @@ A public archive of **3,254 blank-start turmite rules** with proved highways. Ea
 
 The ant following `LLLRLLRRLRLLLRLR` starts repeating its path after **827,033,189 moves**. Its incoming heading and the colour under its head join the cycle one move later. Every 1,440 moves it advances six cells east and six north. The two panels show the actual unit lattice edges of the head path. [Explore this rule](rules/16/LLLRLLRRLRLLLRLR.md)
 
+The 1,440-move drawing also occurs under an earlier rule. Its ordered traversal appears new in the reviewed sources. [Compare the two paths and their evidence](SHAPES.md)
+
 ## Four highways to compare
 
 | Literal rule | First periodic position | First full event | Least period | Drift (east, north) | Prior determination |
@@ -25,9 +27,11 @@ The archive combines those families, 81 individually certified survey cases, 16 
 
 ## Prior reports
 
-**3,226** rules have an earlier rule-level report in the checked sources. **Two** more are covered by a published family description. **One** had an earlier unclassified escape flag. For **25** literal blank starts, the review located no earlier highway determination. “Apparently novel” refers to that rule and starting condition. Thirteen of the 25 have an older example of the same path shape under another rule. The individual records credit those examples. [The 25 rule records](catalogue/apparently-novel.md) · [Sources and scope of the review](SOURCES.md)
+**3,226** rules have an earlier rule-level report in the checked sources. **Two** more are covered by a published family description. **One** had an earlier unclassified escape flag. For **25** literal blank starts, the review located no earlier highway determination. “Apparently novel” refers to that rule and starting condition. **17** have a verified earlier ordered traversal under another rule. **7** more have an earlier drawing with a different traversal. **One** drawing appears new in the checked material, the period-2,788 highway of `LLRLLLLRLLRLLRRR`. [Which highway shapes appear to be new?](SHAPES.md) · [The 25 rule records](catalogue/apparently-novel.md) · [Sources and scope of the review](SOURCES.md)
 
 The [Turmite Field Atlas](https://github.com/lcww1/turmite-field-atlas) provides the companion illustrated field studies. This archive includes exact path, pose and full-event onset steps for all five of its billion-move late-highway examples. [The original five bounds and theorem names](https://github.com/lcww1/turmite-field-atlas/blob/262992a554f574884663c53778823889687d74f0/data/late-highways/certified-rules.csv)
+
+[View the apparently new drawing](https://lcww1.github.io/turmite-highway-atlas/#LLRLLLLRLLRLLRRR) · [Browse the eight apparently new traversals](https://lcww1.github.io/turmite-highway-atlas/?view=traversals#catalogue)
 
 ## Reproduce a record
 
@@ -40,4 +44,4 @@ c++ -O3 -std=c++17 tools/replay.cpp -o replay
 diff -u data/traces/LLRLLR.csv period.csv
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.0.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.0.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.1.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.1.0)

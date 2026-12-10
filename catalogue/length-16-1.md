@@ -2,133 +2,133 @@
 
 [All lengths](README.md)
 
-| Rule | Path onset | Full onset | Period | Drift (E, N) | Prior report |
-|---|---:|---:|---:|---:|---|
-| [LLLLLLLRLLLLLLLR](../rules/16/LLLLLLLRLLLLLLLR.md) | 174 | 175 | 116 | (-2, -2) | Previously reported |
-| [LLLLLLRLLLLLLRLL](../rules/16/LLLLLLRLLLLLLRLL.md) | 150 | 151 | 100 | (-2, -2) | Previously reported |
-| [LLLLLLRLLLLLLRLR](../rules/16/LLLLLLRLLLLLLRLR.md) | 150 | 151 | 100 | (-2, -2) | Previously reported |
-| [LLLLLLRLLLLLLRRL](../rules/16/LLLLLLRLLLLLLRRL.md) | 150 | 151 | 100 | (-2, -2) | Previously reported |
-| [LLLLLLRLLLLLLRRR](../rules/16/LLLLLLRLLLLLLRRR.md) | 150 | 151 | 100 | (-2, -2) | Previously reported |
-| [LLLLLLRLRRLLLLLR](../rules/16/LLLLLLRLRRLLLLLR.md) | 174 | 175 | 132 | (+2, +2) | Previously reported |
-| [LLLLLLRRRLLLLLLR](../rules/16/LLLLLLRRRLLLLLLR.md) | 146 | 147 | 124 | (+2, +2) | Previously reported |
-| [LLLLLRLLLLLRLLLL](../rules/16/LLLLLRLLLLLRLLLL.md) | 126 | 127 | 84 | (-2, -2) | Previously reported |
-| [LLLLLRLLLLLRLLLR](../rules/16/LLLLLRLLLLLRLLLR.md) | 126 | 127 | 84 | (-2, -2) | Previously reported |
-| [LLLLLRLLLLLRLLRL](../rules/16/LLLLLRLLLLLRLLRL.md) | 126 | 127 | 84 | (-2, -2) | Previously reported |
-| [LLLLLRLLLLLRLLRR](../rules/16/LLLLLRLLLLLRLLRR.md) | 126 | 127 | 84 | (-2, -2) | Previously reported |
-| [LLLLLRLLLLLRLRLL](../rules/16/LLLLLRLLLLLRLRLL.md) | 126 | 127 | 84 | (-2, -2) | Previously reported |
-| [LLLLLRLLLLLRLRLR](../rules/16/LLLLLRLLLLLRLRLR.md) | 126 | 127 | 84 | (-2, -2) | Previously reported |
-| [LLLLLRLLLLLRLRRL](../rules/16/LLLLLRLLLLLRLRRL.md) | 126 | 127 | 84 | (-2, -2) | Previously reported |
-| [LLLLLRLLLLLRLRRR](../rules/16/LLLLLRLLLLLRLRRR.md) | 126 | 127 | 84 | (-2, -2) | Previously reported |
-| [LLLLLRLLLLLRRLLL](../rules/16/LLLLLRLLLLLRRLLL.md) | 126 | 127 | 84 | (-2, -2) | Previously reported |
-| [LLLLLRLLLLLRRLLR](../rules/16/LLLLLRLLLLLRRLLR.md) | 126 | 127 | 84 | (-2, -2) | Previously reported |
-| [LLLLLRLLLLLRRLRL](../rules/16/LLLLLRLLLLLRRLRL.md) | 126 | 127 | 84 | (-2, -2) | Previously reported |
-| [LLLLLRLLLLLRRLRR](../rules/16/LLLLLRLLLLLRRLRR.md) | 126 | 127 | 84 | (-2, -2) | Previously reported |
-| [LLLLLRLLLLLRRRLL](../rules/16/LLLLLRLLLLLRRRLL.md) | 126 | 127 | 84 | (-2, -2) | Previously reported |
-| [LLLLLRLLLLLRRRLR](../rules/16/LLLLLRLLLLLRRRLR.md) | 126 | 127 | 84 | (-2, -2) | Previously reported |
-| [LLLLLRLLLLLRRRRL](../rules/16/LLLLLRLLLLLRRRRL.md) | 126 | 127 | 84 | (-2, -2) | Previously reported |
-| [LLLLLRLLLLLRRRRR](../rules/16/LLLLLRLLLLLRRRRR.md) | 126 | 127 | 84 | (-2, -2) | Previously reported |
-| [LLLLLRLRLRLLLLLR](../rules/16/LLLLLRLRLRLLLLLR.md) | 174 | 193 | 148 | (+2, +2) | Previously reported |
-| [LLLLLRLRRLLLLRLL](../rules/16/LLLLLRLRRLLLLRLL.md) | 158 | 159 | 58 | (+1, +1) | Previously reported |
-| [LLLLLRLRRLLLLRLR](../rules/16/LLLLLRLRRLLLLRLR.md) | 158 | 159 | 58 | (+1, +1) | Previously reported |
-| [LLLLLRLRRLLLLRRL](../rules/16/LLLLLRLRRLLLLRRL.md) | 158 | 159 | 58 | (+1, +1) | Previously reported |
-| [LLLLLRLRRLLLLRRR](../rules/16/LLLLLRLRRLLLLRRR.md) | 158 | 159 | 58 | (+1, +1) | Previously reported |
-| [LLLLLRRLRLLLLLLR](../rules/16/LLLLLRRLRLLLLLLR.md) | 146 | 161 | 132 | (+2, +2) | Previously reported |
-| [LLLLLRRRLLLLLRLL](../rules/16/LLLLLRRRLLLLLRLL.md) | 130 | 131 | 108 | (+2, +2) | Previously reported |
-| [LLLLLRRRLLLLLRLR](../rules/16/LLLLLRRRLLLLLRLR.md) | 130 | 131 | 108 | (+2, +2) | Previously reported |
-| [LLLLLRRRLLLLLRRL](../rules/16/LLLLLRRRLLLLLRRL.md) | 130 | 131 | 108 | (+2, +2) | Previously reported |
-| [LLLLLRRRLLLLLRRR](../rules/16/LLLLLRRRLLLLLRRR.md) | 130 | 131 | 108 | (+2, +2) | Previously reported |
-| [LLLLLRRRRRLLLLLR](../rules/16/LLLLLRRRRRLLLLLR.md) | 178 | 189 | 140 | (+2, +2) | Previously reported |
-| [LLLLRLLLLRLLLLLL](../rules/16/LLLLRLLLLRLLLLLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLLLLLR](../rules/16/LLLLRLLLLRLLLLLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLLLLRL](../rules/16/LLLLRLLLLRLLLLRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLLLLRR](../rules/16/LLLLRLLLLRLLLLRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLLLRLL](../rules/16/LLLLRLLLLRLLLRLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLLLRLR](../rules/16/LLLLRLLLLRLLLRLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLLLRRL](../rules/16/LLLLRLLLLRLLLRRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLLLRRR](../rules/16/LLLLRLLLLRLLLRRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLLRLLL](../rules/16/LLLLRLLLLRLLRLLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLLRLLR](../rules/16/LLLLRLLLLRLLRLLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLLRLRL](../rules/16/LLLLRLLLLRLLRLRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLLRLRR](../rules/16/LLLLRLLLLRLLRLRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLLRRLL](../rules/16/LLLLRLLLLRLLRRLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLLRRLR](../rules/16/LLLLRLLLLRLLRRLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLLRRRL](../rules/16/LLLLRLLLLRLLRRRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLLRRRR](../rules/16/LLLLRLLLLRLLRRRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLRLLLL](../rules/16/LLLLRLLLLRLRLLLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLRLLLR](../rules/16/LLLLRLLLLRLRLLLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLRLLRL](../rules/16/LLLLRLLLLRLRLLRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLRLLRR](../rules/16/LLLLRLLLLRLRLLRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLRLRLL](../rules/16/LLLLRLLLLRLRLRLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLRLRLR](../rules/16/LLLLRLLLLRLRLRLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLRLRRL](../rules/16/LLLLRLLLLRLRLRRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLRLRRR](../rules/16/LLLLRLLLLRLRLRRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLRRLLL](../rules/16/LLLLRLLLLRLRRLLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLRRLLR](../rules/16/LLLLRLLLLRLRRLLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLRRLRL](../rules/16/LLLLRLLLLRLRRLRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLRRLRR](../rules/16/LLLLRLLLLRLRRLRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLRRRLL](../rules/16/LLLLRLLLLRLRRRLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLRRRLR](../rules/16/LLLLRLLLLRLRRRLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLRRRRL](../rules/16/LLLLRLLLLRLRRRRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRLRRRRR](../rules/16/LLLLRLLLLRLRRRRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRLLLLL](../rules/16/LLLLRLLLLRRLLLLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRLLLLR](../rules/16/LLLLRLLLLRRLLLLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRLLLRL](../rules/16/LLLLRLLLLRRLLLRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRLLLRR](../rules/16/LLLLRLLLLRRLLLRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRLLRLL](../rules/16/LLLLRLLLLRRLLRLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRLLRLR](../rules/16/LLLLRLLLLRRLLRLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRLLRRL](../rules/16/LLLLRLLLLRRLLRRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRLLRRR](../rules/16/LLLLRLLLLRRLLRRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRLRLLL](../rules/16/LLLLRLLLLRRLRLLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRLRLLR](../rules/16/LLLLRLLLLRRLRLLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRLRLRL](../rules/16/LLLLRLLLLRRLRLRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRLRLRR](../rules/16/LLLLRLLLLRRLRLRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRLRRLL](../rules/16/LLLLRLLLLRRLRRLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRLRRLR](../rules/16/LLLLRLLLLRRLRRLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRLRRRL](../rules/16/LLLLRLLLLRRLRRRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRLRRRR](../rules/16/LLLLRLLLLRRLRRRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRRLLLL](../rules/16/LLLLRLLLLRRRLLLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRRLLLR](../rules/16/LLLLRLLLLRRRLLLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRRLLRL](../rules/16/LLLLRLLLLRRRLLRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRRLLRR](../rules/16/LLLLRLLLLRRRLLRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRRLRLL](../rules/16/LLLLRLLLLRRRLRLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRRLRLR](../rules/16/LLLLRLLLLRRRLRLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRRLRRL](../rules/16/LLLLRLLLLRRRLRRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRRLRRR](../rules/16/LLLLRLLLLRRRLRRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRRRLLL](../rules/16/LLLLRLLLLRRRRLLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRRRLLR](../rules/16/LLLLRLLLLRRRRLLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRRRLRL](../rules/16/LLLLRLLLLRRRRLRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRRRLRR](../rules/16/LLLLRLLLLRRRRLRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRRRRLL](../rules/16/LLLLRLLLLRRRRRLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRRRRLR](../rules/16/LLLLRLLLLRRRRRLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRRRRRL](../rules/16/LLLLRLLLLRRRRRRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLLLLRRRRRRR](../rules/16/LLLLRLLLLRRRRRRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported |
-| [LLLLRLRRLLRLLRLL](../rules/16/LLLLRLRRLLRLLRLL.md) | 226 | 227 | 120 | (+2, +2) | Previously reported |
-| [LLLLRLRRLLRLRLLL](../rules/16/LLLLRLRRLLRLRLLL.md) | 174 | 175 | 116 | (+2, +2) | Previously reported |
-| [LLLLRLRRLLRLRLLR](../rules/16/LLLLRLRRLLRLRLLR.md) | 174 | 175 | 116 | (+2, +2) | Previously reported |
-| [LLLLRLRRLLRLRLRR](../rules/16/LLLLRLRRLLRLRLRR.md) | 270 | 271 | 128 | (+2, +2) | Previously reported |
-| [LLLLRRLLRLLLLLLR](../rules/16/LLLLRRLLRLLLLLLR.md) | 146 | 171 | 132 | (+2, +2) | Previously reported |
-| [LLLLRRLRLLLLLRLL](../rules/16/LLLLRRLRLLLLLRLL.md) | 130 | 145 | 58 | (+1, +1) | Previously reported |
-| [LLLLRRLRLLLLLRLR](../rules/16/LLLLRRLRLLLLLRLR.md) | 130 | 145 | 58 | (+1, +1) | Previously reported |
-| [LLLLRRLRLLLLLRRL](../rules/16/LLLLRRLRLLLLLRRL.md) | 130 | 145 | 58 | (+1, +1) | Previously reported |
-| [LLLLRRLRLLLLLRRR](../rules/16/LLLLRRLRLLLLLRRR.md) | 130 | 145 | 58 | (+1, +1) | Previously reported |
-| [LLLLRRRLLLLRLLLL](../rules/16/LLLLRRRLLLLRLLLL.md) | 114 | 115 | 92 | (+2, +2) | Previously reported |
-| [LLLLRRRLLLLRLLLR](../rules/16/LLLLRRRLLLLRLLLR.md) | 114 | 115 | 92 | (+2, +2) | Previously reported |
-| [LLLLRRRLLLLRLLRL](../rules/16/LLLLRRRLLLLRLLRL.md) | 114 | 115 | 92 | (+2, +2) | Previously reported |
-| [LLLLRRRLLLLRLLRR](../rules/16/LLLLRRRLLLLRLLRR.md) | 114 | 115 | 92 | (+2, +2) | Previously reported |
-| [LLLLRRRLLLLRLRLL](../rules/16/LLLLRRRLLLLRLRLL.md) | 114 | 115 | 92 | (+2, +2) | Previously reported |
-| [LLLLRRRLLLLRLRLR](../rules/16/LLLLRRRLLLLRLRLR.md) | 114 | 115 | 92 | (+2, +2) | Previously reported |
-| [LLLLRRRLLLLRLRRL](../rules/16/LLLLRRRLLLLRLRRL.md) | 114 | 115 | 92 | (+2, +2) | Previously reported |
-| [LLLLRRRLLLLRLRRR](../rules/16/LLLLRRRLLLLRLRRR.md) | 114 | 115 | 92 | (+2, +2) | Previously reported |
-| [LLLLRRRLLLLRRLLL](../rules/16/LLLLRRRLLLLRRLLL.md) | 114 | 115 | 92 | (+2, +2) | Previously reported |
-| [LLLLRRRLLLLRRLLR](../rules/16/LLLLRRRLLLLRRLLR.md) | 114 | 115 | 92 | (+2, +2) | Previously reported |
-| [LLLLRRRLLLLRRLRL](../rules/16/LLLLRRRLLLLRRLRL.md) | 114 | 115 | 92 | (+2, +2) | Previously reported |
-| [LLLLRRRLLLLRRLRR](../rules/16/LLLLRRRLLLLRRLRR.md) | 114 | 115 | 92 | (+2, +2) | Previously reported |
-| [LLLLRRRLLLLRRRLL](../rules/16/LLLLRRRLLLLRRRLL.md) | 114 | 115 | 92 | (+2, +2) | Previously reported |
-| [LLLLRRRLLLLRRRLR](../rules/16/LLLLRRRLLLLRRRLR.md) | 114 | 115 | 92 | (+2, +2) | Previously reported |
-| [LLLLRRRLLLLRRRRL](../rules/16/LLLLRRRLLLLRRRRL.md) | 114 | 115 | 92 | (+2, +2) | Previously reported |
-| [LLLLRRRLLLLRRRRR](../rules/16/LLLLRRRLLLLRRRRR.md) | 114 | 115 | 92 | (+2, +2) | Previously reported |
-| [LLLLRRRLLLRLRRRR](../rules/16/LLLLRRRLLLRLRRRR.md) | 213 | 217 | 124 | (+2, +2) | Previously reported |
-| [LLLLRRRLLLRRLRLR](../rules/16/LLLLRRRLLLRRLRLR.md) | 126 | 183 | 124 | (-2, -2) | Previously reported |
-| [LLLRLLLRLLLLLLLL](../rules/16/LLLRLLLRLLLLLLLL.md) | 78 | 79 | 52 | (-2, -2) | Previously reported |
-| [LLLRLLLRLLLLLLLR](../rules/16/LLLRLLLRLLLLLLLR.md) | 78 | 79 | 52 | (-2, -2) | Previously reported |
-| [LLLRLLLRLLLLLLRL](../rules/16/LLLRLLLRLLLLLLRL.md) | 78 | 79 | 52 | (-2, -2) | Previously reported |
+| Rule | Path onset | Full onset | Period | Drift (E, N) | Rule determination | Drawing | Traversal |
+|---|---:|---:|---:|---:|---|---|---|
+| [LLLLLLLRLLLLLLLR](../rules/16/LLLLLLLRLLLLLLLR.md) | 174 | 175 | 116 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLLRLLLLLLRLL](../rules/16/LLLLLLRLLLLLLRLL.md) | 150 | 151 | 100 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLLRLLLLLLRLR](../rules/16/LLLLLLRLLLLLLRLR.md) | 150 | 151 | 100 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLLRLLLLLLRRL](../rules/16/LLLLLLRLLLLLLRRL.md) | 150 | 151 | 100 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLLRLLLLLLRRR](../rules/16/LLLLLLRLLLLLLRRR.md) | 150 | 151 | 100 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLLRLRRLLLLLR](../rules/16/LLLLLLRLRRLLLLLR.md) | 174 | 175 | 132 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLLRRRLLLLLLR](../rules/16/LLLLLLRRRLLLLLLR.md) | 146 | 147 | 124 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLLLLLRLLLL](../rules/16/LLLLLRLLLLLRLLLL.md) | 126 | 127 | 84 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLLLLLRLLLR](../rules/16/LLLLLRLLLLLRLLLR.md) | 126 | 127 | 84 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLLLLLRLLRL](../rules/16/LLLLLRLLLLLRLLRL.md) | 126 | 127 | 84 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLLLLLRLLRR](../rules/16/LLLLLRLLLLLRLLRR.md) | 126 | 127 | 84 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLLLLLRLRLL](../rules/16/LLLLLRLLLLLRLRLL.md) | 126 | 127 | 84 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLLLLLRLRLR](../rules/16/LLLLLRLLLLLRLRLR.md) | 126 | 127 | 84 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLLLLLRLRRL](../rules/16/LLLLLRLLLLLRLRRL.md) | 126 | 127 | 84 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLLLLLRLRRR](../rules/16/LLLLLRLLLLLRLRRR.md) | 126 | 127 | 84 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLLLLLRRLLL](../rules/16/LLLLLRLLLLLRRLLL.md) | 126 | 127 | 84 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLLLLLRRLLR](../rules/16/LLLLLRLLLLLRRLLR.md) | 126 | 127 | 84 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLLLLLRRLRL](../rules/16/LLLLLRLLLLLRRLRL.md) | 126 | 127 | 84 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLLLLLRRLRR](../rules/16/LLLLLRLLLLLRRLRR.md) | 126 | 127 | 84 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLLLLLRRRLL](../rules/16/LLLLLRLLLLLRRRLL.md) | 126 | 127 | 84 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLLLLLRRRLR](../rules/16/LLLLLRLLLLLRRRLR.md) | 126 | 127 | 84 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLLLLLRRRRL](../rules/16/LLLLLRLLLLLRRRRL.md) | 126 | 127 | 84 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLLLLLRRRRR](../rules/16/LLLLLRLLLLLRRRRR.md) | 126 | 127 | 84 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLRLRLLLLLR](../rules/16/LLLLLRLRLRLLLLLR.md) | 174 | 193 | 148 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLRRLLLLRLL](../rules/16/LLLLLRLRRLLLLRLL.md) | 158 | 159 | 58 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLRRLLLLRLR](../rules/16/LLLLLRLRRLLLLRLR.md) | 158 | 159 | 58 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLRRLLLLRRL](../rules/16/LLLLLRLRRLLLLRRL.md) | 158 | 159 | 58 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLRRLLLLRRR](../rules/16/LLLLLRLRRLLLLRRR.md) | 158 | 159 | 58 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRRLRLLLLLLR](../rules/16/LLLLLRRLRLLLLLLR.md) | 146 | 161 | 132 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRRRLLLLLRLL](../rules/16/LLLLLRRRLLLLLRLL.md) | 130 | 131 | 108 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRRRLLLLLRLR](../rules/16/LLLLLRRRLLLLLRLR.md) | 130 | 131 | 108 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRRRLLLLLRRL](../rules/16/LLLLLRRRLLLLLRRL.md) | 130 | 131 | 108 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRRRLLLLLRRR](../rules/16/LLLLLRRRLLLLLRRR.md) | 130 | 131 | 108 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRRRRRLLLLLR](../rules/16/LLLLLRRRRRLLLLLR.md) | 178 | 189 | 140 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLLLLLL](../rules/16/LLLLRLLLLRLLLLLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLLLLLR](../rules/16/LLLLRLLLLRLLLLLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLLLLRL](../rules/16/LLLLRLLLLRLLLLRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLLLLRR](../rules/16/LLLLRLLLLRLLLLRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLLLRLL](../rules/16/LLLLRLLLLRLLLRLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLLLRLR](../rules/16/LLLLRLLLLRLLLRLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLLLRRL](../rules/16/LLLLRLLLLRLLLRRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLLLRRR](../rules/16/LLLLRLLLLRLLLRRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLLRLLL](../rules/16/LLLLRLLLLRLLRLLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLLRLLR](../rules/16/LLLLRLLLLRLLRLLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLLRLRL](../rules/16/LLLLRLLLLRLLRLRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLLRLRR](../rules/16/LLLLRLLLLRLLRLRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLLRRLL](../rules/16/LLLLRLLLLRLLRRLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLLRRLR](../rules/16/LLLLRLLLLRLLRRLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLLRRRL](../rules/16/LLLLRLLLLRLLRRRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLLRRRR](../rules/16/LLLLRLLLLRLLRRRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLRLLLL](../rules/16/LLLLRLLLLRLRLLLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLRLLLR](../rules/16/LLLLRLLLLRLRLLLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLRLLRL](../rules/16/LLLLRLLLLRLRLLRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLRLLRR](../rules/16/LLLLRLLLLRLRLLRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLRLRLL](../rules/16/LLLLRLLLLRLRLRLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLRLRLR](../rules/16/LLLLRLLLLRLRLRLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLRLRRL](../rules/16/LLLLRLLLLRLRLRRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLRLRRR](../rules/16/LLLLRLLLLRLRLRRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLRRLLL](../rules/16/LLLLRLLLLRLRRLLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLRRLLR](../rules/16/LLLLRLLLLRLRRLLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLRRLRL](../rules/16/LLLLRLLLLRLRRLRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLRRLRR](../rules/16/LLLLRLLLLRLRRLRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLRRRLL](../rules/16/LLLLRLLLLRLRRRLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLRRRLR](../rules/16/LLLLRLLLLRLRRRLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLRRRRL](../rules/16/LLLLRLLLLRLRRRRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRLRRRRR](../rules/16/LLLLRLLLLRLRRRRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRLLLLL](../rules/16/LLLLRLLLLRRLLLLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRLLLLR](../rules/16/LLLLRLLLLRRLLLLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRLLLRL](../rules/16/LLLLRLLLLRRLLLRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRLLLRR](../rules/16/LLLLRLLLLRRLLLRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRLLRLL](../rules/16/LLLLRLLLLRRLLRLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRLLRLR](../rules/16/LLLLRLLLLRRLLRLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRLLRRL](../rules/16/LLLLRLLLLRRLLRRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRLLRRR](../rules/16/LLLLRLLLLRRLLRRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRLRLLL](../rules/16/LLLLRLLLLRRLRLLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRLRLLR](../rules/16/LLLLRLLLLRRLRLLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRLRLRL](../rules/16/LLLLRLLLLRRLRLRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRLRLRR](../rules/16/LLLLRLLLLRRLRLRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRLRRLL](../rules/16/LLLLRLLLLRRLRRLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRLRRLR](../rules/16/LLLLRLLLLRRLRRLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRLRRRL](../rules/16/LLLLRLLLLRRLRRRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRLRRRR](../rules/16/LLLLRLLLLRRLRRRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRRLLLL](../rules/16/LLLLRLLLLRRRLLLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRRLLLR](../rules/16/LLLLRLLLLRRRLLLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRRLLRL](../rules/16/LLLLRLLLLRRRLLRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRRLLRR](../rules/16/LLLLRLLLLRRRLLRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRRLRLL](../rules/16/LLLLRLLLLRRRLRLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRRLRLR](../rules/16/LLLLRLLLLRRRLRLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRRLRRL](../rules/16/LLLLRLLLLRRRLRRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRRLRRR](../rules/16/LLLLRLLLLRRRLRRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRRRLLL](../rules/16/LLLLRLLLLRRRRLLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRRRLLR](../rules/16/LLLLRLLLLRRRRLLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRRRLRL](../rules/16/LLLLRLLLLRRRRLRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRRRLRR](../rules/16/LLLLRLLLLRRRRLRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRRRRLL](../rules/16/LLLLRLLLLRRRRRLL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRRRRLR](../rules/16/LLLLRLLLLRRRRRLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRRRRRL](../rules/16/LLLLRLLLLRRRRRRL.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLLLLRRRRRRR](../rules/16/LLLLRLLLLRRRRRRR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLRRLLRLLRLL](../rules/16/LLLLRLRRLLRLLRLL.md) | 226 | 227 | 120 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLRRLLRLRLLL](../rules/16/LLLLRLRRLLRLRLLL.md) | 174 | 175 | 116 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLRRLLRLRLLR](../rules/16/LLLLRLRRLLRLRLLR.md) | 174 | 175 | 116 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRLRRLLRLRLRR](../rules/16/LLLLRLRRLLRLRLRR.md) | 270 | 271 | 128 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRLLRLLLLLLR](../rules/16/LLLLRRLLRLLLLLLR.md) | 146 | 171 | 132 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRLRLLLLLRLL](../rules/16/LLLLRRLRLLLLLRLL.md) | 130 | 145 | 58 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRLRLLLLLRLR](../rules/16/LLLLRRLRLLLLLRLR.md) | 130 | 145 | 58 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRLRLLLLLRRL](../rules/16/LLLLRRLRLLLLLRRL.md) | 130 | 145 | 58 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRLRLLLLLRRR](../rules/16/LLLLRRLRLLLLLRRR.md) | 130 | 145 | 58 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRRLLLLRLLLL](../rules/16/LLLLRRRLLLLRLLLL.md) | 114 | 115 | 92 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRRLLLLRLLLR](../rules/16/LLLLRRRLLLLRLLLR.md) | 114 | 115 | 92 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRRLLLLRLLRL](../rules/16/LLLLRRRLLLLRLLRL.md) | 114 | 115 | 92 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRRLLLLRLLRR](../rules/16/LLLLRRRLLLLRLLRR.md) | 114 | 115 | 92 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRRLLLLRLRLL](../rules/16/LLLLRRRLLLLRLRLL.md) | 114 | 115 | 92 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRRLLLLRLRLR](../rules/16/LLLLRRRLLLLRLRLR.md) | 114 | 115 | 92 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRRLLLLRLRRL](../rules/16/LLLLRRRLLLLRLRRL.md) | 114 | 115 | 92 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRRLLLLRLRRR](../rules/16/LLLLRRRLLLLRLRRR.md) | 114 | 115 | 92 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRRLLLLRRLLL](../rules/16/LLLLRRRLLLLRRLLL.md) | 114 | 115 | 92 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRRLLLLRRLLR](../rules/16/LLLLRRRLLLLRRLLR.md) | 114 | 115 | 92 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRRLLLLRRLRL](../rules/16/LLLLRRRLLLLRRLRL.md) | 114 | 115 | 92 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRRLLLLRRLRR](../rules/16/LLLLRRRLLLLRRLRR.md) | 114 | 115 | 92 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRRLLLLRRRLL](../rules/16/LLLLRRRLLLLRRRLL.md) | 114 | 115 | 92 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRRLLLLRRRLR](../rules/16/LLLLRRRLLLLRRRLR.md) | 114 | 115 | 92 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRRLLLLRRRRL](../rules/16/LLLLRRRLLLLRRRRL.md) | 114 | 115 | 92 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRRLLLLRRRRR](../rules/16/LLLLRRRLLLLRRRRR.md) | 114 | 115 | 92 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRRLLLRLRRRR](../rules/16/LLLLRRRLLLRLRRRR.md) | 213 | 217 | 124 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLRRRLLLRRLRLR](../rules/16/LLLLRRRLLLRRLRLR.md) | 126 | 183 | 124 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLRLLLRLLLLLLLL](../rules/16/LLLRLLLRLLLLLLLL.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLRLLLRLLLLLLLR](../rules/16/LLLRLLLRLLLLLLLR.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLRLLLRLLLLLLRL](../rules/16/LLLRLLLRLLLLLLRL.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |

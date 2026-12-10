@@ -1,0 +1,6276 @@
+{
+  "GL_ant_2": {
+    "discarded": [],
+    "matches": {
+      "LLRRRLLLLRLLR": [
+        "LLLR-long"
+      ]
+    },
+    "retained": [
+      "classic",
+      "LLLR-long",
+      "LLRRRL-horizontal",
+      "LLRL-308",
+      "LLRL-380",
+      "LLRL-384",
+      "LLRL-388",
+      "LLRL-928",
+      "LLRLRL/0",
+      "LLRRRL/0",
+      "LLRLRLL/0",
+      "LLRLRL/1",
+      "LLRRRL/1",
+      "LLRLRLL/1",
+      "LLRLRL/2",
+      "LLRRRL/2",
+      "LLRLRLL/2",
+      "LLRLRL/3",
+      "LLRRRL/3",
+      "LLRLRLL/3",
+      "LLRLRL/4",
+      "LLRRRL/4",
+      "LLRLRLL/4",
+      "LLRLRL/5",
+      "LLRRRL/5",
+      "LLRLRLL/5",
+      "LLRLRL/6",
+      "LLRRRL/6",
+      "LLRLRLL/6",
+      "LLRLRL/7",
+      "LLRRRL/7",
+      "LLRLRLL/7",
+      "LLRLRL/8",
+      "LLRRRL/8",
+      "LLRLRLL/8",
+      "LLRLRL/9",
+      "LLRRRL/9",
+      "LLRLRLL/9",
+      "LLRLRL/10",
+      "LLRRRL/10",
+      "LLRLRLL/10",
+      "LLRLRL/11",
+      "LLRRRL/11",
+      "LLRLRLL/11",
+      "LLRLRL/12",
+      "LLRRRL/12",
+      "LLRLRLL/12",
+      "LLRLRL/13",
+      "LLRRRL/13",
+      "LLRLRLL/13",
+      "LLRLRL/14",
+      "LLRRRL/14",
+      "LLRLRLL/14",
+      "LLRLRL/15",
+      "LLRRRL/15",
+      "LLRLRLL/15",
+      "LLRLRL/16",
+      "LLRRRL/16",
+      "LLRLRLL/16",
+      "LLRLRL/17",
+      "LLRRRL/17",
+      "LLRLRLL/17",
+      "LLRLRL/18",
+      "LLRRRL/18",
+      "LLRLRLL/18",
+      "LLRLRL/19",
+      "LLRRRL/19",
+      "LLRLRLL/19",
+      "LLRLRL/20",
+      "LLRRRL/20",
+      "LLRLRLL/20",
+      "LLRLRL/21",
+      "LLRRRL/21",
+      "LLRLRLL/21",
+      "LLRLRL/22",
+      "LLRRRL/22",
+      "LLRLRLL/22",
+      "LLRLRL/23",
+      "LLRRRL/23",
+      "LLRLRLL/23",
+      "LLRLRL/24",
+      "LLRRRL/24",
+      "LLRLRLL/24",
+      "LLRLRL/25",
+      "LLRRRL/25",
+      "LLRLRLL/25",
+      "LLRLRL/26",
+      "LLRRRL/26",
+      "LLRLRLL/26",
+      "LLRLRL/27",
+      "LLRRRL/27",
+      "LLRLRLL/27",
+      "LLRLRL/28",
+      "LLRRRL/28",
+      "LLRLRLL/28",
+      "LLRLRL/29",
+      "LLRRRL/29",
+      "LLRLRLL/29",
+      "LLRLRL/30",
+      "LLRRRL/30",
+      "LLRLRLL/30",
+      "LLRLRL/31",
+      "LLRRRL/31",
+      "LLRLRLL/31",
+      "LLRLRL/32",
+      "LLRRRL/32",
+      "LLRLRLL/32",
+      "L2kR/1/fund",
+      "L(2k+1)R/1/1",
+      "L2kR/2/fund",
+      "L2kR/2/1",
+      "L(2k+1)R/2/1",
+      "L(2k+1)R/2/2",
+      "L2kR/3/fund",
+      "L2kR/3/1",
+      "L2kR/3/2",
+      "L(2k+1)R/3/1",
+      "L(2k+1)R/3/2",
+      "L(2k+1)R/3/3",
+      "L2kR/4/fund",
+      "L2kR/4/1",
+      "L2kR/4/2",
+      "L2kR/4/3",
+      "L(2k+1)R/4/1",
+      "L(2k+1)R/4/2",
+      "L(2k+1)R/4/3",
+      "L(2k+1)R/4/4",
+      "L2kR/5/fund",
+      "L2kR/5/1",
+      "L2kR/5/2",
+      "L2kR/5/3",
+      "L2kR/5/4",
+      "L(2k+1)R/5/1",
+      "L(2k+1)R/5/2",
+      "L(2k+1)R/5/3",
+      "L(2k+1)R/5/4",
+      "L(2k+1)R/5/5",
+      "L2kR/6/fund",
+      "L2kR/6/1",
+      "L2kR/6/2",
+      "L2kR/6/3",
+      "L2kR/6/4",
+      "L2kR/6/5",
+      "L(2k+1)R/6/1",
+      "L(2k+1)R/6/2",
+      "L(2k+1)R/6/3",
+      "L(2k+1)R/6/4",
+      "L(2k+1)R/6/5",
+      "L(2k+1)R/6/6",
+      "L2kR/7/fund",
+      "L2kR/7/1",
+      "L2kR/7/2",
+      "L2kR/7/3",
+      "L2kR/7/4",
+      "L2kR/7/5",
+      "L2kR/7/6",
+      "L(2k+1)R/7/1",
+      "L(2k+1)R/7/2",
+      "L(2k+1)R/7/3",
+      "L(2k+1)R/7/4",
+      "L(2k+1)R/7/5",
+      "L(2k+1)R/7/6",
+      "L(2k+1)R/7/7",
+      "L2kR/8/fund",
+      "L2kR/8/1",
+      "L2kR/8/2",
+      "L2kR/8/3",
+      "L2kR/8/4",
+      "L2kR/8/5",
+      "L2kR/8/6",
+      "L2kR/8/7",
+      "L(2k+1)R/8/1",
+      "L(2k+1)R/8/2",
+      "L(2k+1)R/8/3",
+      "L(2k+1)R/8/4",
+      "L(2k+1)R/8/5",
+      "L(2k+1)R/8/6",
+      "L(2k+1)R/8/7",
+      "L(2k+1)R/8/8",
+      "L2kR/9/fund",
+      "L2kR/9/1",
+      "L2kR/9/2",
+      "L2kR/9/3",
+      "L2kR/9/4",
+      "L2kR/9/5",
+      "L2kR/9/6",
+      "L2kR/9/7",
+      "L2kR/9/8",
+      "L(2k+1)R/9/1",
+      "L(2k+1)R/9/2",
+      "L(2k+1)R/9/3",
+      "L(2k+1)R/9/4",
+      "L(2k+1)R/9/5",
+      "L(2k+1)R/9/6",
+      "L(2k+1)R/9/7",
+      "L(2k+1)R/9/8",
+      "L(2k+1)R/9/9",
+      "L2kR/10/fund",
+      "L2kR/10/1",
+      "L2kR/10/2",
+      "L2kR/10/3",
+      "L2kR/10/4",
+      "L2kR/10/5",
+      "L2kR/10/6",
+      "L2kR/10/7",
+      "L2kR/10/8",
+      "L2kR/10/9",
+      "L(2k+1)R/10/1",
+      "L(2k+1)R/10/2",
+      "L(2k+1)R/10/3",
+      "L(2k+1)R/10/4",
+      "L(2k+1)R/10/5",
+      "L(2k+1)R/10/6",
+      "L(2k+1)R/10/7",
+      "L(2k+1)R/10/8",
+      "L(2k+1)R/10/9",
+      "L(2k+1)R/10/10",
+      "L2kR/11/fund",
+      "L2kR/11/1",
+      "L2kR/11/2",
+      "L2kR/11/3",
+      "L2kR/11/4",
+      "L2kR/11/5",
+      "L2kR/11/6",
+      "L2kR/11/7",
+      "L2kR/11/8",
+      "L2kR/11/9",
+      "L2kR/11/10",
+      "L(2k+1)R/11/1",
+      "L(2k+1)R/11/2",
+      "L(2k+1)R/11/3",
+      "L(2k+1)R/11/4",
+      "L(2k+1)R/11/5",
+      "L(2k+1)R/11/6",
+      "L(2k+1)R/11/7",
+      "L(2k+1)R/11/8",
+      "L(2k+1)R/11/9",
+      "L(2k+1)R/11/10",
+      "L(2k+1)R/11/11",
+      "L2kR/12/fund",
+      "L2kR/12/1",
+      "L2kR/12/2",
+      "L2kR/12/3",
+      "L2kR/12/4",
+      "L2kR/12/5",
+      "L2kR/12/6",
+      "L2kR/12/7",
+      "L2kR/12/8",
+      "L2kR/12/9",
+      "L2kR/12/10",
+      "L2kR/12/11",
+      "L(2k+1)R/12/1",
+      "L(2k+1)R/12/2",
+      "L(2k+1)R/12/3",
+      "L(2k+1)R/12/4",
+      "L(2k+1)R/12/5",
+      "L(2k+1)R/12/6",
+      "L(2k+1)R/12/7",
+      "L(2k+1)R/12/8",
+      "L(2k+1)R/12/9",
+      "L(2k+1)R/12/10",
+      "L(2k+1)R/12/11",
+      "L(2k+1)R/12/12",
+      "L2kR/13/fund",
+      "L2kR/13/1",
+      "L2kR/13/2",
+      "L2kR/13/3",
+      "L2kR/13/4",
+      "L2kR/13/5",
+      "L2kR/13/6",
+      "L2kR/13/7",
+      "L2kR/13/8",
+      "L2kR/13/9",
+      "L2kR/13/10",
+      "L2kR/13/11",
+      "L2kR/13/12",
+      "L(2k+1)R/13/1",
+      "L(2k+1)R/13/2",
+      "L(2k+1)R/13/3",
+      "L(2k+1)R/13/4",
+      "L(2k+1)R/13/5",
+      "L(2k+1)R/13/6",
+      "L(2k+1)R/13/7",
+      "L(2k+1)R/13/8",
+      "L(2k+1)R/13/9",
+      "L(2k+1)R/13/10",
+      "L(2k+1)R/13/11",
+      "L(2k+1)R/13/12",
+      "L(2k+1)R/13/13",
+      "L2kR/14/fund",
+      "L2kR/14/1",
+      "L2kR/14/2",
+      "L2kR/14/3",
+      "L2kR/14/4",
+      "L2kR/14/5",
+      "L2kR/14/6",
+      "L2kR/14/7",
+      "L2kR/14/8",
+      "L2kR/14/9",
+      "L2kR/14/10",
+      "L2kR/14/11",
+      "L2kR/14/12",
+      "L2kR/14/13",
+      "L(2k+1)R/14/1",
+      "L(2k+1)R/14/2",
+      "L(2k+1)R/14/3",
+      "L(2k+1)R/14/4",
+      "L(2k+1)R/14/5",
+      "L(2k+1)R/14/6",
+      "L(2k+1)R/14/7",
+      "L(2k+1)R/14/8",
+      "L(2k+1)R/14/9",
+      "L(2k+1)R/14/10",
+      "L(2k+1)R/14/11",
+      "L(2k+1)R/14/12",
+      "L(2k+1)R/14/13",
+      "L(2k+1)R/14/14",
+      "L2kR/15/fund",
+      "L2kR/15/1",
+      "L2kR/15/2",
+      "L2kR/15/3",
+      "L2kR/15/4",
+      "L2kR/15/5",
+      "L2kR/15/6",
+      "L2kR/15/7",
+      "L2kR/15/8",
+      "L2kR/15/9",
+      "L2kR/15/10",
+      "L2kR/15/11",
+      "L2kR/15/12",
+      "L2kR/15/13",
+      "L2kR/15/14",
+      "L(2k+1)R/15/1",
+      "L(2k+1)R/15/2",
+      "L(2k+1)R/15/3",
+      "L(2k+1)R/15/4",
+      "L(2k+1)R/15/5",
+      "L(2k+1)R/15/6",
+      "L(2k+1)R/15/7",
+      "L(2k+1)R/15/8",
+      "L(2k+1)R/15/9",
+      "L(2k+1)R/15/10",
+      "L(2k+1)R/15/11",
+      "L(2k+1)R/15/12",
+      "L(2k+1)R/15/13",
+      "L(2k+1)R/15/14",
+      "L(2k+1)R/15/15",
+      "L2kR/16/fund",
+      "L2kR/16/1",
+      "L2kR/16/2",
+      "L2kR/16/3",
+      "L2kR/16/4",
+      "L2kR/16/5",
+      "L2kR/16/6",
+      "L2kR/16/7",
+      "L2kR/16/8",
+      "L2kR/16/9",
+      "L2kR/16/10",
+      "L2kR/16/11",
+      "L2kR/16/12",
+      "L2kR/16/13",
+      "L2kR/16/14",
+      "L2kR/16/15",
+      "L(2k+1)R/16/1",
+      "L(2k+1)R/16/2",
+      "L(2k+1)R/16/3",
+      "L(2k+1)R/16/4",
+      "L(2k+1)R/16/5",
+      "L(2k+1)R/16/6",
+      "L(2k+1)R/16/7",
+      "L(2k+1)R/16/8",
+      "L(2k+1)R/16/9",
+      "L(2k+1)R/16/10",
+      "L(2k+1)R/16/11",
+      "L(2k+1)R/16/12",
+      "L(2k+1)R/16/13",
+      "L(2k+1)R/16/14",
+      "L(2k+1)R/16/15",
+      "L(2k+1)R/16/16"
+    ]
+  },
+  "descriptor_candidates": {
+    "101798": [
+      [
+        "LRRLRLRRLRLL",
+        2,
+        616,
+        4,
+        4,
+        14
+      ]
+    ],
+    "10314": [
+      [
+        "LLLRLLRLLRLRL",
+        1,
+        292,
+        2,
+        2,
+        -36
+      ]
+    ],
+    "104505": [
+      [
+        "LLLLLRLRRLLRR",
+        3,
+        972,
+        6,
+        6,
+        99
+      ]
+    ],
+    "11495": [
+      [
+        "LRRLRLRRLRLL",
+        1,
+        308,
+        2,
+        2,
+        7
+      ]
+    ],
+    "1158": [
+      [
+        "LLLRLLRRLLLLRRR",
+        1,
+        124,
+        2,
+        2,
+        14
+      ]
+    ],
+    "117986": [
+      [
+        "LLRLLLLLLRLLLR",
+        1,
+        396,
+        2,
+        2,
+        -63
+      ]
+    ],
+    "120919": [
+      [
+        "LLRRRLRRLLRLLRR",
+        1,
+        1196,
+        8,
+        8,
+        -4
+      ]
+    ],
+    "1271": [
+      [
+        "LLRRLRRLRLRLR",
+        1,
+        116,
+        2,
+        0,
+        0
+      ]
+    ],
+    "131314": [
+      [
+        "LLLLLLRRRRLRL",
+        3,
+        540,
+        6,
+        6,
+        60
+      ]
+    ],
+    "140369": [
+      [
+        "LLRLLLLRLLRRRL",
+        2,
+        1000,
+        4,
+        4,
+        -116
+      ]
+    ],
+    "144104": [
+      [
+        "LLLLLRLRRLLRR",
+        4,
+        1296,
+        8,
+        8,
+        132
+      ]
+    ],
+    "155266": [
+      [
+        "LLRLLLLLLRLLLR",
+        2,
+        792,
+        4,
+        4,
+        -126
+      ]
+    ],
+    "15833": [
+      [
+        "LLLRLLRRLRLLLRLR",
+        1,
+        1440,
+        6,
+        6,
+        -113
+      ]
+    ],
+    "161025": [
+      [
+        "LLRLLLLRLLRLLRRL",
+        3,
+        684,
+        6,
+        6,
+        -84
+      ]
+    ],
+    "16109": [
+      [
+        "LLLLLRLRRLLRR",
+        1,
+        324,
+        2,
+        2,
+        -33
+      ]
+    ],
+    "164401": [
+      [
+        "LLLRLLRLLRLRL",
+        3,
+        876,
+        6,
+        6,
+        108
+      ]
+    ],
+    "165500": [
+      [
+        "LLRLLLLRLRL",
+        2,
+        664,
+        4,
+        4,
+        88
+      ]
+    ],
+    "1688": [
+      [
+        "LLRLLLLRLRL",
+        1,
+        332,
+        2,
+        2,
+        44
+      ]
+    ],
+    "178743": [
+      [
+        "LLRLLLLRLLRLLRRL",
+        3,
+        684,
+        6,
+        6,
+        84
+      ]
+    ],
+    "185042": [
+      [
+        "LLLLLLRRRRLRL",
+        2,
+        360,
+        4,
+        4,
+        -40
+      ]
+    ],
+    "1892": [
+      [
+        "LLRRRLLLLLRLR",
+        1,
+        50,
+        1,
+        1,
+        -3
+      ]
+    ],
+    "189960": [
+      [
+        "LLRLLLLRLRL",
+        2,
+        664,
+        4,
+        4,
+        -88
+      ]
+    ],
+    "207877": [
+      [
+        "LLRLLLLLLRLLLR",
+        2,
+        792,
+        4,
+        4,
+        126
+      ]
+    ],
+    "2141": [
+      [
+        "LLRLLLLRLRL",
+        1,
+        332,
+        2,
+        2,
+        -44
+      ]
+    ],
+    "225947": [
+      [
+        "LLLRLLRLLRLRL",
+        3,
+        876,
+        6,
+        6,
+        -108
+      ]
+    ],
+    "228566": [
+      [
+        "LLRLLLLRLLRRRL",
+        5,
+        2500,
+        10,
+        10,
+        290
+      ]
+    ],
+    "23020": [
+      [
+        "LLLRLLRRLRLLLRLR",
+        1,
+        1440,
+        6,
+        6,
+        113
+      ]
+    ],
+    "24011": [
+      [
+        "LLLLLRLRRLLRR",
+        2,
+        648,
+        4,
+        4,
+        -66
+      ]
+    ],
+    "255585": [
+      [
+        "LLRLLLLRLRLLLRLL",
+        3,
+        804,
+        6,
+        6,
+        108
+      ]
+    ],
+    "276869": [
+      [
+        "LLLLLRLRRLLRR",
+        3,
+        972,
+        6,
+        6,
+        -99
+      ]
+    ],
+    "29898": [
+      [
+        "LLRLLLLLLLRLLLLR",
+        1,
+        440,
+        2,
+        2,
+        -74
+      ]
+    ],
+    "300": [
+      [
+        "LLRLRRLRLLRRRLR",
+        1,
+        936,
+        6,
+        6,
+        35
+      ]
+    ],
+    "300586": [
+      [
+        "LLRLLLLRLLRLRR",
+        1,
+        1888,
+        10,
+        10,
+        -239
+      ]
+    ],
+    "305269": [
+      [
+        "LLRLLLLRLLRRRR",
+        1,
+        6244,
+        12,
+        12,
+        652
+      ]
+    ],
+    "3067": [
+      [
+        "LLRLRRLRLLRRRLR",
+        1,
+        936,
+        6,
+        6,
+        -35
+      ]
+    ],
+    "31077": [
+      [
+        "LLRLLLLRLRLLLRLL",
+        2,
+        536,
+        4,
+        4,
+        72
+      ]
+    ],
+    "31125": [
+      [
+        "LLRLLLLLLRLLLR",
+        1,
+        396,
+        2,
+        2,
+        63
+      ]
+    ],
+    "31198": [
+      [
+        "LLLLLRLRRLLRR",
+        2,
+        648,
+        4,
+        4,
+        66
+      ]
+    ],
+    "3149": [
+      [
+        "LLRLLLLRLRLLLRLL",
+        1,
+        268,
+        2,
+        2,
+        -36
+      ]
+    ],
+    "327125": [
+      [
+        "LLRRLRLLRLRLLLL",
+        1,
+        716,
+        6,
+        6,
+        48
+      ]
+    ],
+    "32928": [
+      [
+        "LRRLRLRRLRLL",
+        4,
+        1232,
+        8,
+        8,
+        28
+      ]
+    ],
+    "338952": [
+      [
+        "LLLLLLRRRRLRL",
+        2,
+        360,
+        4,
+        4,
+        40
+      ]
+    ],
+    "34426": [
+      [
+        "LRRLRLRRLRLL",
+        1,
+        308,
+        2,
+        2,
+        -7
+      ]
+    ],
+    "346670": [
+      [
+        "LLRLLLLLLLRLLLLR",
+        2,
+        880,
+        4,
+        4,
+        148
+      ]
+    ],
+    "361693": [
+      [
+        "LLRLLLLRLLRLRR",
+        1,
+        1888,
+        10,
+        10,
+        239
+      ]
+    ],
+    "36374": [
+      [
+        "LLRLLLLRLLRRRL",
+        1,
+        500,
+        2,
+        2,
+        58
+      ]
+    ],
+    "36524": [
+      [
+        "LLRLLLLRLLRRRL",
+        3,
+        1500,
+        6,
+        6,
+        174
+      ]
+    ],
+    "36547": [
+      [
+        "LLRRLLRLLLRRRRRR",
+        1,
+        536,
+        4,
+        4,
+        -9
+      ]
+    ],
+    "3914": [
+      [
+        "LLLLRRRRRLRRL",
+        1,
+        70,
+        1,
+        1,
+        1
+      ]
+    ],
+    "39242": [
+      [
+        "LLLRRLRRRLRLRRL",
+        1,
+        196,
+        2,
+        0,
+        2
+      ]
+    ],
+    "3989": [
+      [
+        "LLLLLLRRRRLRL",
+        1,
+        180,
+        2,
+        2,
+        -20
+      ]
+    ],
+    "45163": [
+      [
+        "LLLRLLRLLRLRL",
+        2,
+        584,
+        4,
+        4,
+        -72
+      ]
+    ],
+    "45267": [
+      [
+        "LLRLLLLRLLRRRL",
+        1,
+        500,
+        2,
+        2,
+        -58
+      ]
+    ],
+    "4557": [
+      [
+        "LLRLLLLRLLRLLRRL",
+        1,
+        228,
+        2,
+        2,
+        -28
+      ]
+    ],
+    "496": [
+      [
+        "LLRRRLLLLRLLR",
+        1,
+        148,
+        2,
+        2,
+        8
+      ]
+    ],
+    "49777": [
+      [
+        "LLRRLLRLLLRRRRRR",
+        1,
+        536,
+        4,
+        4,
+        9
+      ]
+    ],
+    "51346": [
+      [
+        "LLRLLLLRLLRLLRRL",
+        2,
+        456,
+        4,
+        4,
+        -56
+      ]
+    ],
+    "542022": [
+      [
+        "LLRLLLLLLRLLLR",
+        4,
+        1584,
+        8,
+        8,
+        252
+      ]
+    ],
+    "595859": [
+      [
+        "LLRLLLLLLRLLLR",
+        6,
+        2376,
+        12,
+        12,
+        378
+      ]
+    ],
+    "612692": [
+      [
+        "LRRLRLRRLRLL",
+        5,
+        1540,
+        10,
+        10,
+        -35
+      ]
+    ],
+    "618630": [
+      [
+        "LLRLLLLLLRLLLR",
+        3,
+        1188,
+        6,
+        6,
+        189
+      ]
+    ],
+    "6194": [
+      [
+        "LLLLRRRRRLRRL",
+        2,
+        140,
+        2,
+        2,
+        2
+      ]
+    ],
+    "6250": [
+      [
+        "LLRLLLLRLLRLLRRL",
+        1,
+        228,
+        2,
+        2,
+        28
+      ]
+    ],
+    "62789": [
+      [
+        "LLRLLLLLLLRLLLLR",
+        1,
+        440,
+        2,
+        2,
+        74
+      ]
+    ],
+    "64495": [
+      [
+        "LLLRRLRRRLRLRRL",
+        1,
+        196,
+        2,
+        0,
+        -2
+      ]
+    ],
+    "649387": [
+      [
+        "LLRLLLLRLRL",
+        3,
+        996,
+        6,
+        6,
+        132
+      ]
+    ],
+    "6500": [
+      [
+        "LLRRRLLLLLRLR",
+        2,
+        100,
+        2,
+        2,
+        -6
+      ]
+    ],
+    "6573": [
+      [
+        "LLLLRRRRRLRRL",
+        1,
+        70,
+        1,
+        1,
+        -1
+      ]
+    ],
+    "6590": [
+      [
+        "LLLLRRRRRLRRL",
+        2,
+        140,
+        2,
+        2,
+        -2
+      ]
+    ],
+    "6654": [
+      [
+        "LLLRLLRLLRLRL",
+        1,
+        292,
+        2,
+        2,
+        36
+      ]
+    ],
+    "6753": [
+      [
+        "LRRLRLRRLRLL",
+        2,
+        616,
+        4,
+        4,
+        -14
+      ]
+    ],
+    "680": [
+      [
+        "LLLLLRLRRLLRR",
+        1,
+        324,
+        2,
+        2,
+        33
+      ]
+    ],
+    "7024": [
+      [
+        "LLRLLLLRLRLLLRLL",
+        1,
+        268,
+        2,
+        2,
+        36
+      ]
+    ],
+    "706578": [
+      [
+        "LLRLLLLRLLRRRL",
+        3,
+        1500,
+        6,
+        6,
+        -174
+      ]
+    ],
+    "725": [
+      [
+        "LLRRRLLLLLRLR",
+        1,
+        50,
+        1,
+        1,
+        3
+      ]
+    ],
+    "734": [
+      [
+        "LLRRRLLLLRLLR",
+        1,
+        148,
+        2,
+        2,
+        -8
+      ]
+    ],
+    "74441": [
+      [
+        "LLRLLLLRLLRLLRRL",
+        2,
+        456,
+        4,
+        4,
+        56
+      ]
+    ],
+    "75167": [
+      [
+        "LRRLRLRRLRLL",
+        4,
+        1232,
+        8,
+        8,
+        -28
+      ]
+    ],
+    "755447": [
+      [
+        "LLRLLLLLLLRLLLLR",
+        13,
+        5720,
+        26,
+        26,
+        962
+      ]
+    ],
+    "758520": [
+      [
+        "LLRRLRLLRLRLLLL",
+        1,
+        716,
+        6,
+        6,
+        -48
+      ]
+    ],
+    "7586": [
+      [
+        "LLRRRLLLLLRLR",
+        2,
+        100,
+        2,
+        2,
+        6
+      ]
+    ],
+    "77227": [
+      [
+        "LLRLLLLRLLRRRL",
+        2,
+        1000,
+        4,
+        4,
+        116
+      ]
+    ],
+    "77313": [
+      [
+        "LLRLLLLRLRLLLRLL",
+        2,
+        536,
+        4,
+        4,
+        -72
+      ]
+    ],
+    "7781": [
+      [
+        "LLLRLLRLLRLRL",
+        2,
+        584,
+        4,
+        4,
+        72
+      ]
+    ],
+    "787": [
+      [
+        "LLLRLLRRLLLLRRR",
+        1,
+        124,
+        2,
+        2,
+        -14
+      ]
+    ],
+    "790586": [
+      [
+        "LRRLRLRRLRLL",
+        5,
+        1540,
+        10,
+        10,
+        35
+      ]
+    ],
+    "793634": [
+      [
+        "LLRLLLLRLLRRRR",
+        1,
+        6244,
+        12,
+        12,
+        -652
+      ]
+    ],
+    "81083": [
+      [
+        "LLLLLLRRRRLRL",
+        3,
+        540,
+        6,
+        6,
+        -60
+      ]
+    ],
+    "827030": [
+      [
+        "LRRLRLRRLRLL",
+        3,
+        924,
+        6,
+        6,
+        -21
+      ]
+    ],
+    "835": [
+      [
+        "LLLLLLRRRRLRL",
+        1,
+        180,
+        2,
+        2,
+        20
+      ]
+    ],
+    "837622": [
+      [
+        "LLRLLLLLLLRLLLLR",
+        9,
+        3960,
+        18,
+        18,
+        666
+      ]
+    ],
+    "851449": [
+      [
+        "LLRLLLLLLLRLLLLR",
+        5,
+        2200,
+        10,
+        10,
+        -370
+      ]
+    ],
+    "89144": [
+      [
+        "LLRRLLRLLLRRRRRR",
+        2,
+        1072,
+        8,
+        8,
+        -18
+      ]
+    ],
+    "93584": [
+      [
+        "LLRRRLRRLLRLLRR",
+        1,
+        1196,
+        8,
+        8,
+        4
+      ]
+    ],
+    "936360": [
+      [
+        "LLLRRLRRRLRLRRL",
+        4,
+        784,
+        8,
+        0,
+        -8
+      ]
+    ],
+    "950550": [
+      [
+        "LRRLRLRRLRLL",
+        8,
+        2464,
+        16,
+        16,
+        -56
+      ]
+    ],
+    "9932": [
+      [
+        "LLRRLLRLLLRRRRRR",
+        2,
+        1072,
+        8,
+        8,
+        18
+      ]
+    ]
+  },
+  "histogram_candidates": {
+    "LLLLLLRRRRLRL": [
+      [
+        16894,
+        "3989",
+        1,
+        [
+          1
+        ]
+      ],
+      [
+        38518,
+        "835",
+        1,
+        [
+          -1
+        ]
+      ]
+    ],
+    "LLLLRRRRRLRRL": [
+      [
+        45487,
+        "6573",
+        1,
+        [
+          1
+        ]
+      ],
+      [
+        50438,
+        "3914",
+        1,
+        [
+          -1
+        ]
+      ]
+    ],
+    "LLLRLLRLLRLRL": [
+      [
+        780988,
+        "6654",
+        1,
+        [
+          -1
+        ]
+      ],
+      [
+        1400182,
+        "10314",
+        1,
+        [
+          1
+        ]
+      ]
+    ],
+    "LLLRLLRRLLLLRRR": [
+      [
+        839,
+        "787",
+        1,
+        [
+          1
+        ]
+      ],
+      [
+        1286,
+        "1158",
+        1,
+        [
+          -1
+        ]
+      ]
+    ],
+    "LLLRLLRRLRLLLRLR": [
+      [
+        70597,
+        "23020",
+        1,
+        [
+          -1
+        ]
+      ],
+      [
+        124298,
+        "15833",
+        1,
+        [
+          1
+        ]
+      ]
+    ],
+    "LLLRRLRRRLRLRRL": [
+      [
+        527073,
+        "39242",
+        1,
+        [
+          -1
+        ]
+      ],
+      [
+        1059872,
+        "64495",
+        1,
+        [
+          1
+        ]
+      ]
+    ],
+    "LLRLLLLLLRLLLR": [
+      [
+        920152,
+        "117986",
+        1,
+        [
+          1
+        ]
+      ],
+      [
+        1758254,
+        "31125",
+        1,
+        [
+          -1
+        ]
+      ]
+    ],
+    "LLRLLLLRLLRLLRRL": [
+      [
+        39149,
+        "4557",
+        1,
+        [
+          1
+        ]
+      ],
+      [
+        56608,
+        "6250",
+        1,
+        [
+          -1
+        ]
+      ]
+    ],
+    "LLRLLLLRLLRLRR": [
+      [
+        727201,
+        "300586",
+        1,
+        [
+          1
+        ]
+      ],
+      [
+        901895,
+        "361693",
+        1,
+        [
+          -1
+        ]
+      ]
+    ],
+    "LLRLLLLRLLRRRL": [
+      [
+        1969397,
+        "36374",
+        1,
+        [
+          -1
+        ]
+      ],
+      [
+        2548882,
+        "45267",
+        1,
+        [
+          1
+        ]
+      ]
+    ],
+    "LLRLLLLRLLRRRR": [
+      [
+        739802,
+        "305269",
+        1,
+        [
+          -1
+        ]
+      ],
+      [
+        2076167,
+        "793634",
+        1,
+        [
+          1
+        ]
+      ]
+    ],
+    "LLRLLLLRLRL": [
+      [
+        70599,
+        "1688",
+        1,
+        [
+          -1
+        ]
+      ],
+      [
+        423669,
+        "2141",
+        1,
+        [
+          1
+        ]
+      ]
+    ],
+    "LLRLLLLRLRLLLRLL": [
+      [
+        193846,
+        "7024",
+        1,
+        [
+          -1
+        ]
+      ],
+      [
+        221548,
+        "3149",
+        1,
+        [
+          1
+        ]
+      ]
+    ],
+    "LLRLRRLRLLRRRLR": [
+      [
+        3728,
+        "3067",
+        1,
+        [
+          1
+        ]
+      ],
+      [
+        8819,
+        "300",
+        1,
+        [
+          -1
+        ]
+      ]
+    ],
+    "LLRRLLRLLLRRRRRR": [
+      [
+        175122,
+        "49777",
+        1,
+        [
+          -1
+        ]
+      ],
+      [
+        675596,
+        "36547",
+        1,
+        [
+          1
+        ]
+      ]
+    ],
+    "LLRRLRLLRLRLLLL": [
+      [
+        801601,
+        "327125",
+        1,
+        [
+          -1
+        ]
+      ]
+    ],
+    "LLRRLRRLRLRLR": [
+      [
+        12754,
+        "1271",
+        1,
+        [
+          1
+        ]
+      ],
+      [
+        20622,
+        "1271",
+        1,
+        [
+          -1
+        ]
+      ]
+    ],
+    "LLRRRLLLLLRLR": [
+      [
+        767,
+        "725",
+        1,
+        [
+          -1
+        ]
+      ],
+      [
+        2178,
+        "1892",
+        1,
+        [
+          1
+        ]
+      ]
+    ],
+    "LLRRRLLLLRLLR": [
+      [
+        8952,
+        "734",
+        1,
+        [
+          1
+        ]
+      ],
+      [
+        23495,
+        "496",
+        1,
+        [
+          -1
+        ]
+      ]
+    ],
+    "LLRRRLRRLLRLLRR": [
+      [
+        2019356,
+        "93584",
+        1,
+        [
+          1
+        ]
+      ]
+    ],
+    "LRRLRLRRLRLL": [
+      [
+        64717,
+        "34426",
+        1,
+        [
+          -1
+        ]
+      ],
+      [
+        87103,
+        "11495",
+        1,
+        [
+          1
+        ]
+      ]
+    ]
+  },
+  "live_compatible_additions": 81,
+  "live_queries_over_510M": [
+    {
+      "id": 680,
+      "rows": 8,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=680&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 15833,
+      "rows": 28,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=15833&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 16109,
+      "rows": 10,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=16109&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 23020,
+      "rows": 73,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=23020&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 24011,
+      "rows": 3,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=24011&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 29898,
+      "rows": 0,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=29898&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 31125,
+      "rows": 1,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=31125&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 31198,
+      "rows": 4,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=31198&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 36374,
+      "rows": 4,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=36374&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 36524,
+      "rows": 0,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=36524&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 45267,
+      "rows": 0,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=45267&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 62789,
+      "rows": 1,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=62789&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 77227,
+      "rows": 0,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=77227&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 104505,
+      "rows": 1,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=104505&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 117986,
+      "rows": 2,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=117986&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 140369,
+      "rows": 0,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=140369&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 144104,
+      "rows": 0,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=144104&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 155266,
+      "rows": 0,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=155266&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 207877,
+      "rows": 1,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=207877&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 228566,
+      "rows": 0,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=228566&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 276869,
+      "rows": 1,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=276869&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 305269,
+      "rows": 0,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=305269&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 346670,
+      "rows": 0,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=346670&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 542022,
+      "rows": 0,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=542022&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 595859,
+      "rows": 0,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=595859&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 618630,
+      "rows": 0,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=618630&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 706578,
+      "rows": 0,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=706578&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 755447,
+      "rows": 0,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=755447&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 793634,
+      "rows": 0,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=793634&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 837622,
+      "rows": 0,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=837622&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    },
+    {
+      "id": 851449,
+      "rows": 0,
+      "url": "https://langtonsant.es/db/rules?data%5B2%5D%5B0%5D=851449&range%5B1%5D=on&data%5B1%5D%5B1%5D=510000001&data%5B1%5D%5B2%5D=9223372036854775807&fields=895"
+    }
+  ],
+  "mcnamara_counts": {
+    "atlas_traces": 182,
+    "board_positive_rows": 40,
+    "census_rows": 4083,
+    "rectangle_positive_rows": 2847,
+    "seeds": 566
+  },
+  "numbered_map_counts": {
+    "2023-06-27": {
+      "compatible": {
+        "LLLLLLRRRRLRL": 381,
+        "LLLLRRRRRLRRL": 187,
+        "LLLRLLRLLRLRL": 3,
+        "LLLRLLRRLLLLRRR": 22189,
+        "LLLRLLRRLRLLLRLR": 287,
+        "LLLRRLRRRLRLRRL": 5,
+        "LLRLLLLLLRLLLR": 1,
+        "LLRLLLLRLLRLLRRL": 320,
+        "LLRLLLLRLLRLRR": 3,
+        "LLRLLLLRLLRRRR": 2,
+        "LLRLLLLRLRL": 18,
+        "LLRLLLLRLRLLLRLL": 41,
+        "LLRLRRLRLLRRRLR": 6060,
+        "LLRRLLRLLLRRRRRR": 3,
+        "LLRRLRLLRLRLLLL": 1,
+        "LLRRLRRLRLRLR": 542,
+        "LLRRRLLLLLRLR": 12170,
+        "LLRRRLLLLRLLR": 660,
+        "LRRLRLRRLRLL": 172
+      },
+      "eligible": {
+        "LLLLLLRRRRLRL": 4320,
+        "LLLLLRLRRLLRR": 284,
+        "LLLLRRRRRLRRL": 5328,
+        "LLLRLLRLLRLRL": 824,
+        "LLLRLLRRLLLLRRR": 26259,
+        "LLLRLLRRLRLLLRLR": 446,
+        "LLLRRLRRRLRLRRL": 98,
+        "LLRLLLLLLLRLLLLR": 16,
+        "LLRLLLLLLRLLLR": 26,
+        "LLRLLLLRLLRLLRRL": 1696,
+        "LLRLLLLRLLRLRR": 3,
+        "LLRLLLLRLLRRRL": 60,
+        "LLRLLLLRLLRRRR": 2,
+        "LLRLLLLRLRL": 2257,
+        "LLRLLLLRLRLLLRLL": 575,
+        "LLRLRRLRLLRRRLR": 6155,
+        "LLRRLLRLLLRRRRRR": 147,
+        "LLRRLRLLRLRLLLL": 1,
+        "LLRRLRRLRLRLR": 2437,
+        "LLRRRLLLLLRLR": 18651,
+        "LLRRRLLLLRLLR": 14173,
+        "LLRRRLRRLLRLLRR": 23,
+        "LRRLRLRRLRLL": 463
+      },
+      "n": 200000000,
+      "sha256": "74091424ee863b6aeb090c264fd5564743ab0ebf277ac13595de176f39ca5fb9"
+    },
+    "2026-09-24": {
+      "compatible": {
+        "LLLLLLRRRRLRL": 953,
+        "LLLLRRRRRLRRL": 470,
+        "LLLRLLRLLRLRL": 16,
+        "LLLRLLRRLLLLRRR": 55663,
+        "LLLRLLRRLRLLLRLR": 697,
+        "LLLRRLRRRLRLRRL": 13,
+        "LLRLLLLLLRLLLR": 3,
+        "LLRLLLLRLLRLLRRL": 771,
+        "LLRLLLLRLLRLRR": 11,
+        "LLRLLLLRLLRRRL": 4,
+        "LLRLLLLRLLRRRR": 3,
+        "LLRLLLLRLRL": 38,
+        "LLRLLLLRLRLLLRLL": 102,
+        "LLRLRRLRLLRRRLR": 14945,
+        "LLRRLLRLLLRRRRRR": 8,
+        "LLRRLRLLRLRLLLL": 1,
+        "LLRRLRRLRLRLR": 1491,
+        "LLRRRLLLLLRLR": 30407,
+        "LLRRRLLLLRLLR": 1606,
+        "LLRRRLRRLLRLLRR": 1,
+        "LRRLRLRRLRLL": 383
+      },
+      "eligible": {
+        "LLLLLLRRRRLRL": 10625,
+        "LLLLLRLRRLLRR": 678,
+        "LLLLRRRRRLRRL": 13238,
+        "LLLRLLRLLRLRL": 2030,
+        "LLLRLLRRLLLLRRR": 65801,
+        "LLLRLLRRLRLLLRLR": 1088,
+        "LLLRRLRRRLRLRRL": 252,
+        "LLRLLLLLLLRLLLLR": 34,
+        "LLRLLLLLLRLLLR": 59,
+        "LLRLLLLRLLRLLRRL": 4085,
+        "LLRLLLLRLLRLRR": 11,
+        "LLRLLLLRLLRRRL": 146,
+        "LLRLLLLRLLRRRR": 3,
+        "LLRLLLLRLRL": 5620,
+        "LLRLLLLRLRLLLRLL": 1371,
+        "LLRLRRLRLLRRRLR": 15185,
+        "LLRRLLRLLLRRRRRR": 370,
+        "LLRRLRLLRLRLLLL": 2,
+        "LLRRLRRLRLRLR": 6799,
+        "LLRRRLLLLLRLR": 46689,
+        "LLRRRLLLLRLLR": 35326,
+        "LLRRRLRRLLRLLRR": 58,
+        "LRRLRLRRLRLL": 1113
+      },
+      "n": 500000000,
+      "sha256": "de5a98ca342dd31780732534ea0b1d1d2d9dc7c990d1bc586b28e00c1771c7d4"
+    },
+    "2026-11-28": {
+      "compatible": {
+        "LLLLLLRRRRLRL": 971,
+        "LLLLRRRRRLRRL": 480,
+        "LLLRLLRLLRLRL": 16,
+        "LLLRLLRRLLLLRRR": 56760,
+        "LLLRLLRRLRLLLRLR": 712,
+        "LLLRRLRRRLRLRRL": 13,
+        "LLRLLLLLLRLLLR": 3,
+        "LLRLLLLRLLRLLRRL": 784,
+        "LLRLLLLRLLRLRR": 11,
+        "LLRLLLLRLLRRRL": 4,
+        "LLRLLLLRLLRRRR": 3,
+        "LLRLLLLRLRL": 39,
+        "LLRLLLLRLRLLLRLL": 104,
+        "LLRLRRLRLLRRRLR": 15235,
+        "LLRRLLRLLLRRRRRR": 8,
+        "LLRRLRLLRLRLLLL": 1,
+        "LLRRLRRLRLRLR": 1527,
+        "LLRRRLLLLLRLR": 31016,
+        "LLRRRLLLLRLLR": 1638,
+        "LLRRRLRRLLRLLRR": 1,
+        "LRRLRLRRLRLL": 389
+      },
+      "eligible": {
+        "LLLLLLRRRRLRL": 10830,
+        "LLLLLRLRRLLRR": 693,
+        "LLLLRRRRRLRRL": 13508,
+        "LLLRLLRLLRLRL": 2067,
+        "LLLRLLRRLLLLRRR": 67100,
+        "LLLRLLRRLRLLLRLR": 1114,
+        "LLLRRLRRRLRLRRL": 255,
+        "LLRLLLLLLLRLLLLR": 34,
+        "LLRLLLLLLRLLLR": 60,
+        "LLRLLLLRLLRLLRRL": 4168,
+        "LLRLLLLRLLRLRR": 11,
+        "LLRLLLLRLLRRRL": 148,
+        "LLRLLLLRLLRRRR": 3,
+        "LLRLLLLRLRL": 5730,
+        "LLRLLLLRLRLLLRLL": 1401,
+        "LLRLRRLRLLRRRLR": 15480,
+        "LLRRLLRLLLRRRRRR": 378,
+        "LLRRLRLLRLRLLLL": 2,
+        "LLRRLRRLRLRLR": 6949,
+        "LLRRRLLLLLRLR": 47618,
+        "LLRRRLLLLRLLR": 36063,
+        "LLRRRLRRLLRLLRR": 60,
+        "LRRLRLRRLRLL": 1129
+      },
+      "n": 510000000,
+      "sha256": "d12c63625037bfb1639b42d3002a302227ddcbfb4b923aaed5eed52bf68d18b1"
+    }
+  },
+  "primary_replays": 1598,
+  "related_search": {
+    "both_mirrors": true,
+    "certified_replays": 6120,
+    "eligible_rules": 6120,
+    "matched_numbers": [],
+    "minimum_edges_per_spatial_tile": 201,
+    "minimum_spatial_translation": [
+      4,
+      4
+    ],
+    "period_limit": 60000,
+    "prefix_letters": 12,
+    "rule": "LLRLLLLRLLRLLRRR",
+    "source": "510M.csv.gz"
+  },
+  "review_date": "2026-12-10",
+  "sample_files": {
+    "related-replays.csv.gz": "6d177840d1a91969090f127677150f7779ea21e4ea41b05bf682b793294e4d89",
+    "spatial-replays.csv.gz": "bd8a47ac910e458f5283bbe064f22bab6e109bf214822e48969a028b91710704",
+    "volunteer-replays.csv.gz": "d6270c02e5c883d9234e33e6f8f059f061161e5d5fac137abcbaa5111d7a9b7f"
+  },
+  "sources": [
+    {
+      "last_modified_utc": "2026-12-10",
+      "rows": 1131111,
+      "sha256": "16ea3c0b32b3d4916eb7a66623e775d57ee093f628b4c497fe4ecbf7d99f9c2b",
+      "url": "https://langtonsant.es/downloads/db/highways.csv.gz"
+    },
+    {
+      "last_modified_utc": "2026-12-10",
+      "rows": 3133633,
+      "sha256": "b7fc836d22094c08129f45110fd493b83b0184dec9269f512016d1bf321d4970",
+      "url": "https://langtonsant.es/downloads/db/highways_hist.csv.gz"
+    },
+    {
+      "last_modified_utc": "2023-06-27",
+      "rows": 200000000,
+      "sha256": "74091424ee863b6aeb090c264fd5564743ab0ebf277ac13595de176f39ca5fb9",
+      "url": "https://langtonsant.es/downloads/db/200M.csv.gz"
+    },
+    {
+      "last_modified_utc": "2026-09-24",
+      "rows": 500000000,
+      "sha256": "de5a98ca342dd31780732534ea0b1d1d2d9dc7c990d1bc586b28e00c1771c7d4",
+      "url": "https://langtonsant.es/downloads/db/500M.csv.gz"
+    },
+    {
+      "last_modified_utc": "2026-11-28",
+      "rows": 510000000,
+      "sha256": "d12c63625037bfb1639b42d3002a302227ddcbfb4b923aaed5eed52bf68d18b1",
+      "url": "https://langtonsant.es/downloads/db/510M.csv.gz"
+    },
+    {
+      "sha256": "ef3753d42ce06ec6b6d775edc5838f79da08d2d011971d52655f37b8d866a143",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv"
+    },
+    {
+      "sha256": "2bd4a2cacb08a9b5f52d45c2e2804ddda662b8fd691fdb47f16f7519626c29fb",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/research-outputs/data-papers/rule-census/rule_census.csv"
+    },
+    {
+      "sha256": "d8eff1e3c6a121441f6a64b46062673ca2ad4fa45f395a31e9160c3c9423ccb2",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-decider/results/decide_all.csv"
+    },
+    {
+      "sha256": "0f8e85e754a45fc926b473327e11641042bc8ca995e104f5848746ce0c81e426",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/control_65536.csv"
+    },
+    {
+      "sha256": "a94a196406f1974666414018a236a04db10c2f98f992ce2469242cd402662af2",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-b5-late-highways/results/confirm_p17552_grid65536.csv"
+    },
+    {
+      "sha256": "52176eefc778fc0cd9f676c8774ae934bd40a667514173bd26e8943415798e2b",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RLLLLRLLL.csv"
+    },
+    {
+      "sha256": "963244c0075a863e9239ffd3c538912638d5e6f588c7ad506e7e90f50ae5e915",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RLLLRLLLL.csv"
+    },
+    {
+      "sha256": "118c453da032980fa36e63b42df9dadbbd0828721f432e6c5959ce968a82ba9f",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RLLLRLLR.csv"
+    },
+    {
+      "sha256": "74a498761226b48ea4d246eea305de5adc5c1005616217d0c09e00c45ff884b4",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RLLRLRLRL.csv"
+    },
+    {
+      "sha256": "8b9b4ff72ac4f461935060233b341242c492fc760ac881bc977f964cc8eea8fd",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RLLRLRRLLL.csv"
+    },
+    {
+      "sha256": "a978f8090b08cbb6698e1298918cd708747de23ebcd1695e8bbffd71cfab6f4d",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RLRRLRLRRR.csv"
+    },
+    {
+      "sha256": "dee3fa12cc5f7ac10d381123acb5acdd1154bb3c32fb393d21d98fbfe131d473",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RLRRRLRLRR.csv"
+    },
+    {
+      "sha256": "66ca6ca3dd7691cad47c15881988fade6a110b04722a463d1937fa588a8ef18d",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRLLLRLLRL.csv"
+    },
+    {
+      "sha256": "a8b08b56416ed119ee75d5bff0ae1af79199d3fc03292321ccf0f4904c3c9c6b",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRLLLRLRRR.csv"
+    },
+    {
+      "sha256": "da3c3fc3ed1567d21cdb19e334272e9a91295b9a6c47a94dcf758be11b5082ec",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRLRLLRLRL.csv"
+    },
+    {
+      "sha256": "0051d5fe1dadf4afb6289c2c470afed23db70eb7c9441971039ce0aecff1b9b3",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRLRLRL.csv"
+    },
+    {
+      "sha256": "011e36113e59a12ee4abfb35ead45841ccd2b7baf5a0b406158aada88e51e6ff",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRLRLRLLR.csv"
+    },
+    {
+      "sha256": "bdf0c9cadca43cf6bad5f4fef6e9c85eceffb6d58d7a3c0c90f996323be8c748",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRLRRRLLR.csv"
+    },
+    {
+      "sha256": "ecd477b8a5b3fb7ef46fb3a27c2a4fef83a222fa6d5b81ae2e589f60591211c3",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRLRRRLRR.csv"
+    },
+    {
+      "sha256": "7fe95e04b6fe8e4224e2e1632d8b4b382a14aacc912dae6c1f618dcbad101308",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRLLLRRL.csv"
+    },
+    {
+      "sha256": "26811778309611a504faf4f34e1f43cd1776d3c8f022e6a2086575c244bfdfe6",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRLLRLRRL.csv"
+    },
+    {
+      "sha256": "f575b7d8ed022fc493beea8173753eaf9302ca3db4881b4bf28680df79392097",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRLR.csv"
+    },
+    {
+      "sha256": "7b2e2ecb9de2d0d662063e6a2d4866ec580d95dd63df98a8a5daaaecec83815f",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRLRLLLLL.csv"
+    },
+    {
+      "sha256": "2b7a0260e30dbb5a5c7df828f334258f6cd31c9c09a70291a85a16d70564632d",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRLRRLRRL.csv"
+    },
+    {
+      "sha256": "46fc813299b56fe3c709668f2efdf5ebd604b671cc5c4eae099c754e87c6db6e",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRLLRL.csv"
+    },
+    {
+      "sha256": "b1439e86fbd6f439524c12c1b50ac5b859a4b1e870778c3eef28a0dc1661ce04",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRLRLLR.csv"
+    },
+    {
+      "sha256": "16d45647cc691098e9127258609721ad92372776a1d7d87d81048941012d023e",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRRLR.csv"
+    },
+    {
+      "sha256": "2a1f8d7a36b77ff1879341e320b2d35c32afb40074e9ed33731189ecc4eef20f",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRRLRLLR.csv"
+    },
+    {
+      "sha256": "c211fb92c4779383a29e7e5de048f100ff02ee5d5d4d0fc9f1e9776d94150a89",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRRRLLRL.csv"
+    },
+    {
+      "sha256": "8605d9d65faba1faa128da9069fa43f0ed3143ccf0c3d8142917a7cefd1e1c42",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRRRLR.csv"
+    },
+    {
+      "sha256": "eda48a14ff6398f0c3b60641ceb9a73cf2aacef0e818b2e97d5de6df789dba6b",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRRRRRLR.csv"
+    },
+    {
+      "sha256": "e3bcc1bd54d4b6e34786f856dc4edc9c47c60270c50765f248b4acce475bceaf",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/active/2026-11-late-highway-1e8-board-check/results/recheck_65536/RLLRRLRLR.csv"
+    },
+    {
+      "sha256": "13422cafb56911a3c7360b8e622abafd658be19be79e020ce8bb9291e37fa5bf",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/active/2026-11-late-highway-1e8-board-check/results/recheck_65536/RLRLLLRLLL.csv"
+    },
+    {
+      "sha256": "c78890b9b0a7f35dc55962d4be3a6476fd2306d52a83572738e2169b4c6bb778",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/active/2026-11-late-highway-1e8-board-check/results/recheck_65536/RLRLRLRLLR.csv"
+    },
+    {
+      "sha256": "9416eb7e292af26044c8622385fbb281253b785687b98cdd2f29776b2f69944f",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/active/2026-11-late-highway-1e8-board-check/results/recheck_65536/RLRRLLLRL.csv"
+    },
+    {
+      "sha256": "0041580b44a76d9fd008ef1e4159179c6ec46da8eb2888132a5638a16d311d7d",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/active/2026-11-late-highway-1e8-board-check/results/recheck_65536/RRLLRLRRRR.csv"
+    },
+    {
+      "sha256": "1656f2fb5db1c58403779b760fa760100d83d8eaa18871c44071d140b5be4abd",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/active/2026-11-late-highway-1e8-board-check/results/recheck_65536/RRLRLR.csv"
+    },
+    {
+      "sha256": "140633a758cbef8204c20429e1bcc3b5d092b58e17bb50f52807722b0ad18966",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/active/2026-11-late-highway-1e8-board-check/results/recheck_65536/RRLRLRLLRR.csv"
+    },
+    {
+      "sha256": "7918e731ad21fa8f5d5412dbce65f050340b58d55c9c6503b6978da68125b491",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/active/2026-11-late-highway-1e8-board-check/results/recheck_65536/RRRRLR.csv"
+    },
+    {
+      "sha256": "dedf04d0826734ff4f938a87b526b6a271f82c1ff93c0c560b977cf904e80a08",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/active/2026-11-late-highway-1e8-board-check/results/recheck_65536/RRRRLRLL.csv"
+    },
+    {
+      "sha256": "1e50f6c670d145420819e19e815d76a11071e6b7e04d854670d691d2101cdc92",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/active/2026-11-late-highway-1e8-board-check/results/recheck_65536/RRRRLRRLLL.csv"
+    },
+    {
+      "sha256": "69a7da89954b6d258e7c91c4ce04472b50ad479215fcf38b3126329a142468a6",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/active/2026-11-late-highway-1e8-board-check/results/recheck_65536/RRRRRRLLLR.csv"
+    },
+    {
+      "sha256": "781b8cdeb37d777a41c2a94879efa790cb0c4d41bb3d14a72382ea10d8e9843d",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/active/2026-11-late-highway-1e8-board-check/results/recheck_65536/RRRRRRLRLL.csv"
+    },
+    {
+      "sha256": "c4b03dd606fbec5372424efb2c4ff5c11db7af163ea36b588e8c4caa70a3db99",
+      "url": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/active/2026-11-late-highway-1e8-board-check/results/recheck_65536/RRRRRRRLR.csv"
+    },
+    {
+      "file": "gl_ant_v2.zip",
+      "sha256": "d644da4ca57a35cfc08402641e9d9e32326602c75ce2ea40f2aaf88cd347ecda",
+      "url": "https://zenodo.org/records/15382075"
+    }
+  ],
+  "spatial_search": {
+    "distinct": 1058,
+    "matches": {
+      "LLRLLLLRLLRRRRLL": [
+        478428292
+      ]
+    },
+    "small": 522,
+    "wide": 536,
+    "wide_ids": 573
+  },
+  "wide_search": {
+    "descriptor_ids": {
+      "1003116": [
+        2788,
+        8,
+        8,
+        6
+      ],
+      "1003300": [
+        44684,
+        68,
+        68,
+        2130
+      ],
+      "1004808": [
+        2788,
+        12,
+        12,
+        283
+      ],
+      "1005675": [
+        2788,
+        8,
+        8,
+        -331
+      ],
+      "1010586": [
+        2788,
+        8,
+        8,
+        5
+      ],
+      "1011913": [
+        2788,
+        12,
+        12,
+        -327
+      ],
+      "1012664": [
+        39336,
+        68,
+        68,
+        2211
+      ],
+      "1014965": [
+        47224,
+        68,
+        68,
+        -3823
+      ],
+      "101558": [
+        34388,
+        68,
+        68,
+        1188
+      ],
+      "1017884": [
+        40916,
+        68,
+        68,
+        -2941
+      ],
+      "1019039": [
+        2788,
+        8,
+        8,
+        360
+      ],
+      "1020531": [
+        43836,
+        68,
+        68,
+        -1122
+      ],
+      "1021028": [
+        2788,
+        4,
+        4,
+        133
+      ],
+      "1021971": [
+        50800,
+        68,
+        68,
+        -1769
+      ],
+      "1023549": [
+        46060,
+        68,
+        68,
+        -4962
+      ],
+      "1025242": [
+        38392,
+        68,
+        68,
+        -599
+      ],
+      "1025738": [
+        43932,
+        68,
+        68,
+        -191
+      ],
+      "1026408": [
+        45252,
+        68,
+        68,
+        -1616
+      ],
+      "1029403": [
+        50468,
+        68,
+        68,
+        4013
+      ],
+      "1032981": [
+        29464,
+        68,
+        68,
+        -924
+      ],
+      "1033980": [
+        2788,
+        8,
+        8,
+        -291
+      ],
+      "1034529": [
+        26508,
+        68,
+        68,
+        1442
+      ],
+      "1035178": [
+        2788,
+        8,
+        8,
+        -36
+      ],
+      "1037413": [
+        2788,
+        8,
+        8,
+        122
+      ],
+      "1037787": [
+        35156,
+        68,
+        68,
+        -3668
+      ],
+      "1040447": [
+        26448,
+        68,
+        68,
+        2202
+      ],
+      "104170": [
+        50012,
+        68,
+        68,
+        -840
+      ],
+      "1042280": [
+        2788,
+        12,
+        12,
+        -145
+      ],
+      "1042492": [
+        2788,
+        12,
+        12,
+        42
+      ],
+      "1043586": [
+        2788,
+        8,
+        8,
+        114
+      ],
+      "1043935": [
+        2788,
+        16,
+        16,
+        -112
+      ],
+      "1046222": [
+        2788,
+        12,
+        12,
+        4
+      ],
+      "1047692": [
+        2788,
+        8,
+        8,
+        299
+      ],
+      "1048442": [
+        49036,
+        68,
+        68,
+        2079
+      ],
+      "1051992": [
+        53652,
+        68,
+        68,
+        2602
+      ],
+      "1052045": [
+        59028,
+        68,
+        68,
+        -7548
+      ],
+      "1055262": [
+        2788,
+        8,
+        8,
+        236
+      ],
+      "1055600": [
+        2788,
+        12,
+        12,
+        -137
+      ],
+      "1057586": [
+        26592,
+        68,
+        68,
+        253
+      ],
+      "1059055": [
+        44240,
+        68,
+        68,
+        2859
+      ],
+      "1059718": [
+        32552,
+        68,
+        68,
+        -2346
+      ],
+      "1059992": [
+        2788,
+        12,
+        12,
+        210
+      ],
+      "1061033": [
+        26488,
+        68,
+        68,
+        1510
+      ],
+      "1063467": [
+        2788,
+        12,
+        12,
+        -250
+      ],
+      "1069821": [
+        2788,
+        8,
+        8,
+        201
+      ],
+      "1070665": [
+        31832,
+        68,
+        68,
+        -2427
+      ],
+      "1071884": [
+        2788,
+        8,
+        8,
+        188
+      ],
+      "1072723": [
+        46032,
+        68,
+        68,
+        3784
+      ],
+      "1073285": [
+        42272,
+        68,
+        68,
+        -1338
+      ],
+      "1077731": [
+        23824,
+        68,
+        68,
+        -1657
+      ],
+      "1079017": [
+        2788,
+        8,
+        8,
+        157
+      ],
+      "1081412": [
+        24048,
+        68,
+        68,
+        383
+      ],
+      "1081879": [
+        2788,
+        12,
+        12,
+        -300
+      ],
+      "1083392": [
+        59468,
+        68,
+        68,
+        2024
+      ],
+      "1083829": [
+        2788,
+        12,
+        12,
+        -127
+      ],
+      "1085364": [
+        46252,
+        68,
+        68,
+        3337
+      ],
+      "1085627": [
+        2788,
+        16,
+        16,
+        -8
+      ],
+      "1086320": [
+        35092,
+        68,
+        68,
+        1217
+      ],
+      "1087629": [
+        2788,
+        4,
+        4,
+        288
+      ],
+      "1090067": [
+        35764,
+        68,
+        68,
+        -2835
+      ],
+      "1090933": [
+        55900,
+        68,
+        68,
+        74
+      ],
+      "1091281": [
+        35928,
+        68,
+        68,
+        825
+      ],
+      "1095205": [
+        28388,
+        68,
+        68,
+        2752
+      ],
+      "1096269": [
+        2788,
+        12,
+        12,
+        -240
+      ],
+      "1100177": [
+        2788,
+        8,
+        8,
+        164
+      ],
+      "1101267": [
+        48920,
+        68,
+        68,
+        3040
+      ],
+      "1102016": [
+        39420,
+        68,
+        68,
+        501
+      ],
+      "1103501": [
+        46396,
+        68,
+        68,
+        4159
+      ],
+      "1105087": [
+        46176,
+        68,
+        68,
+        5296
+      ],
+      "1105368": [
+        33676,
+        68,
+        68,
+        -46
+      ],
+      "1105521": [
+        44148,
+        68,
+        68,
+        4458
+      ],
+      "1105859": [
+        40004,
+        68,
+        68,
+        4021
+      ],
+      "1106679": [
+        47160,
+        68,
+        68,
+        2866
+      ],
+      "1106909": [
+        45580,
+        68,
+        68,
+        1634
+      ],
+      "1107618": [
+        30152,
+        68,
+        68,
+        -356
+      ],
+      "1109314": [
+        53764,
+        68,
+        68,
+        6407
+      ],
+      "1112124": [
+        2788,
+        16,
+        16,
+        32
+      ],
+      "1112527": [
+        43680,
+        68,
+        68,
+        3539
+      ],
+      "1113221": [
+        2788,
+        8,
+        8,
+        273
+      ],
+      "1113392": [
+        31428,
+        68,
+        68,
+        -1573
+      ],
+      "1114249": [
+        2788,
+        8,
+        8,
+        -299
+      ],
+      "1117475": [
+        31496,
+        68,
+        68,
+        -3602
+      ],
+      "1120347": [
+        2788,
+        8,
+        8,
+        264
+      ],
+      "1120415": [
+        24824,
+        68,
+        68,
+        -507
+      ],
+      "1120875": [
+        47780,
+        68,
+        68,
+        4475
+      ],
+      "1124903": [
+        34548,
+        68,
+        68,
+        -3051
+      ],
+      "1124927": [
+        47784,
+        68,
+        68,
+        4902
+      ],
+      "1126236": [
+        54592,
+        68,
+        68,
+        3821
+      ],
+      "1126408": [
+        45856,
+        68,
+        68,
+        4270
+      ],
+      "1127741": [
+        46212,
+        68,
+        68,
+        -3239
+      ],
+      "1127777": [
+        56868,
+        68,
+        68,
+        3434
+      ],
+      "1128424": [
+        23632,
+        68,
+        68,
+        1653
+      ],
+      "1129025": [
+        39568,
+        68,
+        68,
+        1389
+      ],
+      "1129681": [
+        2788,
+        4,
+        4,
+        562
+      ],
+      "113814": [
+        35536,
+        68,
+        68,
+        -1249
+      ],
+      "117721": [
+        2788,
+        16,
+        16,
+        129
+      ],
+      "118855": [
+        2788,
+        8,
+        8,
+        138
+      ],
+      "121872": [
+        30872,
+        68,
+        68,
+        -1740
+      ],
+      "124716": [
+        2788,
+        8,
+        8,
+        256
+      ],
+      "126524": [
+        2788,
+        16,
+        16,
+        -236
+      ],
+      "127774": [
+        2788,
+        12,
+        12,
+        218
+      ],
+      "130118": [
+        43372,
+        68,
+        68,
+        2019
+      ],
+      "132631": [
+        2788,
+        8,
+        8,
+        -329
+      ],
+      "141642": [
+        2788,
+        8,
+        8,
+        -14
+      ],
+      "144357": [
+        2788,
+        8,
+        8,
+        293
+      ],
+      "145039": [
+        2788,
+        8,
+        8,
+        -377
+      ],
+      "151721": [
+        2788,
+        12,
+        12,
+        57
+      ],
+      "152325": [
+        2788,
+        12,
+        12,
+        -11
+      ],
+      "157513": [
+        30948,
+        68,
+        68,
+        1743
+      ],
+      "158362": [
+        27496,
+        68,
+        68,
+        673
+      ],
+      "159272": [
+        59580,
+        68,
+        68,
+        -3822
+      ],
+      "160196": [
+        29212,
+        68,
+        68,
+        1605
+      ],
+      "160222": [
+        55680,
+        68,
+        68,
+        7502
+      ],
+      "172329": [
+        2788,
+        12,
+        12,
+        -254
+      ],
+      "174502": [
+        2788,
+        12,
+        12,
+        -367
+      ],
+      "175360": [
+        55608,
+        68,
+        68,
+        2999
+      ],
+      "175678": [
+        23664,
+        68,
+        68,
+        -2648
+      ],
+      "178482": [
+        50996,
+        68,
+        68,
+        474
+      ],
+      "179338": [
+        2788,
+        8,
+        8,
+        282
+      ],
+      "18153": [
+        2788,
+        12,
+        12,
+        -35
+      ],
+      "182830": [
+        2788,
+        12,
+        12,
+        -208
+      ],
+      "185646": [
+        58672,
+        68,
+        68,
+        -3176
+      ],
+      "185689": [
+        2788,
+        12,
+        12,
+        207
+      ],
+      "187285": [
+        39420,
+        68,
+        68,
+        -1343
+      ],
+      "191692": [
+        2788,
+        12,
+        12,
+        -69
+      ],
+      "192611": [
+        52016,
+        68,
+        68,
+        -5032
+      ],
+      "193319": [
+        2788,
+        8,
+        8,
+        -295
+      ],
+      "194586": [
+        2788,
+        12,
+        12,
+        199
+      ],
+      "194651": [
+        2788,
+        12,
+        12,
+        224
+      ],
+      "196280": [
+        2788,
+        8,
+        8,
+        117
+      ],
+      "201766": [
+        33636,
+        68,
+        68,
+        3405
+      ],
+      "202822": [
+        2788,
+        8,
+        8,
+        -244
+      ],
+      "203674": [
+        2788,
+        8,
+        8,
+        197
+      ],
+      "20486": [
+        50112,
+        68,
+        68,
+        -5738
+      ],
+      "205964": [
+        2788,
+        12,
+        12,
+        -32
+      ],
+      "207364": [
+        2788,
+        8,
+        8,
+        223
+      ],
+      "208707": [
+        40064,
+        68,
+        68,
+        -288
+      ],
+      "215369": [
+        44388,
+        68,
+        68,
+        -1441
+      ],
+      "217237": [
+        34380,
+        68,
+        68,
+        1188
+      ],
+      "217275": [
+        2788,
+        8,
+        8,
+        12
+      ],
+      "218800": [
+        35496,
+        68,
+        68,
+        -3350
+      ],
+      "220873": [
+        30732,
+        68,
+        68,
+        393
+      ],
+      "223239": [
+        2788,
+        12,
+        12,
+        -459
+      ],
+      "224272": [
+        42272,
+        68,
+        68,
+        1338
+      ],
+      "226309": [
+        23784,
+        68,
+        68,
+        -1641
+      ],
+      "229879": [
+        45636,
+        68,
+        68,
+        1632
+      ],
+      "231271": [
+        2788,
+        12,
+        12,
+        79
+      ],
+      "236349": [
+        2788,
+        12,
+        12,
+        35
+      ],
+      "24268": [
+        2788,
+        12,
+        12,
+        -15
+      ],
+      "248230": [
+        2788,
+        8,
+        8,
+        245
+      ],
+      "252767": [
+        35284,
+        68,
+        68,
+        1065
+      ],
+      "253242": [
+        45968,
+        68,
+        68,
+        -88
+      ],
+      "253695": [
+        26124,
+        68,
+        68,
+        -844
+      ],
+      "254406": [
+        2788,
+        12,
+        12,
+        -173
+      ],
+      "255756": [
+        2788,
+        8,
+        8,
+        -91
+      ],
+      "256142": [
+        2788,
+        8,
+        8,
+        -6
+      ],
+      "259846": [
+        2788,
+        8,
+        8,
+        10
+      ],
+      "260511": [
+        2788,
+        8,
+        8,
+        225
+      ],
+      "261066": [
+        2788,
+        12,
+        12,
+        -53
+      ],
+      "263700": [
+        2788,
+        8,
+        8,
+        204
+      ],
+      "264283": [
+        2788,
+        8,
+        8,
+        18
+      ],
+      "264778": [
+        2788,
+        12,
+        12,
+        61
+      ],
+      "266836": [
+        43316,
+        68,
+        68,
+        1101
+      ],
+      "268386": [
+        52768,
+        68,
+        68,
+        533
+      ],
+      "273103": [
+        47320,
+        68,
+        68,
+        -4328
+      ],
+      "274239": [
+        2788,
+        16,
+        16,
+        -13
+      ],
+      "275170": [
+        2788,
+        12,
+        12,
+        -93
+      ],
+      "278070": [
+        30872,
+        68,
+        68,
+        -1746
+      ],
+      "278095": [
+        26848,
+        68,
+        68,
+        2150
+      ],
+      "280328": [
+        2788,
+        8,
+        8,
+        180
+      ],
+      "284282": [
+        2788,
+        8,
+        8,
+        -23
+      ],
+      "285069": [
+        2788,
+        12,
+        12,
+        -41
+      ],
+      "285873": [
+        2788,
+        8,
+        8,
+        65
+      ],
+      "292766": [
+        2788,
+        8,
+        8,
+        7
+      ],
+      "293169": [
+        50572,
+        68,
+        68,
+        2004
+      ],
+      "301160": [
+        2788,
+        12,
+        12,
+        -17
+      ],
+      "301504": [
+        2788,
+        8,
+        8,
+        165
+      ],
+      "301978": [
+        2788,
+        4,
+        4,
+        26
+      ],
+      "302459": [
+        2788,
+        12,
+        12,
+        -79
+      ],
+      "303511": [
+        51084,
+        68,
+        68,
+        -5312
+      ],
+      "303651": [
+        48720,
+        68,
+        68,
+        -5342
+      ],
+      "309545": [
+        2788,
+        12,
+        12,
+        459
+      ],
+      "311665": [
+        53292,
+        68,
+        68,
+        717
+      ],
+      "312836": [
+        2788,
+        8,
+        8,
+        -34
+      ],
+      "314223": [
+        2788,
+        8,
+        8,
+        275
+      ],
+      "317219": [
+        2788,
+        8,
+        8,
+        119
+      ],
+      "319130": [
+        2788,
+        12,
+        12,
+        -302
+      ],
+      "322959": [
+        2788,
+        12,
+        12,
+        22
+      ],
+      "328051": [
+        2788,
+        12,
+        12,
+        -206
+      ],
+      "329284": [
+        48004,
+        68,
+        68,
+        742
+      ],
+      "330329": [
+        2788,
+        8,
+        8,
+        -70
+      ],
+      "332281": [
+        2788,
+        8,
+        8,
+        84
+      ],
+      "333311": [
+        2788,
+        8,
+        8,
+        295
+      ],
+      "336571": [
+        2788,
+        8,
+        8,
+        -74
+      ],
+      "338537": [
+        2788,
+        12,
+        12,
+        -278
+      ],
+      "338956": [
+        2788,
+        16,
+        16,
+        173
+      ],
+      "339978": [
+        2788,
+        8,
+        8,
+        -259
+      ],
+      "340524": [
+        21344,
+        68,
+        68,
+        -2320
+      ],
+      "342623": [
+        31088,
+        68,
+        68,
+        -2406
+      ],
+      "345038": [
+        38936,
+        68,
+        68,
+        -3915
+      ],
+      "345486": [
+        44980,
+        68,
+        68,
+        1591
+      ],
+      "34575": [
+        32440,
+        68,
+        68,
+        -341
+      ],
+      "349734": [
+        55708,
+        68,
+        68,
+        -1437
+      ],
+      "350732": [
+        41596,
+        68,
+        68,
+        4207
+      ],
+      "35222": [
+        2788,
+        12,
+        12,
+        -201
+      ],
+      "352557": [
+        2788,
+        8,
+        8,
+        227
+      ],
+      "354025": [
+        52256,
+        68,
+        68,
+        -1621
+      ],
+      "354616": [
+        44472,
+        68,
+        68,
+        -5852
+      ],
+      "355051": [
+        2788,
+        8,
+        8,
+        -306
+      ],
+      "358352": [
+        2788,
+        4,
+        4,
+        42
+      ],
+      "362475": [
+        41268,
+        68,
+        68,
+        -1601
+      ],
+      "366489": [
+        2788,
+        8,
+        8,
+        -261
+      ],
+      "367075": [
+        42308,
+        68,
+        68,
+        -1338
+      ],
+      "369122": [
+        2788,
+        4,
+        4,
+        353
+      ],
+      "369175": [
+        50364,
+        68,
+        68,
+        3621
+      ],
+      "375462": [
+        38796,
+        68,
+        68,
+        1414
+      ],
+      "377602": [
+        51388,
+        68,
+        68,
+        3778
+      ],
+      "378807": [
+        2788,
+        12,
+        12,
+        -126
+      ],
+      "382585": [
+        45972,
+        68,
+        68,
+        3862
+      ],
+      "387007": [
+        25892,
+        68,
+        68,
+        -867
+      ],
+      "387531": [
+        37096,
+        68,
+        68,
+        638
+      ],
+      "389371": [
+        2788,
+        4,
+        4,
+        284
+      ],
+      "392417": [
+        38096,
+        68,
+        68,
+        3841
+      ],
+      "392877": [
+        2788,
+        8,
+        8,
+        14
+      ],
+      "394144": [
+        2788,
+        12,
+        12,
+        168
+      ],
+      "394282": [
+        2788,
+        8,
+        8,
+        -197
+      ],
+      "395318": [
+        40608,
+        68,
+        68,
+        -1530
+      ],
+      "396251": [
+        51864,
+        68,
+        68,
+        4342
+      ],
+      "397007": [
+        26180,
+        68,
+        68,
+        -911
+      ],
+      "401420": [
+        33392,
+        68,
+        68,
+        -2885
+      ],
+      "401852": [
+        33088,
+        68,
+        68,
+        -4010
+      ],
+      "416310": [
+        36056,
+        68,
+        68,
+        906
+      ],
+      "417642": [
+        2788,
+        12,
+        12,
+        -37
+      ],
+      "420544": [
+        42960,
+        68,
+        68,
+        1421
+      ],
+      "421042": [
+        2788,
+        12,
+        12,
+        28
+      ],
+      "422532": [
+        20508,
+        68,
+        68,
+        1766
+      ],
+      "422720": [
+        2788,
+        8,
+        8,
+        26
+      ],
+      "427454": [
+        2788,
+        12,
+        12,
+        -80
+      ],
+      "428222": [
+        2788,
+        8,
+        8,
+        -180
+      ],
+      "429973": [
+        2788,
+        12,
+        12,
+        232
+      ],
+      "430303": [
+        30928,
+        68,
+        68,
+        1745
+      ],
+      "430436": [
+        51288,
+        68,
+        68,
+        -6187
+      ],
+      "434020": [
+        46728,
+        68,
+        68,
+        -3296
+      ],
+      "435877": [
+        39576,
+        68,
+        68,
+        1389
+      ],
+      "436628": [
+        2788,
+        8,
+        8,
+        19
+      ],
+      "438023": [
+        2788,
+        12,
+        12,
+        155
+      ],
+      "439906": [
+        50956,
+        68,
+        68,
+        6632
+      ],
+      "443352": [
+        36048,
+        68,
+        68,
+        -1235
+      ],
+      "443508": [
+        46316,
+        68,
+        68,
+        -4582
+      ],
+      "443938": [
+        23632,
+        68,
+        68,
+        -1653
+      ],
+      "444136": [
+        22916,
+        68,
+        68,
+        -875
+      ],
+      "444701": [
+        2788,
+        16,
+        16,
+        -15
+      ],
+      "446310": [
+        27480,
+        68,
+        68,
+        -257
+      ],
+      "446608": [
+        48624,
+        68,
+        68,
+        -2415
+      ],
+      "450121": [
+        35272,
+        68,
+        68,
+        3274
+      ],
+      "450394": [
+        47464,
+        68,
+        68,
+        1360
+      ],
+      "451403": [
+        26092,
+        68,
+        68,
+        837
+      ],
+      "451580": [
+        42024,
+        68,
+        68,
+        -2690
+      ],
+      "453316": [
+        29212,
+        68,
+        68,
+        2582
+      ],
+      "453438": [
+        2788,
+        8,
+        8,
+        159
+      ],
+      "458810": [
+        50200,
+        68,
+        68,
+        936
+      ],
+      "458978": [
+        2788,
+        8,
+        8,
+        79
+      ],
+      "460926": [
+        25720,
+        68,
+        68,
+        -1516
+      ],
+      "462906": [
+        39748,
+        68,
+        68,
+        -4061
+      ],
+      "463051": [
+        28528,
+        68,
+        68,
+        1967
+      ],
+      "469407": [
+        45772,
+        68,
+        68,
+        -1643
+      ],
+      "470606": [
+        30036,
+        68,
+        68,
+        1195
+      ],
+      "471903": [
+        22420,
+        68,
+        68,
+        -2407
+      ],
+      "473233": [
+        54336,
+        68,
+        68,
+        -2811
+      ],
+      "475071": [
+        43152,
+        68,
+        68,
+        -512
+      ],
+      "477548": [
+        28376,
+        68,
+        68,
+        227
+      ],
+      "478001": [
+        35968,
+        68,
+        68,
+        -1253
+      ],
+      "482635": [
+        32576,
+        68,
+        68,
+        -3565
+      ],
+      "483118": [
+        2788,
+        12,
+        12,
+        126
+      ],
+      "483895": [
+        2788,
+        12,
+        12,
+        -77
+      ],
+      "484201": [
+        43584,
+        68,
+        68,
+        1361
+      ],
+      "486090": [
+        37892,
+        68,
+        68,
+        -1364
+      ],
+      "488386": [
+        2788,
+        8,
+        8,
+        103
+      ],
+      "490797": [
+        2788,
+        12,
+        12,
+        -26
+      ],
+      "492476": [
+        2788,
+        12,
+        12,
+        74
+      ],
+      "49370": [
+        2788,
+        12,
+        12,
+        97
+      ],
+      "495430": [
+        2788,
+        4,
+        4,
+        141
+      ],
+      "496401": [
+        47044,
+        68,
+        68,
+        -1058
+      ],
+      "50317": [
+        2788,
+        8,
+        8,
+        379
+      ],
+      "505200": [
+        26744,
+        68,
+        68,
+        843
+      ],
+      "506756": [
+        2788,
+        4,
+        4,
+        -400
+      ],
+      "509974": [
+        44828,
+        68,
+        68,
+        -922
+      ],
+      "51186": [
+        2788,
+        8,
+        8,
+        -4
+      ],
+      "515616": [
+        2788,
+        16,
+        16,
+        -166
+      ],
+      "517410": [
+        2788,
+        12,
+        12,
+        -269
+      ],
+      "518952": [
+        30468,
+        68,
+        68,
+        -64
+      ],
+      "520008": [
+        2788,
+        16,
+        16,
+        -173
+      ],
+      "521524": [
+        2788,
+        4,
+        4,
+        379
+      ],
+      "524242": [
+        45400,
+        68,
+        68,
+        -1630
+      ],
+      "524641": [
+        38680,
+        68,
+        68,
+        3923
+      ],
+      "524758": [
+        26068,
+        68,
+        68,
+        -1847
+      ],
+      "525750": [
+        47656,
+        68,
+        68,
+        -5142
+      ],
+      "526702": [
+        31084,
+        68,
+        68,
+        2407
+      ],
+      "527833": [
+        32648,
+        68,
+        68,
+        2425
+      ],
+      "527879": [
+        2788,
+        12,
+        12,
+        -170
+      ],
+      "528414": [
+        2788,
+        12,
+        12,
+        -6
+      ],
+      "530160": [
+        2788,
+        12,
+        12,
+        278
+      ],
+      "535033": [
+        2788,
+        12,
+        12,
+        -106
+      ],
+      "538540": [
+        52252,
+        68,
+        68,
+        -1807
+      ],
+      "544311": [
+        37028,
+        68,
+        68,
+        -4478
+      ],
+      "544893": [
+        52068,
+        68,
+        68,
+        -3099
+      ],
+      "545489": [
+        30996,
+        68,
+        68,
+        1737
+      ],
+      "550463": [
+        2788,
+        8,
+        8,
+        -190
+      ],
+      "550704": [
+        2788,
+        8,
+        8,
+        -171
+      ],
+      "552692": [
+        2788,
+        8,
+        8,
+        -227
+      ],
+      "553851": [
+        39832,
+        68,
+        68,
+        -1133
+      ],
+      "557288": [
+        33832,
+        68,
+        68,
+        -1509
+      ],
+      "557869": [
+        2788,
+        12,
+        12,
+        227
+      ],
+      "559884": [
+        58072,
+        68,
+        68,
+        226
+      ],
+      "560097": [
+        2788,
+        12,
+        12,
+        -76
+      ],
+      "561491": [
+        2788,
+        12,
+        12,
+        201
+      ],
+      "562086": [
+        24124,
+        68,
+        68,
+        259
+      ],
+      "563808": [
+        56988,
+        68,
+        68,
+        2660
+      ],
+      "564968": [
+        2788,
+        20,
+        20,
+        74
+      ],
+      "565933": [
+        2788,
+        12,
+        12,
+        115
+      ],
+      "573999": [
+        36016,
+        68,
+        68,
+        -1676
+      ],
+      "574039": [
+        2788,
+        8,
+        8,
+        175
+      ],
+      "574196": [
+        2788,
+        8,
+        8,
+        -160
+      ],
+      "574351": [
+        21324,
+        68,
+        68,
+        -2315
+      ],
+      "575234": [
+        25760,
+        68,
+        68,
+        645
+      ],
+      "575387": [
+        2788,
+        12,
+        12,
+        -423
+      ],
+      "575929": [
+        32588,
+        68,
+        68,
+        2200
+      ],
+      "579732": [
+        2788,
+        12,
+        12,
+        64
+      ],
+      "584365": [
+        2788,
+        8,
+        8,
+        -308
+      ],
+      "584583": [
+        39604,
+        68,
+        68,
+        -1391
+      ],
+      "585786": [
+        2788,
+        12,
+        12,
+        -160
+      ],
+      "585959": [
+        2788,
+        16,
+        16,
+        -110
+      ],
+      "586488": [
+        2788,
+        8,
+        8,
+        -414
+      ],
+      "588365": [
+        39236,
+        68,
+        68,
+        -3099
+      ],
+      "588819": [
+        2788,
+        12,
+        12,
+        -210
+      ],
+      "588960": [
+        26800,
+        68,
+        68,
+        2149
+      ],
+      "589073": [
+        2788,
+        8,
+        8,
+        -129
+      ],
+      "589473": [
+        31380,
+        68,
+        68,
+        3195
+      ],
+      "591085": [
+        59748,
+        68,
+        68,
+        4264
+      ],
+      "591633": [
+        35676,
+        68,
+        68,
+        3674
+      ],
+      "592471": [
+        21956,
+        68,
+        68,
+        857
+      ],
+      "594202": [
+        58696,
+        68,
+        68,
+        -4857
+      ],
+      "595284": [
+        23340,
+        68,
+        68,
+        -2522
+      ],
+      "599597": [
+        38936,
+        68,
+        68,
+        -3874
+      ],
+      "606083": [
+        38028,
+        68,
+        68,
+        -395
+      ],
+      "607242": [
+        32880,
+        68,
+        68,
+        2008
+      ],
+      "608760": [
+        2788,
+        12,
+        12,
+        -133
+      ],
+      "608952": [
+        39308,
+        68,
+        68,
+        910
+      ],
+      "609516": [
+        46980,
+        68,
+        68,
+        -1697
+      ],
+      "610170": [
+        45240,
+        68,
+        68,
+        4380
+      ],
+      "610968": [
+        41184,
+        68,
+        68,
+        -1228
+      ],
+      "616167": [
+        48424,
+        68,
+        68,
+        3475
+      ],
+      "618111": [
+        40656,
+        68,
+        68,
+        -2996
+      ],
+      "619213": [
+        2788,
+        12,
+        12,
+        -97
+      ],
+      "624222": [
+        32656,
+        68,
+        68,
+        -1236
+      ],
+      "62426": [
+        2788,
+        8,
+        8,
+        222
+      ],
+      "62485": [
+        2788,
+        8,
+        8,
+        243
+      ],
+      "625097": [
+        53416,
+        68,
+        68,
+        -5193
+      ],
+      "625179": [
+        20216,
+        68,
+        68,
+        1474
+      ],
+      "626328": [
+        2788,
+        12,
+        12,
+        161
+      ],
+      "628491": [
+        35292,
+        68,
+        68,
+        259
+      ],
+      "630112": [
+        56700,
+        68,
+        68,
+        2149
+      ],
+      "635387": [
+        21332,
+        68,
+        68,
+        -2317
+      ],
+      "636516": [
+        2788,
+        8,
+        8,
+        45
+      ],
+      "636766": [
+        2788,
+        8,
+        8,
+        68
+      ],
+      "637051": [
+        32812,
+        68,
+        68,
+        -2381
+      ],
+      "638910": [
+        40608,
+        68,
+        68,
+        -1067
+      ],
+      "64041": [
+        40204,
+        68,
+        68,
+        -139
+      ],
+      "640851": [
+        2788,
+        8,
+        8,
+        -210
+      ],
+      "642397": [
+        2788,
+        8,
+        8,
+        229
+      ],
+      "642647": [
+        31824,
+        68,
+        68,
+        3304
+      ],
+      "644325": [
+        2788,
+        12,
+        12,
+        -307
+      ],
+      "646514": [
+        2788,
+        12,
+        12,
+        -102
+      ],
+      "648779": [
+        32540,
+        68,
+        68,
+        -3564
+      ],
+      "649495": [
+        2788,
+        8,
+        8,
+        373
+      ],
+      "649774": [
+        2788,
+        12,
+        12,
+        -25
+      ],
+      "650821": [
+        44744,
+        68,
+        68,
+        58
+      ],
+      "651941": [
+        2788,
+        8,
+        8,
+        143
+      ],
+      "653506": [
+        54628,
+        68,
+        68,
+        -5109
+      ],
+      "653957": [
+        2788,
+        16,
+        16,
+        -87
+      ],
+      "658652": [
+        33916,
+        68,
+        68,
+        -2707
+      ],
+      "662724": [
+        28876,
+        68,
+        68,
+        880
+      ],
+      "662990": [
+        2788,
+        8,
+        8,
+        284
+      ],
+      "664990": [
+        2788,
+        12,
+        12,
+        233
+      ],
+      "670060": [
+        2788,
+        8,
+        8,
+        362
+      ],
+      "670865": [
+        2788,
+        8,
+        8,
+        9
+      ],
+      "671462": [
+        36120,
+        68,
+        68,
+        -2629
+      ],
+      "673235": [
+        42032,
+        68,
+        68,
+        3882
+      ],
+      "673953": [
+        2788,
+        8,
+        8,
+        22
+      ],
+      "676941": [
+        45660,
+        68,
+        68,
+        1640
+      ],
+      "677768": [
+        46720,
+        68,
+        68,
+        4069
+      ],
+      "678255": [
+        2788,
+        8,
+        8,
+        -311
+      ],
+      "678358": [
+        2788,
+        12,
+        12,
+        -130
+      ],
+      "680388": [
+        2788,
+        8,
+        8,
+        -328
+      ],
+      "680550": [
+        2788,
+        8,
+        8,
+        -105
+      ],
+      "683433": [
+        2788,
+        8,
+        8,
+        303
+      ],
+      "684075": [
+        2788,
+        12,
+        12,
+        311
+      ],
+      "686408": [
+        2788,
+        12,
+        12,
+        72
+      ],
+      "687602": [
+        46172,
+        68,
+        68,
+        4962
+      ],
+      "688445": [
+        2788,
+        8,
+        8,
+        2
+      ],
+      "696221": [
+        2788,
+        4,
+        4,
+        147
+      ],
+      "696775": [
+        56568,
+        68,
+        68,
+        2208
+      ],
+      "697271": [
+        30896,
+        68,
+        68,
+        1746
+      ],
+      "699680": [
+        35096,
+        68,
+        68,
+        3003
+      ],
+      "700510": [
+        56944,
+        68,
+        68,
+        3440
+      ],
+      "701609": [
+        41596,
+        68,
+        68,
+        3673
+      ],
+      "702070": [
+        39592,
+        68,
+        68,
+        1392
+      ],
+      "702829": [
+        2788,
+        4,
+        4,
+        -156
+      ],
+      "704349": [
+        43016,
+        68,
+        68,
+        912
+      ],
+      "706154": [
+        2788,
+        4,
+        4,
+        -46
+      ],
+      "707050": [
+        2788,
+        8,
+        8,
+        -26
+      ],
+      "711752": [
+        2788,
+        8,
+        8,
+        -379
+      ],
+      "715628": [
+        21940,
+        68,
+        68,
+        -92
+      ],
+      "71654": [
+        2788,
+        12,
+        12,
+        -161
+      ],
+      "716887": [
+        2788,
+        12,
+        12,
+        21
+      ],
+      "718069": [
+        58868,
+        68,
+        68,
+        -3208
+      ],
+      "718857": [
+        59712,
+        68,
+        68,
+        -335
+      ],
+      "722042": [
+        39672,
+        68,
+        68,
+        -517
+      ],
+      "722565": [
+        44312,
+        68,
+        68,
+        -4168
+      ],
+      "727181": [
+        52004,
+        68,
+        68,
+        -5412
+      ],
+      "729018": [
+        2788,
+        8,
+        8,
+        -99
+      ],
+      "730029": [
+        2788,
+        4,
+        4,
+        348
+      ],
+      "730130": [
+        2788,
+        12,
+        12,
+        -168
+      ],
+      "730467": [
+        45588,
+        68,
+        68,
+        -1629
+      ],
+      "730536": [
+        53208,
+        68,
+        68,
+        5224
+      ],
+      "738726": [
+        49892,
+        68,
+        68,
+        380
+      ],
+      "741271": [
+        2788,
+        16,
+        16,
+        -105
+      ],
+      "741645": [
+        2788,
+        8,
+        8,
+        170
+      ],
+      "744675": [
+        2788,
+        12,
+        12,
+        32
+      ],
+      "747047": [
+        35132,
+        68,
+        68,
+        -3541
+      ],
+      "747289": [
+        51664,
+        68,
+        68,
+        -17
+      ],
+      "751631": [
+        35080,
+        68,
+        68,
+        -1214
+      ],
+      "755054": [
+        52136,
+        68,
+        68,
+        328
+      ],
+      "755170": [
+        36856,
+        68,
+        68,
+        -3789
+      ],
+      "757624": [
+        27192,
+        68,
+        68,
+        1559
+      ],
+      "759134": [
+        2788,
+        12,
+        12,
+        102
+      ],
+      "760926": [
+        2788,
+        12,
+        12,
+        -42
+      ],
+      "764517": [
+        2788,
+        12,
+        12,
+        243
+      ],
+      "76541": [
+        25964,
+        68,
+        68,
+        2818
+      ],
+      "766428": [
+        2788,
+        8,
+        8,
+        -390
+      ],
+      "766885": [
+        27168,
+        68,
+        68,
+        1420
+      ],
+      "767973": [
+        32592,
+        68,
+        68,
+        2389
+      ],
+      "769552": [
+        21332,
+        68,
+        68,
+        2317
+      ],
+      "770957": [
+        2788,
+        8,
+        8,
+        -268
+      ],
+      "771119": [
+        44328,
+        68,
+        68,
+        -313
+      ],
+      "774533": [
+        46588,
+        68,
+        68,
+        -4733
+      ],
+      "779319": [
+        53388,
+        68,
+        68,
+        5199
+      ],
+      "781496": [
+        2788,
+        12,
+        12,
+        229
+      ],
+      "784623": [
+        30924,
+        68,
+        68,
+        1738
+      ],
+      "785128": [
+        2788,
+        8,
+        8,
+        -16
+      ],
+      "785731": [
+        31716,
+        68,
+        68,
+        2310
+      ],
+      "796741": [
+        2788,
+        8,
+        8,
+        -175
+      ],
+      "797832": [
+        2788,
+        8,
+        8,
+        55
+      ],
+      "799716": [
+        38764,
+        68,
+        68,
+        -1851
+      ],
+      "801544": [
+        2788,
+        8,
+        8,
+        149
+      ],
+      "802097": [
+        2788,
+        8,
+        8,
+        176
+      ],
+      "803662": [
+        46872,
+        68,
+        68,
+        -1158
+      ],
+      "804863": [
+        28180,
+        68,
+        68,
+        -2486
+      ],
+      "805335": [
+        47748,
+        68,
+        68,
+        1766
+      ],
+      "806212": [
+        2788,
+        8,
+        8,
+        -73
+      ],
+      "808394": [
+        2788,
+        8,
+        8,
+        347
+      ],
+      "808676": [
+        41296,
+        68,
+        68,
+        -3705
+      ],
+      "809072": [
+        41748,
+        68,
+        68,
+        -2696
+      ],
+      "809176": [
+        35504,
+        68,
+        68,
+        -3679
+      ],
+      "812147": [
+        25156,
+        68,
+        68,
+        578
+      ],
+      "812947": [
+        2788,
+        8,
+        8,
+        -85
+      ],
+      "813838": [
+        2788,
+        8,
+        8,
+        414
+      ],
+      "814305": [
+        2788,
+        16,
+        16,
+        110
+      ],
+      "814990": [
+        2788,
+        16,
+        16,
+        19
+      ],
+      "818539": [
+        50552,
+        68,
+        68,
+        8015
+      ],
+      "819165": [
+        2788,
+        12,
+        12,
+        -115
+      ],
+      "821574": [
+        2788,
+        12,
+        12,
+        17
+      ],
+      "821887": [
+        23720,
+        68,
+        68,
+        -1658
+      ],
+      "822267": [
+        2788,
+        8,
+        8,
+        -117
+      ],
+      "824233": [
+        2788,
+        12,
+        12,
+        423
+      ],
+      "824370": [
+        45996,
+        68,
+        68,
+        1393
+      ],
+      "825282": [
+        2788,
+        8,
+        8,
+        160
+      ],
+      "826783": [
+        2788,
+        12,
+        12,
+        -207
+      ],
+      "830962": [
+        2788,
+        8,
+        8,
+        111
+      ],
+      "831171": [
+        35712,
+        68,
+        68,
+        -743
+      ],
+      "831928": [
+        42436,
+        68,
+        68,
+        1346
+      ],
+      "836494": [
+        43608,
+        68,
+        68,
+        -3195
+      ],
+      "837174": [
+        31908,
+        68,
+        68,
+        1135
+      ],
+      "838017": [
+        2788,
+        12,
+        12,
+        -177
+      ],
+      "839468": [
+        30804,
+        68,
+        68,
+        -539
+      ],
+      "840330": [
+        59560,
+        68,
+        68,
+        -2165
+      ],
+      "843312": [
+        26288,
+        68,
+        68,
+        896
+      ],
+      "846756": [
+        34328,
+        68,
+        68,
+        -1181
+      ],
+      "847051": [
+        2788,
+        12,
+        12,
+        350
+      ],
+      "847927": [
+        2788,
+        16,
+        16,
+        58
+      ],
+      "848983": [
+        2788,
+        12,
+        12,
+        34
+      ],
+      "850209": [
+        2788,
+        8,
+        8,
+        322
+      ],
+      "851301": [
+        30996,
+        68,
+        68,
+        -2175
+      ],
+      "851417": [
+        32424,
+        68,
+        68,
+        3568
+      ],
+      "854877": [
+        2788,
+        12,
+        12,
+        275
+      ],
+      "859927": [
+        41504,
+        68,
+        68,
+        -1171
+      ],
+      "860230": [
+        33372,
+        68,
+        68,
+        -394
+      ],
+      "862913": [
+        2788,
+        12,
+        12,
+        -197
+      ],
+      "863456": [
+        21324,
+        68,
+        68,
+        -2317
+      ],
+      "864913": [
+        31092,
+        68,
+        68,
+        -2406
+      ],
+      "868569": [
+        2788,
+        8,
+        8,
+        426
+      ],
+      "871921": [
+        2788,
+        12,
+        12,
+        269
+      ],
+      "872013": [
+        23920,
+        68,
+        68,
+        -1663
+      ],
+      "873637": [
+        39240,
+        68,
+        68,
+        -3126
+      ],
+      "873789": [
+        2788,
+        8,
+        8,
+        258
+      ],
+      "876776": [
+        2788,
+        12,
+        12,
+        139
+      ],
+      "879035": [
+        2788,
+        8,
+        8,
+        -19
+      ],
+      "879281": [
+        33368,
+        68,
+        68,
+        235
+      ],
+      "880539": [
+        34916,
+        68,
+        68,
+        -1201
+      ],
+      "886455": [
+        2788,
+        12,
+        12,
+        -113
+      ],
+      "887053": [
+        2788,
+        12,
+        12,
+        -1
+      ],
+      "888490": [
+        57616,
+        68,
+        68,
+        -6102
+      ],
+      "891420": [
+        49052,
+        68,
+        68,
+        -3974
+      ],
+      "893428": [
+        34332,
+        68,
+        68,
+        2502
+      ],
+      "895157": [
+        2788,
+        4,
+        4,
+        188
+      ],
+      "897775": [
+        45708,
+        68,
+        68,
+        1645
+      ],
+      "898379": [
+        52452,
+        68,
+        68,
+        3510
+      ],
+      "899211": [
+        30156,
+        68,
+        68,
+        1310
+      ],
+      "903407": [
+        57304,
+        68,
+        68,
+        2248
+      ],
+      "903922": [
+        2788,
+        12,
+        12,
+        265
+      ],
+      "906745": [
+        34376,
+        68,
+        68,
+        638
+      ],
+      "906910": [
+        2788,
+        12,
+        12,
+        -243
+      ],
+      "908209": [
+        2788,
+        8,
+        8,
+        -64
+      ],
+      "908812": [
+        2788,
+        12,
+        12,
+        36
+      ],
+      "909265": [
+        40704,
+        68,
+        68,
+        1384
+      ],
+      "910457": [
+        26356,
+        68,
+        68,
+        -851
+      ],
+      "912875": [
+        2788,
+        8,
+        8,
+        -22
+      ],
+      "913894": [
+        52012,
+        68,
+        68,
+        2727
+      ],
+      "914206": [
+        26984,
+        68,
+        68,
+        1475
+      ],
+      "917301": [
+        2788,
+        12,
+        12,
+        26
+      ],
+      "918464": [
+        2788,
+        12,
+        12,
+        140
+      ],
+      "919171": [
+        32700,
+        68,
+        68,
+        819
+      ],
+      "922189": [
+        39584,
+        68,
+        68,
+        -1389
+      ],
+      "924449": [
+        2788,
+        12,
+        12,
+        -340
+      ],
+      "924478": [
+        47940,
+        68,
+        68,
+        -374
+      ],
+      "924837": [
+        27552,
+        68,
+        68,
+        -267
+      ],
+      "928874": [
+        2788,
+        16,
+        16,
+        -137
+      ],
+      "929095": [
+        39652,
+        68,
+        68,
+        1393
+      ],
+      "930761": [
+        34988,
+        68,
+        68,
+        -2821
+      ],
+      "934459": [
+        2788,
+        8,
+        8,
+        386
+      ],
+      "935167": [
+        2788,
+        8,
+        8,
+        -475
+      ],
+      "935194": [
+        34672,
+        68,
+        68,
+        -1215
+      ],
+      "937846": [
+        2788,
+        8,
+        8,
+        -179
+      ],
+      "939624": [
+        2788,
+        12,
+        12,
+        179
+      ],
+      "940881": [
+        30968,
+        68,
+        68,
+        352
+      ],
+      "941693": [
+        2788,
+        8,
+        8,
+        228
+      ],
+      "943221": [
+        2788,
+        8,
+        8,
+        -218
+      ],
+      "948055": [
+        38396,
+        68,
+        68,
+        -336
+      ],
+      "948736": [
+        53124,
+        68,
+        68,
+        5526
+      ],
+      "949665": [
+        2788,
+        16,
+        16,
+        112
+      ],
+      "952975": [
+        21812,
+        68,
+        68,
+        81
+      ],
+      "954817": [
+        2788,
+        12,
+        12,
+        -229
+      ],
+      "962146": [
+        26760,
+        68,
+        68,
+        843
+      ],
+      "962161": [
+        2788,
+        8,
+        8,
+        -401
+      ],
+      "964280": [
+        2788,
+        8,
+        8,
+        -163
+      ],
+      "964296": [
+        2788,
+        4,
+        4,
+        -174
+      ],
+      "972260": [
+        2788,
+        16,
+        16,
+        64
+      ],
+      "972261": [
+        50700,
+        68,
+        68,
+        1314
+      ],
+      "974292": [
+        47016,
+        68,
+        68,
+        1190
+      ],
+      "974790": [
+        2788,
+        4,
+        4,
+        -155
+      ],
+      "976834": [
+        45144,
+        68,
+        68,
+        -1607
+      ],
+      "977125": [
+        39584,
+        68,
+        68,
+        3914
+      ],
+      "979123": [
+        2788,
+        8,
+        8,
+        -76
+      ],
+      "979372": [
+        39948,
+        68,
+        68,
+        -2939
+      ],
+      "979871": [
+        2788,
+        12,
+        12,
+        -131
+      ],
+      "982913": [
+        26252,
+        68,
+        68,
+        -874
+      ],
+      "989148": [
+        19896,
+        68,
+        68,
+        -12
+      ],
+      "99035": [
+        2788,
+        8,
+        8,
+        61
+      ],
+      "992470": [
+        2788,
+        8,
+        8,
+        378
+      ],
+      "996289": [
+        2788,
+        8,
+        8,
+        371
+      ],
+      "996898": [
+        51812,
+        68,
+        68,
+        -5067
+      ],
+      "997017": [
+        34464,
+        68,
+        68,
+        1198
+      ],
+      "997942": [
+        2788,
+        8,
+        8,
+        23
+      ]
+    },
+    "long_diagonal": "All represented descriptor IDs of absolute drift (68,68) with period 6605 to 60000, plus period 35592 at any spatially eligible drift. One numbered representative per ID.",
+    "period_2788": "All represented descriptor IDs at period 2788 with equal nonzero drift components divisible by 4 and at least 201 edges per (4,4) spatial tile.",
+    "representative_numbers": {
+      "1003116": 455508412,
+      "1003300": 455629623,
+      "1004808": 456694511,
+      "1005675": 457231424,
+      "1010586": 460882319,
+      "1011913": 461668628,
+      "1012664": 462180263,
+      "1014965": 463740448,
+      "101558": 15463130,
+      "1017884": 465791508,
+      "1019039": 466557695,
+      "1020531": 467600696,
+      "1021028": 467902371,
+      "1021971": 468542112,
+      "1023549": 469515396,
+      "1025242": 470375717,
+      "1025738": 470681052,
+      "1026408": 471076133,
+      "1029403": 472974203,
+      "1032981": 475384040,
+      "1033980": 476061957,
+      "1034529": 476397355,
+      "1035178": 476843461,
+      "1037413": 478212911,
+      "1037787": 478428292,
+      "1040447": 480269559,
+      "104170": 16025948,
+      "1042280": 481598576,
+      "1042492": 481777061,
+      "1043586": 482403815,
+      "1043935": 482616748,
+      "1046222": 484190541,
+      "1047692": 485063599,
+      "1048442": 485529067,
+      "1051992": 487545437,
+      "1052045": 487573520,
+      "1055262": 489823855,
+      "1055600": 490089548,
+      "1057586": 491460522,
+      "1059055": 492596111,
+      "1059718": 493043850,
+      "1059992": 493247551,
+      "1061033": 494016237,
+      "1063467": 495519632,
+      "1069821": 500067271,
+      "1070665": 500680900,
+      "1071884": 501512058,
+      "1072723": 502072187,
+      "1073285": 502430993,
+      "1077731": 504909996,
+      "1079017": 505669743,
+      "1081412": 507246192,
+      "1081879": 507520352,
+      "1083392": 508527587,
+      "1083829": 508818080,
+      "1085364": 509771467,
+      "1085627": 509892387,
+      "113814": 18091301,
+      "117721": 19079791,
+      "118855": 19376527,
+      "121872": 20178186,
+      "124716": 20869091,
+      "126524": 21289760,
+      "127774": 21652335,
+      "130118": 22334351,
+      "132631": 23073300,
+      "141642": 25518940,
+      "144357": 26275199,
+      "145039": 26478976,
+      "151721": 28457820,
+      "152325": 28667690,
+      "157513": 30153461,
+      "158362": 30388525,
+      "159272": 30655812,
+      "160196": 30939893,
+      "160222": 30947311,
+      "172329": 34033872,
+      "174502": 34626080,
+      "175360": 34889466,
+      "175678": 34998852,
+      "178482": 35831388,
+      "179338": 36126707,
+      "18153": 1092773,
+      "182830": 37243013,
+      "185646": 38111813,
+      "185689": 38129103,
+      "187285": 38669605,
+      "191692": 40130360,
+      "192611": 40402052,
+      "193319": 40658192,
+      "194586": 41077551,
+      "194651": 41098983,
+      "196280": 41613511,
+      "201766": 43352955,
+      "202822": 43745488,
+      "203674": 44034739,
+      "20486": 1313348,
+      "205964": 44893859,
+      "207364": 45405999,
+      "208707": 45893283,
+      "215369": 48297029,
+      "217237": 49017562,
+      "217275": 49026575,
+      "218800": 49577092,
+      "220873": 50287258,
+      "223239": 50868480,
+      "224272": 51217134,
+      "226309": 51925164,
+      "229879": 53211866,
+      "231271": 53697370,
+      "236349": 55530330,
+      "24268": 1728739,
+      "248230": 60070335,
+      "252767": 61793628,
+      "253242": 61945871,
+      "253695": 62131493,
+      "254406": 62457144,
+      "255756": 62943285,
+      "256142": 63045187,
+      "259846": 64357236,
+      "260511": 64589711,
+      "261066": 64822952,
+      "263700": 65655583,
+      "264283": 65863235,
+      "264778": 66031416,
+      "266836": 66617951,
+      "268386": 67017735,
+      "273103": 68615300,
+      "274239": 69020323,
+      "275170": 69336140,
+      "278070": 70509834,
+      "278095": 70514327,
+      "280328": 71282991,
+      "284282": 72975587,
+      "285069": 73309152,
+      "285873": 73595555,
+      "292766": 76437255,
+      "293169": 76595027,
+      "301160": 79989475,
+      "301504": 80145357,
+      "301978": 80315335,
+      "302459": 80520357,
+      "303511": 80952452,
+      "303651": 81005124,
+      "309545": 83349247,
+      "311665": 83943122,
+      "312836": 84352163,
+      "314223": 84920959,
+      "317219": 86218618,
+      "319130": 87100488,
+      "322959": 88861168,
+      "328051": 91283717,
+      "329284": 91855523,
+      "330329": 92248896,
+      "332281": 93080519,
+      "333311": 93559535,
+      "336571": 95143224,
+      "338537": 96118304,
+      "338956": 96318411,
+      "339978": 96744128,
+      "340524": 96994452,
+      "342623": 98027716,
+      "345038": 99122308,
+      "345486": 99349210,
+      "34575": 2947619,
+      "349734": 100947087,
+      "350732": 101237627,
+      "35222": 3047988,
+      "352557": 101923967,
+      "354025": 102508248,
+      "354616": 102732296,
+      "355051": 102876032,
+      "358352": 104362827,
+      "362475": 106171685,
+      "366489": 107939092,
+      "367075": 108166417,
+      "369122": 108969391,
+      "369175": 108980459,
+      "375462": 111932122,
+      "377602": 113010239,
+      "378807": 113456840,
+      "382585": 115316203,
+      "387007": 117354668,
+      "387531": 117504331,
+      "389371": 118286079,
+      "392417": 119666107,
+      "392877": 119898996,
+      "394144": 120543837,
+      "394282": 120591692,
+      "395318": 121070792,
+      "396251": 121439099,
+      "397007": 121690284,
+      "401420": 129894980,
+      "401852": 136579652,
+      "416310": 124973411,
+      "417642": 125640592,
+      "420544": 126822842,
+      "421042": 127018723,
+      "422532": 127583965,
+      "422720": 127663683,
+      "427454": 129743380,
+      "428222": 130043600,
+      "429973": 130690287,
+      "430303": 130816757,
+      "430436": 130871816,
+      "434020": 132245569,
+      "435877": 132903642,
+      "436628": 133163141,
+      "438023": 133611100,
+      "439906": 134172599,
+      "443352": 135531813,
+      "443508": 135620352,
+      "443938": 135811244,
+      "444136": 135894661,
+      "444701": 136129187,
+      "446310": 136846789,
+      "446608": 137001221,
+      "450121": 138540475,
+      "450394": 138661015,
+      "451403": 139195098,
+      "451580": 139283872,
+      "453316": 140166877,
+      "453438": 140237173,
+      "458810": 142651055,
+      "458978": 142724602,
+      "460926": 143742021,
+      "462906": 144784516,
+      "463051": 144869085,
+      "469407": 148114725,
+      "470606": 148763354,
+      "471903": 149423252,
+      "473233": 150089900,
+      "475071": 150937901,
+      "477548": 152062925,
+      "478001": 152309029,
+      "482635": 154762372,
+      "483118": 154978615,
+      "483895": 155280662,
+      "484201": 155438231,
+      "486090": 156503333,
+      "488386": 157764759,
+      "490797": 159128453,
+      "492476": 957161,
+      "49370": 5097301,
+      "495430": 31694755,
+      "496401": 41535235,
+      "50317": 5233903,
+      "505200": 160166618,
+      "506756": 160962560,
+      "509974": 162549458,
+      "51186": 5367640,
+      "515616": 165430690,
+      "517410": 166222608,
+      "518952": 166929978,
+      "520008": 167341108,
+      "521524": 167829471,
+      "524242": 169086245,
+      "524641": 169313147,
+      "524758": 169365676,
+      "525750": 169886808,
+      "526702": 170407739,
+      "527833": 171063995,
+      "527879": 171095186,
+      "528414": 171422298,
+      "530160": 172317151,
+      "535033": 175119644,
+      "538540": 177081637,
+      "544311": 180437320,
+      "544893": 180757539,
+      "545489": 181148405,
+      "550463": 184029394,
+      "550704": 184140128,
+      "552692": 185033008,
+      "553851": 185640284,
+      "557288": 187688202,
+      "557869": 188015743,
+      "559884": 189146986,
+      "560097": 189270940,
+      "561491": 190152139,
+      "562086": 190555802,
+      "563808": 191581148,
+      "564968": 192276700,
+      "565933": 192825579,
+      "573999": 197472428,
+      "574039": 197499799,
+      "574196": 197583984,
+      "574351": 197657748,
+      "575234": 198160685,
+      "575387": 198222080,
+      "575929": 198568171,
+      "579732": 200691363,
+      "584365": 202520192,
+      "584583": 202640677,
+      "585786": 203188357,
+      "585959": 203277730,
+      "586488": 203469056,
+      "588365": 204489640,
+      "588819": 204681496,
+      "588960": 204732055,
+      "589073": 204783708,
+      "589473": 204981115,
+      "591085": 205775327,
+      "591633": 206095227,
+      "592471": 206580590,
+      "594202": 207635368,
+      "595284": 208143508,
+      "599597": 210509344,
+      "606083": 214235683,
+      "607242": 214893515,
+      "608760": 215748773,
+      "608952": 215868764,
+      "609516": 216127621,
+      "610170": 216493903,
+      "610968": 216918290,
+      "616167": 219532703,
+      "618111": 220685380,
+      "619213": 221395114,
+      "624222": 224529701,
+      "62426": 7380095,
+      "62485": 7390143,
+      "625097": 225131652,
+      "625179": 225187774,
+      "626328": 225942109,
+      "628491": 226978965,
+      "630112": 228017005,
+      "635387": 231212180,
+      "636516": 231865116,
+      "636766": 232015661,
+      "637051": 232245444,
+      "638910": 233297162,
+      "64041": 7678172,
+      "640851": 234422944,
+      "642397": 235127807,
+      "642647": 235237111,
+      "644325": 236086340,
+      "646514": 237314470,
+      "648779": 238648452,
+      "649495": 239026163,
+      "649774": 239146585,
+      "650821": 239799523,
+      "651941": 240485567,
+      "653506": 241384580,
+      "653957": 241640748,
+      "658652": 244172100,
+      "662724": 246656837,
+      "662990": 246832799,
+      "664990": 247942959,
+      "670060": 251034527,
+      "670865": 251468378,
+      "671462": 251716296,
+      "673235": 252511099,
+      "673953": 252869171,
+      "676941": 254538458,
+      "677768": 254948287,
+      "678255": 255217792,
+      "678358": 255268628,
+      "680388": 256270336,
+      "680550": 256367392,
+      "683433": 258009983,
+      "684075": 258407418,
+      "686408": 259790351,
+      "687602": 260293499,
+      "688445": 260701763,
+      "696221": 264581311,
+      "696775": 264813171,
+      "697271": 265034485,
+      "699680": 266174943,
+      "700510": 266483535,
+      "701609": 266947295,
+      "702070": 267121370,
+      "702829": 267400216,
+      "704349": 267972909,
+      "706154": 268692536,
+      "707050": 269104952,
+      "711752": 271590160,
+      "715628": 273666738,
+      "71654": 8938914,
+      "716887": 274424668,
+      "718069": 275067052,
+      "718857": 275528997,
+      "722042": 277258970,
+      "722565": 277560452,
+      "727181": 280444036,
+      "729018": 281470864,
+      "730029": 282062655,
+      "730130": 282109346,
+      "730467": 282332453,
+      "730536": 282379131,
+      "738726": 286968666,
+      "741271": 288563804,
+      "741645": 288821135,
+      "744675": 290650460,
+      "747047": 292191364,
+      "747289": 292354595,
+      "751631": 294915365,
+      "755054": 297103580,
+      "755170": 297172100,
+      "757624": 298588917,
+      "759134": 299556441,
+      "760926": 300602949,
+      "764517": 302535919,
+      "76541": 9960299,
+      "766428": 303706144,
+      "766885": 303980371,
+      "767973": 304625467,
+      "769552": 305658731,
+      "770957": 306475808,
+      "771119": 306599260,
+      "774533": 308837508,
+      "779319": 311739259,
+      "781496": 313290575,
+      "784623": 315366133,
+      "785128": 315677989,
+      "785731": 316151742,
+      "796741": 322850928,
+      "797832": 323479900,
+      "799716": 324814242,
+      "801544": 326016931,
+      "802097": 326360922,
+      "803662": 327279080,
+      "804863": 328058180,
+      "805335": 328324019,
+      "806212": 328881436,
+      "808394": 330249151,
+      "808676": 330382468,
+      "809072": 330697108,
+      "809176": 330775684,
+      "812147": 332378413,
+      "812947": 332878960,
+      "813838": 333401855,
+      "814305": 333593181,
+      "814990": 333919580,
+      "818539": 335410111,
+      "819165": 335656724,
+      "821574": 336947399,
+      "821887": 337137836,
+      "822267": 337348357,
+      "824233": 338648831,
+      "824370": 338718444,
+      "825282": 339286927,
+      "826783": 340199216,
+      "830962": 343031525,
+      "831171": 343167203,
+      "831928": 343694035,
+      "836494": 346865972,
+      "837174": 347327639,
+      "838017": 347955618,
+      "839468": 348841605,
+      "840330": 349441317,
+      "843312": 351517091,
+      "846756": 353635621,
+      "847051": 353883071,
+      "847927": 354470582,
+      "848983": 355282341,
+      "850209": 356187855,
+      "851301": 356860997,
+      "851417": 356942715,
+      "854877": 359546343,
+      "859927": 362906994,
+      "860230": 363133475,
+      "862913": 365054740,
+      "863456": 365429908,
+      "864913": 366463172,
+      "868569": 368779135,
+      "871921": 370648303,
+      "872013": 370692268,
+      "873637": 371760168,
+      "873789": 371883855,
+      "876776": 373979847,
+      "879035": 375569989,
+      "879281": 375772984,
+      "880539": 376704293,
+      "886455": 380919008,
+      "887053": 381390696,
+      "888490": 382333448,
+      "891420": 384466052,
+      "893428": 385817911,
+      "895157": 386911715,
+      "897775": 388756186,
+      "898379": 389167803,
+      "899211": 389804762,
+      "903407": 392807797,
+      "903922": 393194287,
+      "906745": 395114827,
+      "906910": 395247920,
+      "908209": 396166492,
+      "908812": 396546932,
+      "909265": 396869189,
+      "910457": 397675813,
+      "912875": 399214364,
+      "913894": 399845242,
+      "914206": 400038645,
+      "917301": 401914204,
+      "918464": 402580691,
+      "919171": 402845624,
+      "922189": 403967269,
+      "924449": 405043264,
+      "924478": 405062516,
+      "924837": 405282245,
+      "928874": 407479608,
+      "929095": 407630554,
+      "930761": 408709652,
+      "934459": 410778239,
+      "935167": 411083776,
+      "935194": 411097260,
+      "937846": 412846213,
+      "939624": 414051275,
+      "940881": 414855898,
+      "941693": 415333882,
+      "943221": 416268704,
+      "948055": 419373357,
+      "948736": 419677051,
+      "949665": 420277549,
+      "952975": 422587725,
+      "954817": 423732336,
+      "962146": 428602074,
+      "962161": 428609808,
+      "964280": 429943896,
+      "964296": 429948980,
+      "972260": 435076677,
+      "972261": 435076389,
+      "974292": 436029354,
+      "974790": 436252560,
+      "976834": 437521701,
+      "977125": 437748603,
+      "979123": 439095495,
+      "979372": 439296832,
+      "979871": 439628656,
+      "982913": 441716005,
+      "989148": 446081244,
+      "99035": 14875299,
+      "992470": 448517599,
+      "996289": 451146623,
+      "996898": 451574916,
+      "997017": 451670746,
+      "997942": 452315335
+    }
+  }
+}

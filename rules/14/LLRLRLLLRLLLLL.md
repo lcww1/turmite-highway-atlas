@@ -11,7 +11,9 @@
 
 Every 1,812 moves the ant advances **(+2, +2)** in (east, north) coordinates. The orange path is one period. Open and filled circles mark the start and finish of each panel.
 
-**Earlier escape flag.** The volunteer project flagged escape in April 2019 and left the period undetermined. This certificate supplies the period and proves continued translation. [Langton’s Ant Project · rule 16,107, ID 1](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=16107&fields=895)
+**Rule determination. Earlier escape flag.** The volunteer project flagged escape in April 2019 and left the period undetermined. This certificate supplies the period and proves continued translation. [Langton’s Ant Project · rule 16,107, ID 1](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=16107&fields=895)
+
+**Drawing.** Unassessed. **Ordered traversal.** Unassessed. The earlier source records escape only. Shape priority for this rule is unassessed.
 
 **Proof.** Survey certificate. The first full event above passes the forward-ray check from a blank replay. [Proof records](../../data/proof-records.json) · [Verification method](../../METHODS.md) · [Every departure of one period](../../data/traces/LLRLRLLLRLLLLL.csv)
 

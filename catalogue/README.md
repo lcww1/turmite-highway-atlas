@@ -1,6 +1,6 @@
 # Rule catalogue
 
-Each rule opens its plate, onset steps, proof and prior-art sources. Browse by length or explore the [apparently novel determinations](apparently-novel.md).
+Each rule opens its plate, onset steps, proof and sources for its determination and geometry. [Read the shape review](../SHAPES.md). Browse by length or explore the [apparently novel determinations](apparently-novel.md).
 
 | Letters | Rules | Browse |
 |---:|---:|---|

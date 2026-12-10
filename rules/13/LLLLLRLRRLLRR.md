@@ -11,9 +11,9 @@
 
 Every 324 moves the ant advances **(-2, +2)** in (east, north) coordinates. The orange path is one period. Open and filled circles mark the start and finish of each panel.
 
-**Apparently novel.** No earlier blank-start highway determination for this literal word or its mirror was located in the sources reviewed. [Volunteer rule 6,560 · ID 0](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=6560&fields=895)
+**Rule determination. Apparently novel.** No earlier blank-start highway determination for this literal word or its mirror was located in the sources reviewed. [Volunteer rule 6,560 · ID 0](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=6560&fields=895)
 
-The November 2026 geometry review found no matching ordered path in the volunteer comparisons for period 324. Priority remains open. [Geometry source](https://langtonsant.es/downloads.php)
+**Drawing.** Earlier footprint. **Ordered traversal.** Apparently new traversal. Langton’s Ant Project recorded rule 15,688,224 on 2020-11-14. Its 324-move highway covers exactly the same lattice edges. The 324-move traversal here has a different turn order. No earlier match for its ordered turns was found in the reviewed sources. [Earlier numbered rule](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=15688224&fields=895) [Shape comparison and scope](../../SHAPES.md)
 
 **Proof.** Survey certificate. The first full event above passes the forward-ray check from a blank replay. [Proof records](../../data/proof-records.json) · [Verification method](../../METHODS.md) · [Every departure of one period](../../data/traces/LLLLLRLRRLLRR.csv)
 

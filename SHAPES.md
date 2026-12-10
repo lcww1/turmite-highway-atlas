@@ -1,0 +1,55 @@
+# Which highway shapes appear to be new?
+
+Of the twelve rules reviewed here, **4** have an earlier example of the same ordered traversal and **7** have an earlier drawing with a different traversal. The only apparently new drawing is the highway of **`LLRLLLLRLLRLLRRR`**. Its path begins repeating after **126,542,106 moves** and advances eight cells west and eight south every **2,788 moves**. All twelve literal blank-start highway determinations remain apparently novel in the sources checked.
+
+A **drawing** (or footprint) is the set of unit lattice edges covered by the repeating highway, ignoring how often the ant uses an edge. An **ordered traversal** records every turn in time order. We allow translation, square-grid rotations and reflections, and any starting step within the repeating cycle. Reversing time is a different traversal unless its forward turn sequence independently matches. The drawing excludes the transient path and the background colours.
+
+| Atlas rule | Period (moves) | Drawing | Ordered traversal | Earlier volunteer rule | Its period |
+|---|---:|---|---|---|---:|
+| [LLRLLLLRLLRLLRRL](rules/16/LLRLLLLRLLRLLRRL.md) | 228 | Earlier footprint | Earlier traversal | [1,598,596](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=1598596&fields=895) | 228 |
+| [LLRLLLLRLRLLLRLL](rules/16/LLRLLLLRLRLLLRLL.md) | 268 | Earlier footprint | Earlier traversal | [107,356,804](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=107356804&fields=895) | 268 |
+| [LLLLLRLRRLLRR](rules/13/LLLLLRLRRLLRR.md) | 324 | Earlier footprint | Apparently new traversal | [15,688,224](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=15688224&fields=895) | 324 |
+| [LLRLLLLRLRL](rules/11/LLRLLLLRLRL.md) | 332 | Earlier footprint | Earlier traversal | [38,412,932](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=38412932&fields=895) | 332 |
+| [LLRLLLLLLRLLLR](rules/14/LLRLLLLLLRLLLR.md) | 396 | Earlier footprint | Apparently new traversal | [109,126,148](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=109126148&fields=895) | 396 |
+| [LLRLLLLLLLRLLLLR](rules/16/LLRLLLLLLLRLLLLR.md) | 440 | Earlier footprint | Apparently new traversal | [3,530,107](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=3530107&fields=895) | 332 |
+| [LLRLLLLRLLRRRL](rules/14/LLRLLLLRLLRRRL.md) | 500 | Earlier footprint | Apparently new traversal | [299,492,219](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=299492219&fields=895) | 500 |
+| [LLLRLLRRLRLLLRLR](rules/16/LLLRLLRRLRLLLRLR.md) | 1,440 | Earlier footprint | Apparently new traversal | [1,596,727](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=1596727&fields=895) | 1,440 |
+| [LLRLLLLRLLRLRR](rules/14/LLRLLLLRLLRLRR.md) | 1,888 | Earlier footprint | Earlier traversal | [295,619,451](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=295619451&fields=895) | 1,888 |
+| [LLRLLLLRLLRLLRRR](rules/16/LLRLLLLRLLRLLRRR.md) | 2,788 | Apparently new footprint | Apparently new traversal | None found | — |
+| [LLRLLLLRLLRRRR](rules/14/LLRLLLLRLLRRRR.md) | 6,244 | Earlier footprint | Apparently new traversal | [81,707,899](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=81707899&fields=895) | 6,244 |
+| [LLRLLLLRLLRRRRLL](rules/16/LLRLLLLRLLRRRRLL.md) | 35,592 | Earlier footprint | Apparently new traversal | [478,428,292](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=478428292&fields=895) | 35,156 |
+
+## How two rules draw the same highway
+
+![Two aligned drawings of a repeating highway, coloured by the number of times each edge is used. The 440-move rule revisits more edges eight or more times.](data/shape-review/shared-edges.png)
+
+The two strips have the same 74 distinct unit edges per spatial repeat, which runs two cells along each axis. Volunteer rule 3,530,107 traverses them in 332 moves. The atlas rule `LLRLLLLLLLRLLLLR` takes 440. Colour counts passes over an edge in either direction. Seven repeating tiles are shown in a common orientation. [440-move atlas record](rules/16/LLRLLLLLLLRLLLLR.md) · [332-move volunteer record](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=3530107&fields=895)
+
+The largest period in the table has an earlier drawing too. Volunteer rule 478,428,292 was recorded on 29 August 2026. It advances 68 cells along each axis in 35,156 moves. The atlas rule covers the same 6,605 unit edges per spatial repeat in 35,592 moves. [Atlas record](rules/16/LLRLLLLRLLRRRRLL.md) · [Earlier volunteer record](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=478428292&fields=895)
+
+## Searches and evidence
+
+**Volunteer records.** We screened 1,131,111 two-dimensional highway descriptors and 3,133,633 signed visit-count histograms from Langton’s Ant Project. We joined the eligible descriptors to the June 2023, September 2026 and November 2026 blank-start maps, the largest of which contains 510 million numbered rules. Every credited example has both a dated source assignment and a fresh blank-start replay certifying its period. The dated sources record the highway assignment. The geometric comparisons were made for this edition. [Langton’s Ant Project downloads](https://langtonsant.es/downloads.php) · [Snapshot digests and search counts](data/shape-review/search.json)
+
+**Order of moves.** A potential match can report any integer multiple of the atlas cycle if its displacement and winding scale accordingly. Both mirror signs were included. We then checked the turns required at each raw departure count on the advancing path. In a copy far beyond the finite transient, that count is fixed by preceding departures within the copy and preceding translated copies. This supplies a necessary opening of the candidate’s periodically repeated rule. For a positive result we compared the actual primitive turn strings under cyclic shift and reflection. Period 1,440 illustrates the distinction. All 712 compatible rules in the November map and 81 additional live entries certified a different traversal. Some have the exact same signed visit-count histogram. [Period-1,440 assessment](rules/16/LLLRLLRRLRLLLRLR.md) · [Ordered-path screening tool](tools/scan_shape_sources.py)
+
+**Drawing.** We projected unit edges onto one repeating spatial strip and reduced it to its shortest lattice translation. We compared complete edge sets under grid symmetries and translations, allowing different periods and travel speeds. A second implementation checks each credited pair in a common spatial repeat of the two paths. Period, winding and the visit-count histogram can all differ for identical drawings. [Comparison code](tools/shape_geometry.py) · [Independent witness checker](tools/verify_shapes.py)
+
+**Other published collections.** We compared 566 explicit cycles in Tim McNamara’s seed table and checked his 4,083-row census, positive rectangle certificates and larger-board rechecks for candidate ordered paths. We also compared all 182 atlas traces against the reviewed shapes. With Victor Lutfalla’s GL_ant v2 we screened the published rule programs at every background phase, including the single-R family, for ordered-path compatibility. We compared the actual drawings of 379 fixed and parameterized examples (widget parameters 0–32 and single-R family indices through 16). [McNamara’s ordered cycles](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv) · [McNamara’s census](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/research-outputs/data-papers/rule-census/rule_census.csv) · [Lutfalla’s GL_ant archive](https://zenodo.org/records/15382075) · [Reproduce both source comparisons](tools/check_published_examples.py)
+
+**Search limits.** “Apparently new” means that no earlier example was found in the specified sources. For drawings, the volunteer dumps contain descriptors and visit counts, so they cannot be compared edge for edge without a rule or trace. We replayed additional examples across different periods, including 522 spatially eligible rules of up to 16 letters with reported periods through 20,000 and 536 representatives selected from the 510-million map for the period-2,788 and large diagonal comparisons. This is a sampled footprint search. Earlier unclassified escapes, other finite seeds, longer rules and further parameter values can supply additional examples. The project’s own previous Field Atlas publications are credited as provenance. [Volunteer replay samples](data/shape-review/spatial-replays.csv.gz) · [Earlier project records](SOURCES.md#earlier-public-records-from-this-project)
+
+For the 2,788-move drawing we also tested 6,120 prefix-selected candidate records. We selected numbered rules sharing the first twelve letters or their mirror, with a geometrically eligible displacement and period at most 60,000. [Search details](data/shape-review/search.json) · [Compared cycles](data/shape-review/related-replays.csv.gz)
+
+The catalogue uses **Earlier rule report** for 3,228 entries where the cited source determines the same blank-start path or its proved family. The separate geometry review covers the 25 apparently novel determinations. The one remaining rule has an earlier escape flag and an unassessed shape.
+
+## Reproduce a comparison
+
+The assessment table identifies the earlier numbered rule, source date, archived map date, certified probe step, and the cyclic alignment for exact traversals. The compressed CSVs contain the actual turns from the volunteer replays. In the replay output, the first number is a certified sample step. The rule cards give the exact onsets of the atlas rules. [All 25 assessments](data/shape-review/assessments.csv) · [Volunteer comparisons](data/shape-review/volunteer-replays.csv.gz)
+
+```sh
+python3 tools/verify_shapes.py
+c++ -O3 -std=c++17 tools/shape_replay.cpp -o shape_replay
+python3 tools/verify_shapes.py --replay ./shape_replay
+python3 tools/verify_shapes.py --check-sample
+```

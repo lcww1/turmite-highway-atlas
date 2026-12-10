@@ -11,7 +11,9 @@
 
 Every 78 moves the ant advances **(-1, +1)** in (east, north) coordinates. The orange path is one period. Open and filled circles mark the start and finish of each panel.
 
-**Previously reported.** The volunteer rule map assigns this literal start (or its whole-word mirror) to highway 246 by June 2023. [Langton’s Ant Project · rule 2,732, highway 246](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=2732&fields=895) · [McNamara · rectangle certificate](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-decider/results/decide_all.csv#L2241)
+**Rule determination. Previously reported.** The volunteer rule map assigns this literal start (or its whole-word mirror) to highway 246 by June 2023. [Langton’s Ant Project · rule 2,732, highway 246](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=2732&fields=895) · [McNamara · rectangle certificate](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-decider/results/decide_all.csv#L2241)
+
+**Drawing.** Earlier rule report. **Ordered traversal.** Earlier rule report. The cited report identifies the same deterministic blank start or a proved opening that fixes its path. This row credits that report for the highway.
 
 **Proof.** Survey certificate. The first full event above passes the forward-ray check from a blank replay. [Proof records](../../data/proof-records.json) · [Verification method](../../METHODS.md) · [Every departure of one period](../../data/traces/LLRRLRLRLRLR.csv)
 

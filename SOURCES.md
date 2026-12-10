@@ -1,6 +1,6 @@
 # Sources and prior reports
 
-Review date: **9 December 2026**. The attribution question is whether somebody had reported a highway for the same blank-start rule. A whole-word L/R complement is a reflection with the same physical clock. Rotating a rule changes which turn is taken on an untouched cell. Finite seeds, cyclic rule rotations and different rules with similar-looking paths need separate evidence.
+Rule determinations were reviewed on **9 December 2026**. The separate shape review was completed on **10 December 2026**. The attribution question is whether somebody had reported a highway for the same blank-start rule. A whole-word L/R complement is a reflection with the same physical clock. Rotating a rule changes which turn is taken on an untouched cell. Finite seeds, cyclic rule rotations and different rules with similar-looking paths need separate evidence.
 
 ## What each assessment means
 
@@ -31,9 +31,7 @@ Two particularly late reports are McNamara’s. The period-832 path begins at 33
 
 ## Rule priority and path geometry
 
-Of the 25 apparently novel rule determinations, 15 came from the survey priority review and ten from the east-frontier collection. The geometry review compared the ordered turn cycles of the fifteen survey cases, allowing a cyclic choice of the first event and a mirror while preserving the order of time. For thirteen cases it identified an earlier volunteer assignment for a different rule whose replay produces the same ordered path. A source link on each of those thirteen cards identifies an example. For period 936, volunteer rule 1,394,507 was already assigned in June 2023. [Period-936 atlas record](rules/15/LLRLRRLRLLRRRLR.md) · [Earlier numbered example](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=1394507&fields=895)
-
-The period-324 and period-1,440 paths had no match in the documented eligible volunteer comparisons. A missing match leaves the priority of the geometry open. The ten east-frontier assessments concern the literal blank starts. [Period 324](rules/13/LLLLLRLRRLLRR.md) · [Period 1,440](rules/16/LLLRLLRRLRLLLRLR.md)
+All 25 apparently novel blank-start determinations now have a separate shape assessment. **17** have an earlier example of the same ordered traversal. **7** more have a verified earlier edge footprint traversed in a different order or at a different speed. One drawing has no earlier match in the compared material. The two comparisons preserve the exact unit lattice edges. A traversal match additionally preserves the order of every turn. Each positive row links the earlier numbered rule. [The twelve newly checked cases and search limits](SHAPES.md) · [All 25 rule and geometry assessments](catalogue/apparently-novel.md)
 
 ## Earlier public records from this project
 

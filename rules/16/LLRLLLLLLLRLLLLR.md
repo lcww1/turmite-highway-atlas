@@ -11,7 +11,9 @@
 
 Every 440 moves the ant advances **(+2, -2)** in (east, north) coordinates. The orange path is one period. Open and filled circles mark the start and finish of each panel.
 
-**Apparently novel.** No earlier blank-start highway determination for this literal word or its mirror was located in the sources reviewed. [Volunteer rule 33,796 · ID 0](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=33796&fields=895)
+**Rule determination. Apparently novel.** No earlier blank-start highway determination for this literal word or its mirror was located in the sources reviewed. [Volunteer rule 33,796 · ID 0](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=33796&fields=895)
+
+**Drawing.** Earlier footprint. **Ordered traversal.** Apparently new traversal. Langton’s Ant Project recorded rule 3,530,107 on 2020-05-29. Its 332-move highway covers exactly the same lattice edges. This rule traverses the drawing in 440 moves per period. No earlier match for its ordered turns was found in the reviewed sources. [Earlier numbered rule](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=3530107&fields=895) [Shape comparison and scope](../../SHAPES.md)
 
 **Proof.** East-frontier theorem. The earlier Lean result excluded any onset through 2,147,483,648 moves. The first full event above passes the forward-ray check from a blank replay. [Proof records](../../data/proof-records.json) · [Verification method](../../METHODS.md) · [Every departure of one period](../../data/traces/LLRLLLLLLLRLLLLR.csv)
 

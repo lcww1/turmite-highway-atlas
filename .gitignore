@@ -3,3 +3,4 @@ __pycache__/
 /replay
 /period.csv
 .DS_Store
+/shape_replay

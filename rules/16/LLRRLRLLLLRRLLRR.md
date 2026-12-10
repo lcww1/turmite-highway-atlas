@@ -11,7 +11,9 @@
 
 Every 108 moves the ant advances **(-2, +2)** in (east, north) coordinates. The orange path is one period. Open and filled circles mark the start and finish of each panel.
 
-**Previously reported.** The volunteer rule map assigns this literal start (or its whole-word mirror) to highway 267 by June 2023. [Langton’s Ant Project · rule 52,268, highway 267](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=52268&fields=895)
+**Rule determination. Previously reported.** The volunteer rule map assigns this literal start (or its whole-word mirror) to highway 267 by June 2023. [Langton’s Ant Project · rule 52,268, highway 267](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=52268&fields=895)
+
+**Drawing.** Earlier rule report. **Ordered traversal.** Earlier rule report. The cited report identifies the same deterministic blank start or a proved opening that fixes its path. This row credits that report for the highway.
 
 **Proof.** Survey certificate. The first full event above passes the forward-ray check from a blank replay. [Proof records](../../data/proof-records.json) · [Verification method](../../METHODS.md) · [Every departure of one period](../../data/traces/LLRRLRLLLLRRLLRR.csv)
 
