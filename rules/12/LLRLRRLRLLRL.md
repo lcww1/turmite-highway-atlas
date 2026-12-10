@@ -1,0 +1,24 @@
+# LLRLRRLRLLRL
+
+![Twelve periods of the period-936 highway and an enlargement of one period](../../images/LLRLRRLRLLRL.png)
+
+| From the blank start | Physical moves |
+|---|---:|
+| First periodic position | 98,841,126 |
+| First periodic position and incoming heading | 98,841,127 |
+| First periodic position, heading and read/write event | 98,841,127 |
+| Least period | 936 |
+
+Every 936 moves the ant advances **(+6, +6)** in (east, north) coordinates.
+
+The position repeats one move before the incoming heading and read colour do. The prior rectangle certificate establishes persistence from move 98,843,934. The blank-start replay locates all three exact onsets.
+
+**Rule determination. Previously reported.** The [Langton’s Ant Project entry](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=2891&fields=895) assigns this word to highway 300. [McNamara’s evidence](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-decider/results/decide_all.csv#L2865) is for the whole-word mirror, `RRLRLLRLRRLR`. Neither the drawing nor the ordered traversal is claimed to be new.
+
+**Proof.** The [atlas replay checker](../../METHODS.md) verifies continuation from the full-event onset, tests the least period and recovers all three onsets. [Proof records](../../data/proof-records.json) · [Every departure of one period](../../data/traces/LLRLRRLRLLRL.csv).
+
+```sh
+./replay LLRLRRLRLLRL 936 6 6 98841127 > period.csv
+```
+
+[Open this rule in the atlas](https://lcww1.github.io/turmite-highway-atlas/#LLRLRRLRLLRL) · [Browse the catalogue](../../catalogue/)

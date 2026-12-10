@@ -119,9 +119,9 @@ def group_page(group):
              f'<a class="shape-plate" href="../index.html#{rep}"><img src="../images/{rep}.png" width="1000" height="470" '
              f'alt="Twelve periods of {rep} and an enlargement of one period"></a>']
     if group["id"] == "a4f247deee76e60d0f997f63f8905374304ac8f6b383148226f248231e0aa473":
-        parts.append('<section><h2>Five ways to cover 24 edges</h2><p>The smallest spatial repeat advances one cell along each axis. '
-                     'Four earlier atlas traversals take 118, 204, 228 and 268 moves per path period. '
-                     'The fifth takes 332 moves and advances two cells east and two south. Its 5-, 10- and 15-letter spellings have distinct colour traces. '
+        parts.append('<section><h2>Ways to cover 24 edges</h2><p>The smallest spatial repeat advances one cell along each axis. '
+                     'Four traversals illustrated before v1.5.0 take 118, 204, 228 and 268 moves per path period. '
+                     'The v1.5.0 addition takes 332 moves and advances two cells east and two south. Its 5-, 10- and 15-letter spellings have distinct colour traces. '
                      + link("../index.html#LLLRL","Inspect the period-332 plate") + '.</p></section>')
     featured_rules = [r for r in rules if r["rule"] in ("LLLLLRLRR", "LLLRLRRRRL")]
     if featured_rules:

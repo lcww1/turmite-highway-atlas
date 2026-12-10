@@ -1,13 +1,13 @@
 # Highway shape index
 
-65 distinct repeating drawings, 147 ordered traversals and 3,289 proved literal rules. Choose a drawing to see the traversals that produce it and the rules for each traversal. [Illustrated index](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Compare the 35,592- and 35,156-move highways](https://lcww1.github.io/turmite-highway-atlas/shapes/66a75acc868aee19a25b.html#comparison) · [All rule-to-traversal memberships](../data/shape-members.csv)
+66 distinct repeating drawings, 149 ordered traversals and 3,291 proved literal rules. Choose a drawing to see the traversals that produce it and the rules for each traversal. [Illustrated index](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Compare the 35,592- and 35,156-move highways](https://lcww1.github.io/turmite-highway-atlas/shapes/66a75acc868aee19a25b.html#comparison) · [All rule-to-traversal memberships](../data/shape-members.csv)
 
 | Drawing | Spatial repeat | Edges per repeat | Traversals | Rules | Representative card |
 |---|---|---:|---:|---:|---|
 | [LR](https://lcww1.github.io/turmite-highway-atlas/shapes/081f1d8c864697fcc351.html) | 2, 2 | 38 | 2 | 51 | [LR](../rules/02/LR.md) |
 | [LLR](https://lcww1.github.io/turmite-highway-atlas/shapes/8b987403172506a00108.html) | 1, 1 | 8 | 8 | 2,732 | [LLR](../rules/03/LLR.md) |
 | [LLRL](https://lcww1.github.io/turmite-highway-atlas/shapes/91bc7006e78512e53b53.html) | 1, 1 | 20 | 4 | 5 | [LLRL](../rules/04/LLRL.md) |
-| [LLLRL](https://lcww1.github.io/turmite-highway-atlas/shapes/a4f247deee76e60d0f99.html) | 1, 1 | 24 | 5 | 7 | [LLLRL](../rules/05/LLLRL.md) |
+| [LLLRL](https://lcww1.github.io/turmite-highway-atlas/shapes/a4f247deee76e60d0f99.html) | 1, 1 | 24 | 6 | 8 | [LLLRL](../rules/05/LLLRL.md) |
 | [LLLLRL](https://lcww1.github.io/turmite-highway-atlas/shapes/035ae847d92c0cd71753.html) | 4, 4 | 105 | 1 | 1 | [LLLLRL](../rules/06/LLLLRL.md) |
 | [LLLRRR](https://lcww1.github.io/turmite-highway-atlas/shapes/3f5a5219d86d703e2752.html) | 1, 1 | 12 | 23 | 230 | [LLLRRR](../rules/06/LLLRRR.md) |
 | [LLRRRL](https://lcww1.github.io/turmite-highway-atlas/shapes/82fd4a140ba5d1c14536.html) | 4, 4 | 155 | 1 | 1 | [LLRRRL](../rules/06/LLRRRL.md) |
@@ -34,6 +34,7 @@
 | [LLRRLRRLRLR](https://lcww1.github.io/turmite-highway-atlas/shapes/f321a5dbff7a5d31b528.html) | 2, 0 | 21 | 2 | 2 | [LLRRLRRLRLR](../rules/11/LLRRLRRLRLR.md) |
 | [LLLLRLLRRLLL](https://lcww1.github.io/turmite-highway-atlas/shapes/605b2f913e2e161a7eda.html) | 2, 2 | 53 | 1 | 1 | [LLLLRLLRRLLL](../rules/12/LLLLRLLRRLLL.md) |
 | [LLRLRRLLRRLR](https://lcww1.github.io/turmite-highway-atlas/shapes/312dcebe0ae24fffd9ae.html) | 2, 2 | 44 | 2 | 2 | [LLRLRRLLRRLR](../rules/12/LLRLRRLLRRLR.md) |
+| [LLRLRRLRLLRL](https://lcww1.github.io/turmite-highway-atlas/shapes/4e61cc32c6e7bdbdbae7.html) | 2, 2 | 89 | 1 | 1 | [LLRLRRLRLLRL](../rules/12/LLRLRRLRLLRL.md) |
 | [LRLRRLRRRLLL](https://lcww1.github.io/turmite-highway-atlas/shapes/de4224c4be986605680a.html) | 3, 1 | 79 | 1 | 1 | [LRLRRLRRRLLL](../rules/12/LRLRRLRRRLLL.md) |
 | [LRRLRLRRLRLL](https://lcww1.github.io/turmite-highway-atlas/shapes/54a7d8592ee3fdb5d157.html) | 2, 2 | 86 | 1 | 1 | [LRRLRLRRLRLL](../rules/12/LRRLRLRRLRLL.md) |
 | [LLLLLRLRRLLRR](https://lcww1.github.io/turmite-highway-atlas/shapes/9adeca99dbc92b95488b.html) | 2, 2 | 40 | 1 | 1 | [LLLLLRLRRLLRR](../rules/13/LLLLLRLRRLLRR.md) |
