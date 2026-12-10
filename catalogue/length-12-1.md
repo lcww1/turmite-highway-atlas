@@ -104,6 +104,8 @@
 | [LLRLLRRRRRRL](../rules/12/LLRLLRRRRRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRLLRRRRRRR](../rules/12/LLRLLRRRRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRLRRLLRRLR](../rules/12/LLRLRRLLRRLR.md) | 96,822,179 | 96,822,182 | 152 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLRLRRLRLLRL](../rules/12/LLRLRRLRLLRL.md) | 98,841,126 | 98,841,127 | 936 | (+6, +6) | Previously reported | Drawing priority unassessed | Traversal priority unassessed |
+| [LLRRLLRRRLRL](../rules/12/LLRRLLRRRLRL.md) | 38,953,220 | 38,957,563 | 118 | (-1, +1) | Previously reported | Drawing priority unassessed | Traversal priority unassessed |
 | [LLRRLRLLLLRR](../rules/12/LLRRLRLLLLRR.md) | 2,744,472 | 2,744,474 | 108 | (-2, +2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRRLRLRLRLR](../rules/12/LLRRLRLRLRLR.md) | 1,840,445 | 1,840,506 | 78 | (-1, +1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRRLRLRRLLL](../rules/12/LLRRLRLRRLLL.md) | 122,430 | 122,448 | 46 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |

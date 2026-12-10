@@ -2,7 +2,7 @@ shape_id,representative,spatial_repeat_major,spatial_repeat_minor,edges_per_repe
 081f1d8c864697fcc3515cf40f74d1bc9694bcbe9de5e6f64544ce15a2ac3115,LR,2,2,38,2,51,104|108,Previously reported drawing,shapes/081f1d8c864697fcc351.html
 8b987403172506a001088fdc79e1205b1975a5975e13e01a3a5667fcda51106f,LLR,1,1,8,8,2732,18|52|68|84|100|116|164|180,Previously reported drawing,shapes/8b987403172506a00108.html
 91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0,LLRL,1,1,20,4,5,78|372|384|452,Previously reported drawing,shapes/91bc7006e78512e53b53.html
-a4f247deee76e60d0f997f63f8905374304ac8f6b383148226f248231e0aa473,LLLRL,1,1,24,5,7,118|204|228|268|332,Previously reported drawing,shapes/a4f247deee76e60d0f99.html
+a4f247deee76e60d0f997f63f8905374304ac8f6b383148226f248231e0aa473,LLLRL,1,1,24,6,8,118|204|228|268|332,Previously reported drawing,shapes/a4f247deee76e60d0f99.html
 035ae847d92c0cd71753827e7b716e911688a286fc6c0e3d3f909434c08d9508,LLLLRL,4,4,105,1,1,988,Previously reported drawing,shapes/035ae847d92c0cd71753.html
 3f5a5219d86d703e2752e9c46d7e4374e274c223afc0faab642833dfc5427513,LLLRRR,1,1,12,23,230,38|42|46|50|58|70|92|98|108|112|124|132|136|144|152|156,Previously reported drawing,shapes/3f5a5219d86d703e2752.html
 82fd4a140ba5d1c1453680a6a71c347c83ed309713ca41c4c83285b2db9d247e,LLRRRL,4,4,155,1,1,896,Previously reported drawing,shapes/82fd4a140ba5d1c14536.html
@@ -29,6 +29,7 @@ d0a959ea968e6001e0d8f424b7a4f94ed74a852b4b76db1832841560142172e2,LLRLLLLRLRL,2,2
 f321a5dbff7a5d31b528b0401d66958014be8cea804ebc14a22218a15ed88301,LLRRLRRLRLR,2,0,21,2,2,108|116,Previously reported drawing,shapes/f321a5dbff7a5d31b528.html
 605b2f913e2e161a7eda4121d03895113fcd8048116459d999043cbc1a32629e,LLLLRLLRRLLL,2,2,53,1,1,404,Previously reported drawing,shapes/605b2f913e2e161a7eda.html
 312dcebe0ae24fffd9aea113eb3ed1f7128a72d92d44efd23bb43d9c2e50b106,LLRLRRLLRRLR,2,2,44,2,2,152|340,Previously reported drawing,shapes/312dcebe0ae24fffd9ae.html
+4e61cc32c6e7bdbdbae79cc9436d4f45b0c71c8074f53817058a8718af49b48d,LLRLRRLRLLRL,2,2,89,1,1,936,Drawing priority unassessed,shapes/4e61cc32c6e7bdbdbae7.html
 de4224c4be986605680a12543e16f927d115dcbf549c953ff15ad6a004a094b2,LRLRRLRRRLLL,3,1,79,1,1,314,Previously reported drawing,shapes/de4224c4be986605680a.html
 54a7d8592ee3fdb5d157fd1bd4235eb2a2808bbd9a0e8f3155aa794288fa03da,LRRLRLRRLRLL,2,2,86,1,1,308,Previously reported drawing,shapes/54a7d8592ee3fdb5d157.html
 9adeca99dbc92b95488b2102a87759e6159d0c6b52c6e003530d7f6f6a229b91,LLLLLRLRRLLRR,2,2,40,1,1,324,Previously reported drawing,shapes/9adeca99dbc92b95488b.html
