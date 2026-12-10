@@ -1,0 +1,239 @@
+{
+  "edition": "v1.5.0",
+  "baseline": "v1.4.0",
+  "period": 332,
+  "displacement": [
+    2,
+    -2
+  ],
+  "certified_from": 8817704939,
+  "path_onset": 8817703943,
+  "pose_onset": 8817703944,
+  "full_onset": 8817704078,
+  "literal_trace_sha256": {
+    "LLLRL": "86587a22edbbbc8f55875f191d42594df690bf5fd8d5226534ef80b2115c8c85",
+    "LLLRLLLLRL": "ac63df184e32c69ea7c954f482e38df40ff9f9fa953bea230a373117aff32ed7",
+    "LLLRLLLLRLLLLRL": "7d3284c89aa1700e6b07d7fc9da08ec2f74c7fc0577a8b68ac43a7310fcfa610"
+  },
+  "plate": "images/LLLRL.png",
+  "mcnamara_report": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRLR.csv#L2",
+  "mcnamara_csv_sha256": "f575b7d8ed022fc493beea8173753eaf9302ca3db4881b4bf28680df79392097",
+  "geometry": {
+    "shape_id": "a4f247deee76e60d0f997f63f8905374304ac8f6b383148226f248231e0aa473",
+    "traversal_id": "cf1e4be461e2ccd0b708a07df7f340188944f801d121eae2c4457bf579eed3b0",
+    "previous_members": [
+      "LLLRRLLR",
+      "LLLRRRL",
+      "LLRRLLR",
+      "LRLLRLL"
+    ],
+    "volunteer_prefix": "LLLRLLLLRLLLLRLLLLRLLLLRLLL",
+    "compatible_ids": [
+      14587,
+      39211
+    ],
+    "numbered_rows": 144,
+    "numbered_prefix_matches": 0,
+    "sample_files": {
+      "related-replays.csv.gz": {
+        "rows": 6120,
+        "possible_periods": 20
+      },
+      "spatial-replays.csv.gz": {
+        "rows": 1058,
+        "possible_periods": 4
+      },
+      "volunteer-replays.csv.gz": {
+        "rows": 1598,
+        "possible_periods": 3
+      }
+    },
+    "mcnamara_seed_rows": 566,
+    "opening_witness": {
+      "site": [
+        1078,
+        -1437
+      ],
+      "copy_phase_turn": [
+        [
+          -2,
+          85,
+          "L"
+        ],
+        [
+          -2,
+          89,
+          "L"
+        ],
+        [
+          -2,
+          93,
+          "L"
+        ],
+        [
+          -2,
+          121,
+          "R"
+        ],
+        [
+          -2,
+          213,
+          "L"
+        ],
+        [
+          -2,
+          217,
+          "L"
+        ],
+        [
+          -2,
+          245,
+          "L"
+        ],
+        [
+          -2,
+          249,
+          "L"
+        ],
+        [
+          -2,
+          253,
+          "R"
+        ],
+        [
+          -2,
+          257,
+          "L"
+        ],
+        [
+          -2,
+          261,
+          "L"
+        ],
+        [
+          -1,
+          5,
+          "L"
+        ],
+        [
+          -1,
+          9,
+          "L"
+        ],
+        [
+          -1,
+          29,
+          "R"
+        ],
+        [
+          -1,
+          33,
+          "L"
+        ],
+        [
+          -1,
+          37,
+          "L"
+        ],
+        [
+          -1,
+          97,
+          "L"
+        ],
+        [
+          -1,
+          101,
+          "L"
+        ],
+        [
+          -1,
+          177,
+          "R"
+        ],
+        [
+          -1,
+          181,
+          "L"
+        ],
+        [
+          -1,
+          185,
+          "L"
+        ],
+        [
+          -1,
+          201,
+          "L"
+        ],
+        [
+          -1,
+          205,
+          "L"
+        ],
+        [
+          -1,
+          209,
+          "R"
+        ],
+        [
+          0,
+          1,
+          "L"
+        ],
+        [
+          0,
+          21,
+          "L"
+        ],
+        [
+          0,
+          25,
+          "L"
+        ]
+      ]
+    }
+  },
+  "compatible_l_first_words_through_length_16": [
+    "LLLRL",
+    "LLLRLLLLRL",
+    "LLLRLLLLRLLLLRL"
+  ],
+  "volunteer_queries": [
+    "https://langtonsant.es/db/rules?data%5B4%5D%5B0%5D=332&data%5B8%5D%5B0%5D=2&data%5B16%5D%5B0%5D=2&data%5B32%5D%5B0%5D=-54&fields=895",
+    "https://langtonsant.es/db/rules?data%5B4%5D%5B0%5D=332&data%5B8%5D%5B0%5D=2&data%5B16%5D%5B0%5D=2&data%5B32%5D%5B0%5D=54&fields=895"
+  ],
+  "review_date": "2026-12-10",
+  "numbered_csv_sha256": "14c3796eaf6e8579efe222957d5c7c8f15bc8f74d010cf0cea498d97846a67e3",
+  "golly": {
+    "version": "5.0",
+    "rule": "LLLRL",
+    "from_blank": {
+      "step": 100000,
+      "head": [
+        -16,
+        -46,
+        2
+      ],
+      "nonzero_cells": 2994,
+      "canonical_sha256": "1731ae30e161a395265da09c18d0fdb7319e95650aa8f7edace32885d88abe46"
+    },
+    "seed": "data/period-332/golly-seed.json",
+    "seed_sha256": "d2acc13afd0634ff3c272ffa77b2252197a1520d5ecc0dcf75a4cb863b6cd5d0",
+    "crop_bounds_xmin_xmax_ymin_ymax": [
+      1077,
+      1089,
+      -1447,
+      -1435
+    ],
+    "continuation": {
+      "step": 8817704742,
+      "head": [
+        1083,
+        -1441,
+        2
+      ],
+      "nonzero_cells": 94,
+      "canonical_sha256": "35dde57b6cab647c449a6cd2732ae202cd3365bcdb855f98134b57fa552fcc33"
+    }
+  }
+}

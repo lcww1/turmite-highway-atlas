@@ -70,6 +70,6 @@ if __name__=="__main__":
     seen=set()
     for row in selected:
         name=row["trace_rule"]
-        if name not in seen:
-            render(name,int(row["least_period"]),int(row["dx"]),int(row["dy"]),ROOT/"images"/(name+".png"))
-            seen.add(name)
+        if row["image"] not in seen:
+            render(name,int(row["least_period"]),int(row["dx"]),int(row["dy"]),ROOT/row["image"])
+            seen.add(row["image"])

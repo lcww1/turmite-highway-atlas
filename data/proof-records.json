@@ -569,6 +569,36 @@
     "trace_sha256": "fd7fc3ebacc7fd5eb778f303f514334acc8e0c517852904649be1a7d3aa53126"
   },
   {
+    "rule": "LLLRL",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 332,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 8817704939,
+    "trace_sha256": "86587a22edbbbc8f55875f191d42594df690bf5fd8d5226534ef80b2115c8c85",
+    "edition": "v1.5.0"
+  },
+  {
+    "rule": "LLLRLLLLRL",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 332,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 8817704939,
+    "trace_sha256": "ac63df184e32c69ea7c954f482e38df40ff9f9fa953bea230a373117aff32ed7",
+    "edition": "v1.5.0"
+  },
+  {
+    "rule": "LLLRLLLLRLLLLRL",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 332,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 8817704939,
+    "trace_sha256": "7d3284c89aa1700e6b07d7fc9da08ec2f74c7fc0577a8b68ac43a7310fcfa610",
+    "edition": "v1.5.0"
+  },
+  {
     "rule": "LLLRLLLR",
     "kind": "Prefix theorem",
     "period": 52,

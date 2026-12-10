@@ -61,3 +61,7 @@ The 30 new plates include ten footprints and fifteen chronological traversals ab
 ## Browse by drawing
 
 The [shape index](catalogue/shapes.md) connects each certified drawing to its ordered traversals and literal rules. The [35,592- and 35,156-move comparison](https://lcww1.github.io/turmite-highway-atlas/shapes/66a75acc868aee19a25b.html#comparison) shows the shared footprint with edge crossing counts and the exact blank-start clocks of both walks.
+
+## The period-332 traversal in v1.5.0
+
+`LLLRL` and its two longer repetitions take 332 moves along a drawing that the earlier atlas covered in 118, 204, 228 or 268 moves. Their shortest spatial repeat contains 24 undirected unit edges. The new trace supplies a fifth order of traversal and brings the atlas to 147 traversals across 65 drawings. The earlier board report already identified the five-letter highway. [Compare the five traversals](https://lcww1.github.io/turmite-highway-atlas/shapes/a4f247deee76e60d0f99.html) · [Ordered-cycle source comparison](SOURCES.md#the-period-332-report-and-drawing)

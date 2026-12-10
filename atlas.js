@@ -22,7 +22,7 @@ function showRule(word) {
     document.title=word+" · Turmite Highway Atlas";
     el("rule-name").textContent=word;
     el("collection").textContent=word.length+"-letter rule";
-    const image="images/"+row.trace_rule+".png";
+    const image=row.image;
     el("plate").src=image;
     el("plate").alt=word+" highway: twelve translated periods and a close view of one period";
     el("full-plate").href=image;
@@ -41,7 +41,11 @@ function showRule(word) {
     el("shape-title").textContent=row.shape_status;
     el("order-title").textContent=row.traversal_status;
     el("shape").textContent=row.geometry_note;
-    if (row.geometry_source) el("shape").append(" ",link(row.geometry_source,row.proof==="Blank-start forward-ray certificate" ? "Published turn cycle" : "Earlier rule record"));
+    if (row.geometry_source) {
+        let label = row.proof === "Blank-start forward-ray certificate" ? "Published turn cycle" : "Earlier rule record";
+        if (row.traversal_status === "First archived here in reviewed sources") label = "Earlier illustrated footprint";
+        el("shape").append(" ", link(row.geometry_source, label));
+    }
     el("shape-page").href="shapes/"+atlasShapePages[row.trace_rule]+".html";
     el("trace").href="data/traces/"+row.trace_rule+".csv";
     el("proof-note").textContent=row.proof.includes("Prefix theorem")

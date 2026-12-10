@@ -62,6 +62,7 @@
 | [LLLLRRRLLLLRRRL](../rules/15/LLLLRRRLLLLRRRL.md) | 114 | 115 | 92 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLLRRRLLLLRRRR](../rules/15/LLLLRRRLLLLRRRR.md) | 114 | 115 | 92 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLLRRRRLLLRLLL](../rules/15/LLLLRRRRLLLRLLL.md) | 9,475,046 | 9,475,363 | 70 | (-1, +1) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLRLLLLRLLLLRL](../rules/15/LLLRLLLLRLLLLRL.md) | 8,817,703,943 | 8,817,704,078 | 332 | (+2, -2) | Repetition of a reported rule | Earlier footprint | First archived here in reviewed sources |
 | [LLLRLLLRLLLLLLL](../rules/15/LLLRLLLRLLLLLLL.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLRLLLRLLLLLLR](../rules/15/LLLRLLLRLLLLLLR.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLRLLLRLLLLLRL](../rules/15/LLLRLLLRLLLLLRL.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
@@ -131,4 +132,3 @@
 | [LLLRLLLRRLLLLRL](../rules/15/LLLRLLLRRLLLLRL.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLRLLLRRLLLLRR](../rules/15/LLLRLLLRRLLLLRR.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLRLLLRRLLLRLL](../rules/15/LLLRLLLRRLLLRLL.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LLLRLLLRRLLLRLR](../rules/15/LLLRLLLRRLLLRLR.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |

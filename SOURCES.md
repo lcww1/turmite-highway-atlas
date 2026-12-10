@@ -6,8 +6,9 @@ The original 3,254 rule determinations were reviewed on **9 December 2026**. The
 
 | Assessment | Rules | Basis |
 |---|---:|---|
-| Previously reported | 3,258 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
+| Previously reported | 3,259 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
 | Previously reported family | 2 | The literal rule extends a publicly described opening whose later letters never affect the walk. |
+| Repetition of a reported rule | 2 | Repeating the reported five-letter turn word gives the same head path. Each literal colour trace has a separate atlas proof. |
 | Earlier escape flag | 1 | The volunteer database recorded an unclassified escape. The present result determines its period and proves propagation. |
 | Apparently novel | 25 | No earlier highway determination for this literal blank start was located in the checked material. Five of the fifteen survey cases in this group had earlier finite board exits in an independent morphology scan. The relevant rule pages link those observations. |
 
@@ -42,3 +43,9 @@ The companion Field Atlas published the five late east-frontier theorems, suffic
 ## First shape-index addition
 
 Langton’s Ant Project dates rule 535 to 3 January 2019 and rule 416 to 19 April 2019. Their IDs in the three dated maps and their live descriptors agree with the new replays. McNamara’s pinned rectangle certificates and turn cycles agree with both periods, signed drifts, path onsets and ordered traversals under the whole-word mirror. These two additions bring the numbered positive assignments in the atlas to 3,247. [Numbered reports, certificates and turn cycles](data/shape-index/first-addition.json)
+
+## The period-332 report and drawing
+
+McNamara's October larger-board replay of `RRRLR` reports period 332, displacement (−2, +2) in its convention and path onset 8,817,703,943. The whole-word mirror and axis conversion give (+2, −2) for the atlas word `LLLRL`. The two longer spellings repeat this word. Their prior attribution follows from that relationship. The atlas records three direct blank-start certificates. [Pinned source row](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRLR.csv#L2) · [Offline source copy](data/period-332/mcnamara-recheck.csv)
+
+Four v1.4.0 records already draw this 24-edge spatial repeat. The ordered period-332 traversal is new to the illustrated atlas. The checked McNamara seed table and archived volunteer replay cycles contain no matching turn word. On 10 December 2026 the live volunteer queries returned 144 records with period 332, drift magnitudes (2, 2) and winding ±54. Neither of their two descriptor IDs supplies a rule with the required 27-turn opening in the corresponding orientation. The claim about the first archived turn sequence is limited to these sources. The board report already describes the same blank-start highway. [Numbered records, dates and words](data/period-332/volunteer-records.csv) · [Source queries and checks](data/period-332/certificate.json) · [Earlier illustrated shape](https://github.com/lcww1/turmite-highway-atlas/blob/v1.4.0/shapes/a4f247deee76e60d0f99.html)

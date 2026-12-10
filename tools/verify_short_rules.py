@@ -82,7 +82,7 @@ def main():
         assert w == row["literal"] and row["june_2023"] == row["september_2026"] == row["november_2026"]
         if int(row["november_2026"]) > 1:
             positives[w] = row
-    assert len(positives) == 43 and positives.keys() == {w for w in catalogue if len(w) <= 8}
+    assert len(positives) == 43 and positives.keys() == {w for w,r in catalogue.items() if len(w) <= 8 and int(r["volunteer_id"]) > 1}
     assert len(additions) == 30 and additions.keys() == endpoints.keys() and additions.keys() <= positives.keys()
     if args.november_map:
         digest = hashlib.sha256()

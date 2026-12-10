@@ -70,7 +70,7 @@ def main():
     if not __debug__:raise RuntimeError("run without Python -O")
     rows=records(ROOT/"data/highways.csv")
     by_word={r["rule"]:r for r in rows}
-    assert len(by_word)==len(rows)==3286
+    assert len(by_word)==len(rows)==3289
     cache={}
     for r in rows:
         w=r["rule"];base=r["trace_rule"]
@@ -89,7 +89,14 @@ def main():
         reference=by_word[base]
         assert w.startswith(base)
         assert all(r[k]==reference[k] for k in ("path_onset","pose_onset","full_onset","least_period","dx","dy"))
-        assert r["image"]=="images/"+base+".png"
+        assert r["image"] == reference["image"]
+    for base, trace in cache.items():
+        image = Path(by_word[base]["image"])
+        assert image.parent == Path("images") and image.suffix == ".png"
+        if image.stem != base:
+            other = cache[image.stem]
+            assert [(x,y,h) for x,y,h,_ in trace] == [(x,y,h) for x,y,h,_ in other]
+            assert all(by_word[base][k] == by_word[image.stem][k] for k in ("dx","dy"))
     archive=json.loads((ROOT/"data/proof-records.json").read_text())
     prefixes=[a for a in archive if a["kind"]=="Prefix theorem"]
     covered=set()
@@ -108,6 +115,7 @@ def main():
         assert [record[k] for k in ("period","dx","dy")]==[int(r[k]) for k in ("least_period","dx","dy")]
         assert int(r["full_onset"])<=record["certified_from"]
         if "no_highway_through" in record:assert int(r["path_onset"])>record["no_highway_through"]
-    print(f"{len(rows):,} rule pages, {len(cache)} distinct plates, {len(prefixes)} checked prefix theorems.")
+    plates = {r["image"] for r in rows}
+    print(f"{len(rows):,} rule pages, {len(plates)} distinct plates, {len(prefixes)} checked prefix theorems.")
 
 if __name__=="__main__":main()

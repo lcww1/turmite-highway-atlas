@@ -118,6 +118,11 @@ def group_page(group):
              f'<p>{status}. {source}.</p>',
              f'<a class="shape-plate" href="../index.html#{rep}"><img src="../images/{rep}.png" width="1000" height="470" '
              f'alt="Twelve periods of {rep} and an enlargement of one period"></a>']
+    if group["id"] == "a4f247deee76e60d0f997f63f8905374304ac8f6b383148226f248231e0aa473":
+        parts.append('<section><h2>Five ways to cover 24 edges</h2><p>The smallest spatial repeat advances one cell along each axis. '
+                     'Four earlier atlas traversals take 118, 204, 228 and 268 moves per path period. '
+                     'The fifth takes 332 moves and advances two cells east and two south. Its 5-, 10- and 15-letter spellings have distinct colour traces. '
+                     + link("../index.html#LLLRL","Inspect the period-332 plate") + '.</p></section>')
     featured_rules = [r for r in rules if r["rule"] in ("LLLLLRLRR", "LLLRLRRRRL")]
     if featured_rules:
         parts = parts[:-1]  # These two plates are shown together below.
@@ -203,6 +208,7 @@ def build():
     parts = ['<h1>Highway shape index</h1><p>'+intro+'</p>',
              '<p>A drawing groups the repeating unit edges up to translation, rotation and reflection. A traversal keeps the order of turns. '
              +link(long_url,'Compare the 35,592- and 35,156-move highways')+'.</p>',
+             '<p>Added in v1.5.0 · '+link("shapes/"+repmap["LLLRL"][0][:20]+".html","A fifth traversal of the 24-edge drawing")+'</p>',
              '<p>First added in v1.3.0 · '+link(new_url,"The 216- and 168-move traversals of one drawing")+'</p>',
              '<p>'+link("data/shapes.csv","Drawing table (CSV)")+' · '+link("data/shape-members.csv","Rule and traversal mapping (CSV)")+'</p>',
              '<div class="shape-search" hidden><label>Find an exact rule or period<input type="search" id="shape-search" autocomplete="off" placeholder="e.g. LLR or 268"></label><p id="shape-count" aria-live="polite"></p></div>',

@@ -77,3 +77,20 @@ python3 tools/long_traversals.py
 ```
 
 Run the index builder without `--check` to regenerate its HTML and tables after adding a certified trace. Supply `--mcnamara PATH` to the expansion checker to compare the source rows directly in the pinned checkout. To regenerate the aligned long comparison with Pillow, use `python3 tools/long_traversals.py --render data/shape-review/long-traversals.png`.
+
+## The period-332 highway
+
+For each of `LLLRL`, `LLLRLLLLRL` and `LLLRLLLLRLLLLRL`, the forward-ray verifier starts on its own zero lattice. At move 8,817,704,939 it checks the translated head and tape on all forward rays for displacement (+2, −2). Reversible stepping locates the last failed comparisons. The verifier checks the rays again at the first full event and rejects every proper divisor of 332 as a heading period. A separate forward implementation, storing departure counts modulo 30, recovered the same three onset clocks for each literal. The 332-step CSVs retain each literal’s absolute position, incoming heading and read state. The positions and headings agree throughout. The three read sequences differ. [Certificates and trace digests](data/period-332/certificate.json)
+
+To test which words can follow this ordered route, translate the recorded period backwards and forwards by its displacement. For each site in the central period, concatenate every departure turn from that site in chronological order. Only finitely many translated copies can touch it, bounded by the width and height of the period trace. Far enough along a translating highway, the corresponding site lies beyond the finite transient. Its departures therefore read the candidate word cyclically from its first letter. The site (1,078, −1,437) in the central copy has 27 departures across these copies and forces the opening `LLLRLLLLRLLLLRLLLLRLLLLRLLL`, or the whole complement for the reflected traversal. Enumerating lengths 1–16 leaves exactly the three L-first spellings above. This identifies the rules that can take this particular ordered route. The drawing also admits other routes. [Executable enumeration and source checks](tools/verify_period332.py)
+
+Native Golly 5.0 independently reproduced the five-letter blank endpoint at 100,000 moves. At the full onset, a separate blank replay exported a 13-by-13 rectangle in the original coordinates. The recorded next 664 moves stay inside it. Induction therefore allows all cells outside it to be omitted for this check. Golly started from that finite seed at the recorded clock, took two periods and matched the expected head and every nonzero cell in the cropped evolution. The all-future conclusion comes from the forward-ray proof. [Finite Golly seed](data/period-332/golly-seed.json) · [Endpoint hashes and crop bounds](data/period-332/certificate.json)
+
+Run `python3 tools/verify_period332.py` for the offline comparisons. Passing `--replay ./replay` to the same verifier recomputes all three proofs from blank, including the full transient of each word.
+
+To independently reconstruct the late Golly seed, compile and run the forward-only checker. It walks from blank once, stores counts modulo 30 and checks each spelling’s actual read state modulo its length.
+
+```sh
+cc -O3 -std=c11 tools/check_period332_forward.c -o /tmp/check_period332_forward
+python3 tools/verify_period332.py --forward /tmp/check_period332_forward
+```
