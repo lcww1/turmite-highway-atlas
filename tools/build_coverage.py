@@ -1,0 +1,256 @@
+"""Build the blank-start rule coverage index from the archived evidence, or verify it offline."""
+import argparse
+import csv
+import gzip
+import io
+import json
+import re
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data/coverage"
+EVIDENCE = DATA / "evidence"
+MIRROR = str.maketrans("LR", "RL")
+LABELS = {
+    "atlas": "Atlas plate and proof",
+    "external": "External highway certificate",
+    "replay": "Atlas replay certificate",
+    "repetition": "Highway by literal repetition",
+    "report": "Reported highway awaiting proof",
+    "excluded": "Proved non-highway",
+    "finite": "Finite evidence only",
+}
+FIELDS = """rule length status proof_basis period dx dy volunteer_number volunteer_id mc_certificate_line
+replay_ref mc_report_line historical_report_line equivalent_report exclusion roster_line field_endpoint
+primary_phase2 primary_status primary_phase3 historical_depth frontier_depth mc_sweep mc_1b mc_long mc_recheck
+wide_windows""".split()
+
+
+def records(path):
+    opener = gzip.open if path.suffix == ".gz" else open
+    with opener(path, "rt", newline="") as stream:
+        yield from csv.DictReader(stream)
+
+
+def number(word):
+    bits = word.translate(MIRROR) if word.endswith("L") else word
+    return int(bits[::-1].replace("R", "1").replace("L", "0"), 2)
+
+
+def literal(n):
+    word = format(n, "b")[::-1].replace("0", "L").replace("1", "R")
+    return word if word.startswith("L") else word.translate(MIRROR)
+
+
+def primitive(word):
+    return word[:(word + word).index(word, 1)]
+
+
+def exclusion(word):
+    if "R" not in word:
+        return "four-cell square"
+    n = len(word)
+    if n % 2 == 0 and any(all(word[i] == word[(i + 1) % n] for i in range(s, n, 2)) for s in (0, 1)):
+        return "even cyclic runs"
+    return ""
+
+
+def vector(row, key="period"):
+    return tuple(int(row[k]) for k in (key, "dx", "dy"))
+
+
+def csv_text(fields, rows):
+    out = io.StringIO(newline="")
+    writer = csv.DictWriter(out, fields, lineterminator="\n")
+    writer.writeheader()
+    writer.writerows(rows)
+    return out.getvalue()
+
+
+def build():
+    words = [literal(n) for n in range(1, 65536)]
+    assert len(set(words)) == 65535 and all(number(w) == n for n, w in enumerate(words, 1))
+    atlas = {a["rule"]: a for a in records(ROOT / "data/highways.csv")}
+    clocks = {a["rule"]: a for a in records(EVIDENCE / "search-clocks.csv")}
+    assert set(clocks) == set(words) and set(atlas) <= set(clocks)
+    assigns = {int(a["number"]): a for a in records(EVIDENCE / "assignments.csv")}
+    descriptors = {int(a["id"]): a for a in records(EVIDENCE / "descriptors.csv")}
+    wide = Counter(a["rule"] for a in records(EVIDENCE / "extended-period-windows.csv"))
+    rosters = {}
+    for line, a in enumerate(records(EVIDENCE / "non-highway-roster.csv"), 2):
+        rosters.setdefault(a["rule"], (a["family"], line))
+    assert set(rosters) <= set(clocks)
+    history = {}
+    for line, a in enumerate(records(EVIDENCE / "historical-reports.csv"), 2):
+        match = re.search(r"period (\d+), drift \((-?\d+),\s*(-?\d+)\)", a["event"])
+        assert match, a
+        history.setdefault(a["rule"], (line, tuple(map(int, match.groups()))))
+
+    certs, reports, mc_clocks = {}, {}, defaultdict(dict)
+    for line, a in enumerate(records(EVIDENCE / "mcnamara.csv"), 2):
+        word, kind = a["rule"], a["record"]
+        assert word in clocks
+        if kind in ("rectangle", "forward_footprint"):
+            v, t = vector(a), int(a["clock"])
+            if word in certs:
+                assert certs[word][0] == v
+            if word not in certs or t < certs[word][1]:
+                certs[word] = (v, t, line)
+        else:
+            if a["clock"]:
+                mc_clocks[word][kind] = max(int(a["clock"]), mc_clocks[word].get(kind, 0))
+            if a["period"] and kind in ("board_recheck", "conf"):
+                v = vector(a)
+                assert any(v[1:])
+                if word in reports:
+                    assert reports[word][0] == v, (word, a)
+                if word not in reports or kind == "board_recheck":
+                    reports[word] = (v, line)
+    replays = {}
+    for path in sorted((ROOT / "data/shape-review").glob("*-replays.csv.gz")):
+        for line, a in enumerate(records(path), 2):
+            if len(a["word"]) > 16:
+                continue
+            word = literal(int(a["number"]))
+            assert a["word"] in (word, word.translate(MIRROR))
+            p, x, y = vector(a, "published_period")
+            v = (p, x if word == a["word"] else -x, y)
+            if word in replays:
+                assert v == replays[word][0]
+            else:
+                replays[word] = (v, path.name + ":" + str(line))
+
+    positive, negative, by_root, report_root = {}, {}, defaultdict(list), defaultdict(list)
+    for word in words:
+        proofs = []
+        if word in atlas:
+            proofs.append(("atlas", vector(atlas[word], "least_period")))
+            assert int(atlas[word]["volunteer_number"]) == number(word)
+        if word in certs:
+            proofs.append(("external", certs[word][0]))
+        if word in replays:
+            proofs.append(("replay", replays[word][0]))
+        if proofs:
+            assert len({v for kind, v in proofs}) == 1, (word, proofs)
+            positive[word] = proofs[0]
+        family = exclusion(word) or rosters.get(word, ("",))[0]
+        if family:
+            negative[word] = family
+        root = primitive(word)
+        if proofs or family:
+            by_root[root].append(word)
+        if int(assigns[number(word)]["november_2026"]) > 1 or word in reports or word in history:
+            report_root[root].append(word)
+
+    rows = []
+    for n, word in enumerate(words, 1):
+        root = primitive(word)
+        bases = sorted(by_root[root], key=lambda w: (len(w), w))
+        if bases:
+            assert all(w in positive for w in bases) or all(w in negative for w in bases), (word, bases)
+            if bases[0] in positive:
+                assert len({positive[w][1] for w in bases}) == 1
+        a, c = assigns[n], clocks[word]
+        # The three dated releases agree across this exact prefix, including 0 and 1.
+        assert a["june_2023"] == a["september_2026"] == a["november_2026"]
+        identifier = int(a["november_2026"])
+        basis, family, observed, equivalent = "", "", None, ""
+        refs = report_root[root]
+        if word in positive:
+            status, observed = positive[word]
+            basis = word
+        elif bases and bases[0] in positive:
+            basis = bases[0]
+            status, observed = "repetition", positive[basis][1]
+        elif bases:
+            status = "excluded"
+            basis = word if word in negative else bases[0]
+            family = negative[basis]
+        elif refs:
+            status = "report"
+            ref = word if word in refs else min(refs, key=lambda w: (len(w), w))
+            equivalent = ref if ref != word else ""
+            if ref in reports:
+                observed = reports[ref][0]
+            elif ref in history:
+                observed = history[ref][1]
+            else:
+                observed = (int(descriptors[int(assigns[number(ref)]["november_2026"])]["period"]), "", "")
+        else:
+            status = "finite"
+        if identifier > 1 and observed:
+            desc = descriptors[identifier]
+            assert int(desc["period"]) == observed[0], (word, desc, observed)
+            if observed[1] != "":
+                assert sorted(map(abs, observed[1:])) == sorted(abs(int(desc[k])) for k in ("major", "minor")), word
+        if observed and word in reports and status != "report":
+            assert observed == reports[word][0], word
+        if status == "excluded":
+            assert word not in reports and identifier < 2, word
+        row = dict(rule=word, length=len(word), status=status, proof_basis=basis, exclusion=family, equivalent_report=equivalent,
+                   volunteer_number=n, volunteer_id=identifier, mc_certificate_line=certs.get(word, ("", "", ""))[2],
+                   replay_ref=replays.get(word, ("", ""))[1], mc_report_line=reports.get(word, ("", ""))[1],
+                   historical_report_line=history.get(word, ("",))[0], roster_line=rosters.get(basis, ("", ""))[1],
+                   field_endpoint=c["field_endpoint"], primary_phase2=c["phase2_depth"], primary_status=c["phase2_status"],
+                   primary_phase3=c["phase3_depth"], historical_depth=c["historical_depth"], frontier_depth=c["frontier_depth"],
+                   wide_windows=wide[word])
+        row["period"], row["dx"], row["dy"] = observed or ("", "", "")
+        for field, kind in (("mc_sweep", "sweep"), ("mc_1b", "run1e9"), ("mc_long", "long_sweep"), ("mc_recheck", "board_recheck")):
+            row[field] = mc_clocks[word].get(kind, "")
+        rows.append(row)
+    return rows
+
+
+def products(rows):
+    manifest = json.loads((EVIDENCE / "sources.json").read_text())
+    mc_used = {r[k] for r in rows for k in ("mc_certificate_line", "mc_report_line") if r[k]}
+    sources = {}
+    mc = {}
+    for line, a in enumerate(records(EVIDENCE / "mcnamara.csv"), 2):
+        if line in mc_used:
+            path = a["source"]
+            sources[path] = manifest[path]["url"]
+            mc[line] = [path, int(a["source_line"]), a["record"], a["clock"]]
+    windows = defaultdict(list)
+    for a in records(EVIDENCE / "extended-period-windows.csv"):
+        windows[a["rule"]].append([a["phase"], int(a["reliable_from"]), int(a["end"]), int(a["max_period"])])
+    history = {i: a["event"] for i, a in enumerate(records(EVIDENCE / "historical-reports.csv"), 2)}
+    detail_data = {"source": sources, "mc": mc, "windows": windows, "history": history}
+    counts = []
+    files = {}
+    files["data/coverage/references.js"] = "const coverageRefs = " + json.dumps(detail_data, separators=(",", ":")) + ";\n"
+    for n in range(1, 17):
+        group = [r for r in rows if r["length"] == n]
+        assert len(group) == 2 ** (n - 1)
+        c = Counter(r["status"] for r in group)
+        counts.append(dict(length=n, rules=len(group), **{k: c[k] for k in LABELS}))
+        values = [[r[k] if not (isinstance(r[k], str) and r[k].isdigit()) else int(r[k]) for k in FIELDS] for r in group]
+        files[f"data/coverage/browser/{n:02}.js"] = "coverageChunk(" + str(n) + "," + json.dumps(values, separators=(",", ":")) + ");\n"
+    total = {key: sum(r[key] for r in counts) for key in counts[0] if key != "length"}
+    counts.append(dict(length="All", **total))
+    files["data/coverage/rules.csv"] = csv_text(FIELDS, rows)
+    files["data/coverage/by-length.csv"] = csv_text(counts[0].keys(), counts)
+    files["data/coverage/fields.js"] = "const coverageFields = " + json.dumps(FIELDS) + ";\nconst coverageLabels = " + json.dumps(LABELS) + ";\n"
+    def render_row(r):
+        return "<tr><th scope=\"row\">" + str(r["length"]) + "</th>" + "".join(f"<td>{v:,}</td>" for k, v in r.items() if k != "length") + "</tr>"
+    template = (ROOT / "tools/coverage-template.html").read_text()
+    files["coverage.html"] = template.replace("<!-- LENGTH_ROWS -->", "\n".join(map(render_row, counts[:-1]))).replace(
+        "<!-- TOTAL_ROW -->", render_row(counts[-1]))
+    return files
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true")
+    args = parser.parse_args()
+    coverage = build()
+    for name, content in products(coverage).items():
+        path = ROOT / name
+        if args.check:
+            if path.read_bytes() != content.encode():
+                raise SystemExit("Coverage index differs at " + name)
+        else:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(content)
+    print(len(coverage), dict(Counter(r["status"] for r in coverage)))

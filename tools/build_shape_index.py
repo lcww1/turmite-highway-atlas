@@ -207,7 +207,7 @@ def build():
              '<p>'+link("data/shapes.csv","Drawing table (CSV)")+' · '+link("data/shape-members.csv","Rule and traversal mapping (CSV)")+'</p>',
              '<div class="shape-search" hidden><label>Find an exact rule or period<input type="search" id="shape-search" autocomplete="off" placeholder="e.g. LLR or 268"></label><p id="shape-count" aria-live="polite"></p></div>',
              '<div class="drawing-grid">'+"\n".join(cards)+'</div><script defer src="shape-search.js"></script>']
-    sections["shapes.html"] = document("Shape index", link("index.html#catalogue","Rule catalogue"), "\n".join(parts))
+    sections["shapes.html"] = document("Shape index", link("index.html#catalogue","Rule catalogue") + link("coverage.html","Coverage"), "\n".join(parts))
     sections["catalogue/shapes.md"] = ("# Highway shape index\n\n"+intro+" [Illustrated index]("+SITE+"shapes.html) · "
         +"[Compare the 35,592- and 35,156-move highways]("+SITE+long_url+") · [All rule-to-traversal memberships](../data/shape-members.csv)\n\n"
         +"| Drawing | Spatial repeat | Edges per repeat | Traversals | Rules | Representative card |\n|---|---|---:|---:|---:|---|\n"

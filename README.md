@@ -2,7 +2,7 @@
 
 A public archive of **3,286 blank-start turmite rules** with proved highways. Each rule has an illustrated record, its exact onset in physical moves, its least period and signed displacement, and a source-checked account of who had already reported it.
 
-**[Browse the interactive atlas](https://lcww1.github.io/turmite-highway-atlas/) · [Browse by drawing](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Browse on GitHub](catalogue/) · [Download the complete table](data/highways.csv)**
+**[Browse the interactive atlas](https://lcww1.github.io/turmite-highway-atlas/) · [Browse by drawing](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Check all 65,535 rules](https://lcww1.github.io/turmite-highway-atlas/coverage.html) · [Browse on GitHub](catalogue/) · [Download the complete table](data/highways.csv)**
 
 [![Twelve periods of the 1,440-move highway, with its last period enlarged](images/LLLRLLRRLRLLLRLR.png)](rules/16/LLLRLLRRLRLLLRLR.md)
 
@@ -43,11 +43,18 @@ The [Turmite Field Atlas](https://github.com/lcww1/turmite-field-atlas) provides
 
 [View the apparently new drawing](https://lcww1.github.io/turmite-highway-atlas/#LLRLLLLRLLRLLRRR) · [Browse the eight apparently new traversals](https://lcww1.github.io/turmite-highway-atlas/?view=traversals#catalogue)
 
+## Which rules are settled?
+
+Across all 65,535 L-first blank starts through length 16, **4,101** have a proved highway. The illustrated catalogue contains 3,286. Another 795 have direct certificates in McNamara’s published work or the archived shape replays, and 20 inherit a certified head path by literal repetition. A further **3,734** words have proofs excluding a translating highway. Of the remaining words, **4,357** have reports awaiting proof and **53,343** have only finite search evidence in the reviewed sources. Seven of the report-only words have length eight or less.
+
+The coverage index gives a row for each literal, with its source and the actual move horizons of the reviewed searches. For the deep survey it also identifies the windows in which the detector checked periods above 4,096. [Explore the coverage table](https://lcww1.github.io/turmite-highway-atlas/coverage.html) · [Counts by length](data/coverage/by-length.csv) · [All literal rules (CSV)](data/coverage/rules.csv) · [Evidence and detector limits](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html)
+
 ## Reproduce a record
 
 From a checkout, run the catalogue and prefix-family checks with Python 3. The C++17 checker replays a specified literal word from blank, checks infinite propagation, finds the earliest onsets and writes its physical period trace.
 
 ```sh
+python3 tools/build_coverage.py --check
 python3 tools/verify.py
 c++ -O3 -std=c++17 tools/replay.cpp -o replay
 ./replay LLRLLR 18 -1 -1 55 > period.csv
@@ -57,4 +64,4 @@ python3 tools/build_shape_index.py --check
 python3 tools/verify_shape_expansion.py --replay ./replay
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.3.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.3.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.4.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.4.0)

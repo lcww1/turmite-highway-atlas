@@ -1,0 +1,29 @@
+.coverage { padding-top: 2.4rem; padding-bottom: 4rem; }
+.coverage h1 { font-size: clamp(3.3rem, 7vw, 5.5rem); }
+.coverage h2 { font: 400 clamp(1.6rem, 3vw, 2.25rem)/1.15 Georgia, serif; margin: 2rem 0 .65rem; }
+.coverage p { max-width: 77ch; }
+.scroll-hint { display: none; }
+@media (max-width: 680px) { .scroll-hint { display: block; color: #526665; font-size: .88rem; } }
+.table-scroll { overflow-x: auto; }
+.coverage table { border-collapse: collapse; width: 100%; font-size: .9rem; font-variant-numeric: tabular-nums; }
+.coverage th, .coverage td { padding: .28rem .58rem; text-align: right; border-bottom: 1px solid #d7ded7; }
+.coverage th:first-child { text-align: left; }
+.coverage thead th { color: #264e4f; vertical-align: bottom; }
+.coverage th[scope="colgroup"] { text-align: center; border-bottom: 1px solid #889f99; }
+.coverage tbody tr:nth-child(even) { background: #f1f3ed; }
+.coverage tfoot { font-weight: 700; border-top: 2px solid #52716e; }
+.coverage .references { font-size: .94rem; }
+.coverage label { display: flex; flex-direction: column; gap: .2rem; font-size: .9rem; }
+#rule-form, .coverage .filters, .page-controls { display: flex; flex-wrap: wrap; align-items: end; gap: .6rem; }
+.coverage input, .coverage select, .coverage button { border: 1px solid #81948d; background: #fffefa; padding: .5rem .75rem; color: #183134; border-radius: .25rem; font: inherit; }
+.coverage button { cursor: pointer; }
+.coverage button:disabled { opacity: .45; cursor: default; }
+#record { border-left: 3px solid #52716e; padding: .1rem 1rem; margin: 1rem 0; }
+#record h3 { font: 600 1.3rem ui-monospace, monospace; overflow-wrap: anywhere; margin: .5rem 0; }
+#record p, #record ul { margin: .5rem 0; }
+#record ul { padding-left: 1.4rem; }
+#results { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); list-style: none; padding: 0; column-gap: 1.5rem; }
+#results li { display: flex; flex-direction: column; border-top: 1px solid #d1d9d0; padding: .3rem 0; }
+#results a { font: 1rem/1.5 ui-monospace, monospace; }
+#results small { color: #526665; }
+@media (max-width: 680px) { .coverage th, .coverage td { padding: .3rem .45rem; } }

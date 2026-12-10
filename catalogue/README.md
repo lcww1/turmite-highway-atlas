@@ -2,6 +2,8 @@
 
 Each rule opens its plate, onset steps, proof and sources for its determination and geometry. [Read the shape review](../SHAPES.md). [Browse by drawing and ordered traversal](shapes.md). Browse by length or explore the [apparently novel determinations](apparently-novel.md).
 
+[Check the coverage of all 65,535 blank-start words](https://lcww1.github.io/turmite-highway-atlas/coverage.html) · [Download the counts by length](../data/coverage/by-length.csv)
+
 | Letters | Rules | Browse |
 |---:|---:|---|
 | 2 | 1 | [Part 1](length-02-1.md) |

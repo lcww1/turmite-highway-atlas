@@ -1,0 +1,197 @@
+"use strict";
+
+const get = id => document.getElementById(id);
+const fmt = value => Number(value).toLocaleString("en-GB");
+const groups = new Map();
+const loading = new Map();
+const statusColumn = coverageFields.indexOf("status");
+const evidencePath = "data/coverage/evidence/";
+const fieldSource = "https://github.com/lcww1/turmite-field-atlas/blob/11ff557aebfa260874ea5ba09239b58dd495a013/data/";
+let page = 0;
+let browseVersion = 0;
+let lookupVersion = 0;
+const pageSize = 24;
+
+function coverageChunk(length, rows) {
+    groups.set(length, rows);
+}
+
+function loadLength(length) {
+    if (groups.has(length)) return Promise.resolve(groups.get(length));
+    if (!loading.has(length)) {
+        const pending = new Promise((resolve, reject) => {
+            const script = document.createElement("script");
+            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js";
+            script.onload = () => groups.has(length) ? resolve(groups.get(length)) : reject(Error("Missing rule table"));
+            script.onerror = () => reject(Error("The rule table could not be loaded."));
+            document.head.append(script);
+        });
+        loading.set(length, pending);
+        pending.catch(() => loading.delete(length));
+    }
+    return loading.get(length);
+}
+
+function element(tag, ...contents) {
+    const node = document.createElement(tag);
+    node.append(...contents);
+    return node;
+}
+
+function link(href, text) {
+    const a = element("a", text);
+    a.href = href;
+    return a;
+}
+
+function option(value, label) {
+    const o = element("option", label);
+    o.value = value;
+    return o;
+}
+
+async function browse() {
+    const version = ++browseVersion;
+    const length = Number(get("length").value);
+    const status = get("status").value;
+    try {
+        const rows = await loadLength(length);
+        if (version !== browseVersion) return;
+        const matches = status ? rows.filter(row => row[statusColumn] === status) : rows;
+        const start = page * pageSize;
+        const shown = matches.slice(start, start + pageSize);
+        get("results-count").textContent = matches.length
+            ? fmt(start + 1) + "–" + fmt(start + shown.length) + " of " + fmt(matches.length) + " rules"
+            : "No rules at this length have the selected evidence.";
+        get("results").replaceChildren(...shown.map(row => element("li",
+            link("#" + row[0], row[0]), element("small", coverageLabels[row[statusColumn]]))));
+        get("back").disabled = page === 0;
+        get("next").disabled = start + shown.length >= matches.length;
+    } catch (error) {
+        if (version !== browseVersion) return;
+        get("results").replaceChildren();
+        get("results-count").textContent = error.message + " The full CSV is available above.";
+        get("back").disabled = get("next").disabled = true;
+    }
+}
+
+function renderRecord(r) {
+    const record = get("record");
+    record.hidden = false;
+    const evidence = element("ul");
+    const cite = (...items) => evidence.append(element("li", ...items));
+    record.replaceChildren(element("h3", r.rule), element("strong", coverageLabels[r.status]));
+    if (r.period) {
+        const drift = r.dx === "" ? "" : " · displacement (" + r.dx + ", " + r.dy + ")";
+        record.append(element("p", (r.status === "report" ? "Reported period " : "Period ")
+            + fmt(r.period) + " moves" + drift + "."));
+    }
+    if (r.status === "atlas") cite(link("index.html#" + r.rule, "Illustrated atlas record and exact onsets"));
+    if (r.proof_basis && r.proof_basis !== r.rule)
+        cite("The same turn sequence repeats at every cell. ", link("#" + r.proof_basis, "Proof for " + r.proof_basis));
+    if (r.equivalent_report) cite("Report for a repeated spelling. ", link("#" + r.equivalent_report, r.equivalent_report));
+    for (const key of ["mc_certificate_line", "mc_report_line"]) {
+        if (!r[key]) continue;
+        const [path, line, kind, clock] = coverageRefs.mc[r[key]];
+        const label = kind === "forward_footprint" ? "Forward-footprint certificate at move " + fmt(clock)
+            : kind === "rectangle" ? "Rectangle certificate at move " + fmt(clock)
+            : kind === "conf" ? "Census confirmation" : "Larger-board replay";
+        cite(link(coverageRefs.source[path] + "#L" + line, "McNamara · " + label),
+            " · ", link(evidencePath + "mcnamara.csv", "offline evidence, line " + fmt(r[key])));
+    }
+    if (r.replay_ref) {
+        const [file, line] = r.replay_ref.split(":");
+        cite(link("data/shape-review/" + file, "Certified blank-start turns (CSV.gz)"), ", line " + fmt(line) + ".");
+    }
+    if (r.historical_report_line) cite(coverageRefs.history[r.historical_report_line] + ". ",
+        link(evidencePath + "historical-reports.csv", "Retained detector log digest"));
+    if (r.exclusion) {
+        if (r.exclusion === "four-cell square") cite("Every departure turns left. The head circles four cells forever.");
+        else if (r.exclusion === "even cyclic runs") cite("Even cyclic runs force arbitrarily late returns to the starting cell. ",
+            link("https://arxiv.org/html/math/9501233", "Gale, Propp, Sutherland and Troubetzkoy, §§4–5"));
+        else cite("Certified " + r.exclusion + ". ", link(evidencePath + "non-highway-roster.csv",
+            "Proof roster, line " + fmt(r.roster_line)));
+    }
+    const mapStatus = r.volunteer_id > 1 ? "highway ID " + fmt(r.volunteer_id)
+        : r.volunteer_id === 1 ? "escape flag, period unassigned" : "no period assigned";
+    cite(link("https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=" + r.volunteer_number + "&fields=895",
+        "Langton’s Ant Project rule " + fmt(r.volunteer_number)), " · " + mapStatus + " in the frozen maps. ",
+        link(evidencePath + "assignments.csv", "Dated assignments"));
+    record.append(evidence, element("h4", "Recorded physical moves"));
+    let field = "blank-start-100000.csv";
+    if (r.rule === "LLRR") field = "llrr-mirrored-lap/lap.json";
+    if (r.rule === "LLLLRRRR") field = "long-run-checkpoints.json";
+    if (r.field_endpoint === 300000000000000) field = "300t/field.json";
+    const clocks = element("ul", element("li", link(fieldSource + field, "Field Atlas endpoint"),
+        " · " + fmt(r.field_endpoint) + (r.rule === "LLLLRRRR" ? " (theorem-based footprint transfer)." : ".")));
+    if (r.primary_phase2 || r.primary_phase3) clocks.append(element("li",
+        link(evidencePath + "search-clocks.csv", "Deep survey"), " · phase 1–2 reached " + fmt(r.primary_phase2)
+        + (r.primary_phase3 ? ", phase 3 reached " + fmt(r.primary_phase3) : "") + ". Phase 1–2 ledger status: " + r.primary_status.replaceAll("_", " ") + ". Usual period ceiling 4,096."));
+    if (r.wide_windows) {
+        const details = element("details", element("summary", fmt(r.wide_windows) + " extended-period windows"));
+        const windows = element("ul");
+        for (const [phase, first, last, cap] of coverageRefs.windows[r.rule]) {
+            windows.append(element("li", phase + " · primed from " + fmt(first) + " through " + fmt(last) + " · ceiling " + fmt(cap)));
+        }
+        details.append(windows);
+        clocks.append(element("li", details));
+    }
+    if (r.frontier_depth) clocks.append(element("li", link(fieldSource + "late-highways/survey.csv", "East-frontier search"),
+        " · " + fmt(r.frontier_depth) + "."));
+    for (const [k, label] of [["mc_sweep", "100-million budget"], ["mc_1b", "billion-move rerun"],
+                              ["mc_long", "long sweeps"], ["mc_recheck", "larger-board rechecks"]]) {
+        if (r[k]) clocks.append(element("li", link(evidencePath + "mcnamara.csv", "McNamara · " + label),
+            " · reached " + fmt(r[k]) + "."));
+    }
+    if (r.historical_depth) clocks.append(element("li", "Retained historical scalar log · " + fmt(r.historical_depth)
+        + ". Detector settings and executable provenance are uncertain."));
+    record.append(clocks, element("p", link("coverage-notes.html#search-horizons", "How to read the clocks and detector limits")));
+}
+
+async function lookup(word) {
+    const version = ++lookupVersion;
+    get("word").value = word;
+    get("feedback").textContent = "";
+    get("record").hidden = true;
+    if (!/^L[LR]{0,15}$/.test(word)) {
+        get("feedback").textContent = "Enter 1–16 L/R letters starting with L. The first letter fixes the blank phase.";
+        return;
+    }
+    try {
+        const rows = await loadLength(word.length);
+        if (version !== lookupVersion) return;
+        const row = rows.find(item => item[0] === word);
+        renderRecord(Object.fromEntries(coverageFields.map((key, i) => [key, row[i]])));
+        get("record").scrollIntoView({block: "start", behavior: "instant"});
+    } catch (error) {
+        if (version === lookupVersion) get("feedback").textContent = "Could not load this record. Use the full CSV above.";
+    }
+}
+
+function openHash() {
+    if (location.hash === "#lookup" || location.hash === "#by-length") return;
+    if (location.hash.length > 1) lookup(location.hash.slice(1).toUpperCase());
+    else { ++lookupVersion; get("record").hidden = true; get("feedback").textContent = ""; get("word").value = ""; }
+}
+
+for (let n = 1; n <= 16; ++n) get("length").append(option(n, n));
+get("length").value = 8;
+get("status").append(option("", "All evidence"));
+for (const [key, label] of Object.entries(coverageLabels)) get("status").append(option(key, label));
+for (const id of ["length", "status"]) get(id).addEventListener("change", () => { page = 0; browse(); });
+get("back").addEventListener("click", () => { --page; browse(); });
+get("next").addEventListener("click", () => { ++page; browse(); });
+get("rule-form").addEventListener("submit", event => {
+    event.preventDefault();
+    const word = get("word").value.trim().toUpperCase();
+    if (!/^L[LR]{0,15}$/.test(word) || location.hash === "#" + word) lookup(word);
+    else location.hash = word;
+});
+get("results").addEventListener("click", event => {
+    const target = event.target.closest("a");
+    if (target && target.hash === location.hash) lookup(target.hash.slice(1));
+});
+window.addEventListener("hashchange", openHash);
+get("jump").hidden = get("explorer").hidden = false;
+openHash();
+browse();

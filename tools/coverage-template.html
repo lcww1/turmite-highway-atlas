@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rule coverage · Turmite Highway Atlas</title>
+<meta name="description" content="Highway proofs, reports, exclusions and search horizons for every L-first blank-start rule of lengths one through sixteen.">
+<link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="coverage.css">
+<script defer src="data/coverage/fields.js"></script><script defer src="data/coverage/references.js"></script><script defer src="coverage.js"></script></head>
+<body><header><div class="wrap mast"><a href="index.html">Turmite Highway Atlas</a><nav><a href="index.html#catalogue">Rules</a><a href="shapes.html">Shapes</a></nav></div></header>
+<main class="wrap coverage"><h1>Rule coverage</h1>
+<p>All 65,535 L-first words of lengths 1–16 start on the same blank lattice, facing north. A highway has a repeating head path with a nonzero displacement. Each literal spelling counts once. <strong>4,101 have proved highways</strong> and <strong>3,734 have proofs excluding a highway</strong>.</p>
+<p id="jump" hidden><a href="#lookup">Look up a rule or filter by evidence</a></p>
+<section aria-labelledby="by-length"><h2 id="by-length">Evidence by rule length</h2>
+<p>The first four highway columns count proved paths. A reported highway awaits a propagation proof in the reviewed sources. A finite search leaves the long-term outcome open.</p>
+<p class="scroll-hint">Scroll across to see all evidence columns.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Evidence counts by length"><table>
+<thead><tr><th rowspan="2" scope="col">Length</th><th rowspan="2" scope="col">Rules</th><th colspan="4" scope="colgroup">Proved highway</th><th rowspan="2" scope="col">Reported<br>highway</th><th rowspan="2" scope="col">Proved<br>non-highway</th><th rowspan="2" scope="col">Finite<br>only</th></tr>
+<tr><th scope="col">Atlas plate</th><th scope="col">External<br>certificate</th><th scope="col">Archived<br>replay</th><th scope="col">Literal<br>repetition</th></tr></thead>
+<tbody><!-- LENGTH_ROWS --></tbody><tfoot><!-- TOTAL_ROW --></tfoot></table></div>
+<p class="references"><a href="data/coverage/by-length.csv">Counts by length (CSV)</a> · <a href="data/coverage/rules.csv">All 65,535 rules (CSV)</a> · <a href="coverage-notes.html">Evidence and detector limits</a></p></section>
+<section id="explorer" hidden aria-labelledby="lookup"><h2 id="lookup">Find a rule</h2>
+<form id="rule-form"><label>Exact L-first word <input id="word" type="search" autocomplete="off" spellcheck="false" maxlength="32" placeholder="e.g. LLRLRL"></label><button>Look up</button></form>
+<p id="feedback" role="status"></p><article id="record" hidden aria-live="polite"></article>
+<h2>Browse rules</h2><div class="filters"><label>Length <select id="length"></select></label><label>Evidence <select id="status"></select></label></div>
+<p id="results-count" role="status"></p><ul id="results"></ul>
+<div class="page-controls"><button id="back" type="button">Previous</button><button id="next" type="button">Next</button></div></section>
+<noscript><p>The full rule table is available above as a CSV. Open it to look up individual words.</p></noscript>
+</main></body></html>
