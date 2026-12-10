@@ -43,11 +43,11 @@ The archive combines those families, 81 individually certified survey cases, 16 
 
 ## Prior reports
 
-**3,259** rules have an earlier rule-level report in the checked sources. **Two** more are covered by a published family description. **Two** repetitions inherit the earlier five-letter report. **One** had an earlier unclassified escape flag. For **25** literal blank starts, the review located no earlier highway determination. “Apparently novel” refers to that rule and starting condition. **17** have a verified earlier ordered traversal under another rule. **7** more have an earlier drawing with a different traversal. **One** drawing appears new in the checked material, the period-2,788 highway of `LLRLLLLRLLRLLRRR`. [Which highway shapes appear to be new?](SHAPES.md) · [The 25 rule records](catalogue/apparently-novel.md) · [Sources and scope of the review](SOURCES.md)
+**3,259** rules have an earlier rule-level report in the checked sources. **Two** more are covered by a published family description. **Two** repetitions inherit the earlier five-letter report. **One** had an earlier unclassified escape flag. For **25** literal blank starts, the review located no earlier highway determination. “Apparently novel” refers to that rule and starting condition. **17** have a verified earlier ordered traversal under another rule. The other **8** draw an earlier footprint with a different traversal. All 25 have a verified earlier drawing. MrCamoga’s period-980 rule supplies the earlier example for our period-2,788 highway. [Which highway shapes appear to be new?](SHAPES.md) · [The 25 rule records](catalogue/apparently-novel.md) · [Sources and scope of the review](SOURCES.md)
 
 The [Turmite Field Atlas](https://github.com/lcww1/turmite-field-atlas) provides the companion illustrated field studies. This archive includes exact path, pose and full-event onset steps for all five of its billion-move late-highway examples. [The original five bounds and theorem names](https://github.com/lcww1/turmite-field-atlas/blob/262992a554f574884663c53778823889687d74f0/data/late-highways/certified-rules.csv)
 
-[View the apparently new drawing](https://lcww1.github.io/turmite-highway-atlas/#LLRLLLLRLLRLLRRR) · [Browse the eight apparently new traversals](https://lcww1.github.io/turmite-highway-atlas/?view=traversals#catalogue)
+[Compare the 2,788- and 980-move traversals](https://lcww1.github.io/turmite-highway-atlas/shapes/74eb28d4998c45a9b509.html#comparison) · [Browse the eight apparently new traversals](https://lcww1.github.io/turmite-highway-atlas/?view=traversals#catalogue)
 
 ## Which rules are settled?
 

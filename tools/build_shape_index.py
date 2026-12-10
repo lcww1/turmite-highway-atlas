@@ -135,6 +135,13 @@ def group_page(group):
                          f'<p>{int(row["least_period"]):,} moves per period · path onset {int(row["path_onset"]):,}</p>'
                          f'<p>{link(row["source"], "Volunteer record")} · {link(row["geometry_source"], "Published turn cycle")}</p></article>')
         parts.append('</div>')
+    if any(r["rule"] == "LLRLLLLRLLRLLRRR" for r in rules):
+        parts.extend(['<section id="comparison"><h2>2,788 and 980 moves on the same drawing</h2>',
+            '<p>Both paths cover 201 unit edges per smallest diagonal repeat. To travel eight cells along each axis, the atlas rule takes 2,788 moves and MrCamoga’s rule takes two 980-move periods, or 1,960 moves.</p>',
+            '<a href="../data/shape-review/p2788-p980.png"><img class="comparison" src="../data/shape-review/p2788-p980.png" width="1485" height="1006" alt="Aligned highway paths with identical edges coloured by the different numbers of crossings"></a>',
+            '<p>The earlier rule begins repeating position at move 27,892,664. The atlas rule does so at 126,542,106. '
+            + link(witnesses[0]["source"], "Volunteer record of 11 October 2026") + ' · '
+            + link("../data/shape-review/histogram-replays.csv.gz", "Certified volunteer turns") + '.</p></section>'])
     if any(r["rule"] == LONG for r in rules):
         parts.extend(['<section id="comparison"><h2>35,592 and 35,156 moves on the same edges</h2>',
           '<p>Both highways cover 6,605 distinct unit edges per spatial repeat. The 16-letter atlas rule takes 436 extra moves to cover the same repeat. The volunteer rule has 29 letters. Its entry is dated 29 August 2026.</p>',

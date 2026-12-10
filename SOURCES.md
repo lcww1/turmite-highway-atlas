@@ -34,7 +34,7 @@ Two particularly late reports are McNamara’s. The period-832 path begins at 33
 
 ## Rule priority and path geometry
 
-All 25 apparently novel blank-start determinations now have a separate shape assessment. **17** have an earlier example of the same ordered traversal. **7** more have a verified earlier edge footprint traversed in a different order or at a different speed. One drawing has no earlier match in the compared material. The two comparisons preserve the exact unit lattice edges. A traversal match additionally preserves the order of every turn. Each positive row links the earlier numbered rule. [The twelve newly checked cases and search limits](SHAPES.md) · [All 25 rule and geometry assessments](catalogue/apparently-novel.md)
+All 25 apparently novel blank-start determinations now have a separate shape assessment. **17** have an earlier example of the same ordered traversal. The other **8** have a verified earlier edge footprint traversed in a different order or at a different speed. MrCamoga’s 11 October 2026 record supplies the period-980 comparison for P2,788. [Dated volunteer record](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=505246587&fields=1023) The two comparisons preserve the exact unit lattice edges. A traversal match additionally preserves the order of every turn. Each positive row links the earlier numbered rule. [The twelve newly checked cases and search limits](SHAPES.md) · [All 25 rule and geometry assessments](catalogue/apparently-novel.md)
 
 ## Earlier public records from this project
 

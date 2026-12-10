@@ -1,6 +1,6 @@
 # Which highway shapes appear to be new?
 
-Of the twelve rules reviewed here, **4** have an earlier example of the same ordered traversal and **7** have an earlier drawing with a different traversal. The only apparently new drawing is the highway of **`LLRLLLLRLLRLLRRR`**. Its path begins repeating after **126,542,106 moves** and advances eight cells west and eight south every **2,788 moves**. All twelve literal blank-start highway determinations remain apparently novel in the sources checked.
+Of the twelve rules reviewed here, **4** have an earlier example of the same ordered traversal. The other **8** draw an earlier footprint with a different traversal. Across the full review of 25 literal blank starts, the corresponding counts are **17** and **8**. The literal blank-start determinations and the eight traversals still appear new in the sources checked.
 
 A **drawing** (or footprint) is the set of unit lattice edges covered by the repeating highway, ignoring how often the ant uses an edge. An **ordered traversal** records every turn in time order. We allow translation, square-grid rotations and reflections, and any starting step within the repeating cycle. Reversing time is a different traversal unless its forward turn sequence independently matches. The drawing excludes the transient path and the background colours.
 
@@ -15,7 +15,7 @@ A **drawing** (or footprint) is the set of unit lattice edges covered by the rep
 | [LLRLLLLRLLRRRL](rules/14/LLRLLLLRLLRRRL.md) | 500 | Earlier footprint | Apparently new traversal | [299,492,219](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=299492219&fields=895) | 500 |
 | [LLLRLLRRLRLLLRLR](rules/16/LLLRLLRRLRLLLRLR.md) | 1,440 | Earlier footprint | Apparently new traversal | [1,596,727](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=1596727&fields=895) | 1,440 |
 | [LLRLLLLRLLRLRR](rules/14/LLRLLLLRLLRLRR.md) | 1,888 | Earlier footprint | Earlier traversal | [295,619,451](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=295619451&fields=895) | 1,888 |
-| [LLRLLLLRLLRLLRRR](rules/16/LLRLLLLRLLRLLRRR.md) | 2,788 | Apparently new footprint | Apparently new traversal | None found | — |
+| [LLRLLLLRLLRLLRRR](rules/16/LLRLLLLRLLRLLRRR.md) | 2,788 | Earlier footprint | Apparently new traversal | [505,246,587](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=505246587&fields=1023) | 980 |
 | [LLRLLLLRLLRRRR](rules/14/LLRLLLLRLLRRRR.md) | 6,244 | Earlier footprint | Apparently new traversal | [81,707,899](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=81707899&fields=895) | 6,244 |
 | [LLRLLLLRLLRRRRLL](rules/16/LLRLLLLRLLRRRRLL.md) | 35,592 | Earlier footprint | Apparently new traversal | [478,428,292](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=478428292&fields=895) | 35,156 |
 
@@ -39,6 +39,8 @@ The largest period in the table has an earlier drawing too. Volunteer rule 478,4
 
 **Search limits.** “Apparently new” means that no earlier example was found in the specified sources. For drawings, the volunteer dumps contain descriptors and visit counts, so they cannot be compared edge for edge without a rule or trace. We replayed additional examples across different periods, including 522 spatially eligible rules of up to 16 letters with reported periods through 20,000 and 536 representatives selected from the 510-million map for the period-2,788 and large diagonal comparisons. This is a sampled footprint search. Earlier unclassified escapes, other finite seeds, longer rules and further parameter values can supply additional examples. The project’s own previous Field Atlas publications are credited as provenance. [Volunteer replay samples](data/shape-review/spatial-replays.csv.gz) · [Earlier project records](SOURCES.md#earlier-public-records-from-this-project)
 
+A search across 3,133,633 volunteer visit histograms found 883 compatible with the P2,788 drawing. Replaying or verifying certified cycles for 3,527 numbered candidates produced one exact match, MrCamoga’s period-980 rule. Its position first repeats at 27,892,664. The atlas rule first repeats at 126,542,106. [Aligned drawings](shapes/74eb28d4998c45a9b509.html#comparison) · [Volunteer turn sequence](data/shape-review/histogram-replays.csv.gz) · [Volunteer record](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=505246587&fields=1023)
+
 For the 2,788-move drawing we also tested 6,120 prefix-selected candidate records. We selected numbered rules sharing the first twelve letters or their mirror, with a geometrically eligible displacement and period at most 60,000. [Search details](data/shape-review/search.json) · [Compared cycles](data/shape-review/related-replays.csv.gz)
 
 The v1.1.0 catalogue uses **Earlier rule report** for 3,228 entries where the cited source determines the same blank-start path or its proved family. The separate geometry review covers the 25 apparently novel determinations. The one remaining rule has an earlier escape flag and an unassessed shape.
@@ -53,6 +55,10 @@ c++ -O3 -std=c++17 tools/shape_replay.cpp -o shape_replay
 python3 tools/verify_shapes.py --replay ./shape_replay
 python3 tools/verify_shapes.py --check-sample
 ```
+
+## A separate 18-letter result
+
+Volunteer rule 237,387 was recorded as an unclassified escape on 2 February 2020. Its blank-start path has least period 5,664, with the first repeating position at move 2,333,079, pose at 2,333,080 and colour at 2,333,082. Sixteen earlier numbered rules produce the same drawing with different ordered traversals, including MrCamoga’s period-6,864 rule 11,854,536 from 31 August 2020. The 18-letter result is outside the 25-rule tally above. [Original escape record](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=237387&fields=895) · [Period-6,864 record](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=11854536&fields=1023) · [P5,664 proof fixture](data/shape-review/p5664-witness.zip) · [17 dated comparisons and offline checker](data/shape-review/footprint-witness.zip)
 
 ## Short-rule additions in v1.2.0
 

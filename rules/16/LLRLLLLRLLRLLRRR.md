@@ -13,7 +13,7 @@ Every 2,788 moves the ant advances **(-8, -8)** in (east, north) coordinates. Th
 
 **Rule determination. Apparently novel.** No earlier blank-start highway determination for this literal word or its mirror was located in the sources reviewed. [Volunteer rule 58,500 · ID 0](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=58500&fields=895)
 
-**Drawing.** Apparently new footprint. **Ordered traversal.** Apparently new traversal. No earlier example of this repeating edge pattern or its 2,788-move traversal was found in the compared traces. The volunteer descriptor and histogram searches also found no candidate for the ordered path. [Shape comparison and scope](../../SHAPES.md)
+**Drawing.** Earlier footprint. **Ordered traversal.** Apparently new in the checked sources. MrCamoga’s rule 505,246,587, recorded on 11 October 2026, covers the same 201 edges per smallest diagonal repeat. It takes two periods of 980 moves to cover the distance this rule covers in 2,788 moves. The period-980 rule first repeats position at move 27,892,664. [Volunteer record](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=505246587&fields=1023) · [Aligned comparison](../../shapes/74eb28d4998c45a9b509.html#comparison)
 
 **Proof.** East-frontier theorem. The first full event above passes the forward-ray check from a blank replay. [Proof records](../../data/proof-records.json) · [Verification method](../../METHODS.md) · [Every departure of one period](../../data/traces/LLRLLLLRLLRLLRRR.csv)
 

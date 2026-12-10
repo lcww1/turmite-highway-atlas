@@ -21,7 +21,7 @@ No earlier highway determination for these blank starts was located in the sourc
 | [LLRLLLLRLLRRRRLL](../rules/16/LLRLLLLRLLRRRRLL.md) | 185,636,413 | 185,636,415 | 35,592 | (-68, -68) | Apparently novel | Earlier footprint | Apparently new traversal |
 | [LLRRRLRRLLRLLRR](../rules/15/LLRRRLRRLLRLLRR.md) | 171,500,358 | 171,500,359 | 1,196 | (+8, +8) | Apparently novel | Earlier footprint | Earlier traversal |
 | [LLRLLLLLLRLLLR](../rules/14/LLRLLLLLLRLLLR.md) | 157,439,341 | 157,439,355 | 396 | (+2, -2) | Apparently novel | Earlier footprint | Apparently new traversal |
-| [LLRLLLLRLLRLLRRR](../rules/16/LLRLLLLRLLRLLRRR.md) | 126,542,106 | 126,542,108 | 2,788 | (-8, -8) | Apparently novel | Apparently new footprint | Apparently new traversal |
+| [LLRLLLLRLLRLLRRR](../rules/16/LLRLLLLRLLRLLRRR.md) | 126,542,106 | 126,542,108 | 2,788 | (-8, -8) | Apparently novel | Earlier footprint | Apparently new traversal |
 | [LLLRLLRRLLLLRRR](../rules/15/LLLRLLRRLLLLRRR.md) | 62,357,191 | 62,357,192 | 124 | (+2, -2) | Apparently novel | Earlier footprint | Earlier traversal |
 | [LLLLRRRRRLRRL](../rules/13/LLLLRRRRRLRRL.md) | 7,920,241 | 7,920,242 | 70 | (-1, +1) | Apparently novel | Earlier footprint | Earlier traversal |
 | [LLRRLRRLRLRLR](../rules/13/LLRRLRRLRLRLR.md) | 4,146,614 | 4,146,620 | 116 | (+0, -2) | Apparently novel | Earlier footprint | Earlier traversal |

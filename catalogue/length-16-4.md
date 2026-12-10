@@ -105,7 +105,7 @@
 | [LLRLLLLLLLRRRLLL](../rules/16/LLRLLLLLLLRRRLLL.md) | 729 | 735 | 228 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRLLLLLRRLRLRRR](../rules/16/LLRLLLLLRRLRLRRR.md) | 103,858 | 103,861 | 140 | (+2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRLLLLRLLRLLRRL](../rules/16/LLRLLLLRLLRLLRRL.md) | 544,480,524 | 544,480,525 | 228 | (+2, -2) | Apparently novel | Earlier footprint | Earlier traversal |
-| [LLRLLLLRLLRLLRRR](../rules/16/LLRLLLLRLLRLLRRR.md) | 126,542,106 | 126,542,108 | 2,788 | (-8, -8) | Apparently novel | Apparently new footprint | Apparently new traversal |
+| [LLRLLLLRLLRLLRRR](../rules/16/LLRLLLLRLLRLLRRR.md) | 126,542,106 | 126,542,108 | 2,788 | (-8, -8) | Apparently novel | Earlier footprint | Apparently new traversal |
 | [LLRLLLLRLLRRRRLL](../rules/16/LLRLLLLRLLRRRRLL.md) | 185,636,413 | 185,636,415 | 35,592 | (-68, -68) | Apparently novel | Earlier footprint | Apparently new traversal |
 | [LLRLLLLRLLRRRRRL](../rules/16/LLRLLLLRLLRRRRRL.md) | 2,655,232 | 2,655,234 | 396 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRLLLLRLRLLLRLL](../rules/16/LLRLLLLRLRLLLRLL.md) | 793,502,677 | 793,502,805 | 268 | (-2, -2) | Apparently novel | Earlier footprint | Earlier traversal |
