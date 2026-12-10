@@ -1,0 +1,51 @@
+{
+  "edition": "v1.3.0",
+  "baseline": "v1.2.0",
+  "shape_id": "594e72f60b9b268ae85a42ce87b1fcec0a8b4892f257a09f3986ef0527627c4a",
+  "old_shapes": 64,
+  "spatial_repeat": [
+    2,
+    2
+  ],
+  "edges_per_repeat": 29,
+  "members": [
+    {
+      "rule": "LLLLLRLRR",
+      "period": 216,
+      "dx": -2,
+      "dy": 2,
+      "path_onset": 348668,
+      "pose_onset": 348669,
+      "full_onset": 348707,
+      "certified_from": 349316,
+      "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=416&fields=895",
+      "volunteer_record_date": "2019-04-19",
+      "source_certificate": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-decider/results/decide_all.csv#L297",
+      "source_turns": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv#L45",
+      "trace": "data/traces/LLLLLRLRR.csv",
+      "trace_sha256": "5c71099fb46020ace1cc70246a68d2852b7e0597a29b10b49b91f95bb75c1073"
+    },
+    {
+      "rule": "LLLRLRRRRL",
+      "period": 168,
+      "dx": -2,
+      "dy": -2,
+      "path_onset": 163365,
+      "pose_onset": 163366,
+      "full_onset": 163366,
+      "certified_from": 163869,
+      "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=535&fields=895",
+      "volunteer_record_date": "2019-01-03",
+      "source_certificate": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-decider/results/decide_all.csv#L669",
+      "source_turns": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv#L104",
+      "trace": "data/traces/LLLRLRRRRL.csv",
+      "trace_sha256": "b468b62ac9f3cce5984bffeb11bdb05c450ce74613257577524653aea9e3a07c"
+    }
+  ],
+  "selection": {
+    "candidate_inventory_sha256": "347b2245928651da18f342e7c8a521060a9192b93d3d4e2cd52936cd7a17d527",
+    "inventory_rules": 826,
+    "missing_drawings_after_v1_2_0": 373,
+    "criterion": "Shortest literal representative of an absent drawing, then alphabetical order. Includes both verified members of this group in the reviewed inventory."
+  }
+}

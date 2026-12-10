@@ -222,6 +222,16 @@
     "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
   },
   {
+    "rule": "LLLLLRLRR",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 216,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 349316,
+    "trace_sha256": "5c71099fb46020ace1cc70246a68d2852b7e0597a29b10b49b91f95bb75c1073",
+    "edition": "v1.3.0"
+  },
+  {
     "rule": "LLLLLRLRRLLLLR",
     "kind": "Prefix theorem",
     "period": 58,
@@ -662,6 +672,16 @@
     "dy": 1,
     "certified_from": 100000000,
     "archived_source_sha256": "c51b1ca621befc7c653666de143251b4aac17cd1c20f771c6e0b6b561ac85168"
+  },
+  {
+    "rule": "LLLRLRRRRL",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 168,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 163869,
+    "trace_sha256": "b468b62ac9f3cce5984bffeb11bdb05c450ce74613257577524653aea9e3a07c",
+    "edition": "v1.3.0"
   },
   {
     "rule": "LLLRRLLR",

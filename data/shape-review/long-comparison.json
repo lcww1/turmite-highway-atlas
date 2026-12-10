@@ -1,0 +1,36 @@
+{
+  "spatial_repeat": [
+    68,
+    68
+  ],
+  "edges_per_spatial_repeat": 6605,
+  "members": [
+    {
+      "rule": "LLRLLLLRLLRRRRLL",
+      "period": 35592,
+      "dx": -68,
+      "dy": -68,
+      "path_onset": 185636413,
+      "pose_onset": 185636414,
+      "full_onset": 185636415,
+      "certified_from": 185707599,
+      "trace": "data/traces/LLRLLLLRLLRRRRLL.csv",
+      "trace_sha256": "99a3f4f74fa804fdc030a6c7232f8dcd22bb532dfbf180a2398efe3b9ffb29e0",
+      "source": "https://github.com/lcww1/turmite-field-atlas/blob/262992a554f574884663c53778823889687d74f0/data/late-highways/certified-rules.csv"
+    },
+    {
+      "rule": "LLRLLLLRLLRRRRLLLLRLLLLRLLRRR",
+      "period": 35156,
+      "dx": 68,
+      "dy": -68,
+      "path_onset": 26248957,
+      "pose_onset": 26248958,
+      "full_onset": 26248959,
+      "certified_from": 27160148,
+      "trace": "data/shape-review/volunteer-478428292-period.csv",
+      "trace_sha256": "6186df26c8126289dc688b3a927ca45943e608ab82d15ddb514aba57f18e1c1a",
+      "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=478428292&fields=895"
+    }
+  ],
+  "edges_with_different_crossing_counts_in_shown_alignment": 495
+}

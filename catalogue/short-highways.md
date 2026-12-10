@@ -4,7 +4,7 @@ Thirty blank-start rules fill the gap between the first 13 atlas entries through
 
 Fourteen of the added rules trace ten drawings first illustrated in v1.2.0. The other sixteen trace edges already illustrated in v1.1.0. The volunteer records date from April to July 2019. The June 2023 map confirms all thirty assignments. Tim McNamara also published the same path onsets and ordered turn cycles for their whole-word mirrors.
 
-A drawing consists of the undirected unit edges of the repeating highway. Translation, grid rotations and reflection preserve it. Rules can draw the same edges in a different order or at a different speed. The full atlas now contains 64 drawings and 144 ordered traversals, up from 54 and 129.
+A drawing consists of the undirected unit edges of the repeating highway. Translation, grid rotations and reflection preserve it. Rules can draw the same edges in a different order or at a different speed. The v1.2.0 atlas contains 64 drawings and 144 ordered traversals, up from 54 and 129.
 
 One drawing is shared by LLLRRRL, LLRRLLR, LRLLRLL and LLLRRLLR. Their least periods are 268, 204, 228 and 118 moves. All four cover the same 24 edges per shortest spatial repeat.
 

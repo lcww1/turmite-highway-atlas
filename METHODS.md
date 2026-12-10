@@ -61,3 +61,19 @@ python3 tools/verify_short_rules.py --replay ./replay
 ```
 
 To check the original source rows as well, supply `--mcnamara PATH` pointing to a checkout at commit `a9dfa4db41fd804621538207b652c955bd8db982`. Supply `--november-map PATH` to verify the digest of the compressed volunteer map and compare its first 255 assignments.
+
+## Shape index
+
+The index computes a canonical infinite edge pattern once for each plate, then assigns every literal rule through its certified trace representative. A drawing ID hashes the shortest spatial translation and the sorted undirected edge set in that translation cell. A traversal ID hashes the primitive turn cycle after minimizing over phase and whole-word reflection. Full SHA-256 identifiers are in the downloadable tables. Shape page URLs use the first 20 hexadecimal characters of the drawing ID. They stay the same when a shorter rule or another traversal joins a drawing. The displayed representative is the shortest atlas plate word, with alphabetical order breaking ties. [Drawing table](data/shapes.csv) · [Rule and traversal memberships](data/shape-members.csv)
+
+Each atlas traversal lists its literal rules. Separate links identify volunteer comparisons checked during the shape review, including words outside the atlas length range. Rule, traversal and drawing priority refer to the sources reviewed. The figures count the distinct drawings and traversals represented by **atlas rule cards**. [Verification and comparison scope](SHAPES.md)
+
+The candidate inventory contained 826 rules and 373 drawings absent after v1.2.0. The first expansion takes the shortest representative of a missing drawing, breaking ties alphabetically. Membership here refers to the reviewed inventory and atlas. We replayed both inventory rules sharing that drawing from blank, tested forward propagation, and checked their three exact onsets, the source cycles and the equality of the infinite edge sets. The two added rules have lengths nine and ten. The long comparison also replays a 29-letter volunteer word in its physical orientation. [Two-rule evidence](data/shape-index/first-addition.json) · [Long comparison evidence](data/shape-review/long-comparison.json)
+
+```sh
+python3 tools/build_shape_index.py --check
+python3 tools/verify_shape_expansion.py --replay ./replay
+python3 tools/long_traversals.py
+```
+
+Run the index builder without `--check` to regenerate its HTML and tables after adding a certified trace. Supply `--mcnamara PATH` to the expansion checker to compare the source rows directly in the pinned checkout. To regenerate the aligned long comparison with Pillow, use `python3 tools/long_traversals.py --render data/shape-review/long-traversals.png`.

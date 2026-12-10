@@ -13,7 +13,7 @@ Every 35,592 moves the ant advances **(-68, -68)** in (east, north) coordinates.
 
 **Rule determination. Apparently novel.** No earlier blank-start highway determination for this literal word or its mirror was located in the sources reviewed. [Volunteer rule 50,043 · ID 0](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=50043&fields=895)
 
-**Drawing.** Earlier footprint. **Ordered traversal.** Apparently new traversal. Langton’s Ant Project recorded rule 478,428,292 on 2026-08-29. Its 35,156-move highway covers exactly the same lattice edges. This rule traverses the drawing in 35,592 moves per period. No earlier match for its ordered turns was found in the reviewed sources. [Earlier numbered rule](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=478428292&fields=895) [Shape comparison and scope](../../SHAPES.md)
+**Drawing.** Earlier footprint. **Ordered traversal.** Apparently new traversal. Langton’s Ant Project recorded rule 478,428,292 on 2026-08-29. Its 35,156-move highway covers exactly the same lattice edges. This rule traverses the drawing in 35,592 moves per period. No earlier match for its ordered turns was found in the reviewed sources. [Earlier numbered rule](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=478428292&fields=895) [Compare both traversals and their exact onsets](https://lcww1.github.io/turmite-highway-atlas/shapes/66a75acc868aee19a25b.html#comparison) · [Shape comparison and scope](../../SHAPES.md)
 
 **Proof.** East-frontier theorem. The first full event above passes the forward-ray check from a blank replay. [Proof records](../../data/proof-records.json) · [Verification method](../../METHODS.md) · [Every departure of one period](../../data/traces/LLRLLLLRLLRRRRLL.csv)
 

@@ -92,7 +92,10 @@ def main():
         assert digest.hexdigest() == "d12c63625037bfb1639b42d3002a302227ddcbfb4b923aaed5eed52bf68d18b1"
         with gzip.open(args.november_map, "rt") as f:
             assert [line.strip() for line in itertools.islice(f, 255)] == [r["november_2026"] for r in mapping]
-    reps = {r["trace_rule"] for r in catalogue.values()}
+    proof_records = json.loads((DATA / "proof-records.json").read_text())
+    # The v1.2.0 comparison uses the plates present in that edition.
+    historic = [r for r in proof_records if r.get("edition", "v1.2.0") == "v1.2.0"]
+    reps = {catalogue[r["rule"]]["trace_rule"] for r in historic}
     words = {}
     footprints = {}
     traversals = {}
@@ -100,7 +103,7 @@ def main():
         return sorted(names, key=lambda w: (len(w), w))
 
     new_words = sorted_words(additions)
-    records = {r["rule"]: r for r in json.loads((DATA / "proof-records.json").read_text())
+    records = {r["rule"]: r for r in historic
                if r["kind"] == "Blank-start forward-ray certificate"}
     assert records.keys() == additions.keys()
     for w in sorted_words(reps - additions.keys()) + new_words:

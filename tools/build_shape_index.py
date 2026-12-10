@@ -1,0 +1,241 @@
+"""Rebuild the illustrated footprint → traversal → literal rule index from the atlas."""
+import argparse
+import csv
+import gzip
+import hashlib
+import io
+import json
+from collections import defaultdict
+from html import escape
+from pathlib import Path
+
+from shape_geometry import edge_pattern, shape_word
+from verify_shapes import read_rows
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+REVIEW = DATA / "shape-review"
+SITE = "https://lcww1.github.io/turmite-highway-atlas/"
+LONG = "LLRLLLLRLLRRRRLL"
+
+
+def word_order(word):
+    return len(word), word
+
+
+def digest(value):
+    return hashlib.sha256(value.encode("ascii")).hexdigest()
+
+
+def draw_id(footprint):
+    # JSON arrays [u,v,0|1] keep the identifier reproducible across languages.
+    a, b, edges = footprint
+    payload = [a, b, [[u, v, int(h)] for u, v, h in edges]]
+    return digest(json.dumps(payload, separators=(",", ":")))
+
+
+def csv_text(rows):
+    out = io.StringIO()
+    writer = csv.DictWriter(out, fieldnames=list(rows[0]), lineterminator="\n")
+    writer.writeheader()
+    writer.writerows(rows)
+    return out.getvalue()
+
+
+def link(url, text):
+    return f'<a href="{escape(url, quote=True)}">{escape(str(text))}</a>'
+
+
+def plural(n, singular, plural_form=None):
+    return f"{n:,} {singular if n == 1 else (plural_form or singular + 's')}"
+
+
+def collect():
+    catalogue = sorted(read_rows(DATA / "highways.csv"), key=lambda r: word_order(r["rule"]))
+    representatives = {}
+    groups = {}
+    for row in catalogue:
+        name = row["trace_rule"]
+        if name not in representatives:
+            turns = "".join(name[int(s["read"])] for s in read_rows(DATA / "traces" / (name + ".csv")))
+            footprint = edge_pattern(turns)
+            sid, tid = draw_id(footprint), digest(shape_word(turns))
+            representatives[name] = sid, tid
+            if sid not in groups:
+                groups[sid] = dict(id=sid, rep=name, a=footprint[0], b=footprint[1],
+                                   edges=len(footprint[2]), rules=[], traversals=defaultdict(list), witnesses=[])
+        sid, tid = representatives[name]
+        groups[sid]["rules"].append(row)
+        groups[sid]["traversals"][tid].append(row)
+    review = [r for r in read_rows(REVIEW / "assessments.csv") if r["shape_witness_number"]]
+    wanted = {r["shape_witness_number"] for r in review}
+    witnesses = {}
+    for file in sorted(REVIEW.glob("*-replays.csv.gz")):
+        with gzip.open(file, "rt") as f:
+            for r in csv.DictReader(f):
+                if r["number"] in wanted:
+                    witnesses[r["number"]] = r
+    for r in review:
+        sid, _ = representatives[r["rule"]]
+        ex = witnesses[r["shape_witness_number"]]
+        assert draw_id(edge_pattern(ex["turns"])) == sid
+        tid = digest(shape_word(ex["turns"]))
+        groups[sid]["witnesses"].append(dict(number=ex["number"], word=ex["word"], period=int(ex["published_period"]),
+                                               traversal=tid, source=r["source"], date=r["witness_record_date"], target=r["rule"]))
+    return catalogue, representatives, groups
+
+
+def assessment(group):
+    statuses = {r["shape_status"] for r in group["rules"]}
+    if group["witnesses"] or statuses.intersection({"Earlier footprint", "Earlier rule report"}):
+        return "Previously reported drawing"
+    if "Apparently new footprint" in statuses:
+        return "Apparently new drawing in reviewed sources"
+    return "Drawing priority unassessed"
+
+
+def document(title, header, body, depth=""):
+    return f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{escape(title)} · Turmite Highway Atlas</title><link rel="stylesheet" href="{depth}atlas.css"></head>
+<body><header><div class="wrap mast">{link(depth + "index.html", "Turmite Highway Atlas")}<nav>{header}</nav></div></header>
+<main class="wrap shape-index">{body}</main></body></html>
+'''
+
+
+def group_page(group):
+    rep, rules = group["rep"], group["rules"]
+    ordered = sorted(group["traversals"].items(), key=lambda t: (int(t[1][0]["least_period"]), word_order(t[1][0]["rule"])))
+    witnesses = group["witnesses"]
+    status = assessment(group)
+    prior = next((r for r in rules if r["shape_status"] in ("Earlier footprint", "Earlier rule report")), rules[0])
+    source = (link(witnesses[0]["source"], "Earlier volunteer example") if witnesses else
+              link(prior["geometry_source"] or prior["source"], "Cited source for " + prior["rule"]))
+    parts = [f'<p class="breadcrumb">{link("../shapes.html", "All drawings")}</p>',
+             f'<h1>The <code>{rep}</code> drawing</h1>',
+             f'<p>{plural(len(rules), "atlas rule")} · {plural(len(ordered), "atlas traversal")} · '
+             f'{group["edges"]:,} edges per shortest spatial repeat ({group["a"]}, {group["b"]}) up to grid symmetry.</p>',
+             f'<p>{status}. {source}.</p>',
+             f'<a class="shape-plate" href="../index.html#{rep}"><img src="../images/{rep}.png" width="1000" height="470" '
+             f'alt="Twelve periods of {rep} and an enlargement of one period"></a>']
+    featured_rules = [r for r in rules if r["rule"] in ("LLLLLRLRR", "LLLRLRRRRL")]
+    if featured_rules:
+        parts = parts[:-1]  # These two plates are shown together below.
+        parts.extend(['<h2>First illustrated in v1.3.0</h2>',
+                      '<p>One rule takes 216 moves and the other takes 168 to cover the same 29 edges per spatial repeat. Both traversals have published turn cycles. The onsets below count moves from the blank lattice.</p>',
+                      '<div class="drawing-grid">'])
+        for row in featured_rules:
+            word = row["rule"]
+            parts.append(f'<article><a href="../index.html#{word}"><img src="../{row["image"]}" width="1000" height="470" alt="Highway plate for {word}"><h3>{word}</h3></a>'
+                         f'<p>{int(row["least_period"]):,} moves per period · path onset {int(row["path_onset"]):,}</p>'
+                         f'<p>{link(row["source"], "Volunteer record")} · {link(row["geometry_source"], "Published turn cycle")}</p></article>')
+        parts.append('</div>')
+    if any(r["rule"] == LONG for r in rules):
+        parts.extend(['<section id="comparison"><h2>35,592 and 35,156 moves on the same edges</h2>',
+          '<p>Both highways cover 6,605 distinct unit edges per spatial repeat. The 16-letter atlas rule takes 436 extra moves to cover the same repeat. The volunteer rule has 29 letters. Its entry is dated 29 August 2026.</p>',
+          '<a href="../data/shape-review/long-traversals.png"><img class="comparison" src="../data/shape-review/long-traversals.png" width="1200" height="560" alt="Two aligned highway strips and a map highlighting the 495 edges with different crossing counts"></a>',
+          '<div class="scroller"><table><thead><tr><th>Blank-start rule</th><th>Least period</th><th>Path onset</th><th>Pose onset</th><th>Full onset</th><th>Drift (E, N)</th></tr></thead><tbody>',
+          f'<tr><td>{link("../index.html#"+LONG,LONG)}</td><td>35,592</td><td>185,636,413</td><td>185,636,414</td><td>185,636,415</td><td>(−68, −68)</td></tr>',
+          f'<tr><td>{link(next(w["source"] for w in witnesses if w["number"]=="478428292"),"Volunteer 478,428,292")}</td><td>35,156</td><td>26,248,957</td><td>26,248,958</td><td>26,248,959</td><td>(+68, −68)</td></tr></tbody></table></div>',
+          '<p>In the alignment shown, 6,110 edges have the same crossing count and 495 differ. The strips are aligned by grid symmetry. The table retains each rule’s physical coordinates. The earlier drawing is established. The 35,592-move traversal and the highway determination for that literal rule appear new in the sources reviewed. '
+          +link("../data/shape-review/long-comparison.json","Replay evidence")+" · "+link("../data/traces/"+LONG+".csv","35,592 departures")+" · "+link("../data/shape-review/volunteer-478428292-period.csv","35,156 departures")+'.</p></section>'])
+    parts.append('<h2>Atlas traversals</h2><p>Open a traversal to see its blank-start rules. Rules in one group follow the same primitive turn cycle up to phase and reflection.</p>')
+    for tid, members in ordered:
+        ref = members[0]
+        heading = f'{int(ref["least_period"]):,} moves · {ref["rule"]} · {plural(len(members), "rule")}'
+        earlier = next((r for r in members if r["traversal_status"] in ("Earlier traversal", "Earlier rule report")), None)
+        assessment_row = earlier or ref
+        priority = "Previously reported traversal" if earlier else assessment_row["traversal_status"]
+        evidence = assessment_row["source"]
+        if assessment_row["traversal_status"] == "Earlier traversal":
+            evidence = assessment_row["geometry_source"] or evidence
+        onset_values = [int(r["path_onset"]) for r in members]
+        low, high = min(onset_values), max(onset_values)
+        clocks = f"Path onset {low:,} moves." if low == high else f"Path onsets range from {low:,} to {high:,} moves."
+        parts.append(f'<details id="t-{tid[:20]}"><summary>{escape(heading)}</summary><p>{priority}. {clocks} '
+                     f'{link(evidence, "Source record")} · {link("../data/traces/"+ref["trace_rule"]+".csv", "Representative period trace")}.</p><div class="member-list">')
+        parts.extend(link("../index.html#" + r["rule"], r["rule"]) for r in members)
+        parts.append('</div></details>')
+    if witnesses:
+        parts.append('<h2>Cited volunteer comparisons</h2><p>These numbered records were individually checked in the atlas shape review.</p><ul>')
+        for w in witnesses:
+            tid = w["traversal"]
+            match = (link("#t-"+tid[:20], "Matching atlas traversal") if tid in group["traversals"]
+                     else "Distinct from the listed atlas traversals")
+            parts.append(f'<li>{link(w["source"], "Volunteer "+format(int(w["number"]),","))} · '
+                         f'<code>{w["word"]}</code> · {w["period"]:,} moves · {match}.</li>')
+        parts.append('</ul>')
+    parts.append('<p>'+link("../data/shape-members.csv","Download the rule and traversal mapping")+'</p>')
+    return document(rep + " drawing", link("../shapes.html","Shape index"), "\n".join(parts), "../")
+
+
+def build():
+    catalogue, repmap, groups = collect()
+    summaries, memberships, cards, markdown = [], [], [], []
+    sections = {}
+    for sid, g in groups.items():
+        rep, rules = g["rep"], g["rules"]
+        url = "shapes/" + sid[:20] + ".html"
+        assert url not in sections
+        sections[url] = group_page(g)
+        periods = sorted({int(r["least_period"]) for r in rules})
+        nt = len(g["traversals"])
+        summaries.append(dict(shape_id=sid, representative=rep, spatial_repeat_major=g["a"], spatial_repeat_minor=g["b"],
+                              edges_per_repeat=g["edges"], atlas_traversals=nt, atlas_rules=len(rules),
+                              periods="|".join(map(str, periods)), drawing_assessment=assessment(g), page=url))
+        for row in rules:
+            tid = repmap[row["trace_rule"]][1]
+            memberships.append(dict(rule=row["rule"], trace_rule=row["trace_rule"], shape_id=sid, traversal_id=tid,
+                                    least_period=row["least_period"], path_onset=row["path_onset"], pose_onset=row["pose_onset"],
+                                    full_onset=row["full_onset"], dx=row["dx"], dy=row["dy"]))
+        words = " ".join([r["rule"] for r in rules] + [w["word"] for w in g["witnesses"]])
+        period_keys = " ".join(map(str, sorted(set(periods) | {w["period"] for w in g["witnesses"]})))
+        cards.append(f'<article data-words="{words}" data-periods="{period_keys}"><a href="{url}"><img loading="lazy" '
+                     f'src="images/{rep}.png" alt="Highway plate for {rep}" width="1000" height="470"><h2>{rep}</h2></a>'
+                     f'<p>{plural(nt,"traversal")} · {plural(len(rules),"rule")} · {g["edges"]:,} edges per repeat</p><p class="caption">{assessment(g)}</p></article>')
+        markdown.append(f'| [{rep}]({SITE}{url}) | {g["a"]}, {g["b"]} | {g["edges"]:,} | {nt:,} | {len(rules):,} | [{rep}](../{rules[0]["page"]}) |')
+    memberships.sort(key=lambda r: word_order(r["rule"]))
+    ntrav = len({r["traversal_id"] for r in memberships})
+    intro = (f'{len(groups):,} distinct repeating drawings, {ntrav:,} ordered traversals and {len(catalogue):,} proved literal rules. '
+             'Choose a drawing to see the traversals that produce it and the rules for each traversal.')
+    long_url = "shapes/" + repmap[LONG][0][:20] + ".html#comparison"
+    new_url = "shapes/" + repmap["LLLLLRLRR"][0][:20] + ".html"
+    parts = ['<h1>Highway shape index</h1><p>'+intro+'</p>',
+             '<p>A drawing groups the repeating unit edges up to translation, rotation and reflection. A traversal keeps the order of turns. '
+             +link(long_url,'Compare the 35,592- and 35,156-move highways')+'.</p>',
+             '<p>First added in v1.3.0 · '+link(new_url,"The 216- and 168-move traversals of one drawing")+'</p>',
+             '<p>'+link("data/shapes.csv","Drawing table (CSV)")+' · '+link("data/shape-members.csv","Rule and traversal mapping (CSV)")+'</p>',
+             '<div class="shape-search" hidden><label>Find an exact rule or period<input type="search" id="shape-search" autocomplete="off" placeholder="e.g. LLR or 268"></label><p id="shape-count" aria-live="polite"></p></div>',
+             '<div class="drawing-grid">'+"\n".join(cards)+'</div><script defer src="shape-search.js"></script>']
+    sections["shapes.html"] = document("Shape index", link("index.html#catalogue","Rule catalogue"), "\n".join(parts))
+    sections["catalogue/shapes.md"] = ("# Highway shape index\n\n"+intro+" [Illustrated index]("+SITE+"shapes.html) · "
+        +"[Compare the 35,592- and 35,156-move highways]("+SITE+long_url+") · [All rule-to-traversal memberships](../data/shape-members.csv)\n\n"
+        +"| Drawing | Spatial repeat | Edges per repeat | Traversals | Rules | Representative card |\n|---|---|---:|---:|---:|---|\n"
+        +"\n".join(markdown)+"\n")
+    sections["data/shapes.csv"] = csv_text(summaries)
+    sections["data/shape-members.csv"] = csv_text(memberships)
+    sections["data/shape-map.js"] = "const atlasShapePages = "+json.dumps({w:sid[:20] for w,(sid,_) in repmap.items()}, separators=(",",":"))+";\n"
+    return sections
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="compare generated files with this checkout")
+    args = parser.parse_args()
+    sections = build()
+    if args.check:
+        for name, text in sections.items():
+            if (ROOT / name).read_bytes() != text.encode():
+                raise SystemExit("Shape index differs at "+name)
+        if set((ROOT / "shapes").glob("*.html")) != {ROOT / k for k in sections if k.startswith("shapes/")}:
+            raise SystemExit("Unexpected or missing shape pages")
+    else:
+        for name, text in sections.items():
+            path = ROOT / name
+            path.parent.mkdir(exist_ok=True, parents=True)
+            path.write_text(text)
+    print(f"{sum(k.startswith('shapes/') for k in sections)} shape pages")
+
+
+if __name__ == "__main__":
+    main()

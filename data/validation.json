@@ -49,5 +49,15 @@
     "golly_5_0_full_state_matches": 30,
     "results": "short-rules/comparisons.csv",
     "golly_endpoints": "short-rules/golly-endpoints.json"
+  },
+  "shape_index_release": {
+    "edition": "v1.3.0",
+    "date": "2026-12-10",
+    "shapes": 65,
+    "catalogue_traversals": 146,
+    "literal_rules": 3286,
+    "plates": 214,
+    "first_addition": "shape-index/first-addition.json",
+    "long_comparison": "shape-review/long-comparison.json"
   }
 }

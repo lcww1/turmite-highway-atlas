@@ -11,6 +11,7 @@
 | [LLLRLLLRLR](../rules/10/LLLRLLLRLR.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLRLLLRRL](../rules/10/LLLRLLLRRL.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLRLLLRRR](../rules/10/LLLRLLLRRR.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLRLRRRRL](../rules/10/LLLRLRRRRL.md) | 163,365 | 163,366 | 168 | (-2, -2) | Previously reported | Earlier footprint | Earlier traversal |
 | [LLLRRRLLLR](../rules/10/LLLRRRLLLR.md) | 98 | 99 | 38 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRLLRLLLL](../rules/10/LLRLLRLLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRLLRLLLR](../rules/10/LLRLLRLLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |

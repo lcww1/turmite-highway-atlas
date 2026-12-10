@@ -57,3 +57,7 @@ python3 tools/verify_shapes.py --check-sample
 ## Short-rule additions in v1.2.0
 
 The 30 new plates include ten footprints and fifteen chronological traversals absent from the earlier edition. All 30 turn cycles have earlier published examples for the same start up to whole-word reflection. [Ten-drawing gallery and per-rule comparison](catalogue/short-highways.md)
+
+## Browse by drawing
+
+The [shape index](catalogue/shapes.md) connects each certified drawing to its ordered traversals and literal rules. The [35,592- and 35,156-move comparison](https://lcww1.github.io/turmite-highway-atlas/shapes/66a75acc868aee19a25b.html#comparison) shows the shared footprint with edge crossing counts and the exact blank-start clocks of both walks.
