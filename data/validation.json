@@ -38,5 +38,16 @@
       "nonzero_cells": 50,
       "canonical_sha256": "21dd94ee7aa007913d02b48c7f93941ca635c4c2cf2547dda5613a01d8980cbc"
     }
-  ]
+  ],
+  "short_rule_release": {
+    "edition": "v1.2.0",
+    "date": "2026-12-10",
+    "literal_blank_start_proofs": 30,
+    "source_path_onset_period_and_signed_drift_matches": 30,
+    "published_turn_cycle_matches": 30,
+    "dated_volunteer_rule_matches": 30,
+    "golly_5_0_full_state_matches": 30,
+    "results": "short-rules/comparisons.csv",
+    "golly_endpoints": "short-rules/golly-endpoints.json"
+  }
 }

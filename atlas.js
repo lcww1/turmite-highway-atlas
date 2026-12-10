@@ -41,7 +41,7 @@ function showRule(word) {
     el("shape-title").textContent=row.shape_status;
     el("order-title").textContent=row.traversal_status;
     el("shape").textContent=row.geometry_note;
-    if (row.geometry_source) el("shape").append(" ",link(row.geometry_source,"Earlier rule record"));
+    if (row.geometry_source) el("shape").append(" ",link(row.geometry_source,row.proof==="Blank-start forward-ray certificate" ? "Published turn cycle" : "Earlier rule record"));
     el("trace").href="data/traces/"+row.trace_rule+".csv";
     el("proof-note").textContent=row.proof.includes("Prefix theorem")
         ? "The opening "+row.trace_rule+" fixes the head path and every read for any finite suffix. The matching rules share this plate."

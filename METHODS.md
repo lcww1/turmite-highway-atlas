@@ -46,3 +46,18 @@ To regenerate every plate, install Pillow and run `python3 tools/render.py`. To 
 ## Shape comparisons
 
 The geometry review compares the repeating unit-edge set and the chronological turn cycle separately. The shape checker uses both a minimal spatial repeat and an independent common-strip comparison on each cited pair. [Definitions, results and reproduction](SHAPES.md)
+
+## Short-rule release
+
+For v1.2.0 we read numbered assignments 1–255 in the June 2023, September 2026 and November 2026 volunteer maps. These numbers represent each L-first word of lengths 1–8 exactly once. We replayed each of the 30 missing positive assignments from blank in the volunteer spelling to find a certified entrance. We then started again with its literal atlas word facing north. Complementing a word reflects the east coordinate and leaves north unchanged. The literal replay certified propagation, the least period, the three exact onsets and every departure printed on the plate. [Dated assignments](data/short-rules/volunteer-map.csv) · [Sufficient entrances, source rows and drawing groups](data/short-rules/comparisons.csv)
+
+We compared the additions with all 182 v1.1.0 plate traces, reducing each infinite edge pattern to its shortest spatial translation. We compared the primitive ordered turn cycles separately. Within each comparison we selected the shortest, then alphabetically first, existing plate as the representative, giving precedence to v1.1.0. The new plates add ten footprints and fifteen ordered traversals. McNamara’s published cycles match every addition under phase and reflection. [Gallery](catalogue/short-highways.md)
+
+Native Golly 5.0 ran each literal word from blank to one period past its full onset or to 100,000 moves, whichever came first. An independent sparse simulator agreed on the physical head position, incoming heading and every nonzero substrate cell at all 30 endpoints. The endpoint checks cover the walk up to the stated clock. Infinite propagation follows from the forward-ray certificates above. The public checker reconstructs the canonical endpoint digests and compares the atlas traces and drawing groups offline. [Golly endpoint records](data/short-rules/golly-endpoints.json)
+
+```sh
+c++ -O3 -std=c++17 tools/replay.cpp -o replay
+python3 tools/verify_short_rules.py --replay ./replay
+```
+
+To check the original source rows as well, supply `--mcnamara PATH` pointing to a checkout at commit `a9dfa4db41fd804621538207b652c955bd8db982`. Supply `--november-map PATH` to verify the digest of the compressed volunteer map and compare its first 255 assignments.

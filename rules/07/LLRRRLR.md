@@ -1,0 +1,20 @@
+# LLRRRLR
+
+![Head path of LLRRRLR over twelve periods and an enlargement of one period](../../images/LLRRRLR.png)
+
+| From the blank start | Physical moves |
+|---|---:|
+| First periodic position | 117 |
+| First periodic position and incoming heading | 118 |
+| First periodic position, heading and read/write event | 118 |
+| Least period | 42 |
+
+Every 42 moves the ant advances **(+1, +1)** in (east, north) coordinates. The plate begins at the first full event.
+
+**Rule determination. Previously reported.** The volunteer database dates this record to 2019-04-19. The June 2023 volunteer map assigns numbered rule 92 to highway 13. Tim McNamara independently recorded the same path onset, period and displacement for RRLLLRL. [Langton’s Ant Project · rule 92, highway 13](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=92&fields=895) · [McNamara · rectangle certificate](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-decider/results/decide_all.csv#L81)
+
+**Drawing. Earlier footprint. Ordered traversal. Earlier traversal.** Atlas v1.1.0 already illustrates this drawing under LLLRRRLLLR. McNamara published the same ordered turn cycle for the mirrored rule. [Published turn cycle](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv#L12) · [Drawing representative LLLRRRLLLR](../../rules/10/LLLRRRLLLR.md) · [Ten drawings added in v1.2.0](../../catalogue/short-highways.md)
+
+**Proof.** A replay of this literal word from blank certifies propagation at move 210. Reversing to the last failed comparisons gives the three onsets above. A second propagation check starts at the first full event. [One period of physical departures](../../data/traces/LLRRRLR.csv) · [Proof record](../../data/proof-records.json) · [Verification method](../../METHODS.md)
+
+[Open this rule in the atlas](https://lcww1.github.io/turmite-highway-atlas/#LLRRRLR) · [Browse the catalogue](../../catalogue/)
