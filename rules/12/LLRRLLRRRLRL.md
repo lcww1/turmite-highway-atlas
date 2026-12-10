@@ -15,6 +15,8 @@ The position repeats 4,343 moves before the full event. The last failing lag-118
 
 **Rule determination. Previously reported.** The [Langton’s Ant Project entry](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=2611&fields=895) assigns this word to highway 245. [McNamara’s evidence](https://github.com/timClicks/turmite-autoresearch/pull/46) is for the whole-word mirror, `RRLLRRLLLRLR`. Neither the drawing nor the ordered traversal is claimed to be new.
 
+Tim McNamara (timClicks) contributed this card, its exact-onset measurements, illustration and period trace. [Atlas PR #1](https://github.com/lcww1/turmite-highway-atlas/pull/1)
+
 **Proof.** The [atlas replay checker](../../METHODS.md) verifies continuation from the full-event onset, tests the least period and recovers all three onsets. [Proof records](../../data/proof-records.json) · [Every departure of one period](../../data/traces/LLRRLLRRRLRL.csv).
 
 ```sh

@@ -18,7 +18,7 @@ In v1.5.0 this became the fifth ordered traversal of a drawing already in the at
 
 ## Two added onset records
 
-[Period 118](rules/12/LLRRLLRRRLRL.md) and [period 936](rules/12/LLRLRRLRLLRL.md) now have exact path, pose and full-event onsets, plates and one-period traces. Both were already known highways in the coverage table.
+[Period 118](rules/12/LLRRLLRRRLRL.md) and [period 936](rules/12/LLRLRRLRLLRL.md) now have exact path, pose and full-event onsets, plates and one-period traces. Tim McNamara (timClicks) contributed both exact-onset records, illustrations and traces in [atlas PR #1](https://github.com/lcww1/turmite-highway-atlas/pull/1). Both were already known highways in the coverage table.
 
 ## Shape index
 

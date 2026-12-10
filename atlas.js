@@ -51,6 +51,9 @@ function showRule(word) {
     el("proof-note").textContent=row.proof.includes("Prefix theorem")
         ? "The opening "+row.trace_rule+" fixes the head path and every read for any finite suffix. The matching rules share this plate."
         : row.proof+". The recorded period starts at the first repeating full event. Each trace row gives the physical position, incoming heading and symbol read.";
+    if (["LLRRLLRRRLRL", "LLRLRRLRLLRL"].includes(word)) {
+        el("proof-note").append(" ", link("https://github.com/lcww1/turmite-highway-atlas/pull/1", "Tim McNamara (timClicks) contributed this card, its onset measurements, illustration and trace."));
+    }
 }
 function renderList() {
     const query=el("search").value.trim().toUpperCase(), status=el("priority").value;
