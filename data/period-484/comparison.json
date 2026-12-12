@@ -1,0 +1,106 @@
+{
+  "edition": "v1.14.0",
+  "rules": [
+    {
+      "rule": "LLLLRLRRL",
+      "period": 484,
+      "dx": 2,
+      "dy": -2,
+      "path": 61403828133,
+      "pose": 61403828134,
+      "full": 61403828358,
+      "certified_from": 61403830069,
+      "shape_id": "64646b02f4ecc12a4a253be864be6d11d5d79a1fc4d520dc87e919e07b86af11",
+      "traversal_id": "78f08b2507fd84f2e2b7b95ebde8aa39e95d9eec1398aca5f392b4e910297c61",
+      "edges_per_repeat": 36,
+      "trace_sha256": "a2c6527cb4ee6f8eb83f694985d9250369294356ac14c805845ef1788731b69c",
+      "window_sha256": "a007ec2014007eecdc19e849d9ebbf39c034e50ed03eefa36950b8eac1ae71b5",
+      "source": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRLRLLR.csv#L2"
+    },
+    {
+      "rule": "LLLRRRLLL",
+      "period": 488,
+      "dx": -2,
+      "dy": -2,
+      "path": 6772882,
+      "pose": 6772883,
+      "full": 6772883,
+      "certified_from": 6774346,
+      "shape_id": "64646b02f4ecc12a4a253be864be6d11d5d79a1fc4d520dc87e919e07b86af11",
+      "traversal_id": "99eef13f54494cbd3cf2e31ef56a9bc55e36a50f92202b4a8c8b33caa3a94704",
+      "edges_per_repeat": 36,
+      "trace_sha256": "036cb5e48caa9906d316e3115e5d9482e8d9015f59f794dfb5febe036bb0a99d",
+      "window_sha256": "3181d05ced1663ff83da3a16d6f5398b237092c863a75b80ed87e7d3ce5093e6",
+      "source": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-decider/results/decide_all.csv#L447"
+    }
+  ],
+  "volunteer": {
+    "rule": "RRRRLRLLRRRRRLRLLRRRLLLRLLRR",
+    "path": 78132713,
+    "pose": 78132714,
+    "full": 78132933,
+    "period": 484,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 78307812,
+    "shape_id": "64646b02f4ecc12a4a253be864be6d11d5d79a1fc4d520dc87e919e07b86af11",
+    "traversal_id": "859287421bfe0cd23b7c459c2bee4c5b2968f6d3d5945e840ad26486e0d1b4a9",
+    "trace_sha256": "1c94a553397bf057a19e30a31a535d6bba38552f0a10a18675794458990f91eb"
+  },
+  "numbered": {
+    "303": {
+      "number": 303,
+      "id": 0,
+      "period": 0,
+      "major": 0,
+      "minor": 0,
+      "winding": 0,
+      "iterations": 100000000,
+      "username": "MrCamoga",
+      "date": "2019-07-14 16:37:00",
+      "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=303&fields=1023"
+    },
+    "455": {
+      "number": 455,
+      "id": 53,
+      "period": 488,
+      "major": 2,
+      "minor": 2,
+      "winding": 46,
+      "iterations": 9009115,
+      "username": "MrCamoga",
+      "date": "2019-04-19 18:01:58",
+      "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=455&fields=1023"
+    },
+    "210657071": {
+      "number": 210657071,
+      "id": 9090,
+      "period": 484,
+      "major": 2,
+      "minor": 2,
+      "winding": 52,
+      "iterations": 82051112,
+      "username": "MrCamoga",
+      "date": "2023-08-04 05:23:32",
+      "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=210657071&fields=1023"
+    }
+  },
+  "seed": {
+    "turns": "RRRRRRRRRRRRRRLRRRLRRRLRRRRRRRRRRRRLRRRLRRRLRRRRRRRRRRLRRRLRRLLRRRLLRRRLRLLRRRRRRRRLRRRLRRRLRRRRRRRRLLRRLRRLRRLLRRLRRRLRRRLLRRRLRRRLRRRRRRLRRRLRLLRRLRRRLLRRLLRRRLLRRRRLRRRLRRRLRRRRLLRRLLRRLLRLLRRRLLRRRLLRRRLLRLRRRLRRLRRRLRRRLRRRRLLRRLRRLRLLRRLRRRRRRRRLRRRLLRRRLLRRRLRLLRRRLRRRLRRLRRRLRRLRRRLLLRRRLRRRLLLRRRRRRLRRLRRRLLRRRLRRLRRRRLLRRRLLRLRRRLRLLRLRRRLLRRRLLLRRRLRLRRRRLRRRLRRRLLRRLLRRLRRRRRRRRLRRRLLRRRLLRRRLRLLRRRLRRRLRRLRRRLRRLRRRLLLRRRLRRRLLLRRRRRRLRRLRRRLLRRRLRRLRRRRLLRRRLLRRRLRLRRRL",
+    "mirror": "RRRLLLRRR",
+    "source": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv#L69",
+    "phase": 309
+  },
+  "downloads": {
+    "highways.csv.gz": {
+      "sha256": "5bf332fd95462b3b9d75f03539383ace6209d613ada53e6c9824c29a1bd97785",
+      "rows": 1131111,
+      "url": "https://langtonsant.es/downloads/db/highways.csv.gz"
+    },
+    "highways_hist.csv.gz": {
+      "sha256": "9e916dbf2d23b00149d349a4a9195c2eaabcc1ba341d976adaca794846dffa64",
+      "rows": 3133633,
+      "url": "https://langtonsant.es/downloads/db/highways_hist.csv.gz"
+    }
+  }
+}

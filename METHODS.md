@@ -254,3 +254,15 @@ The [seven rows](data/nine/certificates.csv) preserve the literal rule, signed d
 A separate C walk from blank recorded a window beginning 3,000 moves before each reported path onset and ending five periods after it, exclusive. Comparing events one period apart locates all three last failures within each window. All 2,100 full-onset events also agree with the C++ traces. The C walk checks the finite history. The propagation argument establishes the infinite continuation. The validated Golly bridge stops at eight letters.
 
 Run `python3 -B tools/verify_nine.py` to check the retained evidence and the [proof sheet](https://lcww1.github.io/turmite-highway-atlas/nine.html). Add `--blank` to compile and run both C++17 and C11 replays. This requires about 321 billion physical moves in aggregate. The seven proofs enter the coverage ledger separately from the illustrated shape catalogue. If a rule later receives a full atlas plate, its replay reference remains and it still counts once.
+
+## The 36-edge drawing
+
+The 484-move nine-letter result is one of the [seven replays](#nine-letter-reports). We independently replayed the 488-move rule and volunteer 210,657,071 from blank using the two walkers. The [comparison record](data/period-484/comparison.json) contains the witness clocks, signed vectors, digests and source details. The physical CSVs start at the first full event. The nominal period of each passes the forward-ray and least-heading-period checks.
+
+For display only, transform the nine-letter 484 path by (x, −y), the long volunteer path by (−y, x) and the 488 path by (−x, −y). Each then advances by (2, 2). Start the first two at zero-based full-event phases 183 and 221, translate each start to (0, 0) and continue across the original phase boundary using the measured drift. Keep time running forward.
+
+For each directed step (x, y) → (u, v), the key (x mod 2, y − x, u − x, v − y) identifies its edge and direction modulo (2, 2). The two 484 walks have identical multiplicities on all 72 keys. Dropping x mod 2 counts modulo the shortest spatial repeat (1, 1). For the three-way comparison shift the lowest y − x to zero and count each horizontal and vertical edge between adjacent diagonal levels. All three cover 36 keys. The 488 walk gains 72 crossings and loses 68 relative to the first 484 walk under this alignment.
+
+A shared run of k moves contains k − 1 internal turns. Across every cyclic offset and both choices of reflection, the longest common factor of the 484 turn sequences has 241 turns. The aligned paths realise 242 moves, attaining the bound. The cells agree through move 242, differ at move 243 and first meet again after the split at move 257.
+
+Run `python3 -B tools/verify_drawing_484.py --blank` for the comparison, the retained nine-letter windows and both fresh shorter replays. Use `--all-blank` to include both long-prefix replays. Run `python3 -B tools/build_shape_index.py --check` to verify the display against the traces.

@@ -98,3 +98,14 @@
 #short-grid h2{font-size:19px;margin:12px 0 5px}#short-grid article p{font-size:15px;font-variant-numeric:tabular-nums}
 #short-grid article a{overflow-wrap:anywhere}#short-grid article a:hover img{border-color:#ad4024}
 @media(max-width:490px){#short-tools label{min-width:0;width:100%}}
+
+.walk-pair{max-width:770px;padding:18px 0}
+.walk-panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;text-align:center}
+.walk-panels>div{border-top:2px solid #27676d;padding:12px 0;background:#f3f4ed}
+.walk-panels svg{display:block;width:100%;max-height:320px;margin:6px auto}
+.walk-panels output,.walk-status{font-variant-numeric:tabular-nums}
+.walk-controls{display:flex;gap:10px;margin-top:14px}.walk-controls input{flex:1;min-width:0;accent-color:#17575e}
+.walk-pair button{padding:8px 12px;min-height:40px;cursor:pointer;background:#fcfbf7;border:1px solid #99b0a8;color:#17484b;border-radius:4px;font:inherit}
+.walk-pair button:hover{background:#e6efea}.walk-pair button:disabled{opacity:.5}
+.walk-jumps{display:flex;gap:6px;flex-wrap:wrap}
+@media(max-width:570px){.walk-panels{font-size:13px;gap:5px}.walk-panels strong{display:block;min-height:41px}.walk-pair button{font-size:14px}}

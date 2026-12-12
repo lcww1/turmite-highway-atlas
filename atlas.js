@@ -48,6 +48,7 @@ function showRule(word) {
         if (row.traversal_status === "Apparently new traversal" || word === "LLLLLLLLRL") label = "Earlier drawing";
         if (word === "LLLLLLLRL") label = "Published turn cycle";
         if (word === "LLLLLLLLLLLRL") label = "Earlier volunteer record";
+        if (word === "LLLLRLRRL") label = "Earlier 484-move example";
         el("shape").append(" ", link(row.geometry_source, label));
     }
     el("shape-page").href="shapes/"+atlasShapePages[row.trace_rule]+".html";
@@ -58,11 +59,14 @@ function showRule(word) {
     if (["LLLLRRLR","LLLLRRLRLLLLRRLR","LLLLRLRR","LLLLRLRRLLLLRLRR"].includes(word)) {
         el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#departures", "Follow repeated visits to one cell."));
     }
+    if (word === "LLLLRLRRL" || word === "LLLRRRLLL") {
+        el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#comparison", "See where two 484-move walks diverge."));
+    }
     if (word === "LRRRLRRL" || word === "LRRRLRRLLRRRLRRL") {
         el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#comparison", "Compare two 564-move walks three steps at a time."));
     }
     if (/^L{5,14}RL$/.test(word) || word === "LLLLLLRLLLLLLLRL") {
-        el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#single-right", "Compare the ten lengths and their square loops."));
+        el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#single-right", "Compare the twelve lengths and their square loops."));
     }
     if (["LLRLRLR", "LLRLRLRLLRLRLR", "LLLLLLLLLLRLRLLR"].includes(word)) {
         el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#comparison", "Compare ten traversals of the same 40 edges."));

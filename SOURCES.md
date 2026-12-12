@@ -6,9 +6,9 @@ The original 3,254 rule determinations were reviewed on **9 December 2026**. The
 
 | Assessment | Rules | Basis |
 |---|---:|---|
-| Previously reported | 3,269 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
+| Previously reported | 3,274 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
 | Previously reported family | 2 | The literal rule extends a publicly described opening whose later letters never affect the walk. |
-| Repetition of a reported rule | 5 | Repeating a reported five-, seven- or eight-letter turn word gives the same head path. Each literal colour trace has a separate atlas proof. |
+| Repetition of a reported rule | 8 | Repeating a reported five-, seven- or eight-letter turn word gives the same head path. Each literal colour trace has a separate atlas proof. |
 | Earlier escape flag | 1 | The volunteer database recorded an unclassified escape. The present result determines its period and proves propagation. |
 | Apparently novel | 29 | No earlier highway determination for this literal blank start was located in the checked material. Five of the fifteen survey cases in this group had earlier finite board exits in an independent morphology scan. The relevant rule pages link those observations. |
 
@@ -130,3 +130,11 @@ The numbered records for [98,303](https://langtonsant.es/db/rules?data%5B1%5D%5B
 [Tim McNamara’s larger-board rechecks](https://github.com/timClicks/turmite-autoresearch/tree/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck) report the seven mirrored nine-letter rules. The [proof sheet](https://lcww1.github.io/turmite-highway-atlas/nine.html) links each source row and its offline copy. The fixed conversion exchanges every L and R and negates both components of the published displacement to account for reflection and the vertical-axis convention. Periods and completed path-onset counts agree without adjustment.
 
 The prior data establish rule reports. The board rows contain no physical period trace. The seven propagation checks, exact heading and full-event clocks and physical traces are supplied here. The [certificate table](data/nine/certificates.csv) records the two geometry identifiers for further comparisons. This release makes no novelty claim for their shapes or turn orders.
+
+## The 36-edge drawing
+
+**The drawing and period 488.** MrCamoga recorded [volunteer 455](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=455&fields=1023) on 19 April 2019. The whole-word mirror of `LLLRRRLLL` also has [McNamara’s rectangle certificate](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-decider/results/decide_all.csv#L447). His [published turn sequence](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv#L69) matches after swapping L and R and beginning at zero-based phase 309 of our full-event trace.
+
+**The nine-letter period 484.** McNamara’s [larger-board recheck](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRLRLLR.csv#L2) reports the mirror of `LLLLRLRRL`, including its correct path onset at 61,403,828,133. [Volunteer 303](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=303&fields=1023) had no assigned highway after 100 million moves. The physical cycle was [archived here in v1.13.0](https://github.com/lcww1/turmite-highway-atlas/blob/v1.13.0/data/nine/LLLLRLRRL/trace.csv). This distinguishes the first trace located in this review from the earlier rule determination.
+
+**A different period 484.** On 4 August 2023 MrCamoga reported [volunteer 210,657,071](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=210657071&fields=1023). The [recovered physical trace](data/period-484/210657071/trace.csv) gives the same drawing and period, with a different order. We screened the numbered assignments for matching period, drift magnitudes and absolute winding, including common integer multiples. For the nine-letter 484-move order the repeated literal word must supply the departure prefix `LLLLRLRRLLLLLRLRRL` or its mirror. No compatible assignment survived in the June 2023 map and only 210,657,071 survived in each of the September and November 2026 maps. The prefix test is necessary and can admit a different order. [Descriptor candidates](data/period-484/LLLLRLRRL-descriptors.json) · [Map rows and compatible words](data/period-484/maps.json) · [Verification](METHODS.md#the-36-edge-drawing)

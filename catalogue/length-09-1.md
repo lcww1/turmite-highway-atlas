@@ -6,8 +6,10 @@
 |---|---:|---:|---:|---:|---|---|---|
 | [LLLLLLLRL](../rules/09/LLLLLLLRL.md) | 756,289,068 | 756,289,256 | 452 | (-2, +2) | Previously reported | Earlier footprint | Earlier traversal |
 | [LLLLLRLRR](../rules/09/LLLLLRLRR.md) | 348,668 | 348,707 | 216 | (-2, +2) | Previously reported | Earlier footprint | Earlier traversal |
+| [LLLLRLRRL](../rules/09/LLLLRLRRL.md) | 61,403,828,133 | 61,403,828,358 | 484 | (+2, -2) | Previously reported | Earlier footprint | First archived here in reviewed sources |
 | [LLLRLLLRL](../rules/09/LLLRLLLRL.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLRLLLRR](../rules/09/LLLRLLLRR.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLRRRLLL](../rules/09/LLLRRRLLL.md) | 6,772,882 | 6,772,883 | 488 | (-2, -2) | Previously reported | Earlier footprint | Earlier traversal |
 | [LLRLLRLLL](../rules/09/LLRLLRLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRLLRLLR](../rules/09/LLRLLRLLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRLLRLRL](../rules/09/LLRLLRLRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |

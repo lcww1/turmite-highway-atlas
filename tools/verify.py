@@ -1,4 +1,5 @@
 """Check the public catalogue, phase traces and the unbounded prefix-family argument."""
+from collections import Counter
 import csv
 import itertools
 import json
@@ -70,7 +71,15 @@ def main():
     if not __debug__:raise RuntimeError("run without Python -O")
     rows=records(ROOT/"data/highways.csv")
     by_word={r["rule"]:r for r in rows}
-    assert len(by_word)==len(rows)==3312
+    assert len(by_word)==len(rows)==3314
+    sources = (ROOT/"SOURCES.md").read_text()
+    readme = (ROOT/"README.md").read_text()
+    categories = Counter(r["prior_status"] for r in rows)
+    assert len(categories) == 5
+    for label, n in categories.items():
+        assert f"| {label} | {n:,} |" in sources, (label, n)
+    assert f'**{categories["Previously reported"]:,}** rules have an earlier rule-level report' in readme
+    assert f'**{categories["Repetition of a reported rule"]}** repetitions' in readme
     cache={}
     for r in rows:
         w=r["rule"];base=r["trace_rule"]

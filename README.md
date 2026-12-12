@@ -1,6 +1,6 @@
 # Turmite Highway Atlas
 
-A public archive of **3,312 blank-start turmite rules** with proved highways. Each rule has an illustrated record, its exact onset in physical moves, its least period and signed displacement, and a source-checked account of who had already reported it.
+A public archive of **3,314 blank-start turmite rules** with proved highways. Each rule has an illustrated record, its exact onset in physical moves, its least period and signed displacement, and a source-checked account of who had already reported it.
 
 **[Browse the interactive atlas](https://lcww1.github.io/turmite-highway-atlas/) · [Browse by drawing](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Check all 65,535 rules](https://lcww1.github.io/turmite-highway-atlas/coverage.html) · [Browse on GitHub](catalogue/) · [Download the complete table](data/highways.csv)**
 
@@ -9,6 +9,10 @@ A public archive of **3,312 blank-start turmite rules** with proved highways. Ea
 The ant following `LLLRLLRRLRLLLRLR` starts repeating its path after **827,033,189 moves**. Its incoming heading and the colour under its head join the cycle one move later. Every 1,440 moves it advances six cells east and six north. The two panels show the actual unit lattice edges of the head path. [Explore this rule](rules/16/LLLRLLRRLRLLLRLR.md)
 
 The 1,440-move drawing also occurs under an earlier rule. Its ordered traversal appears new in the reviewed sources. [Compare the two paths and their evidence](SHAPES.md)
+
+## A 36-edge drawing with three different walks
+
+[Step through two 484-move walks](https://lcww1.github.io/turmite-highway-atlas/shapes/64646b02f4ecc12a4a25.html#comparison). They agree for 242 moves, then leave the same cell in opposite directions. Even their directed edge counts agree over a full period after translation. Two nine-letter plates join the index on this drawing, [LLLLRLRRL](rules/09/LLLLRLRRL.md) at 484 moves and [LLLRRRLLL](rules/09/LLLRRRLLL.md) at 488. Both rules were previously reported. [Earlier records](SOURCES.md#the-36-edge-drawing) · [Checks](METHODS.md#the-36-edge-drawing)
 
 ## Seven late nine-letter highways
 
@@ -93,7 +97,7 @@ In v1.5.0 this became the fifth ordered traversal of a drawing already in the at
 
 ## Shape index
 
-Explore **71 drawings, 164 ordered traversals and 3,312 literal rules**. Each drawing opens its representative plate, every atlas traversal, and the rules for each traversal. The first drawing added after v1.2.0 has 29 edges per spatial repeat. Two published rules cover them in 216 and 168 moves. [Illustrated shape index](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Compare the two new plates](https://lcww1.github.io/turmite-highway-atlas/shapes/594e72f60b9b268ae85a.html) · [All rule memberships](data/shape-members.csv)
+Explore **72 drawings, 166 ordered traversals and 3,314 literal rules**. Each drawing opens its representative plate, every atlas traversal, and the rules for each traversal. The first drawing added after v1.2.0 has 29 edges per spatial repeat. Two published rules cover them in 216 and 168 moves. [Illustrated shape index](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Compare the two new plates](https://lcww1.github.io/turmite-highway-atlas/shapes/594e72f60b9b268ae85a.html) · [All rule memberships](data/shape-members.csv)
 
 The 35,592-move atlas highway and a 35,156-move volunteer highway cover exactly 6,605 edges per repeat. Their comparison page pairs the aligned drawings with exact blank-start onsets and both physical period traces. [Open the comparison](https://lcww1.github.io/turmite-highway-atlas/shapes/66a75acc868aee19a25b.html#comparison)
 
@@ -114,11 +118,11 @@ Thirty new plates bring the atlas through all 43 positive blank-start assignment
 
 The survey uses L-first words of lengths 1–16, with one ant facing north at the origin of an all-zero square lattice. Its 86 proved opening words account for 3,158 literal rules in that range. Each opening theorem also covers every longer finite suffix. Rules sharing a proved path and read sequence link to the same plate. The pictured interval begins at the first repeating full event.
 
-The archive combines those families, 81 individually certified survey cases, 16 east-frontier Lean results, the independently corroborated period-17,552 case, the classical `LR` reference, the 30 short-rule certificates added in v1.2.0, the two literal certificates for the first shape-index addition, the three period-332 certificates in v1.5.0, Tim McNamara’s period-118 and period-936 contributions, the LLRLRL replay of his earlier certificate, two period-340 certificates in v1.6.0, three records for the 40-edge drawing in v1.7.0, nine new cards for the 20-edge drawing in v1.8.0 and two for the 80-edge drawing in v1.9.0. The two period-922 cards followed in v1.10.0 and the two period-996 cards in v1.11.0. Three survey cases also belong to prefix families. Each literal word appears once. Evidence for an observed episode alone does not qualify a rule for this collection. [Original proof records](data/proof-records.json) · [Methods and reproduction](METHODS.md)
+The archive combines those families, 81 individually certified survey cases, 16 east-frontier Lean results, the independently corroborated period-17,552 case, the classical `LR` reference, the 30 short-rule certificates added in v1.2.0, the two literal certificates for the first shape-index addition, the three period-332 certificates in v1.5.0, Tim McNamara’s period-118 and period-936 contributions, the LLRLRL replay of his earlier certificate, two period-340 certificates in v1.6.0, three records for the 40-edge drawing in v1.7.0, nine new cards for the 20-edge drawing in v1.8.0 and two for the 80-edge drawing in v1.9.0. The two period-922 cards followed in v1.10.0 and the two period-996 cards in v1.11.0. The 484- and 488-move cards in v1.14.0 share one drawing. Three survey cases also belong to prefix families. Each literal word appears once. Evidence for an observed episode alone does not qualify a rule for this collection. [Original proof records](data/proof-records.json) · [Methods and reproduction](METHODS.md)
 
 ## Prior reports
 
-**3,269** rules have an earlier rule-level report in the checked sources. **Two** more are covered by a published family description. **Five** repetitions inherit reports for five-, seven- or eight-letter rules. **One** had an earlier unclassified escape flag. For **29** literal blank starts, the review located no earlier highway determination. “Apparently novel” refers to that rule and starting condition. **17** have a verified earlier ordered traversal under another rule. The other **12** draw an earlier footprint with a different traversal. All 29 have a verified earlier drawing. MrCamoga’s period-980 rule supplies the earlier example for our period-2,788 highway. [Which highway shapes appear to be new?](SHAPES.md) · [The 29 rule records](catalogue/apparently-novel.md) · [Sources and scope of the review](SOURCES.md)
+**3,274** rules have an earlier rule-level report in the checked sources. **2** more are covered by a published family description. **8** repetitions inherit reports for five-, seven- or eight-letter rules. **1** had an earlier unclassified escape flag. For **29** literal blank starts, the review located no earlier highway determination. “Apparently novel” refers to that rule and starting condition. **17** have a verified earlier ordered traversal under another rule. The other **12** draw an earlier footprint with a different traversal. All 29 have a verified earlier drawing. MrCamoga’s period-980 rule supplies the earlier example for our period-2,788 highway. [Which highway shapes appear to be new?](SHAPES.md) · [The 29 rule records](catalogue/apparently-novel.md) · [Sources and scope of the review](SOURCES.md)
 
 The [Turmite Field Atlas](https://github.com/lcww1/turmite-field-atlas) provides the companion illustrated field studies. This archive includes exact path, pose and full-event onset steps for all five of its billion-move late-highway examples. [The original five bounds and theorem names](https://github.com/lcww1/turmite-field-atlas/blob/262992a554f574884663c53778823889687d74f0/data/late-highways/certified-rules.csv)
 
@@ -126,7 +130,7 @@ The [Turmite Field Atlas](https://github.com/lcww1/turmite-field-atlas) provides
 
 ## Which rules are settled?
 
-Across all 65,535 L-first blank starts through length 16, **4,129** have a proved highway. The illustrated catalogue contains 3,312. Another 797 have direct certificates from McNamara or the archived shape and nine-letter replays, and 20 inherit a certified head path by literal repetition. A further **3,734** words have proofs excluding a translating highway. Of the remaining words, **4,333** have reports awaiting proof and **53,339** have only finite search evidence in the reviewed sources. Every highway report through nine letters in this inventory now has a proof. At length eight, 23 rules have plates, 19 have exclusions and 86 still have only finite evidence.
+Across all 65,535 L-first blank starts through length 16, **4,129** have a proved highway. The illustrated catalogue contains 3,314. Another 795 have direct certificates from McNamara or the archived shape and nine-letter replays, and 20 inherit a certified head path by literal repetition. A further **3,734** words have proofs excluding a translating highway. Of the remaining words, **4,333** have reports awaiting proof and **53,339** have only finite search evidence in the reviewed sources. Every highway report through nine letters in this inventory now has a proof. At length eight, 23 rules have plates, 19 have exclusions and 86 still have only finite evidence.
 
 The coverage index gives a row for each literal, with its source and the actual move horizons of the reviewed searches. For the deep survey it also identifies the windows in which the detector checked periods above 4,096. [Explore the coverage table](https://lcww1.github.io/turmite-highway-atlas/coverage.html) · [Counts by length](data/coverage/by-length.csv) · [All literal rules (CSV)](data/coverage/rules.csv) · [Evidence and detector limits](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html)
 
@@ -153,4 +157,4 @@ python3 tools/build_short_highways.py --check
 python3 tools/verify_llrlrl.py --replay ./replay
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.13.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.13.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.14.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.14.0)
