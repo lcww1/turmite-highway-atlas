@@ -577,6 +577,16 @@
     "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
   },
   {
+    "rule": "LLLLRRLR",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 922,
+    "dx": -1,
+    "dy": 5,
+    "certified_from": 2734109696,
+    "trace_sha256": "ef0ba3c3a47025f08889bfeafdf3ffbecbfb5367aac026cb1806bb73838e1296",
+    "edition": "v1.10.0"
+  },
+  {
     "rule": "LLLLRRLRLLLLLR",
     "kind": "Prefix theorem",
     "period": 58,
@@ -585,6 +595,16 @@
     "certified_from": 145,
     "declaration": "TurmiteLean.Highways.Atlas.LLLLRRLRLLLLLR",
     "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LLLLRRLRLLLLRRLR",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 922,
+    "dx": -1,
+    "dy": 5,
+    "certified_from": 2734109696,
+    "trace_sha256": "25cc6444939abdfe3ea40627ce9180ecc937f5fa1ce2596e1654bb5d23ead9af",
+    "edition": "v1.10.0"
   },
   {
     "rule": "LLLLRRLRRLR",

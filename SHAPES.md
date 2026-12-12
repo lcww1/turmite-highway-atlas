@@ -116,3 +116,11 @@ The number of moves alone can mislead. Three recorded candidates for period 396 
 Here a route has a starting site modulo (−4, +4) and a sequence of compass steps. At phase 148 the two walks start at (587, 1,640) in the atlas frame. The atlas ant goes south, west, north. The other goes south, east, north. This latter three-step route is absent at that site and its translates throughout the atlas cycle. [Explore every phase](https://lcww1.github.io/turmite-highway-atlas/shapes/f2295eb2e11e87a1b22b.html#comparison)
 
 **A limit of visit histograms.** At a fresh site the traversal requires the first eleven turns `LRRRLRRLLRR`. After reflection where needed, all four [cited walks](SOURCES.md#the-80-edge-drawing) have the same signed departure histogram, yet they split across two distinct 80-edge drawings. The second drawing accounts for 361 of the numbered replays. Equal counts alone cannot identify the drawing or the order.
+
+## Period 922
+
+[The LLLLRRLR drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/4a56aecca7370c94036b.html#departures) repeats after a shift of (-1, +5). The repeating strip has **128 undirected unit edges**. Its order is already present in the [Field Atlas trace](https://github.com/lcww1/turmite-field-atlas/blob/418d722c3c4c8c0fc264b9e171241bf27ced81c0/data/short-sweep/periods.csv#L9194-L10115).
+
+In a copy far enough ahead to reach fresh ground, the ant must spell the same sequence of turns at each translated cell. For example, (204, 965) in the illustrated frame has 31 departures across three successive periods. They spell `LLLLRRLRLLLLRRLRLLLLRRLRLLLLRRL`. To reconstruct the sequence, translate each period by its signed drift and concatenate departures in time order. Beyond the span of the period, no translated copy can reach the site. Every shorter visit sequence is a prefix of the longest.
+
+For a proposed length, repeat the corresponding prefix and compare all 31 letters, allowing whole-word reflection. Only `LLLLRRLR` and `LLLLRRLRLLLLRRLR` survive through length 16 in the L-first convention. This necessity test is specific to the ordered traversal. The [blank replays](METHODS.md#period-922) prove that both do reach it.

@@ -50,7 +50,10 @@ def panel(rows):
 <p class="sr-step" aria-live="polite"></p>
 </div></div></div>
 <p>Remove just those complete square circuits from each cyclic run. All ten paths leave the same 68 turns up to phase, a 34-turn sequence repeated twice. Each extra letter adds 14 complete squares in total. That gives <strong>68 + 4 × (14<i>n</i> − 30) = 56<i>n</i> − 52</strong> moves at length <i>n</i>.</p>
-<p>The diagram aligns the runs for comparison. The rule cards retain their physical starting positions and directions. Removing circuits changes cell colours, so the shorter path is a geometric comparison only. The formula describes these ten verified cases. It makes no prediction about when a blank start will settle.</p>
+<p>The diagram aligns the runs for comparison. The rule cards retain their physical starting positions and directions. Removing circuits changes cell colours, so the shorter path is a geometric comparison only.</p>
+<h2 id="seeded">What the Lean proof establishes</h2>
+<p>For every length <i>n</i> ≥ 6 an explicit finite seed gives least period <strong>56<i>n</i> − 52</strong>. For even lengths a different, balanced seed gives <strong>28<i>n</i> − 26</strong>. Each block has 21 right turns. At length 12 the two blank-start blocks both last 310 moves, but their turns differ. The full 620 moves are necessary. The balanced seed repeats after 310.</p>
+<p>The theorem guarantees propagation once the entrance conditions hold. Whether every blank start from length 7 reaches such an entrance remains open. The table below lists blank runs only. <a href="https://github.com/lcww1/turmite-highway-atlas/blob/v1.10.0/METHODS.md#finite-seeds-for-the-single-right-family">Proof scope and checks</a></p>
 <div class="sr-scroll" tabindex="0" role="region" aria-label="Onsets and sources by length"><table><thead><tr><th>Length</th><th>Rule</th><th>Period</th><th>Squares</th><th>Path onset</th><th>Full event</th><th>Rule report</th></tr></thead>
 <tbody>{"".join(lines)}</tbody></table></div>
 <p>At length 16 the first repeating position comes <strong>187,948,616 moves after ten billion</strong>. The <a href="../index.html#LLLLLLRLLLLLLLRL">doubled eight-letter word</a> also has length 16. It follows the 396-move path and has two right-turn letters, so it sits outside this comparison.</p>

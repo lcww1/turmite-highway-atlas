@@ -188,3 +188,28 @@ c++ -O3 -std=c++17 tools/shape_replay.cpp -o numbered
 python3 tools/verify_period564.py --replay ./replay --forward ./forward564
 python3 tools/verify_period564.py --map 510M.csv.gz --numbered ./numbered
 ~~~
+
+## Period 922
+
+**Two literal proofs.** Start [the short rule](rules/08/LLLLRRLR.md) and [its double](rules/16/LLLLRRLRLLLLRRLR.md) at the origin facing north with every cell zero. The C++ checker verifies propagation on the translated forward rays at move 2,734,109,696. It then works backwards. The last failures of the position, pose and full-event comparisons are at moves 2,734,106,008, 2,734,106,009 and 2,734,106,017. At move 2,734,106,018 it checks propagation again and excludes proper divisors of 922 using the headings. Reducing the long counter modulo eight yields the short one on every visit, so the physical paths agree. Each spelling has its own trace.
+
+**Independent walk.** A forward-only C simulation of the double records a 97 × 97 neighbourhood after 2,734,106,008 moves. A separate walk stays inside this crop for 3,690 further moves and reproduces both sets of clocks. Golly 5.0 matched the head and nonzero cells of the eight-letter rule at 100,000 moves from blank and at 2,734,109,698 from the [local seed](data/period-922/golly-seed.json). These are endpoint checks. The second applies only to that finite seed. Neither measures visited history.
+
+The [certificate](data/period-922/certificate.json) includes the departure list and source references. Run the first command for the offline checks. The remaining commands add blank replays and the independent walk.
+
+~~~sh
+python3 tools/verify_departures.py --word LLLLRRLR
+c++ -O3 -std=c++17 tools/replay.cpp -o replay
+cc -O3 -std=c11 tools/check_eight_forward.c -o forward8
+python3 tools/verify_departures.py --word LLLLRRLR --replay ./replay --forward ./forward8
+~~~
+
+## Finite seeds for the single-right family
+
+The 12 December 2026 proof package *SingleRight-Lean* treats the rule with a single penultimate R and L elsewhere. In namespace `TurmiteLean.Highways.SingleRight`, `finite_seed` gives every length *n* ≥ 6 a finite seed with least period **56n − 52** and drift (2, 2). At even lengths `balanced_seed` gives a different seed with least period **28n − 26** and drift (1, 1).
+
+Each block has 21 right turns. The three square counts (a, b, c) become (n − 2 − a, n − 4 − b, n − 6 − c) after one block. Two blocks restore the counts and contain 14n − 30 square circuits. A single block suffices exactly when the triples agree. At length 12 the blank trace alternates (0, 7, 5) and (10, 1, 1). Although both blocks take 310 moves, their orders differ. The blank period is 620. The balanced seed with (5, 4, 3) has period 310.
+
+Theorems `from_blank` and `checked_blank` require evidence that the blank trajectory reaches the stated entrance. The ten illustrated blank proofs stand independently. An observed trace alone cannot verify the entire forward region. The seeded theorem gives no general blank-start onset bound.
+
+**Proof provenance.** The supplied portable archive `SingleRight-Lean-20261212.zip` has SHA-256 `1a6552a415c9f505378f826f954238684186b4e0e2cf1a9e37b93cf8dcdfdab4`. On 12 December 2026 we rebuilt it with Lean 4.34.1, audited the declarations and reran kernel replay on all seven modules. The package’s `CheckAtlas.lean` matched all 5,920 departures and ten translated endpoints at lengths 7–16. Its local eight-letter crop passed after 297 moves and the obstructed control failed as expected. The portable project is separate from this atlas release. [Blank-start measurements](#one-right-turn-in-the-rule)

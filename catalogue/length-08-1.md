@@ -7,6 +7,7 @@
 | [LLLLLLLR](../rules/08/LLLLLLLR.md) | 174 | 175 | 116 | (-2, -2) | Previously reported | Earlier footprint | Earlier traversal |
 | [LLLLLLRL](../rules/08/LLLLLLRL.md) | 5,731,780,243 | 5,731,780,413 | 396 | (-2, -2) | Previously reported | Earlier footprint | Earlier traversal |
 | [LLLLLRRR](../rules/08/LLLLLRRR.md) | 130 | 131 | 108 | (+2, +2) | Previously reported | Earlier footprint | Earlier traversal |
+| [LLLLRRLR](../rules/08/LLLLRRLR.md) | 2,734,106,009 | 2,734,106,018 | 922 | (-1, +5) | Previously reported | Earlier footprint | Earlier traversal |
 | [LLLLRRRL](../rules/08/LLLLRRRL.md) | 55,908 | 55,912 | 532 | (-2, +2) | Previously reported | Earlier footprint | Earlier traversal |
 | [LLLRLLLR](../rules/08/LLLRLLLR.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLRRLLR](../rules/08/LLLRRLLR.md) | 34,895,126 | 34,895,233 | 118 | (-1, -1) | Previously reported | Earlier footprint | Earlier traversal |

@@ -1,0 +1,266 @@
+{
+  "edition": "v1.10.0",
+  "drawing": "4a56aecca7370c94036bcf8b2ed9eeca1d94f4ff8087e087821da3a5834ad59b",
+  "traversal": "a472478cb9829c6590a20006745eb8817f4a22cc032320928e7445b059041bc0",
+  "spatial_repeat": [
+    5,
+    1
+  ],
+  "edges_per_repeat": 128,
+  "rules": {
+    "LLLLRRLR": {
+      "period": 922,
+      "dx": -1,
+      "dy": 5,
+      "certified_from": 2734109696,
+      "path_onset": 2734106009,
+      "pose_onset": 2734106010,
+      "full_onset": 2734106018,
+      "trace_sha256": "ef0ba3c3a47025f08889bfeafdf3ffbecbfb5367aac026cb1806bb73838e1296"
+    },
+    "LLLLRRLRLLLLRRLR": {
+      "period": 922,
+      "dx": -1,
+      "dy": 5,
+      "certified_from": 2734109696,
+      "path_onset": 2734106009,
+      "pose_onset": 2734106010,
+      "full_onset": 2734106018,
+      "trace_sha256": "25cc6444939abdfe3ea40627ce9180ecc937f5fa1ce2596e1654bb5d23ead9af"
+    }
+  },
+  "opening": "LLLLRRLRLLLLRRLRLLLLRRLRLLLLRRL",
+  "witness": {
+    "site": [
+      204,
+      965
+    ],
+    "copy_phase_turn": [
+      [
+        0,
+        137,
+        "L"
+      ],
+      [
+        0,
+        161,
+        "L"
+      ],
+      [
+        0,
+        165,
+        "L"
+      ],
+      [
+        0,
+        181,
+        "L"
+      ],
+      [
+        0,
+        189,
+        "R"
+      ],
+      [
+        0,
+        193,
+        "R"
+      ],
+      [
+        0,
+        201,
+        "L"
+      ],
+      [
+        0,
+        213,
+        "R"
+      ],
+      [
+        0,
+        249,
+        "L"
+      ],
+      [
+        0,
+        341,
+        "L"
+      ],
+      [
+        0,
+        345,
+        "L"
+      ],
+      [
+        0,
+        441,
+        "L"
+      ],
+      [
+        0,
+        453,
+        "R"
+      ],
+      [
+        0,
+        485,
+        "R"
+      ],
+      [
+        0,
+        493,
+        "L"
+      ],
+      [
+        0,
+        533,
+        "R"
+      ],
+      [
+        0,
+        537,
+        "L"
+      ],
+      [
+        1,
+        111,
+        "L"
+      ],
+      [
+        1,
+        379,
+        "L"
+      ],
+      [
+        1,
+        383,
+        "L"
+      ],
+      [
+        1,
+        583,
+        "R"
+      ],
+      [
+        1,
+        603,
+        "R"
+      ],
+      [
+        1,
+        707,
+        "L"
+      ],
+      [
+        1,
+        723,
+        "R"
+      ],
+      [
+        1,
+        783,
+        "L"
+      ],
+      [
+        1,
+        811,
+        "L"
+      ],
+      [
+        1,
+        815,
+        "L"
+      ],
+      [
+        1,
+        819,
+        "L"
+      ],
+      [
+        1,
+        827,
+        "R"
+      ],
+      [
+        2,
+        61,
+        "R"
+      ],
+      [
+        2,
+        65,
+        "L"
+      ]
+    ]
+  },
+  "read_differences": 320,
+  "signed_histogram": [
+    -70,
+    -60,
+    -58,
+    -54,
+    54,
+    52,
+    -48,
+    44,
+    -41,
+    -39,
+    -36,
+    -36,
+    33,
+    32,
+    -31,
+    28,
+    -26,
+    -25,
+    -23,
+    -22,
+    19,
+    17,
+    -16,
+    14,
+    -13,
+    -12,
+    -7,
+    -5,
+    4,
+    2,
+    -1
+  ],
+  "golly": {
+    "rule": "LLLLRRLR",
+    "version": "5.0",
+    "from_blank": {
+      "step": 100000,
+      "head": [
+        -14,
+        -30,
+        2
+      ],
+      "nonzero_cells": 2574,
+      "canonical_sha256": "76a3c2f903c3d067d1119bc28df2d5969a8455f213bf182c8d5807aaf54156aa"
+    },
+    "continuation": {
+      "step": 2734109698,
+      "head": [
+        205,
+        973,
+        0
+      ],
+      "nonzero_cells": 2690,
+      "canonical_sha256": "803b80103d9c5f357fd7c3f346c7e6ea7e72cb3f47795afa5c3a347860a953a0"
+    },
+    "steps_from_seed": 3690
+  },
+  "sources": {
+    "mcnamara": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRLLRL.csv#L2",
+    "field": "https://github.com/lcww1/turmite-field-atlas/blob/418d722c3c4c8c0fc264b9e171241bf27ced81c0/data/short-sweep/highways.csv#L43",
+    "field_trace": "https://github.com/lcww1/turmite-field-atlas/blob/418d722c3c4c8c0fc264b9e171241bf27ced81c0/data/short-sweep/periods.csv#L9194-L10115"
+  },
+  "sha256": {
+    "golly-seed.json": "28a90ed6334626df443fba28f5f5bb621196a55a919d95b3436ae1f0d0ddd79c",
+    "live.json": "464c5488be97d4f8a8320019efd1ddf90fb1dd0f7fbfc3bc58acf3e2ffe4e8ac",
+    "mcnamara-recheck.csv": "46fc813299b56fe3c709668f2efdf5ebd604b671cc5c4eae099c754e87c6db6e",
+    "neighbourhood.json": "7c66d935624cf77a85cd573a31c1e8072863da6504ddf5f6bfda76b8371fa1ea"
+  }
+}

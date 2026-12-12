@@ -1,0 +1,26 @@
+[
+  {
+    "number": 176,
+    "id": 0,
+    "period": 0,
+    "major": 0,
+    "minor": 0,
+    "winding": 0,
+    "iterations": 100000000,
+    "username": "MrCamoga",
+    "date": "2019-07-14 16:37:00",
+    "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=176&fields=1023"
+  },
+  {
+    "number": 45232,
+    "id": 0,
+    "period": 0,
+    "major": 0,
+    "minor": 0,
+    "winding": 0,
+    "iterations": 100000000,
+    "username": "MrCamoga",
+    "date": "2019-09-14 10:55:34",
+    "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=45232&fields=1023"
+  }
+]
