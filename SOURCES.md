@@ -6,9 +6,9 @@ The original 3,254 rule determinations were reviewed on **9 December 2026**. The
 
 | Assessment | Rules | Basis |
 |---|---:|---|
-| Previously reported | 3,259 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
+| Previously reported | 3,263 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
 | Previously reported family | 2 | The literal rule extends a publicly described opening whose later letters never affect the walk. |
-| Repetition of a reported rule | 2 | Repeating the reported five-letter turn word gives the same head path. Each literal colour trace has a separate atlas proof. |
+| Repetition of a reported rule | 3 | Repeating a reported five- or seven-letter turn word gives the same head path. Each literal colour trace has a separate atlas proof. |
 | Earlier escape flag | 1 | The volunteer database recorded an unclassified escape. The present result determines its period and proves propagation. |
 | Apparently novel | 25 | No earlier highway determination for this literal blank start was located in the checked material. Five of the fifteen survey cases in this group had earlier finite board exits in an independent morphology scan. The relevant rule pages link those observations. |
 
@@ -53,3 +53,9 @@ Four v1.4.0 records already draw this 24-edge spatial repeat. The ordered period
 ## LLRLRL on 12 December 2026
 
 Anahí Gajardo, Victor H. Lutfalla and Michaël Rao, [*Ants on the highway*](https://doi.org/10.1007/s11047-025-10018-9), *Natural Computing* **24** (2025), 497–509. We checked the journal text itself, especially Definition 1 (p. 498), Definition 2 (pp. 499–500), §3 (p. 503), Theorem 3 (pp. 505–506) and Figure 14 (p. 508). [Tim McNamara’s earlier certificate](https://github.com/timClicks/turmite-autoresearch/tree/9f933d66bcbdf405a81095a7c95a655773cf95b4/experiments/archive/2026-12-05-llrlrl-highway) supplies the comparison word. We independently reproduced the blank start and compared it with the printed zero-link pattern. See [verification and scope](data/period-220/README.md).
+
+## The period-340 report
+
+Tim McNamara’s [board recheck for RRRRRLR](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRRLR.csv#L2) records a path onset of 2,380,778,934, a period of 340 and displacement (−2, −2) in the source convention. The mirror and axis conversion give (+2, +2) in this atlas. The seven-letter determination is previously reported. The attribution of its fourteen-letter double follows by repetition. [Source row](data/period-340/mcnamara-recheck.csv)
+
+The board report supplies the period and drift. We did not locate an earlier explicit turn sequence for this traversal in the materials checked on 12 December 2026. The [566 McNamara turn cycles](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv), the four archived replay samples and the [numbered rules](data/period-340/volunteer-records.csv) gave no match. In the volunteer descriptor snapshot we screened multiples of 340 for the corresponding displacement and winding up to reflection. IDs 60,639, 195,614 and 572,941 qualified. The live queries for 340 and 680 moves returned 22 records. All fail the required 28-turn opening in both orientations. The [certificate](data/period-340/certificate.json) records the queries and sample sizes. “First archived here in reviewed sources” concerns the explicit cycle. It makes no priority claim for discovering the highway.

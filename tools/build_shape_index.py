@@ -123,6 +123,27 @@ def group_page(group):
                      'Four traversals illustrated before v1.5.0 take 118, 204, 228 and 268 moves per path period. '
                      'The v1.5.0 addition takes 332 moves and advances two cells east and two south. Its 5-, 10- and 15-letter spellings have distinct colour traces. '
                      + link("../index.html#LLLRL","Inspect the period-332 plate") + '.</p></section>')
+    if group["id"] == "91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0":
+        pair = [r for r in rules if r["rule"] in ("LLLLLRL", "LLLLLRLLLLLLRL")]
+        parts.extend(['<section id="period-340"><h2>Same path, 16 moves apart</h2>',
+                      '<p>Both rules start repeating their path at move <strong>2,380,778,934</strong>. The incoming heading joins one move later. '
+                      'Every 340 moves the ant travels two cells east and two north. Each plate starts when the colours also repeat.</p>',
+                      '<div class="drawing-grid">'])
+        for row in pair:
+            word = row["rule"]
+            parts.append(f'<article><a href="../index.html#{word}"><img src="../{row["image"]}" width="1000" height="470" '
+                         f'alt="Period-340 plate for {word}"><h3>{word}</h3></a>'
+                         f'<p>First repeating full event <strong>{int(row["full_onset"]):,}</strong></p></article>')
+        parts.extend(['</div><p>Compare a read with the one 340 moves later, two cells east and two north. '
+                      'After the shorter rule settles, just two comparisons still fail for the longer rule.</p>',
+                      '<ul><li>Move 2,380,779,270 gives 13 and 6. In seven colours both are 6.</li>'
+                      '<li>Move 2,380,779,271 gives 7 and 0. In seven colours both are 0.</li></ul>',
+                      '<p>Both pairs give left turns. The path stays the same while the longer rule retains a distinction between the colours. '
+                      'From move 2,380,779,272 every read agrees too.</p>',
+                      '<p>One cell receives 28 departures in the repeating strip. Its turns require four copies of <code>LLLLLRL</code> '
+                      'up to reflection. Only these two L-first rules through length 16 can follow this traversal. '
+                      + link("../data/period-340/certificate.json", "Departure order and evidence") + " · "
+                      + link(pair[0]["source"], "Earlier report for the mirror rule") + '</p></section>'])
     featured_rules = [r for r in rules if r["rule"] in ("LLLLLRLRR", "LLLRLRRRRL")]
     if featured_rules:
         parts = parts[:-1]  # These two plates are shown together below.
@@ -215,6 +236,7 @@ def build():
     parts = ['<h1>Highway shape index</h1><p>'+intro+'</p>',
              '<p>A drawing groups the repeating unit edges up to translation, rotation and reflection. A traversal keeps the order of turns. '
              +link(long_url,'Compare the 35,592- and 35,156-move highways')+'.</p>',
+             '<p>Added in v1.6.0 · '+link("shapes/"+repmap["LLLLLRL"][0][:20]+".html#period-340","One period-340 path, two colour onsets")+'</p>',
              '<p>Added in v1.5.0 · '+link("shapes/"+repmap["LLLRL"][0][:20]+".html","A fifth traversal of the 24-edge drawing")+'</p>',
              '<p>First added in v1.3.0 · '+link(new_url,"The 216- and 168-move traversals of one drawing")+'</p>',
              '<p>'+link("data/shapes.csv","Drawing table (CSV)")+' · '+link("data/shape-members.csv","Rule and traversal mapping (CSV)")+'</p>',

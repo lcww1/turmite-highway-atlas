@@ -1,0 +1,260 @@
+{
+  "period": 340,
+  "dx": 2,
+  "dy": 2,
+  "certified_from": 2380779954,
+  "spellings": {
+    "LLLLLRL": {
+      "path_onset": 2380778934,
+      "pose_onset": 2380778935,
+      "full_onset": 2380779256,
+      "trace_sha256": "d1c7c456834fdde9ac537dbd6f029450656949884e9bf5305c502a72fc3a9bfe"
+    },
+    "LLLLLRLLLLLLRL": {
+      "path_onset": 2380778934,
+      "pose_onset": 2380778935,
+      "full_onset": 2380779272,
+      "trace_sha256": "4b7859271b8ffed448ad047ae271023010676a54d1bd515decc0c95833d9b23c"
+    }
+  },
+  "report": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRRLR.csv#L2",
+  "comparison": {
+    "drawing": "91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0",
+    "traversal": "29ce1a295a75c9b5bece9b33224e21bd357a62448fbbaa491087981065920102",
+    "previous_members": [
+      "LLRL",
+      "LLRLLLRL",
+      "LLLLLLLRL",
+      "LLLLRLRRLLL",
+      "LLRRLRLRLRLR"
+    ],
+    "required_opening": "LLLLLRLLLLLLRLLLLLLRLLLLLLRL",
+    "witness": {
+      "site": [
+        209,
+        999
+      ],
+      "copy_phase_turn": [
+        [
+          -2,
+          30,
+          "L"
+        ],
+        [
+          -2,
+          34,
+          "L"
+        ],
+        [
+          -2,
+          38,
+          "L"
+        ],
+        [
+          -2,
+          42,
+          "L"
+        ],
+        [
+          -2,
+          46,
+          "L"
+        ],
+        [
+          -2,
+          202,
+          "R"
+        ],
+        [
+          -2,
+          206,
+          "L"
+        ],
+        [
+          -2,
+          210,
+          "L"
+        ],
+        [
+          -2,
+          214,
+          "L"
+        ],
+        [
+          -2,
+          218,
+          "L"
+        ],
+        [
+          -2,
+          222,
+          "L"
+        ],
+        [
+          -2,
+          234,
+          "L"
+        ],
+        [
+          -1,
+          26,
+          "R"
+        ],
+        [
+          -1,
+          142,
+          "L"
+        ],
+        [
+          -1,
+          146,
+          "L"
+        ],
+        [
+          -1,
+          150,
+          "L"
+        ],
+        [
+          -1,
+          154,
+          "L"
+        ],
+        [
+          -1,
+          158,
+          "L"
+        ],
+        [
+          -1,
+          194,
+          "L"
+        ],
+        [
+          -1,
+          198,
+          "R"
+        ],
+        [
+          -1,
+          290,
+          "L"
+        ],
+        [
+          -1,
+          294,
+          "L"
+        ],
+        [
+          -1,
+          298,
+          "L"
+        ],
+        [
+          -1,
+          302,
+          "L"
+        ],
+        [
+          -1,
+          306,
+          "L"
+        ],
+        [
+          -1,
+          310,
+          "L"
+        ],
+        [
+          0,
+          18,
+          "R"
+        ],
+        [
+          0,
+          22,
+          "L"
+        ]
+      ]
+    },
+    "limit": 16,
+    "compatible_ids": [
+      60639,
+      195614,
+      572941
+    ],
+    "queries": [
+      {
+        "url": "https://langtonsant.es/db/rules?data%5B4%5D%5B0%5D=340&data%5B8%5D%5B0%5D=2&data%5B16%5D%5B0%5D=2&data%5B32%5D%5B0%5D=-64&fields=895",
+        "rows": 9
+      },
+      {
+        "url": "https://langtonsant.es/db/rules?data%5B4%5D%5B0%5D=340&data%5B8%5D%5B0%5D=2&data%5B16%5D%5B0%5D=2&data%5B32%5D%5B0%5D=64&fields=895",
+        "rows": 11
+      },
+      {
+        "url": "https://langtonsant.es/db/rules?data%5B4%5D%5B0%5D=680&data%5B8%5D%5B0%5D=4&data%5B16%5D%5B0%5D=4&data%5B32%5D%5B0%5D=128&fields=895",
+        "rows": 2
+      },
+      {
+        "url": "https://langtonsant.es/db/rules?data%5B4%5D%5B0%5D=680&data%5B8%5D%5B0%5D=4&data%5B16%5D%5B0%5D=4&data%5B32%5D%5B0%5D=-128&fields=895",
+        "rows": 0
+      }
+    ],
+    "reviewed": "2026-12-12",
+    "sample_files": {
+      "histogram-replays.csv.gz": {
+        "rows": 1,
+        "possible_periods": 0
+      },
+      "related-replays.csv.gz": {
+        "rows": 6120,
+        "possible_periods": 11
+      },
+      "spatial-replays.csv.gz": {
+        "rows": 1058,
+        "possible_periods": 19
+      },
+      "volunteer-replays.csv.gz": {
+        "rows": 1598,
+        "possible_periods": 0
+      }
+    },
+    "seeds": {
+      "rows": 566,
+      "sha256": "ef3753d42ce06ec6b6d775edc5838f79da08d2d011971d52655f37b8d866a143"
+    }
+  },
+  "golly": {
+    "version": "5.0",
+    "rule": "LLLLLRL",
+    "from_blank": {
+      "step": 100000,
+      "head": [
+        2,
+        28,
+        2
+      ],
+      "nonzero_cells": 2196,
+      "canonical_sha256": "93aac515f4639adbbbaef70f677bcb778966e8ad7ddeccea1e2755a54a4acb3d"
+    },
+    "continuation": {
+      "step": 2380779952,
+      "head": [
+        214,
+        1002,
+        0
+      ],
+      "nonzero_cells": 2514,
+      "canonical_sha256": "822228590dd9186950a71e36e324235baa6b1cb59117eeecfaf8a98bd784d1ab"
+    },
+    "seed": "golly-seed.json",
+    "steps_from_seed": 1019
+  },
+  "sha256": {
+    "golly-seed.json": "e1340d7e55c641924bf293194de397243e8aad5887554b14460595bb408b13f9",
+    "mcnamara-recheck.csv": "16d45647cc691098e9127258609721ad92372776a1d7d87d81048941012d023e",
+    "neighbourhood.json": "49dba80786c710f638df7802213defbef6a2a636b3167156dcf3631b1349fc77",
+    "volunteer-records.csv": "18749108833ae2e4ae2ee9b76102d0e8f030bc60def6aefacb97eaf130f57aa0"
+  }
+}

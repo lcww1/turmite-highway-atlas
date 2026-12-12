@@ -71,3 +71,9 @@ The [shape index](catalogue/shapes.md) connects each certified drawing to its or
 ## The period-332 traversal in v1.5.0
 
 `LLLRL` and its two longer repetitions take 332 moves along a drawing that the earlier atlas covered in 118, 204, 228 or 268 moves. Their shortest spatial repeat contains 24 undirected unit edges. The new trace supplies a fifth order of traversal and brings the atlas to 147 traversals across 65 drawings. The earlier board report already identified the five-letter highway. [Compare the five traversals](https://lcww1.github.io/turmite-highway-atlas/shapes/a4f247deee76e60d0f99.html) · [Ordered-cycle source comparison](SOURCES.md#the-period-332-report-and-drawing)
+
+## The period-340 traversal in v1.6.0
+
+Seven illustrated rules now share [the LLRL drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/91bc7006e78512e53b53.html#period-340). Each shortest spatial repeat has 20 undirected unit edges and advances one cell along each axis. The five distinct orders of traversal take 78, 340, 372, 384 and 452 moves. The two period-340 plates have different starting phases. Both recover the same primitive turn sequence up to rotation and reflection.
+
+The rule and the drawing have earlier records. The period-340 turn sequence is first archived here among the [sources checked](SOURCES.md#the-period-340-report). This addition leaves the tally of 25 apparently novel rule determinations unchanged. [Seven-letter trace](data/traces/LLLLLRL.csv) · [Fourteen-letter trace](data/traces/LLLLLRLLLLLLRL.csv) · [Rule compatibility test](METHODS.md#the-period-340-highway)

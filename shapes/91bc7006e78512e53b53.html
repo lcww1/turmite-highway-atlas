@@ -4,12 +4,25 @@
 <body><header><div class="wrap mast"><a href="../index.html">Turmite Highway Atlas</a><nav><a href="../shapes.html">Shape index</a></nav></div></header>
 <main class="wrap shape-index"><p class="breadcrumb"><a href="../shapes.html">All drawings</a></p>
 <h1>The <code>LLRL</code> drawing</h1>
-<p>5 atlas rules · 4 atlas traversals · 20 edges per shortest spatial repeat (1, 1) up to grid symmetry.</p>
+<p>7 atlas rules · 5 atlas traversals · 20 edges per shortest spatial repeat (1, 1) up to grid symmetry.</p>
 <p>Previously reported drawing. <a href="https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv#L5">Cited source for LLRL</a>.</p>
 <a class="shape-plate" href="../index.html#LLRL"><img src="../images/LLRL.png" width="1000" height="470" alt="Twelve periods of LLRL and an enlargement of one period"></a>
+<section id="period-340"><h2>Same path, 16 moves apart</h2>
+<p>Both rules start repeating their path at move <strong>2,380,778,934</strong>. The incoming heading joins one move later. Every 340 moves the ant travels two cells east and two north. Each plate starts when the colours also repeat.</p>
+<div class="drawing-grid">
+<article><a href="../index.html#LLLLLRL"><img src="../images/LLLLLRL.png" width="1000" height="470" alt="Period-340 plate for LLLLLRL"><h3>LLLLLRL</h3></a><p>First repeating full event <strong>2,380,779,256</strong></p></article>
+<article><a href="../index.html#LLLLLRLLLLLLRL"><img src="../images/LLLLLRLLLLLLRL.png" width="1000" height="470" alt="Period-340 plate for LLLLLRLLLLLLRL"><h3>LLLLLRLLLLLLRL</h3></a><p>First repeating full event <strong>2,380,779,272</strong></p></article>
+</div><p>Compare a read with the one 340 moves later, two cells east and two north. After the shorter rule settles, just two comparisons still fail for the longer rule.</p>
+<ul><li>Move 2,380,779,270 gives 13 and 6. In seven colours both are 6.</li><li>Move 2,380,779,271 gives 7 and 0. In seven colours both are 0.</li></ul>
+<p>Both pairs give left turns. The path stays the same while the longer rule retains a distinction between the colours. From move 2,380,779,272 every read agrees too.</p>
+<p>One cell receives 28 departures in the repeating strip. Its turns require four copies of <code>LLLLLRL</code> up to reflection. Only these two L-first rules through length 16 can follow this traversal. <a href="../data/period-340/certificate.json">Departure order and evidence</a> · <a href="https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRRLR.csv#L2">Earlier report for the mirror rule</a></p></section>
 <h2>Atlas traversals</h2><p>Open a traversal to see its blank-start rules. Rules in one group follow the same primitive turn cycle up to phase and reflection.</p>
 <details id="t-56cef2184202eac3f4f1"><summary>78 moves · LLRRLRLRLRLR · 1 rule</summary><p>Previously reported traversal. Path onset 1,840,445 moves. <a href="https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=2732&amp;fields=895">Source record</a> · <a href="../data/traces/LLRRLRLRLRLR.csv">Representative period trace</a>.</p><div class="member-list">
 <a href="../index.html#LLRRLRLRLRLR">LLRRLRLRLRLR</a>
+</div></details>
+<details id="t-29ce1a295a75c9b5bece"><summary>340 moves · LLLLLRL · 2 rules</summary><p>First archived here in reviewed sources. Path onset 2,380,778,934 moves. <a href="https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRRLR.csv#L2">Source record</a> · <a href="../data/traces/LLLLLRL.csv">Representative period trace</a>.</p><div class="member-list">
+<a href="../index.html#LLLLLRL">LLLLLRL</a>
+<a href="../index.html#LLLLLRLLLLLLRL">LLLLLRLLLLLLRL</a>
 </div></details>
 <details id="t-4b7c3311994e127da816"><summary>372 moves · LLLLRLRRLLL · 1 rule</summary><p>Previously reported traversal. Path onset 1,301,660 moves. <a href="https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=1839&amp;fields=895">Source record</a> · <a href="../data/traces/LLLLRLRRLLL.csv">Representative period trace</a>.</p><div class="member-list">
 <a href="../index.html#LLLLRLRRLLL">LLLLRLRRLLL</a>

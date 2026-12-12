@@ -70,7 +70,7 @@ def main():
     if not __debug__:raise RuntimeError("run without Python -O")
     rows=records(ROOT/"data/highways.csv")
     by_word={r["rule"]:r for r in rows}
-    assert len(by_word)==len(rows)==3292
+    assert len(by_word)==len(rows)==3294
     cache={}
     for r in rows:
         w=r["rule"];base=r["trace_rule"]

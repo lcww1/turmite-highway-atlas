@@ -98,3 +98,26 @@ python3 tools/verify_period332.py --forward /tmp/check_period332_forward
 ## The two period-220 LLRLRL traces
 
 The [journal comparison](data/period-220/README.md) gives the three last failed comparisons, the forward-ray proof, a separate ten-billion-update replay, and a column argument checking the prepared family in Figure 14 for arbitrary link count. Run `python3 tools/verify_llrlrl.py --replay ./replay` after building the usual C++ checker. [Blank-start plate](rules/06/LLRLRL.md)
+
+## The period-340 highway
+
+Each literal starts on a blank lattice. At step 2,380,779,954 the finite forward-ray test proves continuation with period 340 and drift (+2, +2). The heading word has least period 340. A backwards comparison locates the last failure for each onset. Time counts completed moves before the current cell is read.
+
+| Rule | Position | Position and heading | Full event |
+|---|---:|---:|---:|
+| [LLLLLRL](rules/07/LLLLLRL.md) | 2,380,778,934 | 2,380,778,935 | 2,380,779,256 |
+| [LLLLLRLLLLLLRL](rules/14/LLLLLRLLLLLLRL.md) | 2,380,778,934 | 2,380,778,935 | 2,380,779,272 |
+
+The fourteen-state counter at each cell reduces modulo seven to the shorter counter. Both prescribe the same turn, so the complete head paths agree by induction. Compare reads with their translates 340 moves later. From the seven-state onset there are two remaining discrepancies in fourteen states. At step 2,380,779,270 the reads are 13 and 6. At 2,380,779,271 they are 7 and 0. Reduction modulo seven erases both discrepancies.
+
+**Which spellings are possible?** Take the seven-letter trace and translate it by all integer multiples of (+2, +2). Record the departures from (209, 999) in chronological order. Only finitely many copies can intersect that cell, bounded by the coordinate spans of a period. A sufficiently far forward translate of this cell has the same list of departures and lies beyond the finite transient. Its first departure therefore reads state zero. The [28 departures](data/period-340/certificate.json) force four copies of LLLLLRL, up to reflection. Among the 65,535 L-first words of lengths 1–16 only the two words in the table have periodic extensions beginning that way. This argument concerns this ordered traversal. Other orders can cover the same edges.
+
+**Independent checks.** A separate forward C walk counts departures modulo fourteen on a guarded array. One move before path onset it saves a 65 × 65 square centred on the ant. The next 1,019 departures stay strictly inside it. The Python check reconstructs both sets of onset comparisons and two periods of each physical trace. Native Golly 5.0 independently matched the seven-letter state after 100,000 moves from blank and after 1,019 moves from the [reduced local seed](data/period-340/golly-seed.json). The comparison uses the exact head and nonzero cells. It covers the sampled endpoints only. The from-blank propagation proof for each spelling uses the C++ checker.
+
+~~~sh
+c++ -O3 -std=c++17 tools/replay.cpp -o /tmp/atlas-replay
+cc -O3 -std=c11 tools/check_period340_forward.c -o /tmp/atlas-forward
+python3 tools/verify_period340.py --forward /tmp/atlas-forward --replay /tmp/atlas-replay
+~~~
+
+Without arguments the checker uses the archived neighbourhood, traces, source rows and Golly endpoint hashes. Add --mcnamara PATH to compare the board record and turn sequences against the [pinned source checkout](https://github.com/timClicks/turmite-autoresearch/tree/a9dfa4db41fd804621538207b652c955bd8db982). [Scope of the source review](SOURCES.md#the-period-340-report)

@@ -184,6 +184,26 @@
     "trace_sha256": "cf274c519f73916753905b727c7154cc4a90c171cc58ed21134e7a25231e3183"
   },
   {
+    "rule": "LLLLLRL",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 340,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 2380779954,
+    "trace_sha256": "d1c7c456834fdde9ac537dbd6f029450656949884e9bf5305c502a72fc3a9bfe",
+    "edition": "v1.6.0"
+  },
+  {
+    "rule": "LLLLLRLLLLLLRL",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 340,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 2380779954,
+    "trace_sha256": "4b7859271b8ffed448ad047ae271023010676a54d1bd515decc0c95833d9b23c",
+    "edition": "v1.6.0"
+  },
+  {
     "rule": "LLLLLRLLLLLR",
     "kind": "Prefix theorem",
     "period": 84,
@@ -1055,6 +1075,16 @@
     "dy": -1,
     "certified_from": 10000000,
     "archived_source_sha256": "75144beb09d830fab4b8c77eec1e3d80c1c3dced363400df5f4509959a00b63b"
+  },
+  {
+    "rule": "LLRLRL",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 220,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 1076356750,
+    "trace_sha256": "02262f7c7e0d13ac16e612afeed6d959dced7fe754d438df7a9fa6df696417fe",
+    "edition": "LLRLRL journal comparison, 2026-12-12"
   },
   {
     "rule": "LLRLRLLLRLLLLL",
@@ -2109,15 +2139,5 @@
     "dy": -4,
     "certified_from": 33357532160,
     "archived_source_sha256": "dd4f31191b2b00403df67810a8cae1d77478353fac8a6e6554bece20a1e743eb"
-  },
-  {
-    "rule": "LLRLRL",
-    "kind": "Blank-start forward-ray certificate",
-    "period": 220,
-    "dx": -2,
-    "dy": 2,
-    "certified_from": 1076356750,
-    "trace_sha256": "02262f7c7e0d13ac16e612afeed6d959dced7fe754d438df7a9fa6df696417fe",
-    "edition": "LLRLRL journal comparison, 2026-12-12"
   }
 ]
