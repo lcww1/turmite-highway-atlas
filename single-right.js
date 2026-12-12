@@ -62,7 +62,7 @@
         current = records[i];
         buttons.forEach((button, j) => button.setAttribute("aria-pressed", String(i === j)));
         const link = panel.querySelector("#sr-word");
-        link.href = "../index.html#" + current.word;
+        link.href = current.word.length > 16 ? "../single-right.html#n" + current.word.length : "../index.html#" + current.word;
         link.textContent = current.word;
         const loops = current.runs.map(n => Math.floor(n/4));
         panel.querySelector(".sr-formula").textContent = current.period + " moves = 68 + 4 × " +

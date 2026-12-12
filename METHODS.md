@@ -236,3 +236,13 @@ c++ -O3 -std=c++17 tools/shape_replay.cpp -o numbered
 python3 tools/verify_departures.py --word LLLLRLRR --numbered ./numbered
 python3 tools/build_short_highways.py --check --field /path/to/turmite-field-atlas
 ~~~
+
+## Lengths 17 and 18
+
+[Two blank starts and the balanced seed](https://lcww1.github.io/turmite-highway-atlas/single-right.html) · [Evidence](data/single-right/extended)
+
+Run `python3 -B tools/verify_extensions.py` for the trace, clock, block, snapshot and balanced seed checks. Add `--blank` to compile the C++17 propagation checker and a separate C11 forward walk. The latter records every event around onset and the complete rectangular tape at a block boundary. It halts if the array guard is reached. The supplied ZIP files each contain `tape.bin`, one unsigned colour byte per cell, x fastest from west to east, rows south to north. The bounds in `frame.txt` are inclusive in the order minimum x, minimum y, maximum x, maximum y. The rectangle encloses all earlier departures. All other cells are blank.
+
+The two forward-ray proofs start at 3,203,000,000 and 4,886,000,000 completed moves. Each replay reverses to the last failed comparison and recertifies at the full-event onset. All proper divisors fail on the heading cycle. Both snapshots use south-facing heads with local north pointing west. At length 17 the snapshot is at phase 488. At length 18 it is at phase zero. There, local (1, 0) reads 15 instead of 11. Substituting 11 passes the test as a control only. The original unaltered orbit skips this cell for all 446 moves to the next block, where the test succeeds without a substitution. Both drivers also reject a deliberately obstructed entrance.
+
+With the separate [Lean project](#finite-seeds-for-the-single-right-family) built, unpack the appropriate snapshot and run `lake env lean --run /path/to/Check18.lean /path/to/tape.bin /path/to/trace.csv` from that project, substituting the length-17 driver and files for the other case. The drivers supply every nonzero cell to `checkEntry`. They check the complete period and endpoint from each accepted entrance. The Lean theorem covers propagation and leastness given its hypotheses. Connecting those states to blank relies on numerical replay of the prefixes. The Python checker independently verifies the 27-cell balanced seed by direct simulation and translated forward-ray equality. Its first block has a primitive heading cycle.

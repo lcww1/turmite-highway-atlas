@@ -1,0 +1,160 @@
+{
+  "blank": [
+    {
+      "rule": "LLLLLLLLLLLLLLLRL",
+      "period": 900,
+      "dx": -2,
+      "dy": 2,
+      "path": 3202366935,
+      "pose": 3202366936,
+      "full": 3202366940,
+      "certified_from": 3203000000,
+      "entry": 3202367428,
+      "phase": 488,
+      "blocks": [
+        406,
+        494
+      ],
+      "splits": [
+        [
+          0,
+          13,
+          1
+        ],
+        [
+          15,
+          0,
+          10
+        ]
+      ],
+      "shape_id": "91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0",
+      "traversal_id": "1db5ffe0a757963628cf75e8c548856f3f8ed989d8da982e4d1b74a122b0ebc6",
+      "nonzero_at_entry": 2140766,
+      "snapshot_sha256": "5757a93ba429dfd87fda1102b08c4e891022908548b639e726d3a421871fa52e",
+      "source_review": {
+        "descriptors": [],
+        "hist": [],
+        "seed_matches": [],
+        "samples": [],
+        "live": {
+          "number": 98303,
+          "id": 0,
+          "period": 0,
+          "major": 0,
+          "minor": 0,
+          "winding": 0,
+          "iterations": 100000000,
+          "username": "MrCamoga",
+          "date": "2020-01-02 01:39:15",
+          "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=98303&fields=1023"
+        },
+        "assignments": [
+          [
+            "2023-06-27",
+            "0"
+          ],
+          [
+            "2026-09-24",
+            "0"
+          ],
+          [
+            "2026-11-28",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "rule": "LLLLLLLLLLLLLLLLRL",
+      "period": 956,
+      "dx": -2,
+      "dy": 2,
+      "path": 4885146453,
+      "pose": 4885146454,
+      "full": 4885146460,
+      "certified_from": 4886000000,
+      "entry": 4885146906,
+      "phase": 446,
+      "blocks": [
+        510,
+        446
+      ],
+      "splits": [
+        [
+          0,
+          13,
+          12
+        ],
+        [
+          16,
+          1,
+          0
+        ]
+      ],
+      "shape_id": "91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0",
+      "traversal_id": "8066dd098262b31880c9ec39a0185331f71a04494be6693c4c95c5b24ab3bb42",
+      "nonzero_at_entry": 2662287,
+      "snapshot_sha256": "5f39bfb5d845af3426bed936297f9eb7d085218e9953d26b2031e579e52baadb",
+      "source_review": {
+        "descriptors": [],
+        "hist": [],
+        "seed_matches": [],
+        "samples": [],
+        "live": {
+          "number": 196607,
+          "id": 0,
+          "period": 0,
+          "major": 0,
+          "minor": 0,
+          "winding": 0,
+          "iterations": 100000000,
+          "username": "MrCamoga",
+          "date": "2020-01-28 01:44:16",
+          "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=196607&fields=1023"
+        },
+        "assignments": [
+          [
+            "2023-06-27",
+            "0"
+          ],
+          [
+            "2026-09-24",
+            "0"
+          ],
+          [
+            "2026-11-28",
+            "0"
+          ]
+        ]
+      }
+    }
+  ],
+  "balanced": {
+    "rule": "LLLLLLLLLLLLLLLLRL",
+    "head": [
+      0,
+      0,
+      3
+    ],
+    "period": 478,
+    "dx": 1,
+    "dy": 1,
+    "split": [
+      8,
+      7,
+      6
+    ]
+  },
+  "downloads": {
+    "highways.csv.gz": {
+      "sha256": "5bf332fd95462b3b9d75f03539383ace6209d613ada53e6c9824c29a1bd97785",
+      "rows": 1131111,
+      "url": "https://langtonsant.es/downloads/db/highways.csv.gz"
+    },
+    "highways_hist.csv.gz": {
+      "sha256": "9e916dbf2d23b00149d349a4a9195c2eaabcc1ba341d976adaca794846dffa64",
+      "rows": 3133633,
+      "url": "https://langtonsant.es/downloads/db/highways_hist.csv.gz"
+    }
+  }
+}

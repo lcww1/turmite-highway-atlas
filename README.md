@@ -10,6 +10,12 @@ The ant following `LLLRLLRRLRLLLRLR` starts repeating its path after **827,033,1
 
 The 1,440-move drawing also occurs under an earlier rule. Its ordered traversal appears new in the reviewed sources. [Compare the two paths and their evidence](SHAPES.md)
 
+## Beyond length 16
+
+[Compare lengths 17 and 18](https://lcww1.github.io/turmite-highway-atlas/single-right.html). Both reach the familiar 20-edge highway from blank. The 17-letter walk takes 900 moves per period. At length 18 the blank path takes 956 moves, while a 27-cell seed gives 478. These two blank-start determinations and their ordered paths appear new in the reviewed sources. This supplement is separate from all survey totals through length 16.
+
+[Traces, plates and full snapshots](data/single-right/extended) · [Methods](METHODS.md#lengths-17-and-18) · [Sources](SOURCES.md#lengths-17-and-18)
+
 ## All 45 primitive short highways
 
 [Browse the illustrated collection](https://lcww1.github.io/turmite-highway-atlas/short-proof-index.html) · [Table of rules, plates and sources](catalogue/short-proof-index.md)
@@ -143,4 +149,4 @@ python3 tools/build_short_highways.py --check
 python3 tools/verify_llrlrl.py --replay ./replay
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.11.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.11.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.12.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.12.0)

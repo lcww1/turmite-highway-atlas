@@ -247,6 +247,7 @@ def build():
     parts = ['<h1>Highway shape index</h1><p>'+intro+'</p>',
              '<p>A drawing groups the repeating unit edges up to translation, rotation and reflection. A traversal keeps the order of turns. '
              +link(long_url,'Compare the 35,592- and 35,156-move highways')+'.</p>',
+             '<p>Beyond length 16 · '+link("single-right.html","Two blank starts and a balanced seed on the 20-edge drawing")+'</p>',
              '<p>Added in v1.11.0 · '+link("shapes/"+repmap["LLLLRLRR"][0][:20]+".html#departures","LLLLRLRR · 20 departures from one cell in the period-996 highway")+'</p>',
              '<p>Added in v1.10.0 · '+link("shapes/"+repmap["LLLLRRLR"][0][:20]+".html#departures","LLLLRRLR · 31 departures from one cell in the period-922 highway")+'</p>',
              '<p>Added in v1.9.0 · '+link("shapes/"+repmap["LRRRLRRL"][0][:20]+".html#comparison","Two 564-move walks that agree on every two-step count")+'</p>',

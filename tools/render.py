@@ -15,7 +15,11 @@ GRID = "#e2e4db"
 S = 2
 
 def render(trace_name, period, dx, dy, target):
-    with (ROOT / "data/traces" / (trace_name + ".csv")).open() as stream:
+    render_trace(ROOT / "data/traces" / (trace_name + ".csv"), period, dx, dy, target)
+
+
+def render_trace(trace, period, dx, dy, target):
+    with trace.open() as stream:
         points = [(int(r["x"]), int(r["y"])) for r in csv.DictReader(stream)]
     assert len(points) == period
     points.append((points[0][0] + dx, points[0][1] + dy))
