@@ -2109,5 +2109,15 @@
     "dy": -4,
     "certified_from": 33357532160,
     "archived_source_sha256": "dd4f31191b2b00403df67810a8cae1d77478353fac8a6e6554bece20a1e743eb"
+  },
+  {
+    "rule": "LLRLRL",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 220,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 1076356750,
+    "trace_sha256": "02262f7c7e0d13ac16e612afeed6d959dced7fe754d438df7a9fa6df696417fe",
+    "edition": "LLRLRL journal comparison, 2026-12-12"
   }
 ]

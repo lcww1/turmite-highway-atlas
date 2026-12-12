@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LLRLRL · Two highways of period 220</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fcfbf7;color:#183134;font:16px/1.55 "Helvetica Neue",Arial,sans-serif}
+a{color:#17575e;text-underline-offset:3px}a:hover{color:#a13b1d}
+nav,main{width:min(1050px,92%);margin:auto}nav{display:flex;justify-content:space-between;gap:1em;align-items:center;padding:16px 0;border-bottom:1px solid #acbdb6}
+nav a{font:19px Georgia,serif;text-decoration:none}nav a+a{font:14px Arial,sans-serif}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.04em;line-height:1.03}h1{font-size:clamp(42px,6.1vw,74px);margin:.16em 0 .28em}
+h2{font-size:30px;margin:.5em 0}.kicker{margin:30px 0 0;font:600 14px monospace;letter-spacing:.1em;color:#296367}
+.lead{max-width:810px;font-size:18px;margin:0 0 22px}
+.panels,.notes{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+article{border-top:3px solid #296367}article h2{font-size:25px}
+svg{display:block;background:#f6f4ea;width:100%;height:auto;border:1px solid #dbded4}
+.output{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:7px 0 9px;font-size:14px;color:#395d59}
+code{font:600 1em ui-monospace,monospace}output{font:bold 22px monospace;letter-spacing:.16em;color:#a13b1d}
+.controls{display:flex;gap:9px;align-items:center;flex-wrap:wrap;border-block:1px solid #b4c4bc;padding:13px 0}
+input{flex:1 1 180px;accent-color:#27676d;min-width:0}button{background:#fffefa;border:1px solid #8da8a2;border-radius:4px;color:#183134;font:600 14px Arial,sans-serif;padding:10px 14px;cursor:pointer}button:hover{background:#e5ede5}#mark{background:#235c60;color:white}
+#phase{font-variant-numeric:tabular-nums}#explain{min-height:1.5em;color:#394e4a;margin:10px 0 14px}
+small,.foot{display:block;font-size:14px;color:#47625f}small{max-width:850px}
+.notes{margin-top:25px;padding-top:16px;border-top:2px solid #296367}.notes p{margin:0 0 14px}.foot{margin:20px 0 38px;border-top:1px solid #b4c4bc;padding-top:14px}
+@media(max-width:680px){.panels,.notes{gap:12px}.notes{grid-template-columns:1fr}article h2{font-size:clamp(16px,4.2vw,23px)}.output{display:block}.output span{display:block;font-size:12px}.controls label{width:100%}#mark{flex:1}output{font-size:19px}.lead{font-size:16px}nav a{font-size:16px}.kicker{margin-top:20px}.foot{overflow-wrap:anywhere}}
+</style>
+</head>
+<body>
+<nav><a href="index.html#LLRLRL">Turmite Highway Atlas</a><a href="data/traces/LLRLRL.csv" download>Period CSV ↓</a></nav>
+<main>
+<p class="kicker">LLRLRL &nbsp; / &nbsp; PERIOD 220</p>
+<h1>One rule, two highways</h1>
+<p class="lead">From a blank grid the ant enters a permanent colour cycle after <strong>1,076,356,750 moves</strong>. The prepared example in Figure 14 of Gajardo, Lutfalla and Rao also takes 220 moves. Six consecutive reads distinguish the two.</p>
+<noscript>Enable JavaScript to step through the traces. The findings and proof links below are readable without it.</noscript>
+<div class="panels">
+<article><h2>From a blank grid</h2><svg viewBox="0 0 480 294" id="blank" role="img" aria-label="One period from blank, with the selected six moves highlighted"></svg>
+<div class="output"><span id="left"></span><output id="a">054540</output></div></article>
+<article><h2>Figure 14, zero links</h2><svg viewBox="0 0 480 294" id="prepared" role="img" aria-label="One period of the prepared highway rotated to align its drift"></svg>
+<div class="output"><span id="right"></span><output id="b">354540</output></div></article>
+</div>
+<div class="controls">
+<label for="slider" id="phase">Blank phase 104</label>
+<button type="button" id="prev" aria-label="Previous phase">−</button><input id="slider" type="range" min="0" max="219" value="104" step="1"><button type="button" id="next" aria-label="Next phase">+</button>
+<button type="button" id="mark">Show 054540</button><button type="button" id="cut">At 10¹⁰</button>
+</div>
+<p aria-live="polite" id="explain"></p>
+<small>Orange follows six moves from the open circle to the solid dot. Each digit is the colour read before turning. We rotate the prepared path a quarter turn clockwise so both travel north-west. Of 220 cyclic alignments, shifting the prepared sequence by 202 gives the most matches, 125. The panels show that alignment throughout.</small>
+<div class="notes">
+<section><h2>What happens by ten billion?</h2>
+<p>The journal reports no highway from the all-zero grid at that horizon (§3, p. 503). The trajectory reconstructed from Definition 1 repeats positions from move 1,076,356,698, headings one move later and the complete colour sequence another 51 moves later.</p>
+<p>Over one cycle the head moves two cells west and two north. Its 63 read sites give 31 translated matches and 32 leading zeros with blank rays ahead. This reset repeats indefinitely. A separate direct run of ten billion moves reached (−81,124,738, 81,124,630), facing north, reading 3, exactly as the certificate predicts.</p></section>
+<section><h2>Why the theorem survives</h2>
+<p>Theorem 3 varies the starting pattern. Inserting <i>n</i> links gives periods 220 + 24<i>n</i>. The blank trajectory answers a different question about a single specified start.</p>
+<p>The two cycles shown here both read colours 0 to 5 respectively 50, 43, 38, 32, 32 and 25 times. Even their sets of five consecutive colours coincide. Yet <code>054540</code> occurs only in the blank cycle, and <code>354540</code> only in the prepared one. No choice of starting phase can remove the difference.</p></section>
+</div>
+<div class="foot">
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/data/period-220/README.md">Proof and reproduction</a> · <a href="data/period-220/direct-10b.txt">Direct replay output</a> · <a href="https://github.com/timClicks/turmite-autoresearch/tree/9f933d66bcbdf405a81095a7c95a655773cf95b4/experiments/archive/2026-12-05-llrlrl-highway">Earlier certificate by Tim McNamara</a>
+<p>A. Gajardo, V. H. Lutfalla and M. Rao, <a href="https://doi.org/10.1007/s11047-025-10018-9"><i>Ants on the highway</i></a>, Natural Computing 24 (2025), 497–509. See pp. 498–500, 503, 505–506 and 508. The cause of the discrepancy on p. 503 is unknown.</p>
+</div>
+</main>
+<script>
+"use strict";
+const blankWord="2052005311043105441135202512252000311142000311143055402200031114202200031114200131121333200031114442522405454032313342445225212022024123303452303341320003111452024543515430054014014200031114315540220003111420023545451350";
+const figureWord="4513502052005311043105441135202512252000311142000311143055402200031114202200031114200235454032313342445225212022024123303452303341320003111452024543515430054014014200031114315540220003111420013112133320003111444252240545";
+const el = id => document.getElementById(id);
+function panel(id,word,phase) {
+  // Both starting headings are north after rotating the west-facing printed seed.
+  let x=0,y=0,h=0;
+  const pts=[[x,y]];
+  for(const c of word+word.slice(0,6)){
+    h=(h+("LLRLRL"[+c]==="L"?3:1))%4;
+    x+=[0,1,0,-1][h]; y+=[-1,0,1,0][h]; pts.push([x,y]);
+  }
+  const xs=pts.map(q=>q[0]),ys=pts.map(q=>q[1]);
+  const scale=22,ox=240-scale*(Math.min(...xs)+Math.max(...xs))/2,oy=147-scale*(Math.min(...ys)+Math.max(...ys))/2;
+  const xy=pts.map(([a,b])=>[ox+scale*a,oy+scale*b]);
+  const svg=el(id);
+  svg.replaceChildren();
+  function add(tag,attrs){
+    const s=document.createElementNS("http://www.w3.org/2000/svg",tag);
+    for(const [k,v] of Object.entries(attrs))s.setAttribute(k,v);
+    svg.append(s);
+  }
+  for(let a=ox%scale;a<480;a+=scale)add("line",{x1:a,x2:a,y1:0,y2:294,stroke:"#e1e2d7"});
+  for(let b=oy%scale;b<294;b+=scale)add("line",{y1:b,y2:b,x1:0,x2:480,stroke:"#e1e2d7"});
+  function path(points,stroke,width){
+    add("polyline",{points:points.join(" "),fill:"none",stroke,"stroke-width":width,"stroke-linejoin":"round","stroke-linecap":"round"});
+  }
+  path(xy.slice(0,221),"#2e686b",3.4);
+  path(xy.slice(phase,phase+7),"#bd4826",6);
+  for(const [index,fill] of [[phase,"#fffdf5"],[phase+6,"#82280f"]]){
+    const [cx,cy]=xy[index];add("circle",{cx,cy,r:5,fill,stroke:"#82280f","stroke-width":2});
+  }
+  return (word+word).slice(phase,phase+6);
+}
+function render(i){
+  i=(i+220)%220;
+  const j=(i+202)%220;
+  el("slider").value=i;
+  el("phase").textContent="Blank phase "+i;
+  el("left").textContent="Phase "+i+" · next six reads";
+  el("right").textContent="Phase "+j+" · next six reads";
+  const a=panel("blank",blankWord,i),b=panel("prepared",figureWord,j);
+  el("a").textContent=a; el("b").textContent=b;
+  el("explain").textContent=i===170?"At ten billion moves, the blank ant is 170 moves into its next period and reads 3.":
+    !(figureWord+figureWord).includes(a)?a+" never occurs in the prepared cycle, including across its boundary.":
+    a===b?"These six reads agree. Move the slider to see where the cycles diverge.":
+    "The two windows differ here. The blank window also occurs at another phase of the prepared cycle.";
+}
+el("slider").oninput=e=>render(+e.target.value);
+el("prev").onclick=()=>render(+el("slider").value-1);
+el("next").onclick=()=>render(+el("slider").value+1);
+el("mark").onclick=()=>render(104);
+el("cut").onclick=()=>render(170);
+render(104);
+</script>
+</body></html>

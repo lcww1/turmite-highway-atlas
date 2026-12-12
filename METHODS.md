@@ -94,3 +94,7 @@ To independently reconstruct the late Golly seed, compile and run the forward-on
 cc -O3 -std=c11 tools/check_period332_forward.c -o /tmp/check_period332_forward
 python3 tools/verify_period332.py --forward /tmp/check_period332_forward
 ```
+
+## The two period-220 LLRLRL traces
+
+The [journal comparison](data/period-220/README.md) gives the three last failed comparisons, the forward-ray proof, a separate ten-billion-update replay, and a column argument checking the prepared family in Figure 14 for arbitrary link count. Run `python3 tools/verify_llrlrl.py --replay ./replay` after building the usual C++ checker. [Blank-start plate](rules/06/LLRLRL.md)
