@@ -1,0 +1,21 @@
+{
+  "number": 17772335,
+  "id": 112525,
+  "period": 996,
+  "major": 4,
+  "minor": 4,
+  "winding": 95,
+  "iterations": 106263345,
+  "username": "pain",
+  "date": "2020-12-07 02:55:55",
+  "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=17772335&fields=1023",
+  "word": "RRRRLRLLRRRRLRLLRRRRLLLLR",
+  "dx": -4,
+  "dy": -4,
+  "certified_from": 103521252,
+  "path_onset": 103075665,
+  "pose_onset": 103075666,
+  "full_onset": 103075672,
+  "reflect": true,
+  "phase": 242
+}

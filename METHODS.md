@@ -213,3 +213,26 @@ Each block has 21 right turns. The three square counts (a, b, c) become (n − 2
 Theorems `from_blank` and `checked_blank` require evidence that the blank trajectory reaches the stated entrance. The ten illustrated blank proofs stand independently. An observed trace alone cannot verify the entire forward region. The seeded theorem gives no general blank-start onset bound.
 
 **Proof provenance.** The supplied portable archive `SingleRight-Lean-20261212.zip` has SHA-256 `1a6552a415c9f505378f826f954238684186b4e0e2cf1a9e37b93cf8dcdfdab4`. On 12 December 2026 we rebuilt it with Lean 4.34.1, audited the declarations and reran kernel replay on all seven modules. The package’s `CheckAtlas.lean` matched all 5,920 departures and ten translated endpoints at lengths 7–16. Its local eight-letter crop passed after 297 moves and the obstructed control failed as expected. The portable project is separate from this atlas release. [Blank-start measurements](#one-right-turn-in-the-rule)
+
+## Period 996
+
+**Two literal proofs.** Start [the short rule](rules/08/LLLLRLRR.md) and [its double](rules/16/LLLLRLRRLLLLRLRR.md) at the origin facing north with every cell zero. The C++ checker verifies propagation on the translated forward rays at move 607,741,952. It then works backwards. The last failures of the position, pose and full-event comparisons are at moves 607,738,415, 607,738,416 and 607,738,675. At move 607,738,676 it checks propagation again and excludes proper divisors of 996 using the headings. Reducing the long counter modulo eight yields the short one on every visit, so the physical paths agree. Each spelling has its own trace.
+
+**Independent walk.** A forward-only C simulation of the double records a 97 × 97 neighbourhood after 607,738,415 moves. A separate walk stays inside this crop for 3,986 further moves and reproduces both sets of clocks. Golly 5.0 matched the head and nonzero cells of the eight-letter rule at 100,000 moves from blank and at 607,742,401 from the [local seed](data/period-996/golly-seed.json). These are endpoint checks. The second applies only to that finite seed. Neither measures visited history.
+
+The [certificate](data/period-996/certificate.json) includes the departure list and source references. Run the first command for the offline checks. The remaining commands add blank replays and the independent walk.
+
+~~~sh
+python3 tools/verify_departures.py --word LLLLRLRR
+c++ -O3 -std=c++17 tools/replay.cpp -o replay
+cc -O3 -std=c11 tools/check_eight_forward.c -o forward8
+python3 tools/verify_departures.py --word LLLLRLRR --replay ./replay --forward ./forward8
+~~~
+
+**Comparisons.** The optional numbered walker reproduces the 41 numbered traces used in the [source review](SOURCES.md#period-996). The short-rule index builder checks that the 45 primitive cards are exactly the primitive illustrated words through length eight. It compares the period, drift and all three onset counts with the bundled Field Atlas table. For a departure-by-departure comparison against the [pinned Field Atlas checkout](https://github.com/lcww1/turmite-field-atlas/tree/418d722c3c4c8c0fc264b9e171241bf27ced81c0), pass its directory as shown below.
+
+~~~sh
+c++ -O3 -std=c++17 tools/shape_replay.cpp -o numbered
+python3 tools/verify_departures.py --word LLLLRLRR --numbered ./numbered
+python3 tools/build_short_highways.py --check --field /path/to/turmite-field-atlas
+~~~

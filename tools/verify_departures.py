@@ -7,16 +7,16 @@ from pathlib import Path
 
 from build_coverage import number
 from build_shape_index import draw_id, digest
-from scan_shape_sources import requirements
+from scan_shape_sources import compatible, requirements, volunteer_word
 from shape_geometry import DELTAS, MIRROR, edge_pattern, shape_word
 from verify import read_trace
 from verify_period196 import check_events, check_start, possible
 from verify_period332 import required_opening, sha
-from verify_shapes import read_rows
+from verify_shapes import common_strip_match, read_rows
 from verify_short_rules import verify_endpoint
 
 DATA = Path(__file__).resolve().parents[1] / "data"
-WORDS = ["LLLLRRLR"]
+WORDS = ["LLLLRRLR", "LLLLRLRR"]
 
 
 def local_walk(folder, cert, exe):
@@ -57,6 +57,46 @@ def local_walk(folder, cert, exe):
         end["step"], end["head"], end["nonzero_cells"])
     encoded = json.dumps(final, sort_keys=True, separators=(",", ":")) + "\n"
     assert hashlib.sha256(encoded.encode()).hexdigest() == end["canonical_sha256"]
+
+
+def prior_records(folder, t, prefix, args):
+    earlier = json.loads((folder / "mcnamara-cycle.json").read_text())
+    assert earlier["rule"] == "RRRRLRLL" and len(earlier["turns"]) == 996
+    u = earlier["turns"].translate(MIRROR)
+    j = earlier["phase"]
+    assert u[j:] + u[:j] == t
+    maps = json.loads((folder / "maps.json").read_text())
+    dump = json.loads((folder / "dumps.json").read_text())
+    ids = {int(r[0]): list(map(int, r[1:])) for r in dump["highways.csv.gz"]["matches"]}
+    records = read_rows(folder / "comparisons.csv")
+    assert len(records) == 41 and len(ids) == 4
+    assert [[int(r["id"]), int(r["number"])] for r in records] == maps["2026-11-28"]["records"]
+    matched = []
+    for r in records:
+        n, h = int(r["number"]), int(r["id"])
+        p, a, b, spin = ids[h]
+        assert p in (996, 2988) and a == b == 4*(p // 996) and abs(spin) == 95*(p // 996)
+        assert r["word"] == volunteer_word(n) and r["winding"] == str(spin)
+        v = r["turns"]
+        assert len(v) == p == int(r["period"]) and v.count("R") - v.count("L") == 4*spin
+        same = shape_word(v) == shape_word(t)
+        assert same == bool(int(r["same_order"])) == compatible(r["word"], prefix)
+        assert common_strip_match(v, t) == bool(int(r["same_drawing"])) == same
+        if same:
+            matched.append(n)
+        if args.numbered:
+            got = subprocess.check_output([args.numbered.resolve(), str(n), str(p), str(a),
+                                           str(b), str(spin), r["clock"]], text=True)
+            assert got.split() == [r["clock"], r["dx"], r["dy"], v]
+    assert len(matched) == 32 and matched == maps["2026-11-28"]["compatible"]
+    prior = json.loads((folder / "witness.json").read_text())
+    assert prior["number"] == matched[0] == 17772335
+    assert all([prior["id"], prior["number"]] in m["records"] for m in maps.values())
+    trace = folder / "earlier.csv"
+    events = [tuple(int(v[k]) for k in ("x", "y", "incoming_heading", "read")) for v in read_rows(trace)]
+    v = check_start(prior["word"], prior, events, trace, args.replay)
+    j = prior["phase"]
+    assert prior["reflect"] and (v[j:] + v[:j]).translate(MIRROR) == t
 
 
 def verify(word, args):
@@ -105,6 +145,8 @@ def verify(word, args):
         x, y, h, c = a[i]
         assert [x + k*dx, y + k*dy] == witness["site"]
         assert c == count % 8 and b[i][3] == count % 16 and turn == word[c]
+    if p == 996:
+        prior_records(folder, t, prefix, args)
     local_walk(folder, cert, args.forward)
     print(word, "and its double verified,", len(prefix), "departures from", witness["site"])
 
@@ -115,6 +157,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--replay", type=Path, help="replay.cpp executable")
     parser.add_argument("--forward", type=Path, help="check_eight_forward.c executable")
+    parser.add_argument("--numbered", type=Path, help="shape_replay.cpp for the 41 comparison candidates")
     parser.add_argument("--word", choices=WORDS, help="restrict the check to one pair")
     options = parser.parse_args()
     for item in [options.word] if options.word else WORDS:

@@ -90,3 +90,11 @@
 .depart-view p{font-size:14px;margin:4px 0 12px;color:#48605c}.depart-values{display:grid;grid-template-columns:auto auto;gap:5px 16px;font:15px ui-monospace,monospace;white-space:nowrap}.depart-values b{text-align:right}
 @media(max-width:960px){.depart-inspector{grid-template-columns:1fr;gap:16px}.depart-view{justify-content:center}}
 @media(max-width:530px){.depart-inspector{padding:12px}.depart-view{flex-direction:column;gap:4px}.depart-view svg{width:110px}.depart-steps button{min-width:30px;height:32px}.depart-values{font-size:14px}}
+
+#short-tools{display:flex;gap:14px 22px;flex-wrap:wrap;align-items:end;margin:24px 0}
+#short-tools[hidden],#short-grid article[hidden]{display:none}
+#short-tools label{min-width:160px}#short-tools p{margin:0 0 8px;color:#50625f;font-variant-numeric:tabular-nums}
+#short-grid img{border:1px solid #cbd2c9;background:#f8f6ef}
+#short-grid h2{font-size:19px;margin:12px 0 5px}#short-grid article p{font-size:15px;font-variant-numeric:tabular-nums}
+#short-grid article a{overflow-wrap:anywhere}#short-grid article a:hover img{border-color:#ad4024}
+@media(max-width:490px){#short-tools label{min-width:0;width:100%}}

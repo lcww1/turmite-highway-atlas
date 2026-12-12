@@ -124,3 +124,15 @@ Here a route has a starting site modulo (−4, +4) and a sequence of compass ste
 In a copy far enough ahead to reach fresh ground, the ant must spell the same sequence of turns at each translated cell. For example, (204, 965) in the illustrated frame has 31 departures across three successive periods. They spell `LLLLRRLRLLLLRRLRLLLLRRLRLLLLRRL`. To reconstruct the sequence, translate each period by its signed drift and concatenate departures in time order. Beyond the span of the period, no translated copy can reach the site. Every shorter visit sequence is a prefix of the longest.
 
 For a proposed length, repeat the corresponding prefix and compare all 31 letters, allowing whole-word reflection. Only `LLLLRRLR` and `LLLLRRLRLLLLRRLR` survive through length 16 in the L-first convention. This necessity test is specific to the ordered traversal. The [blank replays](METHODS.md#period-922) prove that both do reach it.
+
+## The short-rule collection
+
+The [45 primitive rules](catalogue/short-proof-index.md) have 39 distinct orders on 22 drawings. Primitive refers to the spelling of the rule. Different primitive words can follow the same path. The gallery links each plate to its drawing and its source. Six extra repeated spellings bring the total to 51 illustrated literal words through length eight.
+
+## Period 996
+
+[The LLLLRLRR drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/9ac987b02f0ff845bce5.html#departures) repeats after a shift of (-4, +4). The repeating strip has **148 undirected unit edges**. Its order is already present in the [Field Atlas trace](https://github.com/lcww1/turmite-field-atlas/blob/418d722c3c4c8c0fc264b9e171241bf27ced81c0/data/short-sweep/periods.csv#L7442-L8437).
+
+In a copy far enough ahead to reach fresh ground, the ant must spell the same sequence of turns at each translated cell. For example, (-465, 422) in the illustrated frame has 20 departures across three successive periods. They spell `LLLLRLRRLLLLRLRRLLLL`. To reconstruct the sequence, translate each period by its signed drift and concatenate departures in time order. Beyond the span of the period, no translated copy can reach the site. Every shorter visit sequence is a prefix of the longest.
+
+For a proposed length, repeat the corresponding prefix and compare all 20 letters, allowing whole-word reflection. Only `LLLLRLRR` and `LLLLRLRRLLLLRLRR` survive through length 16 in the L-first convention. This necessity test is specific to the ordered traversal. The [blank replays](METHODS.md#period-996) prove that both do reach it.

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLLLRLRR drawing · Turmite Highway Atlas</title><link rel="stylesheet" href="../atlas.css"></head>
+<body><header><div class="wrap mast"><a href="../index.html">Turmite Highway Atlas</a><nav><a href="../shapes.html">Shape index</a></nav></div></header>
+<main class="wrap shape-index"><p class="breadcrumb"><a href="../shapes.html">All drawings</a></p>
+<h1>The <code>LLLLRLRR</code> drawing</h1>
+<p>2 atlas rules · 1 atlas traversal · 148 edges per shortest spatial repeat (4, 4) up to grid symmetry.</p>
+<p>Previously reported drawing. <a href="https://github.com/lcww1/turmite-field-atlas/blob/418d722c3c4c8c0fc264b9e171241bf27ced81c0/data/short-sweep/periods.csv#L7442-L8437">Cited source for LLLLRLRR</a>.</p>
+<a class="shape-plate" href="../index.html#LLLLRLRR"><img src="../images/LLLLRLRR.png" width="1000" height="470" alt="Twelve periods of LLLLRLRR and an enlargement of one period"></a>
+<section class="departures" id="departures">
+<h2>One cell, 20 departures</h2>
+<p>Follow the ant through (-465, 422) over three consecutive periods. The eight-letter word and its double turn the same way every time. On visit nine the shorter counter has wrapped to zero while the longer one reads eight.</p>
+<div class="depart-inspector" hidden>
+<div class="depart-steps"></div>
+<div class="depart-view"><svg viewBox="-73 -73 146 146" role="img" aria-label="Incoming and outgoing directions at the selected cell">
+<path d="M-61 0H61 M0 -61V61" stroke="#ccd3ca" stroke-width="1.5"/>
+<g text-anchor="middle" fill="#536864" font-size="11"><text y="-62">N</text><text x="66" y="4">E</text><text y="70">S</text><text x="-66" y="4">W</text></g>
+<g class="arrive" stroke="#23666a" fill="#23666a"><path d="M0 52V0" stroke-width="5"/><circle cy="52" r="4"/></g>
+<g class="leave" stroke="#b54623" fill="#b54623"><path d="M0 0V-43" stroke-width="5"/><path d="M0 -54L-7 -41H7Z"/></g>
+<circle r="5" fill="#193738"/></svg>
+<div aria-live="polite"><strong class="depart-action"></strong><p class="depart-clock"></p>
+<p>Read → write</p><div class="depart-values"><a href="../index.html#LLLLRLRR">LLLLRLRR</a><b></b>
+<a href="../index.html#LLLLRLRRLLLLRLRR">LLLLRLRRLLLLRLRR</a><b></b></div></div></div>
+</div>
+<p>Across a whole period the two traces differ in 370 of 996 reads. The turns at this cell force the first 20 letters of any repeating instruction sequence that follows this traversal on fresh ground, up to reflection. Through length 16, only <a href="../index.html#LLLLRLRR">LLLLRLRR</a> and <a href="../index.html#LLLLRLRRLLLLRLRR">LLLLRLRRLLLLRLRR</a> fit. This test concerns the order of moves. Other orders can draw the same edges.</p>
+<p><a href="../data/period-996/certificate.json">All departures and source records</a> · <a href="../data/traces/LLLLRLRR.csv">Eight-letter trace</a> · <a href="../data/traces/LLLLRLRRLLLLRLRR.csv">Doubled trace</a></p>
+<script type="application/json" id="depart-data">[607738676, 996, [[0, 825, "L", 3, 0, 0], [0, 829, "L", 3, 1, 1], [1, 81, "L", 3, 2, 2], [1, 85, "L", 3, 3, 3], [1, 229, "R", 3, 4, 4], [1, 233, "L", 1, 5, 5], [1, 237, "R", 1, 6, 6], [1, 349, "R", 3, 7, 7], [1, 353, "L", 1, 0, 8], [1, 357, "L", 1, 1, 9], [1, 385, "L", 1, 2, 10], [1, 393, "L", 3, 3, 11], [1, 525, "R", 3, 4, 12], [1, 689, "L", 1, 5, 13], [1, 693, "R", 1, 6, 14], [1, 769, "R", 3, 7, 15], [1, 773, "L", 3, 0, 0], [1, 877, "L", 3, 1, 1], [1, 929, "L", 1, 2, 2], [2, 317, "L", 1, 3, 3]]]</script>
+<script src="../departures.js"></script></section>
+<h2>Atlas traversals</h2><p>Open a traversal to see its blank-start rules. Rules in one group follow the same primitive turn cycle up to phase and reflection.</p>
+<details id="t-e11fb90e540875be45bf"><summary>996 moves · LLLLRLRR · 2 rules</summary><p>Previously reported traversal. Path onset 607,738,416 moves. <a href="https://github.com/lcww1/turmite-field-atlas/blob/418d722c3c4c8c0fc264b9e171241bf27ced81c0/data/short-sweep/periods.csv#L7442-L8437">Source record</a> · <a href="../data/traces/LLLLRLRR.csv">Representative period trace</a>.</p><div class="member-list">
+<a href="../index.html#LLLLRLRR">LLLLRLRR</a>
+<a href="../index.html#LLLLRLRRLLLLRLRR">LLLLRLRRLLLLRLRR</a>
+</div></details>
+<p><a href="../data/shape-members.csv">Download the rule and traversal mapping</a></p></main></body></html>
