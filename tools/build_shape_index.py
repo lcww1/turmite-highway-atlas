@@ -118,6 +118,9 @@ def group_page(group):
              f'<p>{status}. {source}.</p>',
              f'<a class="shape-plate" href="../index.html#{rep}"><img src="../images/{rep}.png" width="1000" height="470" '
              f'alt="Twelve periods of {rep} and an enlargement of one period"></a>']
+    if rep == "LRRRLRRL":
+        from drawing_564 import comparison
+        parts.append(comparison())
     if group["id"] == "a4f247deee76e60d0f997f63f8905374304ac8f6b383148226f248231e0aa473":
         parts.append('<section><h2>Ways to cover 24 edges</h2><p>The smallest spatial repeat advances one cell along each axis. '
                      'Four traversals illustrated before v1.5.0 take 118, 204, 228 and 268 moves per path period. '
@@ -241,6 +244,7 @@ def build():
     parts = ['<h1>Highway shape index</h1><p>'+intro+'</p>',
              '<p>A drawing groups the repeating unit edges up to translation, rotation and reflection. A traversal keeps the order of turns. '
              +link(long_url,'Compare the 35,592- and 35,156-move highways')+'.</p>',
+             '<p>Added in v1.9.0 · '+link("shapes/"+repmap["LRRRLRRL"][0][:20]+".html#comparison","Two 564-move walks that agree on every two-step count")+'</p>',
              '<p>Added in v1.8.0 · '+link("shapes/"+repmap["LLLLLLRL"][0][:20]+".html#single-right","Why the period grows by 56 moves at each length from 7 to 16")+'</p>',
              '<p>Added in v1.7.0 · '+link("shapes/"+repmap["LLRLRLR"][0][:20]+".html#comparison","Ten ways to cover a 40-edge drawing")+'</p>',
              '<p>Added in v1.6.0 · '+link("shapes/"+repmap["LLLLLRL"][0][:20]+".html#period-340","One period-340 path, two colour onsets")+'</p>',

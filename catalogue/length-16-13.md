@@ -104,3 +104,4 @@
 | [LRLRRLRRRLRRLRLR](../rules/16/LRLRRLRRRLRRLRLR.md) | 1,568 | 1,677 | 210 | (+1, +3) | Previously reported | Earlier rule report | Earlier rule report |
 | [LRLRRLRRRLRRLRRL](../rules/16/LRLRRLRRRLRRLRRL.md) | 1,572 | 1,681 | 210 | (+1, +3) | Previously reported | Earlier rule report | Earlier rule report |
 | [LRRRLLRLRLLLLLLL](../rules/16/LRRRLLRLRLLLLLLL.md) | 200 | 201 | 80 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LRRRLRRLLRRRLRRL](../rules/16/LRRRLRRLLRRRLRRL.md) | 9,528,886,230 | 9,528,886,481 | 564 | (-4, +4) | Repetition of a reported rule | Earlier footprint | Earlier traversal |

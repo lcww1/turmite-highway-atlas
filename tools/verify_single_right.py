@@ -253,7 +253,7 @@ if __name__ == "__main__":
     parser.add_argument("--replay", type=Path, help="replay.cpp executable for eleven literal blank starts")
     parser.add_argument("--forward", type=Path, help="check_single_right.c executable")
     parser.add_argument("--numbered", type=Path, help="shape_replay.cpp executable")
-    parser.add_argument("--field-replay", type=Path, help="replay.cpp executable for three additional Field Atlas cases")
+    parser.add_argument("--field-replay", type=Path, help="replay.cpp executable for Field Atlas cases awaiting plates")
     parser.add_argument("--field", type=Path, help="Field Atlas checkout at 418d722")
     parser.add_argument("--mcnamara", type=Path, help="turmite-autoresearch checkout at a9dfa4d")
     parser.add_argument("--dumps", type=Path, help="directory containing the two pinned volunteer dumps")

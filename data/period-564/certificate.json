@@ -1,0 +1,218 @@
+{
+  "edition": "v1.9.0",
+  "drawing": "f2295eb2e11e87a1b22b52219b5c505f4729361fdd6c27a88ed16fefff8d23ec",
+  "traversal": "fe3f824d2d539528ec3e7709115b31501ee0763d34e307c74582b0dace5552f6",
+  "edges_per_repeat": 80,
+  "spatial_shift": [
+    -2,
+    2
+  ],
+  "rules": {
+    "LRRRLRRL": {
+      "period": 564,
+      "dx": -4,
+      "dy": 4,
+      "certified_from": 9528889344,
+      "path_onset": 9528886230,
+      "pose_onset": 9528886231,
+      "full_onset": 9528886481,
+      "trace_sha256": "2c8bf92dd01dc792e9770e6b914750d678cdc5b056e892c4b87d8b7aadf15843"
+    },
+    "LRRRLRRLLRRRLRRL": {
+      "period": 564,
+      "dx": -4,
+      "dy": 4,
+      "certified_from": 9528889344,
+      "path_onset": 9528886230,
+      "pose_onset": 9528886231,
+      "full_onset": 9528886481,
+      "trace_sha256": "66ef8164980c0c40845b3be269520e718028cdd64ca167b5411bbea615a57839"
+    }
+  },
+  "golly": {
+    "rule": "LRRRLRRL",
+    "version": "5.0",
+    "from_blank": {
+      "step": 100000,
+      "head": [
+        -30,
+        4,
+        2
+      ],
+      "nonzero_cells": 3858,
+      "canonical_sha256": "88e1cc6da8971f8d9dcb1c3a565d08260fc64db65050fd2f2a1bbd8cecb31aed"
+    },
+    "continuation": {
+      "step": 9528888487,
+      "head": [
+        576,
+        1653,
+        3
+      ],
+      "nonzero_cells": 2048,
+      "canonical_sha256": "d27d013104a50a951274ecbd1ed03ce06e8a2f2871c4975f4a6165bcae4938b8"
+    },
+    "steps_from_seed": 2258
+  },
+  "sources": {
+    "mcnamara": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RLLLRLLR.csv#L2",
+    "field": "https://github.com/lcww1/turmite-field-atlas/blob/418d722c3c4c8c0fc264b9e171241bf27ced81c0/data/short-sweep/highways.csv#L46",
+    "field_trace": "https://github.com/lcww1/turmite-field-atlas/blob/418d722c3c4c8c0fc264b9e171241bf27ced81c0/data/short-sweep/periods.csv#L10844-L11407",
+    "volunteer_archive": "spatial-replays.csv.gz",
+    "volunteer_lines": [
+      326,
+      418,
+      561,
+      643
+    ]
+  },
+  "sha256": {
+    "11346321.csv": "b363e056dac9855e4d1dbf01a0dd5df4f9d4c419598feeab9a93fc15586da373",
+    "1206673.csv": "a900d4c62ec8642e0d4f86b3846ee39b0e857c2e02bf1adbac3bf1d0eb583cf4",
+    "2494062.csv": "2f371d22dca827c569e3422d95a20f06791a617d99d6c8bccc26a6293841b9db",
+    "3960430.csv": "4e46dce07f1ca1e74a35e4bb31ff3effab8a7fe9808dbf839e46df5797801224",
+    "golly-seed.json": "569994418bfb2ef03538844e505ce57e9303d3ce4a1c7589a01eb46c8cffa421",
+    "live.json": "2c9c5c303c29eb736b8bc2f1bd7dc99acdcdbf8eec31c612a5631aa497e17d47",
+    "mcnamara-recheck.csv": "118c453da032980fa36e63b42df9dadbbd0828721f432e6c5959ce968a82ba9f",
+    "neighbourhood.json": "3afdb759372cfd263e62eaf8a3c0163afb788d1f2d1f2481e467ede40b4e1f13",
+    "volunteers.csv.gz": "254511f5b80a98386117d3fdc2dc6b83a316b357230f437c53709c9dc7099e80"
+  },
+  "examples": [
+    {
+      "number": 1206673,
+      "id": 19347,
+      "period": 564,
+      "major": 4,
+      "minor": 4,
+      "winding": -36,
+      "iterations": 3210100,
+      "username": "yolandalml",
+      "date": "2020-05-08 21:58:13",
+      "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=1206673&fields=1023",
+      "word": "RLLLRLLRRLLRLRRLLRLLR",
+      "dx": 4,
+      "dy": -4,
+      "path_onset": 1338687,
+      "pose_onset": 1338688,
+      "full_onset": 1338711,
+      "reflect": true,
+      "phase": 525,
+      "turn_differences": 0,
+      "drawing": "f2295eb2e11e87a1b22b52219b5c505f4729361fdd6c27a88ed16fefff8d23ec",
+      "traversal": "fe3f824d2d539528ec3e7709115b31501ee0763d34e307c74582b0dace5552f6",
+      "certified_from": 1444404
+    },
+    {
+      "number": 2494062,
+      "id": 18992,
+      "period": 564,
+      "major": 4,
+      "minor": 4,
+      "winding": 36,
+      "iterations": 29229079,
+      "username": "Wicmage",
+      "date": "2020-05-25 15:36:18",
+      "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=2494062&fields=1023",
+      "word": "LRRRLRRLLRRRLLLLLRRLLR",
+      "dx": 4,
+      "dy": -4,
+      "path_onset": 26870364,
+      "pose_onset": 26870365,
+      "full_onset": 26870365,
+      "reflect": false,
+      "phase": 554,
+      "turn_differences": 74,
+      "drawing": "f2295eb2e11e87a1b22b52219b5c505f4729361fdd6c27a88ed16fefff8d23ec",
+      "traversal": "22fff46595e5f176910964689de8fdae5b3b12d955d5055bb4008f3f55aae814",
+      "certified_from": 27144756
+    },
+    {
+      "number": 3960430,
+      "id": 18992,
+      "period": 564,
+      "major": 4,
+      "minor": 4,
+      "winding": 36,
+      "iterations": 67671927,
+      "username": "biketor",
+      "date": "2020-05-31 16:53:15",
+      "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=3960430&fields=1023",
+      "word": "LRRRLRRLLRRRLRRLLLRRRR",
+      "dx": 4,
+      "dy": -4,
+      "path_onset": 65328076,
+      "pose_onset": 65328077,
+      "full_onset": 65328337,
+      "reflect": false,
+      "phase": 264,
+      "turn_differences": 160,
+      "drawing": "0bc51169bb65e9c93466b98b2e36cb94ac7733a6ba8e99ef5420348171da4737",
+      "traversal": "e93712de62c949e1f09f953d1b650286f729053e837fb7532fafd9b8f5642a10",
+      "certified_from": 65550900
+    },
+    {
+      "number": 11346321,
+      "id": 19347,
+      "period": 564,
+      "major": 4,
+      "minor": 4,
+      "winding": -36,
+      "iterations": 88041084,
+      "username": "yolandalml",
+      "date": "2020-08-26 18:37:40",
+      "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=11346321&fields=1023",
+      "word": "RLLLRLLRRLLLLRLLRLRRLRLR",
+      "dx": -4,
+      "dy": -4,
+      "path_onset": 85698764,
+      "pose_onset": 85698765,
+      "full_onset": 85698932,
+      "reflect": true,
+      "phase": 377,
+      "turn_differences": 182,
+      "drawing": "0bc51169bb65e9c93466b98b2e36cb94ac7733a6ba8e99ef5420348171da4737",
+      "traversal": "3e3f36759abca0bba4b042ba834a790e977aa179e89041749da19a80c7b46024",
+      "certified_from": 85764660
+    }
+  ],
+  "survey": {
+    "date": "2026-11-28",
+    "ids": [
+      18992,
+      19347
+    ],
+    "maps": {
+      "2023-06-27": {
+        "rows": 200000000,
+        "sha256": "74091424ee863b6aeb090c264fd5564743ab0ebf277ac13595de176f39ca5fb9",
+        "counts": {
+          "18992": 314,
+          "19347": 323
+        }
+      },
+      "2026-09-24": {
+        "rows": 500000000,
+        "sha256": "de5a98ca342dd31780732534ea0b1d1d2d9dc7c990d1bc586b28e00c1771c7d4",
+        "counts": {
+          "18992": 727,
+          "19347": 750
+        }
+      },
+      "2026-11-28": {
+        "rows": 510000000,
+        "sha256": "d12c63625037bfb1639b42d3002a302227ddcbfb4b923aaed5eed52bf68d18b1",
+        "counts": {
+          "18992": 747,
+          "19347": 768
+        }
+      }
+    },
+    "rows": 1515,
+    "drawings": 29,
+    "traversals": 49,
+    "same_drawing": {
+      "fe3f824d2d539528ec3e7709115b31501ee0763d34e307c74582b0dace5552f6": 548,
+      "22fff46595e5f176910964689de8fdae5b3b12d955d5055bb4008f3f55aae814": 249
+    }
+  }
+}

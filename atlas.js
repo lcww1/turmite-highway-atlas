@@ -55,6 +55,9 @@ function showRule(word) {
     el("proof-note").textContent=row.proof.includes("Prefix theorem")
         ? "The opening "+row.trace_rule+" fixes the head path and every read for any finite suffix. The matching rules share this plate."
         : row.proof+". The recorded period starts at the first repeating full event. Each trace row gives the physical position, incoming heading and symbol read.";
+    if (word === "LRRRLRRL" || word === "LRRRLRRLLRRRLRRL") {
+        el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#comparison", "Compare two 564-move walks three steps at a time."));
+    }
     if (/^L{5,14}RL$/.test(word) || word === "LLLLLLRLLLLLLLRL") {
         el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#single-right", "Compare the ten lengths and their square loops."));
     }

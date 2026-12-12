@@ -1,0 +1,74 @@
+[
+  {
+    "number": 145,
+    "id": 0,
+    "period": 0,
+    "major": 0,
+    "minor": 0,
+    "winding": 0,
+    "iterations": 100000000,
+    "username": "MrCamoga",
+    "date": "2019-07-14 16:37:00",
+    "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=145&fields=1023"
+  },
+  {
+    "number": 37265,
+    "id": 0,
+    "period": 0,
+    "major": 0,
+    "minor": 0,
+    "winding": 0,
+    "iterations": 100000000,
+    "username": "MrCamoga",
+    "date": "2019-07-14 16:37:00",
+    "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=37265&fields=1023"
+  },
+  {
+    "number": 25308,
+    "id": 1370,
+    "period": 564,
+    "major": 4,
+    "minor": 4,
+    "winding": 2,
+    "iterations": 1822164,
+    "username": "MrCamoga",
+    "date": "2019-04-24 17:22:42",
+    "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=25308&fields=1023"
+  },
+  {
+    "number": 29472,
+    "id": 1548,
+    "period": 564,
+    "major": 4,
+    "minor": 4,
+    "winding": -68,
+    "iterations": 1323093,
+    "username": "MrCamoga",
+    "date": "2019-04-24 21:00:26",
+    "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=29472&fields=1023"
+  },
+  {
+    "number": 36063,
+    "id": 1806,
+    "period": 564,
+    "major": 4,
+    "minor": 4,
+    "winding": 68,
+    "iterations": 1334942,
+    "username": "MrCamoga",
+    "date": "2019-07-13 09:59:30",
+    "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=36063&fields=1023"
+  },
+  {
+    "number": 40227,
+    "id": 1971,
+    "period": 564,
+    "major": 4,
+    "minor": 4,
+    "winding": -2,
+    "iterations": 1389515,
+    "username": "MrCamoga",
+    "date": "2019-07-15 02:15:42",
+    "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=40227&fields=1023"
+  }
+]

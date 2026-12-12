@@ -100,3 +100,19 @@ For the four additions below, a fresh replay of [MrCamoga’s numbered rule 11](
 | [LLLLLLLLLLLLLLRL](rules/16/LLLLLLLLLLLLLLRL.md) | 844 | 10,187,948,616 | 10,187,948,653 | (+2, +2) |
 
 The number of moves alone can mislead. Three recorded candidates for period 396 with the same displacement magnitudes and absolute winding have shortest repeats of 46, 16 and 16 edges. The 508-move candidate has 46. None covers this 20-edge drawing. The [volunteer replays](data/single-right/witnesses.json) retain their ordered turns. [How we checked the cycles](METHODS.md#one-right-turn-in-the-rule) · [Scope of priority claims](SOURCES.md#one-right-turn-in-the-rule)
+
+## The 80-edge drawing
+
+[LRRRLRRL](rules/08/LRRRLRRL.md) and [its double](rules/16/LRRRLRRLLRRRLRRL.md) add one drawing and one illustrated traversal in v1.9.0. The 564 moves translate the ant by (−4, +4). Identifying edges related by (−2, +2) leaves 80 undirected edges. Both halves of the archived cycle cover all 80. Starting phase matters. Of the 564 cyclic windows of 282 moves, 526 cover all 80 edges, 34 cover 79 and four cover 78. None can have displacement (−2, +2) because 141 steps on each axis force both components to be odd.
+
+**Two ways to walk the same edges.** Among the [1,515 numbered replays](data/period-564/volunteers.csv.gz), there are 49 orders on 29 drawings. Exactly 797 yield this drawing. Rule 1,206,673 is one of the 548 following the atlas traversal. Reflect the turns and start at phase 525 of its full-event trace to match all 564 turns. The other 249 follow the order of rule 2,494,062. Its closest alignment starts at phase 554 without reflection and differs at 74 turns. These are comparison records outside the illustrated catalogue.
+
+| Route length | Distinct routes in each walk | Routes with unequal counts across the two walks |
+|---|---:|---:|
+| 1 step | 160 | 0 |
+| 2 steps | 282 | 0 |
+| 3 steps | 412 | 16 |
+
+Here a route has a starting site modulo (−4, +4) and a sequence of compass steps. At phase 148 the two walks start at (587, 1,640) in the atlas frame. The atlas ant goes south, west, north. The other goes south, east, north. This latter three-step route is absent at that site and its translates throughout the atlas cycle. [Explore every phase](https://lcww1.github.io/turmite-highway-atlas/shapes/f2295eb2e11e87a1b22b.html#comparison)
+
+**A limit of visit histograms.** At a fresh site the traversal requires the first eleven turns `LRRRLRRLLRR`. After reflection where needed, all four [cited walks](SOURCES.md#the-80-edge-drawing) have the same signed departure histogram, yet they split across two distinct 80-edge drawings. The second drawing accounts for 361 of the numbered replays. Equal counts alone cannot identify the drawing or the order.

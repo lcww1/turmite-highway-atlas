@@ -2252,6 +2252,26 @@
     "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
   },
   {
+    "rule": "LRRRLRRL",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 564,
+    "dx": -4,
+    "dy": 4,
+    "certified_from": 9528889344,
+    "trace_sha256": "2c8bf92dd01dc792e9770e6b914750d678cdc5b056e892c4b87d8b7aadf15843",
+    "edition": "v1.9.0"
+  },
+  {
+    "rule": "LRRRLRRLLRRRLRRL",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 564,
+    "dx": -4,
+    "dy": 4,
+    "certified_from": 9528889344,
+    "trace_sha256": "66ef8164980c0c40845b3be269520e718028cdd64ca167b5411bbea615a57839",
+    "edition": "v1.9.0"
+  },
+  {
     "rule": "LRRRLRRRR",
     "kind": "Survey certificate",
     "period": 832,

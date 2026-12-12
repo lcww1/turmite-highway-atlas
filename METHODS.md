@@ -167,3 +167,24 @@ python3 tools/verify_single_right.py --replay /tmp/atlas-replay --forward /tmp/a
 ~~~
 
 The optional --field and --mcnamara arguments take checkouts of the [Field Atlas](https://github.com/lcww1/turmite-field-atlas/tree/418d722c3c4c8c0fc264b9e171241bf27ced81c0) and [turmite-autoresearch](https://github.com/timClicks/turmite-autoresearch/tree/a9dfa4db41fd804621538207b652c955bd8db982). Use --dumps with the directory containing the exact two compressed volunteer files identified by digest in the certificate. The live downloads can change. [Source review](SOURCES.md#one-right-turn-in-the-rule)
+
+## The 80-edge drawing
+
+**Blank starts.** The [certificate](data/period-564/certificate.json) records separate replays of `LRRRLRRL` and `LRRRLRRLLRRRLRRL`. The C++ checker starts on a blank lattice, checks translation of the forward rays at move 9,528,889,344 and works backwards. The last failures of the position, pose and full-event comparisons occur at 9,528,886,229, 9,528,886,230 and 9,528,886,480 respectively. Each first match that persists is one move later. The checker repeats the propagation test at the first full event and excludes every proper divisor of 564 using the incoming headings.
+
+**Independent check.** A guarded forward-only C simulation runs the sixteen-letter spelling to the move before positional onset. Reducing its counters modulo eight recovers the short state. We saved the [65 × 65 neighbourhood](data/period-564/neighbourhood.json) around the head, then checked both sets of comparisons across another 2,258 moves. Every departure stays strictly inside that neighbourhood. The last unequal short reads are 3 and 2 one period apart. For the long spelling they are 11 and 10. Native Golly 5.0 checked the eight-letter rule at move 100,000 from blank and at 9,528,888,487 from the [projected local seed](data/period-564/golly-seed.json). The head and nonzero cells matched at both endpoints. The second comparison concerns the local continuation only. Neither endpoint measures visited history.
+
+**Numbered replays.** We selected all rows assigned to IDs 18,992 and 19,347 in the [28 November map](https://langtonsant.es/downloads/db/510M.csv.gz). Each row supplies a literal word, tested from blank by the numbered walker. We tested propagation at increasing clocks with a first limit of 110 million moves, then retried the 71 outstanding cases with a limit of 510 million. All passed. The [compressed table](data/period-564/volunteers.csv.gz) gives each successful clock and turn cycle. A clock in this table is a witness to propagation. It can fall later than onset. The four named examples have separate onset traces. We grouped the 1,515 cycles up to phase and L/R reflection. For each distinct cycle we checked the drawing independently using edges in a common translation strip.
+
+**Counting short routes.** Align the two cycles at the same point and heading. We compare all 564 cyclic shifts in each orientation. Counting routes identifies starts related by a whole drift (−4, +4), so the pair (x + y, x mod 4) locates a site. Attach the next one, two or three compass directions, continuing into the following copy when necessary, and count the resulting keys. This uses the full displacement, twice the shortest spatial repeat. The [shape notes](SHAPES.md#the-80-edge-drawing) give the results. All raw traces retain their original coordinates, phase and heading.
+
+**Reproduction.** The default checker uses the bundled data. The options below add blank replays, an independent forward simulation, a complete rescan of the pinned volunteer map and fresh replays of all 1,515 numbered cases. The last two commands can take appreciably longer.
+
+~~~sh
+python3 tools/verify_period564.py
+c++ -O3 -std=c++17 tools/replay.cpp -o replay
+cc -O3 -std=c11 tools/check_period564_forward.c -o forward564
+c++ -O3 -std=c++17 tools/shape_replay.cpp -o numbered
+python3 tools/verify_period564.py --replay ./replay --forward ./forward564
+python3 tools/verify_period564.py --map 510M.csv.gz --numbered ./numbered
+~~~
