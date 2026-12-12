@@ -107,7 +107,10 @@ function renderRecord(r) {
     }
     if (r.replay_ref) {
         const [file, line] = r.replay_ref.split(":");
-        cite(link("data/shape-review/" + file, "Certified blank-start turns (CSV.gz)"), ", line " + fmt(line) + ".");
+        if (file === "nine/certificates.csv") {
+            cite(link("nine.html#" + r.rule, "Exact onsets and physical trace"),
+                 " · ", link("data/" + file, "Replay certificate"), ", line " + fmt(line) + ".");
+        } else cite(link("data/shape-review/" + file, "Certified blank-start turns (CSV.gz)"), ", line " + fmt(line) + ".");
     }
     if (r.historical_report_line) cite(coverageRefs.history[r.historical_report_line] + ". ",
         link(evidencePath + "historical-reports.csv", "Retained detector log digest"));
