@@ -13,7 +13,7 @@ Every 452 moves the ant advances **(-2, +2)** in (east, north) coordinates. The 
 
 **Rule determination. Previously reported.** The earlier record for the mirror RRRRRRRLR gives period 452 and the corresponding signed displacement. [McNamara · larger-board replay](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/active/2026-11-late-highway-1e8-board-check/results/recheck_65536/RRRRRRRLR.csv#L2)
 
-**Drawing.** Earlier rule report. **Ordered traversal.** Earlier rule report. The cited report identifies the same deterministic blank start or a proved opening that fixes its path. This row credits that report for the highway.
+**Drawing and traversal. Both previously recorded.** Tim McNamara’s published cycle for the mirror has the same 452 turns up to reflection and phase. [Earlier turn sequence](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv#L560) · [Compare the ten lengths](https://lcww1.github.io/turmite-highway-atlas/shapes/91bc7006e78512e53b53.html#single-right)
 
 **Proof.** Survey certificate. The first full event above passes the forward-ray check from a blank replay. [Proof records](../../data/proof-records.json) · [Verification method](../../METHODS.md) · [Every departure of one period](../../data/traces/LLLLLLLRL.csv)
 

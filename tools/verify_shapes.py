@@ -126,7 +126,7 @@ def main():
     atlas = {r["rule"]:r for r in read_rows(ROOT/"data/highways.csv")}
     review = read_rows(DATA/"assessments.csv")
     assert {r["rule"] for r in review} == {w for w,r in atlas.items() if r["prior_status"] == "Apparently novel"}
-    assert len(review) == 25
+    assert len(review) == 29
     wanted = {r["shape_witness_number"] for r in review if r["shape_witness_number"]}
     witnesses = {}
     for f in sorted(DATA.glob("*-replays.csv.gz")):

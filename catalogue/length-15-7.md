@@ -4,6 +4,7 @@
 
 | Rule | Path onset | Full onset | Period | Drift (E, N) | Rule determination | Drawing | Traversal |
 |---|---:|---:|---:|---:|---|---|---|
+| [LLRRRLRLLRRRLLL](../rules/15/LLRRRLRLLRRRLLL.md) | 117 | 118 | 42 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRRRLRLLRRRLLR](../rules/15/LLRRRLRLLRRRLLR.md) | 117 | 118 | 42 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRRRLRLLRRRLRL](../rules/15/LLRRRLRLLRRRLRL.md) | 117 | 118 | 42 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRRRLRLLRRRLRR](../rules/15/LLRRRLRLLRRRLRR.md) | 117 | 118 | 42 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |

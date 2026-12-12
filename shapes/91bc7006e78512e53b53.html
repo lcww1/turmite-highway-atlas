@@ -4,9 +4,33 @@
 <body><header><div class="wrap mast"><a href="../index.html">Turmite Highway Atlas</a><nav><a href="../shapes.html">Shape index</a></nav></div></header>
 <main class="wrap shape-index"><p class="breadcrumb"><a href="../shapes.html">All drawings</a></p>
 <h1>The <code>LLRL</code> drawing</h1>
-<p>7 atlas rules · 5 atlas traversals · 20 edges per shortest spatial repeat (1, 1) up to grid symmetry.</p>
-<p>Previously reported drawing. <a href="https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv#L5">Cited source for LLRL</a>.</p>
+<p>16 atlas rules · 13 atlas traversals · 20 edges per shortest spatial repeat (1, 1) up to grid symmetry.</p>
+<p>Previously reported drawing. <a href="https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=11&amp;fields=1023">Earlier volunteer example</a>.</p>
 <a class="shape-plate" href="../index.html#LLRL"><img src="../images/LLRL.png" width="1000" height="470" alt="Twelve periods of LLRL and an enlargement of one period"></a>
+<section id="single-right">
+<h2>Why the period grows by 56 moves</h2>
+<p>Put the only R one place before the end of an otherwise all-L word. For each length from 7 through 16 the blank start reaches this drawing. Each period has <strong>42 right turns</strong>. Between consecutive right turns, every group of four left turns takes the ant around a unit square, back to the same position and heading.</p>
+<div class="sr-console" hidden>
+<div class="sr-lengths" role="group" aria-label="Rule length"><b>Length</b><button type="button" aria-pressed="false">7</button><button type="button" aria-pressed="false">8</button><button type="button" aria-pressed="false">9</button><button type="button" aria-pressed="false">10</button><button type="button" aria-pressed="false">11</button><button type="button" aria-pressed="false">12</button><button type="button" aria-pressed="false">13</button><button type="button" aria-pressed="false">14</button><button type="button" aria-pressed="false">15</button><button type="button" aria-pressed="false">16</button></div>
+<div class="sr-body"><div class="sr-figure">
+<svg viewBox="0 0 320 260" role="img" aria-label="Aligned path for one period with the selected right turn and its following left turns"></svg>
+<p><span>Remaining path</span> · <strong>Selected moves</strong></p></div>
+<div class="sr-readout">
+<a id="sr-word"></a>
+<p class="sr-formula" aria-live="polite"></p>
+<p>Complete squares after each right turn</p>
+<div class="sr-bars" aria-hidden="true"></div>
+<input aria-label="Right turn in the aligned period" type="range" min="1" max="42" step="1">
+<p class="sr-step" aria-live="polite"></p>
+</div></div></div>
+<p>Remove just those complete square circuits from each cyclic run. All ten paths leave the same 68 turns up to phase, a 34-turn sequence repeated twice. Each extra letter adds 14 complete squares in total. That gives <strong>68 + 4 × (14<i>n</i> − 30) = 56<i>n</i> − 52</strong> moves at length <i>n</i>.</p>
+<p>The diagram aligns the runs for comparison. The rule cards retain their physical starting positions and directions. Removing circuits changes cell colours, so the shorter path is a geometric comparison only. The formula describes these ten verified cases. It makes no prediction about when a blank start will settle.</p>
+<div class="sr-scroll" tabindex="0" role="region" aria-label="Onsets and sources by length"><table><thead><tr><th>Length</th><th>Rule</th><th>Period</th><th>Squares</th><th>Path onset</th><th>Full event</th><th>Rule report</th></tr></thead>
+<tbody><tr data-length="7"><td>7</td><td><a href="../index.html#LLLLLRL">LLLLLRL</a></td><td>340</td><td>68</td><td>2,380,778,934</td><td>2,380,779,256</td><td>Reported</td></tr><tr data-length="8"><td>8</td><td><a href="../index.html#LLLLLLRL">LLLLLLRL</a></td><td>396</td><td>82</td><td>5,731,780,243</td><td>5,731,780,413</td><td>Reported</td></tr><tr data-length="9"><td>9</td><td><a href="../index.html#LLLLLLLRL">LLLLLLLRL</a></td><td>452</td><td>96</td><td>756,289,068</td><td>756,289,256</td><td>Reported</td></tr><tr data-length="10"><td>10</td><td><a href="../index.html#LLLLLLLLRL">LLLLLLLLRL</a></td><td>508</td><td>110</td><td>2,129,849,669</td><td>2,129,849,732</td><td>Reported</td></tr><tr data-length="11"><td>11</td><td><a href="../index.html#LLLLLLLLLRL">LLLLLLLLLRL</a></td><td>564</td><td>124</td><td>51,904,606</td><td>51,904,897</td><td>Reported</td></tr><tr data-length="12"><td>12</td><td><a href="../index.html#LLLLLLLLLLRL">LLLLLLLLLLRL</a></td><td>620</td><td>138</td><td>820,662,500</td><td>820,662,518</td><td>Apparently novel</td></tr><tr data-length="13"><td>13</td><td><a href="../index.html#LLLLLLLLLLLRL">LLLLLLLLLLLRL</a></td><td>676</td><td>152</td><td>245,094</td><td>245,516</td><td>Reported</td></tr><tr data-length="14"><td>14</td><td><a href="../index.html#LLLLLLLLLLLLRL">LLLLLLLLLLLLRL</a></td><td>732</td><td>166</td><td>149,068,085</td><td>149,068,554</td><td>Apparently novel</td></tr><tr data-length="15"><td>15</td><td><a href="../index.html#LLLLLLLLLLLLLRL">LLLLLLLLLLLLLRL</a></td><td>788</td><td>180</td><td>841,401,084</td><td>841,401,379</td><td>Apparently novel</td></tr><tr data-length="16"><td>16</td><td><a href="../index.html#LLLLLLLLLLLLLLRL">LLLLLLLLLLLLLLRL</a></td><td>844</td><td>194</td><td>10,187,948,616</td><td>10,187,948,653</td><td>Apparently novel</td></tr></tbody></table></div>
+<p>At length 16 the first repeating position comes <strong>187,948,616 moves after ten billion</strong>. The <a href="../index.html#LLLLLLRLLLLLLLRL">doubled eight-letter word</a> also has length 16. It follows the 396-move path and has two right-turn letters, so it sits outside this comparison.</p>
+<p>All ten use an earlier drawing. The four apparently novel determinations also have apparently new turn cycles in the sources reviewed. <a href="../data/single-right/certificate.json">Trace digests and source checks</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/v1.8.0/SOURCES.md#one-right-turn-in-the-rule">Rule and traversal credits</a></p>
+<script type="application/json" id="sr-data">[{"word":"LLLLLRL","runs":[8,4,16,16,2,21,6,0,8,4,6,0,0,5,1,1,20,4,4,1,2,8,4,16,16,2,21,6,0,12,8,10,4,0,5,1,1,20,16,16,1,2],"period":340},{"word":"LLLLLLRL","runs":[8,4,20,20,2,25,6,0,4,0,14,8,0,5,1,1,24,24,24,1,2,8,4,20,20,2,25,6,0,20,16,6,0,0,5,1,1,24,0,0,1,2],"period":396},{"word":"LLLLLLLRL","runs":[8,4,24,24,2,29,6,0,8,4,18,12,0,5,1,1,28,0,0,1,2,8,4,24,24,2,29,6,0,20,16,6,0,0,5,1,1,28,28,28,1,2],"period":452},{"word":"LLLLLLLLRL","runs":[8,4,28,28,2,33,6,0,4,0,6,0,0,5,1,1,32,32,32,1,2,8,4,28,28,2,33,6,0,28,24,22,16,0,5,1,1,32,0,0,1,2],"period":508},{"word":"LLLLLLLLLRL","runs":[8,4,32,32,2,37,6,0,4,0,18,12,0,5,1,1,36,0,0,1,2,8,4,32,32,2,37,6,0,32,28,14,8,0,5,1,1,36,36,36,1,2],"period":564},{"word":"LLLLLLLLLLRL","runs":[8,4,36,36,2,41,6,0,8,4,10,4,0,5,1,1,40,0,0,1,2,8,4,36,36,2,41,6,0,32,28,26,20,0,5,1,1,40,40,40,1,2],"period":620},{"word":"LLLLLLLLLLLRL","runs":[8,4,40,40,2,45,6,0,8,4,6,0,0,5,1,1,44,4,4,1,2,8,4,40,40,2,45,6,0,36,32,34,28,0,5,1,1,44,40,40,1,2],"period":676},{"word":"LLLLLLLLLLLLRL","runs":[8,4,44,44,2,49,6,0,8,4,6,0,0,5,1,1,48,44,44,1,2,8,4,44,44,2,49,6,0,40,36,38,32,0,5,1,1,48,4,4,1,2],"period":732},{"word":"LLLLLLLLLLLLLRL","runs":[8,4,48,48,2,53,6,0,16,12,10,4,0,5,1,1,52,52,52,1,2,8,4,48,48,2,53,6,0,36,32,38,32,0,5,1,1,52,0,0,1,2],"period":788},{"word":"LLLLLLLLLLLLLLRL","runs":[8,4,52,52,2,57,6,0,4,0,6,0,0,5,1,1,56,0,0,1,2,8,4,52,52,2,57,6,0,52,48,46,40,0,5,1,1,56,56,56,1,2],"period":844}]</script>
+<script src="../single-right.js"></script></section>
 <section id="period-340"><h2>Same path, 16 moves apart</h2>
 <p>Both rules start repeating their path at move <strong>2,380,778,934</strong>. The incoming heading joins one move later. Every 340 moves the ant travels two cells east and two north. Each plate starts when the colours also repeat.</p>
 <div class="drawing-grid">
@@ -31,7 +55,35 @@
 <a href="../index.html#LLRL">LLRL</a>
 <a href="../index.html#LLRLLLRL">LLRLLLRL</a>
 </div></details>
-<details id="t-a8b5cd4983ddc219e70c"><summary>452 moves · LLLLLLLRL · 1 rule</summary><p>Previously reported traversal. Path onset 756,289,068 moves. <a href="https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/active/2026-11-late-highway-1e8-board-check/results/recheck_65536/RRRRRRRLR.csv#L2">Source record</a> · <a href="../data/traces/LLLLLLLRL.csv">Representative period trace</a>.</p><div class="member-list">
+<details id="t-6641806cbac2cb2c16a5"><summary>396 moves · LLLLLLRL · 2 rules</summary><p>Previously reported traversal. Path onset 5,731,780,243 moves. <a href="https://github.com/lcww1/turmite-field-atlas/blob/418d722c3c4c8c0fc264b9e171241bf27ced81c0/data/short-sweep/periods.csv#L10116-L10511">Source record</a> · <a href="../data/traces/LLLLLLRL.csv">Representative period trace</a>.</p><div class="member-list">
+<a href="../index.html#LLLLLLRL">LLLLLLRL</a>
+<a href="../index.html#LLLLLLRLLLLLLLRL">LLLLLLRLLLLLLLRL</a>
+</div></details>
+<details id="t-a8b5cd4983ddc219e70c"><summary>452 moves · LLLLLLLRL · 1 rule</summary><p>Previously reported traversal. Path onset 756,289,068 moves. <a href="https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv#L560">Source record</a> · <a href="../data/traces/LLLLLLLRL.csv">Representative period trace</a>.</p><div class="member-list">
 <a href="../index.html#LLLLLLLRL">LLLLLLLRL</a>
 </div></details>
+<details id="t-0909722f55e29d42ab6b"><summary>508 moves · LLLLLLLLRL · 1 rule</summary><p>First archived here in reviewed sources. Path onset 2,129,849,669 moves. <a href="https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRRRRRLR.csv#L2">Source record</a> · <a href="../data/traces/LLLLLLLLRL.csv">Representative period trace</a>.</p><div class="member-list">
+<a href="../index.html#LLLLLLLLRL">LLLLLLLLRL</a>
+</div></details>
+<details id="t-d066926aae5a1083711e"><summary>564 moves · LLLLLLLLLRL · 1 rule</summary><p>Previously reported traversal. Path onset 51,904,606 moves. <a href="https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv#L242">Source record</a> · <a href="../data/traces/LLLLLLLLLRL.csv">Representative period trace</a>.</p><div class="member-list">
+<a href="../index.html#LLLLLLLLLRL">LLLLLLLLLRL</a>
+</div></details>
+<details id="t-1601b4ac76d17393ee8e"><summary>620 moves · LLLLLLLLLLRL · 1 rule</summary><p>Apparently new traversal. Path onset 820,662,500 moves. <a href="https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=3071&amp;fields=1023">Source record</a> · <a href="../data/traces/LLLLLLLLLLRL.csv">Representative period trace</a>.</p><div class="member-list">
+<a href="../index.html#LLLLLLLLLLRL">LLLLLLLLLLRL</a>
+</div></details>
+<details id="t-17b21629b951fbb6010c"><summary>676 moves · LLLLLLLLLLLRL · 1 rule</summary><p>Previously reported traversal. Path onset 245,094 moves. <a href="https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=6143&amp;fields=1023">Source record</a> · <a href="../data/traces/LLLLLLLLLLLRL.csv">Representative period trace</a>.</p><div class="member-list">
+<a href="../index.html#LLLLLLLLLLLRL">LLLLLLLLLLLRL</a>
+</div></details>
+<details id="t-af49a4a1770e2f65d073"><summary>732 moves · LLLLLLLLLLLLRL · 1 rule</summary><p>Apparently new traversal. Path onset 149,068,085 moves. <a href="https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=12287&amp;fields=1023">Source record</a> · <a href="../data/traces/LLLLLLLLLLLLRL.csv">Representative period trace</a>.</p><div class="member-list">
+<a href="../index.html#LLLLLLLLLLLLRL">LLLLLLLLLLLLRL</a>
+</div></details>
+<details id="t-7ff57dbf28babac7cfe0"><summary>788 moves · LLLLLLLLLLLLLRL · 1 rule</summary><p>Apparently new traversal. Path onset 841,401,084 moves. <a href="https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=24575&amp;fields=1023">Source record</a> · <a href="../data/traces/LLLLLLLLLLLLLRL.csv">Representative period trace</a>.</p><div class="member-list">
+<a href="../index.html#LLLLLLLLLLLLLRL">LLLLLLLLLLLLLRL</a>
+</div></details>
+<details id="t-f28d8269dd747db97d5c"><summary>844 moves · LLLLLLLLLLLLLLRL · 1 rule</summary><p>Apparently new traversal. Path onset 10,187,948,616 moves. <a href="https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=49151&amp;fields=1023">Source record</a> · <a href="../data/traces/LLLLLLLLLLLLLLRL.csv">Representative period trace</a>.</p><div class="member-list">
+<a href="../index.html#LLLLLLLLLLLLLLRL">LLLLLLLLLLLLLLRL</a>
+</div></details>
+<h2>Cited volunteer comparisons</h2><p>These numbered records were individually checked in the atlas shape review.</p><ul>
+<li><a href="https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=11&amp;fields=1023">Volunteer 11</a> · <code>RRLR</code> · 384 moves · <a href="#t-de95d7058e83e2e716bd">Matching atlas traversal</a>.</li>
+</ul>
 <p><a href="../data/shape-members.csv">Download the rule and traversal mapping</a></p></main></body></html>

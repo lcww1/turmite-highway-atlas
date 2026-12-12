@@ -4,6 +4,7 @@
 
 | Rule | Path onset | Full onset | Period | Drift (E, N) | Rule determination | Drawing | Traversal |
 |---|---:|---:|---:|---:|---|---|---|
+| [LLLLLLLLLLLLRL](../rules/14/LLLLLLLLLLLLRL.md) | 149,068,085 | 149,068,554 | 732 | (+2, -2) | Apparently novel | Earlier footprint | Apparently new traversal |
 | [LLLLLLRLLLLLLR](../rules/14/LLLLLLRLLLLLLR.md) | 150 | 151 | 100 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLLLRLLLLLLRL](../rules/14/LLLLLRLLLLLLRL.md) | 2,380,778,934 | 2,380,779,272 | 340 | (+2, +2) | Repetition of a reported rule | Earlier footprint | First archived here in reviewed sources |
 | [LLLLLRLLLLLRLL](../rules/14/LLLLLRLLLLLRLL.md) | 126 | 127 | 84 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
@@ -131,4 +132,3 @@
 | [LLRLLRLLLLLRLR](../rules/14/LLRLLRLLLLLRLR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRLLRLLLLLRRL](../rules/14/LLRLLRLLLLLRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRLLRLLLLLRRR](../rules/14/LLRLLRLLLLLRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
-| [LLRLLRLLLLRLLL](../rules/14/LLRLLRLLLLRLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |

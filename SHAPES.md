@@ -1,6 +1,6 @@
 # Which highway shapes appear to be new?
 
-Of the twelve rules reviewed here, **4** have an earlier example of the same ordered traversal. The other **8** draw an earlier footprint with a different traversal. Across the full review of 25 literal blank starts, the corresponding counts are **17** and **8**. The literal blank-start determinations and the eight traversals still appear new in the sources checked.
+Of the twelve rules in the original table below, **4** have an earlier example of the same ordered traversal. The other **8** draw an earlier footprint with a different traversal. Across the original review of 25 literal blank starts, the corresponding counts are **17** and **8**. The [four additions in v1.8.0](#one-right-turn-in-the-rule) bring the totals to 29 apparently novel determinations, 17 earlier traversals and 12 apparently new traversals. All 29 have earlier drawings.
 
 A **drawing** (or footprint) is the set of unit lattice edges covered by the repeating highway, ignoring how often the ant uses an edge. An **ordered traversal** records every turn in time order. We allow translation, square-grid rotations and reflections, and any starting step within the repeating cycle. Reversing time is a different traversal unless its forward turn sequence independently matches. The drawing excludes the transient path and the background colours.
 
@@ -74,7 +74,7 @@ The [shape index](catalogue/shapes.md) connects each certified drawing to its or
 
 ## The period-340 traversal in v1.6.0
 
-Seven illustrated rules now share [the LLRL drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/91bc7006e78512e53b53.html#period-340). Each shortest spatial repeat has 20 undirected unit edges and advances one cell along each axis. The five distinct orders of traversal take 78, 340, 372, 384 and 452 moves. The two period-340 plates have different starting phases. Both recover the same primitive turn sequence up to rotation and reflection.
+In v1.6.0 seven illustrated rules shared [the LLRL drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/91bc7006e78512e53b53.html#period-340). Each shortest spatial repeat has 20 undirected unit edges and advances one cell along each axis. The five distinct orders of traversal take 78, 340, 372, 384 and 452 moves. The two period-340 plates have different starting phases. Both recover the same primitive turn sequence up to rotation and reflection.
 
 The rule and the drawing have earlier records. The period-340 turn sequence is first archived here among the [sources checked](SOURCES.md#the-period-340-report). This addition leaves the tally of 25 apparently novel rule determinations unchanged. [Seven-letter trace](data/traces/LLLLLRL.csv) · [Fourteen-letter trace](data/traces/LLLLLRLLLLLLRL.csv) · [Rule compatibility test](METHODS.md#the-period-340-highway)
 
@@ -85,3 +85,18 @@ The rule and the drawing have earlier records. The period-340 turn sequence is f
 Only two of the ten verified orders count towards the atlas index. The other eight come from ten numbered rules longer than 16 letters. No L-first word through length 16 can produce those eight orders. [Compatibility test](METHODS.md#the-40-edge-drawing) · [Dated records](data/period-196/earlier.csv)
 
 Even the exact number of passes over each edge can miss differences in order. Rules [202,307,648](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=202307648&fields=1023) and [384,894,911](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=384894911&fields=1023) match on all 80 counts in the alignment shown. Compare their primitive turn words after choosing the lexicographically first rotation across both reflections. They differ at 42 positions, with the first difference at zero-based phase 194. [Rebuild the comparison](tools/drawing_196.py)
+
+## One right turn in the rule
+
+The [20-edge drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/91bc7006e78512e53b53.html#single-right) now groups 16 literal words and 13 ordered traversals. Ten of those traversals occur for the words with a single R immediately before the final L at lengths 7 through 16. Their periods run from 340 to 844 in steps of 56. The other three periods are 78, 372 and 384. The smallest spatial repeat advances one cell along each axis, while each member of the ten-length sequence advances two along each axis.
+
+For the four additions below, a fresh replay of [MrCamoga’s numbered rule 11](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=11&fields=1023) verifies the same infinite edge set. Its 384-turn order is different in all four cases.
+
+| Apparently novel determination | Period | Path onset | Full event | Drift (east, north) |
+|---|---:|---:|---:|---|
+| [LLLLLLLLLLRL](rules/12/LLLLLLLLLLRL.md) | 620 | 820,662,500 | 820,662,518 | (+2, +2) |
+| [LLLLLLLLLLLLRL](rules/14/LLLLLLLLLLLLRL.md) | 732 | 149,068,085 | 149,068,554 | (+2, -2) |
+| [LLLLLLLLLLLLLRL](rules/15/LLLLLLLLLLLLLRL.md) | 788 | 841,401,084 | 841,401,379 | (+2, +2) |
+| [LLLLLLLLLLLLLLRL](rules/16/LLLLLLLLLLLLLLRL.md) | 844 | 10,187,948,616 | 10,187,948,653 | (+2, +2) |
+
+The number of moves alone can mislead. Three recorded candidates for period 396 with the same displacement magnitudes and absolute winding have shortest repeats of 46, 16 and 16 edges. The 508-move candidate has 46. None covers this 20-edge drawing. The [volunteer replays](data/single-right/witnesses.json) retain their ordered turns. [How we checked the cycles](METHODS.md#one-right-turn-in-the-rule) · [Scope of priority claims](SOURCES.md#one-right-turn-in-the-rule)

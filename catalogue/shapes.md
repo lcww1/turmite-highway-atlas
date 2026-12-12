@@ -1,12 +1,12 @@
 # Highway shape index
 
-68 distinct repeating drawings, 153 ordered traversals and 3,297 proved literal rules. Choose a drawing to see the traversals that produce it and the rules for each traversal. [Illustrated index](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Compare the 35,592- and 35,156-move highways](https://lcww1.github.io/turmite-highway-atlas/shapes/66a75acc868aee19a25b.html#comparison) · [All rule-to-traversal memberships](../data/shape-members.csv)
+68 distinct repeating drawings, 161 ordered traversals and 3,306 proved literal rules. Choose a drawing to see the traversals that produce it and the rules for each traversal. [Illustrated index](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Compare the 35,592- and 35,156-move highways](https://lcww1.github.io/turmite-highway-atlas/shapes/66a75acc868aee19a25b.html#comparison) · [All rule-to-traversal memberships](../data/shape-members.csv)
 
 | Drawing | Spatial repeat | Edges per repeat | Traversals | Rules | Representative card |
 |---|---|---:|---:|---:|---|
 | [LR](https://lcww1.github.io/turmite-highway-atlas/shapes/081f1d8c864697fcc351.html) | 2, 2 | 38 | 2 | 51 | [LR](../rules/02/LR.md) |
 | [LLR](https://lcww1.github.io/turmite-highway-atlas/shapes/8b987403172506a00108.html) | 1, 1 | 8 | 8 | 2,732 | [LLR](../rules/03/LLR.md) |
-| [LLRL](https://lcww1.github.io/turmite-highway-atlas/shapes/91bc7006e78512e53b53.html) | 1, 1 | 20 | 5 | 7 | [LLRL](../rules/04/LLRL.md) |
+| [LLRL](https://lcww1.github.io/turmite-highway-atlas/shapes/91bc7006e78512e53b53.html) | 1, 1 | 20 | 13 | 16 | [LLRL](../rules/04/LLRL.md) |
 | [LLLRL](https://lcww1.github.io/turmite-highway-atlas/shapes/a4f247deee76e60d0f99.html) | 1, 1 | 24 | 6 | 8 | [LLLRL](../rules/05/LLLRL.md) |
 | [LLLLRL](https://lcww1.github.io/turmite-highway-atlas/shapes/035ae847d92c0cd71753.html) | 4, 4 | 105 | 1 | 1 | [LLLLRL](../rules/06/LLLLRL.md) |
 | [LLLRRR](https://lcww1.github.io/turmite-highway-atlas/shapes/3f5a5219d86d703e2752.html) | 1, 1 | 12 | 23 | 230 | [LLLRRR](../rules/06/LLLRRR.md) |

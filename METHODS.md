@@ -147,3 +147,23 @@ python3 tools/build_shape_index.py --check
 ~~~
 
 Without options the checker uses the bundled traces and saved neighbourhood. Add --maps DIR to verify the two earlier 196-move assignments in the 200M, 500M and 510M csv.gz maps with the [recorded digests](data/shape-review/search.json). [Prior records](SOURCES.md#the-40-edge-drawing) · [Edge comparison](SHAPES.md#the-40-edge-drawing-in-v170)
+
+## One right turn in the rule
+
+Take a word of length *n* with all letters L except the penultimate R. The [eleven literal certificates](data/single-right/certificate.json) cover lengths 7 through 16 and the doubled eight-letter word. Each physical trace starts at its first repeating full event. The C++ checker starts from blank, verifies the forward-ray condition, locates the last failure of each comparison backwards and proves minimality using the heading word. For length nine the original billion-move witness lies beyond the checker’s allocation guard. The local rerun uses the earlier entrance at 756,290,612, three periods after the first full event. Both witness times are retained.
+
+**An identity for ten measured cycles.** Start at a right turn and count left turns up to the next right turn, wrapping across phase zero. All ten words have 42 right turns per highway period. For each gap write its length as *4q + r*, with *0 ≤ r < 4*. Four consecutive left turns close a unit square with the incoming heading restored. Keep the R and *r* left turns in each gap. The ten reduced cyclic words are equal up to phase. Each is a 34-turn word repeated twice. The ten sums of *q* are 68, 82, 96, 110, 124, 138, 152, 166, 180 and 194. Therefore each verified period is *68 + 4(14n − 30) = 56n − 52*. This geometric deletion does not preserve the tape and supplies no propagation proof for another length.
+
+**Independent clocks.** A guarded C walk reads the literal counter before turning. Starting one move before positional onset, it emits enough events to recompute all three comparisons and check three full periods. For length eight it saves a 65 × 65 neighbourhood after 5,731,780,242 moves of the doubled rule. Projecting modulo eight recovers the short state. All 1,586 subsequent moves stay inside the crop. Native Golly 5.0 matched the eight-letter head and nonzero cells at 100,000 moves from blank and at 5,731,781,828 from the [local seed](data/single-right/golly-seed.json). These are endpoint checks. The last unequal short reads are 2 and 4 at step 5,731,780,412 and one period later. The long reads there are 2 and 12. Both words therefore start full-event repetition at 5,731,780,413. The two traces differ in their physical read states at 160 phases.
+
+**Reproduction.** The quick check reads the archived events and source records. Each optional executable below adds independent work. The long replays include the length-16 walk past ten billion moves.
+
+~~~sh
+python3 tools/verify_single_right.py
+c++ -O3 -std=c++17 tools/replay.cpp -o /tmp/atlas-replay
+cc -O3 -std=c11 tools/check_single_right.c -o /tmp/atlas-forward
+c++ -O3 -std=c++17 tools/shape_replay.cpp -o /tmp/atlas-numbered
+python3 tools/verify_single_right.py --replay /tmp/atlas-replay --forward /tmp/atlas-forward --numbered /tmp/atlas-numbered --field-replay /tmp/atlas-replay
+~~~
+
+The optional --field and --mcnamara arguments take checkouts of the [Field Atlas](https://github.com/lcww1/turmite-field-atlas/tree/418d722c3c4c8c0fc264b9e171241bf27ced81c0) and [turmite-autoresearch](https://github.com/timClicks/turmite-autoresearch/tree/a9dfa4db41fd804621538207b652c955bd8db982). Use --dumps with the directory containing the exact two compressed volunteer files identified by digest in the certificate. The live downloads can change. [Source review](SOURCES.md#one-right-turn-in-the-rule)

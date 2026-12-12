@@ -106,7 +106,7 @@ def document(title, header, body, depth=""):
 def group_page(group):
     rep, rules = group["rep"], group["rules"]
     ordered = sorted(group["traversals"].items(), key=lambda t: (int(t[1][0]["least_period"]), word_order(t[1][0]["rule"])))
-    witnesses = group["witnesses"]
+    witnesses = list({w["number"]: w for w in group["witnesses"]}.values())
     status = assessment(group)
     prior = next((r for r in rules if r["shape_status"] in ("Earlier footprint", "Earlier rule report")), rules[0])
     source = (link(witnesses[0]["source"], "Earlier volunteer example") if witnesses else
@@ -125,6 +125,8 @@ def group_page(group):
                      + link("../index.html#LLLRL","Inspect the period-332 plate") + '.</p></section>')
     if group["id"] == "91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0":
         pair = [r for r in rules if r["rule"] in ("LLLLLRL", "LLLLLRLLLLLLRL")]
+        from single_right import panel
+        parts.append(panel(rules))
         parts.extend(['<section id="period-340"><h2>Same path, 16 moves apart</h2>',
                       '<p>Both rules start repeating their path at move <strong>2,380,778,934</strong>. The incoming heading joins one move later. '
                       'Every 340 moves the ant travels two cells east and two north. Each plate starts when the colours also repeat.</p>',
@@ -239,6 +241,7 @@ def build():
     parts = ['<h1>Highway shape index</h1><p>'+intro+'</p>',
              '<p>A drawing groups the repeating unit edges up to translation, rotation and reflection. A traversal keeps the order of turns. '
              +link(long_url,'Compare the 35,592- and 35,156-move highways')+'.</p>',
+             '<p>Added in v1.8.0 · '+link("shapes/"+repmap["LLLLLLRL"][0][:20]+".html#single-right","Why the period grows by 56 moves at each length from 7 to 16")+'</p>',
              '<p>Added in v1.7.0 · '+link("shapes/"+repmap["LLRLRLR"][0][:20]+".html#comparison","Ten ways to cover a 40-edge drawing")+'</p>',
              '<p>Added in v1.6.0 · '+link("shapes/"+repmap["LLLLLRL"][0][:20]+".html#period-340","One period-340 path, two colour onsets")+'</p>',
              '<p>Added in v1.5.0 · '+link("shapes/"+repmap["LLLRL"][0][:20]+".html","A fifth traversal of the 24-edge drawing")+'</p>',

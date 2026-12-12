@@ -87,6 +87,12 @@ function renderRecord(r) {
             + fmt(r.period) + " moves" + drift + "."));
     }
     if (r.status === "atlas") cite(link("index.html#" + r.rule, "Illustrated atlas record and exact onsets"));
+    if (coverageRefs.field[r.rule]) {
+        const [line, path, pose, full] = coverageRefs.field[r.rule];
+        cite(link("https://github.com/lcww1/turmite-field-atlas/blob/418d722c3c4c8c0fc264b9e171241bf27ced81c0/data/short-sweep/highways.csv#L"+line, "Field Atlas propagation check"),
+             " · path onset " + fmt(path) + ", heading " + fmt(pose) + ", full event " + fmt(full) + ". ",
+             link(evidencePath + "field-highways.csv", "Offline record, line " + line));
+    }
     if (r.proof_basis && r.proof_basis !== r.rule)
         cite("The same turn sequence repeats at every cell. ", link("#" + r.proof_basis, "Proof for " + r.proof_basis));
     if (r.equivalent_report) cite("Report for a repeated spelling. ", link("#" + r.equivalent_report, r.equivalent_report));

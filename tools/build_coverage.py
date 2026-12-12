@@ -121,6 +121,7 @@ def build():
             else:
                 replays[word] = (v, path.name + ":" + str(line))
 
+    field = {r["rule"]: vector(r, "period") for r in records(EVIDENCE / "field-highways.csv")}
     positive, negative, by_root, report_root = {}, {}, defaultdict(list), defaultdict(list)
     for word in words:
         proofs = []
@@ -129,6 +130,8 @@ def build():
             assert int(atlas[word]["volunteer_number"]) == number(word)
         if word in certs:
             proofs.append(("external", certs[word][0]))
+        if word in field:
+            proofs.append(("external", field[word]))
         if word in replays:
             proofs.append(("replay", replays[word][0]))
         if proofs:
@@ -216,7 +219,9 @@ def products(rows):
     for a in records(EVIDENCE / "extended-period-windows.csv"):
         windows[a["rule"]].append([a["phase"], int(a["reliable_from"]), int(a["end"]), int(a["max_period"])])
     history = {i: a["event"] for i, a in enumerate(records(EVIDENCE / "historical-reports.csv"), 2)}
-    detail_data = {"source": sources, "mc": mc, "windows": windows, "history": history}
+    field = {r["rule"]: [line, int(r["path"]), int(r["pose"]), int(r["full"])]
+             for line, r in enumerate(records(EVIDENCE / "field-highways.csv"), 2)}
+    detail_data = {"field": field, "source": sources, "mc": mc, "windows": windows, "history": history}
     counts = []
     files = {}
     files["data/coverage/references.js"] = "const coverageRefs = " + json.dumps(detail_data, separators=(",", ":")) + ";\n"

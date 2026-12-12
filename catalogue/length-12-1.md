@@ -5,6 +5,7 @@
 | Rule | Path onset | Full onset | Period | Drift (E, N) | Rule determination | Drawing | Traversal |
 |---|---:|---:|---:|---:|---|---|---|
 | [LLLLLLLLLLLR](../rules/12/LLLLLLLLLLLR.md) | 270 | 271 | 180 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLLLLLLRL](../rules/12/LLLLLLLLLLRL.md) | 820,662,500 | 820,662,518 | 620 | (+2, +2) | Apparently novel | Earlier footprint | Apparently new traversal |
 | [LLLLLLRRLRRR](../rules/12/LLLLLLRRLRRR.md) | 560,147 | 560,150 | 98 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLLLRLLLLLR](../rules/12/LLLLLRLLLLLR.md) | 126 | 127 | 84 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLLLRRLLRLL](../rules/12/LLLLLRRLLRLL.md) | 162 | 187 | 74 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |
