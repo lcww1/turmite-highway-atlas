@@ -1,0 +1,2 @@
+After 10000000000 direct transitions t=10000000000 position (-81124738,81124630), N reads 3, phase 170, all trace comparisons passed.
+Nonzero colours 1 to 5: 284290444 203170638 243654817 281919 284290263, total 1015688081

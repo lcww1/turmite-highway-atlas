@@ -1,6 +1,6 @@
 # Highway shape index
 
-66 distinct repeating drawings, 149 ordered traversals and 3,291 proved literal rules. Choose a drawing to see the traversals that produce it and the rules for each traversal. [Illustrated index](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Compare the 35,592- and 35,156-move highways](https://lcww1.github.io/turmite-highway-atlas/shapes/66a75acc868aee19a25b.html#comparison) · [All rule-to-traversal memberships](../data/shape-members.csv)
+67 distinct repeating drawings, 150 ordered traversals and 3,292 proved literal rules. Choose a drawing to see the traversals that produce it and the rules for each traversal. [Illustrated index](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Compare the 35,592- and 35,156-move highways](https://lcww1.github.io/turmite-highway-atlas/shapes/66a75acc868aee19a25b.html#comparison) · [All rule-to-traversal memberships](../data/shape-members.csv)
 
 | Drawing | Spatial repeat | Edges per repeat | Traversals | Rules | Representative card |
 |---|---|---:|---:|---:|---|
@@ -10,6 +10,7 @@
 | [LLLRL](https://lcww1.github.io/turmite-highway-atlas/shapes/a4f247deee76e60d0f99.html) | 1, 1 | 24 | 6 | 8 | [LLLRL](../rules/05/LLLRL.md) |
 | [LLLLRL](https://lcww1.github.io/turmite-highway-atlas/shapes/035ae847d92c0cd71753.html) | 4, 4 | 105 | 1 | 1 | [LLLLRL](../rules/06/LLLLRL.md) |
 | [LLLRRR](https://lcww1.github.io/turmite-highway-atlas/shapes/3f5a5219d86d703e2752.html) | 1, 1 | 12 | 23 | 230 | [LLLRRR](../rules/06/LLLRRR.md) |
+| [LLRLRL](https://lcww1.github.io/turmite-highway-atlas/shapes/9dd964f2fc73d04541ac.html) | 2, 2 | 60 | 1 | 1 | [LLRLRL](../rules/06/LLRLRL.md) |
 | [LLRRRL](https://lcww1.github.io/turmite-highway-atlas/shapes/82fd4a140ba5d1c14536.html) | 4, 4 | 155 | 1 | 1 | [LLRRRL](../rules/06/LLRRRL.md) |
 | [LLRLRRL](https://lcww1.github.io/turmite-highway-atlas/shapes/b26f1cb3fefee1e362d7.html) | 2, 2 | 84 | 1 | 1 | [LLRLRRL](../rules/07/LLRLRRL.md) |
 | [LLRRLRL](https://lcww1.github.io/turmite-highway-atlas/shapes/fb972318316063426480.html) | 1, 1 | 16 | 30 | 99 | [LLRRLRL](../rules/07/LLRRLRL.md) |
