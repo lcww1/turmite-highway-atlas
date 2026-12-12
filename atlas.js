@@ -44,6 +44,7 @@ function showRule(word) {
     if (row.geometry_source) {
         let label = row.proof === "Blank-start forward-ray certificate" ? "Published turn cycle" : "Earlier rule record";
         if (row.traversal_status === "First archived here in reviewed sources") label = "Earlier illustrated footprint";
+        if (["LLRLRLR", "LLRLRLRLLRLRLR", "LLLLLLLLLLRLRLLR"].includes(word)) label = "Earlier volunteer record";
         el("shape").append(" ", link(row.geometry_source, label));
     }
     el("shape-page").href="shapes/"+atlasShapePages[row.trace_rule]+".html";
@@ -51,6 +52,9 @@ function showRule(word) {
     el("proof-note").textContent=row.proof.includes("Prefix theorem")
         ? "The opening "+row.trace_rule+" fixes the head path and every read for any finite suffix. The matching rules share this plate."
         : row.proof+". The recorded period starts at the first repeating full event. Each trace row gives the physical position, incoming heading and symbol read.";
+    if (["LLRLRLR", "LLRLRLRLLRLRLR", "LLLLLLLLLLRLRLLR"].includes(word)) {
+        el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#comparison", "Compare ten traversals of the same 40 edges."));
+    }
     if (["LLLLLRL", "LLLLLRLLLLLLRL"].includes(word)) {
         el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#period-340", "Why do the two colour cycles start 16 moves apart?"));
     }

@@ -121,3 +121,29 @@ python3 tools/verify_period340.py --forward /tmp/atlas-forward --replay /tmp/atl
 ~~~
 
 Without arguments the checker uses the archived neighbourhood, traces, source rows and Golly endpoint hashes. Add --mcnamara PATH to compare the board record and turn sequences against the [pinned source checkout](https://github.com/timClicks/turmite-autoresearch/tree/a9dfa4db41fd804621538207b652c955bd8db982). [Scope of the source review](SOURCES.md#the-period-340-report)
+
+## The 40-edge drawing
+
+All three literal replays start facing north on a blank lattice. At the witness time the forward-ray test proves continuation. The checker then reverses to the last failed translated comparisons, certifies the first repeating full event and tests the heading cycle for a shorter period.
+
+| Word | Path | Heading | Full event | Period | Drift (east, north) | Witness |
+|---|---:|---:|---:|---:|---|---:|
+| [LLRLRLR](rules/07/LLRLRLR.md) | 1,880,688,044 | 1,880,688,045 | 1,880,688,045 | 196 | (+2, −2) | 1,880,688,632 |
+| [LLRLRLRLLRLRLR](rules/14/LLRLRLRLLRLRLR.md) | 1,880,688,044 | 1,880,688,045 | 1,880,688,045 | 196 | (+2, −2) | 1,880,688,632 |
+| [LLLLLLLLLLRLRLLR](rules/16/LLLLLLLLLLRLRLLR.md) | 3,780 | 3,781 | 3,782 | 880 | (+4, +4) | 7,920 |
+
+The longer period-196 spelling reduces to the shorter one modulo seven at each cell. This proves identical head paths by induction. At the first periodic position, the incoming headings 196 moves apart are south and north, and the reads are 3 and 4. One move later both comparisons settle. The two spellings share one plate, with different physical reads at 62 phases. The [certificate](data/period-196/certificate.json) includes separate trace digests.
+
+**Independent checks.** The C walk starts from blank, keeps the fourteen-state counter and checks the array boundary on every move. It exports a 65 × 65 neighbourhood at step 1,880,688,043. The next 590 moves stay inside this square, spanning both onset comparisons and three complete periods. Native Golly 5.0 matched the seven-letter rule at 100,000 moves from blank and at step 1,880,688,633 after starting from the [reduced local seed](data/period-196/golly-seed.json). These endpoints check the head and nonzero support. The propagation proof comes from the full blank replays. The Python checker separately runs the 880-move rule from blank to step 7,920.
+
+**Literal compatibility.** Translate a period in both directions by the drift. For each cell in the central copy, collect every departure in chronological order. Only a finite interval of translations can intersect the period’s coordinate bounds. Far enough along the strip, every translated cell starts blank and avoids the transient. Its turns must be a prefix of the infinitely repeated rule or its mirror. The longest such lists force 17 letters for period 196 and 42 for period 880. In particular (924, −247) in the 196-step trace forces LLRLRLRLLRLRLRLLR. Each trial length from one to sixteen fixes one possible L-first word. Checking its repetition leaves exactly the three literals above across these two orders. The eight archived 324-turn orders have no compatible word in that range. This argument applies only to the orders tested.
+
+~~~sh
+c++ -O3 -std=c++17 tools/replay.cpp -o /tmp/atlas-replay
+c++ -O3 -std=c++17 tools/shape_replay.cpp -o /tmp/atlas-numbered
+cc -O3 -std=c11 tools/check_period196_forward.c -o /tmp/atlas-forward
+python3 tools/verify_period196.py --replay /tmp/atlas-replay --forward /tmp/atlas-forward --numbered /tmp/atlas-numbered
+python3 tools/build_shape_index.py --check
+~~~
+
+Without options the checker uses the bundled traces and saved neighbourhood. Add --maps DIR to verify the two earlier 196-move assignments in the 200M, 500M and 510M csv.gz maps with the [recorded digests](data/shape-review/search.json). [Prior records](SOURCES.md#the-40-edge-drawing) · [Edge comparison](SHAPES.md#the-40-edge-drawing-in-v170)

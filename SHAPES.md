@@ -77,3 +77,11 @@ The [shape index](catalogue/shapes.md) connects each certified drawing to its or
 Seven illustrated rules now share [the LLRL drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/91bc7006e78512e53b53.html#period-340). Each shortest spatial repeat has 20 undirected unit edges and advances one cell along each axis. The five distinct orders of traversal take 78, 340, 372, 384 and 452 moves. The two period-340 plates have different starting phases. Both recover the same primitive turn sequence up to rotation and reflection.
 
 The rule and the drawing have earlier records. The period-340 turn sequence is first archived here among the [sources checked](SOURCES.md#the-period-340-report). This addition leaves the tally of 25 apparently novel rule determinations unchanged. [Seven-letter trace](data/traces/LLLLLRL.csv) · [Fourteen-letter trace](data/traces/LLLLLRLLLLLLRL.csv) · [Rule compatibility test](METHODS.md#the-period-340-highway)
+
+## The 40-edge drawing in v1.7.0
+
+[Compare the aligned strips](https://lcww1.github.io/turmite-highway-atlas/shapes/994738c87b383fce94ca.html#comparison). Each shortest translation advances two cells along each axis and contains 40 undirected edges. In the common strip of 80 edges, the 196-move traversal makes 392 crossings, a 324-move traversal makes 648 and the 880-move traversal makes 880. The diagrams repeat that strip three times for visibility. They show edge use in a common orientation. The linked rule cards retain physical directions.
+
+Only two of the ten verified orders count towards the atlas index. The other eight come from ten numbered rules longer than 16 letters. No L-first word through length 16 can produce those eight orders. [Compatibility test](METHODS.md#the-40-edge-drawing) · [Dated records](data/period-196/earlier.csv)
+
+Even the exact number of passes over each edge can miss differences in order. Rules [202,307,648](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=202307648&fields=1023) and [384,894,911](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=384894911&fields=1023) match on all 80 counts in the alignment shown. Compare their primitive turn words after choosing the lexicographically first rotation across both reflections. They differ at 42 positions, with the first difference at zero-based phase 194. [Rebuild the comparison](tools/drawing_196.py)

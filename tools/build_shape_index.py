@@ -144,6 +144,9 @@ def group_page(group):
                       'up to reflection. Only these two L-first rules through length 16 can follow this traversal. '
                       + link("../data/period-340/certificate.json", "Departure order and evidence") + " · "
                       + link(pair[0]["source"], "Earlier report for the mirror rule") + '</p></section>'])
+    if rep == "LLRLRLR":
+        from drawing_196 import comparison
+        parts.append(comparison())
     featured_rules = [r for r in rules if r["rule"] in ("LLLLLRLRR", "LLLRLRRRRL")]
     if featured_rules:
         parts = parts[:-1]  # These two plates are shown together below.
@@ -236,6 +239,7 @@ def build():
     parts = ['<h1>Highway shape index</h1><p>'+intro+'</p>',
              '<p>A drawing groups the repeating unit edges up to translation, rotation and reflection. A traversal keeps the order of turns. '
              +link(long_url,'Compare the 35,592- and 35,156-move highways')+'.</p>',
+             '<p>Added in v1.7.0 · '+link("shapes/"+repmap["LLRLRLR"][0][:20]+".html#comparison","Ten ways to cover a 40-edge drawing")+'</p>',
              '<p>Added in v1.6.0 · '+link("shapes/"+repmap["LLLLLRL"][0][:20]+".html#period-340","One period-340 path, two colour onsets")+'</p>',
              '<p>Added in v1.5.0 · '+link("shapes/"+repmap["LLLRL"][0][:20]+".html","A fifth traversal of the 24-edge drawing")+'</p>',
              '<p>First added in v1.3.0 · '+link(new_url,"The 216- and 168-move traversals of one drawing")+'</p>',

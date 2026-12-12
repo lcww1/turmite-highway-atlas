@@ -4,6 +4,7 @@
 
 | Rule | Path onset | Full onset | Period | Drift (E, N) | Rule determination | Drawing | Traversal |
 |---|---:|---:|---:|---:|---|---|---|
+| [LLLLLLLLLLRLRLLR](../rules/16/LLLLLLLLLLRLRLLR.md) | 3,780 | 3,782 | 880 | (+4, +4) | Previously reported | Earlier footprint | Earlier traversal |
 | [LLLLLLLRLLLLLLLR](../rules/16/LLLLLLLRLLLLLLLR.md) | 174 | 175 | 116 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLLLLRLLLLLLRLL](../rules/16/LLLLLLRLLLLLLRLL.md) | 150 | 151 | 100 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLLLLRLLLLLLRLR](../rules/16/LLLLLLRLLLLLLRLR.md) | 150 | 151 | 100 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
@@ -131,4 +132,3 @@
 | [LLLLRRRLLLRRLRLR](../rules/16/LLLLRRRLLLRRLRLR.md) | 126 | 183 | 124 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLRLLLRLLLLLLLL](../rules/16/LLLRLLLRLLLLLLLL.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLRLLLRLLLLLLLR](../rules/16/LLLRLLLRLLLLLLLR.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LLLRLLLRLLLLLLRL](../rules/16/LLLRLLLRLLLLLLRL.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |

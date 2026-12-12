@@ -124,6 +124,7 @@
 | [LLRLLRRRRRRRRL](../rules/14/LLRLLRRRRRRRRL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRLLRRRRRRRRR](../rules/14/LLRLLRRRRRRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRLRLLLRLLLLL](../rules/14/LLRLRLLLRLLLLL.md) | 6,615,165 | 6,615,169 | 1,812 | (+2, +2) | Earlier escape flag | Unassessed | Unassessed |
+| [LLRLRLRLLRLRLR](../rules/14/LLRLRLRLLRLRLR.md) | 1,880,688,044 | 1,880,688,045 | 196 | (+2, -2) | Repetition of a reported rule | Earlier footprint | Earlier traversal |
 | [LLRRLRLLLRRLLL](../rules/14/LLRRLRLLLRRLLL.md) | 296 | 297 | 42 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRRRLRLLRLRLL](../rules/14/LLRRRLRLLRLRLL.md) | 166 | 167 | 206 | (-5, -5) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRRRLRLLRLRLR](../rules/14/LLRRRLRLLRLRLR.md) | 166 | 167 | 206 | (-5, -5) | Previously reported | Earlier rule report | Earlier rule report |
@@ -131,4 +132,3 @@
 | [LLRRRLRLLRRRLL](../rules/14/LLRRRLRLLRRRLL.md) | 117 | 118 | 42 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRRRLRLLRRRLR](../rules/14/LLRRRLRLLRRRLR.md) | 117 | 118 | 42 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRRRLRLRRRRLL](../rules/14/LLRRRLRLRRRRLL.md) | 116 | 118 | 38 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
-| [LLRRRLRLRRRRLR](../rules/14/LLRRRLRLRRRRLR.md) | 116 | 118 | 38 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |

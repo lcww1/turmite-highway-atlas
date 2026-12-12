@@ -1,0 +1,626 @@
+{
+  "edition": "v1.7.0",
+  "reviewed": "2026-12-12",
+  "drawing": "994738c87b383fce94caab1474ecffd6ee6701f96b6c6fdacfd6456d17f4977f",
+  "edges": 40,
+  "spatial_repeat": [
+    2,
+    2
+  ],
+  "rules": {
+    "LLRLRLR": {
+      "period": 196,
+      "dx": 2,
+      "dy": -2,
+      "certified_from": 1880688632,
+      "path_onset": 1880688044,
+      "pose_onset": 1880688045,
+      "full_onset": 1880688045,
+      "trace_sha256": "fd2a28292a97a79b2f72736c1122b0894658cb7cdb5c9c50211bdfd2238975b3",
+      "traversal": "7becd2f73bb6b5b7e83e867f45fb729897a3c8d6803d17eb8f003e52152afd8f",
+      "opening": "LLRLRLRLLRLRLRLLR",
+      "witness": {
+        "site": [
+          924,
+          -247
+        ],
+        "copy_phase_turn": [
+          [
+            -3,
+            122,
+            "L"
+          ],
+          [
+            -3,
+            126,
+            "L"
+          ],
+          [
+            -3,
+            162,
+            "R"
+          ],
+          [
+            -2,
+            50,
+            "L"
+          ],
+          [
+            -2,
+            94,
+            "R"
+          ],
+          [
+            -2,
+            98,
+            "L"
+          ],
+          [
+            -2,
+            106,
+            "R"
+          ],
+          [
+            -2,
+            114,
+            "L"
+          ],
+          [
+            -2,
+            154,
+            "L"
+          ],
+          [
+            -2,
+            166,
+            "R"
+          ],
+          [
+            -2,
+            170,
+            "L"
+          ],
+          [
+            -1,
+            18,
+            "R"
+          ],
+          [
+            -1,
+            34,
+            "L"
+          ],
+          [
+            -1,
+            38,
+            "R"
+          ],
+          [
+            -1,
+            174,
+            "L"
+          ],
+          [
+            -1,
+            178,
+            "L"
+          ],
+          [
+            0,
+            2,
+            "R"
+          ]
+        ]
+      }
+    },
+    "LLRLRLRLLRLRLR": {
+      "period": 196,
+      "dx": 2,
+      "dy": -2,
+      "certified_from": 1880688632,
+      "path_onset": 1880688044,
+      "pose_onset": 1880688045,
+      "full_onset": 1880688045,
+      "trace_sha256": "5e3fa65d00387d140f6fa3b47871df078712ef064a7b89e9a61eabdda4443d6b",
+      "traversal": "7becd2f73bb6b5b7e83e867f45fb729897a3c8d6803d17eb8f003e52152afd8f",
+      "opening": "LLRLRLRLLRLRLRLLR",
+      "witness": {
+        "site": [
+          924,
+          -247
+        ],
+        "copy_phase_turn": [
+          [
+            -3,
+            122,
+            "L"
+          ],
+          [
+            -3,
+            126,
+            "L"
+          ],
+          [
+            -3,
+            162,
+            "R"
+          ],
+          [
+            -2,
+            50,
+            "L"
+          ],
+          [
+            -2,
+            94,
+            "R"
+          ],
+          [
+            -2,
+            98,
+            "L"
+          ],
+          [
+            -2,
+            106,
+            "R"
+          ],
+          [
+            -2,
+            114,
+            "L"
+          ],
+          [
+            -2,
+            154,
+            "L"
+          ],
+          [
+            -2,
+            166,
+            "R"
+          ],
+          [
+            -2,
+            170,
+            "L"
+          ],
+          [
+            -1,
+            18,
+            "R"
+          ],
+          [
+            -1,
+            34,
+            "L"
+          ],
+          [
+            -1,
+            38,
+            "R"
+          ],
+          [
+            -1,
+            174,
+            "L"
+          ],
+          [
+            -1,
+            178,
+            "L"
+          ],
+          [
+            0,
+            2,
+            "R"
+          ]
+        ]
+      }
+    },
+    "LLLLLLLLLLRLRLLR": {
+      "period": 880,
+      "dx": 4,
+      "dy": 4,
+      "certified_from": 7920,
+      "path_onset": 3780,
+      "pose_onset": 3781,
+      "full_onset": 3782,
+      "trace_sha256": "9996dbc40e3801653e2ed6a437cc3995f050b9d6dc32ab5728c025c627ae79ee",
+      "traversal": "f043cc4d87b2a3bf180761e922e7ddaa51ba5bc252aecce95d36c3545f108798",
+      "opening": "LLLLLLLLLLRLRLLRLLLLLLLLLLRLRLLRLLLLLLLLLL",
+      "witness": {
+        "site": [
+          8,
+          8
+        ],
+        "copy_phase_turn": [
+          [
+            -1,
+            102,
+            "L"
+          ],
+          [
+            -1,
+            106,
+            "L"
+          ],
+          [
+            -1,
+            218,
+            "L"
+          ],
+          [
+            -1,
+            222,
+            "L"
+          ],
+          [
+            -1,
+            226,
+            "L"
+          ],
+          [
+            -1,
+            230,
+            "L"
+          ],
+          [
+            -1,
+            234,
+            "L"
+          ],
+          [
+            -1,
+            238,
+            "L"
+          ],
+          [
+            -1,
+            242,
+            "L"
+          ],
+          [
+            -1,
+            246,
+            "L"
+          ],
+          [
+            -1,
+            258,
+            "R"
+          ],
+          [
+            -1,
+            262,
+            "L"
+          ],
+          [
+            -1,
+            266,
+            "R"
+          ],
+          [
+            -1,
+            278,
+            "L"
+          ],
+          [
+            -1,
+            282,
+            "L"
+          ],
+          [
+            -1,
+            542,
+            "R"
+          ],
+          [
+            -1,
+            546,
+            "L"
+          ],
+          [
+            -1,
+            550,
+            "L"
+          ],
+          [
+            -1,
+            554,
+            "L"
+          ],
+          [
+            -1,
+            558,
+            "L"
+          ],
+          [
+            -1,
+            562,
+            "L"
+          ],
+          [
+            -1,
+            566,
+            "L"
+          ],
+          [
+            -1,
+            570,
+            "L"
+          ],
+          [
+            -1,
+            574,
+            "L"
+          ],
+          [
+            -1,
+            602,
+            "L"
+          ],
+          [
+            -1,
+            606,
+            "L"
+          ],
+          [
+            -1,
+            610,
+            "R"
+          ],
+          [
+            -1,
+            646,
+            "L"
+          ],
+          [
+            -1,
+            706,
+            "R"
+          ],
+          [
+            -1,
+            778,
+            "L"
+          ],
+          [
+            -1,
+            782,
+            "L"
+          ],
+          [
+            -1,
+            794,
+            "R"
+          ],
+          [
+            -1,
+            798,
+            "L"
+          ],
+          [
+            -1,
+            842,
+            "L"
+          ],
+          [
+            -1,
+            846,
+            "L"
+          ],
+          [
+            -1,
+            850,
+            "L"
+          ],
+          [
+            0,
+            54,
+            "L"
+          ],
+          [
+            0,
+            382,
+            "L"
+          ],
+          [
+            0,
+            386,
+            "L"
+          ],
+          [
+            0,
+            390,
+            "L"
+          ],
+          [
+            0,
+            466,
+            "L"
+          ],
+          [
+            0,
+            470,
+            "L"
+          ]
+        ]
+      }
+    }
+  },
+  "source": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRLRLRL.csv#L2",
+  "matching_196": [
+    {
+      "number": 316843,
+      "word": "RRLRLRLRRLRLRLRRLLR",
+      "id": 229,
+      "winding": 13,
+      "dx": -2,
+      "dy": -2,
+      "clock": 8429764,
+      "url": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=316843&fields=1023",
+      "maps": [
+        "2023-06-27",
+        "2026-09-24",
+        "2026-11-28"
+      ],
+      "path_onset": 8301204,
+      "pose_onset": 8301205,
+      "full_onset": 8301205,
+      "iterations": 9181373,
+      "author": "MrCamoga",
+      "date": "2020-02-11 22:58:25",
+      "reflect": true,
+      "phase": 194
+    },
+    {
+      "number": 469588,
+      "word": "LLRLRLRLLRLRLRLLRRR",
+      "id": 198,
+      "winding": -13,
+      "dx": -2,
+      "dy": 2,
+      "clock": 23081156,
+      "url": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=469588&fields=1023",
+      "maps": [
+        "2023-06-27",
+        "2026-09-24",
+        "2026-11-28"
+      ],
+      "path_onset": 22917984,
+      "pose_onset": 22917985,
+      "full_onset": 22917985,
+      "iterations": 23793050,
+      "author": "MrCamoga",
+      "date": "2020-04-09 18:35:17",
+      "reflect": false,
+      "phase": 0
+    }
+  ],
+  "numbered_maps": {
+    "2023-06-27": {
+      "rows": 200000000,
+      "sha256": "74091424ee863b6aeb090c264fd5564743ab0ebf277ac13595de176f39ca5fb9",
+      "counts": {
+        "198": 67062,
+        "229": 66885,
+        "19312": 103,
+        "34833": 101
+      },
+      "pass_opening": 1607
+    },
+    "2026-09-24": {
+      "rows": 500000000,
+      "sha256": "de5a98ca342dd31780732534ea0b1d1d2d9dc7c990d1bc586b28e00c1771c7d4",
+      "counts": {
+        "198": 168720,
+        "229": 168064,
+        "19312": 257,
+        "34833": 255
+      },
+      "pass_opening": 3947
+    },
+    "2026-11-28": {
+      "rows": 510000000,
+      "sha256": "d12c63625037bfb1639b42d3002a302227ddcbfb4b923aaed5eed52bf68d18b1",
+      "counts": {
+        "198": 172141,
+        "229": 171343,
+        "19312": 263,
+        "34833": 260
+      },
+      "pass_opening": 4029
+    }
+  },
+  "signed_histograms": [
+    [
+      11470,
+      196,
+      2,
+      2,
+      13,
+      [
+        24,
+        22,
+        -16,
+        16,
+        -16,
+        14,
+        -11,
+        10,
+        10,
+        -10,
+        9,
+        -9,
+        7,
+        -7,
+        6,
+        6,
+        -3
+      ],
+      229
+    ],
+    [
+      15349,
+      196,
+      2,
+      2,
+      -13,
+      [
+        -24,
+        -22,
+        16,
+        -16,
+        16,
+        -14,
+        11,
+        -10,
+        -10,
+        10,
+        -9,
+        9,
+        -7,
+        7,
+        -6,
+        -6,
+        3
+      ],
+      198
+    ]
+  ],
+  "golly": {
+    "version": "5.0",
+    "rule": "LLRLRLR",
+    "from_blank": {
+      "step": 100000,
+      "head": [
+        16,
+        -10,
+        2
+      ],
+      "nonzero_cells": 2784,
+      "canonical_sha256": "2f59d4f458f93e2a20ff19b4df7d45c483ba2b6a64003964f1b7f198f96d04f1"
+    },
+    "continuation": {
+      "step": 1880688633,
+      "head": [
+        929,
+        -254,
+        1
+      ],
+      "nonzero_cells": 1762,
+      "canonical_sha256": "d19793174023b9034881612ff325b940c5c3491a549cab76f8df7cfcf1567c62"
+    },
+    "seed": "golly-seed.json",
+    "steps_from_seed": 590
+  },
+  "sha256": {
+    "316843.csv": "a2e128d17875be000dedbfec533619c75112320066d136e90000bb2a34675239",
+    "469588.csv": "7de812f78f3ab3c7dbc54343695df6f7dc696d79ea421187b168480d459d9c45",
+    "earlier.csv": "78be581e25c09adefbb4fd2e52d5cdba650eaec3c68cac68561fac8fe50d2215",
+    "golly-seed.json": "073b33098a2538b0824557fde232e9bf43b088974b1f003bb7d13edeee9ffb33",
+    "mcnamara-recheck.csv": "0051d5fe1dadf4afb6289c2c470afed23db70eb7c9441971039ce0aecff1b9b3",
+    "neighbourhood.json": "7892f5f078bdd06104e7e768846d39a594b9cf32954cbd3f5ac8018d3215b242"
+  }
+}
