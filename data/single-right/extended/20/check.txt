@@ -1,0 +1,3 @@
+Support size 1980816
+Entry matched at 3328319612. Control rejected. Blocks 718 and 350.
+1068 physical events and translated endpoint matched.

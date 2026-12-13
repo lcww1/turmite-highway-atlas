@@ -127,6 +127,198 @@
           ]
         ]
       }
+    },
+    {
+      "rule": "LLLLLLLLLLLLLLLLLRL",
+      "period": 1012,
+      "dx": -2,
+      "dy": 2,
+      "certified_from": 8676000000,
+      "path": 8675426395,
+      "pose": 8675426396,
+      "full": 8675426676,
+      "shape_id": "91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0",
+      "traversal_id": "dc8548f6406d30ee88f914ec047312a4eba9494e3ecd4b8cb5f853e0f6965526",
+      "segments": [
+        {
+          "phase": 338,
+          "length": 446,
+          "split": [
+            1,
+            1,
+            13
+          ],
+          "head": [
+            -267,
+            1183,
+            2
+          ]
+        },
+        {
+          "phase": 784,
+          "length": 566,
+          "split": [
+            16,
+            14,
+            0
+          ],
+          "head": [
+            -268,
+            1184,
+            2
+          ]
+        }
+      ],
+      "entry": 8675427014,
+      "phase": 338,
+      "offset": 338,
+      "splits": [
+        [
+          1,
+          1,
+          13
+        ],
+        [
+          16,
+          14,
+          0
+        ]
+      ],
+      "nonzero_at_entry": 3821439,
+      "frame_north": 3,
+      "head": [
+        -267,
+        1183,
+        2
+      ],
+      "trace_sha256": "ff740e234c404779606ec2844fdbae6b3c6b59422fde5a2f2ab4951c410b252a",
+      "snapshot_sha256": "01476c36471fde3fa16d3298515188f70b45fe1b5d7e8d3cde8d6fdef945a4a5",
+      "blocks": [
+        446,
+        566
+      ],
+      "window_sha256": "daec590f138125098a821344c98775c1ef35f857974150b793abb1c8cf2f120c",
+      "source_review": {
+        "descriptors": [],
+        "hist": [],
+        "seed_matches": [],
+        "samples": [],
+        "live": null,
+        "url": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=393215&fields=1023",
+        "number": 393215,
+        "assignments": [
+          [
+            "2023-06-27",
+            "0"
+          ],
+          [
+            "2026-09-24",
+            "0"
+          ],
+          [
+            "2026-11-28",
+            "0"
+          ]
+        ],
+        "live_status": 521,
+        "checked": "2026-12-13"
+      }
+    },
+    {
+      "rule": "LLLLLLLLLLLLLLLLLLRL",
+      "period": 1068,
+      "dx": -2,
+      "dy": 2,
+      "certified_from": 3329000000,
+      "path": 3328319263,
+      "pose": 3328319264,
+      "full": 3328319603,
+      "shape_id": "91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0",
+      "traversal_id": "c25d56d39c1ab08b1889895d378a99d55c84680504f85953b7b1d4146ffa430f",
+      "segments": [
+        {
+          "phase": 9,
+          "length": 718,
+          "split": [
+            18,
+            15,
+            14
+          ],
+          "head": [
+            -18,
+            844,
+            2
+          ]
+        },
+        {
+          "phase": 727,
+          "length": 350,
+          "split": [
+            0,
+            1,
+            0
+          ],
+          "head": [
+            -19,
+            845,
+            2
+          ]
+        }
+      ],
+      "entry": 3328319612,
+      "phase": 9,
+      "offset": 9,
+      "splits": [
+        [
+          18,
+          15,
+          14
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "nonzero_at_entry": 1980816,
+      "frame_north": 3,
+      "head": [
+        -18,
+        844,
+        2
+      ],
+      "trace_sha256": "67063489abb53c8a1ec468957cde3933ed589b1cadd5b2c1b9e59a487db4f298",
+      "snapshot_sha256": "9006c11279f3ce406aa4c9f967104c0b8af7c0af9513b26e84e1b52297f88586",
+      "blocks": [
+        718,
+        350
+      ],
+      "window_sha256": "3d587c4bf87ed509bb96cf250f6034ad86f53a750d66b57468b9456503941f36",
+      "source_review": {
+        "descriptors": [],
+        "hist": [],
+        "seed_matches": [],
+        "samples": [],
+        "live": null,
+        "url": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=786431&fields=1023",
+        "number": 786431,
+        "assignments": [
+          [
+            "2023-06-27",
+            "0"
+          ],
+          [
+            "2026-09-24",
+            "0"
+          ],
+          [
+            "2026-11-28",
+            "0"
+          ]
+        ],
+        "live_status": 521,
+        "checked": "2026-12-13"
+      }
     }
   ],
   "balanced": {
@@ -156,5 +348,22 @@
       "rows": 3133633,
       "url": "https://langtonsant.es/downloads/db/highways_hist.csv.gz"
     }
+  },
+  "balanced20": {
+    "rule": "LLLLLLLLLLLLLLLLLLRL",
+    "head": [
+      0,
+      0,
+      3
+    ],
+    "period": 534,
+    "dx": 1,
+    "dy": 1,
+    "split": [
+      9,
+      8,
+      7
+    ],
+    "trace_sha256": "e8294ddb537df8d1cad07c1a029ab95a794b8353e2ef91b51ddacd8dfda73fd8"
   }
 }

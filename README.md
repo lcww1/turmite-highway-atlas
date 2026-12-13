@@ -28,9 +28,9 @@ The 1,440-move drawing also occurs under an earlier rule. Its ordered traversal 
 
 ## Beyond length 16
 
-[Compare lengths 17 and 18](https://lcww1.github.io/turmite-highway-atlas/single-right.html). Both reach the familiar 20-edge highway from blank. The 17-letter walk takes 900 moves per period. At length 18 the blank path takes 956 moves, while a 27-cell seed gives 478. These two blank-start determinations and their ordered paths appear new in the reviewed sources. This supplement is separate from all survey totals through length 16.
+[Compare lengths 17 through 20](https://lcww1.github.io/turmite-highway-atlas/single-right.html). All fourteen blank starts at lengths 7–20 reach the familiar 20-edge drawing with least period **56n − 52**. At lengths 19 and 20 the periods are 1,012 and 1,068. Finite seeds achieve shorter periods of 478 at length 18 and 534 at length 20. The four blank-start determinations at lengths 17–20 and their ordered paths appear new in the reviewed sources. This supplement is separate from the survey totals through length 16.
 
-[Traces, plates and full snapshots](data/single-right/extended) · [Methods](METHODS.md#lengths-17-and-18) · [Sources](SOURCES.md#lengths-17-and-18)
+[Traces, plates and full snapshots](data/single-right/extended) · [Methods](METHODS.md#lengths-19-and-20) · [Sources](SOURCES.md#lengths-19-and-20)
 
 ## All 45 primitive short highways
 
@@ -165,4 +165,4 @@ python3 tools/build_short_highways.py --check
 python3 tools/verify_llrlrl.py --replay ./replay
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.16.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.16.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.17.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.17.0)

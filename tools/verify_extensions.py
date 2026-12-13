@@ -81,15 +81,44 @@ def block(n, triple):
     return "".join("R"+"L"*g for g in gaps)
 
 
-def verify_family(tmp):
+def check_entrance(board, index, width, height, x, y, n, complement):
+    """Physical south-facing head. Local north is west and local east is north."""
+    m = n-2
+    a,b,c = complement
+    patch = {(0,0):m, (0,1):m, (2,3):m, (3,4):m, (2,4):m, (1,4):m,
+             (0,2):m-1, (1,2):m-1, (-1,5):m-1, (0,5):m-1,
+             (2,2):m+1, (0,3):m+1, (-1,4):m-2, (0,4):m-2, (1,3):m-2,
+             (3,2):(a-1)%n, (3,3):(a-1)%n, (4,2):a, (4,3):a,
+             (3,0):(b-1)%n, (3,1):b, (4,0):b+1, (4,1):b+1,
+             (1,0):(c-1)%n, (2,0):c, (2,1):c+1, (1,1):c+2}
+    col,row = index(x,y)%width, index(x,y)//width
+    # Front is the exact protected region. Beyond this loop both tapes
+    # are zero because we have passed the snapshot and the finite patch.
+    for u in range(-1,max(height,7)):
+        for v in range(max(4 if u==-1 else 0,u-4),u+7):
+            observed = board[index(x-v,y+u)] if col>=v and 0<=row+u<height else 0
+            assert observed==patch.get((u,v),0), (u,v,observed)
+
+
+def verify_family(tmp, selected=()):
     data = json.loads((DATA/"certificates.json").read_text())
-    assert [len(r["rule"]) for r in data["blank"]] == [17,18]
+    assert [len(r["rule"]) for r in data["blank"]] == [17,18,19,20]
     for a in data["blank"]:
         n = len(a["rule"])
         folder = DATA/str(n)
         assert a["rule"] == "L"*(n-2)+"RL" and a["period"] == 56*n-52
         trace, turns = record(a, folder/"trace.csv")
         window(a, folder, trace)
+        assert (a["dx"],a["dy"]) == (-2,2)
+        assert a["shape_id"] == data["blank"][0]["shape_id"]
+        assert (folder/"onsets.txt").read_text().split() == ["onsets",*[str(a[k]) for k in ("path","pose","full")]]
+        if n >= 19:
+            for key in ("trace","window"):
+                assert sha256((folder/(key+".csv")).read_bytes()).hexdigest()==a[key+"_sha256"]
+            review = a["source_review"]
+            assert review["number"]==3*2**(n-2)-1
+            assert [k for _,k in review["assignments"]]==["0"]*3
+            assert all(not review[k] for k in ("descriptors","hist","samples","seed_matches"))
         i = a["phase"]
         first, second = a["splits"]
         assert a["entry"] == a["full"]+i
@@ -100,7 +129,7 @@ def verify_family(tmp):
         with zipfile.ZipFile(folder/"snapshot.zip") as archive:
             tape = archive.read("tape.bin")
         assert sha256(tape).hexdigest() == a["snapshot_sha256"]
-        if tmp:
+        if tmp and (not selected or n in selected):
             replay(a, folder, tmp, tape)
         frame = (folder/"frame.txt").read_text().split()
         x,y,h = map(int,frame[3:6])
@@ -121,24 +150,36 @@ def verify_family(tmp):
             k = j//a["period"]
             if j == i:
                 assert len(board)-board.count(0) == a["nonzero_at_entry"]
+                if n >= 19:
+                    assert trace[i][2] == 2 and a["frame_north"]==3
+                    assert [u,v,2]==a["head"]
+                    check_entrance(board, index, width, top-bottom+1, u, v, n, second)
+                    assert f'Entry matched at {a["entry"]}. Control rejected.' in (folder/"check.txt").read_text()
             loc = index(u+k*a["dx"], v+k*a["dy"])
             assert board[loc] == c
             board[loc] = (c+1)%n
         print(n, "from blank", a["period"], "moves, blocks", a["blocks"])
-    a = data["balanced"]
-    assert a["rule"] == data["blank"][1]["rule"]
-    folder = DATA/"balanced"
+    for n, key in [(18,"balanced"),(20,"balanced20")]:
+        a = data[key]
+        ref = data["blank"][n-17]
+        assert a["rule"] == ref["rule"]
+        verify_seed(n, a, DATA/key, ref["shape_id"])
+
+
+def verify_seed(n, a, folder, shape):
     trace, turns = record(a, folder/"trace.csv")
-    assert turns == block(18,[8,7,6]) and a["period"] == 478
-    assert draw_id(edge_pattern(turns)) == data["blank"][1]["shape_id"]
+    assert a["split"] == [n//2-1,n//2-2,n//2-3]
+    assert turns == block(n,a["split"]) and a["period"] == 28*n-26
+    assert (a["dx"],a["dy"]) == (1,1) and a["head"] == [0,0,3]
+    assert draw_id(edge_pattern(turns)) == shape
     before = {(x,y):c for x,y,c in table(folder/"seed.csv")}
-    assert len(before) == 27 and all(0<c<18 for c in before.values())
+    assert len(before) == 27 and all(0<c<n for c in before.values())
     after = before.copy()
     x,y,h = a["head"]
     for r in trace:
         assert r == (x,y,h,after.get((x,y),0))
-        after[x,y] = (r[3]+1)%18
-        h = (h+(1 if r[3]==16 else -1))%4
+        after[x,y] = (r[3]+1)%n
+        h = (h+(1 if r[3]==n-2 else -1))%4
         dx,dy = DELTAS[h]
         x,y = x+dx,y+dy
     assert (x,y,h) == (1,1,3)
@@ -148,7 +189,7 @@ def verify_family(tmp):
         for x,y in support:
             if x-u == y-v >= 0:
                 assert before.get((x,y),0) == after.get((x+1,y+1),0)
-    print("Balanced seed verified for perpetual propagation with least period 478.")
+    print(n, "balanced seed verified for perpetual propagation with least period", a["period"])
 
 
 if __name__ == "__main__":
@@ -156,9 +197,13 @@ if __name__ == "__main__":
         raise SystemExit("Run with assertions enabled")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--blank", action="store_true")
+    parser.add_argument("--length", type=int, choices=range(17,21), action="append",
+                        help="Restrict fresh --blank replays to this length, repeatable")
     args = parser.parse_args()
+    if args.length and not args.blank:
+        parser.error("--length requires --blank")
     with tempfile.TemporaryDirectory() as temp:
         tmp = Path(temp) if args.blank else None
         if tmp:
             compile_walkers(tmp)
-        verify_family(tmp)
+        verify_family(tmp, args.length)
