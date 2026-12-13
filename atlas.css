@@ -133,3 +133,9 @@
 #stride-gap b{color:#17575e}#stride-gap b+b{color:#963b16}
 #stride-gap,#stride-total{font-variant-numeric:tabular-nums}
 #stride .sr-lengths button{min-width:86px;padding:4px 8px;white-space:nowrap}
+
+#map13{width:100%;height:clamp(240px,38vh,460px);display:block;background:#faf9f4;border:1px solid #d2d5cc;border-radius:8px;box-sizing:border-box}
+#filters13:not([hidden]){display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px}
+#filters13 input,#filters13 select{font:inherit;color:inherit;max-width:100%;padding:6px;background:white;border:1px solid #78928b;border-radius:4px}
+#table13{max-height:62vh}#table13 th{position:sticky;top:0;background:#e3efea;color:#154d50}#table13 td:first-child{text-align:left}
+#walk13{scroll-margin-top:1em}#walk13 h2{font-family:ui-monospace,Menlo,monospace}
