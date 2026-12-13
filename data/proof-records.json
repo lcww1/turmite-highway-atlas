@@ -135,6 +135,16 @@
     "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
   },
   {
+    "rule": "LLLLLLLRRRL",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 620,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 123167340,
+    "trace_sha256": "fc6eade4118deca796074e5dd3b6e2b04c86d1c744432d765b90c6147ed1631c",
+    "edition": "v1.22.0"
+  },
+  {
     "rule": "LLLLLLR",
     "kind": "Blank-start forward-ray certificate",
     "period": 100,
@@ -1511,6 +1521,16 @@
     "archived_source_sha256": "94cf2b50de33a363df6c65ffddfa16eea7477b28f4d25376368b8b7e17edda04"
   },
   {
+    "rule": "LLRRLRLRL",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 268,
+    "dx": 2,
+    "dy": -2,
+    "certified_from": 11916963,
+    "trace_sha256": "097c3a1176578243867213caafde45d068b7919fcbbd26a2793b6f203881840b",
+    "edition": "v1.22.0"
+  },
+  {
     "rule": "LLRRLRLRLRLR",
     "kind": "Survey certificate",
     "period": 78,
@@ -1518,6 +1538,16 @@
     "dy": 1,
     "certified_from": 100000000,
     "archived_source_sha256": "88b13a234784d70caed2f8a226c1ad63fd75caa584dc06ea45d995bdfc1c0071"
+  },
+  {
+    "rule": "LLRRLRLRLRRLL",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 288,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 7078176,
+    "trace_sha256": "696c51bb6862de9a0d5970b08e2bdb14bcb56f86853fe3c731605c9dd91a0949",
+    "edition": "v1.22.0"
   },
   {
     "rule": "LLRRLRLRRLL",

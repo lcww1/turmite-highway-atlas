@@ -6,7 +6,7 @@ The original 3,254 rule determinations were reviewed on **9 December 2026**. The
 
 | Assessment | Rules | Basis |
 |---|---:|---|
-| Previously reported | 3,276 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
+| Previously reported | 3,279 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
 | Previously reported family | 2 | The literal rule extends a publicly described opening whose later letters never affect the walk. |
 | Repetition of a reported rule | 8 | Repeating a reported five-, seven- or eight-letter turn word gives the same head path. Each literal colour trace has a separate atlas proof. |
 | Earlier escape flag | 1 | The volunteer database recorded an unclassified escape. The present result determines its period and proves propagation. |
@@ -193,3 +193,9 @@ Both rules use the [20-edge drawing](https://lcww1.github.io/turmite-highway-atl
 ## Thirteen-letter reports
 
 All 303 determinations credit Langton’s Ant Project volunteers. The [assignments](data/coverage/evidence/assignments.csv) agree for each rule across June 2023, September 2026 and November 2026. Join each [certificate](data/thirteen/certificates.csv) to its assignment by number and its [descriptor](data/coverage/evidence/descriptors.csv) by highway ID. Exact signed drifts, onsets, physical traces and numbered turn sequences come from these new blank replays. The 98 drawings and 257 traversals are distinct within this batch. Their counts make no claim of historical novelty.
+
+## The 32-edge drawing
+
+Langton’s Ant Project assigns [339](data/coverage/evidence/assignments.csv#L340), [6,483](data/coverage/evidence/assignments.csv#L6484) and [1,151](data/coverage/evidence/assignments.csv#L1152) to highway IDs 43, 465 and 145 respectively in all three dated maps. Each is the whole-word mirror. All three rules and the drawing have prior evidence.
+
+Tim McNamara’s [268-move cycle](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv#L60) matches the ordered walk of LLRRLRLRL after reflection and a phase shift of 233. His [rectangle certificate](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-decider/results/decide_all.csv#L393) supplies the witness clock. The earliest exact orders located here for 620 and 288 moves are the [v1.18.0 replay](data/eleven/LLLLLLLRRRL/trace.csv) and the [v1.21.0 replay](data/thirteen/evidence.zip). A descriptor by itself cannot identify the order.

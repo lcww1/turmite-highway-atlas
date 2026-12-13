@@ -7,6 +7,7 @@
 | [LLLLLLLLLLR](../rules/11/LLLLLLLLLLR.md) | 246 | 247 | 164 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLLLLLLLRL](../rules/11/LLLLLLLLLRL.md) | 51,904,606 | 51,904,897 | 564 | (-2, -2) | Previously reported | Earlier footprint | Earlier traversal |
 | [LLLLLLLLRRR](../rules/11/LLLLLLLLRRR.md) | 178 | 179 | 156 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLLLRRRL](../rules/11/LLLLLLLRRRL.md) | 122,599,752 | 122,600,371 | 620 | (+2, +2) | Previously reported | Earlier footprint | First archived here in reviewed sources |
 | [LLLLLLRLRLR](../rules/11/LLLLLLRLRLR.md) | 190 | 209 | 82 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLLLLRLRRL](../rules/11/LLLLLLRLRRL.md) | 673 | 690 | 152 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLLLLRRLRL](../rules/11/LLLLLLRRLRL.md) | 162 | 177 | 148 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |

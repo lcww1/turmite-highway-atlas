@@ -71,7 +71,7 @@ def main():
     if not __debug__:raise RuntimeError("run without Python -O")
     rows=records(ROOT/"data/highways.csv")
     by_word={r["rule"]:r for r in rows}
-    assert len(by_word)==len(rows)==3316
+    assert len(by_word)==len(rows)==3319
     sources = (ROOT/"SOURCES.md").read_text()
     readme = (ROOT/"README.md").read_text()
     categories = Counter(r["prior_status"] for r in rows)

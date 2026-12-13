@@ -140,3 +140,7 @@ For a proposed length, repeat the corresponding prefix and compare all 20 letter
 ## The 36-edge drawing
 
 [Compare 484, 484 and 488 moves](https://lcww1.github.io/turmite-highway-atlas/shapes/64646b02f4ecc12a4a25.html#comparison). The nine-letter rule `LLLLRLRRL` and the [2023 volunteer example](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=210657071&fields=1023) agree on every directed edge count modulo the full period drift. Their longest shared stretch is 242 moves. The 488-move `LLLRRRLLL` uses the same 36 edges per unit diagonal repeat with a different distribution. The [source review](SOURCES.md#the-36-edge-drawing) credits the earlier drawing and distinguishes the three orders. The v1.19.0 index includes the two nine-letter traversals and the [1,772-move ten-letter walk](rules/10/LLLLLRLRRL.md). The longer volunteer example is a comparison outside its length range. [Compare six diagonal repeats](https://lcww1.github.io/turmite-highway-atlas/shapes/64646b02f4ecc12a4a25.html#equal-distance).
+
+## A third match from length thirteen
+
+The [32-edge drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/6ca95678eb8ebcc43639.html#crossings) first entered the illustrated catalogue with three distinct periods in v1.22.0. The eleven-letter proof sheet matched the earlier 268-move example to a 620-move walk. The thirteen-letter batch then supplied a 288-move walk. [Evidence](SOURCES.md#the-32-edge-drawing) · [Crossing counts](METHODS.md#the-32-edge-drawing)

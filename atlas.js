@@ -59,6 +59,9 @@ function showRule(word) {
     if (["LLLLRRLR","LLLLRRLRLLLLRRLR","LLLLRLRR","LLLLRLRRLLLLRLRR"].includes(word)) {
         el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#departures", "Follow repeated visits to one cell."));
     }
+    if (["LLRRLRLRL","LLRRLRLRLRRLL","LLLLLLLRRRL"].includes(word)) {
+        el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#crossings", "Compare 268, 288 and 620 moves across the same strip."));
+    }
     if (word === "LRLRLRRLR") {
         el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#half-step", "Inspect the eleven unmatched edges."));
     }
