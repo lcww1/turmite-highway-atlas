@@ -258,11 +258,11 @@ def build():
              '<p>Added in v1.19.0 · '+link("shapes/"+repmap["LLLLLRLRRL"][0][:20]+".html#equal-distance","How adding one L changes the cost of six repeats")+'</p>',
              '<p>Added in v1.15.0 · '+link("shapes/"+repmap["LRLRLRRLR"][0][:20]+".html#half-step","LRLRLRRLR · the 11 edges that rule out a half shift")+'</p>',
              '<p>Added in v1.14.0 · '+link("shapes/"+repmap["LLLLRLRRL"][0][:20]+".html#comparison","Two 484-move paths that agree for exactly half a period")+'</p>',
-             '<p>Beyond length 16 · '+link("single-right.html","Four blank starts and two balanced seeds on the 20-edge drawing")+'</p>',
+             '<p>Beyond length 16 · '+link("single-right.html","Six blank starts and three balanced seeds on the 20-edge drawing")+'</p>',
              '<p>Added in v1.11.0 · '+link("shapes/"+repmap["LLLLRLRR"][0][:20]+".html#departures","LLLLRLRR · 20 departures from one cell in the period-996 highway")+'</p>',
              '<p>Added in v1.10.0 · '+link("shapes/"+repmap["LLLLRRLR"][0][:20]+".html#departures","LLLLRRLR · 31 departures from one cell in the period-922 highway")+'</p>',
              '<p>Added in v1.9.0 · '+link("shapes/"+repmap["LRRRLRRL"][0][:20]+".html#comparison","Two 564-move walks that agree on every two-step count")+'</p>',
-             '<p>Added in v1.8.0 · '+link("shapes/"+repmap["LLLLLLRL"][0][:20]+".html#single-right","Why the period grows by 56 moves at each length from 7 to 20")+'</p>',
+             '<p>Added in v1.8.0 · '+link("shapes/"+repmap["LLLLLLRL"][0][:20]+".html#single-right","Why the period grows by 56 moves at each length from 7 to 22")+'</p>',
              '<p>Added in v1.7.0 · '+link("shapes/"+repmap["LLRLRLR"][0][:20]+".html#comparison","Ten ways to cover a 40-edge drawing")+'</p>',
              '<p>Added in v1.6.0 · '+link("shapes/"+repmap["LLLLLRL"][0][:20]+".html#period-340","One period-340 path, two colour onsets")+'</p>',
              '<p>Added in v1.5.0 · '+link("shapes/"+repmap["LLLRL"][0][:20]+".html","A fifth traversal of the 24-edge drawing")+'</p>',
@@ -271,7 +271,7 @@ def build():
              '<div class="shape-search" hidden><label>Find an exact rule or period<input type="search" id="shape-search" autocomplete="off" placeholder="e.g. LLR or 268"></label><p id="shape-count" aria-live="polite"></p></div>',
              '<div class="drawing-grid">'+"\n".join(cards)+'</div><script defer src="shape-search.js"></script>']
     from single_right import extension_body
-    sections["single-right.html"] = document("Lengths 17 through 20",
+    sections["single-right.html"] = document("Lengths 17 through 22",
         link("shapes.html","Shapes")+link("coverage.html","Coverage"), extension_body())
     sections["shapes.html"] = document("Shape index", link("index.html#catalogue","Rule catalogue") + link("coverage.html","Coverage"), "\n".join(parts))
     sections["catalogue/shapes.md"] = ("# Highway shape index\n\n"+intro+" [Illustrated index]("+SITE+"shapes.html) · "

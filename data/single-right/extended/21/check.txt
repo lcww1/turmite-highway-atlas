@@ -1,0 +1,4 @@
+Two unused corners differ from the first template.
+Support size 45298
+Entry matched at 17402677. Control rejected. Blocks 766 and 358.
+1124 physical events and translated endpoint matched.

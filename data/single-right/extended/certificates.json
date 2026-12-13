@@ -319,6 +319,308 @@
         "live_status": 521,
         "checked": "2026-12-13"
       }
+    },
+    {
+      "rule": "LLLLLLLLLLLLLLLLLLLRL",
+      "period": 1124,
+      "dx": 2,
+      "dy": 2,
+      "certified_from": 18000000,
+      "path": 17402258,
+      "pose": 17402259,
+      "full": 17402319,
+      "shape_id": "91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0",
+      "traversal_id": "55ff43cb9d5b581eb8a472f8a88e4b3a4d4c75dd4f8bc19320fe95446c981d07",
+      "segments": [
+        {
+          "phase": 0,
+          "length": 358,
+          "split": [
+            0,
+            0,
+            0
+          ],
+          "head": [
+            30,
+            107,
+            3
+          ]
+        },
+        {
+          "phase": 358,
+          "length": 766,
+          "split": [
+            19,
+            17,
+            15
+          ],
+          "head": [
+            31,
+            108,
+            3
+          ]
+        }
+      ],
+      "entry": 17402677,
+      "phase": 358,
+      "offset": 358,
+      "splits": [
+        [
+          19,
+          17,
+          15
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "nonzero_at_entry": 45298,
+      "frame_north": 0,
+      "head": [
+        31,
+        108,
+        3
+      ],
+      "trace_sha256": "f19c6bff39c2c1d0dbb5fffb33e0dbc7221fcb16890308bd6568ca312b0ebc2d",
+      "snapshot_sha256": "16bc6c9d2c35f67f1f5cbfe2e4bfe332b3c4eabd2aeb0bf5583dcd4ceafe28fb",
+      "blocks": [
+        766,
+        358
+      ],
+      "window_sha256": "eb6816f969ae44d48f801de1968e60c196cb5d4b9122c7af73848b0ed30b3bf0",
+      "source_review": {
+        "descriptors": [
+          [
+            22704,
+            1124,
+            2,
+            2,
+            260
+          ]
+        ],
+        "hist": [
+          [
+            38576,
+            1124,
+            2,
+            2,
+            260,
+            [
+              22,
+              22,
+              22,
+              22,
+              22,
+              22,
+              22,
+              22,
+              22,
+              22,
+              22,
+              22,
+              22,
+              22,
+              22,
+              22,
+              22,
+              22,
+              20,
+              -18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              16,
+              16,
+              14,
+              -14,
+              14,
+              14,
+              12,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              8,
+              8,
+              8,
+              8,
+              -6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              4,
+              4,
+              4,
+              4,
+              4,
+              -4,
+              2
+            ],
+            "22704"
+          ]
+        ],
+        "seed_matches": [],
+        "samples": [],
+        "live": null,
+        "url": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=1572863&fields=1023",
+        "live_status": 521,
+        "number": 1572863,
+        "assignments": [
+          [
+            "2023-06-27",
+            "22704"
+          ],
+          [
+            "2026-09-24",
+            "22704"
+          ],
+          [
+            "2026-11-28",
+            "22704"
+          ]
+        ],
+        "checked": "2026-12-13",
+        "numbered_replay": {
+          "clock": 18152100,
+          "dx": -2,
+          "dy": 2,
+          "turns": "RRRRRRRRRRRRRRRLLLRLRRLRRRRRRRRLRRRRLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRLRRLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRLRRRRRRLLRRRRLLRRRRRRLLLRRRRRLRLRLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRLRLRRLRRRRRRRRLRRRRLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRLRRLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRLRRRRRRLLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRLLRRRRRLRLRLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+          "phase": 73
+        }
+      }
+    },
+    {
+      "rule": "LLLLLLLLLLLLLLLLLLLLRL",
+      "period": 1180,
+      "dx": -2,
+      "dy": -2,
+      "certified_from": 10346000000,
+      "path": 10345804166,
+      "pose": 10345804167,
+      "full": 10345804703,
+      "shape_id": "91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0",
+      "traversal_id": "257992842736ae2770dbb09444ec6a4333ff2ba668c704a75a05c71f26f4d484",
+      "segments": [
+        {
+          "phase": 358,
+          "length": 710,
+          "split": [
+            20,
+            18,
+            4
+          ],
+          "head": [
+            -183,
+            -1308,
+            1
+          ]
+        },
+        {
+          "phase": 1068,
+          "length": 470,
+          "split": [
+            0,
+            0,
+            12
+          ],
+          "head": [
+            -184,
+            -1309,
+            1
+          ]
+        }
+      ],
+      "entry": 10345805061,
+      "phase": 358,
+      "offset": 358,
+      "splits": [
+        [
+          20,
+          18,
+          4
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ],
+      "nonzero_at_entry": 3935847,
+      "frame_north": 2,
+      "head": [
+        -183,
+        -1308,
+        1
+      ],
+      "trace_sha256": "cce1bb949748a234b35f4caf436b7cc83a3c1fc587528f87dd04265d32eb5ffc",
+      "snapshot_sha256": "6ca55a09557808b04052505017c33216e83502ae23bcb01936e065e30ed45849",
+      "blocks": [
+        710,
+        470
+      ],
+      "window_sha256": "412863b262a8bf2e75d4f54fb306c4c9c0f6796b788b223e67c429a355419991",
+      "source_review": {
+        "descriptors": [],
+        "hist": [],
+        "seed_matches": [],
+        "samples": [],
+        "live": null,
+        "url": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=3145727&fields=1023",
+        "live_status": 521,
+        "number": 3145727,
+        "assignments": [
+          [
+            "2023-06-27",
+            "0"
+          ],
+          [
+            "2026-09-24",
+            "0"
+          ],
+          [
+            "2026-11-28",
+            "0"
+          ]
+        ],
+        "checked": "2026-12-13"
+      }
     }
   ],
   "balanced": {
@@ -365,5 +667,22 @@
       7
     ],
     "trace_sha256": "e8294ddb537df8d1cad07c1a029ab95a794b8353e2ef91b51ddacd8dfda73fd8"
+  },
+  "balanced22": {
+    "rule": "LLLLLLLLLLLLLLLLLLLLRL",
+    "head": [
+      0,
+      0,
+      3
+    ],
+    "period": 590,
+    "dx": 1,
+    "dy": 1,
+    "split": [
+      10,
+      9,
+      8
+    ],
+    "trace_sha256": "aa8f57e206c49525031fed8246d3b0e626ba862e2a05831910f710e4a59df8d8"
   }
 }

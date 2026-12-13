@@ -36,9 +36,11 @@ The 1,440-move drawing also occurs under an earlier rule. Its ordered traversal 
 
 ## Beyond length 16
 
-[Compare lengths 17 through 20](https://lcww1.github.io/turmite-highway-atlas/single-right.html). All fourteen blank starts at lengths 7–20 reach the familiar 20-edge drawing with least period **56n − 52**. At lengths 19 and 20 the periods are 1,012 and 1,068. Finite seeds achieve shorter periods of 478 at length 18 and 534 at length 20. The four blank-start determinations at lengths 17–20 and their ordered paths appear new in the reviewed sources. This supplement is separate from the survey totals through length 16.
+[Compare lengths 17 through 22](https://lcww1.github.io/turmite-highway-atlas/single-right.html). Sixteen consecutive blank starts at lengths 7–22 reach the same 20-edge drawing with least period **56n − 52**. Length 21 reaches both extreme block durations, 358 and 766 moves. At length 22 the blank run alternates 710 and 470 moves, while a 27-cell finite seed repeats after 590.
 
-[Traces, plates and full snapshots](data/single-right/extended) · [Methods](METHODS.md#lengths-19-and-20) · [Sources](SOURCES.md#lengths-19-and-20)
+The length-21 result appears in the June 2023 volunteer map. The blank-start determinations and turn cycles at lengths 17–20 and 22 appear new in the reviewed sources. This supplement is separate from the length 1–16 ledger. Universal blank-start reachability remains open.
+
+[Traces, plates and full snapshots](data/single-right/extended) · [Methods](METHODS.md#lengths-21-and-22) · [Sources](SOURCES.md#lengths-21-and-22)
 
 ## All 45 primitive short highways
 
@@ -173,4 +175,4 @@ python3 tools/build_short_highways.py --check
 python3 tools/verify_llrlrl.py --replay ./replay
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.19.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.19.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.20.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.20.0)

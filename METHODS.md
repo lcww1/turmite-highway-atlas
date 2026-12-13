@@ -315,3 +315,24 @@ The new plate uses the [ten-letter replay](data/ten/LLLLLRLRRL/trace.csv) publis
 To compare equal advances, take three periods of each shorter walk. Assign each edge between adjacent diagonals to the smaller endpoint value of y − x, indexing the first gap as 1. For each walk the horizontal and vertical counts within each of the 18 gaps are equal. With one 1,772-move period the excess over 3 × 484 is 416 additional crossings less 96 fewer crossings, giving 320. The excess over 3 × 488 is 428 less 120, giving 308. These counts use the displayed alignment. The three total distances and durations are independent of alignment.
 
 The verifier also tests the repeating sets with an independent translation-cell comparison. After all symmetries and translations, volunteer 363,340,096 shares the drawing of `LLLRL`, not the drawing of `LLLLLRLRRL`. The stored traces retain literal coordinates throughout. Run `python3 -B tools/verify_1772.py --blank` to replay both rules using both walkers, check the source evidence and verify the crossing counts. Omit `--blank` to use the archived traces.
+
+## Lengths 21 and 22
+
+Start on blank facing north. At million-move intervals we tested 1,124 moves at length 21, and 590 and 1,180 at length 22, checking the shorter candidate first. We also searched the last 12,288 heading and read pairs of each interval for other cycles short enough to repeat three times. A sample only qualified if its translated future rays reset. We then replayed each literal rule independently to the witness clock, reversed to each last mismatch, recertified translation at the full event and ruled out every proper divisor of the heading period.
+
+| Length | Path onset | Heading onset | Full event | Checked entrance | Propagation witness | Drift |
+|---|---:|---:|---:|---:|---:|---|
+| 21 | 17,402,258 | 17,402,259 | 17,402,319 | 17,402,677 | 18,000,000 | (+2, +2) |
+| 22 | 10,345,804,166 | 10,345,804,167 | 10,345,804,703 | 10,345,805,061 | 10,346,000,000 | (−2, −2) |
+
+A separate C walk captured each onset window and complete rectangular tape at full-event onset, in the [snapshot format](#lengths-17-and-18). Both walks agree on all 2,304 departures and the three onset clocks. Both accepted entrances happen to be 358 moves after full onset. This identifies sufficient witnesses only.
+
+**Length 21.** The [physical trace](data/single-right/extended/21/trace.csv) starts with a 358-move block. Local north points north. The first template differs from the full-event snapshot at exactly (31, 107) and (34, 107). The recorded colours are 16 and 17, with template values 14 and 18 respectively. The [Lean driver](data/single-right/extended/21/Check21.lean) tests those two substitutions as a control only. The untouched run visits neither cell during that block. At (31, 108), facing west, the next entrance passes on the original orbit with all 45,298 nonzero cells accounted for.
+
+A block takes 16n + 22 + 8(a + b + c) moves. The two triples (0, 0, 0) and (19, 17, 15) give the shortest and longest possible blocks at that length, 358 and 766. The table on the supplement starts with the checked entrance and therefore lists 766 first.
+
+**Length 22.** The [driver](data/single-right/extended/22/Check22.lean) accepts the entrance at (−183, −1,308) facing east, with local north pointing south and a support of 3,935,847 nonzero cells. The [blank trajectory](data/single-right/extended/22/trace.csv) alternates (20, 18, 4) and (0, 0, 12), taking 710 and 470 moves. The [balanced seed](data/single-right/extended/balanced22/seed.csv) starts facing west at the origin with every unlisted cell blank. Its triple (10, 9, 8) is unchanged after one block. A direct check verifies perpetual translation by (+1, +1) and least period 590.
+
+**Reproduction.** Run `python3 -B tools/verify_extensions.py` to check the retained tapes, trajectories, block counts and balanced seeds. Add `--blank --length 21 --length 22` for both literal blank walks at both lengths and the numbered length-21 replay. The Python entrance check uses the actual frame at each entrance. The family display and all sixteen length controls are built by `python3 -B tools/build_shape_index.py`.
+
+For the separate [Lean project](#finite-seeds-for-the-single-right-family), follow the [snapshot instructions](#lengths-17-and-18) with the appropriate length. The [balanced driver](data/single-right/extended/balanced22/Balanced22.lean) takes no arguments. All seven modules passed kernel replay again. Both blank drivers rejected an obstructed entrance, checked the actual supported tape and matched the complete subsequent period and endpoint. The finite blank prefixes rely on computational replay. The general question of blank-start reachability remains open.
