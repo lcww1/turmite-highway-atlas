@@ -127,7 +127,7 @@ For a proposed length, repeat the corresponding prefix and compare all 31 letter
 
 ## The short-rule collection
 
-The [45 primitive rules](catalogue/short-proof-index.md) have 39 distinct orders on 22 drawings. Primitive refers to the spelling of the rule. Different primitive words can follow the same path. The gallery links each plate to its drawing and its source. Six extra repeated spellings bring the total to 51 illustrated literal words through length eight.
+The [49 primitive rules](catalogue/short-proof-index.md) have 43 distinct orders on 25 drawings. Primitive refers to the spelling of the rule. Different primitive words can follow the same path. The gallery combines 45 original plates with [four later short proofs](data/sweep/). Six extra repeated spellings bring the total to 55 literal words through length eight. The 252- and 396-move examples on the follow-up sheet give two orders on the same 24-edge drawing.
 
 ## Period 996
 

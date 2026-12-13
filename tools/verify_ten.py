@@ -52,8 +52,8 @@ def verify(tmp):
     assert len({r["rule"] for r in entries})==14 and sum(r["period"] for r in entries)==6972
     all_rows = [r for r in records(ROOT/"data/coverage/rules.csv") if r["length"]=="10"]
     assert len(all_rows)==512 and sum(r["status"]=="excluded" for r in all_rows)==58
-    assert sum(r["status"]=="finite" for r in all_rows)==356
-    assert sum(r["status"] in ("atlas","external","replay","repetition") for r in all_rows)==98
+    assert sum(r["status"]=="finite" for r in all_rows)==354
+    assert sum(r["status"] in ("atlas","external","replay","repetition") for r in all_rows)==100
     index = {r["rule"]:r for r in records(ROOT/"data/shape-members.csv")}
     nine = {r["rule"]:r for r in cases()}
     cycles = {c["rule"]:c for c in json.loads((DATA/"cycles.json").read_text())}
@@ -88,7 +88,7 @@ def verify(tmp):
     gap = max(entries,key=lambda a:a["full"]-a["path"])
     body = f"""<p class="breadcrumb"><a href="coverage.html">Rule coverage</a> · Length 10</p>
 <h1>Fourteen ten-letter highways</h1>
-<p>All 98 reported highways among the 512 ten-letter rules now have propagation proofs. Another 58 rules have proofs excluding highways and 356 remain unresolved.</p>
+<p>All 98 reported highways among the 512 ten-letter rules now have propagation proofs. Two further words repeat the five-letter <a href="sweep.html">LRLRL and LRRLR highways</a>, bringing the count to 100. Another 58 rules have proofs excluding highways and 354 remain unresolved.</p>
 <p>Tim McNamara reported the mirrored words. The blank replays here agree on all 14 periods, displacements and path onsets after the fixed coordinate conversion. A separate forward walk checked all 6,972 departures. For periods 362, 392 and 812 we also matched <a href="data/ten/cycles.json">the earlier turn sequences</a>. Each diagram begins at the first repeating full event.</p>
 <h2>How long does it take to settle?</h2>
 <p>The first repeating position ranges from <a href="#{first['rule']}">{first['path']:,}</a> to <a href="#{late['rule']}">{late['path']:,}</a> moves. Eleven of the fourteen take more than a billion moves. The longest wait between a repeating path and a repeating full event is <strong>{gap['full']-gap['path']:,} moves</strong> for <a href="#{gap['rule']}">{gap['rule']}</a>.</p>

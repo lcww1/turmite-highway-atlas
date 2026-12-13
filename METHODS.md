@@ -229,7 +229,7 @@ cc -O3 -std=c11 tools/check_eight_forward.c -o forward8
 python3 tools/verify_departures.py --word LLLLRLRR --replay ./replay --forward ./forward8
 ~~~
 
-**Comparisons.** The optional numbered walker reproduces the 41 numbered traces used in the [source review](SOURCES.md#period-996). The short-rule index builder checks that the 45 primitive cards are exactly the primitive illustrated words through length eight. It compares the period, drift and all three onset counts with the bundled Field Atlas table. For a departure-by-departure comparison against the [pinned Field Atlas checkout](https://github.com/lcww1/turmite-field-atlas/tree/418d722c3c4c8c0fc264b9e171241bf27ced81c0), pass its directory as shown below.
+**Comparisons.** The optional numbered walker reproduces the 41 numbered traces used in the [source review](SOURCES.md#period-996). The short-rule index builder checks that the 45 original primitive cards are exactly the primitive words through length eight in the main plate set. The [follow-up checks](data/sweep/) add four short words on a separate proof sheet. It compares the period, drift and all three onset counts with the bundled Field Atlas table. For a departure-by-departure comparison against the [pinned Field Atlas checkout](https://github.com/lcww1/turmite-field-atlas/tree/418d722c3c4c8c0fc264b9e171241bf27ced81c0), pass its directory as shown below.
 
 ~~~sh
 c++ -O3 -std=c++17 tools/shape_replay.cpp -o numbered

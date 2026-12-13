@@ -21,7 +21,7 @@ function loadLength(length) {
     if (!loading.has(length)) {
         const pending = new Promise((resolve, reject) => {
             const script = document.createElement("script");
-            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js";
+            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=2t";
             script.onload = () => groups.has(length) ? resolve(groups.get(length)) : reject(Error("Missing rule table"));
             script.onerror = () => reject(Error("The rule table could not be loaded."));
             document.head.append(script);
@@ -107,7 +107,7 @@ function renderRecord(r) {
     }
     if (r.replay_ref) {
         const [file, line] = r.replay_ref.split(":");
-        if (["nine", "ten", "eleven"].some(sheet => file === sheet + "/certificates.csv")) {
+        if (["nine", "ten", "eleven", "sweep"].some(sheet => file === sheet + "/certificates.csv")) {
             cite(link(file.split("/")[0] + ".html#" + r.rule, "Exact onsets and physical trace"),
                  " · ", link("data/" + file, "Replay certificate"), ", line " + fmt(line) + ".");
         } else cite(link("data/shape-review/" + file, "Certified blank-start turns (CSV.gz)"), ", line " + fmt(line) + ".");
@@ -118,6 +118,9 @@ function renderRecord(r) {
         if (r.exclusion === "four-cell square") cite("Every departure turns left. The head circles four cells forever.");
         else if (r.exclusion === "even cyclic runs") cite("Even cyclic runs force arbitrarily late returns to the starting cell. ",
             link("https://arxiv.org/html/math/9501233", "Gale, Propp, Sutherland and Troubetzkoy, §§4–5"));
+        else if (r.exclusion === "expanding square (strip induction)")
+            cite(link("sweep.html#squares", "Expanding square · " + r.proof_basis),
+                 " · computer-assisted induction, finite trace and proof links.");
         else cite("Certified " + r.exclusion + ". ", link(evidencePath + "non-highway-roster.csv",
             "Proof roster, line " + fmt(r.roster_line)));
     }
@@ -133,6 +136,15 @@ function renderRecord(r) {
     if (r.field_endpoint === 300000000000000) field = "300t/field.json";
     const clocks = element("ul", element("li", link(fieldSource + field, "Field Atlas endpoint"),
         " · " + fmt(r.field_endpoint) + (r.rule === "LLLLRRRR" ? " (theorem-based footprint transfer)." : ".")));
+    if (coverageRefs.sweep[r.rule]) {
+        const [moves, study, outcome] = coverageRefs.sweep[r.rule];
+        const page = study === "trillion" ? "trillion/#unexpected" :
+                     study === "depth" ? "two-trillion/#depth" : "two-trillion/#families";
+        const names = {trillion:"One trillion", depth:"Two trillion", panel:"Family panel", repair:"Board repair"};
+        clocks.append(element("li", link("https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/" + page,
+            names[study]), " · " + fmt(moves) + " physical moves · " + outcome + ". ",
+            link("data/sweep/observations.csv", "Observation table")));
+    }
     if (r.primary_phase2 || r.primary_phase3) clocks.append(element("li",
         link(evidencePath + "search-clocks.csv", "Deep survey"), " · phase 1–2 reached " + fmt(r.primary_phase2)
         + (r.primary_phase3 ? ", phase 3 reached " + fmt(r.primary_phase3) : "") + ". Phase 1–2 ledger status: " + r.primary_status.replaceAll("_", " ") + ". Usual period ceiling 4,096."));

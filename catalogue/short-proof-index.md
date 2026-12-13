@@ -1,11 +1,15 @@
 # Short highways
 
-All 45 primitive highway proofs in the Field Atlas short sweep have illustrated records here. Together they cover 22 drawings in 39 turn orders. A primitive word cannot be written as repetitions of a shorter word. This collection covers the known proofs. Other blank starts remain unresolved.
+All 49 primitive highway proofs in the Field Atlas short sweep have illustrated records here. Together they cover 25 drawings in 43 turn orders. A primitive word cannot be written as repetitions of a shorter word. This collection covers the known proofs. Other blank starts remain unresolved.
 
 [Browse all plates](https://lcww1.github.io/turmite-highway-atlas/short-proof-index.html) · [Coverage](https://lcww1.github.io/turmite-highway-atlas/coverage.html)
 
 | Rule | Period | Drift (E, N) | Path onset | Pose onset | Full event | Field Atlas |
 |---|---:|---|---:|---:|---:|---|
+| [LLRRRLRR](https://lcww1.github.io/turmite-highway-atlas/sweep.html#LLRRRLRR) | 1,940 | (+10, +10) | 1,526,265,038,883 | 1,526,265,038,884 | 1,526,265,038,884 | [Proof](https://github.com/lcww1/turmite-field-atlas/blob/1506f68a20a89278f59c2d172ec7a8661a548bd4/data/short-sweep/two-trillion/forecast/analysis/late/LLRRRLRR.row) |
+| [LRLRL](https://lcww1.github.io/turmite-highway-atlas/sweep.html#LRLRL) | 252 | (-2, +2) | 987,582,478,248 | 987,582,478,249 | 987,582,478,249 | [Proof](https://github.com/lcww1/turmite-field-atlas/blob/1506f68a20a89278f59c2d172ec7a8661a548bd4/data/short-sweep/trillion/late/highways.csv#L4) |
+| [LRRLR](https://lcww1.github.io/turmite-highway-atlas/sweep.html#LRRLR) | 324 | (+2, -2) | 598,097,676,701 | 598,097,676,702 | 598,097,676,703 | [Proof](https://github.com/lcww1/turmite-field-atlas/blob/1506f68a20a89278f59c2d172ec7a8661a548bd4/data/short-sweep/trillion/late/highways.csv#L3) |
+| [LRRLRRRL](https://lcww1.github.io/turmite-highway-atlas/sweep.html#LRRLRRRL) | 188 | (-2, +2) | 284,915,644,005 | 284,915,644,006 | 284,915,644,006 | [Proof](https://github.com/lcww1/turmite-field-atlas/blob/1506f68a20a89278f59c2d172ec7a8661a548bd4/data/short-sweep/trillion/late/highways.csv#L2) |
 | [LRRRLRRL](../rules/08/LRRRLRRL.md) | 564 | (-4, +4) | 9,528,886,230 | 9,528,886,231 | 9,528,886,481 | [Proof](https://github.com/lcww1/turmite-field-atlas/blob/418d722c3c4c8c0fc264b9e171241bf27ced81c0/data/short-sweep/highways.csv#L46) |
 | [LLLRL](../rules/05/LLLRL.md) | 332 | (+2, -2) | 8,817,703,943 | 8,817,703,944 | 8,817,704,078 | [Proof](https://github.com/lcww1/turmite-field-atlas/blob/418d722c3c4c8c0fc264b9e171241bf27ced81c0/data/short-sweep/highways.csv#L45) |
 | [LLLLLLRL](../rules/08/LLLLLLRL.md) | 396 | (-2, -2) | 5,731,780,243 | 5,731,780,244 | 5,731,780,413 | [Proof](https://github.com/lcww1/turmite-field-atlas/blob/418d722c3c4c8c0fc264b9e171241bf27ced81c0/data/short-sweep/highways.csv#L44) |

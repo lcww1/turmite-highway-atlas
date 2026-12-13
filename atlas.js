@@ -87,9 +87,13 @@ function showRule(word) {
         el("proof-note").append(" ", link("https://github.com/lcww1/turmite-highway-atlas/pull/1", "Tim McNamara (timClicks) contributed this card, its onset measurements, illustration and trace."));
     }
 }
+const sweepRules = new Set(["LRLRL", "LRRLR", "LRRLRRRL", "LLRRRLRR", "LLLLRLLLLLR", "LLLRLLLLRLL", "LLRLRRLRLRR"]);
 function renderList() {
     const query=el("search").value.trim().toUpperCase(), status=el("priority").value;
     const shape=el("shape-filter").value, traversal=el("traversal-filter").value;
+    const later = el("later-record");
+    later.hidden = !sweepRules.has(query);
+    if (!later.hidden) later.replaceChildren(link("sweep.html#"+query,query+" · view the later highway proof and trace"));
     const filtered=rows.filter(r=>(!status || r.prior_status===status) &&
         (!shape || r.shape_status===shape) && (!traversal || r.traversal_status===traversal) &&
         r.rule.includes(query));
@@ -121,6 +125,7 @@ function renderList() {
 }
 function route(scroll) {
     const word=location.hash.slice(1).toUpperCase();
+    if(sweepRules.has(word)){location.replace("sweep.html#"+word);return;}
     if(byWord.has(word)){showRule(word);if(scroll)el("specimen").scrollIntoView();}
     else if(!selected)showRule(featured);
     renderList();

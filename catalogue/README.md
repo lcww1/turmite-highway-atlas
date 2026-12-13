@@ -2,7 +2,7 @@
 
 Each rule opens its plate, onset steps, proof and sources for its determination and geometry. [Read the shape review](../SHAPES.md). [Browse by drawing and ordered traversal](shapes.md). Browse by length or explore the [apparently novel determinations](apparently-novel.md).
 
-[All 45 primitive short highways](short-proof-index.md) · [Check the coverage of all 65,535 blank-start words](https://lcww1.github.io/turmite-highway-atlas/coverage.html) · [Download the counts by length](../data/coverage/by-length.csv)
+[All 49 primitive short highways](short-proof-index.md) · [Check the coverage of all 65,535 blank-start words](https://lcww1.github.io/turmite-highway-atlas/coverage.html) · [Download the counts by length](../data/coverage/by-length.csv)
 
 | Letters | Rules | Browse |
 |---:|---:|---|

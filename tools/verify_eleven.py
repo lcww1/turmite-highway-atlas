@@ -24,10 +24,10 @@ def check(tmp):
     ledger = [r for r in records(COVERAGE/"rules.csv") if int(r["length"])<=12]
     assert len({r["rule"] for r in ledger})==len(ledger)==4095
     counts = Counter(r["status"] for r in ledger)
-    assert counts["report"]==0 and counts["finite"]==3142 and counts["excluded"]==332
+    assert counts["report"]==0 and counts["finite"]==3129 and counts["excluded"]==336
     proved = {"atlas","external","replay","repetition"}
-    assert sum(counts[k] for k in proved)==621
-    for n,total in [(11,143),(12,282)]:
+    assert sum(counts[k] for k in proved)==630
+    for n,total in [(11,146),(12,282)]:
         assert sum(r["status"] in proved for r in ledger if int(r["length"])==n)==total
     assigns = records(COVERAGE/"evidence/assignments.csv")
     desc = {r["id"]:r for r in records(COVERAGE/"evidence/descriptors.csv")}
@@ -97,7 +97,7 @@ def check(tmp):
 <p><a href="{escape(a['source'])}">Volunteer {num:,}</a> · Highway ID {z['id']} · <a href="data/eleven/{s}/numbered.txt">Replayed turns</a></p></article>""")
     body = f"""<p class="breadcrumb"><a href="coverage.html">Rule coverage</a> · Length 11</p>
 <h1>Four final reports through length twelve</h1>
-<p>All <strong>621 reported highways</strong> in the survey through twelve letters have propagation proofs. Of the 4,095 L-first words in that range, 332 have proofs excluding highways and 3,142 remain unresolved.</p>
+<p>All <strong>621 reported highways</strong> in the survey through twelve letters have propagation proofs. Of the 4,095 L-first words in that range, 630 now have a proved highway, 336 have proofs excluding highways and 3,129 remain unresolved. The <a href="sweep.html">later field studies</a> add three eleven-letter highways beyond those reports.</p>
 <p>These four were the last reports awaiting proof. The volunteer records supplied periods and unsigned drift magnitudes. We replayed the numbered words and the exact L-first rules from blank. An independent forward walk checked all 1,512 departures and all three onset clocks.</p>
 <div class="sr-scroll" tabindex="0" role="region" aria-label="Onsets in completed moves"><table><thead><tr><th>Rule</th><th>Period</th><th>Drift</th><th>Path</th><th>Heading too</th><th>Full event</th><th>Full − path</th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div>
@@ -125,4 +125,4 @@ if __name__=="__main__":
         if args.write:
             (ROOT/"eleven.html").write_text(page)
         assert (ROOT/"eleven.html").read_text()==page
-    print("Four volunteer assignments, 1,512 departures and 621 proofs through length 12 checked.")
+    print("Four volunteer assignments, 1,512 departures and 630 proofs through length 12 checked.")

@@ -2,7 +2,7 @@
 
 A public archive of **3,316 blank-start turmite rules** with proved highways. Each rule has an illustrated record, its exact onset in physical moves, its least period and signed displacement, and a source-checked account of who had already reported it.
 
-**[Browse the interactive atlas](https://lcww1.github.io/turmite-highway-atlas/) · [Browse by drawing](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Check all 65,535 rules](https://lcww1.github.io/turmite-highway-atlas/coverage.html) · [Browse on GitHub](catalogue/) · [Download the complete table](data/highways.csv)**
+**[Browse the interactive atlas](https://lcww1.github.io/turmite-highway-atlas/) · [Browse by drawing](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Check all 65,535 rules](https://lcww1.github.io/turmite-highway-atlas/coverage.html) · [Browse on GitHub](catalogue/) · [Download the plate table](data/highways.csv)**
 
 [![Twelve periods of the 1,440-move highway, with its last period enlarged](images/LLLRLLRRLRLLLRLR.png)](rules/16/LLLRLLRRLRLLLRLR.md)
 
@@ -10,17 +10,23 @@ The ant following `LLLRLLRRLRLLLRLR` starts repeating its path after **827,033,1
 
 The 1,440-move drawing also occurs under an earlier rule. Its ordered traversal appears new in the reviewed sources. [Compare the two paths and their evidence](SHAPES.md)
 
+## Seven later highways and three expanding squares
+
+[Inspect the seven periods](https://lcww1.github.io/turmite-highway-atlas/sweep.html) · [Onsets](data/sweep/certificates.csv) · [Methods and evidence](data/sweep/) · [Field Atlas study](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/two-trillion/)
+
+The path of `LLRRRLRR` begins repeating after **1,526,265,038,883 moves**. Each 1,940 moves take it ten cells east and ten north. Three other short words and three eleven-letter words join it on a separate proof sheet. Two of the seven draw the same strip in 252 and 396 moves. The coverage index now includes those proofs, their repeated spellings and the square inductions.
+
 ## LLLLLRLRRL · 1,772 moves
 
 [Compare three walks on the same strip](https://lcww1.github.io/turmite-highway-atlas/shapes/64646b02f4ecc12a4a25.html#equal-distance). One period of [LLLLLRLRRL](rules/10/LLLLLRLRRL.md) travels as far as three of the 484- or 488-move periods. A volunteer example matches its period, drift magnitudes and winding but draws 24 edges instead of 36. [Sources](SOURCES.md#period-1772) · [Verification](METHODS.md#period-1772)
 
 ## All reported highways through twelve letters
 
-[Four eleven-letter replays](https://lcww1.github.io/turmite-highway-atlas/eleven.html) complete the reported set through length 12. Of 4,095 words, **621 have proved highways**, 332 have exclusions and 3,142 have finite evidence only. The last four cases share three earlier drawings. The 620-move case takes another 619 moves after the path starts repeating before the full event repeats. [Certificates](data/eleven/certificates.csv) · [Methods](METHODS.md#eleven-letter-reports) · [Sources](SOURCES.md#eleven-letter-reports)
+[Four eleven-letter replays](https://lcww1.github.io/turmite-highway-atlas/eleven.html) complete the reported set through length 12. Of 4,095 words, **630 have proved highways**, 336 have exclusions and 3,129 have finite evidence only. The last four cases share three earlier drawings. The 620-move case takes another 619 moves after the path starts repeating before the full event repeats. [Certificates](data/eleven/certificates.csv) · [Methods](METHODS.md#eleven-letter-reports) · [Sources](SOURCES.md#eleven-letter-reports)
 
 ## Fourteen ten-letter highways
 
-[Browse the fourteen new proofs](https://lcww1.github.io/turmite-highway-atlas/ten.html). All 98 reported ten-letter highways in the survey now have propagation proofs. The new traces illustrate 14 distinct drawings. Three were already in the v1.15.0 index, including the 36-edge drawing now seen at period 1,772. The latest path onset is **59,167,953,343 moves** for `LLLRLLRLLR`. Another 356 ten-letter words remain unresolved. [All clocks and sources](data/ten/certificates.csv) · [Verification](METHODS.md#ten-letter-reports)
+[Browse the fourteen new proofs](https://lcww1.github.io/turmite-highway-atlas/ten.html). All 98 reported ten-letter highways in the survey now have propagation proofs. The new traces illustrate 14 distinct drawings. Three were already in the v1.15.0 index, including the 36-edge drawing now seen at period 1,772. The latest path onset is **59,167,953,343 moves** for `LLLRLLRLLR`. Two further ten-letter words inherit five-letter highways. This leaves 354 unresolved. [All clocks and sources](data/ten/certificates.csv) · [Verification](METHODS.md#ten-letter-reports)
 
 ## LRLRLRRLR · 512 moves
 
@@ -42,11 +48,11 @@ The length-21 result appears in the June 2023 volunteer map. The blank-start det
 
 [Traces, plates and full snapshots](data/single-right/extended) · [Methods](METHODS.md#lengths-21-and-22) · [Sources](SOURCES.md#lengths-21-and-22)
 
-## All 45 primitive short highways
+## All 49 primitive short highways
 
 [Browse the illustrated collection](https://lcww1.github.io/turmite-highway-atlas/short-proof-index.html) · [Table of rules, plates and sources](catalogue/short-proof-index.md)
 
-All 45 primitive highway proofs in the Field Atlas short sweep now have plates, covering 39 ordered traversals on 22 drawings. Their 11,406 departures match the archived traces. Six additional repeated spellings bring the total through eight letters to 51. This completes the illustrated set of known proofs. Many other short rules remain unresolved.
+The 45 original cards and four follow-up traces cover 43 ordered traversals on 25 drawings. Together they account for 14,110 departures. Six additional repeated spellings bring the total through eight letters to 55. This completes the illustrated set of known proofs. Many other short rules remain unresolved.
 
 ## LLLLRLRR · 996 moves
 
@@ -148,7 +154,7 @@ The [Turmite Field Atlas](https://github.com/lcww1/turmite-field-atlas) provides
 
 ## Which rules are settled?
 
-Across all 65,535 L-first blank starts through length 16, **4,147** have a proved highway. The illustrated catalogue contains 3,316. Another 811 have direct certificates from McNamara or archived replays, and 20 inherit a certified head path by literal repetition. A further **3,734** words have proofs excluding a translating highway. Of the remaining words, **4,315** have reports awaiting proof and **53,339** have only finite search evidence in the reviewed sources. Every highway report through twelve letters in this inventory now has a proof. At length eight, 23 rules have plates, 19 have exclusions and 86 still have only finite evidence.
+Across all 65,535 L-first blank starts through length 16, **4,160** have a proved highway. The illustrated catalogue contains 3,316. Another 818 have direct certificates from McNamara or archived replays, and 26 inherit a certified head path by literal repetition. A further **3,739** words have proofs excluding a translating highway. Of the remaining words, **4,315** have reports awaiting proof and **53,321** have only finite search evidence in the reviewed sources. Every highway report through twelve letters in this inventory now has a proof. At length eight, 23 rules have plates, two have later replay proofs, 20 have exclusions and 83 still have only finite evidence.
 
 The coverage index gives a row for each literal, with its source and the actual move horizons of the reviewed searches. For the deep survey it also identifies the windows in which the detector checked periods above 4,096. [Explore the coverage table](https://lcww1.github.io/turmite-highway-atlas/coverage.html) · [Counts by length](data/coverage/by-length.csv) · [All literal rules (CSV)](data/coverage/rules.csv) · [Evidence and detector limits](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html)
 

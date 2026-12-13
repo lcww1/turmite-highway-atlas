@@ -134,6 +134,11 @@ def build():
         assert assigns[number(word)]["november_2026"] == a["highway_id"]
         replays[word] = (vector(a), f"eleven/certificates.csv:{line}")
 
+    for line, a in enumerate(records(ROOT / "data/sweep/certificates.csv"), 2):
+        word = a["rule"]
+        assert word not in replays and word in clocks
+        replays[word] = (vector(a), f"sweep/certificates.csv:{line}")
+    squares = {"LRRRLR", "LRRRRLLR", "LRLLLLLLLLRL"}
     field = {r["rule"]: vector(r, "period") for r in records(EVIDENCE / "field-highways.csv")}
     positive, negative, by_root, report_root = {}, {}, defaultdict(list), defaultdict(list)
     for word in words:
@@ -151,6 +156,9 @@ def build():
             assert len({v for kind, v in proofs}) == 1, (word, proofs)
             positive[word] = proofs[0]
         family = exclusion(word) or rosters.get(word, ("",))[0]
+        if word in squares:
+            assert not family
+            family = "expanding square (strip induction)"
         if family:
             negative[word] = family
         root = primitive(word)
@@ -235,6 +243,9 @@ def products(rows):
     field = {r["rule"]: [line, int(r["path"]), int(r["pose"]), int(r["full"])]
              for line, r in enumerate(records(EVIDENCE / "field-highways.csv"), 2)}
     detail_data = {"field": field, "source": sources, "mc": mc, "windows": windows, "history": history}
+    detail_data["sweep"] = {a["rule"]: [int(a["moves"]), a["study"], a["outcome"]]
+                            for a in records(ROOT / "data/sweep/observations.csv")}
+    assert len(detail_data["sweep"]) == 271
     counts = []
     files = {}
     files["data/coverage/references.js"] = "const coverageRefs = " + json.dumps(detail_data, separators=(",", ":")) + ";\n"
