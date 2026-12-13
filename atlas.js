@@ -59,6 +59,9 @@ function showRule(word) {
     if (["LLLLRRLR","LLLLRRLRLLLLRRLR","LLLLRLRR","LLLLRLRRLLLLRLRR"].includes(word)) {
         el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#departures", "Follow repeated visits to one cell."));
     }
+    if (word === "LRLRLRRLR") {
+        el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#half-step", "Inspect the eleven unmatched edges."));
+    }
     if (word === "LLLLRLRRL" || word === "LLLRRRLLL") {
         el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#comparison", "See where two 484-move walks diverge."));
     }

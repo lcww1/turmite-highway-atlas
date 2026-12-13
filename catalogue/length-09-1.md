@@ -20,4 +20,5 @@
 | [LLRLLRRRR](../rules/09/LLRLLRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRRRLRLR](../rules/09/LLRRRLRLR.md) | 81,400,137,460 | 81,400,137,461 | 17,552 | (-42, -42) | Previously reported | Earlier rule report | Earlier rule report |
 | [LRLLRRRLR](../rules/09/LRLLRRRLR.md) | 108,307,758 | 108,307,998 | 520 | (-4, -4) | Previously reported | Earlier rule report | Earlier rule report |
+| [LRLRLRRLR](../rules/09/LRLRLRRLR.md) | 45,835,335 | 45,835,336 | 512 | (-2, -6) | Previously reported | Earlier footprint | Earlier traversal |
 | [LRRRLRRRR](../rules/09/LRRRLRRRR.md) | 33,024,051,963 | 33,024,051,964 | 832 | (+4, -4) | Previously reported | Earlier rule report | Earlier rule report |

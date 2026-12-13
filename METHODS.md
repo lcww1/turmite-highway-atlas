@@ -266,3 +266,11 @@ For each directed step (x, y) → (u, v), the key (x mod 2, y − x, u − x, v 
 A shared run of k moves contains k − 1 internal turns. Across every cyclic offset and both choices of reflection, the longest common factor of the 484 turn sequences has 241 turns. The aligned paths realise 242 moves, attaining the bound. The cells agree through move 242, differ at move 243 and first meet again after the split at move 257.
 
 Run `python3 -B tools/verify_drawing_484.py --blank` for the comparison, the retained nine-letter windows and both fresh shorter replays. Use `--all-blank` to include both long-prefix replays. Run `python3 -B tools/build_shape_index.py --check` to verify the display against the traces.
+
+## Period 512
+
+The literal replay for `LRLRLRRLR` certified the translated future rays at 45,836,871 moves. Reversing to each last failure gave the first repeating position at 45,835,335 and heading and full event at 45,835,336. The replay certified the rays again at full onset and checked every proper divisor of 512 against the heading cycle. The separate forward walk begins on blank and saves 2,050 events starting one move before path onset.
+
+For an undirected edge take the western or southern endpoint (x, y). Its orientation, x modulo 2 and 3x − y identify the edge up to translation by (−2, −6). The only possible shorter lattice translation along this strip is (−1, −3), which flips x parity. Among 153 classes, 142 have a partner and 11 lack one. The verifier checks that result independently by explicit translation across the entire span of the measured period.
+
+Run `python3 -B tools/verify_period512.py --blank` for the two literal walks, numbered replay, archived cycles and spatial test. Omit `--blank` for the saved evidence. [Physical trace](data/traces/LRLRLRRLR.csv) · [Source records](SOURCES.md#period-512)

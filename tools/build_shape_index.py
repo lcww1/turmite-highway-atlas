@@ -118,6 +118,9 @@ def group_page(group):
              f'<p>{status}. {source}.</p>',
              f'<a class="shape-plate" href="../index.html#{rep}"><img src="../images/{rep}.png" width="1000" height="470" '
              f'alt="Twelve periods of {rep} and an enlargement of one period"></a>']
+    if rep == "LRLRLRRLR":
+        from drawing_512 import panel
+        parts.append(panel())
     if rep == "LLLLRLRRL":
         from drawing_484 import panel
         parts.append(panel())
@@ -250,6 +253,7 @@ def build():
     parts = ['<h1>Highway shape index</h1><p>'+intro+'</p>',
              '<p>A drawing groups the repeating unit edges up to translation, rotation and reflection. A traversal keeps the order of turns. '
              +link(long_url,'Compare the 35,592- and 35,156-move highways')+'.</p>',
+             '<p>Added in v1.15.0 · '+link("shapes/"+repmap["LRLRLRRLR"][0][:20]+".html#half-step","LRLRLRRLR · the 11 edges that rule out a half shift")+'</p>',
              '<p>Added in v1.14.0 · '+link("shapes/"+repmap["LLLLRLRRL"][0][:20]+".html#comparison","Two 484-move paths that agree for exactly half a period")+'</p>',
              '<p>Beyond length 16 · '+link("single-right.html","Two blank starts and a balanced seed on the 20-edge drawing")+'</p>',
              '<p>Added in v1.11.0 · '+link("shapes/"+repmap["LLLLRLRR"][0][:20]+".html#departures","LLLLRLRR · 20 departures from one cell in the period-996 highway")+'</p>',
