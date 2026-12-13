@@ -4,9 +4,31 @@
 <body><header><div class="wrap mast"><a href="../index.html">Turmite Highway Atlas</a><nav><a href="../shapes.html">Shape index</a></nav></div></header>
 <main class="wrap shape-index"><p class="breadcrumb"><a href="../shapes.html">All drawings</a></p>
 <h1>The <code>LLLLRLRRL</code> drawing</h1>
-<p>2 atlas rules · 2 atlas traversals · 36 edges per shortest spatial repeat (1, 1) up to grid symmetry.</p>
+<p>3 atlas rules · 3 atlas traversals · 36 edges per shortest spatial repeat (1, 1) up to grid symmetry.</p>
 <p>Previously reported drawing. <a href="https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=210657071&amp;fields=1023">Cited source for LLLLRLRRL</a>.</p>
 <a class="shape-plate" href="../index.html#LLLLRLRRL"><img src="../images/LLLLRLRRL.png" width="1000" height="470" alt="Twelve periods of LLLLRLRRL and an enlargement of one period"></a>
+<section id="equal-distance">
+<h2>How far does one period go?</h2>
+<p>Add one L at the start of <a href="../index.html#LLLLRLRRL">LLLLRLRRL</a>. The new word <a href="../index.html#LLLLLRLRRL">LLLLLRLRRL</a> takes 1,772 moves per period and travels six cells along each axis. The shorter word travels two. The drawing remains the same.</p>
+<a class="shape-plate" href="../index.html#LLLLLRLRRL"><img src="../images/LLLLLRLRRL.png" width="1000" height="470" alt="Twelve periods and one enlarged period for LLLLLRLRRL"></a>
+<h2>Compare six diagonal repeats</h2>
+<p>Over the same distance, three 484-move periods take <strong>1,452 moves</strong> and three 488-move periods take <strong>1,464</strong>. The ten-letter walk takes <strong>1,772</strong>. Where does it spend the extra moves?</p>
+<div id="stride" hidden>
+<div class="sr-lengths" role="group" aria-label="Compare the 1,772-move walk with"><b>Compare with</b><button type="button" aria-pressed="true">3 × 484</button><button type="button" aria-pressed="false">3 × 488</button></div>
+<p id="stride-total" aria-live="polite"></p>
+<p>Each pair of bars represents a gap. Teal shows the shorter period repeated three times. Orange shows one 1,772-move period.</p>
+<div id="stride-bars" aria-hidden="true"></div>
+<input type="range" min="1" max="18" value="6" aria-label="Gap between neighbouring diagonals">
+<p id="stride-gap" aria-live="polite"></p>
+</div>
+<p>After aligning the arrows of travel, group the 36 edges into 18 gaps between adjacent diagonals. Each gap contains a horizontal and a vertical edge up to translation. Both have the same crossing count in each walk. In gap 6, for example, the ten-letter ant crosses each edge 98 times, compared with 54 for three 484-move periods.</p>
+<details><summary>Crossings of each edge over six diagonal repeats</summary>
+<div class="sr-scroll" tabindex="0" role="region" aria-label="Six-repeat counts"><table><thead><tr><th>Gap</th><th>3 × 484</th><th>3 × 488</th><th>1 × 1,772</th></tr></thead><tbody><tr><td>1</td><td>18</td><td>18</td><td>13</td></tr><tr><td>2</td><td>36</td><td>24</td><td>14</td></tr><tr><td>3</td><td>54</td><td>54</td><td>44</td></tr><tr><td>4</td><td>54</td><td>54</td><td>43</td></tr><tr><td>5</td><td>54</td><td>63</td><td>74</td></tr><tr><td>6</td><td>54</td><td>63</td><td>98</td></tr><tr><td>7</td><td>36</td><td>69</td><td>57</td></tr><tr><td>8</td><td>42</td><td>63</td><td>51</td></tr><tr><td>9</td><td>42</td><td>60</td><td>66</td></tr><tr><td>10</td><td>42</td><td>60</td><td>72</td></tr><tr><td>11</td><td>48</td><td>39</td><td>66</td></tr><tr><td>12</td><td>60</td><td>36</td><td>78</td></tr><tr><td>13</td><td>48</td><td>27</td><td>54</td></tr><tr><td>14</td><td>36</td><td>27</td><td>42</td></tr><tr><td>15</td><td>48</td><td>27</td><td>54</td></tr><tr><td>16</td><td>30</td><td>27</td><td>36</td></tr><tr><td>17</td><td>12</td><td>12</td><td>12</td></tr><tr><td>18</td><td>12</td><td>9</td><td>12</td></tr></tbody></table></div></details>
+<h2>Same period, different drawing</h2>
+<p><a href="https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=363340096&amp;fields=1023">Volunteer 363,340,096</a> also has period 1,772, absolute drift (6, 6) and winding −221. Its <a href="../data/period-1772/363340096/trace.csv">replayed path</a> has just <a href="a4f247deee76e60d0f99.html">24 edges per spatial repeat</a>. The longer spelling is a comparison outside the main survey.</p>
+<a class="shape-plate" href="../data/period-1772/363340096/plate.png"><img src="../data/period-1772/363340096/plate.png" width="1000" height="470" alt="The 24-edge drawing for volunteer 363,340,096"></a>
+<p><a href="../data/period-1772/review.json">Source checks</a> · <a href="../ten.html#LLLLLRLRRL">Ten-letter proof</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/v1.19.0/METHODS.md#period-1772">Reproduction</a></p>
+<script type="application/json" id="stride-data">[[18,36,54,54,54,54,36,42,42,42,48,60,48,36,48,30,12,12],[18,24,54,54,63,63,69,63,60,60,39,36,27,27,27,27,12,9],[13,14,44,43,74,98,57,51,66,72,66,78,54,42,54,36,12,12]]</script><script src="../stride.js"></script></section>
 <section id="comparison">
 <h2>The same 484 moves in a different order</h2>
 <p>Two walks cover these 36 edges in 484 moves. Even the number of times they take each directed edge agrees after alignment. Start at phase 183 of <a href="../index.html#LLLLRLRRL">LLLLRLRRL</a> and phase 221 of <a href="https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=210657071&amp;fields=1023">volunteer 210,657,071</a>. Their next <strong>242 moves</strong> agree. That is half a period and the longest match over all phase pairs.</p>
@@ -21,7 +43,7 @@
 <p>The pale line shows the full route. The dark line follows the last 12 moves. Orange marks the current head. Both displays start at (0, 0) and end at (2, 2) in comparison coordinates.</p>
 </div>
 <p>After move 242 both heads are at (1, 1). On move 243 the nine-letter walk goes down and the volunteer walk goes up. They next occupy the same position after move 257. The original traces keep their measured coordinates and incoming headings.</p>
-<h2>Why the third walk takes four extra moves</h2>
+<h2>Why the 488-move walk takes four extra moves</h2>
 <p><a href="../index.html#LLLRRRLLL">LLLRRRLLL</a> takes 488 moves on this drawing. Under the alignment below it adds 72 crossings on some edges and removes 68 on others. In all, <strong>28 of 36</strong> counts change. The net difference of four hides a much larger change in how the strip is used.</p>
 <details><summary>Compare all 36 edge counts</summary>
 <p>With each drift aligned to (+2, +2), the drawing spans 18 gaps between adjacent diagonals of constant <i>y − x</i>. Each gap contains one horizontal and one vertical edge up to translation by (1, 1). The two counts within each gap agree. Each table entry gives crossings of <em>each</em> edge in a full period.</p>
@@ -35,5 +57,8 @@
 </div></details>
 <details id="t-99eef13f54494cbd3cf2"><summary>488 moves · LLLRRRLLL · 1 rule</summary><p>Previously reported traversal. Path onset 6,772,882 moves. <a href="https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv#L69">Source record</a> · <a href="../data/traces/LLLRRRLLL.csv">Representative period trace</a>.</p><div class="member-list">
 <a href="../index.html#LLLRRRLLL">LLLRRRLLL</a>
+</div></details>
+<details id="t-646fd0c34827b7e845f6"><summary>1,772 moves · LLLLLRLRRL · 1 rule</summary><p>First archived here in reviewed sources. Path onset 1,694,722,459 moves. <a href="https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRRLRLLR.csv#L2">Source record</a> · <a href="../data/traces/LLLLLRLRRL.csv">Representative period trace</a>.</p><div class="member-list">
+<a href="../index.html#LLLLLRLRRL">LLLLLRLRRL</a>
 </div></details>
 <p><a href="../data/shape-members.csv">Download the rule and traversal mapping</a></p></main></body></html>

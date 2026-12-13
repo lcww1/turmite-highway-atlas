@@ -123,6 +123,8 @@ def group_page(group):
         parts.append(panel())
     if rep == "LLLLRLRRL":
         from drawing_484 import panel
+        from drawing_1772 import panel as longer_walk
+        parts.append(longer_walk())
         parts.append(panel())
     if rep in ("LLLLRRLR", "LLLLRLRR"):
         from departures import panel
@@ -253,6 +255,7 @@ def build():
     parts = ['<h1>Highway shape index</h1><p>'+intro+'</p>',
              '<p>A drawing groups the repeating unit edges up to translation, rotation and reflection. A traversal keeps the order of turns. '
              +link(long_url,'Compare the 35,592- and 35,156-move highways')+'.</p>',
+             '<p>Added in v1.19.0 · '+link("shapes/"+repmap["LLLLLRLRRL"][0][:20]+".html#equal-distance","How adding one L changes the cost of six repeats")+'</p>',
              '<p>Added in v1.15.0 · '+link("shapes/"+repmap["LRLRLRRLR"][0][:20]+".html#half-step","LRLRLRRLR · the 11 edges that rule out a half shift")+'</p>',
              '<p>Added in v1.14.0 · '+link("shapes/"+repmap["LLLLRLRRL"][0][:20]+".html#comparison","Two 484-move paths that agree for exactly half a period")+'</p>',
              '<p>Beyond length 16 · '+link("single-right.html","Four blank starts and two balanced seeds on the 20-edge drawing")+'</p>',

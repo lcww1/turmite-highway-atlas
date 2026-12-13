@@ -352,6 +352,16 @@
     "edition": "v1.3.0"
   },
   {
+    "rule": "LLLLLRLRRL",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 1772,
+    "dx": -6,
+    "dy": 6,
+    "certified_from": 1694729547,
+    "trace_sha256": "0cba72071461d27759bcc3567bbc3f3770041742eb2af329c2ae077cdb5485e1",
+    "edition": "v1.19.0"
+  },
+  {
     "rule": "LLLLLRLRRLLLLR",
     "kind": "Prefix theorem",
     "period": 58,

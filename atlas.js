@@ -62,6 +62,9 @@ function showRule(word) {
     if (word === "LRLRLRRLR") {
         el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#half-step", "Inspect the eleven unmatched edges."));
     }
+    if (["LLLLLRLRRL", "LLLLRLRRL", "LLLRRRLLL"].includes(word)) {
+        el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#equal-distance", "Compare 484, 488 and 1,772 moves over the same distance."));
+    }
     if (word === "LLLLRLRRL" || word === "LLLRRRLLL") {
         el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#comparison", "See where two 484-move walks diverge."));
     }

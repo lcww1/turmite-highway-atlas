@@ -122,3 +122,14 @@
 .block-lengths span{display:block;text-align:center;background:#205f64;color:white;font-weight:bold;line-height:38px}
 .block-lengths span+span{background:#a94621}
 @media(max-width:480px){.block-lengths>div{grid-template-columns:72px 1fr;gap:5px;font-size:14px}}
+
+#stride{max-width:790px;margin:24px 0}
+#stride-bars{display:grid;grid-template-columns:repeat(18,minmax(0,1fr));height:188px;gap:2px;border-bottom:1px solid #536864}
+#stride-bars div{cursor:pointer;display:flex;align-items:flex-end;gap:1px;padding:0 10%}
+#stride-bars span{flex:1;background:#27676d}
+#stride-bars span+span{background:#b24b20}
+#stride-bars div.selected{background:#efe7d2;outline:1px solid #ae9565}
+#stride input{width:100%;margin:10px 0 0;accent-color:#17575e}
+#stride-gap b{color:#17575e}#stride-gap b+b{color:#963b16}
+#stride-gap,#stride-total{font-variant-numeric:tabular-nums}
+#stride .sr-lengths button{min-width:86px;padding:4px 8px;white-space:nowrap}

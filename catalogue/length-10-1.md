@@ -6,6 +6,7 @@
 |---|---:|---:|---:|---:|---|---|---|
 | [LLLLLLLLRL](../rules/10/LLLLLLLLRL.md) | 2,129,849,669 | 2,129,849,732 | 508 | (-2, +2) | Previously reported | Earlier footprint | First archived here in reviewed sources |
 | [LLLLLLRLRR](../rules/10/LLLLLLRLRR.md) | 333,086,651 | 333,086,658 | 544 | (+2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLLLRLRRL](../rules/10/LLLLLRLRRL.md) | 1,694,722,459 | 1,694,722,460 | 1,772 | (-6, +6) | Previously reported | Earlier footprint | First archived here in reviewed sources |
 | [LLLLRLLLLR](../rules/10/LLLLRLLLLR.md) | 102 | 103 | 68 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLLRLLRRR](../rules/10/LLLLRLLRRR.md) | 167,486,677 | 167,486,690 | 940 | (-4, +4) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLRLLLLRL](../rules/10/LLLRLLLLRL.md) | 8,817,703,943 | 8,817,704,078 | 332 | (+2, -2) | Repetition of a reported rule | Earlier footprint | First archived here in reviewed sources |

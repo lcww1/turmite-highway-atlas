@@ -58,7 +58,7 @@ def panel():
 <p>The pale line shows the full route. The dark line follows the last 12 moves. Orange marks the current head. Both displays start at (0, 0) and end at (2, 2) in comparison coordinates.</p>
 </div>
 <p>After move 242 both heads are at (1, 1). On move 243 the nine-letter walk goes down and the volunteer walk goes up. They next occupy the same position after move 257. The original traces keep their measured coordinates and incoming headings.</p>
-<h2>Why the third walk takes four extra moves</h2>
+<h2>Why the 488-move walk takes four extra moves</h2>
 <p><a href="../index.html#LLLRRRLLL">LLLRRRLLL</a> takes 488 moves on this drawing. Under the alignment below it adds 72 crossings on some edges and removes 68 on others. In all, <strong>28 of 36</strong> counts change. The net difference of four hides a much larger change in how the strip is used.</p>
 <details><summary>Compare all 36 edge counts</summary>
 <p>With each drift aligned to (+2, +2), the drawing spans 18 gaps between adjacent diagonals of constant <i>y − x</i>. Each gap contains one horizontal and one vertical edge up to translation by (1, 1). The two counts within each gap agree. Each table entry gives crossings of <em>each</em> edge in a full period.</p>

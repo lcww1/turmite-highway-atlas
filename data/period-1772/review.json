@@ -1,0 +1,140 @@
+{
+  "record": {
+    "rule": "LLLLLRLRRL",
+    "period": 1772,
+    "dx": -6,
+    "dy": 6,
+    "path": 1694722459,
+    "pose": 1694722460,
+    "full": 1694722460,
+    "certified_from": 1694729547,
+    "shape_id": "64646b02f4ecc12a4a253be864be6d11d5d79a1fc4d520dc87e919e07b86af11",
+    "traversal_id": "646fd0c34827b7e845f6e261f84754e68778b169bc2edc7d88c9e3e7e211b6d9",
+    "edges_per_repeat": 36,
+    "trace_sha256": "0cba72071461d27759bcc3567bbc3f3770041742eb2af329c2ae077cdb5485e1",
+    "window_sha256": "943400579e39d0e988c1ee010aa9e3921e6d73213b5ba6877f4aa26f4cd8707b",
+    "source": "https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRRLRLLR.csv#L2",
+    "indexed_drawing": "LLLLRLRRL",
+    "indexed_traversal": "",
+    "nine_drawing": "LLLLRLRRL"
+  },
+  "example": {
+    "number": 363340096,
+    "rule": "LLLLLLRLRLLLLRLLLLLRLRLRRLRLR",
+    "period": 1772,
+    "dx": 6,
+    "dy": -6,
+    "path": 57637255,
+    "pose": 57637256,
+    "full": 57637256,
+    "certified_from": 57764184,
+    "shape_id": "a4f247deee76e60d0f997f63f8905374304ac8f6b383148226f248231e0aa473",
+    "traversal_id": "a39b949844398a1fe55341c593864a82979cc208e78330624ba3ce6d888af471",
+    "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=363340096&fields=1023",
+    "trace_sha256": "5836420438da06486fcaaa3667dd21c0bca3f6649d20cc4a16898781081efffc",
+    "window_sha256": "c29a1c2fe1ab48ebd2f9f4fad7e6fdb66224f18a49f3d48c8b06c6062fcb274f"
+  },
+  "screen": {
+    "prefix": "LLLLLRLRRLLLLLLRLRRLLLLLLRLRRLL",
+    "histogram": [
+      -114,
+      -114,
+      -103,
+      -102,
+      -92,
+      91,
+      -90,
+      90,
+      80,
+      -80,
+      -80,
+      -78,
+      -77,
+      -76,
+      -75,
+      68,
+      -53,
+      48,
+      47,
+      -41,
+      -41,
+      -37,
+      -31,
+      -23,
+      -10,
+      9,
+      -9,
+      7,
+      4,
+      -1,
+      -1
+    ],
+    "highways.csv.gz": [
+      [
+        860502,
+        1772,
+        6,
+        6,
+        -221
+      ]
+    ],
+    "highways_hist.csv.gz": [
+      [
+        2279017,
+        1772,
+        6,
+        6,
+        -221
+      ]
+    ],
+    "cycles": [],
+    "candidate_hist": [
+      "2279017",
+      "1772",
+      "6",
+      "6",
+      "-221",
+      "[-78,-78,-72,-71,-65,-62,59,-59,55,-54,-54,-53,-52,49,-49,-46,-46,-45,-45,42,-41,40,-40,39,36,-33,29,-25,22,-21,-20,-20,-19,-19,-18,18,-18,17,-17,-17,-14,-13,11,-10,-9,-8,-7,-7,7,-7,7,-4,4,3,-3,3,-3,3,-1,-1,-1,-1,-1,-1]",
+      "860502"
+    ]
+  },
+  "maps": {
+    "2023-06-27": {
+      "rows": 200000000,
+      "sha256": "74091424ee863b6aeb090c264fd5564743ab0ebf277ac13595de176f39ca5fb9",
+      "examples": []
+    },
+    "2026-09-24": {
+      "rows": 500000000,
+      "sha256": "de5a98ca342dd31780732534ea0b1d1d2d9dc7c990d1bc586b28e00c1771c7d4",
+      "examples": [
+        [
+          363340096,
+          "LLLLLLRLRLLLLRLLLLLRLRLRRLRLR"
+        ]
+      ]
+    },
+    "2026-11-28": {
+      "rows": 510000000,
+      "sha256": "d12c63625037bfb1639b42d3002a302227ddcbfb4b923aaed5eed52bf68d18b1",
+      "examples": [
+        [
+          363340096,
+          "LLLLLLRLRLLLLRLLLLLRLRLRRLRLR"
+        ]
+      ]
+    }
+  },
+  "downloads": {
+    "highways.csv.gz": {
+      "sha256": "5bf332fd95462b3b9d75f03539383ace6209d613ada53e6c9824c29a1bd97785",
+      "rows": 1131111,
+      "url": "https://langtonsant.es/downloads/db/highways.csv.gz"
+    },
+    "highways_hist.csv.gz": {
+      "sha256": "9e916dbf2d23b00149d349a4a9195c2eaabcc1ba341d976adaca794846dffa64",
+      "rows": 3133633,
+      "url": "https://langtonsant.es/downloads/db/highways_hist.csv.gz"
+    }
+  }
+}

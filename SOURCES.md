@@ -6,7 +6,7 @@ The original 3,254 rule determinations were reviewed on **9 December 2026**. The
 
 | Assessment | Rules | Basis |
 |---|---:|---|
-| Previously reported | 3,275 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
+| Previously reported | 3,276 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
 | Previously reported family | 2 | The literal rule extends a publicly described opening whose later letters never affect the walk. |
 | Repetition of a reported rule | 8 | Repeating a reported five-, seven- or eight-letter turn word gives the same head path. Each literal colour trace has a separate atlas proof. |
 | Earlier escape flag | 1 | The volunteer database recorded an unclassified escape. The present result determines its period and proves propagation. |
@@ -173,3 +173,11 @@ All four rules were reported by the [Langton’s Ant Project](https://langtonsan
 | LLLLLLLRRRL | [1,151](data/coverage/evidence/assignments.csv#L1152) | 145 | 620 |
 
 The first two have the 20-edge drawing of `LLRL`. The third matches the 24-edge drawing of `LLLRL`. The last has the same 32-edge drawing as the [268-move example in Tim McNamara’s archive](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv#L60). The equality checks compare repeating edge sets independently of order. [Saved comparison](data/eleven/earlier-268.json)
+
+## Period 1772
+
+**Rule.** [Tim McNamara’s larger-board recheck](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRRLRLLR.csv#L2) reports the mirror `RRRRRLRLLR` at the same path onset. The assignment maps give ID 0 for [volunteer 607](data/coverage/evidence/assignments.csv#L608). The rule determination predates this atlas.
+
+**Drawing and traversal.** The 36-edge drawing occurs under [volunteer 455](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=455&fields=1023) in April 2019. The first archive of the 1,772-move order located in this review is the [v1.16.0 period trace](https://github.com/lcww1/turmite-highway-atlas/blob/v1.16.0/data/ten/LLLLLRLRRL/trace.csv). We compared the reviewed turn archive, existing shape samples and the volunteer descriptors, including integer multiples of period, drift and winding. The required sequence of turns by departure count has 31 letters. Among all L-first words through length 16, only `LLLLLRLRRL` supplies that sequence.
+
+**A different 1,772-move order.** The matching descriptor, ID 860502, has one assigned example in the September and November 2026 maps and none in the June 2023 map. [Volunteer 363,340,096](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=363340096&fields=1023) has absolute drift (6, 6) and signed winding −221, as does the atlas example. Its [replayed trace](data/period-1772/363340096/trace.csv) has a different departure histogram and covers 24 edges per spatial repeat. The map assignments and [descriptor and histogram records](data/period-1772/review.json) support this comparison. The 29-letter word is outside the bounded catalogue.
