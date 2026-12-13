@@ -352,3 +352,20 @@ The numbered replay seeks a translating witness with the reported drift magnitud
 Run `python3 tools/verify_620.py --blank` to recompute all three literal periods and the independent onset windows. The checker also matches every turn-derived edge set against McNamara’s earlier cycle on a common translation strip. The shortest spatial translation is (1,1) up to symmetry. Each period covers two repeats and has its own traversal hash.
 
 For the comparison only, change the signs of negative drift axes. With the drift now (2,2), classify each step by the smaller of the two endpoint values of north minus east. Subtract the minimum and add one. This gives 16 gaps with equal horizontal and vertical crossing counts within each. The counts retain all repeated visits. Each row of bars sums across gaps to its physical period.
+
+## Lengths 23 and 24
+
+Start at the origin facing north on a blank grid. At million-move boundaries we tested period 1,236 at length 23 and periods 646 and 1,292 at length 24, shortest first. The last 12,288 heading and colour pairs at each boundary also supplied any shorter candidate repeating at least three times. Only a closed period with a nonzero displacement and a reset along every future ray qualified.
+
+| Length | Path onset | Heading onset | Full event | Checked entrance | Propagation witness | Drift |
+|---|---:|---:|---:|---:|---:|---|
+| 23 | 21,742,120,030 | 21,742,120,031 | 21,742,120,669 | 21,742,120,711 | 21,743,000,000 | (+2, +2) |
+| 24 | 2,722,617,974 | 2,722,617,975 | 2,722,618,673 | 2,722,618,675 | 2,723,000,000 | (-2, -2) |
+
+The C++ replay backs up from the witness to the last mismatch for each clock, certifies the full onset and tests every proper divisor against the headings. A separate C walk starts from blank, records the window from one step before path onset to four periods past full onset (exclusive), and saves the complete rectangular tape at full onset. The frame specifies its bounds. Every cell outside is zero.
+
+Run `python3 tools/verify_extensions.py --blank --length 23 --length 24` to reproduce both walks and compare the bytes. Without flags the checker validates the saved data, including all four balanced seeds, reconstructed turn blocks and the entrance conditions on the full tapes.
+
+The [length-23](data/single-right/extended/23/Check23.lean) and [length-24](data/single-right/extended/24/Check24.lean) drivers use the same SingleRight project as the earlier checks. Unpack the snapshot for each length and pass its tape.bin and trace.csv to `lake env lean --run` after the corresponding driver filename. Each driver advances from full onset to the stated phase, checks the complete nonzero support, rejects an obstructed control, then compares one full period and the translated endpoint. The private project was rebuilt and its seven modules kernel replayed. The executable checks take the computed snapshots as inputs. The long blank prefixes remain computational evidence.
+
+At length 23 the successive triples are (4, 18, 13) and (17, 1, 4). At length 24 they are (0, 20, 3) and (22, 0, 15). The first 590 moves contain a run of 89 left turns. In the balanced length-22 seed the longest run is 81, so these equal durations represent different orders. Both blocks begin with a right turn, so no run of left turns straddles the boundary. For the [balanced seed](data/single-right/extended/balanced24/seed.csv) the triple (11, 10, 9) stays fixed. The 646 departures start at (0, 0) facing west and translate by (+1, +1). [Lean driver](data/single-right/extended/balanced24/Balanced24.lean)

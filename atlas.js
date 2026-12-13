@@ -75,7 +75,7 @@ function showRule(word) {
         el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#comparison", "Compare two 564-move walks three steps at a time."));
     }
     if (/^L{5,14}RL$/.test(word) || word === "LLLLLLRLLLLLLLRL") {
-        el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#single-right", "Compare the sixteen lengths and their square loops."));
+        el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#single-right", "Compare the eighteen lengths and their square loops."));
     }
     if (["LLRLRLR", "LLRLRLRLLRLRLR", "LLLLLLLLLLRLRLLR"].includes(word)) {
         el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#comparison", "Compare ten traversals of the same 40 edges."));

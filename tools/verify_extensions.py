@@ -105,7 +105,7 @@ def check_entrance(board, index, width, height, x, y, n, complement, north):
 
 def verify_family(tmp, selected=()):
     data = json.loads((DATA/"certificates.json").read_text())
-    assert [len(r["rule"]) for r in data["blank"]] == [17,18,19,20,21,22]
+    assert [len(r["rule"]) for r in data["blank"]] == list(range(17,25))
     for a in data["blank"]:
         n = len(a["rule"])
         folder = DATA/str(n)
@@ -120,6 +120,13 @@ def verify_family(tmp, selected=()):
                 assert sha256((folder/(key+".csv")).read_bytes()).hexdigest()==a[key+"_sha256"]
             review = a["source_review"]
             assert review["number"]==3*2**(n-2)-1
+            if n in (23,24):
+                assert review["live_status"]==521
+                assert [date for date,_ in review["assignments"]]==["2023-06-27","2026-09-24","2026-11-28"]
+                assert volunteer_word(review["number"])==a["rule"].translate(MIRROR)
+                assert turns.count("R")==42
+                assert [a["dx"],a["dy"]]==([2,2] if n==23 else [-2,-2])
+                assert f'{a["period"]} physical events and translated endpoint matched.' in (folder/"check.txt").read_text()
             if n==21:
                 assert [k for _,k in review["assignments"]]==["22704"]*3
                 assert review["descriptors"]==[[22704,1124,2,2,260]]
@@ -144,6 +151,11 @@ def verify_family(tmp, selected=()):
         assert first != second and [x+y for x,y in zip(first,second)] == [n-2,n-4,n-6]
         blocks = [block(n, triple) for triple in a["splits"]]
         assert [len(b) for b in blocks] == a["blocks"]
+        if n == 24:
+            earlier = block(22, data["balanced22"]["split"])
+            assert len(earlier)==len(blocks[0])==590
+            assert [max(map(len, b.split("R"))) for b in (earlier,blocks[0])]==[81,89]
+            assert shape_word(earlier)!=shape_word(blocks[0])
         assert all(len(b)==16*n+22+8*sum(triple) for b,triple in zip(blocks,a["splits"]))
         assert turns[i:]+turns[:i] == "".join(blocks)
         with zipfile.ZipFile(folder/"snapshot.zip") as archive:
@@ -185,7 +197,7 @@ def verify_family(tmp, selected=()):
             assert board[loc] == c
             board[loc] = (c+1)%n
         print(n, "from blank", a["period"], "moves, blocks", a["blocks"])
-    for n, key in [(18,"balanced"),(20,"balanced20"),(22,"balanced22")]:
+    for n, key in [(18,"balanced"),(20,"balanced20"),(22,"balanced22"),(24,"balanced24")]:
         a = data[key]
         ref = data["blank"][n-17]
         assert a["rule"] == ref["rule"]
@@ -223,7 +235,7 @@ if __name__ == "__main__":
         raise SystemExit("Run with assertions enabled")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--blank", action="store_true")
-    parser.add_argument("--length", type=int, choices=range(17,23), action="append",
+    parser.add_argument("--length", type=int, choices=range(17,25), action="append",
                         help="Restrict fresh --blank replays to this length, repeatable")
     args = parser.parse_args()
     if args.length and not args.blank:

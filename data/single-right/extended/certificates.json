@@ -621,6 +621,198 @@
         ],
         "checked": "2026-12-13"
       }
+    },
+    {
+      "rule": "LLLLLLLLLLLLLLLLLLLLLRL",
+      "period": 1236,
+      "dx": 2,
+      "dy": 2,
+      "certified_from": 21743000000,
+      "path": 21742120030,
+      "pose": 21742120031,
+      "full": 21742120669,
+      "shape_id": "91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0",
+      "traversal_id": "474d4e01adfed89db04a9d100ec412a7c6750dfe46f7ef682edecdd981dbbade",
+      "segments": [
+        {
+          "phase": 42,
+          "length": 670,
+          "split": [
+            4,
+            18,
+            13
+          ],
+          "head": [
+            762,
+            1023,
+            3
+          ]
+        },
+        {
+          "phase": 712,
+          "length": 566,
+          "split": [
+            17,
+            1,
+            4
+          ],
+          "head": [
+            763,
+            1024,
+            3
+          ]
+        }
+      ],
+      "entry": 21742120711,
+      "phase": 42,
+      "offset": 42,
+      "splits": [
+        [
+          4,
+          18,
+          13
+        ],
+        [
+          17,
+          1,
+          4
+        ]
+      ],
+      "nonzero_at_entry": 6528386,
+      "frame_north": 0,
+      "head": [
+        762,
+        1023,
+        3
+      ],
+      "trace_sha256": "4bb60cdec52700c49a1c6c788d1a7d430c6582ec8e61476e9930c5d7c815a578",
+      "snapshot_sha256": "32281479f6486486b9bfe20cc5b702353f051d0b00000e8a1d51ce8bbc00409a",
+      "blocks": [
+        670,
+        566
+      ],
+      "window_sha256": "ce5bc9501b77b2938ecab457e21b4854640627df8827e35dc741f24268032679",
+      "source_review": {
+        "descriptors": [],
+        "hist": [],
+        "seed_matches": [],
+        "samples": [],
+        "live": null,
+        "url": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=6291455&fields=1023",
+        "live_status": 521,
+        "number": 6291455,
+        "assignments": [
+          [
+            "2023-06-27",
+            "0"
+          ],
+          [
+            "2026-09-24",
+            "0"
+          ],
+          [
+            "2026-11-28",
+            "0"
+          ]
+        ],
+        "checked": "2026-12-13"
+      }
+    },
+    {
+      "rule": "LLLLLLLLLLLLLLLLLLLLLLRL",
+      "period": 1292,
+      "dx": -2,
+      "dy": -2,
+      "certified_from": 2723000000,
+      "path": 2722617974,
+      "pose": 2722617975,
+      "full": 2722618673,
+      "shape_id": "91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0",
+      "traversal_id": "d6ac6db833a86a12b62f41414962e1f5b9b175c1d61c54d50b9bf954133b3b35",
+      "segments": [
+        {
+          "phase": 2,
+          "length": 590,
+          "split": [
+            0,
+            20,
+            3
+          ],
+          "head": [
+            -688,
+            -11,
+            1
+          ]
+        },
+        {
+          "phase": 592,
+          "length": 702,
+          "split": [
+            22,
+            0,
+            15
+          ],
+          "head": [
+            -689,
+            -12,
+            1
+          ]
+        }
+      ],
+      "entry": 2722618675,
+      "phase": 2,
+      "offset": 2,
+      "splits": [
+        [
+          0,
+          20,
+          3
+        ],
+        [
+          22,
+          0,
+          15
+        ]
+      ],
+      "nonzero_at_entry": 1524815,
+      "frame_north": 2,
+      "head": [
+        -688,
+        -11,
+        1
+      ],
+      "trace_sha256": "52cb1e68701ad80a33574157d9b98c266b7bef62a2ded9ba0134187516744683",
+      "snapshot_sha256": "8d64384e0746f8473572212c9187e56679a2891d751ce9a37051a28ed6d67e25",
+      "blocks": [
+        590,
+        702
+      ],
+      "window_sha256": "96576e92fee9b67c40ae36ce1b94655409b212deca72ac5bc51c6e4b4887fd4c",
+      "source_review": {
+        "descriptors": [],
+        "hist": [],
+        "seed_matches": [],
+        "samples": [],
+        "live": null,
+        "url": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=12582911&fields=1023",
+        "live_status": 521,
+        "number": 12582911,
+        "assignments": [
+          [
+            "2023-06-27",
+            "0"
+          ],
+          [
+            "2026-09-24",
+            "0"
+          ],
+          [
+            "2026-11-28",
+            "0"
+          ]
+        ],
+        "checked": "2026-12-13"
+      }
     }
   ],
   "balanced": {
@@ -684,5 +876,22 @@
       8
     ],
     "trace_sha256": "aa8f57e206c49525031fed8246d3b0e626ba862e2a05831910f710e4a59df8d8"
+  },
+  "balanced24": {
+    "rule": "LLLLLLLLLLLLLLLLLLLLLLRL",
+    "head": [
+      0,
+      0,
+      3
+    ],
+    "period": 646,
+    "dx": 1,
+    "dy": 1,
+    "split": [
+      11,
+      10,
+      9
+    ],
+    "trace_sha256": "a91ca51105323cec9bca8aa196fd00792c35d5df6e1ea32bcde950d4c81d79c6"
   }
 }
