@@ -12,8 +12,8 @@ DATA = ROOT/"data/nine"
 INFO = DATA/"certificates.csv"
 
 
-def cases():
-    for row in records(INFO):
+def cases(info=INFO):
+    for row in records(info):
         for k in ("period","dx","dy","path","pose","full","certified_from","edges_per_repeat"):
             row[k] = int(row[k])
         yield row
@@ -32,21 +32,15 @@ def preview(trace, a):
 <circle cx="{x[-1]}" cy="{y[-1]}" r=".25" fill="#bd4826"/></svg>"""
 
 
-def verify(tmp):
-    entries = list(cases())
-    assert [a["period"] for a in entries] == [212,232,260,280,308,324,484]
-    assert len({r["rule"] for r in entries}) == 7
-    all_rows = [r for r in records(ROOT/"data/coverage/rules.csv") if r["length"] == "9"]
-    assert len(all_rows)==256 and sum(r["status"]=="excluded" for r in all_rows)==12
-    assert sum(r["status"]=="finite" for r in all_rows)==197
-    assert sum(r["status"] in ("atlas","external","replay","repetition") for r in all_rows)==47
+def check_reports(tmp, entries, all_rows, sheet, length, details=None):
     items, rows = [], []
+    data = ROOT/"data"/sheet
     for i,a in enumerate(entries,2):
         w = a["rule"]
-        d = DATA/w
-        assert len(w)==9
+        d = data/w
+        assert len(w)==length
         line, = [r for r in all_rows if r["rule"]==w]
-        assert line["status"] in ("atlas","replay") and line["replay_ref"] == f"nine/certificates.csv:{i}"
+        assert line["status"] in ("atlas","replay") and line["replay_ref"] == f"{sheet}/certificates.csv:{i}"
         source, = records(d/"recheck.csv")
         assert source["rule"] == w.translate(MIRROR) and source["stop"]=="escaped"
         assert a["source"].endswith("/"+source["rule"]+".csv#L2")
@@ -60,15 +54,28 @@ def verify(tmp):
         window(a,d,trace)
         if tmp:
             replay(a,d,tmp)
-        path = f"data/nine/{w}"
+        path = f"data/{sheet}/{w}"
         rows.append(f'<tr><td><a href="#{w}">{w}</a></td><td>{a["period"]}</td>'
                     f'<td>({a["dx"]:+d}, {a["dy"]:+d})</td><td>{a["path"]:,}</td><td>{a["pose"]:,}</td>'
                     f'<td>{a["full"]:,}</td><td>{a["full"]-a["path"]:,}</td></tr>')
+        extra = details(a) if details else ""
         items.append(f"""<article id="{w}"><h2>{w} · {a['period']} moves</h2>
 {preview(trace,a)}
 <p>Path from {a['path']:,} · full event from {a['full']:,}</p>
 <p><a href="{path}/trace.csv">Trace</a> · <a href="{path}/window.csv">Onset window</a> · <a href="coverage.html#{w}">Coverage</a></p>
-<p><a href="{a['source']}">McNamara’s report for {source['rule']}</a> · <a href="{path}/recheck.csv">Offline row</a></p></article>""")
+<p><a href="{a['source']}">McNamara’s report for {source['rule']}</a> · <a href="{path}/recheck.csv">Offline row</a></p>{extra}</article>""")
+    return items, rows
+
+
+def verify(tmp):
+    entries = list(cases())
+    assert [a["period"] for a in entries] == [212,232,260,280,308,324,484]
+    assert len({r["rule"] for r in entries}) == 7
+    all_rows = [r for r in records(ROOT/"data/coverage/rules.csv") if r["length"] == "9"]
+    assert len(all_rows)==256 and sum(r["status"]=="excluded" for r in all_rows)==12
+    assert sum(r["status"]=="finite" for r in all_rows)==197
+    assert sum(r["status"] in ("atlas","external","replay","repetition") for r in all_rows)==47
+    items, rows = check_reports(tmp, entries, all_rows, "nine", 9)
     body = f"""<p class="breadcrumb"><a href="coverage.html">Rule coverage</a> · Length 9</p>
 <h1>Seven late highways</h1>
 <p>All 47 reported nine-letter highways in the survey now have propagation proofs. Of the 256 rules, 12 have proofs excluding a highway and 197 remain unresolved. These seven were the last reports awaiting proof. Every one starts repeating after more than a billion moves.</p>

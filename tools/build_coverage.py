@@ -121,11 +121,12 @@ def build():
             else:
                 replays[word] = (v, path.name + ":" + str(line))
 
-    for line, a in enumerate(records(ROOT / "data/nine/certificates.csv"), 2):
-        word = a["rule"]
-        assert word not in replays and word in reports
-        assert vector(a) == reports[word][0]
-        replays[word] = (vector(a), f"nine/certificates.csv:{line}")
+    for sheet in ("nine", "ten"):
+        for line, a in enumerate(records(ROOT / "data" / sheet / "certificates.csv"), 2):
+            word = a["rule"]
+            assert word not in replays and word in reports
+            assert vector(a) == reports[word][0]
+            replays[word] = (vector(a), f"{sheet}/certificates.csv:{line}")
 
     field = {r["rule"]: vector(r, "period") for r in records(EVIDENCE / "field-highways.csv")}
     positive, negative, by_root, report_root = {}, {}, defaultdict(list), defaultdict(list)

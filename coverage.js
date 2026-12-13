@@ -107,8 +107,8 @@ function renderRecord(r) {
     }
     if (r.replay_ref) {
         const [file, line] = r.replay_ref.split(":");
-        if (file === "nine/certificates.csv") {
-            cite(link("nine.html#" + r.rule, "Exact onsets and physical trace"),
+        if (file === "nine/certificates.csv" || file === "ten/certificates.csv") {
+            cite(link(file.split("/")[0] + ".html#" + r.rule, "Exact onsets and physical trace"),
                  " · ", link("data/" + file, "Replay certificate"), ", line " + fmt(line) + ".");
         } else cite(link("data/shape-review/" + file, "Certified blank-start turns (CSV.gz)"), ", line " + fmt(line) + ".");
     }

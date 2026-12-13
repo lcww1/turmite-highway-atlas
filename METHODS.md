@@ -274,3 +274,11 @@ The literal replay for `LRLRLRRLR` certified the translated future rays at 45,83
 For an undirected edge take the western or southern endpoint (x, y). Its orientation, x modulo 2 and 3x − y identify the edge up to translation by (−2, −6). The only possible shorter lattice translation along this strip is (−1, −3), which flips x parity. Among 153 classes, 142 have a partner and 11 lack one. The verifier checks that result independently by explicit translation across the entire span of the measured period.
 
 Run `python3 -B tools/verify_period512.py --blank` for the two literal walks, numbered replay, archived cycles and spatial test. Omit `--blank` for the saved evidence. [Physical trace](data/traces/LRLRLRRLR.csv) · [Source records](SOURCES.md#period-512)
+
+## Ten-letter reports
+
+The [14 certificates](data/ten/certificates.csv) cover all reports that lacked propagation proofs at length 10 in v1.15.0. Each C++ replay started with the literal L-first word and an empty tape. At the reported path onset plus four periods we verified closure of the pose and equality along every forward ray. Reversal found the last failed comparison for each clock. A second translation check at full onset and the failure of every proper divisor on the heading cycle establish propagation and leastness.
+
+A C11 forward walk independently followed each blank trajectory. The saved windows run from 3,000 moves before the reported path onset through five periods after it, with the endpoint excluded. Both programs agree on the three clocks and all 6,972 departures. This involves about 449 billion moves in total across the two programs. The validated Golly bridge covers up to eight letters.
+
+Run `python3 -B tools/verify_ten.py` to check the saved evidence, digests, coverage links, three published cycles and the generated proof sheet. Add `--blank` to repeat the walks and the volunteer replay. The columns `indexed_drawing` and `indexed_traversal` give representative matches to v1.15.0. The `nine_drawing` column compares the nine-letter proof sheet. A blank cell indicates no match in that comparison. The main shape index expands one drawing at a time, independently of the proof ledger.
