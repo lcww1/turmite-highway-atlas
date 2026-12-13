@@ -160,3 +160,16 @@ The 1,012- and 1,068-move blank-start determinations and their ordered cycles ap
 The exact whole-word mirrors are numbered [393,215](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=393215&fields=1023) and [786,431](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=786431&fields=1023). Both live pages returned HTTP 521. The maps of 27 June 2023, 24 September 2026 and 28 November 2026 give ID 0 on both lines. This records a lack of an assigned highway in those releases. No live search depth is inferred.
 
 The [previously downloaded volunteer data](https://langtonsant.es/downloads.php?lang=en) comprise 1,131,111 descriptors and 3,133,633 histogram rows. No row has the required period, absolute drift (2, 2) and absolute winding (232 or 246), even allowing a common positive integer multiplier. Neither the archived shape-review samples nor [McNamara’s turn archive](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv) matched the new cycles after phase and reflection normalisation. The [review records and file digests](data/single-right/extended/certificates.json) give the scope of this comparison. No universal priority claim follows.
+
+## Eleven-letter reports
+
+All four rules were reported by the [Langton’s Ant Project](https://langtonsant.es/downloads.php?lang=en). Its live numbered pages returned HTTP 521 on 13 December 2026. We used the matching assignments of 27 June 2023, 24 September 2026 and 28 November 2026 with the [archived highway descriptors](data/coverage/evidence/descriptors.csv). The [certificate table](data/eleven/certificates.csv) links the individual records. The turn sequences are fresh reconstructions. The assignments themselves establish earlier rule reports.
+
+| L-first word | Number and archived map row | Highway ID | Period |
+|---|---:|---:|---:|
+| LLLRRLRLRLR | [1,368](data/coverage/evidence/assignments.csv#L1369) | 168 | 236 |
+| LLRLLLRLLLL | [1,979](data/coverage/evidence/assignments.csv#L1980) | 230 | 276 |
+| LLLLRLRLRLL | [1,711](data/coverage/evidence/assignments.csv#L1712) | 215 | 380 |
+| LLLLLLLRRRL | [1,151](data/coverage/evidence/assignments.csv#L1152) | 145 | 620 |
+
+The first two have the 20-edge drawing of `LLRL`. The third matches the 24-edge drawing of `LLLRL`. The last has the same 32-edge drawing as the [268-move example in Tim McNamara’s archive](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv#L60). The equality checks compare repeating edge sets independently of order. [Saved comparison](data/eleven/earlier-268.json)

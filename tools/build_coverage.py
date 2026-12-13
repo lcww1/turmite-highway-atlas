@@ -128,6 +128,12 @@ def build():
             assert vector(a) == reports[word][0]
             replays[word] = (vector(a), f"{sheet}/certificates.csv:{line}")
 
+    for line, a in enumerate(records(ROOT / "data/eleven/certificates.csv"), 2):
+        word = a["rule"]
+        assert word not in replays and literal(int(a["volunteer_number"])) == word
+        assert assigns[number(word)]["november_2026"] == a["highway_id"]
+        replays[word] = (vector(a), f"eleven/certificates.csv:{line}")
+
     field = {r["rule"]: vector(r, "period") for r in records(EVIDENCE / "field-highways.csv")}
     positive, negative, by_root, report_root = {}, {}, defaultdict(list), defaultdict(list)
     for word in words:
