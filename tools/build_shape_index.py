@@ -175,6 +175,7 @@ def group_page(group, additions=None):
                      'Four traversals illustrated before v1.5.0 take 118, 204, 228 and 268 moves per path period. '
                      'The v1.5.0 addition takes 332 moves and advances two cells east and two south. Its 5-, 10- and 15-letter spellings have distinct colour traces. '
                      + link("../index.html#LLLRL","Inspect the period-332 plate") + '.</p></section>')
+        parts.append('<p>'+link("../family24.html","Explore four 332-move orders and the 132 recorded rules on these edges")+'.</p>')
         parts.append('<section id="exceptional"><h2>Three longer rules on these edges</h2>'
                      '<p>The blank-start walks at lengths 65, 143 and 283 take 5,132, 11,372 and 22,572 moves. Each covers the 24 edges of this drawing with a different traversal. '
                      +link("../exceptions.html","Compare the three plates and the 29-right-turn blocks")
@@ -333,6 +334,7 @@ def build():
              +link(long_url,'Compare the 35,592- and 35,156-move highways')+'.</p>',
              '<p class="index-links">'+link("studies.html#geometry","Guided comparisons")+' · '+link("guide.html#drawings","How drawings are grouped")+' · '+link("data/shapes.csv","Drawing table (CSV)")+' · '+link("data/shape-members.csv","Rule and traversal mapping (CSV)")+'</p>',
              '<details class="updates"><summary>Drawing studies and additions by release</summary>',
+             '<p>New study · '+link("family24.html","Four orders, one 24-edge drawing and the length-five entrance")+'</p>',
              '<p>Added in v1.34.0 · '+link("shapes.html?set=short#browse","Eight shorter drawings")+' · '+link("shapes/acf250d4077a893a2357.html#shorter","260 and 264 moves")+' · '+link("shapes/37e7f3c79caeb3787bdb.html#shorter","1,940 and 3,172 moves")+'</p>',
              '<p>Added in v1.33.0 · '+link("shapes.html?set=16#browse","224 drawings from 249 sixteen-letter rules")+' · '+link("shapes.html?set=sheet16#browse","All 434 drawings on the sheet")+' · '+link("shapes/08be7819ff361ee04b69.html#length16","Four walks on 38 edges")+'</p>',
              '<p>Added in v1.31.0 · '+link("shapes.html?set=15#browse","154 drawings from 174 fifteen-letter rules")+' · '+link("shapes.html?set=shared16#browse","61 also found at length sixteen")+' · '+link("shapes/28c5d3d4669e100d41ad.html#long-pair","Compare the two long 14-cell repeats")+'</p>',
@@ -358,6 +360,8 @@ def build():
     sections["single-right.html"] = document("Lengths 17 through 28",
         "Studies", extension_body())
     from exception_study import study
+    from family24 import study as five_study
+    sections["family24.html"] = document("Four ways to take 332 steps", "Studies", five_study())
     sections["exceptions.html"] = document("Three single-right exceptions", "Studies", study())
     sections["shapes.html"] = document("Shape index", "Drawings", "\n".join(parts))
     sections["catalogue/shapes.md"] = ("# Highway shape index\n\n"+intro+" [Illustrated index]("+SITE+"shapes.html) · "

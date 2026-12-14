@@ -61,6 +61,7 @@ def study():
 <script type="application/json" id="classification-data">{json.dumps(info,separators=(',',':'))}</script>
 <script defer src="exceptions.js"></script>
 <h2 id="mechanism">Why the period changes</h2>
+<p>At length five, outside the survey range, <a href="family24.html">LLLRL reaches this same 29-right-turn mechanism</a> from blank. The two blocks take 158 and 174 moves.</p>
 <p>Every four successive left turns trace a square and restore the head’s pose. Divide each run of left turns after a right turn into complete squares plus a remainder. The three adjustable counts in a block determine the next block.</p>
 <div class="sr-scroll" tabindex="0" role="region" aria-label="Two block mechanisms"><table>
 <thead><tr><th>Per block</th><th>Next counts after (<i>a</i>, <i>b</i>, <i>c</i>)</th><th>Squares in two blocks</th><th>Other moves</th><th>Two-block period</th></tr></thead>

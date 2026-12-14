@@ -120,6 +120,14 @@ All 24 pilot cases passed, including the 63,500-move highway. The other 279 pass
 
 [See all seven traces and onset clocks](https://lcww1.github.io/turmite-highway-atlas/nine.html). Each rule had a prior report by Tim McNamara. The blank-start proofs agree with all seven reported path onsets, from 1,535,478,707 to 61,403,828,133 moves. These proofs complete the known nine-letter reports, leaving 197 rules with finite evidence only. [Certificates and sources](data/nine/certificates.csv) · [Reproduction](METHODS.md#nine-letter-reports)
 
+## Four ways to take 332 steps
+
+[Compare the blocks](https://lcww1.github.io/turmite-highway-atlas/family24.html) · [Argument and verification](FAMILY24.md) · [Lean module](data/family-24/CheckFive.lean) · [132 recorded walks](data/family-24/walks.csv)
+
+The blank five-letter rule `LLLRL` reaches the same 29-right-turn construction as lengths 65, 143 and 283. Its blocks take 158 and 174 moves. One of the three other prepared orders takes 166 + 166 moves, yet the two blocks turn in opposite directions on move 72.
+
+For every length <i>n</i> ≥ 5 the construction draws the same 24 edges per spatial repeat. It admits **(<i>n</i> − 4)(<i>n</i> − 3)(<i>n</i> − 1) / 2** traversal orders up to cyclic phase and mirror. This counts the orders available from finite seeds. The blank entrance at length five was checked computationally.
+
 ## Three single-right exceptions
 
 [Compare the three plates](https://lcww1.github.io/turmite-highway-atlas/exceptions.html) · [Look up a length](https://lcww1.github.io/turmite-highway-atlas/exceptions.html#lookup) · [All 683 splits](data/single-right/exceptions/classification.csv) · [Reproduction](METHODS.md#three-single-right-exceptions)
@@ -279,4 +287,4 @@ python3 tools/build_short_highways.py --check
 python3 tools/verify_llrlrl.py --replay ./replay
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.34.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.34.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.35.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.35.0)

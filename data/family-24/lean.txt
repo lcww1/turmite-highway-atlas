@@ -1,0 +1,11 @@
+'AtlasFive.after_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasFive.seeded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasFive.transfer' depends on axioms: [propext, Quot.sound]
+'AtlasFive.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasFive.durations' depends on axioms: [propext, Quot.sound]
+Entry (1083, -1441) support on rays 38, altered forward cell rejected
+Entry (1084, -1442) support on rays 35, altered forward cell rejected
+Entry (1085, -1443) support on rays 38, altered forward cell rejected
+332 departures and the translated endpoint agree
+replaying TurmiteLean.AtlasFive
+replaying TurmiteLean.Highways.SingleRight.SecondHighway

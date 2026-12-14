@@ -168,3 +168,7 @@ All [434 drawings from the sixteen-letter sheet](https://lcww1.github.io/turmite
 ## Closing the shorter gaps
 
 The [ten shorter cards](data/expansion-short/members.csv) give eight additional drawings and two cross-length comparisons. In the nine-letter example LLRLRLRRL the longer walk takes four additional moves. In the eight-letter example LLRRRLRR the longer walk takes 1,232 additional moves. [Verification](METHODS.md#eight-shorter-drawings) · [Sources](SOURCES.md#eight-shorter-drawings)
+
+## One drawing across the second single-right family
+
+For every admissible split of the 29-right-turn construction at every length from five, a finite [33-case comparison](FAMILY24.md#why-all-these-walks-give-one-drawing) gives the 24-edge footprint of `LLLRL`. The [four orders at length five](https://lcww1.github.io/turmite-highway-atlas/family24.html#four) include the observed blank traversal. The prepared seeds are separate experiments and do not add blank-start records or change the index totals.

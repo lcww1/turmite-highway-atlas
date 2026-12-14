@@ -1,0 +1,177 @@
+{
+  "entrance": [
+    {
+      "step": 8817704356,
+      "head": [
+        1084,
+        -1442,
+        2,
+        1
+      ],
+      "nonzero": 46,
+      "sha256": "a6baea99c0521a8eb9932c90a12b7b94388e039646a49a5277236bddd9598921"
+    },
+    {
+      "step": 8817704530,
+      "head": [
+        1085,
+        -1443,
+        2,
+        1
+      ],
+      "nonzero": 60,
+      "sha256": "e9ca10ff67bc93a89273e6212004726b636e467f697b0e41789a54f171924026"
+    },
+    {
+      "step": 8817704862,
+      "head": [
+        1087,
+        -1445,
+        2,
+        1
+      ],
+      "nonzero": 82,
+      "sha256": "0e74b1637d4fdfed468486a54bcaf785fd405e8ce33d5eeb0a50e31e0746c4de"
+    }
+  ],
+  "seed0": [
+    {
+      "step": 158,
+      "head": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "nonzero": 46,
+      "sha256": "7e0df491c7c34b3641e7c684a5e08934ce5cb585f3b362b507510d874d01d16f"
+    },
+    {
+      "step": 332,
+      "head": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "nonzero": 60,
+      "sha256": "e41459d96c635115a98233a6dd7f0ecae8b77bbcd54f721b08b5bb53d39e0b9c"
+    },
+    {
+      "step": 664,
+      "head": [
+        4,
+        4,
+        1,
+        1
+      ],
+      "nonzero": 82,
+      "sha256": "c1d3ec2d8634217f8432eb6a2346379e594f0bcffdf7f4a237a1bf5437a186fb"
+    }
+  ],
+  "seed1": [
+    {
+      "step": 166,
+      "head": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "nonzero": 46,
+      "sha256": "b80095528799587deefd43e10380734c0c8a848fadfac99a0b3cdd05ceea0b76"
+    },
+    {
+      "step": 332,
+      "head": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "nonzero": 60,
+      "sha256": "360999d90c59da632b6c395b36e5c1125a286f03d7e4d9b22b6989dbd9a91b19"
+    },
+    {
+      "step": 664,
+      "head": [
+        4,
+        4,
+        1,
+        1
+      ],
+      "nonzero": 82,
+      "sha256": "a69ceaf33ecd2f40f13f2e5ef4a5d17dda465c2c28b6cbeb1471f196bbd3c3fc"
+    }
+  ],
+  "seed2": [
+    {
+      "step": 174,
+      "head": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "nonzero": 48,
+      "sha256": "611d6c16426143feda0cc16c23f111755ad21d5fc29e1e361f570893b0a8c4e8"
+    },
+    {
+      "step": 332,
+      "head": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "nonzero": 58,
+      "sha256": "a876485411748ca5eb55dce8430662ebde9408b5e58031367fb88d62d6c81e43"
+    },
+    {
+      "step": 664,
+      "head": [
+        4,
+        4,
+        1,
+        1
+      ],
+      "nonzero": 80,
+      "sha256": "2985542dffc5df2d96d490a943360ae745d68879dd38716a3d3ca1e3c4ab9eff"
+    }
+  ],
+  "seed3": [
+    {
+      "step": 182,
+      "head": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "nonzero": 48,
+      "sha256": "78ea80b06cab0e297ec603e140069488102a55610fbb83c186b18a1774f39b19"
+    },
+    {
+      "step": 332,
+      "head": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "nonzero": 58,
+      "sha256": "8f8ff1013060b7b8568c064da2cf84b74aef2f12d762bd3d4d3e20ff5eee4400"
+    },
+    {
+      "step": 664,
+      "head": [
+        4,
+        4,
+        1,
+        1
+      ],
+      "nonzero": 80,
+      "sha256": "8b643986f59186b5e6f0dac0309a1367ab06408f2f6f9119fd443f16d29c79d5"
+    }
+  ]
+}

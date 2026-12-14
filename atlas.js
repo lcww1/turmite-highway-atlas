@@ -67,6 +67,9 @@ function showRule(word) {
         el("proof-note").append(link("data/"+sheet+"/"+word+"-detail.png", "Full-resolution period map"),
             " · ", link(sheet+".html#"+word, "Inspect crossing counts"));
     }
+    if (["LLLRL","LLLRLLLLRL","LLLRLLLLRLLLLRL"].includes(word)) {
+        el("proof-note").append(" ",link("family24.html","Compare the four length-five orders and inspect the blank entrance."));
+    }
     if (word === "LLRLRRLR") {
         el("proof-note").append(" ", link("sweep.html#family", "Compare finite starting colours with least periods 272 + 64k."));
     }
