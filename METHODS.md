@@ -516,3 +516,21 @@ Group the fifteen-letter sheet by the canonical edge identifier. Remove every gr
 Run `python3 tools/verify_expansion15.py` for the membership, witness and comparison checks. Pass `--seeds PATH` to compare the pinned TSV at the cited lines. Run both `python3 tools/verify_fifteen.py --blank` and `python3 tools/verify_sixteen.py --blank` to repeat the dynamical checks and recompute all three compact geometries. Use `python3 tools/build_shape_index.py --check` to compare the generated pages.
 
 The two long fifteen-letter periods and the 1,769,928-move companion use the [compact period format](#reading-a-long-trace) in the corresponding evidence ZIP. For these plates, `tools/render.py` compiles the C++ geometry reader and checks the raster hash. It projects occupied vertices and edge midpoints at their physical coordinates, translates the mask for each successive cycle and marks both endpoints. The linked full-resolution views retain the fine structure.
+
+## Three single-right exceptions
+
+The comparison covers the words with one R in the penultimate position, one ant at (0,0) facing north and all cells initially zero. All clocks measure completed physical moves. Use Python 3 with assertions enabled.
+
+```sh
+python3 tools/verify_exceptions.py
+python3 tools/verify_exceptions.py --blank
+python3 tools/build_shape_index.py --check
+```
+
+The first command checks the hashes of the pinned inputs, both block constructions, signed drift and edge identities for the [683 recorded splits](data/single-right/exceptions/classification.csv). The [608 outstanding rows](data/single-right/exceptions/outstanding.csv) agree with the entrance survey on length, period, physical time and completed right turns. The complement is the scope of the draft’s unconditional finite result. The lookup above length 689 uses the published affine clock 47,448,890,655 + 68,768,320(<i>n</i> − 690) and the two splits (2, 0, <i>n</i> − 6) and (<i>n</i> − 4, <i>n</i> − 4, 0).
+
+For the geometry check only, successive complete left-turn circuits on one square reduce to a single circuit. The reduction preserves every undirected edge and the outgoing pose. It leaves 680 ordinary splits with the 20-edge footprint and three with the 24-edge footprint. At the three exceptions the checker also compares each unshortened physical cycle with the period-332 trace for `LLLRL` in a shared translation cell. It checks exact traversal order, starting pose and clock at the survey’s recorded entrance using the phase relative to full onset.
+
+The second command needs a C11 compiler and a C++17 compiler. It performs two full simulations of each exceptional orbit. They cover over 65 billion moves per implementation. Use the wide tape build for length 283. Both programs accept `-DWIDE_TAPE` for 16-bit cell colours, while their ordinary builds retain one byte per cell. The C++ replay checks equality on all translated forward rays at the supplied witness, moves backwards to the last mismatch for each clock, certifies again at full onset and rules out all proper divisors of the heading cycle. The independent C walk writes the interval from one move before path onset through four periods after full onset, with the final endpoint excluded. Its [windows and traces](data/single-right/exceptions) must match byte for byte. Neither walk skips any moves.
+
+Use `python3 tools/verify_exceptions.py --write` to regenerate the two derived CSVs and `python3 tools/build_shape_index.py` to regenerate the study. Each plate uses `render_trace` in [tools/render.py](tools/render.py) on the physical trace beginning at full onset. The three extra lengths lie outside the short-rule totals. The atlas checks the physical records and their relation to the formal results. It does not repeat the Lean kernel build.

@@ -157,3 +157,9 @@
 #map13[hidden],#large-link[hidden]{display:none}
 #large-link{display:block;margin-block:1em;text-align:center}
 #large-image{background:#f9f9f4;margin-bottom:8px}
+
+#exception-lab .sr-lengths button{white-space:nowrap}
+#exception-lab .sr-lengths label{grid-column:1/-1}
+#exception-lab svg{display:block;margin:6px 0 12px}
+#exception-lab h3{font:600 20px/1.3 system-ui,sans-serif;margin-bottom:4px}
+@media(max-width:760px){#exception-lab .sr-lengths{grid-template-columns:repeat(3,minmax(0,1fr))}}

@@ -108,6 +108,20 @@ All 24 pilot cases passed, including the 63,500-move highway. The other 279 pass
 
 [See all seven traces and onset clocks](https://lcww1.github.io/turmite-highway-atlas/nine.html). Each rule had a prior report by Tim McNamara. The blank-start proofs agree with all seven reported path onsets, from 1,535,478,707 to 61,403,828,133 moves. These proofs complete the known nine-letter reports, leaving 197 rules with finite evidence only. [Certificates and sources](data/nine/certificates.csv) · [Reproduction](METHODS.md#nine-letter-reports)
 
+## Three single-right exceptions
+
+[Compare the three plates](https://lcww1.github.io/turmite-highway-atlas/exceptions.html) · [Look up a length](https://lcww1.github.io/turmite-highway-atlas/exceptions.html#lookup) · [All 683 splits](data/single-right/exceptions/classification.csv) · [Reproduction](METHODS.md#three-single-right-exceptions)
+
+From blank, the rule with <i>n</i> − 2 Ls followed by RL takes the **24-edge drawing of the five-letter LLLRL** at these three lengths. The least period is **80<i>n</i> − 68**. Both independent walks reproduce the earlier [TurmiteLean traces](https://github.com/lcww1/turmite-lean/blob/199f05bdafdbfa1d394fc09fb5afe79b355bbbcd/docs/single_right_blank.md).
+
+| Length | Least period | Path onset | With heading | Full event |
+|---:|---:|---:|---:|---:|
+| [65](https://lcww1.github.io/turmite-highway-atlas/exceptions.html#n65) | 5,132 | 535,616,186 | 535,616,187 | 535,618,062 |
+| [143](https://lcww1.github.io/turmite-highway-atlas/exceptions.html#n143) | 11,372 | 12,884,999,570 | 12,884,999,571 | 12,885,006,365 |
+| [283](https://lcww1.github.io/turmite-highway-atlas/exceptions.html#n283) | 22,572 | 52,119,433,745 | 52,119,433,746 | 52,119,433,750 |
+
+The [14 December draft](https://github.com/lcww1/turmite-lean/blob/199f05bdafdbfa1d394fc09fb5afe79b355bbbcd/docs/single_right_finite.md) proves the least periods at 75 lengths from 7 through 689 and at all lengths from 690 on. The other [608 finite cases](data/single-right/exceptions/outstanding.csv) have computational evidence in the survey. Whether there are further exceptions remains open in that formal development.
+
 ## Beyond length 16
 
 [Compare lengths 17 through 28](https://lcww1.github.io/turmite-highway-atlas/single-right.html). Twenty-two consecutive blank starts at lengths 7–28 reach the same 20-edge drawing with least period **56n − 52**. The latest onset among these remains length 23 at 21,742,120,030 moves.
@@ -253,4 +267,4 @@ python3 tools/build_short_highways.py --check
 python3 tools/verify_llrlrl.py --replay ./replay
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.31.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.31.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.32.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.32.0)

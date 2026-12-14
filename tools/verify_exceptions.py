@@ -1,0 +1,153 @@
+"""Check the 683 recorded splits and the three exceptional single-right highways."""
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+import csv
+from hashlib import sha256
+import io
+from pathlib import Path
+import subprocess
+import tempfile
+
+from build_shape_index import draw_id, digest
+from shape_geometry import DELTAS, edge_pattern, shape_word
+from verify_extensions import ROOT, DATA, block, record, replay, table, window
+from verify_shapes import common_strip_match
+
+HERE = DATA.parent/"exceptions"
+SPECIAL = (65,143,283)
+TRACES = {
+    65: "83b7cceb7e6985c3d808ef888356639f10e2d02149c193a85037bc0f6b50ae29",
+    143:"d316e4a65a1d747f9b7ba796021f503d69f700f5f2fed38b1e2ed9a2a5ef2ccf",
+    283:"582e88fc97fe50c5d4e71b9d2ba6f4d17a1bb832ef8056481996aee9e652a9ab",
+}
+
+
+def read(path, checksum):
+    assert sha256(path.read_bytes()).hexdigest()==checksum
+    with path.open() as f:
+        rows = [{k:int(v) for k,v in r.items()} for r in csv.DictReader(f)]
+    by_n = {r["n"]:r for r in rows}
+    assert len(by_n)==len(rows)
+    return by_n
+
+
+def exceptional(n,triple):
+    m = n-2
+    a,b,c = triple
+    gaps = [0,0,1,2,8,4,4*(m-1),4*(m-1),2,4*(a+2),4*a+2,2,8,4*(b+1),
+            4*b,4*(m-1),1,8,2,1,4*m,4*c,4*c,1,4*(m-1)+2,4*(m-1),0,1,4*m]
+    t = "".join("R"+"L"*gap for gap in gaps)
+    assert len(t)==28*m+8*(a+b+c)+66
+    assert len(t)-4*sum(g//4 for g in gaps)==46
+    return t
+
+
+def blocks(r):
+    n = r["n"]
+    a,b = [tuple(r[k] for k in keys) for keys in ("abc","ABC")]
+    special = n in SPECIAL
+    assert min(a+b)>=0 and a!=b
+    assert tuple(x+y for x,y in zip(a,b))==((n-5,n-4,n-2) if special else (n-2,n-4,n-6))
+    make = exceptional if special else block
+    return make(n,a),make(n,b)
+
+
+def inspect(r,a,reference):
+    n = r["n"]
+    d = HERE/str(n)
+    w = "L"*(n-2)+"RL"
+    item = dict(rule=w,period=a["period"],dx=a["dx"],dy=a["dy"],certified_from=a["witness_step"],
+                path=a["path_start"],pose=a["pose_start"],full=a["full_event_start"])
+    trace,turns = record(item,d/"trace.csv")
+    assert window(item,d,trace)==(item["path"]-1,item["full"]+4*item["period"])
+    assert sha256((d/"trace.csv").read_bytes()).hexdigest()==TRACES[n]
+    assert trace[0]==tuple(a[k] for k in ("x","y","incoming_heading","read"))
+    assert a["rights"]==turns.count("R")==58
+    assert all(a[k]==r[k] for k in ("period","dx","dy"))
+    # Use the exact physical clock of the recorded phase. No alignment search.
+    cycles,phase = divmod(r["step"]-item["full"],item["period"])
+    x,y,h,_ = trace[phase]
+    assert (x+cycles*a["dx"],y+cycles*a["dy"],h)==(r["x"],r["y"],r["heading"])
+    assert turns[phase:]+turns[:phase]=="".join(blocks(r))
+    assert common_strip_match(reference,turns)
+    assert edge_pattern(reference)==edge_pattern(turns)
+    assert len(edge_pattern(turns)[2])==24
+    return item,dict(n=n,path=item["path"],pose=item["pose"],full=item["full"],period=a["period"],
+                     dx=a["dx"],dy=a["dy"],entrance=r["step"],phase=phase,witness=a["witness_step"],
+                     shape_id=draw_id(edge_pattern(turns)),traversal_id=digest(shape_word(turns)),
+                     trace_sha256=TRACES[n],window_sha256=sha256((d/"window.csv").read_bytes()).hexdigest(),
+                     plate_sha256=sha256((d/"plate.png").read_bytes()).hexdigest())
+
+
+def survey():
+    rows = read(DATA/"entrances.csv","53af58efc75b3bdcbeccdc1ecd2f1c3a5f246989b2f9c331752ad3847a835bc8")
+    pending = read(HERE/"outstanding.csv","eea314e7048165834a68281c382ce97d2339f15fe8eb23a76ba7575b85b8d775")
+    assert list(rows)==list(range(7,690)) and len(pending)==608
+    assert set(pending)<set(rows) and not set(pending).intersection(SPECIAL)
+    assert sum(n<65 for n in pending)==51
+    result = []
+    for n,r in rows.items():
+        if n in pending:
+            assert all(r[k]==v for k,v in pending[n].items())
+        first,second = blocks(r)
+        special = n in SPECIAL
+        assert first.count("R")==second.count("R")==r["rights_per_block"]==(29 if special else 21)
+        assert len(first+second)==r["period"]==(80*n-68 if special else 56*n-52)
+        assert first!=second
+        h = r["heading"]
+        x = y = 0
+        small = ""
+        for part in (first,second):
+            # Further complete circuits on the same square add no new edges.
+            for run in part[1:].split("R"):
+                small += "R"+"L"*(len(run)%4+4*(len(run)>=4))
+        for t in small:
+            h = (h+(1 if t=="R" else -1))%4
+            x += DELTAS[h][0]
+            y += DELTAS[h][1]
+        assert (x,y,h)==(r["dx"],r["dy"],r["heading"]),n
+        sid = draw_id(edge_pattern(small))
+        expected = "a4f247deee76e60d0f99" if special else "91bc7006e78512e53b53"
+        assert sid[:20]==expected,(n,sid)
+        result.append(dict(**r,first_moves=len(first),second_moves=len(second),shape_id=sid,
+                           lean_status="outstanding" if n in pending else "verified"))
+    return result
+
+
+def check(blank=False,write=False):
+    rows = survey()
+    onsets = read(HERE/"exception_onsets.csv","3d43216e6bf4a46db9947279b206162db870e1b0dc4f2c47ecdf2ae451aa0108")
+    assert tuple(onsets)==SPECIAL
+    reference = "".join("LLLRL"[r[-1]] for r in table(ROOT/"data/traces/LLLRL.csv"))
+    items,records = zip(*(inspect(rows[n-7],onsets[n],reference) for n in SPECIAL))
+    assert len({r["traversal_id"] for r in records})==3
+    for name,values in (("classification",rows),("certificates",records)):
+        text = io.StringIO()
+        writer = csv.DictWriter(text,fieldnames=list(values[0]),lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(values)
+        path = HERE/(name+".csv")
+        if write:
+            path.write_text(text.getvalue())
+        assert path.read_text()==text.getvalue()
+    if blank:
+        with tempfile.TemporaryDirectory() as folder:
+            tmp = Path(folder)
+            for compiler,std,source,name in (("cc","c11","check_window.c","forward"),("c++","c++17","replay.cpp","replay")):
+                subprocess.run([compiler,"-O3","-DWIDE_TAPE","-std="+std,ROOT/"tools"/source,"-o",tmp/name],check=True)
+            with ThreadPoolExecutor(max_workers=3) as pool:
+                tasks = [pool.submit(replay,a,HERE/str(n),tmp) for a,n in zip(items,SPECIAL)]
+                for n,task in zip(SPECIAL,tasks):
+                    task.result()
+                    print("Both literal replays agree at length",n,flush=True)
+
+
+if __name__=="__main__":
+    if not __debug__:
+        raise SystemExit("Use Python with assertions enabled.")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--blank",action="store_true",help="Repeat both walks from blank at all three lengths.")
+    parser.add_argument("--write",action="store_true",help="Rebuild the classification and certificate tables.")
+    args = parser.parse_args()
+    check(args.blank,args.write)
+    print("683 splits, 75 formal cases, 608 outstanding, 3 exceptional periods and the 24-edge match checked.")

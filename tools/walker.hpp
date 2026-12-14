@@ -11,6 +11,13 @@
 #include <string>
 #include <vector>
 
+#ifdef WIDE_TAPE
+using Colour = std::uint16_t;
+constexpr int colour_limit = 283;
+#else
+using Colour = std::uint8_t;
+constexpr int colour_limit = 255;
+#endif
 using Step = std::int64_t;
 constexpr int side = 32768;
 constexpr int middle = side / 2;
@@ -21,7 +28,7 @@ struct Pose {
 };
 struct Sample {
     Pose pose;
-    unsigned char read;
+    Colour read;
 };
 int x(int cell) { return cell % side - middle; }
 int y(int cell) { return cell / side - middle; }
@@ -32,10 +39,10 @@ int shifted(int cell, int dx, int dy) {
 }
 
 class Walker {
-    std::unique_ptr<unsigned char,decltype(&std::free)> tape{
-        static_cast<unsigned char*>(std::calloc(size_t(side)*side, 1)), std::free};
-    std::array<int,256> turn{};
-    std::array<unsigned char,256> next{}, previous{};
+    std::unique_ptr<Colour,decltype(&std::free)> tape{
+        static_cast<Colour*>(std::calloc(size_t(side)*side, sizeof(Colour))), std::free};
+    std::array<int,colour_limit> turn{};
+    std::array<Colour,colour_limit> next{}, previous{};
     void move_unchecked() {
         auto &s = tape.get()[pose.cell];
         pose.heading = (pose.heading + turn[s]) & 3;
@@ -46,15 +53,15 @@ public:
     Pose pose{middle*side+middle,0};
     explicit Walker(const std::string &rule) {
         if (!tape) throw std::bad_alloc();
-        if (rule.empty() || rule.size()>255 || rule.find_first_not_of("LR")!=std::string::npos)
-            throw std::invalid_argument("expected a nonempty uppercase L/R rule of length <=255");
+        if (rule.empty() || rule.size()>colour_limit || rule.find_first_not_of("LR")!=std::string::npos)
+            throw std::invalid_argument("expected a nonempty uppercase L/R rule within tape capacity");
         for (size_t i=0; i<rule.size(); ++i) {
             turn[i] = rule[i]=='R' ? 1 : 3;
             next[i] = (i+1)%rule.size();
             previous[next[i]] = i;
         }
     }
-    unsigned char at(int cell) const { return cell<0 ? 0 : tape.get()[cell]; }
+    Colour at(int cell) const { return cell<0 ? 0 : tape.get()[cell]; }
     void advance(Step count) {
         while (count>0) {
             int margin = std::min({middle+x(pose.cell),middle-1-x(pose.cell),
@@ -76,7 +83,7 @@ public:
     // Prove W_after(z+D) = W_before(z) on the union of all forward
     // rays through this period. Induction then supplies every translated copy.
     std::vector<Sample> certify(int p, int dx, int dy) {
-        std::map<int,unsigned char> before;
+        std::map<int,Colour> before;
         std::vector<Sample> trace;
         for (int i=0; i<p; ++i) {
             trace.push_back(sample());

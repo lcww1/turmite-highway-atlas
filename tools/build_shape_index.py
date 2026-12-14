@@ -169,6 +169,10 @@ def group_page(group, additions=None):
                      'Four traversals illustrated before v1.5.0 take 118, 204, 228 and 268 moves per path period. '
                      'The v1.5.0 addition takes 332 moves and advances two cells east and two south. Its 5-, 10- and 15-letter spellings have distinct colour traces. '
                      + link("../index.html#LLLRL","Inspect the period-332 plate") + '.</p></section>')
+        parts.append('<section id="exceptional"><h2>Three longer rules on these edges</h2>'
+                     '<p>The blank-start walks at lengths 65, 143 and 283 take 5,132, 11,372 and 22,572 moves. Each covers the 24 edges of this drawing with a different traversal. '
+                     +link("../exceptions.html","Compare the three plates and the 29-right-turn blocks")
+                     +'. These longer words are outside the catalogue totals above.</p></section>')
     if group["id"] == "91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0":
         pair = [r for r in rules if r["rule"] in ("LLLLLRL", "LLLLLRLLLLLLRL")]
         from single_right import panel
@@ -327,6 +331,8 @@ def build():
     from single_right import extension_body
     sections["single-right.html"] = document("Lengths 17 through 28",
         "Studies", extension_body())
+    from exception_study import study
+    sections["exceptions.html"] = document("Three single-right exceptions", "Studies", study())
     sections["shapes.html"] = document("Shape index", "Drawings", "\n".join(parts))
     sections["catalogue/shapes.md"] = ("# Highway shape index\n\n"+intro+" [Illustrated index]("+SITE+"shapes.html) · "
         +"[Compare the 35,592- and 35,156-move highways]("+SITE+long_url+") · [All rule-to-traversal memberships](../data/shape-members.csv)\n\n"

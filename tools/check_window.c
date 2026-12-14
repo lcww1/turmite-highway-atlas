@@ -6,12 +6,19 @@
 #include <stdint.h>
 #include <inttypes.h>
 #define MID 16384
-static uint8_t field[2*MID][2*MID];
+#ifdef WIDE_TAPE
+typedef uint16_t Colour;
+#define COLOUR_LIMIT 283
+#else
+typedef uint8_t Colour;
+#define COLOUR_LIMIT 255
+#endif
+static Colour field[2*MID][2*MID];
 int main(int argc,char **argv) {
     if (argc!=7) return 2;
     const char *word = argv[1];
     const size_t n = strlen(word);
-    if (!n || n>255 || strspn(word,"LR")!=n) return 2;
+    if (!n || n>COLOUR_LIMIT || strspn(word,"LR")!=n) return 2;
     const int64_t start = atoll(argv[2]), end = atoll(argv[3]), snapshot = atoll(argv[4]);
     if (start<0 || end<=start || end>INT64_C(100000000000) ||
         (snapshot!=-1 && (snapshot<start || snapshot>=end))) return 2;
@@ -28,14 +35,14 @@ int main(int argc,char **argv) {
             printf("step %" PRId64 " head %d %d %d bounds %d %d %d %d\n",step,x,y,h,xmin,ymin,xmax,ymax);
             size_t width=xmax-xmin+1;
             for (int j=ymin;j<=ymax;++j)
-                if (fwrite(&field[j+MID][xmin+MID],1,width,f)!=width) return 5;
+                if (fwrite(&field[j+MID][xmin+MID],sizeof(Colour),width,f)!=width) return 5;
             if (fclose(f)) return 6;
         }
         if(x<xmin)xmin=x;
         if(x>xmax)xmax=x;
         if(y<ymin)ymin=y;
         if(y>ymax)ymax=y;
-        uint8_t *s=&field[y+MID][x+MID];
+        Colour *s=&field[y+MID][x+MID];
         if(step>=start)fprintf(out,"%" PRId64 ",%d,%d,%d,%d\n",step,x,y,h,*s);
         h=(h+(word[*s]=='R' ? 1:3))&3;
         *s=*s+1==n ? 0 : *s+1;

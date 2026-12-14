@@ -58,7 +58,7 @@ def window(a, folder, trace):
 
 
 def replay(a, folder, tmp, snapshot=None):
-    output = tmp/("forward-"+a["rule"])
+    output = tmp/("forward-"+sha256(a["rule"].encode()).hexdigest())
     output.mkdir(exist_ok=True)
     start, end = [table(folder/"window.csv")[i][0] for i in (0,-1)]
     result = subprocess.run([tmp/"replay", a["rule"], *[str(a[k]) for k in
