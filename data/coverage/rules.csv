@@ -8267,7 +8267,7 @@ LRRLRRLRRRRRRL,14,finite,,,,,8265,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRLLLLLLR,14,finite,,,,,8266,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRRLRRRRRRL,14,finite,,,,,8267,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRLLLLLLR,14,finite,,,,,8268,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLLRRLRRRRRRL,14,replay,LRLLRRLRRRRRRL,732,-2,6,8269,572,,fourteen/certificates.csv:565,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLLRRLRRRRRRL,14,atlas,LRLLRRLRRRRRRL,732,-2,6,8269,572,,fourteen/certificates.csv:565,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRLLLLLLR,14,finite,,,,,8270,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRRLRRRRRRL,14,finite,,,,,8271,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRLRLLLLLLR,14,finite,,,,,8272,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -8304,7 +8304,7 @@ LRRRLRRLLLLLLR,14,finite,,,,,8302,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRLLRRRRRRL,14,finite,,,,,8303,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRRRLLLLLLR,14,finite,,,,,8304,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLLRRRRRRL,14,finite,,,,,8305,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLLRRRLLLLLLR,14,replay,LRLLRRRLLLLLLR,2064,-6,-6,8306,570,,fourteen/certificates.csv:604,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLLRRRLLLLLLR,14,atlas,LRLLRRRLLLLLLR,2064,-6,-6,8306,570,,fourteen/certificates.csv:604,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLLRRRRRRL,14,finite,,,,,8307,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLRLRRRLLLLLLR,14,finite,,,,,8308,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLRLLLRRRRRRL,14,finite,,,,,8309,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
@@ -8364,7 +8364,7 @@ LRLRLRLRLLLLLR,14,finite,,,,,8362,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLRLRRRRRL,14,finite,,,,,8363,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRLRLLLLLR,14,replay,LLRRLRLRLLLLLR,292,2,2,8364,588,,fourteen/certificates.csv:470,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRLRRRRRL,14,finite,,,,,8365,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRRRLRLRLLLLLR,14,replay,LRRRLRLRLLLLLR,144,-2,-2,8366,307,,fourteen/certificates.csv:208,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRRRLRLRLLLLLR,14,atlas,LRRRLRLRLLLLLR,144,-2,-2,8366,307,,fourteen/certificates.csv:208,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLLRLRLRRRRRL,14,finite,,,,,8367,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRRLRLLLLLR,14,atlas,LLLLRRLRLLLLLR,58,1,1,8368,568,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRLLRLRRRRRL,14,finite,,,,,8369,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
@@ -8445,7 +8445,7 @@ LLRLLLLLRRRRRL,14,excluded,LLRLLLLLRRRRRL,,,,8443,0,,,,,,east square,416,100000,
 LLRRRRRRLLLLLR,14,finite,,,,,8444,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLLLLLLRRRRRL,14,excluded,LRLLLLLLRRRRRL,,,,8445,0,,,,,,clockwise square,1206,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRLLLLLR,14,finite,,,,,8446,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLLLLLLLRRRRRL,14,replay,LLLLLLLLRRRRRL,3636,6,-6,8447,573,,fourteen/certificates.csv:612,,,,,,100000,100000000,candidate_pending,,0,,,,,,0
+LLLLLLLLRRRRRL,14,atlas,LLLLLLLLRRRRRL,3636,6,-6,8447,573,,fourteen/certificates.csv:612,,,,,,100000,100000000,candidate_pending,,0,,,,,,0
 LLLLLLLLRLLLLR,14,finite,,,,,8448,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLRRRRL,14,finite,,,,,8449,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLLLLR,14,finite,,,,,8450,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -8474,7 +8474,7 @@ LLLRRLLLRLLLLR,14,finite,,,,,8472,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRRRLRRRRL,14,finite,,,,,8473,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLRRLLLRLLLLR,14,finite,,,,,8474,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRRRLRRRRL,14,atlas,LLRLLRRRLRRRRL,18,-1,-1,8475,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLRRRLLLRLLLLR,14,replay,LLRRRLLLRLLLLR,244,0,2,8476,578,,fourteen/certificates.csv:424,,,,,,100000,10000000,completed,,0,,,,,,0
+LLRRRLLLRLLLLR,14,atlas,LLRRRLLLRLLLLR,244,0,2,8476,578,,fourteen/certificates.csv:424,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRRLRRRRL,14,finite,,,,,8477,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLLLRLLLLR,14,finite,,,,,8478,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRRRLRRRRL,14,finite,,,,,8479,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -8594,7 +8594,7 @@ LLLLRLLRRLLLLR,14,finite,,,,,8592,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRRLLRRRRL,14,finite,,,,,8593,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLLRRLLLLR,14,finite,,,,,8594,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRRLLRRRRL,14,finite,,,,,8595,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRLLRRLLLLR,14,replay,LLRLRLLRRLLLLR,312,-2,-2,8596,579,,fourteen/certificates.csv:484,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRLLRRLLLLR,14,atlas,LLRLRLLRRLLLLR,312,-2,-2,8596,579,,fourteen/certificates.csv:484,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRLRRLLRRRRL,14,finite,,,,,8597,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLRRLLLLR,14,finite,,,,,8598,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRLLRRRRL,14,finite,,,,,8599,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -8611,7 +8611,7 @@ LRRRRLRLLRRRRL,14,finite,,,,,8609,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLRRLLLLR,14,excluded,LRLLLRLRRLLLLR,,,,8610,0,,,,,,clockwise square,2600,100000,100000000,completed,,0,,,,,,0
 LLRRRLRLLRRRRL,14,replay,LLRRRLRLLRRRRL,50,1,1,8611,532,,fourteen/certificates.csv:39,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLLRLRRLLLLR,14,atlas,LLRLLRLRRLLLLR,18,-1,-1,8612,5,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LRLRRLRLLRRRRL,14,replay,LRLRRLRLLRRRRL,546,-3,5,8613,591,,fourteen/certificates.csv:548,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLRRLRLLRRRRL,14,atlas,LRLRRLRLLRRRRL,546,-3,5,8613,591,,fourteen/certificates.csv:548,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRLRRLLLLR,14,finite,,,,,8614,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRLRLLRRRRL,14,finite,,,,,8615,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRLRRLLLLR,14,finite,,,,,8616,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -8669,7 +8669,7 @@ LLRLLRLLLRRRRL,14,atlas,LLRLLRLLLRRRRL,18,-1,-1,8667,14,,,,,,,,100000,10000000,c
 LLRRRLRRRLLLLR,14,finite,,,,,8668,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLRLLLRRRRL,14,finite,,,,,8669,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRRRLLLLR,14,finite,,,,,8670,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRLLLRRRRL,14,replay,LLLLLRLLLRRRRL,432,-2,-2,8671,585,,fourteen/certificates.csv:527,,,,,,100000,100000000,candidate_pending,,0,,,,,,0
+LLLLLRLLLRRRRL,14,atlas,LLLLLRLLLRRRRL,432,-2,-2,8671,585,,fourteen/certificates.csv:527,,,,,,100000,100000000,candidate_pending,,0,,,,,,0
 LLLLLRRRRLLLLR,14,finite,,,,,8672,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLLLLRRRRL,14,excluded,LRRRRLLLLRRRRL,,,,8673,0,,,,,,even cyclic runs,,100000,0,excluded,,0,,,,,,0
 LRLLLRRRRLLLLR,14,excluded,LRLLLRRRRLLLLR,,,,8674,0,,,,,,clockwise square,3283,100000,100000000,completed,,0,,,,,,0
@@ -8710,7 +8710,7 @@ LLRLLLLLLRLLLR,14,atlas,LLRLLLLLLRLLLR,396,2,-2,8708,0,,,,,,,,100000,10000000,co
 LRLRRRRRRLRRRL,14,finite,,,,,8709,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLLLLLRLLLR,14,finite,,,,,8710,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LLLRRRRRRLRRRL,14,finite,,,,,8711,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRLLLLLRLLLR,14,replay,LLLRLLLLLRLLLR,496,-4,2,8712,595,,fourteen/certificates.csv:540,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLRLLLLLRLLLR,14,atlas,LLLRLLLLLRLLLR,496,-4,2,8712,595,,fourteen/certificates.csv:540,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRRRRLRRRL,14,finite,,,,,8713,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLLLLRLLLR,14,finite,,,,,8714,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRRRRRLRRRL,14,finite,,,,,8715,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
@@ -8794,7 +8794,7 @@ LLLRRLRLLRLLLR,14,finite,,,,,8792,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRLRRLRRRL,14,finite,,,,,8793,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLRLLRLLLR,14,finite,,,,,8794,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRLRRLRRRL,14,atlas,LLRLLRLRRLRRRL,18,-1,-1,8795,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLRRRLRLLRLLLR,14,replay,LLRRRLRLLRLLLR,6828,-14,-14,8796,593,,fourteen/certificates.csv:616,,,,,,100000,10000000,completed,,0,,,,,,0
+LLRRRLRLLRLLLR,14,atlas,LLRRRLRLLRLLLR,6828,-14,-14,8796,593,,fourteen/certificates.csv:616,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLRRLRRRL,14,finite,,,,,8797,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRLRLLRLLLR,14,finite,,,,,8798,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRLRRRL,14,finite,,,,,8799,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -8885,7 +8885,7 @@ LLRRLLRLRLRRRL,14,finite,,,,,8883,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRRLRLRLLLR,14,finite,,,,,8884,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRLRLRRRL,14,finite,,,,,8885,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLRLRLLLR,14,finite,,,,,8886,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRLLRLRLRRRL,14,replay,LLLRLLRLRLRRRL,972,-10,2,8887,594,,fourteen/certificates.csv:579,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLLRLLRLRLRRRL,14,atlas,LLLRLLRLRLRRRL,972,-10,2,8887,594,,fourteen/certificates.csv:579,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLRRRLRLRLLLR,14,finite,,,,,8888,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLLRLRLRRRL,14,finite,,,,,8889,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRRLRLRLLLR,14,finite,,,,,8890,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -9030,7 +9030,7 @@ LLRLLLRLRRLLLR,14,finite,,,,,9028,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRRLRLLRRRL,14,finite,,,,,9029,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLLRLRRLLLR,14,finite,,,,,9030,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLRRRLRLLRRRL,14,finite,,,,,9031,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRLLRLRRLLLR,14,replay,LLLRLLRLRRLLLR,240,-2,-2,9032,603,,fourteen/certificates.csv:418,,,,,,100000,100000000,candidate_pending,,0,,,,,,0
+LLLRLLRLRRLLLR,14,atlas,LLLRLLRLRRLLLR,240,-2,-2,9032,603,,fourteen/certificates.csv:418,,,,,,100000,100000000,candidate_pending,,0,,,,,,0
 LRRLRRLRLLRRRL,14,finite,,,,,9033,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRLRRLLLR,14,finite,,,,,9034,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRRLRLLRRRL,14,finite,,,,,9035,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -9050,7 +9050,7 @@ LLLRRLRLRRLLLR,14,finite,,,,,9048,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRLRLLRRRL,14,finite,,,,,9049,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLRLRRLLLR,14,finite,,,,,9050,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRLRLLRRRL,14,atlas,LLRLLRLRLLRRRL,18,-1,-1,9051,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLRRRLRLRRLLLR,14,replay,LLRRRLRLRRLLLR,726,-5,-5,9052,600,,fourteen/certificates.csv:563,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRRRLRLRRLLLR,14,atlas,LLRRRLRLRRLLLR,726,-5,-5,9052,600,,fourteen/certificates.csv:563,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLLLRLRLLRRRL,14,finite,,,,,9053,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLRRLLLR,14,finite,,,,,9054,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRLLRRRL,14,finite,,,,,9055,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
@@ -9062,7 +9062,7 @@ LLRLLRRLRRLLLR,14,atlas,LLRLLRRLRRLLLR,18,-1,-1,9060,5,,,,,,,,100000,10000000,ca
 LRLRRLLRLLRRRL,14,finite,,,,,9061,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRRLRRLLLR,14,finite,,,,,9062,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRLLRLLRRRL,14,finite,,,,,9063,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRLRRLRRLLLR,14,replay,LLLRLRRLRRLLLR,270,3,3,9064,601,,fourteen/certificates.csv:452,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLLRLRRLRRLLLR,14,atlas,LLLRLRRLRRLLLR,270,3,3,9064,601,,fourteen/certificates.csv:452,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRLRLLRLLRRRL,14,finite,,,,,9065,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRRLRRLLLR,14,finite,,,,,9066,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LLRLRLLRLLRRRL,14,finite,,,,,9067,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -9091,7 +9091,7 @@ LRRRRRRLLLRRRL,14,finite,,,,,9089,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRRLLLR,14,excluded,LRLLLLLRRRLLLR,,,,9090,0,,,,,,clockwise square,1558,100000,1000000000,completed,,0,,,,,,0
 LLRRRRRLLLRRRL,14,finite,,,,,9091,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLLLRRRLLLR,14,excluded,LLRLLLLRRRLLLR,,,,9092,0,,,,,,east square,591,100000,100000000,completed,,0,,,,,,0
-LRLRRRRLLLRRRL,14,replay,LRLRRRRLLLRRRL,180,-2,-2,9093,606,,fourteen/certificates.csv:296,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRLRRRRLLLRRRL,14,atlas,LRLRRRRLLLRRRL,180,-2,-2,9093,606,,fourteen/certificates.csv:296,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRLLLLRRRLLLR,14,finite,,,,,9094,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLRRRRLLLRRRL,14,finite,,,,,9095,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLLRRRLLLR,14,atlas,LLLRLLLRRRLLLR,52,-2,-2,9096,4,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -9107,7 +9107,7 @@ LRRRLRRLLLRRRL,14,finite,,,,,9105,0,,,,,,,,100000,10000000,completed,100000000,0
 LRLLRLLRRRLLLR,14,finite,,,,,9106,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRRLLLRRRL,14,finite,,,,,9107,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLLRRRLLLR,14,finite,,,,,9108,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLRLRRLLLRRRL,14,replay,LRLRLRRLLLRRRL,218,-3,1,9109,611,,fourteen/certificates.csv:387,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLRLRRLLLRRRL,14,atlas,LRLRLRRLLLRRRL,218,-3,1,9109,611,,fourteen/certificates.csv:387,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLRRRLLLR,14,finite,,,,,9110,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRLLLRRRL,14,finite,,,,,9111,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRLLRRRLLLR,14,finite,,,,,9112,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -9197,7 +9197,7 @@ LLRLRLLLLLRRRL,14,finite,,,,,9195,0,,,,,,,,100000,10000000,completed,100000000,0
 LLRRLRRRRRLLLR,14,finite,,,,,9196,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLLLLLRRRL,14,finite,,,,,9197,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRRRRRLLLR,14,finite,,,,,9198,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLRLLLLLRRRL,14,replay,LLLLRLLLLLRRRL,444,-2,2,9199,613,,fourteen/certificates.csv:531,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLLLRLLLLLRRRL,14,atlas,LLLLRLLLLLRRRL,444,-2,2,9199,613,,fourteen/certificates.csv:531,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLLRRRRRRLLLR,14,finite,,,,,9200,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLLLLLRRRL,14,finite,,,,,9201,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLLRRRRRRLLLR,14,finite,,,,,9202,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -9230,10 +9230,10 @@ LLRRLLLLLLRLLR,14,finite,,,,,9228,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRRRRRLRRL,14,finite,,,,,9229,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLLLLLRLLR,14,finite,,,,,9230,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRRRRRRLRRL,14,finite,,,,,9231,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLRLLLLLRLLR,14,replay,LLLLRLLLLLRLLR,1060,4,-6,9232,622,,fourteen/certificates.csv:581,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRLLLLLRLLR,14,atlas,LLLLRLLLLLRLLR,1060,4,-6,9232,622,,fourteen/certificates.csv:581,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRRRRRLRRL,14,finite,,,,,9233,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLLLLLRLLR,14,finite,,,,,9234,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRRLRRRRRLRRL,14,replay,LLRRLRRRRRLRRL,116,2,0,9235,614,,fourteen/certificates.csv:157,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRRLRRRRRLRRL,14,atlas,LLRRLRRRRRLRRL,116,2,0,9235,614,,fourteen/certificates.csv:157,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLRLLLLLRLLR,14,finite,,,,,9236,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRRRRRLRRL,14,finite,,,,,9237,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLLLRLLR,14,finite,,,,,9238,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -9266,7 +9266,7 @@ LLLLRRLLLLRLLR,14,finite,,,,,9264,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRLRRL,14,finite,,,,,9265,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLRLLR,14,finite,,,,,9266,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRLRRL,14,finite,,,,,9267,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLRLLR,14,replay,LLRLRRLLLLRLLR,264,2,-2,9268,306,,fourteen/certificates.csv:446,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRRLLLLRLLR,14,atlas,LLRLRRLLLLRLLR,264,2,-2,9268,306,,fourteen/certificates.csv:446,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRLLRRRRLRRL,14,finite,,,,,9269,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLLRLLR,14,finite,,,,,9270,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRLRRL,14,finite,,,,,9271,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
@@ -9610,7 +9610,7 @@ LLLRLLLRRLRLLR,14,atlas,LLLRLLLRRLRLLR,52,-2,-2,9608,4,,,,,,,,100000,10000000,ca
 LRRLRRRLLRLRRL,14,finite,,,,,9609,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLLRRLRLLR,14,finite,,,,,9610,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRRRLLRLRRL,14,finite,,,,,9611,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLRRLLLRRLRLLR,14,replay,LLRRLLLRRLRLLR,116,2,0,9612,634,,fourteen/certificates.csv:158,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRRLLLRRLRLLR,14,atlas,LLRRLLLRRLRLLR,116,2,0,9612,634,,fourteen/certificates.csv:158,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLLRRRLLRLRRL,14,finite,,,,,9613,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLLRRLRLLR,14,finite,,,,,9614,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRRRLLRLRRL,14,finite,,,,,9615,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -9640,7 +9640,7 @@ LRRLLRLRRLRLLR,14,finite,,,,,9638,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRLRLLRLRRL,14,finite,,,,,9639,0,,,,,,,,100000,10000000,completed,1000000000,0,,,,,,0
 LLLRLRLRRLRLLR,14,finite,,,,,9640,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLRLLRLRRL,14,finite,,,,,9641,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLRLRLRRLRLLR,14,replay,LRLRLRLRRLRLLR,1132,-12,-8,9642,638,,fourteen/certificates.csv:586,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLRLRLRRLRLLR,14,atlas,LRLRLRLRRLRLLR,1132,-12,-8,9642,638,,fourteen/certificates.csv:586,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLRLLRLRRL,14,finite,,,,,9643,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRLRRLRLLR,14,finite,,,,,9644,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRLLRLRRL,14,finite,,,,,9645,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -9749,7 +9749,7 @@ LLRRLRRRRLLRRL,14,finite,,,,,9747,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLRLRLLLLRRLLR,14,finite,,,,,9748,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLRLRRRRLLRRL,14,finite,,,,,9749,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLLRRLLR,14,finite,,,,,9750,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRLRRRRLLRRL,14,replay,LLLRLRRRRLLRRL,276,2,-2,9751,648,,fourteen/certificates.csv:456,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLRLRRRRLLRRL,14,atlas,LLLRLRRRRLLRRL,276,2,-2,9751,648,,fourteen/certificates.csv:456,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRLLLLRRLLR,14,finite,,,,,9752,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRRRRLLRRL,14,excluded,LRRLLRRRRLLRRL,,,,9753,0,,,,,,even cyclic runs,,100000,0,excluded,,0,,,,,,0
 LRLRRLLLLRRLLR,14,finite,,,,,9754,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -9759,7 +9759,7 @@ LRLLLRRRRLLRRL,14,finite,,,,,9757,0,,,,,,,,100000,10000000,completed,100000000,0
 LRRRRLLLLRRLLR,14,finite,,,,,9758,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLLLRRRRLLRRL,14,excluded,LLLLLRRRRLLRRL,,,,9759,0,,,,,,even cyclic runs,,100000,0,excluded,,0,,,,,,0
 LLLLLRLLLRRLLR,14,finite,,,,,9760,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRRRRLRRRLLRRL,14,replay,LRRRRLRRRLLRRL,576,2,2,9761,646,,fourteen/certificates.csv:555,,,,,,100000,10000000,completed,,0,,,,,,0
+LRRRRLRRRLLRRL,14,atlas,LRRRRLRRRLLRRL,576,2,2,9761,646,,fourteen/certificates.csv:555,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLLLRRLLR,14,finite,,,,,9762,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRRLRRRLLRRL,14,finite,,,,,9763,0,,,,,,,,100000,10000000,completed,1000000000,0,,,,,,0
 LLRLLRLLLRRLLR,14,atlas,LLRLLRLLLRRLLR,18,-1,-1,9764,5,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -9769,7 +9769,7 @@ LLLRRLRRRLLRRL,14,finite,,,,,9767,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRLLLRRLLR,14,finite,,,,,9768,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLRRRLLRRL,14,finite,,,,,9769,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRLLLRRLLR,14,replay,LRLRLRLLLRRLLR,88,-2,2,9770,62,,fourteen/certificates.csv:72,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLRLRLRRRLLRRL,14,replay,LLRLRLRRRLLRRL,814,-9,-3,9771,645,,fourteen/certificates.csv:575,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRLRRRLLRRL,14,atlas,LLRLRLRRRLLRRL,814,-9,-3,9771,645,,fourteen/certificates.csv:575,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRRLRLLLRRLLR,14,replay,LLRRLRLLLRRLLR,42,1,1,9772,63,,fourteen/certificates.csv:10,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLLRLRRRLLRRL,14,finite,,,,,9773,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLLRRLLR,14,finite,,,,,9774,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -9818,7 +9818,7 @@ LLLRRLRLLRRLLR,14,finite,,,,,9816,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRLRRLLRRL,14,finite,,,,,9817,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLRLLRRLLR,14,finite,,,,,9818,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRLRRLLRRL,14,atlas,LLRLLRLRRLLRRL,18,-1,-1,9819,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLRRRLRLLRRLLR,14,replay,LLRRRLRLLRRLLR,386,-7,-7,9820,649,,fourteen/certificates.csv:519,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRRRLRLLRRLLR,14,atlas,LLRRRLRLLRRLLR,386,-7,-7,9820,649,,fourteen/certificates.csv:519,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLLLRLRRLLRRL,14,finite,,,,,9821,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLLRRLLR,14,finite,,,,,9822,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRLLRRL,14,finite,,,,,9823,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -9859,7 +9859,7 @@ LRRRRRRLRLLRRL,14,finite,,,,,9857,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRRLLR,14,excluded,LRLLLLLRLRRLLR,,,,9858,0,,,,,,clockwise square,1353,100000,100000000,completed,,0,,,,,,0
 LLRRRRRLRLLRRL,14,finite,,,,,9859,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLLLRLRRLLR,14,finite,,,,,9860,0,,,,,,,,100000,10000000,completed,,0,4000000000,,,,,0
-LRLRRRRLRLLRRL,14,replay,LRLRRRRLRLLRRL,156,-2,-2,9861,652,,fourteen/certificates.csv:240,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRLRRRRLRLLRRL,14,atlas,LRLRRRRLRLLRRL,156,-2,-2,9861,652,,fourteen/certificates.csv:240,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRLLLLRLRRLLR,14,finite,,,,,9862,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LLLRRRRLRLLRRL,14,finite,,,,,9863,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLLRLRRLLR,14,atlas,LLLRLLLRLRRLLR,52,-2,-2,9864,4,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -10001,7 +10001,7 @@ LLLLRRRRLLLRRL,14,finite,,,,,9999,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRLLLRRRLLR,14,finite,,,,,10000,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRRRLRRRLLLRRL,14,finite,,,,,10001,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLLRLLLRRRLLR,14,finite,,,,,10002,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRRLRRRLLLRRL,14,replay,LLRRLRRRLLLRRL,6112,0,-24,10003,660,,fourteen/certificates.csv:615,,,,,,100000,10000000,completed,,0,,,,,,0
+LLRRLRRRLLLRRL,14,atlas,LLRRLRRRLLLRRL,6112,0,-24,10003,660,,fourteen/certificates.csv:615,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLLLRRRLLR,14,finite,,,,,10004,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRRRLLLRRL,14,finite,,,,,10005,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLRRRLLR,14,finite,,,,,10006,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -10025,7 +10025,7 @@ LLLRRLRRLLLRRL,14,finite,,,,,10023,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRLLRRRLLR,14,finite,,,,,10024,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLRRLLLRRL,14,finite,,,,,10025,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRLLRRRLLR,14,finite,,,,,10026,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRLRRLLLRRL,14,replay,LLRLRLRRLLLRRL,356,2,2,10027,599,,fourteen/certificates.csv:506,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRLRRLLLRRL,14,atlas,LLRLRLRRLLLRRL,356,2,2,10027,599,,fourteen/certificates.csv:506,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRRLRLLRRRLLR,14,finite,,,,,10028,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRRLLLRRL,14,finite,,,,,10029,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLRRRLLR,14,finite,,,,,10030,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -10054,10 +10054,10 @@ LLRLLLRLRRRLLR,14,finite,,,,,10052,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRRLRLLLRRL,14,finite,,,,,10053,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLLRLRRRLLR,14,finite,,,,,10054,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLRRRLRLLLRRL,14,finite,,,,,10055,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRLLRLRRRLLR,14,replay,LLLRLLRLRRRLLR,296,-2,4,10056,664,,fourteen/certificates.csv:476,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLLRLLRLRRRLLR,14,atlas,LLLRLLRLRRRLLR,296,-2,4,10056,664,,fourteen/certificates.csv:476,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRLRRLRLLLRRL,14,finite,,,,,10057,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRLRRRLLR,14,finite,,,,,10058,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLRLLLRRL,14,replay,LLRLRRLRLLLRRL,1300,6,6,10059,665,,fourteen/certificates.csv:600,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRRLRLLLRRL,14,atlas,LLRLRRLRLLLRRL,1300,6,6,10059,665,,fourteen/certificates.csv:600,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRRLLRLRRRLLR,14,finite,,,,,10060,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLRLLLRRL,14,finite,,,,,10061,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRLRRRLLR,14,finite,,,,,10062,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
@@ -10065,7 +10065,7 @@ LLLLRRLRLLLRRL,14,finite,,,,,10063,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRLRLRRRLLR,14,finite,,,,,10064,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLRLLLRRL,14,finite,,,,,10065,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRLRRRLLR,14,finite,,,,,10066,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRRLRLRLLLRRL,14,replay,LLRRLRLRLLLRRL,2942,-15,-15,10067,666,,fourteen/certificates.csv:609,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRRLRLRLLLRRL,14,atlas,LLRRLRLRLLLRRL,2942,-15,-15,10067,666,,fourteen/certificates.csv:609,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLRLRLRRRLLR,14,finite,,,,,10068,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRLRLLLRRL,14,finite,,,,,10069,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLRLRRRLLR,14,finite,,,,,10070,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -10425,7 +10425,7 @@ LLLRLLRLRRRLRL,14,finite,,,,,10423,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRRLRLLLRLR,14,replay,LLLRRRLRLLLRLR,122,-1,1,10424,678,,fourteen/certificates.csv:173,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRLLLRLRRRLRL,14,finite,,,,,10425,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRRLRLLLRLR,14,finite,,,,,10426,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLLLRLRRRLRL,14,replay,LLRLLLRLRRRLRL,660,6,-2,10427,679,,fourteen/certificates.csv:558,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLLLRLRRRLRL,14,atlas,LLRLLLRLRRRLRL,660,6,-2,10427,679,,fourteen/certificates.csv:558,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRRRRLRLLLRLR,14,finite,,,,,10428,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRRRLRL,14,excluded,LRLLLLRLRRRLRL,,,,10429,0,,,,,,clockwise square,1904,100000,100000000,completed,,0,,,,,,0
 LRRRRRLRLLLRLR,14,finite,,,,,10430,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -10458,7 +10458,7 @@ LLLRRLRRLLLRLR,14,finite,,,,,10456,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRLLRRRLRL,14,finite,,,,,10457,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLRRLLLRLR,14,replay,LRLRRLRRLLLRLR,100,-2,2,10458,211,,fourteen/certificates.csv:119,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLLRLLRRRLRL,14,atlas,LLRLLRLLRRRLRL,18,-1,-1,10459,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLRRRLRRLLLRLR,14,replay,LLRRRLRRLLLRLR,140,2,0,10460,686,,fourteen/certificates.csv:202,,,,,,100000,10000000,completed,,0,,,,,,0
+LLRRRLRRLLLRLR,14,atlas,LLRRRLRRLLLRLR,140,2,0,10460,686,,fourteen/certificates.csv:202,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLLRRRLRL,14,finite,,,,,10461,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRRLLLRLR,14,finite,,,,,10462,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLLRRRLRL,14,finite,,,,,10463,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -10537,7 +10537,7 @@ LLLRRLRRLRRLRL,14,finite,,,,,10535,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRLLRLLRLR,14,finite,,,,,10536,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLRRLRRLRL,14,finite,,,,,10537,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRLLRLLRLR,14,finite,,,,,10538,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
-LLRLRLRRLRRLRL,14,replay,LLRLRLRRLRRLRL,176,2,-2,10539,284,,fourteen/certificates.csv:290,,,,,,100000,10000000,completed,,0,,,,,,0
+LLRLRLRRLRRLRL,14,atlas,LLRLRLRRLRRLRL,176,2,-2,10539,284,,fourteen/certificates.csv:290,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRLLRLLRLR,14,finite,,,,,10540,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRRLRRLRL,14,finite,,,,,10541,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLRLLRLR,14,finite,,,,,10542,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -10660,7 +10660,7 @@ LRLLLRLRRLLRLR,14,finite,,,,,10658,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRRLRLLRRLRL,14,replay,LLRRRLRLLRRLRL,100,2,2,10659,690,,fourteen/certificates.csv:120,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLLRLRRLLRLR,14,atlas,LLRLLRLRRLLRLR,18,-1,-1,10660,5,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRRLRLLRRLRL,14,finite,,,,,10661,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRRLLRLRRLLRLR,14,replay,LRRLLRLRRLLRLR,636,6,-6,10662,692,,fourteen/certificates.csv:556,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRRLLRLRRLLRLR,14,atlas,LRRLLRLRRLLRLR,636,6,-6,10662,692,,fourteen/certificates.csv:556,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLRRLRLLRRLRL,14,finite,,,,,10663,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRLRRLLRLR,14,finite,,,,,10664,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLRLLRRLRL,14,finite,,,,,10665,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -10684,7 +10684,7 @@ LRLRRRLRRLLRLR,14,finite,,,,,10682,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLLRLLRRLRL,14,finite,,,,,10683,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLRRRRLRRLLRLR,14,finite,,,,,10684,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLLRRLRL,14,excluded,LRLLLLRLLRRLRL,,,,10685,0,,,,,,clockwise square,1729,100000,100000000,completed,,0,,,,,,0
-LRRRRRLRRLLRLR,14,replay,LRRRRRLRRLLRLR,148,2,-2,10686,694,,fourteen/certificates.csv:218,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRRRRRLRRLLRLR,14,atlas,LRRRRRLRRLLRLR,148,2,-2,10686,694,,fourteen/certificates.csv:218,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLLLLRLLRRLRL,14,finite,,,,,10687,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLRRRLLRLR,14,finite,,,,,10688,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLLRRLRL,14,finite,,,,,10689,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -10706,7 +10706,7 @@ LLLLRLRRRLLRLR,14,finite,,,,,10704,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLLRRLRL,14,finite,,,,,10705,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRRRLLRLR,14,finite,,,,,10706,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRLLLRRLRL,14,repetition,LLRRLRL,42,-1,-1,10707,12,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLRLRLRRRLLRLR,14,replay,LLRLRLRRRLLRLR,806,-3,9,10708,696,,fourteen/certificates.csv:574,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRLRRRLLRLR,14,atlas,LLRLRLRRRLLRLR,806,-3,9,10708,696,,fourteen/certificates.csv:574,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRLRLLLRRLRL,14,replay,LRLRLRLLLRRLRL,88,-2,-2,10709,25,,fourteen/certificates.csv:76,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRLRLRRRLLRLR,14,finite,,,,,10710,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRLLLRRLRL,14,finite,,,,,10711,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -10770,7 +10770,7 @@ LLLLRLLLLRLRLR,14,atlas,LLLLRLLLLRLRLR,68,-2,-2,10768,3,,,,,,,,100000,10000000,c
 LRRRLRRRRLRLRL,14,finite,,,,,10769,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLLLLRLRLR,14,finite,,,,,10770,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRRRRLRLRL,14,finite,,,,,10771,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRLLLLRLRLR,14,replay,LLRLRLLLLRLRLR,220,-2,2,10772,700,,fourteen/certificates.csv:390,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRLLLLRLRLR,14,atlas,LLRLRLLLLRLRLR,220,-2,2,10772,700,,fourteen/certificates.csv:390,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRLRRRRLRLRL,14,finite,,,,,10773,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLLRLRLR,14,finite,,,,,10774,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRRRLRLRL,14,finite,,,,,10775,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -10985,7 +10985,7 @@ LLLRRLLLRLRLRL,14,replay,LLLRRLLLRLRLRL,162,-1,-1,10983,727,,fourteen/certificat
 LLLRLRRRLRLRLR,14,finite,,,,,10984,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLRLRLRL,14,finite,,,,,10985,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLRLRRRLRLRLR,14,finite,,,,,10986,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRLLLRLRLRL,14,replay,LLRLRLLLRLRLRL,292,2,-2,10987,711,,fourteen/certificates.csv:471,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRLLLRLRLRL,14,atlas,LLRLRLLLRLRLRL,292,2,-2,10987,711,,fourteen/certificates.csv:471,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRRLRRRLRLRLR,14,finite,,,,,10988,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLLLRLRLRL,14,finite,,,,,10989,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRRRLRLRLR,14,finite,,,,,10990,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -10997,7 +10997,7 @@ LLRRLLLLRLRLRL,14,finite,,,,,10995,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRRRRLRLRLR,14,finite,,,,,10996,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLLLRLRLRL,14,finite,,,,,10997,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRRRLRLRLR,14,finite,,,,,10998,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRLLLLRLRLRL,14,replay,LLLRLLLLRLRLRL,1234,7,-7,10999,709,,fourteen/certificates.csv:595,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLLRLLLLRLRLRL,14,atlas,LLLRLLLLRLRLRL,1234,7,-7,10999,709,,fourteen/certificates.csv:595,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLRRRRRLRLRLR,14,finite,,,,,11000,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLLLLRLRLRL,14,finite,,,,,11001,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRRRRLRLRLR,14,finite,,,,,11002,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -11078,7 +11078,7 @@ LLRLLLRLRRLRLR,14,finite,,,,,11076,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRRLRLLRLRL,14,finite,,,,,11077,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLLRLRRLRLR,14,finite,,,,,11078,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRRLRLLRLRL,14,finite,,,,,11079,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRLLRLRRLRLR,14,replay,LLLRLLRLRRLRLR,552,-6,-4,11080,716,,fourteen/certificates.csv:549,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLLRLLRLRRLRLR,14,atlas,LLLRLLRLRRLRLR,552,-6,-4,11080,716,,fourteen/certificates.csv:549,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRLRRLRLLRLRL,14,finite,,,,,11081,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRLRRLRLR,14,finite,,,,,11082,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRRLRLLRLRL,14,finite,,,,,11083,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -11098,14 +11098,14 @@ LLLRRLRLRRLRLR,14,finite,,,,,11096,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRLRLLRLRL,14,finite,,,,,11097,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLRLRRLRLR,14,finite,,,,,11098,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRLRLLRLRL,14,atlas,LLRLLRLRLLRLRL,18,-1,-1,11099,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLRRRLRLRRLRLR,14,replay,LLRRRLRLRRLRLR,154,3,-3,11100,717,,fourteen/certificates.csv:239,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRRRLRLRRLRLR,14,atlas,LLRRRLRLRRLRLR,154,3,-3,11100,717,,fourteen/certificates.csv:239,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLLLRLRLLRLRL,14,finite,,,,,11101,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLRRLRLR,14,finite,,,,,11102,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLLLRLRLLRLRL,14,finite,,,,,11103,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRRLRRLRLR,14,finite,,,,,11104,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLLRLLRLRL,14,finite,,,,,11105,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLRRLRLR,14,excluded,LRLLLRRLRRLRLR,,,,11106,0,,,,,,clockwise square,3046,100000,100000000,completed,,0,,,,,,0
-LLRRRLLRLLRLRL,14,replay,LLRRRLLRLLRLRL,292,0,-4,11107,726,,fourteen/certificates.csv:472,,,,,,100000,10000000,completed,,0,,,,,,0
+LLRRRLLRLLRLRL,14,atlas,LLRRRLLRLLRLRL,292,0,-4,11107,726,,fourteen/certificates.csv:472,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRRLRRLRLR,14,atlas,LLRLLRRLRRLRLR,18,-1,-1,11108,5,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRRLLRLLRLRL,14,finite,,,,,11109,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRRLLRRLRRLRLR,14,finite,,,,,11110,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -11155,7 +11155,7 @@ LRRRLRRLLLRLRL,14,finite,,,,,11153,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLLRRRLRLR,14,finite,,,,,11154,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRRLLLRLRL,14,finite,,,,,11155,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLLRRRLRLR,14,finite,,,,,11156,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLRLRRLLLRLRL,14,replay,LRLRLRRLLLRLRL,1260,16,0,11157,722,,fourteen/certificates.csv:598,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRLRLRRLLLRLRL,14,atlas,LRLRLRRLLLRLRL,1260,16,0,11157,722,,fourteen/certificates.csv:598,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRLRLLRRRLRLR,14,finite,,,,,11158,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRLLLRLRL,14,finite,,,,,11159,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRLLRRRLRLR,14,finite,,,,,11160,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -11173,7 +11173,7 @@ LLRRRLRLLLRLRL,14,replay,LLRRRLRLLLRLRL,66,-1,1,11171,723,,fourteen/certificates
 LLRLLRLRRRLRLR,14,atlas,LLRLLRLRRRLRLR,18,-1,-1,11172,5,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRRLRLLLRLRL,14,finite,,,,,11173,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRLRRRLRLR,14,finite,,,,,11174,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRRLRLLLRLRL,14,replay,LLLRRLRLLLRLRL,202,3,3,11175,724,,fourteen/certificates.csv:355,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLLRRLRLLLRLRL,14,atlas,LLLRRLRLLLRLRL,202,3,3,11175,724,,fourteen/certificates.csv:355,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLRLRLRRRLRLR,14,finite,,,,,11176,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRRLRLRLLLRLRL,14,finite,,,,,11177,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRLRRRLRLR,14,finite,,,,,11178,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -11189,7 +11189,7 @@ LLRRLLRLLLRLRL,14,replay,LLRRLLRLLLRLRL,46,-1,1,11187,262,,fourteen/certificates
 LLRLRRLRRRLRLR,14,finite,,,,,11188,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRLLLRLRL,14,finite,,,,,11189,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRRLRRLRRRLRLR,14,finite,,,,,11190,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRLLRLLLRLRL,14,replay,LLLRLLRLLLRLRL,288,-2,-2,11191,736,,fourteen/certificates.csv:467,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLRLLRLLLRLRL,14,atlas,LLLRLLRLLLRLRL,288,-2,-2,11191,736,,fourteen/certificates.csv:467,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRRLRRRLRLR,14,finite,,,,,11192,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLLRLLLRLRL,14,finite,,,,,11193,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRRLRRRLRLR,14,finite,,,,,11194,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -11278,7 +11278,7 @@ LLRRLLLLLLRRLR,14,finite,,,,,11276,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRRRRRLLRL,14,finite,,,,,11277,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLLLLLRRLR,14,finite,,,,,11278,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLLRRRRRRLLRL,14,finite,,,,,11279,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLRLLLLLRRLR,14,replay,LLLLRLLLLLRRLR,324,-2,-2,11280,728,,fourteen/certificates.csv:492,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLLLRLLLLLRRLR,14,atlas,LLLLRLLLLLRRLR,324,-2,-2,11280,728,,fourteen/certificates.csv:492,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRLRRRRRLLRL,14,finite,,,,,11281,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLLLLLRRLR,14,finite,,,,,11282,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRRRRRLLRL,14,finite,,,,,11283,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -11294,7 +11294,7 @@ LLRRRLLLLLRRLR,14,replay,LLRRRLLLLLRRLR,184,-2,-2,11292,730,,fourteen/certificat
 LRLLLRRRRRLLRL,14,excluded,LRLLLRRRRRLLRL,,,,11293,0,,,,,,clockwise square,3346,100000,100000000,completed,,0,,,,,,0
 LRRRRLLLLLRRLR,14,finite,,,,,11294,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRRRRRLLRL,14,finite,,,,,11295,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
-LLLLLRLLLLRRLR,14,replay,LLLLLRLLLLRRLR,4440,-6,6,11296,492378,,fourteen/certificates.csv:613,,,,,,100000,100000000,completed,,0,,,,,,0
+LLLLLRLLLLRRLR,14,atlas,LLLLLRLLLLRRLR,4440,-6,6,11296,492378,,fourteen/certificates.csv:613,,,,,,100000,100000000,completed,,0,,,,,,0
 LRRRRLRRRRLLRL,14,finite,,,,,11297,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLLLLRRLR,14,finite,,,,,11298,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLRRRLRRRRLLRL,14,finite,,,,,11299,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -11318,7 +11318,7 @@ LLRLRRLLLLRRLR,14,finite,,,,,11316,0,,,,,,,,100000,1000000000,completed,,0,,,,,,
 LRLRLLRRRRLLRL,14,finite,,,,,11317,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLLRRLR,14,finite,,,,,11318,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRLLRL,14,finite,,,,,11319,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
-LLLRRRLLLLRRLR,14,replay,LLLRRRLLLLRRLR,1228,-6,-6,11320,732,,fourteen/certificates.csv:592,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLLRRRLLLLRRLR,14,atlas,LLLRRRLLLLRRLR,1228,-6,-6,11320,732,,fourteen/certificates.csv:592,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRLLLRRRRLLRL,14,finite,,,,,11321,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLRRRLLLLRRLR,14,finite,,,,,11322,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLLRRRRLLRL,14,finite,,,,,11323,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -11326,7 +11326,7 @@ LLRRRRLLLLRRLR,14,finite,,,,,11324,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRRRLLRL,14,excluded,LRLLLLRRRRLLRL,,,,11325,0,,,,,,clockwise square,2355,100000,100000000,completed,,0,,,,,,0
 LRRRRRLLLLRRLR,14,finite,,,,,11326,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLRRRRLLRL,14,replay,LLLLLLRRRRLLRL,528,-4,-4,11327,733,,spatial-replays.csv.gz:26,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLLLLLRLLLRRLR,14,replay,LLLLLLRLLLRRLR,878,-5,-5,11328,735,,fourteen/certificates.csv:577,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLLLLLRLLLRRLR,14,atlas,LLLLLLRLLLRRLR,878,-5,-5,11328,735,,fourteen/certificates.csv:577,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRLRRRLLRL,14,finite,,,,,11329,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLLLRRLR,14,finite,,,,,11330,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRRRLRRRLLRL,14,finite,,,,,11331,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -11368,7 +11368,7 @@ LRRLLRRLLLRRLR,14,finite,,,,,11366,0,,,,,,,,100000,10000000,completed,100000000,
 LLLRRLLRRRLLRL,14,finite,,,,,11367,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRLLLRRLR,14,finite,,,,,11368,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLRRRLLRL,14,finite,,,,,11369,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLRLRRLLLRRLR,14,replay,LRLRLRRLLLRRLR,484,0,8,11370,269,,fourteen/certificates.csv:538,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRLRLRRLLLRRLR,14,atlas,LRLRLRRLLLRRLR,484,0,8,11370,269,,fourteen/certificates.csv:538,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLRLLRRRLLRL,14,finite,,,,,11371,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRRLLLRRLR,14,finite,,,,,11372,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLLRRRLLRL,14,finite,,,,,11373,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -11395,7 +11395,7 @@ LRRRRRRLRRLLRL,14,finite,,,,,11393,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLLRRLR,14,finite,,,,,11394,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRRRRLRRLLRL,14,finite,,,,,11395,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLLLRLLRRLR,14,finite,,,,,11396,0,,,,,,,,100000,10000000,completed,,0,4000000000,,,,,0
-LRLRRRRLRRLLRL,14,replay,LRLRRRRLRRLLRL,270,1,3,11397,738,,fourteen/certificates.csv:453,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRLRRRRLRRLLRL,14,atlas,LRLRRRRLRRLLRL,270,1,3,11397,738,,fourteen/certificates.csv:453,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRLLLLRLLRRLR,14,finite,,,,,11398,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRRRLRRLLRL,14,finite,,,,,11399,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLLRLLRRLR,14,atlas,LLLRLLLRLLRRLR,52,-2,-2,11400,4,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -11413,7 +11413,7 @@ LLRRLRRLRRLLRL,14,finite,,,,,11411,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLLRLLRRLR,14,finite,,,,,11412,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRRLRRLLRL,14,finite,,,,,11413,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLRLLRRLR,14,finite,,,,,11414,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRLRRLRRLLRL,14,replay,LLLRLRRLRRLLRL,1184,6,6,11415,739,,fourteen/certificates.csv:589,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLLRLRRLRRLLRL,14,atlas,LLLRLRRLRRLLRL,1184,6,6,11415,739,,fourteen/certificates.csv:589,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLRRLLRLLRRLR,14,finite,,,,,11416,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRRLRRLLRL,14,finite,,,,,11417,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLLRLLRRLR,14,finite,,,,,11418,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -11497,7 +11497,7 @@ LLLRRLLLRRLLRL,14,finite,,,,,11495,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRRLLRRLR,14,finite,,,,,11496,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLRRLLRL,14,finite,,,,,11497,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRRRLLRRLR,14,finite,,,,,11498,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRLLLRRLLRL,14,replay,LLRLRLLLRRLLRL,644,6,-6,11499,745,,fourteen/certificates.csv:557,,,,,,100000,100000000,candidate_pending,,0,,,,,,0
+LLRLRLLLRRLLRL,14,atlas,LLRLRLLLRRLLRL,644,6,-6,11499,745,,fourteen/certificates.csv:557,,,,,,100000,100000000,candidate_pending,,0,,,,,,0
 LLRRLRRRLLRRLR,14,finite,,,,,11500,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLLLRRLLRL,14,finite,,,,,11501,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRRRLLRRLR,14,finite,,,,,11502,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -11714,7 +11714,7 @@ LLLLLLRRRLRRLR,14,finite,,,,,11712,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLLRLLRL,14,finite,,,,,11713,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRRLRRLR,14,excluded,LRLLLLRRRLRRLR,,,,11714,0,,,,,,clockwise square,2313,100000,100000000,completed,,0,,,,,,0
 LLRRRRLLLRLLRL,14,finite,,,,,11715,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLLLRRRLRRLR,14,replay,LLRLLLRRRLRRLR,212,2,2,11716,759,,fourteen/certificates.csv:377,,,,,,100000,10000000,completed,,0,,,,,,0
+LLRLLLRRRLRRLR,14,atlas,LLRLLLRRRLRRLR,212,2,2,11716,759,,fourteen/certificates.csv:377,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRRLLLRLLRL,14,finite,,,,,11717,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLLRRRLRRLR,14,finite,,,,,11718,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRRLLLRLLRL,14,atlas,LLLRRRLLLRLLRL,38,1,1,11719,152,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -11923,7 +11923,7 @@ LRRRLRRLRLLLRL,14,finite,,,,,11921,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLLRLRRRLR,14,finite,,,,,11922,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRRLRLLLRL,14,finite,,,,,11923,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLLRLRRRLR,14,finite,,,,,11924,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLRLRRLRLLLRL,14,replay,LRLRLRRLRLLLRL,1206,3,9,11925,768,,fourteen/certificates.csv:591,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLRLRRLRLLLRL,14,atlas,LRLRLRRLRLLLRL,1206,3,9,11925,768,,fourteen/certificates.csv:591,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLRLRRRLR,14,finite,,,,,11926,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LLLRLRRLRLLLRL,14,finite,,,,,11927,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRLLRLRRRLR,14,finite,,,,,11928,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -11954,7 +11954,7 @@ LLLLRRLRLRRRLR,14,finite,,,,,11952,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRLRLLLRL,14,finite,,,,,11953,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLRLRRRLR,14,finite,,,,,11954,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRLRLLLRL,14,finite,,,,,11955,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLRLRRRLR,14,replay,LLRLRRLRLRRRLR,196,-2,-2,11956,763,,fourteen/certificates.csv:336,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRRLRLRRRLR,14,atlas,LLRLRRLRLRRRLR,196,-2,-2,11956,763,,fourteen/certificates.csv:336,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRLLRLRLLLRL,14,finite,,,,,11957,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLRLRRRLR,14,finite,,,,,11958,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRLRLLLRL,14,finite,,,,,11959,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -12075,7 +12075,7 @@ LRRLRLRRLLLLRL,14,finite,,,,,12073,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLRLRLLRRRRLR,14,finite,,,,,12074,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLRRLLLLRL,14,finite,,,,,12075,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRLLRRRRLR,14,finite,,,,,12076,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLLRLRRLLLLRL,14,replay,LRLLRLRRLLLLRL,260,2,-2,12077,771,,fourteen/certificates.csv:439,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRLLRLRRLLLLRL,14,atlas,LRLLRLRRLLLLRL,260,2,-2,12077,771,,fourteen/certificates.csv:439,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRLRLLRRRRLR,14,finite,,,,,12078,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRLLLLRL,14,finite,,,,,12079,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRRLLRRRRLR,14,finite,,,,,12080,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -12152,7 +12152,7 @@ LRRLRRRLRRRRLR,14,finite,,,,,12150,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLRLLLRLLLLRL,14,atlas,LLLRLLLRLLLLRL,52,-2,-2,12151,44,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLRRRRLRRRRLR,14,finite,,,,,12152,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLLLRLLLLRL,14,finite,,,,,12153,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLRRRRLRRRRLR,14,replay,LRLRRRRLRRRRLR,292,-2,-2,12154,779,,fourteen/certificates.csv:473,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRLRRRRLRRRRLR,14,atlas,LRLRRRRLRRRRLR,292,-2,-2,12154,779,,fourteen/certificates.csv:473,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLLLLRLLLLRL,14,finite,,,,,12155,0,,,,,,,,100000,10000000,completed,,0,4000000000,,,,,0
 LLRRRRRLRRRRLR,14,finite,,,,,12156,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLLLLRL,14,finite,,,,,12157,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -12221,7 +12221,7 @@ LLRLLLRLLLLLRL,14,finite,,,,,12219,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRRRLRRRRRLR,14,finite,,,,,12220,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLLLLLRL,14,finite,,,,,12221,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRRRRRLR,14,finite,,,,,12222,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLLLLLRLLLLLRL,14,replay,LLLLLLRLLLLLRL,554,-3,3,12223,799,,fourteen/certificates.csv:552,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRLLLLLRL,14,atlas,LLLLLLRLLLLLRL,554,-3,3,12223,799,,fourteen/certificates.csv:552,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLRRRRRRLR,14,finite,,,,,12224,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLLLLLRL,14,finite,,,,,12225,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRRRRRLR,14,excluded,LRLLLLRRRRRRLR,,,,12226,0,,,,,,clockwise square,2445,100000,100000000,completed,,0,,,,,,0
@@ -12233,7 +12233,7 @@ LLLRRRLLLLLLRL,14,finite,,,,,12231,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRRRLR,14,finite,,,,,12232,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLLLLRL,14,finite,,,,,12233,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRRRRRLR,14,finite,,,,,12234,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
-LLRLRRLLLLLLRL,14,replay,LLRLRRLLLLLLRL,260,-2,2,12235,771,,fourteen/certificates.csv:441,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRRLLLLLLRL,14,atlas,LLRLRRLLLLLLRL,260,-2,2,12235,771,,fourteen/certificates.csv:441,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRRLLRRRRRRLR,14,finite,,,,,12236,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLLRL,14,finite,,,,,12237,0,,,,,,,,300000000000000,1000000000,completed,,0,,,,,,0
 LRRRLLRRRRRRLR,14,finite,,,,,12238,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
@@ -12317,7 +12317,7 @@ LLRLLRRRRRRRLL,14,atlas,LLRLLRRRRRRRLL,18,-1,-1,12315,14,,,,,,,,100000,10000000,
 LLRRRLLLLLLLRR,14,finite,,,,,12316,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLRRRRRRRLL,14,finite,,,,,12317,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLLLLLLLRR,14,finite,,,,,12318,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRRRRRRLL,14,replay,LLLLLRRRRRRRLL,28224,-60,60,12319,781,,fourteen/certificates.csv:620,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRRRRRRLL,14,atlas,LLLLLRRRRRRRLL,28224,-60,60,12319,781,,fourteen/certificates.csv:620,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLLLLLLRR,14,finite,,,,,12320,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRRRRRRLL,14,finite,,,,,12321,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLLLLLLRR,14,excluded,LRLLLRLLLLLLRR,,,,12322,0,,,,,,clockwise square,2487,100000,100000000,completed,,0,,,,,,0
@@ -12338,7 +12338,7 @@ LLLLRRLLLLLLRR,14,excluded,LLLLRRLLLLLLRR,,,,12336,0,,,,,,even cyclic runs,,1000
 LRRRLLRRRRRRLL,14,finite,,,,,12337,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLLRR,14,finite,,,,,12338,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRRRLL,14,excluded,LLRRLLRRRRRRLL,,,,12339,0,,,,,,even cyclic runs,,100000,0,excluded,,0,,,,,,0
-LLRLRRLLLLLLRR,14,replay,LLRLRRLLLLLLRR,552,2,2,12340,782,,fourteen/certificates.csv:550,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRRLLLLLLRR,14,atlas,LLRLRRLLLLLLRR,552,2,2,12340,782,,fourteen/certificates.csv:550,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRLLRRRRRRLL,14,finite,,,,,12341,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRRLRRLLLLLLRR,14,finite,,,,,12342,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRRRLL,14,finite,,,,,12343,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
@@ -12460,7 +12460,7 @@ LRLRLRLRLLLLRR,14,finite,,,,,12458,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLRLRRRRLL,14,finite,,,,,12459,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRLRLLLLRR,14,finite,,,,,12460,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLRLRLRRRRLL,14,finite,,,,,12461,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRRRLRLRLLLLRR,14,replay,LRRRLRLRLLLLRR,196,-2,-2,12462,789,,fourteen/certificates.csv:338,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRRRLRLRLLLLRR,14,atlas,LRRRLRLRLLLLRR,196,-2,-2,12462,789,,fourteen/certificates.csv:338,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLLRLRLRRRRLL,14,finite,,,,,12463,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRRLRLLLLRR,14,finite,,,,,12464,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRLRRRRLL,14,finite,,,,,12465,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -12632,7 +12632,7 @@ LRRLRLRLRLLLRR,14,finite,,,,,12630,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRLRLRRRLL,14,finite,,,,,12631,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLRRLRLRLLLRR,14,finite,,,,,12632,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRLRLRRRLL,14,finite,,,,,12633,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLRRLRLRLLLRR,14,replay,LRLRRLRLRLLLRR,1232,10,10,12634,804,,fourteen/certificates.csv:594,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLRRLRLRLLLRR,14,atlas,LRLRRLRLRLLLRR,1232,10,10,12634,804,,fourteen/certificates.csv:594,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRLRLRRRLL,14,atlas,LLRLLRLRLRRRLL,18,-1,-1,12635,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRRRLRLRLLLRR,14,replay,LLRRRLRLRLLLRR,200,-2,-2,12636,795,,fourteen/certificates.csv:352,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLLLRLRLRRRLL,14,finite,,,,,12637,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -12690,7 +12690,7 @@ LLLLRLLRRLLLRR,14,replay,LLLLRLLRRLLLRR,240,-2,-2,12688,801,,fourteen/certificat
 LRRRLRRLLRRRLL,14,finite,,,,,12689,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLLRRLLLRR,14,finite,,,,,12690,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRRLLRRRLL,14,finite,,,,,12691,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRLLRRLLLRR,14,replay,LLRLRLLRRLLLRR,712,2,2,12692,797,,fourteen/certificates.csv:561,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRLLRRLLLRR,14,atlas,LLRLRLLRRLLLRR,712,2,2,12692,797,,fourteen/certificates.csv:561,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRLRRLLRRRLL,14,finite,,,,,12693,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLRRLLLRR,14,finite,,,,,12694,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRLLRRRLL,14,finite,,,,,12695,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -12728,7 +12728,7 @@ LRRLRRLRRLLLRR,14,finite,,,,,12726,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRLLRRRLL,14,finite,,,,,12727,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRRLRRLLLRR,14,finite,,,,,12728,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRRLLLRLLRRRLL,14,finite,,,,,12729,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLRRRLRRLLLRR,14,replay,LRLRRRLRRLLLRR,128,2,-2,12730,800,,fourteen/certificates.csv:185,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRLRRRLRRLLLRR,14,atlas,LRLRRRLRRLLLRR,128,2,-2,12730,800,,fourteen/certificates.csv:185,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLLLRLLRRRLL,14,finite,,,,,12731,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRRRLRRLLLRR,14,finite,,,,,12732,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLLRRRLL,14,excluded,LRLLLLRLLRRRLL,,,,12733,0,,,,,,clockwise square,1732,100000,100000000,completed,,0,,,,,,0
@@ -12756,7 +12756,7 @@ LRLLRLRRRLLLRR,14,finite,,,,,12754,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRLLLRRRLL,14,replay,LLRRLRLLLRRRLL,42,1,-1,12755,12,,fourteen/certificates.csv:14,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLRLRRRLLLRR,14,finite,,,,,12756,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRLLLRRRLL,14,replay,LRLRLRLLLRRRLL,88,2,2,12757,25,,fourteen/certificates.csv:85,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LRRLRLRRRLLLRR,14,replay,LRRLRLRRRLLLRR,1072,6,-6,12758,818,,fourteen/certificates.csv:583,,,,,,100000,10000000,completed,,0,,,,,,0
+LRRLRLRRRLLLRR,14,atlas,LRRLRLRRRLLLRR,1072,6,-6,12758,818,,fourteen/certificates.csv:583,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRLLLRRRLL,14,finite,,,,,12759,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRLRRRLLLRR,14,finite,,,,,12760,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRLLLRRRLL,14,finite,,,,,12761,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -12883,14 +12883,14 @@ LRRRLRLRRLRRLL,14,finite,,,,,12881,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLRLRLLRLLRR,14,finite,,,,,12882,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRLRRLRRLL,14,finite,,,,,12883,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLRLLRLLRR,14,finite,,,,,12884,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLRLRLRRLRRLL,14,replay,LRLRLRLRRLRRLL,1128,-8,12,12885,811,,fourteen/certificates.csv:584,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRLRLRLRRLRRLL,14,atlas,LRLRLRLRRLRRLL,1128,-8,12,12885,811,,fourteen/certificates.csv:584,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRLRLRLLRLLRR,14,finite,,,,,12886,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRLRRLRRLL,14,finite,,,,,12887,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLRRLRLLRLLRR,14,finite,,,,,12888,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRLRRLRRLL,14,finite,,,,,12889,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLRLLRLLRR,14,finite,,,,,12890,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRLRRLRRLL,14,atlas,LLRLLRLRRLRRLL,18,-1,-1,12891,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLRRRLRLLRLLRR,14,replay,LLRRRLRLLRLLRR,466,7,7,12892,812,,fourteen/certificates.csv:533,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRRRLRLLRLLRR,14,atlas,LLRRRLRLLRLLRR,466,7,7,12892,812,,fourteen/certificates.csv:533,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLLLRLRRLRRLL,14,finite,,,,,12893,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLLRLLRR,14,finite,,,,,12894,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRLRRLL,14,finite,,,,,12895,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -12949,7 +12949,7 @@ LLRRLRRLRLRRLL,14,finite,,,,,12947,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLLRLRLLRR,14,finite,,,,,12948,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRRLRLRRLL,14,finite,,,,,12949,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLRLRLLRR,14,finite,,,,,12950,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRLRRLRLRRLL,14,replay,LLLRLRRLRLRRLL,9684,4,-28,12951,838,,fourteen/certificates.csv:619,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLRLRRLRLRRLL,14,atlas,LLLRLRRLRLRRLL,9684,4,-28,12951,838,,fourteen/certificates.csv:619,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRLLRLRLLRR,14,finite,,,,,12952,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRRLLRRLRLRRLL,14,finite,,,,,12953,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLLRLRLLRR,14,finite,,,,,12954,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -13008,7 +13008,7 @@ LRRRLLRRLRLLRR,14,finite,,,,,13006,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRRLLRLRRLL,14,finite,,,,,13007,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRLRLLRR,14,finite,,,,,13008,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLRLRRLL,14,finite,,,,,13009,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLLRLRRLRLLRR,14,replay,LRLLRLRRLRLLRR,212,-2,2,13010,817,,fourteen/certificates.csv:379,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLLRLRRLRLLRR,14,atlas,LRLLRLRRLRLLRR,212,-2,2,13010,817,,fourteen/certificates.csv:379,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRLLRLRRLL,14,finite,,,,,13011,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLRRLRLLRR,14,finite,,,,,13012,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRLLRLRRLL,14,finite,,,,,13013,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -13031,7 +13031,7 @@ LRLRRLLLRLRRLL,14,finite,,,,,13029,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRRRLRLLRR,14,finite,,,,,13030,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRLLLRLRRLL,14,finite,,,,,13031,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRRLRLLRR,14,finite,,,,,13032,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRRLRLLLRLRRLL,14,replay,LRRLRLLLRLRRLL,574,-5,5,13033,825,,fourteen/certificates.csv:554,,,,,,100000,10000000,completed,,0,,,,,,0
+LRRLRLLLRLRRLL,14,atlas,LRRLRLLLRLRRLL,574,-5,5,13033,825,,fourteen/certificates.csv:554,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRRRLRLLRR,14,finite,,,,,13034,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLLLRLRRLL,14,finite,,,,,13035,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRRRLRLLRR,14,finite,,,,,13036,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -13203,7 +13203,7 @@ LRRRLRRLLLRRLL,14,finite,,,,,13201,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLLRRRLLRR,14,finite,,,,,13202,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LLRRLRRLLLRRLL,14,finite,,,,,13203,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLLRRRLLRR,14,finite,,,,,13204,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LRLRLRRLLLRRLL,14,replay,LRLRLRRLLLRRLL,524,0,8,13205,826,,fourteen/certificates.csv:545,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRLRLRRLLLRRLL,14,atlas,LRLRLRRLLLRRLL,524,0,8,13205,826,,fourteen/certificates.csv:545,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRLRLLRRRLLRR,14,finite,,,,,13206,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRLLLRRLL,14,finite,,,,,13207,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRLLRRRLLRR,14,finite,,,,,13208,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -13338,7 +13338,7 @@ LLLRRLLLLLRLRR,14,finite,,,,,13336,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRRRRRLRLL,14,finite,,,,,13337,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLLLLLRLRR,14,finite,,,,,13338,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRRRRRLRLL,14,atlas,LLRLLRRRRRLRLL,18,-1,-1,13339,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLRRRLLLLLRLRR,14,replay,LLRRRLLLLLRLRR,756,-2,2,13340,830,,fourteen/certificates.csv:570,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRRRLLLLLRLRR,14,atlas,LLRRRLLLLLRLRR,756,-2,2,13340,830,,fourteen/certificates.csv:570,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLLLRRRRRLRLL,14,finite,,,,,13341,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRRRRLLLLLRLRR,14,finite,,,,,13342,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRRRRRLRLL,14,finite,,,,,13343,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -13362,7 +13362,7 @@ LLLLRRLLLLRLRR,14,finite,,,,,13360,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRLRLL,14,finite,,,,,13361,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLRLRR,14,finite,,,,,13362,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRLRLL,14,finite,,,,,13363,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLRLRR,14,replay,LLRLRRLLLLRLRR,264,2,-2,13364,306,,fourteen/certificates.csv:448,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRRLLLLRLRR,14,atlas,LLRLRRLLLLRLRR,264,2,-2,13364,306,,fourteen/certificates.csv:448,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRLLRRRRLRLL,14,finite,,,,,13365,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLLRLRR,14,finite,,,,,13366,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLRLLRRRRLRLL,14,finite,,,,,13367,0,,,,,,,,100000,10000000,completed,1000000000,0,,,,,,2
@@ -13416,11 +13416,11 @@ LRRLLRRLLLRLRR,14,finite,,,,,13414,0,,,,,,,,100000,10000000,completed,100000000,
 LLLRRLLRRRLRLL,14,finite,,,,,13415,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRLLLRLRR,14,finite,,,,,13416,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLRRRLRLL,14,finite,,,,,13417,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
-LRLRLRRLLLRLRR,14,replay,LRLRLRRLLLRLRR,472,0,-8,13418,833,,fourteen/certificates.csv:535,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRLRLRRLLLRLRR,14,atlas,LRLRLRRLLLRLRR,472,0,-8,13418,833,,fourteen/certificates.csv:535,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLRLLRRRLRLL,14,finite,,,,,13419,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRRLLLRLRR,14,finite,,,,,13420,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLLRRRLRLL,14,finite,,,,,13421,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRRRLRRLLLRLRR,14,replay,LRRRLRRLLLRLRR,298,-3,3,13422,120,,fourteen/certificates.csv:482,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRRRLRRLLLRLRR,14,atlas,LRRRLRRLLLRLRR,298,-3,3,13422,120,,fourteen/certificates.csv:482,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLLRLLRRRLRLL,14,finite,,,,,13423,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRRRLLLRLRR,14,replay,LLLLRRRLLLRLRR,324,2,2,13424,837,,fourteen/certificates.csv:493,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLLRRRLRLL,14,finite,,,,,13425,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
@@ -13466,7 +13466,7 @@ LLLRRLLRLLRLRR,14,finite,,,,,13464,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRRLRRLRLL,14,finite,,,,,13465,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLLRLLRLRR,14,finite,,,,,13466,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRRLRRLRLL,14,atlas,LLRLLRRLRRLRLL,18,-1,-1,13467,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLRRRLLRLLRLRR,14,replay,LLRRRLLRLLRLRR,272,4,0,13468,839,,fourteen/certificates.csv:454,,,,,,100000,10000000,completed,,0,,,,,,0
+LLRRRLLRLLRLRR,14,atlas,LLRRRLLRLLRLRR,272,4,0,13468,839,,fourteen/certificates.csv:454,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLRRLRLL,14,excluded,LRLLLRRLRRLRLL,,,,13469,0,,,,,,clockwise square,3039,100000,100000000,completed,,0,,,,,,0
 LRRRRLLRLLRLRR,14,finite,,,,,13470,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRRLRRLRLL,14,replay,LLLLLRRLRRLRLL,180,2,2,13471,835,,fourteen/certificates.csv:298,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -13490,7 +13490,7 @@ LLLLRRLRLLRLRR,14,finite,,,,,13488,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRLRRLRLL,14,finite,,,,,13489,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLRLLRLRR,14,finite,,,,,13490,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LLRRLLRLRRLRLL,14,finite,,,,,13491,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLRLLRLRR,14,replay,LLRLRRLRLLRLRR,792,-6,-6,13492,841,,fourteen/certificates.csv:572,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRRLRLLRLRR,14,atlas,LLRLRRLRLLRLRR,792,-6,-6,13492,841,,fourteen/certificates.csv:572,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRLLRLRRLRLL,14,finite,,,,,13493,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLRLLRLRR,14,finite,,,,,13494,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRLRRLRLL,14,finite,,,,,13495,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -13586,7 +13586,7 @@ LLLLRLLLRLRLRR,14,finite,,,,,13584,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRRRLRLRLL,14,finite,,,,,13585,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLLLRLRLRR,14,finite,,,,,13586,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRRRLRLRLL,14,finite,,,,,13587,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRLLLRLRLRR,14,replay,LLRLRLLLRLRLRR,356,2,-2,13588,846,,fourteen/certificates.csv:507,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRLLLRLRLRR,14,atlas,LLRLRLLLRLRLRR,356,2,-2,13588,846,,fourteen/certificates.csv:507,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRLRRRLRLRLL,14,finite,,,,,13589,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLRLRLRR,14,finite,,,,,13590,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRRLRLRLL,14,finite,,,,,13591,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -13749,11 +13749,11 @@ LLRRLLRLLRLRLL,14,replay,LLRRLLRLLRLRLL,58,-1,1,13747,414,,fourteen/certificates
 LLRLRRLRRLRLRR,14,finite,,,,,13748,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRLLRLRLL,14,finite,,,,,13749,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLRRLRLRR,14,finite,,,,,13750,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRLLRLLRLRLL,14,replay,LLLRLLRLLRLRLL,224,-2,-2,13751,855,,fourteen/certificates.csv:398,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLLRLLRLLRLRLL,14,atlas,LLLRLLRLLRLRLL,224,-2,-2,13751,855,,fourteen/certificates.csv:398,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLRRRLRRLRLRR,14,finite,,,,,13752,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLLRLLRLRLL,14,finite,,,,,13753,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLRRRLRRLRLRR,14,replay,LRLRRRLRRLRLRR,144,2,2,13754,854,,fourteen/certificates.csv:213,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLRLLLRLLRLRLL,14,replay,LLRLLLRLLRLRLL,1234,-9,9,13755,867,,fourteen/certificates.csv:596,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLRRRLRRLRLRR,14,atlas,LRLRRRLRRLRLRR,144,2,2,13754,854,,fourteen/certificates.csv:213,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLLLRLLRLRLL,14,atlas,LLRLLLRLLRLRLL,1234,-9,9,13755,867,,fourteen/certificates.csv:596,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRRRLRRLRLRR,14,finite,,,,,13756,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLLRLRLL,14,finite,,,,,13757,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRRLRLRR,14,finite,,,,,13758,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -13880,7 +13880,7 @@ LRRLRRLLLRRLRR,14,finite,,,,,13878,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLRLLRRRLLRLL,14,finite,,,,,13879,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LLLRRRLLLRRLRR,14,atlas,LLLRRRLLLRRLRR,38,1,1,13880,8,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRLLLRRRLLRLL,14,finite,,,,,13881,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LRLRRRLLLRRLRR,14,replay,LRLRRRLLLRRLRR,186,1,3,13882,859,,fourteen/certificates.csv:313,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRLRRRLLLRRLRR,14,atlas,LRLRRRLLLRRLRR,186,1,3,13882,859,,fourteen/certificates.csv:313,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLLLRRRLLRLL,14,finite,,,,,13883,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRRRLLLRRLRR,14,finite,,,,,13884,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRRLLRLL,14,excluded,LRLLLLRRRLLRLL,,,,13885,0,,,,,,clockwise square,2240,100000,100000000,completed,,0,,,,,,0
@@ -13907,14 +13907,14 @@ LRRRLRLRRLLRLL,14,finite,,,,,13905,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRLLRRLRR,14,finite,,,,,13906,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRLRRLLRLL,14,replay,LLRRLRLRRLLRLL,46,1,1,13907,68,,fourteen/certificates.csv:34,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLRLRLLRRLRR,14,finite,,,,,13908,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLRLRLRRLLRLL,14,replay,LRLRLRLRRLLRLL,666,3,-9,13909,862,,fourteen/certificates.csv:559,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRLRLRLRRLLRLL,14,atlas,LRLRLRLRRLLRLL,666,3,-9,13909,862,,fourteen/certificates.csv:559,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRLRLRLLRRLRR,14,finite,,,,,13910,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRLRRLLRLL,14,finite,,,,,13911,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRLRLLRRLRR,14,finite,,,,,13912,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRLRRLLRLL,14,finite,,,,,13913,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLRLLRRLRR,14,finite,,,,,13914,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRLRRLLRLL,14,atlas,LLRLLRLRRLLRLL,18,-1,-1,13915,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLRRRLRLLRRLRR,14,replay,LLRRRLRLLRRLRR,466,-7,7,13916,860,,fourteen/certificates.csv:534,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRRRLRLLRRLRR,14,atlas,LLRRRLRLLRRLRR,466,-7,7,13916,860,,fourteen/certificates.csv:534,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLLLRLRRLLRLL,14,finite,,,,,13917,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLLRRLRR,14,finite,,,,,13918,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRLLRLL,14,finite,,,,,13919,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -14163,7 +14163,7 @@ LRRRLRLRLLLRLL,14,finite,,,,,14161,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRLRRRLRR,14,finite,,,,,14162,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRLRLLLRLL,14,finite,,,,,14163,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLRLRRRLRR,14,finite,,,,,14164,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLRLRLRLLLRLL,14,replay,LRLRLRLRLLLRLL,732,-6,6,14165,870,,fourteen/certificates.csv:566,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRLRLRLRLLLRLL,14,atlas,LRLRLRLRLLLRLL,732,-6,6,14165,870,,fourteen/certificates.csv:566,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRLRLRLRRRLRR,14,finite,,,,,14166,0,,,,,,,,100000,10000000000,completed,,0,,,,,,0
 LLLRLRLRLLLRLL,14,finite,,,,,14167,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRLRLRRRLRR,14,replay,LLLRRLRLRRRLRR,118,1,1,14168,886,,fourteen/certificates.csv:166,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -14200,7 +14200,7 @@ LRRLRRRLRRRLRR,14,finite,,,,,14198,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLLRLLLRLL,14,atlas,LLLRLLLRLLLRLL,52,-2,-2,14199,44,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLRRRRLRRRLRR,14,finite,,,,,14200,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLLLRLLLRLL,14,finite,,,,,14201,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLRRRRLRRRLRR,14,replay,LRLRRRRLRRRLRR,776,6,6,14202,874,,fourteen/certificates.csv:571,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRLRRRRLRRRLRR,14,atlas,LRLRRRRLRRRLRR,776,6,6,14202,874,,fourteen/certificates.csv:571,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLLLLRLLLRLL,14,excluded,LLRLLLLRLLLRLL,,,,14203,0,,,,,,east square,442,100000,100000000,completed,,0,,,,,,0
 LLRRRRRLRRRLRR,14,finite,,,,,14204,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLLLRLL,14,finite,,,,,14205,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -14237,7 +14237,7 @@ LLRLLRRLLLLRLL,14,atlas,LLRLLRRLLLLRLL,18,-1,-1,14235,14,,,,,,,,100000,10000000,
 LLRRRLLRRRRLRR,14,finite,,,,,14236,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLLLLRLL,14,excluded,LRLLLRRLLLLRLL,,,,14237,0,,,,,,clockwise square,2649,100000,100000000,completed,,0,,,,,,0
 LRRRRLLRRRRLRR,14,finite,,,,,14238,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLLLLRLL,14,replay,LLLLLRRLLLLRLL,5164,-10,-10,14239,878,,fourteen/certificates.csv:614,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLLLLRLL,14,atlas,LLLLLRRLLLLRLL,5164,-10,-10,14239,878,,fourteen/certificates.csv:614,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRRRLRR,14,finite,,,,,14240,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLLLLRLL,14,finite,,,,,14241,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLRRRRLRR,14,finite,,,,,14242,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
@@ -14281,7 +14281,7 @@ LLLRRRLLLLLRLL,14,finite,,,,,14279,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRRLRR,14,finite,,,,,14280,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRRLRRLLLLLRLL,14,finite,,,,,14281,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRRRRLRR,14,finite,,,,,14282,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLRLRRLLLLLRLL,14,replay,LLRLRRLLLLLRLL,388,-2,2,14283,879,,fourteen/certificates.csv:520,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRRLLLLLRLL,14,atlas,LLRLRRLLLLLRLL,388,-2,2,14283,879,,fourteen/certificates.csv:520,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRRLLRRRRRLRR,14,finite,,,,,14284,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLRLL,14,finite,,,,,14285,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRLRR,14,finite,,,,,14286,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -14305,7 +14305,7 @@ LLLLLRLLLLLRLL,14,atlas,LLLLLRLLLLLRLL,84,-2,-2,14303,444,,,,,,,,100000,10000000
 LLLLLRRRRRRLRR,14,finite,,,,,14304,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRLLLLLLRLL,14,finite,,,,,14305,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRRRRRLRR,14,excluded,LRLLLRRRRRRLRR,,,,14306,0,,,,,,clockwise square,3365,100000,100000000,completed,,0,,,,,,0
-LLRRRLLLLLLRLL,14,replay,LLRRRLLLLLLRLL,532,-2,-2,14307,882,,fourteen/certificates.csv:546,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRRRLLLLLLRLL,14,atlas,LLRRRLLLLLLRLL,532,-2,-2,14307,882,,fourteen/certificates.csv:546,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLLRRRRRRLRR,14,atlas,LLRLLRRRRRRLRR,18,-1,-1,14308,5,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRRLLLLLLRLL,14,finite,,,,,14309,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRRRRRRLRR,14,finite,,,,,14310,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
@@ -14386,7 +14386,7 @@ LLLLRRLLLLLRRR,14,finite,,,,,14384,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRLLL,14,finite,,,,,14385,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLRRR,14,finite,,,,,14386,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLRRLLRRRRRLLL,14,finite,,,,,14387,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLLRRR,14,replay,LLRLRRLLLLLRRR,328,-2,2,14388,885,,fourteen/certificates.csv:497,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRRLLLLLRRR,14,atlas,LLRLRRLLLLLRRR,328,-2,2,14388,885,,fourteen/certificates.csv:497,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRLLRRRRRLLL,14,finite,,,,,14389,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRRLRRLLLLLRRR,14,finite,,,,,14390,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRRLLL,14,finite,,,,,14391,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
@@ -14399,7 +14399,7 @@ LRLLLLRRRRRLLL,14,finite,,,,,14397,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRRRRRLLLLLRRR,14,finite,,,,,14398,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLLLLRRRRRLLL,14,finite,,,,,14399,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLLLLRRR,14,finite,,,,,14400,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRRRRRLRRRRLLL,14,replay,LRRRRRLRRRRLLL,7006,15,15,14401,887,,fourteen/certificates.csv:617,,,,,,100000,10000000,completed,,0,,,,,,0
+LRRRRRLRRRRLLL,14,atlas,LRRRRRLRRRRLLL,7006,15,15,14401,887,,fourteen/certificates.csv:617,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLLLLRRR,14,finite,,,,,14402,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLRRRRLRRRRLLL,14,finite,,,,,14403,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLLRLLLLRRR,14,finite,,,,,14404,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -14467,7 +14467,7 @@ LRRRRRRLRRRLLL,14,finite,,,,,14465,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLLLRRR,14,excluded,LRLLLLLRLLLRRR,,,,14466,0,,,,,,clockwise square,1231,100000,100000000,completed,,0,,,,,,0
 LLRRRRRLRRRLLL,14,finite,,,,,14467,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLLLRLLLRRR,14,finite,,,,,14468,0,,,,,,,,100000,100000000,completed,,0,4000000000,,,,,0
-LRLRRRRLRRRLLL,14,replay,LRLRRRRLRRRLLL,284,2,-2,14469,888,,fourteen/certificates.csv:465,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRLRRRRLRRRLLL,14,atlas,LRLRRRRLRRRLLL,284,2,-2,14469,888,,fourteen/certificates.csv:465,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRLLLLRLLLRRR,14,finite,,,,,14470,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRRRLRRRLLL,14,finite,,,,,14471,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLLRLLLRRR,14,atlas,LLLRLLLRLLLRRR,52,-2,-2,14472,4,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -14517,7 +14517,7 @@ LLRRLLRLRRRLLL,14,finite,,,,,14515,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRRLRLLLRRR,14,replay,LLRLRRLRLLLRRR,9576,-12,12,14516,492379,,spatial-replays.csv.gz:102,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRLRRRLLL,14,finite,,,,,14517,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLRLLLRRR,14,finite,,,,,14518,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRLLRLRRRLLL,14,replay,LLLRLLRLRRRLLL,384,-4,-2,14519,895,,fourteen/certificates.csv:518,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLLRLLRLRRRLLL,14,atlas,LLLRLLRLRRRLLL,384,-4,-2,14519,895,,fourteen/certificates.csv:518,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLRRRLRLLLRRR,14,finite,,,,,14520,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRRLLLRLRRRLLL,14,finite,,,,,14521,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRRLRLLLRRR,14,finite,,,,,14522,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -14533,7 +14533,7 @@ LLRRRRLLRRRLLL,14,finite,,,,,14531,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLLRRLLLRRR,14,finite,,,,,14532,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRRLLRRRLLL,14,finite,,,,,14533,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLLRRLLLRRR,14,finite,,,,,14534,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
-LLLRRRLLRRRLLL,14,replay,LLLRRRLLRRRLLL,1172,6,-6,14535,897,,fourteen/certificates.csv:588,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLRRRLLRRRLLL,14,atlas,LLLRRRLLRRRLLL,1172,6,-6,14535,897,,fourteen/certificates.csv:588,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRLLLRRR,14,finite,,,,,14536,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRRLRRLLRRRLLL,14,finite,,,,,14537,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRLLLRRR,14,finite,,,,,14538,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -14544,10 +14544,10 @@ LRRRLLRRLLLRRR,14,finite,,,,,14542,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRRLLRRRLLL,14,finite,,,,,14543,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRLLLRRR,14,finite,,,,,14544,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLRRRLLL,14,finite,,,,,14545,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLLRLRRLLLRRR,14,replay,LRLLRLRRLLLRRR,236,2,2,14546,894,,fourteen/certificates.csv:414,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRLLRLRRLLLRRR,14,atlas,LRLLRLRRLLLRRR,236,2,2,14546,894,,fourteen/certificates.csv:414,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRRLRLLRRRLLL,14,finite,,,,,14547,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRLRRLLLRRR,14,replay,LLRLRLRRLLLRRR,260,2,2,14548,896,,fourteen/certificates.csv:443,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLRLRLLRRRLLL,14,replay,LRLRLRLLRRRLLL,208,2,2,14549,902,,fourteen/certificates.csv:368,,,,,,100000,10000000,completed,,0,,,,,,0
+LLRLRLRRLLLRRR,14,atlas,LLRLRLRRLLLRRR,260,2,2,14548,896,,fourteen/certificates.csv:443,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLRLRLLRRRLLL,14,atlas,LRLRLRLLRRRLLL,208,2,2,14549,902,,fourteen/certificates.csv:368,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLRRLLLRRR,14,finite,,,,,14550,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRLLRRRLLL,14,finite,,,,,14551,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRLRRLLLRRR,14,finite,,,,,14552,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -14600,7 +14600,7 @@ LRRLLLLLRLLRRR,14,finite,,,,,14598,0,,,,,,,,100000,10000000,completed,100000000,
 LLLRRRRRLRRLLL,14,finite,,,,,14599,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLLLRLLRRR,14,finite,,,,,14600,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRRRLRRLLL,14,finite,,,,,14601,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLRLLLLRLLRRR,14,replay,LRLRLLLLRLLRRR,200,2,-2,14602,523,,fourteen/certificates.csv:354,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRLRLLLLRLLRRR,14,atlas,LRLRLLLLRLLRRR,200,2,-2,14602,523,,fourteen/certificates.csv:354,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLRRRRLRRLLL,14,finite,,,,,14603,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLRRLLLLRLLRRR,14,finite,,,,,14604,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRRRLRRLLL,14,finite,,,,,14605,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -14635,7 +14635,7 @@ LRRLRLRRLRRLLL,14,finite,,,,,14633,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRLLRLLRRR,14,finite,,,,,14634,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLRLRLRRLRRLLL,14,finite,,,,,14635,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRLLRLLRRR,14,finite,,,,,14636,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLLRLRRLRRLLL,14,replay,LRLLRLRRLRRLLL,260,2,-2,14637,920,,fourteen/certificates.csv:444,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLLRLRRLRRLLL,14,atlas,LRLLRLRRLRRLLL,260,2,-2,14637,920,,fourteen/certificates.csv:444,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLRLLRRR,14,finite,,,,,14638,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRLRRLLL,14,finite,,,,,14639,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRRLLRLLRRR,14,finite,,,,,14640,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -14793,7 +14793,7 @@ LLLRRRLLLRRLLL,14,atlas,LLLRRRLLLRRLLL,38,1,1,14791,152,,,,,,,,100000,10000000,c
 LLLRLLRRRLLRRR,14,finite,,,,,14792,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRRLRRLLLRRLLL,14,finite,,,,,14793,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRRLLRRR,14,finite,,,,,14794,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLRRLLL,14,replay,LLRLRRLLLRRLLL,312,-2,-2,14795,907,,fourteen/certificates.csv:485,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRRLLLRRLLL,14,atlas,LLRLRRLLLRRLLL,312,-2,-2,14795,907,,fourteen/certificates.csv:485,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRRLLRRRLLRRR,14,finite,,,,,14796,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLRRLLL,14,finite,,,,,14797,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRLLRRR,14,finite,,,,,14798,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -14812,7 +14812,7 @@ LRLRRLRRRLLRRR,14,finite,,,,,14810,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRLLLRRLLL,14,atlas,LLRLLRLLLRRLLL,18,-1,-1,14811,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRRRLRRRLLRRR,14,finite,,,,,14812,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLRLLLRRLLL,14,finite,,,,,14813,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRRRRLRRRLLRRR,14,replay,LRRRRLRRRLLRRR,240,-2,2,14814,472,,fourteen/certificates.csv:423,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRRRRLRRRLLRRR,14,atlas,LRRRRLRRRLLRRR,240,-2,2,14814,472,,fourteen/certificates.csv:423,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLLLRLLLRRLLL,14,finite,,,,,14815,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLLLRRRRLLRRR,14,finite,,,,,14816,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLLLLRRLLL,14,excluded,LRRRRLLLLRRLLL,,,,14817,0,,,,,,even cyclic runs,,100000,0,excluded,,0,,,,,,0
@@ -14866,10 +14866,10 @@ LLLLRLLLLRLRRR,14,atlas,LLLLRLLLLRLRRR,68,-2,-2,14864,3,,,,,,,,100000,10000000,c
 LRRRLRRRRLRLLL,14,finite,,,,,14865,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLLLLRLRRR,14,finite,,,,,14866,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRRRRLRLLL,14,finite,,,,,14867,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRLLLLRLRRR,14,replay,LLRLRLLLLRLRRR,264,2,-2,14868,909,,fourteen/certificates.csv:449,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRLLLLRLRRR,14,atlas,LLRLRLLLLRLRRR,264,2,-2,14868,909,,fourteen/certificates.csv:449,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRLRRRRLRLLL,14,finite,,,,,14869,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLLRLRRR,14,finite,,,,,14870,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRLRRRRLRLLL,14,replay,LLLRLRRRRLRLLL,1228,-6,-6,14871,911,,fourteen/certificates.csv:593,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLLRLRRRRLRLLL,14,atlas,LLLRLRRRRLRLLL,1228,-6,-6,14871,911,,fourteen/certificates.csv:593,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLRRLLLLRLRRR,14,finite,,,,,14872,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRRRRLRLLL,14,finite,,,,,14873,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLRRLLLLRLRRR,14,finite,,,,,14874,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -14881,7 +14881,7 @@ LLLLLRRRRLRLLL,14,finite,,,,,14879,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLLLRLRRR,14,finite,,,,,14880,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRRRLRLLL,14,finite,,,,,14881,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLLLRLRRR,14,finite,,,,,14882,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRRRLRRRLRLLL,14,replay,LLRRRLRRRLRLLL,7652,-18,-18,14883,913,,fourteen/certificates.csv:618,,,,,,100000,10000000,completed,,0,,,,,,0
+LLRRRLRRRLRLLL,14,atlas,LLRRRLRRRLRLLL,7652,-18,-18,14883,913,,fourteen/certificates.csv:618,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRLLLRLRRR,14,atlas,LLRLLRLLLRLRRR,18,-1,-1,14884,5,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRRLRRRLRLLL,14,finite,,,,,14885,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRLLLRLRRR,14,finite,,,,,14886,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -14897,7 +14897,7 @@ LLLLRLRRRLRLLL,14,finite,,,,,14895,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRRLLLRLRRR,14,finite,,,,,14896,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRLRLLL,14,finite,,,,,14897,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLRLRRR,14,finite,,,,,14898,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRRLLRRRLRLLL,14,replay,LLRRLLRRRLRLLL,444,-2,2,14899,912,,fourteen/certificates.csv:532,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRRLLRRRLRLLL,14,atlas,LLRRLLRRRLRLLL,444,-2,2,14899,912,,fourteen/certificates.csv:532,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLRRLLLRLRRR,14,replay,LLRLRRLLLRLRRR,296,2,-2,14900,914,,fourteen/certificates.csv:479,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRLLRRRLRLLL,14,finite,,,,,14901,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLRLRRR,14,finite,,,,,14902,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -14931,7 +14931,7 @@ LRRRLRLRRLRLLL,14,finite,,,,,14929,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRLLRLRRR,14,finite,,,,,14930,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRLRRLRLLL,14,finite,,,,,14931,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLRLLRLRRR,14,finite,,,,,14932,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLRLRLRRLRLLL,14,replay,LRLRLRLRRLRLLL,1132,8,-12,14933,918,,fourteen/certificates.csv:587,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLRLRLRRLRLLL,14,atlas,LRLRLRLRRLRLLL,1132,8,-12,14933,918,,fourteen/certificates.csv:587,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLRLLRLRRR,14,finite,,,,,14934,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRLRRLRLLL,14,finite,,,,,14935,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRLRLLRLRRR,14,finite,,,,,14936,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -15009,7 +15009,7 @@ LLLLLRRLRLRLLL,14,finite,,,,,15007,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRLRLRRR,14,finite,,,,,15008,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLRLRLLL,14,finite,,,,,15009,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLRLRLRRR,14,finite,,,,,15010,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRRRLRLRLRLLL,14,replay,LLRRRLRLRLRLLL,726,7,-7,15011,917,,fourteen/certificates.csv:564,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRRRLRLRLRLLL,14,atlas,LLRRRLRLRLRLLL,726,7,-7,15011,917,,fourteen/certificates.csv:564,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLLRLRLRLRRR,14,atlas,LLRLLRLRLRLRRR,18,-1,-1,15012,5,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRRLRLRLRLLL,14,replay,LRLRRLRLRLRLLL,158,3,1,15013,494,,fourteen/certificates.csv:245,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRLRLRLRRR,14,finite,,,,,15014,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -15081,7 +15081,7 @@ LLLRRLLLRLRLLL,14,finite,,,,,15079,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRRLRLRRR,14,finite,,,,,15080,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLRLRLLL,14,finite,,,,,15081,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLRLRRRLRLRRR,14,finite,,,,,15082,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRLLLRLRLLL,14,replay,LLRLRLLLRLRLLL,3164,6,-6,15083,492380,,fourteen/certificates.csv:610,,,,,,100000,100000000,candidate_pending,,0,,,,,,0
+LLRLRLLLRLRLLL,14,atlas,LLRLRLLLRLRLLL,3164,6,-6,15083,492380,,fourteen/certificates.csv:610,,,,,,100000,100000000,candidate_pending,,0,,,,,,0
 LLRRLRRRLRLRRR,14,finite,,,,,15084,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLLLRLRLLL,14,finite,,,,,15085,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRRRLRLRRR,14,finite,,,,,15086,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -15272,7 +15272,7 @@ LRRLLRLRRRLRRR,14,finite,,,,,15270,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRLRLLLRLLL,14,finite,,,,,15271,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRLRRRLRRR,14,finite,,,,,15272,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRRLRLRLLLRLLL,14,finite,,,,,15273,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLRLRLRRRLRRR,14,replay,LRLRLRLRRRLRRR,478,3,5,15274,934,,fourteen/certificates.csv:536,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLRLRLRRRLRRR,14,atlas,LRLRLRLRRRLRRR,478,3,5,15274,934,,fourteen/certificates.csv:536,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLRLLLRLLL,14,finite,,,,,15275,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRLRRRLRRR,14,finite,,,,,15276,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRLLLRLLL,14,finite,,,,,15277,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
@@ -15345,7 +15345,7 @@ LLLLRLLLLLRLLL,14,finite,,,,,15343,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRRRRRRLRRR,14,finite,,,,,15344,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLLLLLRLLL,14,finite,,,,,15345,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRRRRRLRRR,14,finite,,,,,15346,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRRLLLLLLRLLL,14,replay,LLRRLLLLLLRLLL,1832,6,-6,15347,944,,fourteen/certificates.csv:602,,,,,,100000,10000000,completed,,0,,,,,,0
+LLRRLLLLLLRLLL,14,atlas,LLRRLLLLLLRLLL,1832,6,-6,15347,944,,fourteen/certificates.csv:602,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRRRRRRLRRR,14,finite,,,,,15348,0,,,,,,,,100000,10000000000,completed,,0,,,,,,0
 LRLRLLLLLLRLLL,14,finite,,,,,15349,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRRRRRLRRR,14,finite,,,,,15350,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -15410,7 +15410,7 @@ LLLLRRLLLLRRRR,14,excluded,LLLLRRLLLLRRRR,,,,15408,0,,,,,,even cyclic runs,,1000
 LRRRLLRRRRLLLL,14,finite,,,,,15409,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLRRRR,14,finite,,,,,15410,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRLLLL,14,excluded,LLRRLLRRRRLLLL,,,,15411,0,,,,,,even cyclic runs,,100000,0,excluded,,0,,,,,,0
-LLRLRRLLLLRRRR,14,replay,LLRLRRLLLLRRRR,552,-2,2,15412,782,,fourteen/certificates.csv:551,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRRLLLLRRRR,14,atlas,LLRLRRLLLLRRRR,552,-2,2,15412,782,,fourteen/certificates.csv:551,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRLLRRRRLLLL,14,finite,,,,,15413,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLLRRRR,14,finite,,,,,15414,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRLLLL,14,finite,,,,,15415,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
@@ -15422,14 +15422,14 @@ LLRRRRLLLLRRRR,14,excluded,LLRRRRLLLLRRRR,,,,15420,0,,,,,,even cyclic runs,,1000
 LRLLLLRRRRLLLL,14,excluded,LRLLLLRRRRLLLL,,,,15421,0,,,,,,clockwise square,2340,100000,100000000,completed,,0,,,,,,0
 LRRRRRLLLLRRRR,14,finite,,,,,15422,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLRRRRLLLL,14,excluded,LLLLLLRRRRLLLL,,,,15423,0,,,,,,even cyclic runs,,100000,0,excluded,,0,,,,,,0
-LLLLLLRLLLRRRR,14,replay,LLLLLLRLLLRRRR,284,2,-2,15424,939,,fourteen/certificates.csv:466,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLLLLLRLLLRRRR,14,atlas,LLLLLLRLLLRRRR,284,2,-2,15424,939,,fourteen/certificates.csv:466,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRLRRRLLLL,14,finite,,,,,15425,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLLLRRRR,14,finite,,,,,15426,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LLRRRRLRRRLLLL,14,finite,,,,,15427,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLLRLLLRRRR,14,finite,,,,,15428,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRRLRRRLLLL,14,replay,LRLRRRLRRRLLLL,116,2,2,15429,266,,fourteen/certificates.csv:164,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRLLLRLLLRRRR,14,finite,,,,,15430,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRRRLRRRLLLL,14,replay,LLLRRRLRRRLLLL,500,-2,2,15431,938,,fourteen/certificates.csv:542,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLLRRRLRRRLLLL,14,atlas,LLLRRRLRRRLLLL,500,-2,2,15431,938,,fourteen/certificates.csv:542,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLRLLRLLLRRRR,14,finite,,,,,15432,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLRRRLLLL,14,finite,,,,,15433,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRLLLRRRR,14,finite,,,,,15434,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -15444,7 +15444,7 @@ LRLLRLRLLLRRRR,14,finite,,,,,15442,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLRRLRLRRRLLLL,14,finite,,,,,15443,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLRLLLRRRR,14,finite,,,,,15444,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRLRRRLLLL,14,finite,,,,,15445,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRRLRLRLLLRRRR,14,replay,LRRLRLRLLLRRRR,196,2,-2,15446,959,,fourteen/certificates.csv:344,,,,,,100000,10000000,completed,,0,,,,,,0
+LRRLRLRLLLRRRR,14,atlas,LRRLRLRLLLRRRR,196,2,-2,15446,959,,fourteen/certificates.csv:344,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRLRRRLLLL,14,finite,,,,,15447,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRLRLLLRRRR,14,finite,,,,,15448,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRLRRRLLLL,14,finite,,,,,15449,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -15463,12 +15463,12 @@ LRLRRLLRRRLLLL,14,finite,,,,,15461,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRRLLLRRRR,14,finite,,,,,15462,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRLLRRRLLLL,14,finite,,,,,15463,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LLLRLRRLLLRRRR,14,finite,,,,,15464,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRRLRLLRRRLLLL,14,replay,LRRLRLLRRRLLLL,236,-2,2,15465,942,,fourteen/certificates.csv:416,,,,,,100000,100000000,candidate_pending,,0,,,,,,0
-LRLRLRRLLLRRRR,14,replay,LRLRLRRLLLRRRR,218,-1,-3,15466,943,,fourteen/certificates.csv:388,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRRLRLLRRRLLLL,14,atlas,LRRLRLLRRRLLLL,236,-2,2,15465,942,,fourteen/certificates.csv:416,,,,,,100000,100000000,candidate_pending,,0,,,,,,0
+LRLRLRRLLLRRRR,14,atlas,LRLRLRRLLLRRRR,218,-1,-3,15466,943,,fourteen/certificates.csv:388,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLRLLRRRLLLL,14,replay,LLRLRLLRRRLLLL,512,-4,-4,15467,946,,spatial-replays.csv.gz:122,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRRLRRLLLRRRR,14,finite,,,,,15468,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLLRRRLLLL,14,finite,,,,,15469,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRRRLRRLLLRRRR,14,replay,LRRRLRRLLLRRRR,326,3,-3,15470,947,,fourteen/certificates.csv:495,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LRRRLRRLLLRRRR,14,atlas,LRRRLRRLLLRRRR,326,3,-3,15470,947,,fourteen/certificates.csv:495,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLLRLLRRRLLLL,14,finite,,,,,15471,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLLRRRLLLRRRR,14,replay,LLLLRRRLLLRRRR,108,-2,-2,15472,945,,fourteen/certificates.csv:150,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRLLLRRRLLLL,14,finite,,,,,15473,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -15561,7 +15561,7 @@ LLLRRRLLRRLLLL,14,finite,,,,,15559,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLRLLRRLLRRRR,14,finite,,,,,15560,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRRLRRLLRRLLLL,14,finite,,,,,15561,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRLLRRRR,14,finite,,,,,15562,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLRRLLLL,14,replay,LLRLRRLLRRLLLL,296,2,2,15563,956,,fourteen/certificates.csv:481,,,,,,100000,100000000,candidate_pending,,0,,,,,,0
+LLRLRRLLRRLLLL,14,atlas,LLRLRRLLRRLLLL,296,2,2,15563,956,,fourteen/certificates.csv:481,,,,,,100000,100000000,candidate_pending,,0,,,,,,0
 LLRRLLRRLLRRRR,14,excluded,LLRRLLRRLLRRRR,,,,15564,0,,,,,,even cyclic runs,,100000,0,excluded,,0,,,,,,0
 LRLLRRLLRRLLLL,14,finite,,,,,15565,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRLLRRRR,14,finite,,,,,15566,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -15633,7 +15633,7 @@ LLLLRRRRLRLLLL,14,excluded,LLLLRRRRLRLLLL,,,,15631,0,,,,,,widening strip,10,1000
 LLLLRLLLRLRRRR,14,finite,,,,,15632,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRRRLRLLLL,14,finite,,,,,15633,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLLLRLRRRR,14,finite,,,,,15634,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRRLRRRLRLLLL,14,replay,LLRRLRRRLRLLLL,1896,-12,0,15635,951,,fourteen/certificates.csv:603,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRRLRRRLRLLLL,14,atlas,LLRRLRRRLRLLLL,1896,-12,0,15635,951,,fourteen/certificates.csv:603,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLRLLLRLRRRR,14,replay,LLRLRLLLRLRRRR,196,-2,-2,15636,198,,fourteen/certificates.csv:345,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRLRRRLRLLLL,14,finite,,,,,15637,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLRLRRRR,14,finite,,,,,15638,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -15669,7 +15669,7 @@ LLRRLLRRLRLLLL,14,replay,LLRRLLRRLRLLLL,98,1,1,15667,953,,fourteen/certificates.
 LLRLRRLLRLRRRR,14,finite,,,,,15668,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRLRLLLL,14,finite,,,,,15669,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLRLRRRR,14,finite,,,,,15670,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRLLRRLRLLLL,14,replay,LLLRLLRRLRLLLL,2248,2,2,15671,492381,,fourteen/certificates.csv:605,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLLRLLRRLRLLLL,14,atlas,LLLRLLRRLRLLLL,2248,2,2,15671,492381,,fourteen/certificates.csv:605,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLRRRLLRLRRRR,14,atlas,LLLRRRLLRLRRRR,104,2,2,15672,954,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRLLLRRLRLLLL,14,finite,,,,,15673,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLRRRLLRLRRRR,14,finite,,,,,15674,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -15784,7 +15784,7 @@ LRRLLRLRRLRRRR,14,finite,,,,,15782,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRLRLLRLLLL,14,finite,,,,,15783,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRLRRLRRRR,14,finite,,,,,15784,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRRLRLRLLRLLLL,14,finite,,,,,15785,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLRLRLRRLRRRR,14,replay,LRLRLRLRRLRRRR,1128,8,-12,15786,302,,fourteen/certificates.csv:585,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLRLRLRRLRRRR,14,atlas,LRLRLRLRRLRRRR,1128,8,-12,15786,302,,fourteen/certificates.csv:585,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLRLLRLLLL,14,finite,,,,,15787,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLRLRRLRRRR,14,finite,,,,,15788,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRLLRLLLL,14,finite,,,,,15789,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -15801,7 +15801,7 @@ LLLRLLRLLRLLLL,14,replay,LLLRLLRLLRLLLL,212,2,2,15799,292,,fourteen/certificates
 LLLRRRLRRLRRRR,14,finite,,,,,15800,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLLRLLRLLLL,14,finite,,,,,15801,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLRRRLRRLRRRR,14,replay,LRLRRRLRRLRRRR,140,2,2,15802,931,,fourteen/certificates.csv:207,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLRLLLRLLRLLLL,14,replay,LLRLLLRLLRLLLL,742,-5,-5,15803,961,,fourteen/certificates.csv:568,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLLLRLLRLLLL,14,atlas,LLRLLLRLLRLLLL,742,-5,-5,15803,961,,fourteen/certificates.csv:568,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRRRRLRRLRRRR,14,finite,,,,,15804,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLLRLLLL,14,finite,,,,,15805,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRRLRRRR,14,finite,,,,,15806,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -15810,7 +15810,7 @@ LLLLLLRRRLRRRR,14,finite,,,,,15808,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLLRLLLL,14,finite,,,,,15809,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRRLRRRR,14,excluded,LRLLLLRRRLRRRR,,,,15810,0,,,,,,clockwise square,2329,100000,100000000,completed,,0,,,,,,0
 LLRRRRLLLRLLLL,14,finite,,,,,15811,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLLLRRRLRRRR,14,replay,LLRLLLRRRLRRRR,212,-2,-2,15812,759,,fourteen/certificates.csv:381,,,,,,100000,10000000,completed,,0,,,,,,0
+LLRLLLRRRLRRRR,14,atlas,LLRLLLRRRLRRRR,212,-2,-2,15812,759,,fourteen/certificates.csv:381,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRRLLLRLLLL,14,finite,,,,,15813,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLLRRRLRRRR,14,finite,,,,,15814,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRRRLLLRLLLL,14,atlas,LLLRRRLLLRLLLL,38,1,1,15815,152,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -15963,7 +15963,7 @@ LRRLLRLRRLLLLL,14,finite,,,,,15961,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLRLLRRRRR,14,finite,,,,,15962,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRLRRLLLLL,14,atlas,LLRLLRLRRLLLLL,18,-1,-1,15963,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRRRLRLLRRRRR,14,replay,LLRRRLRLLRRRRR,108,-2,-2,15964,965,,fourteen/certificates.csv:152,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LRLLLRLRRLLLLL,14,replay,LRLLLRLRRLLLLL,928,6,6,15965,976,,fourteen/certificates.csv:578,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLLLRLRRLLLLL,14,atlas,LRLLLRLRRLLLLL,928,6,6,15965,976,,fourteen/certificates.csv:578,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLLRRRRR,14,finite,,,,,15966,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRLLLLL,14,replay,LLLLLRLRRLLLLL,1284,4,-4,15967,975,,spatial-replays.csv.gz:132,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRRLLRRRRR,14,finite,,,,,15968,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -15977,7 +15977,7 @@ LLLRRLLRRLLLLL,14,excluded,LLLRRLLRRLLLLL,,,,15975,0,,,,,,even cyclic runs,,1000
 LLLRLRRLLRRRRR,14,finite,,,,,15976,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLRRLLLLL,14,finite,,,,,15977,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRRLLRRRRR,14,replay,LRLRLRRLLRRRRR,180,2,2,15978,967,,fourteen/certificates.csv:305,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRLLRRLLLLL,14,replay,LLRLRLLRRLLLLL,312,-2,-2,15979,309,,fourteen/certificates.csv:486,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLRLLRRLLLLL,14,atlas,LLRLRLLRRLLLLL,312,-2,-2,15979,309,,fourteen/certificates.csv:486,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRRLRRLLRRRRR,14,finite,,,,,15980,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLLRRLLLLL,14,finite,,,,,15981,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRRLLRRRRR,14,finite,,,,,15982,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
@@ -16021,7 +16021,7 @@ LLRRLRRLRLLLLL,14,finite,,,,,16019,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLRLLRLRRRRR,14,finite,,,,,16020,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRRLRLLLLL,14,finite,,,,,16021,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLRLRRRRR,14,finite,,,,,16022,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRLRRLRLLLLL,14,replay,LLLRLRRLRLLLLL,2540,10,2,16023,968,,fourteen/certificates.csv:607,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLLRLRRLRLLLLL,14,atlas,LLLRLRRLRLLLLL,2540,10,2,16023,968,,fourteen/certificates.csv:607,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLLRRLLRLRRRRR,14,finite,,,,,16024,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRRLRLLLLL,14,finite,,,,,16025,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLRRLLRLRRRRR,14,finite,,,,,16026,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
@@ -16225,7 +16225,7 @@ LLLLLRLRLLLLLL,14,finite,,,,,16223,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRRLRRRRRR,14,finite,,,,,16224,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLLRLLLLLL,14,finite,,,,,16225,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLRRRRRR,14,excluded,LRLLLRRLRRRRRR,,,,16226,0,,,,,,clockwise square,3106,100000,100000000,completed,,0,,,,,,0
-LLRRRLLRLLLLLL,14,replay,LLRRRLLRLLLLLL,320,2,-2,16227,978,,fourteen/certificates.csv:489,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRRRLLRLLLLLL,14,atlas,LLRRRLLRLLLLLL,320,2,-2,16227,978,,fourteen/certificates.csv:489,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LLRLLRRLRRRRRR,14,atlas,LLRLLRRLRRRRRR,18,-1,-1,16228,5,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRRLLRLLLLLL,14,finite,,,,,16229,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRRLRRRRRR,14,finite,,,,,16230,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
@@ -16304,7 +16304,7 @@ LRRRLRLRRRRRRR,14,finite,,,,,16302,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRLRLLLLLLL,14,finite,,,,,16303,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRRLRRRRRRR,14,finite,,,,,16304,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRLLLLLLL,14,finite,,,,,16305,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLLRRLRRRRRRR,14,replay,LRLLRRLRRRRRRR,860,2,-6,16306,997,,fourteen/certificates.csv:576,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLLRRLRRRRRRR,14,atlas,LRLLRRLRRRRRRR,860,2,-6,16306,997,,fourteen/certificates.csv:576,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRLLLLLLL,14,replay,LLRRLLRLLLLLLL,274,-3,-3,16307,985,,fourteen/certificates.csv:455,,,,,,100000,100000000,candidate_pending,,0,,,,,,0
 LLRLRRLRRRRRRR,14,finite,,,,,16308,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRLLLLLLL,14,finite,,,,,16309,0,,,,,,,,100000,10000000,completed,,0,,,,,,0

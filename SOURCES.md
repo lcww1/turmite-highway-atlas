@@ -6,7 +6,7 @@ The original 3,254 rule determinations were reviewed on **9 December 2026**. The
 
 | Assessment | Rules | Basis |
 |---|---:|---|
-| Previously reported | 3,388 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
+| Previously reported | 3,520 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
 | Previously reported family | 2 | The literal rule extends a publicly described opening whose later letters never affect the walk. |
 | Repetition of a reported rule | 8 | Repeating a reported five-, seven- or eight-letter turn word gives the same head path. Each literal colour trace has a separate atlas proof. |
 | Earlier escape flag | 1 | The volunteer database recorded an unclassified escape. The present result determines its period and proves propagation. |
@@ -240,3 +240,11 @@ Both records have period zero and both searches end before path onset. All three
 Langton’s Ant Project volunteers reported all 1,174 cases. The [maps](data/coverage/evidence/assignments.csv) of June 2023, September 2026 and November 2026 agree on every assignment. Join the [replays](data/fifteen/certificates.csv) to the [815 distinct source IDs](data/coverage/evidence/descriptors.csv) by highway ID. The 284 edge sets and 863 ordered traversals are counts within this sheet. They carry no priority claim.
 
 The two largest cases are the whole-word mirrors of [31,819](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=31819&fields=1023), highway 1662, and [32,459](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=32459&fields=1023), highway 1684. We checked their reported periods, absolute drifts and winding against the numbered walks. The signed coordinates, exact clocks and edge maps come from the literal blank runs. [Compact records and verification](METHODS.md#reading-a-long-trace)
+
+## The 111 fourteen-letter drawings
+
+Langton’s Ant Project reported all 132 determinations. The [v1.24.0 replay sheet](data/fourteen/certificates.csv) supplies exact physical periods and onsets. All three dated maps give each word the same assigned ID.
+
+We found separate evidence for **19 drawings** and seven of the 128 ordered traversals. The [34 comparison records](data/expansion-14/witnesses.csv) include 15 turn strings from [McNamara’s seed table](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv), 16 from [archived volunteer replays](data/shape-review/) and three from earlier [nine-letter](data/nine/certificates.csv) and [ten-letter](data/ten/certificates.csv) proof sheets. [Membership lines](data/expansion-14/members.csv) refer to that table. Upstream line numbers count the header as line one.
+
+For the other 92 drawings historical priority remains open. The v1.24.0 label identifies an archived record and makes no claim of discovery. The comparisons with the subsequent fifteen-letter proof sheet are presented separately.

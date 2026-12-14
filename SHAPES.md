@@ -150,3 +150,9 @@ The [32-edge drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/6ca95
 [Browse 72 additions](https://lcww1.github.io/turmite-highway-atlas/shapes.html?set=13#browse) or [limit the index to the 32 shared with the fourteen-letter batch](https://lcww1.github.io/turmite-highway-atlas/shapes.html?set=shared#browse). The other 26 of the 98 drawings were already illustrated. Each new page lists the thirteen-letter walks in order of increasing period and links to the other sheet where the same drawing occurs.
 
 On [one strip of 36 edges](https://lcww1.github.io/turmite-highway-atlas/shapes/e508ef3d79ac5617da84.html#length13), eight thirteen-letter rules have eight different periods. They take 148, 152, 164, 216, 240, 244, 372 and 436 moves. [Sources](SOURCES.md#the-72-thirteen-letter-drawings) · [Verification](METHODS.md#the-72-thirteen-letter-drawings)
+
+## All drawings in the fourteen-letter replay sheet
+
+[Browse the 111 additions](https://lcww1.github.io/turmite-highway-atlas/shapes.html?set=14#browse) · [See the 44 with fifteen-letter matches](https://lcww1.github.io/turmite-highway-atlas/shapes.html?set=shared15#browse)
+
+Six fourteen-letter rules share [a drawing with 76 unit edges per repeat](https://lcww1.github.io/turmite-highway-atlas/shapes/504c147b42e021eb2288.html#length14). Two walks take 264 moves each. Their turn strings remain different after cyclic alignment and reflection. [Earlier evidence](SOURCES.md#the-111-fourteen-letter-drawings) · [Verification](METHODS.md#the-111-fourteen-letter-drawings)

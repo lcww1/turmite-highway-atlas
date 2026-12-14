@@ -92,6 +92,8 @@ def assessment(group):
         return "Previously reported drawing"
     if "Apparently new footprint" in statuses:
         return "Apparently new drawing in reviewed sources"
+    if "In v1.24.0 · priority open" in statuses:
+        return "Recorded in v1.24.0, historical priority open"
     if "In v1.21.0 · priority open" in statuses:
         return "Recorded in v1.21.0, historical priority open"
     return "Drawing priority unassessed"
@@ -207,7 +209,7 @@ def group_page(group, additions=None):
         assessment_row = earlier or ref
         priority = "Previously reported traversal" if earlier else assessment_row["traversal_status"]
         evidence = assessment_row["source"]
-        if priority == "Archived in v1.21.0":
+        if priority in ("Archived in v1.21.0","Archived in v1.24.0"):
             evidence = assessment_row["second_source"]
         if assessment_row["traversal_status"] == "Earlier traversal":
             evidence = assessment_row["geometry_source"] or evidence
@@ -235,14 +237,20 @@ def build():
     catalogue, repmap, groups = collect()
     summaries, memberships, cards, markdown = [], [], [], []
     sections = {}
-    added = expansion()
+    old_set,new_set = expansion(13),expansion(14)
+    assert not set(old_set).intersection(new_set)
+    added = {**old_set, **new_set}
     for sid, g in groups.items():
         rep, rules = g["rep"], g["rules"]
         url = "shapes/" + sid[:20] + ".html"
         assert url not in sections
         matches = added.get(sid, [])
         sections[url] = group_page(g, added.get(sid))
-        category = "shared" if matches else "added" if sid in added else "existing"
+        category = "existing"
+        if sid in old_set:
+            category = "shared" if matches else "added"
+        elif sid in new_set:
+            category = "next-shared" if matches else "next"
         periods = sorted({int(r["least_period"]) for r in rules})
         nt = len(g["traversals"])
         summaries.append(dict(shape_id=sid, representative=rep, spatial_repeat_major=g["a"], spatial_repeat_minor=g["b"],
@@ -270,6 +278,7 @@ def build():
     parts = ['<h1>Highway shape index</h1><p>'+intro+'</p>',
              '<p>A drawing groups the repeating unit edges up to translation, rotation and reflection. A traversal keeps the order of turns. '
              +link(long_url,'Compare the 35,592- and 35,156-move highways')+'.</p>',
+             '<p>Added in v1.28.0 · '+link("shapes.html?set=14#browse","111 drawings from 132 fourteen-letter rules")+' · '+link("shapes.html?set=shared15#browse","44 also found among the fifteen-letter reports")+'</p>',
              '<p>Added in v1.25.0 · '+link("shapes.html?set=13#browse","72 drawings from 109 thirteen-letter rules")+' · '+link("shapes.html?set=shared#browse","32 also found among the fourteen-letter reports")+'</p>',
              '<p>Added in v1.22.0 · '+link("shapes/"+repmap["LLRRLRLRL"][0][:20]+".html#crossings","Three walks on the 32-edge strip")+'</p>',
              '<p>Added in v1.19.0 · '+link("shapes/"+repmap["LLLLLRLRRL"][0][:20]+".html#equal-distance","How adding one L changes the cost of six repeats")+'</p>',
@@ -285,7 +294,7 @@ def build():
              '<p>Added in v1.5.0 · '+link("shapes/"+repmap["LLLRL"][0][:20]+".html","A fifth traversal of the 24-edge drawing")+'</p>',
              '<p>First added in v1.3.0 · '+link(new_url,"The 216- and 168-move traversals of one drawing")+'</p>',
              '<p>'+link("data/shapes.csv","Drawing table (CSV)")+' · '+link("data/shape-members.csv","Rule and traversal mapping (CSV)")+'</p>',
-             '<div class="shape-search" id="browse" hidden><label>Show<select id="shape-set"><option value="all">All drawings</option><option value="13">72 additions from length 13</option><option value="shared">32 with length-14 matches</option></select></label><label>Find an exact rule or period<input type="search" id="shape-search" autocomplete="off" placeholder="e.g. LLR or 268"></label><p id="shape-count" aria-live="polite"></p></div>',
+             '<div class="shape-search" id="browse" hidden><label>Show<select id="shape-set"><option value="all">All drawings</option><option value="14">111 additions from length 14</option><option value="shared15">44 with length-15 matches</option><option value="13">72 additions from length 13</option><option value="shared">32 with length-14 matches</option></select></label><label>Find an exact rule or period<input type="search" id="shape-search" autocomplete="off" placeholder="e.g. LLR or 268"></label><p id="shape-count" aria-live="polite"></p></div>',
              '<div class="drawing-grid">'+"\n".join(cards)+'</div><script defer src="shape-search.js"></script>']
     from single_right import extension_body
     sections["single-right.html"] = document("Lengths 17 through 26",

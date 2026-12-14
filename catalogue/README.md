@@ -18,7 +18,7 @@ Each rule opens its plate, onset steps, proof and sources for its determination 
 | 11 | 69 | [Part 1](length-11-1.md) |
 | 12 | 118 | [Part 1](length-12-1.md) |
 | 13 | 306 | [Part 1](length-13-1.md) · [Part 2](length-13-2.md) · [Part 3](length-13-3.md) |
-| 14 | 394 | [Part 1](length-14-1.md) · [Part 2](length-14-2.md) · [Part 3](length-14-3.md) · [Part 4](length-14-4.md) |
+| 14 | 526 | [Part 1](length-14-1.md) · [Part 2](length-14-2.md) · [Part 3](length-14-3.md) · [Part 4](length-14-4.md) · [Part 5](length-14-5.md) |
 | 15 | 801 | [Part 1](length-15-1.md) · [Part 2](length-15-2.md) · [Part 3](length-15-3.md) · [Part 4](length-15-4.md) · [Part 5](length-15-5.md) · [Part 6](length-15-6.md) · [Part 7](length-15-7.md) |
 | 16 | 1,639 | [Part 1](length-16-1.md) · [Part 2](length-16-2.md) · [Part 3](length-16-3.md) · [Part 4](length-16-4.md) · [Part 5](length-16-5.md) · [Part 6](length-16-6.md) · [Part 7](length-16-7.md) · [Part 8](length-16-8.md) · [Part 9](length-16-9.md) · [Part 10](length-16-10.md) · [Part 11](length-16-11.md) · [Part 12](length-16-12.md) · [Part 13](length-16-13.md) |
 
