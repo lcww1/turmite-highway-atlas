@@ -57,6 +57,9 @@ function showRule(word) {
     el("proof-note").textContent=row.proof.includes("Prefix theorem")
         ? "The opening "+row.trace_rule+" fixes the head path and every read for any finite suffix. The matching rules share this plate."
         : row.proof+". The recorded period starts at the first repeating full event. Each trace row gives the physical position, incoming heading and symbol read.";
+    if (word === "LLRLRRLR") {
+        el("proof-note").append(" ", link("sweep.html#family", "Compare finite starting colours with least periods 272 + 64k."));
+    }
     if (["LLLLRRLR","LLLLRRLRLLLLRRLR","LLLLRLRR","LLLLRLRRLLLLRLRR"].includes(word)) {
         el("proof-note").append(" ", link(el("shape-page").getAttribute("href") + "#departures", "Follow repeated visits to one cell."));
     }

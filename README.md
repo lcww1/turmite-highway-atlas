@@ -10,7 +10,14 @@ The ant following `LLLRLLRRLRLLLRLR` starts repeating its path after **827,033,1
 
 The 1,440-move drawing also occurs under an earlier rule. Its ordered traversal appears new in the reviewed sources. [Compare the two paths and their evidence](SHAPES.md)
 
-## Seven later highways and three expanding squares
+## What changes when a highway starts on a coloured grid?
+
+From blank, `LLRLRRLR` has least period 1,000. A [finite colouring](https://github.com/lcww1/turmite-lean/tree/b778a82591a37b917489a9938c323fc2fde68c0d/studies/eight-trillion/highway) gives it least period 272 + 64k for every integer k ≥ 0. [Build the strip](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/eight-trillion/#construction) or [inspect 384 blank-start entry trials](https://lcww1.github.io/turmite-highway-atlas/sweep.html#entry), including [a competing highway of period 197,076](https://github.com/lcww1/turmite-field-atlas/blob/76131091b5aac8055859e7e30ff68fbef38f8d1f/data/short-sweep/eight-trillion/entry/long-period/README.md).
+
+## Seven later highways and four expanding squares
+
+The [16-letter square proof](https://github.com/lcww1/turmite-lean/tree/b778a82591a37b917489a9938c323fc2fde68c0d/studies/eight-trillion/sixteen) removes one open case from the coverage table. The [12-letter proof](https://github.com/lcww1/turmite-lean/tree/b778a82591a37b917489a9938c323fc2fde68c0d/studies/eight-trillion/twelve) strengthens an existing exclusion. The [eight-trillion follow-up](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/eight-trillion/) also records two further doublings for 22 compact walks. No additional short highway appeared.
+
 
 [Inspect the seven periods](https://lcww1.github.io/turmite-highway-atlas/sweep.html) · [Onsets](data/sweep/certificates.csv) · [Methods and evidence](data/sweep/) · [Field Atlas study](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/two-trillion/)
 
@@ -182,7 +189,7 @@ The [Turmite Field Atlas](https://github.com/lcww1/turmite-field-atlas) provides
 
 ## Which rules are settled?
 
-Across all 65,535 L-first blank starts through length 16, **5,082** have a proved highway. The illustrated catalogue contains 3,428. Another 1,628 have direct certificates from McNamara or archived replays, and 26 inherit a certified head path by literal repetition. A further **3,739** words have proofs excluding a translating highway. Of the remaining words, **3,393** have reports awaiting proof and **53,321** have only finite search evidence in the reviewed sources. Every highway report through fourteen letters in this inventory now has a proof. At length eight, 23 rules have plates, two have later replay proofs, 20 have exclusions and 83 still have only finite evidence.
+Across all 65,535 L-first blank starts through length 16, **5,082** have a proved highway. The illustrated catalogue contains 3,428. Another 1,628 have direct certificates from McNamara or archived replays, and 26 inherit a certified head path by literal repetition. A further **3,740** words have proofs excluding a translating highway. Of the remaining words, **3,393** have reports awaiting proof and **53,320** have only finite search evidence in the reviewed sources. Every highway report through fourteen letters in this inventory now has a proof. At length eight, 23 rules have plates, two have later replay proofs, 20 have exclusions and 83 still have only finite evidence.
 
 The coverage index gives a row for each literal, with its source and the actual move horizons of the reviewed searches. For the deep survey it also identifies the windows in which the detector checked periods above 4,096. [Explore the coverage table](https://lcww1.github.io/turmite-highway-atlas/coverage.html) · [Counts by length](data/coverage/by-length.csv) · [All literal rules (CSV)](data/coverage/rules.csv) · [Evidence and detector limits](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html)
 

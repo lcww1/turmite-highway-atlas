@@ -1,4 +1,4 @@
-# Four short highways, three longer ones and three square exclusions
+# Four short highways, three longer ones and four square exclusions
 
 [Illustrated proof sheet](https://lcww1.github.io/turmite-highway-atlas/sweep.html) · [49 short highways](https://lcww1.github.io/turmite-highway-atlas/short-proof-index.html) · [Coverage by word](https://lcww1.github.io/turmite-highway-atlas/coverage.html) · [Field study](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/two-trillion/)
 
@@ -18,9 +18,17 @@ The seven proofs also settle six longer spellings through length 16. Repeating a
 
 The [six-letter](https://github.com/lcww1/turmite-field-atlas/blob/1506f68a20a89278f59c2d172ec7a8661a548bd4/data/short-sweep/two-trillion/squares/PROOF.md), [eight-letter](https://github.com/lcww1/turmite-field-atlas/blob/1506f68a20a89278f59c2d172ec7a8661a548bd4/data/short-sweep/trillion/square/PROOF.md) and [twelve-letter](https://github.com/lcww1/turmite-field-atlas/blob/1506f68a20a89278f59c2d172ec7a8661a548bd4/data/short-sweep/two-trillion/crosscheck/PROOF.md) expanding squares exclude eventual translation for those words and two repeated spellings. An ultimately translating path would have only linearly many visited cells in a box of side O(n) along the block sequence. These squares have quadratically many there. The proofs use finite computations and written inductions. [Lean checks their shared geometry](https://github.com/lcww1/turmite-lean/blob/6254776975736038c92a657c4c858a9938028877/docs/ExpandingStrips.md). Prepared starts are outside the blank ledger.
 
+## What the eight-trillion follow-up adds
+
+[The sixteen-letter proof](https://github.com/lcww1/turmite-lean/tree/b778a82591a37b917489a9938c323fc2fde68c0d/studies/eight-trillion/sixteen) settles `LRLLLLLLLLLLLLRL`, previously recorded only through a finite search. The [twelve-letter proof](https://github.com/lcww1/turmite-lean/tree/b778a82591a37b917489a9938c323fc2fde68c0d/studies/eight-trillion/twelve) now includes the entire approach from blank. In total four distinct words and two repeated spellings in this supplement exclude a highway.
+
+[Follow-up checkpoints](follow-up.csv) contain 183 rows for 155 words. These are the 44 new depth endpoints, 115 census observations, two extended waits and 22 square controls within the length limit. The census includes earlier measurements. A control can occur after the sufficient entrance used by a proof. The last column locates the exact source row under [the study folder](https://github.com/lcww1/turmite-field-atlas/tree/76131091b5aac8055859e7e30ff68fbef38f8d1f/data/short-sweep/eight-trillion/). Earlier clocks remain in [observations.csv](observations.csv). The [83 templates](https://github.com/lcww1/turmite-field-atlas/blob/76131091b5aac8055859e7e30ff68fbef38f8d1f/data/short-sweep/eight-trillion/squares/data/entrances.csv) include lengths beyond the ledger.
+
+[Entry trials](entry.csv) gives the outcomes for all 384 longer words. The 115 unresolved rows have empty period, displacement and onset fields. Two target entries preceded the one-billion checkpoint. None of the 187 eligible walks entered the target afterwards. See the [trial design](https://github.com/lcww1/turmite-field-atlas/blob/76131091b5aac8055859e7e30ff68fbef38f8d1f/data/short-sweep/eight-trillion/entry/REGISTRATION.md), [all raw outcomes](https://github.com/lcww1/turmite-field-atlas/blob/76131091b5aac8055859e7e30ff68fbef38f8d1f/data/short-sweep/eight-trillion/entry/outcomes.csv), [selected witnesses](https://github.com/lcww1/turmite-field-atlas/blob/76131091b5aac8055859e7e30ff68fbef38f8d1f/data/short-sweep/eight-trillion/entry/exits.md) and [independent check of trial 21-3](https://github.com/lcww1/turmite-field-atlas/blob/76131091b5aac8055859e7e30ff68fbef38f8d1f/data/short-sweep/eight-trillion/entry/long-period/README.md). The [infinite highway construction](https://github.com/lcww1/turmite-lean/tree/b778a82591a37b917489a9938c323fc2fde68c0d/studies/eight-trillion/highway) uses prepared starts. The 35-letter trials and those prepared examples contribute zero rows to the length 1–16 blank ledger.
+
 ## Reproduce
 
-From the Highway Atlas root run the following checks with Python 3.11 or later. The last two commands take a Field Atlas checkout at `1506f68a20a89278f59c2d172ec7a8661a548bd4`.
+From the Highway Atlas root run the following checks with Python 3.11 or later. The last two commands take a Field Atlas checkout at `76131091b5aac8055859e7e30ff68fbef38f8d1f`. From the eight-trillion study folder run `python3 -B verify.py` for its portable numerical checks.
 
 ```sh
 python3 -B tools/verify_sweep.py

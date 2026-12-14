@@ -21,7 +21,7 @@ function loadLength(length) {
     if (!loading.has(length)) {
         const pending = new Promise((resolve, reject) => {
             const script = document.createElement("script");
-            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=2t";
+            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=8t";
             script.onload = () => groups.has(length) ? resolve(groups.get(length)) : reject(Error("Missing rule table"));
             script.onerror = () => reject(Error("The rule table could not be loaded."));
             document.head.append(script);
@@ -120,7 +120,9 @@ function renderRecord(r) {
             link("https://arxiv.org/html/math/9501233", "Gale, Propp, Sutherland and Troubetzkoy, §§4–5"));
         else if (r.exclusion === "expanding square (strip induction)")
             cite(link("sweep.html#squares", "Expanding square · " + r.proof_basis),
-                 " · computer-assisted induction, finite trace and proof links.");
+                 ["LRLLLLLLLLRL", "LRLLLLLLLLLLLLRL"].includes(r.proof_basis)
+                    ? " · Lean proof from blank, including the infinite continuation."
+                    : " · computer-assisted induction, finite trace and proof links.");
         else cite("Certified " + r.exclusion + ". ", link(evidencePath + "non-highway-roster.csv",
             "Proof roster, line " + fmt(r.roster_line)));
     }
@@ -144,6 +146,17 @@ function renderRecord(r) {
         clocks.append(element("li", link("https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/" + page,
             names[study]), " · " + fmt(moves) + " physical moves · " + outcome + ". ",
             link("data/sweep/observations.csv", "Observation table")));
+    }
+    for (const [moves, kind, outcome, source] of coverageRefs.followup[r.rule] || []) {
+        const [title, page] = {
+            depth: ["Compact follow-up", "?rule=" + r.rule + "#depth-lab"],
+            census: ["Starting-colour census", "#census"],
+            delay: ["Extended wait", "#census"],
+            squares: ["Square checkpoint", "#squares"]
+        }[kind];
+        clocks.append(element("li", link("https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/eight-trillion/" + page, title),
+            " · " + fmt(moves) + " physical moves · " + outcome + ". ",
+            link("https://github.com/lcww1/turmite-field-atlas/blob/76131091b5aac8055859e7e30ff68fbef38f8d1f/data/short-sweep/eight-trillion/" + source, "Source row")));
     }
     if (r.primary_phase2 || r.primary_phase3) clocks.append(element("li",
         link(evidencePath + "search-clocks.csv", "Deep survey"), " · phase 1–2 reached " + fmt(r.primary_phase2)

@@ -49147,7 +49147,7 @@ LRRLLLLLLLLLLLRL,16,finite,,,,,49145,0,,,,,,,,100000,1000000000,completed,,0,,,,
 LRLRRRRRRRRRRRLR,16,finite,,,,,49146,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLLLLLLLLLLRL,16,excluded,LLRLLLLLLLLLLLRL,,,,49147,0,,,,,,east square,23,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRRRRRRRLR,16,finite,,,,,49148,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LRLLLLLLLLLLLLRL,16,finite,,,,,49149,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLLLLLLLLLLLLRL,16,excluded,LRLLLLLLLLLLLLRL,,,,49149,0,,,,,,expanding square (strip induction),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRRRRRLR,16,finite,,,,,49150,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLLLLLLRL,16,atlas,LLLLLLLLLLLLLLRL,844,2,2,49151,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLLLLLLRR,16,excluded,LLLLLLLLLLLLLLRR,,,,49152,0,,,,,,even cyclic runs,,100000,0,excluded,,0,,,,,,0

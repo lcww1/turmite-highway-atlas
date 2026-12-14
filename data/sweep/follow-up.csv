@@ -1,0 +1,184 @@
+rule,moves,study,outcome,source
+LLRLR,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L6
+LLRLR,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L7
+LRRRR,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L3
+LRRRR,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L4
+LLLRLL,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L9
+LLLRLL,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L10
+LRLLLR,61880,squares,square control,squares/data/entrances.csv#L2
+LRLRLL,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L12
+LRLRLL,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L13
+LRRLLR,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L15
+LRRLLR,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L16
+LLLRLLL,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L18
+LLLRLLL,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L19
+LLLRLRR,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L24
+LLLRLRR,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L25
+LLLRRLR,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L27
+LLLRRLR,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L28
+LRLLLLR,65672,squares,square control,squares/data/entrances.csv#L3
+LRLLLRL,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L21
+LRLLLRL,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L22
+LRLLLRR,70280,squares,square control,squares/data/entrances.csv#L4
+LRRLRLR,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L30
+LRRLRLR,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L31
+LLLRLRLR,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L51
+LLLRLRLR,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L52
+LLLRRRLR,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L54
+LLLRRRLR,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L55
+LLLRRRRR,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L36
+LLLRRRRR,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L37
+LLRLLLLR,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L39
+LLRLLLLR,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L40
+LLRLRLLR,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L60
+LLRLRLLR,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L61
+LLRRLLLR,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L48
+LLRRLLLR,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L49
+LLRRLLRL,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L57
+LLRRLLRL,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L58
+LLRRLRLR,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L63
+LLRRLRLR,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L64
+LLRRRRLR,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L42
+LLRRRRLR,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L43
+LRLLLLLL,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L33
+LRLLLLLL,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L34
+LRLLLLLR,654772,squares,square control,squares/data/entrances.csv#L5
+LRLLLLRR,62780,squares,square control,squares/data/entrances.csv#L7
+LRLLLRRL,65052,squares,square control,squares/data/entrances.csv#L6
+LRLLLRRR,62652,squares,square control,squares/data/entrances.csv#L8
+LRLLRLRR,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L66
+LRLLRLRR,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L67
+LRLRRRRL,4000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L45
+LRLRRRRL,8000000000000,depth,compact,depth/analysis/tables/endpoint.csv#L46
+LLRLLLLLLR,394824,squares,square control,squares/data/entrances.csv#L30
+LRLLLLLLRL,278304,squares,square control,squares/data/entrances.csv#L10
+LLLLLLLLLRR,100000000000,census,slow,census/derived/census.csv#L2
+LLLLLLLLRLR,100000000000,census,slow,census/derived/census.csv#L13
+LLLLLLLLRRL,100000000000,census,slow,census/derived/census.csv#L3
+LLLLLLLRLLR,100000000000,census,slow,census/derived/census.csv#L24
+LLLLLLLRLRL,100000000000,census,slow,census/derived/census.csv#L14
+LLLLLLLRRLL,100000000000,census,slow,census/derived/census.csv#L4
+LLLLLLRLLLR,100000000000,census,growing,census/derived/census.csv#L35
+LLLLLLRLLRL,100000000000,census,slow,census/derived/census.csv#L25
+LLLLLLRLRLL,100000000000,census,slow,census/derived/census.csv#L15
+LLLLLLRRLLL,100000000000,census,slow,census/derived/census.csv#L5
+LLLLLRLLLLR,100000000000,census,growing,census/derived/census.csv#L46
+LLLLLRLLLRL,100000000000,census,growing,census/derived/census.csv#L36
+LLLLLRLLRLL,100000000000,census,slow,census/derived/census.csv#L26
+LLLLLRLRLLL,100000000000,census,slow,census/derived/census.csv#L16
+LLLLLRRLLLL,100000000000,census,slow,census/derived/census.csv#L6
+LLLLRLLLLLR,53200000000,census,highway,census/derived/census.csv#L52
+LLLLRLLLLRL,1000000,census,highway,census/derived/census.csv#L47
+LLLLRLLLRLL,37951954,census,highway,census/derived/census.csv#L37
+LLLLRLLRLLL,100000000000,census,slow,census/derived/census.csv#L27
+LLLLRLLRLLL,1000000000000,delay,slow,census/followup/endpoints.csv#L7
+LLLLRLRLLLL,100000000000,census,slow,census/derived/census.csv#L17
+LLLLRRLLLLL,100000000000,census,slow,census/derived/census.csv#L7
+LLLRLLLLLLR,100000000000,census,growing,census/derived/census.csv#L42
+LLLRLLLLLRL,100000000000,census,growing,census/derived/census.csv#L53
+LLLRLLLLRLL,4600000000,census,highway,census/derived/census.csv#L48
+LLLRLLLRLLL,1000000,census,highway,census/derived/census.csv#L38
+LLLRLLRLLLL,100000000000,census,growing,census/derived/census.csv#L28
+LLLRLLRLLLL,1000000000000,delay,slow,census/followup/endpoints.csv#L13
+LLLRLRLLLLL,100000000000,census,slow,census/derived/census.csv#L18
+LLLRRLLLLLL,100000000000,census,slow,census/derived/census.csv#L8
+LLRLLLLLLLR,405072,squares,square control,squares/data/entrances.csv#L31
+LLRLLLLLLLR,100000000000,census,growing,census/derived/census.csv#L32
+LLRLLLLLLRL,100000000000,census,growing,census/derived/census.csv#L43
+LLRLLLLLRLL,100000000000,census,growing,census/derived/census.csv#L54
+LLRLLLLRLLL,100000000000,census,growing,census/derived/census.csv#L49
+LLRLLLRLLLL,200000000,census,highway,census/derived/census.csv#L39
+LLRLLRLLLLL,1000000,census,highway,census/derived/census.csv#L29
+LLRLRLLLLLL,100000000000,census,slow,census/derived/census.csv#L19
+LLRRLLLLLLL,100000000000,census,slow,census/derived/census.csv#L9
+LLRRRRRRRRR,100000000000,census,slow,census/derived/census.csv#L11
+LRLLLLLLLLR,100000000000,census,growing,census/derived/census.csv#L22
+LRLLLLLLLRL,261216,squares,square control,squares/data/entrances.csv#L11
+LRLLLLLLLRL,100000000000,census,growing,census/derived/census.csv#L33
+LRLLLLLLRLL,100000000000,census,growing,census/derived/census.csv#L44
+LRLLLLLRLLL,100000000000,census,growing,census/derived/census.csv#L55
+LRLLLLRLLLL,100000000000,census,growing,census/derived/census.csv#L50
+LRLLLRLLLLL,100000000000,census,growing,census/derived/census.csv#L40
+LRLLLRRLRLL,65004,squares,square control,squares/data/entrances.csv#L9
+LRLLRLLLLLL,100000000000,census,slow,census/derived/census.csv#L30
+LRLRLLLLLLL,100000000000,census,slow,census/derived/census.csv#L20
+LRLRRRRRRRR,100000000000,census,slow,census/derived/census.csv#L21
+LRRLLLLLLLL,100000000000,census,slow,census/derived/census.csv#L10
+LRRLRRRRRRR,100000000000,census,slow,census/derived/census.csv#L31
+LRRRLRRRRRR,100000000000,census,growing,census/derived/census.csv#L41
+LRRRRLRRRRR,100000000000,census,growing,census/derived/census.csv#L51
+LRRRRRLRRRR,100000000000,census,growing,census/derived/census.csv#L56
+LRRRRRRLRRR,100000000000,census,growing,census/derived/census.csv#L45
+LRRRRRRRLRR,100000000000,census,slow,census/derived/census.csv#L34
+LRRRRRRRRLR,100000000000,census,slow,census/derived/census.csv#L23
+LRRRRRRRRRL,100000000000,census,slow,census/derived/census.csv#L12
+LLLLLLLLLLRR,100000000000,census,slow,census/derived/census.csv#L57
+LLLLLLLLLRLR,100000000000,census,slow,census/derived/census.csv#L69
+LLLLLLLLLRRL,100000000000,census,slow,census/derived/census.csv#L58
+LLLLLLLLRLLR,100000000000,census,slow,census/derived/census.csv#L81
+LLLLLLLLRLRL,100000000000,census,slow,census/derived/census.csv#L70
+LLLLLLLLRRLL,100000000000,census,slow,census/derived/census.csv#L59
+LLLLLLLRLLLR,100000000000,census,growing,census/derived/census.csv#L93
+LLLLLLLRLLRL,100000000000,census,slow,census/derived/census.csv#L82
+LLLLLLLRLRLL,100000000000,census,slow,census/derived/census.csv#L71
+LLLLLLLRRLLL,100000000000,census,slow,census/derived/census.csv#L60
+LLLLLLRLLLLR,100000000000,census,growing,census/derived/census.csv#L105
+LLLLLLRLLLRL,100000000000,census,growing,census/derived/census.csv#L94
+LLLLLLRLLRLL,100000000000,census,slow,census/derived/census.csv#L83
+LLLLLLRLRLLL,100000000000,census,slow,census/derived/census.csv#L72
+LLLLLLRRLLLL,100000000000,census,slow,census/derived/census.csv#L61
+LLLLLRLLLLRL,100000000000,census,growing,census/derived/census.csv#L106
+LLLLLRLLLRLL,100000000000,census,growing,census/derived/census.csv#L95
+LLLLLRLLRLLL,100000000000,census,slow,census/derived/census.csv#L84
+LLLLLRLRLLLL,100000000000,census,slow,census/derived/census.csv#L73
+LLLLLRRLLLLL,100000000000,census,slow,census/derived/census.csv#L62
+LLLLRLLLLLLR,100000000000,census,growing,census/derived/census.csv#L112
+LLLLRLLLLRLL,1000000,census,highway,census/derived/census.csv#L107
+LLLLRLLLRLLL,100000000000,census,growing,census/derived/census.csv#L96
+LLLLRLLRLLLL,100000000000,census,slow,census/derived/census.csv#L85
+LLLLRLRLLLLL,100000000000,census,slow,census/derived/census.csv#L74
+LLLLRRLLLLLL,100000000000,census,slow,census/derived/census.csv#L63
+LLLRLLLLLLLR,100000000000,census,growing,census/derived/census.csv#L101
+LLLRLLLLLLRL,100000000000,census,growing,census/derived/census.csv#L113
+LLLRLLLLRLLL,46951375,census,highway,census/derived/census.csv#L108
+LLLRLLLRLLLL,1000000,census,highway,census/derived/census.csv#L97
+LLLRLLRLLLLL,100000000000,census,slow,census/derived/census.csv#L86
+LLLRLRLLLLLL,100000000000,census,slow,census/derived/census.csv#L75
+LLLRRLLLLLLL,100000000000,census,slow,census/derived/census.csv#L64
+LLRLLLLLLLLR,528472,squares,square control,squares/data/entrances.csv#L32
+LLRLLLLLLLLR,100000000000,census,growing,census/derived/census.csv#L90
+LLRLLLLLLLRL,100000000000,census,growing,census/derived/census.csv#L102
+LLRLLLLLLRLL,100000000000,census,growing,census/derived/census.csv#L114
+LLRLLLLRLLLL,100000000000,census,growing,census/derived/census.csv#L109
+LLRLLLRLLLLL,100000000000,census,growing,census/derived/census.csv#L98
+LLRLLRLLLLLL,1000000,census,highway,census/derived/census.csv#L87
+LLRLRLLLLLLL,100000000000,census,slow,census/derived/census.csv#L76
+LLRRLLLLLLLL,100000000000,census,slow,census/derived/census.csv#L65
+LLRRRRRRRRRR,100000000000,census,slow,census/derived/census.csv#L67
+LRLLLLLLLLLR,100000000000,census,slow,census/derived/census.csv#L79
+LRLLLLLLLLRL,17811844,squares,square control,squares/data/entrances.csv#L12
+LRLLLLLLLLRL,100000000000,census,growing,census/derived/census.csv#L91
+LRLLLLLLLRLL,100000000000,census,growing,census/derived/census.csv#L103
+LRLLLLLLRLLL,100000000000,census,growing,census/derived/census.csv#L115
+LRLLLLRLLLLL,100000000000,census,growing,census/derived/census.csv#L110
+LRLLLRLLLLLL,100000000000,census,growing,census/derived/census.csv#L99
+LRLLRLLLLLLL,100000000000,census,slow,census/derived/census.csv#L88
+LRLRLLLLLLLL,100000000000,census,slow,census/derived/census.csv#L77
+LRLRRRRRRRRR,100000000000,census,slow,census/derived/census.csv#L78
+LRRLLLLLLLLL,100000000000,census,slow,census/derived/census.csv#L66
+LRRLRRRRRRRR,100000000000,census,slow,census/derived/census.csv#L89
+LRRRLRRRRRRR,100000000000,census,growing,census/derived/census.csv#L100
+LRRRRLRRRRRR,100000000000,census,growing,census/derived/census.csv#L111
+LRRRRRRLRRRR,100000000000,census,growing,census/derived/census.csv#L116
+LRRRRRRRLRRR,100000000000,census,growing,census/derived/census.csv#L104
+LRRRRRRRRLRR,100000000000,census,slow,census/derived/census.csv#L92
+LRRRRRRRRRLR,100000000000,census,slow,census/derived/census.csv#L80
+LRRRRRRRRRRL,100000000000,census,slow,census/derived/census.csv#L68
+LLRLLLLLLLLLR,391284,squares,square control,squares/data/entrances.csv#L33
+LRLLLLLLLLLRL,264312,squares,square control,squares/data/entrances.csv#L13
+LLRLLLLLLLLLLR,389136,squares,square control,squares/data/entrances.csv#L34
+LRLLLLLLLLLLRL,310260,squares,square control,squares/data/entrances.csv#L14
+LLRLLLLLLLLLLLR,520900,squares,square control,squares/data/entrances.csv#L35
+LRLLLLLLLLLLLRL,438684,squares,square control,squares/data/entrances.csv#L15
+LLRLLLLLLLLLLLLR,7652812,squares,square control,squares/data/entrances.csv#L36
+LRLLLLLLLLLLLLRL,124496900,squares,square control,squares/data/entrances.csv#L16
