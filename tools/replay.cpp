@@ -7,7 +7,7 @@ int main(int argc,char** argv) {
         if (argc!=6) throw std::invalid_argument("usage: replay RULE PERIOD DX DY START");
         const int p=std::stoi(argv[2]), dx=std::stoi(argv[3]), dy=std::stoi(argv[4]);
         const Step start=std::stoll(argv[5]);
-        if (p<1 || p>65536 || std::abs((Step)dx)+std::abs((Step)dy)>p ||
+        if (p<1 || p>100000 || std::abs((Step)dx)+std::abs((Step)dy)>p ||
             (!dx && !dy) || start<0) throw std::invalid_argument("invalid period, drift or clock");
         Walker walker(argv[1]);
         walker.advance(start);

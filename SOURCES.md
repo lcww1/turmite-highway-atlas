@@ -234,3 +234,9 @@ The exact whole-word mirrors had prior finite searches by MrCamoga. We checked t
 | 26 | [50,331,647](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=50331647&fields=1023) | 28 January 2022 | 133,333,336 | 0 |
 
 Both records have period zero and both searches end before path onset. All three assignment maps from June 2023, September 2026 and November 2026 also give ID 0. The descriptor and histogram archives contain no compatible period, absolute drift and absolute winding tuples, including integer multiples of (1348, 2, 2, 316) and (1404, 2, 2, 330). No matching ordered cycle was found in [the archived replays](data/shape-review/) or [McNamara’s seed table](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv). [Review records](data/single-right/extended/certificates.json) · [Methods](METHODS.md#lengths-25-and-26)
+
+## Fifteen-letter reports
+
+Langton’s Ant Project volunteers reported all 1,174 cases. The [maps](data/coverage/evidence/assignments.csv) of June 2023, September 2026 and November 2026 agree on every assignment. Join the [replays](data/fifteen/certificates.csv) to the [815 distinct source IDs](data/coverage/evidence/descriptors.csv) by highway ID. The 284 edge sets and 863 ordered traversals are counts within this sheet. They carry no priority claim.
+
+The two largest cases are the whole-word mirrors of [31,819](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=31819&fields=1023), highway 1662, and [32,459](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=32459&fields=1023), highway 1684. We checked their reported periods, absolute drifts and winding against the numbered walks. The signed coordinates, exact clocks and edge maps come from the literal blank runs. [Compact records and verification](METHODS.md#reading-a-long-trace)

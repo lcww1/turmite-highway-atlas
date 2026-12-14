@@ -39,6 +39,14 @@ The path of `LLRRRLRR` begins repeating after **1,526,265,038,883 moves**. Each 
 
 The illustrated index now represents **all 98 drawings** in the thirteen-letter proof sheet. The 72 additions account for 109 rules and 105 ordered traversals. One [36-edge drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/e508ef3d79ac5617da84.html#length13) admits eight periods ranging from 148 to 436 moves. The rule cards credit the original reports and distinguish earlier comparison cycles from cases where drawing priority is still open.
 
+## All reported highways through fifteen letters
+
+[Explore the 1,174 new replays](https://lcww1.github.io/turmite-highway-atlas/fifteen.html) · [Certificates](data/fifteen/certificates.csv) · [Physical evidence](data/fifteen/evidence.zip) · [Verification](METHODS.md#fifteen-letter-pilot)
+
+The 36-case pilot and all 1,138 follow-ups passed. Their 36,269,034 departures describe **284 drawings and 863 ordered traversals**. The largest period, [34,911,892 moves](https://lcww1.github.io/turmite-highway-atlas/fifteen.html#LLRLRRLRRRLLLLL), advances by 312 repeats of its drawing. Another rule has a colour delay of more than five periods.
+
+Through length fifteen, **4,357** of the 32,767 L-first words have proved highways, 1,873 have exclusions and 26,537 remain open. The remaining reports in this inventory all have length sixteen.
+
 ## All reported highways through fourteen letters
 
 [Explore 619 new replays](https://lcww1.github.io/turmite-highway-atlas/fourteen.html) · [Pilot design](METHODS.md#fourteen-letter-pilot) · [Certificates and timings](data/fourteen/certificates.csv) · [Traces and windows](data/fourteen/evidence.zip)
@@ -189,7 +197,7 @@ The [Turmite Field Atlas](https://github.com/lcww1/turmite-field-atlas) provides
 
 ## Which rules are settled?
 
-Across all 65,535 L-first blank starts through length 16, **5,082** have a proved highway. The illustrated catalogue contains 3,428. Another 1,628 have direct certificates from McNamara or archived replays, and 26 inherit a certified head path by literal repetition. A further **3,740** words have proofs excluding a translating highway. Of the remaining words, **3,393** have reports awaiting proof and **53,320** have only finite search evidence in the reviewed sources. Every highway report through fourteen letters in this inventory now has a proof. At length eight, 23 rules have plates, two have later replay proofs, 20 have exclusions and 83 still have only finite evidence.
+Across all 65,535 L-first blank starts through length 16, **6,256** have a proved highway. The illustrated catalogue contains 3,428. Another 2,802 have direct certificates from McNamara or archived replays, and 26 inherit a certified head path by literal repetition. A further **3,740** words have proofs excluding a translating highway. Of the remaining words, **2,219** have reports awaiting proof and **53,320** have only finite search evidence in the reviewed sources. Every highway report through fifteen letters in this inventory now has a proof. At length eight, 23 rules have plates, two have later replay proofs, 20 have exclusions and 83 still have only finite evidence.
 
 The coverage index gives a row for each literal, with its source and the actual move horizons of the reviewed searches. For the deep survey it also identifies the windows in which the detector checked periods above 4,096. [Explore the coverage table](https://lcww1.github.io/turmite-highway-atlas/coverage.html) · [Counts by length](data/coverage/by-length.csv) · [All literal rules (CSV)](data/coverage/rules.csv) · [Evidence and detector limits](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html)
 
@@ -216,4 +224,4 @@ python3 tools/build_short_highways.py --check
 python3 tools/verify_llrlrl.py --replay ./replay
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.26.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.26.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.27.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.27.0)

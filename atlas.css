@@ -153,3 +153,7 @@
 #browse[hidden]{display:none}
 #browse select{display:block;max-width:100%;font:inherit;background:#fff;border:1px solid #78928b;border-radius:4px;color:inherit;padding:9px;margin-top:6px}
 #browse label,#browse input{box-sizing:border-box;max-width:100%;min-width:0}
+
+#map13[hidden],#large-link[hidden]{display:none}
+#large-link{display:block;margin-block:1em;text-align:center}
+#large-image{background:#f9f9f4;margin-bottom:8px}

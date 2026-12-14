@@ -1,4 +1,4 @@
-"""Check numbered reports and physical traces shared by the length 13 and 14 sheets."""
+"""Check numbered reports and physical traces shared by the length 13, 14 and 15 sheets."""
 from hashlib import sha256
 import subprocess
 
@@ -30,7 +30,9 @@ def validate(entries, length, sheet, tmp, blank, pilot, archive, counts):
         assert set(s)=={"L","R"} and s.startswith("L")
         d = tmp/s
         d.mkdir()
-        for name in ("trace.csv","window.csv","numbered.txt"):
+        compact = length==15 and a["period"]>100000
+        files = ("meta.txt","mirror.txt","reads.bin") if compact else ("trace.csv","window.csv","numbered.txt")
+        for name in files:
             (d/name).write_bytes(archive.read(s+"/"+name))
         assert len(s)==length
         line = ledger[s]
@@ -45,25 +47,29 @@ def validate(entries, length, sheet, tmp, blank, pilot, archive, counts):
         assert a["winding"]==z["winding"]
         word = volunteer_word(num)
         assert word==a["numbered_word"] and word in (s,s.translate(MIRROR))
-        for key in ("trace","window"):
-            assert sha256((d/(key+".csv")).read_bytes()).hexdigest()==a[key+"_sha256"]
-        trace,t = record(a,d/"trace.csv")
-        assert window(a,d,trace)==(a["path"]-1,a["full"]+4*a["period"])
-        phase = int(a["phase"])
-        assert phase==(a["certified_from"]-a["full"])%a["period"]
-        seq = t[phase:]+t[:phase]
-        if word!=s:
-            seq = seq.translate(MIRROR)
-        assert seq==(d/"numbered.txt").read_text().strip()
-        assert seq.count("R")-seq.count("L")==4*int(z["winding"])
-        assert len(edge_pattern(t)[2])==a["edges_per_repeat"]
-        if blank and (not pilot or a["group"]!="follow-up"):
-            result = subprocess.check_output([tmp/"number",str(num),z["period"],z["major"],z["minor"],
-                                              z["winding"],"500000000"],text=True)
-            dx = a["dx"] if s==word else -a["dx"]
-            assert result.split()==[str(a["certified_from"]),str(dx),str(a["dy"]),seq]
-            replay(a,d,tmp)
-        moves = "".join(str(r[2]) for r in trace[1:]+trace[:1])
+        if compact:
+            from long_walks import long_entry
+            moves = long_entry(a,d,tmp,blank and (not pilot or a["group"]!="follow-up"))
+        else:
+            for key in ("trace","window"):
+                assert sha256((d/(key+".csv")).read_bytes()).hexdigest()==a[key+"_sha256"]
+            trace,t = record(a,d/"trace.csv")
+            assert window(a,d,trace)==(a["path"]-1,a["full"]+4*a["period"])
+            phase = int(a["phase"])
+            assert phase==(a["certified_from"]-a["full"])%a["period"]
+            seq = t[phase:]+t[:phase]
+            if word!=s:
+                seq = seq.translate(MIRROR)
+            assert seq==(d/"numbered.txt").read_text().strip()
+            assert seq.count("R")-seq.count("L")==4*int(z["winding"])
+            assert len(edge_pattern(t)[2])==a["edges_per_repeat"]
+            if blank and (not pilot or a["group"]!="follow-up"):
+                result = subprocess.check_output([tmp/"number",str(num),z["period"],z["major"],z["minor"],
+                                                  z["winding"],"500000000"],text=True)
+                dx = a["dx"] if s==word else -a["dx"]
+                assert result.split()==[str(a["certified_from"]),str(dx),str(a["dy"]),seq]
+                replay(a,d,tmp)
+            moves = "".join(str(r[2]) for r in trace[1:]+trace[:1])
         items[s] = [moves, a["edges_per_repeat"], a["shape_id"][:20], a["traversal_id"], a["group"]]
         if "stratum" in a:
             items[s].append(a["stratum"])

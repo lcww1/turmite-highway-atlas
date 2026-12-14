@@ -134,7 +134,7 @@ def build():
         assert assigns[number(word)]["november_2026"] == a["highway_id"]
         replays[word] = (vector(a), f"eleven/certificates.csv:{line}")
 
-    for sheet in ("thirteen", "fourteen"):
+    for sheet in ("thirteen", "fourteen", "fifteen"):
         for line, a in enumerate(records(ROOT / "data" / sheet / "certificates.csv"), 2):
             word = a["rule"]
             assert word not in replays and literal(int(a["number"])) == word

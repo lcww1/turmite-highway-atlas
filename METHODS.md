@@ -412,3 +412,36 @@ The [length-25 driver](data/single-right/extended/25/Check25.lean) advances the 
 The [balanced 26-letter driver](data/single-right/extended/balanced26/Balanced26.lean) constructs the fixed triple (12, 11, 10) and its 27-cell seed. The head starts at the origin facing west and advances (+1, +1) every 702 moves. Independent replay checks propagation and leastness.
 
 The [590-move comparison](https://lcww1.github.io/turmite-highway-atlas/single-right.html#three-590) starts each blank block at the checked entrance and the balanced 22-letter walk at its seed. Each begins with a right turn. Counting left turns after each of the 21 right turns gives maxima of 81, 89 and 97 respectively. The checker also compares the three canonical turn strings.
+
+## Fifteen-letter pilot
+
+Use the [1,174 pending rows](https://github.com/lcww1/turmite-highway-atlas/blob/2cf2e1acbbbff5f9fccba7193a0b6e4b53777a1d/data/coverage/rules.csv) with length 15. Follow the [six-stratum selection](#fourteen-letter-pilot) using period, then volunteer number. Select ranks floor(i × (N − 1) / 5) for i = 0 through 5 in each group.
+
+| Drift | Literal | Mirror | Pilot | Follow-up |
+|---|---:|---:|---:|---:|
+| Axial | 17 | 24 | 12 | 29 |
+| Diagonal | 461 | 589 | 12 | 1,038 |
+| Oblique | 43 | 40 | 12 | 71 |
+
+Run `python3 tools/verify_fifteen.py --pilot` for fresh walks on those 36 rules or `python3 tools/verify_fifteen.py --blank` for all 1,174. Without flags the checker checks the archive, source identities, distribution, clock records and viewer. The compact cases also require fresh mode to repeat the full dynamical and geometric calculations. Use `--write` to rebuild the page. Timings sum the three subprocesses, including startup, excluding compilation and geometry. The pilot took 13.56 seconds and the follow-up 174.86 seconds. These are individual observations on one machine.
+
+The ordinary trace format applies to 1,172 rules. The literal walker now accepts up to 100,000 moves per cycle, including the 66,742-move oblique case. The other two rules have compact lossless records in the same [evidence ZIP](data/fifteen/evidence.zip).
+
+### Reading a long trace
+
+For each long rule, meta.txt contains the word, period, signed east and north drift, path, pose and full onsets, witness clock, the head pose one move before path onset, the head pose at full onset, and signed winding. A pose gives x, y and incoming heading, numbered 0 through 3 clockwise from north. The matching numbered word has its own mirror.txt. The two words have identical colour reads and reflected east coordinates.
+
+Each successive byte in reads.bin is the colour read at a departure, from path onset minus one up to, but excluding, full onset plus one period. The last period is the physical trace. Its raw bytes define trace_sha256, and the whole read stream defines window_sha256. To expand one period to CSV, extract the ZIP, then run these commands from the repository root, substituting the extracted rule directory.
+
+```sh
+c++ -O3 -std=c++17 tools/long_geometry.cpp -o long_geometry
+./long_geometry /path/to/LLRLRRLRRRLLLLL --csv > period.csv
+```
+
+### Long-period verification
+
+The C++ program independently replays the literal and numbered words. It keeps two tapes, at twice and three times the period. For every site used during the period it compares colours along the entire forward displacement ray on the first tape against the translated ray on the second. All moves are guarded. Outside the allocation both tapes are blank and a departing ray cannot re-enter the rectangle. The program reverses both walks to the last disagreement of each kind, repeats the ray test at full onset and excludes each possible shorter generator by testing the period divided by every distinct prime factor.
+
+The independent C walk reads the literal rule from blank, checks the saved bytes and starts a second head at the saved pose one move before path onset. The earlier head follows the read stream one period behind. Comparison at each step through full onset plus two periods checks all three last disagreements, the winding and the endpoint.
+
+Long geometry uses the diagonal case of the standard edge quotient. After orienting the drift northeast, use y − x and y modulo the diagonal displacement. Test all divisors for the shortest translation. For each symmetry retain the shifts tied for the least prefix of the sorted edge list, one transverse row at a time. The result is the same lexicographic minimum as exhaustive shift enumeration. The enlarged maps retain each edge at two pixels per lattice cell. The previews downsample these maps. A gap in the [crossing counts](data/fifteen/crossings.csv) lies between adjacent values of y − x for equal drift components or y + x for opposite components. Each departure crosses one gap. Each count is even because the transverse coordinate returns to its starting value.

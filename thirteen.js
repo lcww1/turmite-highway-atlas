@@ -6,9 +6,18 @@
   const canvas = get("map13"), scope = get("scope13"), query = get("query13");
   const catalogue = new Set(Object.values(atlasShapePages));
   const direction = get("direction"), orientation = get("orientation");
-  const initial = direction ? "LLRRRLLLLLRLLL" : "LLLLLRRLLRRRL";
+  const initial = get("walk13").dataset.initial || (direction ? "LLRRRLLLLLRLLL" : "LLLLLRRLLRRRL");
   let selected;
   function draw() {
+    const link=get("large-link"), graphic=data[selected][0].image;
+    if (link) link.hidden=!graphic;
+    canvas.hidden=Boolean(graphic);
+    if (graphic) {
+      link.href=graphic+"-detail.png";
+      get("large-image").src=graphic+".png";
+      get("large-image").alt="One physical period of "+selected+", north up";
+      return;
+    }
     const width = canvas.clientWidth, height = canvas.clientHeight;
     const ratio = window.devicePixelRatio || 1;
     canvas.width = Math.round(width * ratio);
@@ -60,6 +69,26 @@
     });
     get("count13").textContent=n+" of "+words.length;
   }
+  function profile() {
+    const panel=get("gap-profile");
+    if (!panel) return;
+    const record=JSON.parse(get("gap-data").textContent)[selected];
+    panel.hidden=!record;
+    if (!record) return;
+    const [low,values]=record, width=1000/values.length, peak=Math.max(...values);
+    const slider=panel.querySelector("input");
+    panel.querySelector("path").setAttribute("d",values.map((v,i)=>
+      "M"+(i*width)+" 124v-"+(v*124/peak)+"h"+(width+.15)+"V124Z").join(""));
+    slider.max=values.length; slider.value=values.indexOf(peak)+1;
+    slider.oninput=()=>{
+      const i=Number(slider.value)-1;
+      panel.querySelector("rect").setAttribute("x",Math.max(0,Math.min(995,(i+.5)*width-2.5)));
+      panel.querySelector("output").textContent="Gap "+(i+1)+" of "+values.length+" · "+
+        values[i].toLocaleString("en-GB")+" crossings · "+(selected==="LLRLRRLRRRLLLLL"?"y − x":"y + x")+
+        " from "+(low+i)+" to "+(low+i+1);
+    };
+    slider.oninput();
+  }
   function show() {
     const hash=location.hash.slice(1);
     selected=words.includes(hash) ? hash : initial;
@@ -79,6 +108,7 @@
     if (catalogue.has(id)) get("shape13").href="shapes/"+id+".html";
     get("walk13").hidden=get("filters13").hidden=false;
     filter();
+    profile();
     draw();
     if (words.includes(hash)) get("walk13").scrollIntoView();
   }
