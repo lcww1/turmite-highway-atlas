@@ -1,0 +1,38 @@
+[
+  {
+    "rule": "LLRLRRLRRRLLLLLL",
+    "period": 1769928,
+    "dx": -336,
+    "dy": 336,
+    "path": 65141344,
+    "pose": 65141345,
+    "full": 65141349,
+    "certified_from": 67257264,
+    "number": "64587",
+    "numbered_word": "RRLRLLRLLLRRRRRR",
+    "phase": 345987,
+    "group": "pilot",
+    "stratum": "diagonal-mirror",
+    "numbered_s": 1.674033,
+    "literal_s": 1.672755,
+    "forward_s": 0.273819,
+    "shape_id": "28c5d3d4669e100d41ad249d4256f7f6b8cacb0aeb39a94a7e4a1474c3d5a206",
+    "traversal_id": "3ff61f5962ffa2233348caf8f369846352e67935b3cad79ed82c1a7130ffc8ba",
+    "edges_per_repeat": 13749,
+    "trace_sha256": "60985ff095795af26bd81bea6a40d0318e4aede02ede76798a60aa65de3b2967",
+    "window_sha256": "4d3f30478fa7f9a3bf996c180587de202d0aa6f857f64dc5431f1f1b771e8bbf",
+    "highway_id": "2749",
+    "winding": "19724",
+    "raster_sha256": "ba1934103508bea635a12d21e033cb9bb7a64018489c40e8744b25583b79d544",
+    "size": [
+      711,
+      1625,
+      -3567,
+      3420,
+      14,
+      13749
+    ],
+    "overview_sha256": "9d588273ac57960387e85cdf6c0b0697cc1d905ae26d4f267f1dbf33a345a3b4",
+    "detail_sha256": "98fbd105be3d7d81ab0365b54e939a7a05fd75f7acac80c50cf6053a13ef3c86"
+  }
+]

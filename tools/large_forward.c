@@ -20,12 +20,13 @@ int main(int argc,char **argv){
     assert(argc==3);
     FILE *f=fopen(argv[1],"r");assert(f);
     int p,dx,dy,path,pose,full,witness,X,Y,H,fx,fy,fh,wind;
-    char word[16];
-    assert(fscanf(f,"%15s%d%d%d%d%d%d%d%d%d%d%d%d%d%d",word,&p,&dx,&dy,
+    char word[17];
+    assert(fscanf(f,"%16s%d%d%d%d%d%d%d%d%d%d%d%d%d%d",word,&p,&dx,&dy,
         &path,&pose,&full,&witness,&X,&Y,&H,&fx,&fy,&fh,&wind)==15);
     fclose(f);
-    assert(p>0 && p<=40000000 && witness==2*p && path>0 && pose>=path && full>=pose && full<=witness);
-    assert(strlen(word)==15 && strspn(word,"LR")==15 && abs(dx)<=p && abs(dy)<=p && (dx||dy));
+    assert(p>0 && p<=40000000 && witness>=p && witness<=500000000 && path>0 && pose>=path && full>=pose && full<=witness);
+    const int length=(int)strlen(word);
+    assert((length==15 || length==16) && strspn(word,"LR")==strlen(word) && abs(dx)<=p && abs(dy)<=p && (dx||dy));
     const int start=path-1,n=full+p-start;
     uint8_t *reads=malloc(n);assert(reads);
     f=fopen(argv[2],"rb");assert(f);
@@ -49,7 +50,7 @@ int main(int argc,char **argv){
             move(&X,&Y,&H,word[reads[k-start]]);
         }
         char turn=word[*c];
-        *c=(*c+1)%15;
+        *c=(*c+1)%length;
         int u=y-slope*x;
         move(&x,&y,&h,turn);
         if(i>=full && i<full+p){

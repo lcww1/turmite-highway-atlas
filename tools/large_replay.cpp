@@ -1,5 +1,5 @@
 // Exact long-period witness. Two immutable tapes replace a map of first visits.
-// Compile with assertions enabled. Arguments: word period output-directory.
+// Compile with assertions enabled. Arguments: word period output-directory [witness].
 #include "walker.hpp"
 #include <fstream>
 #include <cassert>
@@ -20,11 +20,12 @@ static void rays(const std::string& w,int p,Step t,int dx,int dy,const Walker& a
     assert(path.pose.cell==b.pose.cell && path.pose.heading==b.pose.heading);
 }
 int main(int argc,char** argv){
-    assert(argc==4);
+    assert(argc==4 || argc==5);
     std::string w=argv[1],dir=argv[3];
     int p=std::stoi(argv[2]);
-    assert(p>0 && p<=40000000 && w.size()==15);
-    Step witness=2LL*p;
+    assert(p>0 && p<=40000000 && (w.size()==15 || w.size()==16));
+    Step witness=argc==5 ? std::stoll(argv[4]) : 2LL*p;
+    assert(witness>=p && witness<=500000000);
     Walker a(w),b(w); a.advance(witness); b.advance(witness+p);
     int dx=x(b.pose.cell)-x(a.pose.cell),dy=y(b.pose.cell)-y(a.pose.cell);
     rays(w,p,witness,dx,dy,a,b);

@@ -494,3 +494,17 @@ At length 236 the [earlier witness](https://github.com/lcww1/turmite-lean/blob/6
 | 8,718,569,572 | 8,718,569,573 | 8,718,578,021 | 8,718,578,023 | 13,164 | (−2, −2) |
 
 The [driver](data/single-right/extended/236/Check236.lean) reaches (−352, −425) facing east with 725,364 nonzero cells. It accepts the entrance, rejects the obstructed control and checks the 13,164 physical departures plus translated endpoint. The two blocks contain 5,630 and 7,534 moves. The earlier witness is exactly 18 periods after this checked entrance. The three independent replay cases at 27, 28 and 236 use the separate SingleRight project for the executable Lean checks. The Atlas makes no claim to have kernel-replayed the later classification branch.
+
+## Sixteen-letter pilot
+
+Start with the [2,219 report rows in v1.29.0](https://github.com/lcww1/turmite-highway-atlas/blob/v1.29.0/data/coverage/rules.csv). Split by drift and whole-word reflection. Within each group sort by increasing period, breaking ties by volunteer number. Sample zero-based ranks floor(i × (N − 1) / 5) for i = 0 to 5.
+
+| Drift | Literal | Mirror | Pilot | Follow-up |
+|---|---:|---:|---:|---:|
+| Axial | 34 | 42 | 12 | 64 |
+| Diagonal | 907 | 1,096 | 12 | 1,991 |
+| Oblique | 69 | 71 | 12 | 128 |
+
+Run `python3 tools/verify_sixteen.py` for the archived evidence and page, adding `--pilot` for 36 fresh runs or `--blank` for all 2,219. The latter repeats the numbered proof, literal proof with onset recovery and independent forward check. Use `--write` to refresh the page. The timings in the [certificates](data/sixteen/certificates.csv) are elapsed seconds per subprocess on one machine. Concurrent runs overlap.
+
+For 2,218 rules the archive contains numbered turns, physical CSV and an independent onset window. For [volunteer 64587](https://lcww1.github.io/turmite-highway-atlas/sixteen.html#LLRLRRLRRRLLLLLL) use the [compact format](#reading-a-long-trace). The propagation witness at 38 periods (67,257,264 moves) falls after the long transient. The checker runs both spellings, compares the reflected poses and bytes, recovers the earliest three clocks, then checks the literal trace and crossing profile with the forward-only C walker. Only the last 1,769,928 bytes form the full cycle. There are 494 diagonal gaps. Their crossing counts sum to one period.

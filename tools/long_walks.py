@@ -1,4 +1,4 @@
-"""Lossless read streams for the two extreme diagonal periods in the length-15 sheet."""
+"""Lossless read streams for long diagonal periods in the length-15 and length-16 sheets."""
 from hashlib import sha256
 import json
 import csv
@@ -8,13 +8,13 @@ import subprocess
 from verify_extensions import ROOT
 from shape_geometry import MIRROR
 
-DATA = ROOT/"data/fifteen"
+DATA = ROOT/"data"
 TOOLS = ROOT/"tools"
 
 
-def profiles():
+def profiles(sheet="fifteen"):
     result = {}
-    with (DATA/"crossings.csv").open() as f:
+    with (DATA/sheet/"crossings.csv").open() as f:
         for r in csv.DictReader(f):
             track = result.setdefault(r["rule"],[int(r["lower"]),[]])
             assert int(r["gap"])==len(track[1])+1 and int(r["lower"])==track[0]+len(track[1])
@@ -32,8 +32,9 @@ def compile_long(tmp):
 
 def long_entry(a,folder,tmp,fresh):
     w,p = a["rule"],a["period"]
-    assert (w,p) in (("LLRLRRLRRRLLLLL",34911892),("LLRLRRLLRLLLLLL",790488))
-    info, = [z for z in json.loads((DATA/"long.json").read_text()) if z["rule"]==w]
+    assert (w,p) in (("LLRLRRLRRRLLLLL",34911892),("LLRLRRLLRLLLLLL",790488),("LLRLRRLRRRLLLLLL",1769928))
+    sheet = {15:"fifteen",16:"sixteen"}[len(w)]
+    info, = [z for z in json.loads((DATA/sheet/"long.json").read_text()) if z["rule"]==w]
     for k,v in a.items():
         assert str(info[k])==str(v)
     header = (folder/"meta.txt").read_text().split()
@@ -55,15 +56,15 @@ def long_entry(a,folder,tmp,fresh):
     assert sha256(raw).hexdigest()==a["window_sha256"]
     assert sha256(raw[-p:]).hexdigest()==a["trace_sha256"]
     for suffix,key in [(".png","overview"),("-detail.png","detail")]:
-        assert sha256((DATA/(w+suffix)).read_bytes()).hexdigest()==info[key+"_sha256"]
-    lower,counts = profiles()[w]
+        assert sha256((DATA/sheet/(w+suffix)).read_bytes()).hexdigest()==info[key+"_sha256"]
+    lower,counts = profiles(sheet)[w]
     assert sum(counts)==p and min(counts)>0 and all(v%2==0 for v in counts)
-    assert len(counts)==(724 if p==34911892 else 172)
+    assert len(counts)=={34911892:724,790488:172,1769928:494}[p]
     if fresh:
         if not (tmp/"giant").exists():
             compile_long(tmp)
         for key,word in [("meta.txt",w),("mirror.txt",numbered[0])]:
-            result = subprocess.check_output([tmp/"giant",word,str(p),tmp])
+            result = subprocess.check_output([tmp/"giant",word,str(p),tmp,str(a["certified_from"])])
             assert result==(folder/key).read_bytes()
             assert (tmp/"reads.bin").read_bytes()==raw
         lines = subprocess.check_output([tmp/"independent",folder/"meta.txt",folder/"reads.bin"],
@@ -74,4 +75,4 @@ def long_entry(a,folder,tmp,fresh):
         for name,key in [("raster.bin","raster_sha256"),("geometry.json","shape_id"),
                          ("canonical.txt","traversal_id")]:
             assert sha256((folder/name).read_bytes()).hexdigest()==info[key]
-    return {"length":p,"image":"data/fifteen/"+w}
+    return {"length":p,"image":"data/"+sheet+"/"+w}

@@ -58,6 +58,8 @@ def window(a, folder, trace):
 
 
 def replay(a, folder, tmp, snapshot=None):
+    output = tmp/("forward-"+a["rule"])
+    output.mkdir(exist_ok=True)
     start, end = [table(folder/"window.csv")[i][0] for i in (0,-1)]
     result = subprocess.run([tmp/"replay", a["rule"], *[str(a[k]) for k in
                             ("period","dx","dy","certified_from")]], capture_output=True, check=True)
@@ -65,10 +67,10 @@ def replay(a, folder, tmp, snapshot=None):
     assert result.stderr.decode().split() == ["onsets", *[str(a[k]) for k in ("path","pose","full")]]
     step = -1 if snapshot is None else int((folder/"frame.txt").read_text().split()[1])
     info = subprocess.check_output([tmp/"forward",a["rule"],str(start),str(end+1),str(step),
-                                    tmp/"window.csv",tmp/"tape.bin"])
-    assert (tmp/"window.csv").read_bytes() == (folder/"window.csv").read_bytes()
+                                    output/"window.csv",output/"tape.bin"])
+    assert (output/"window.csv").read_bytes() == (folder/"window.csv").read_bytes()
     if snapshot is not None:
-        assert info == (folder/"frame.txt").read_bytes() and (tmp/"tape.bin").read_bytes() == snapshot
+        assert info == (folder/"frame.txt").read_bytes() and (output/"tape.bin").read_bytes() == snapshot
 
 
 def compile_walkers(tmp):

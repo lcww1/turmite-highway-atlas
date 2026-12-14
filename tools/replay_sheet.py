@@ -1,6 +1,7 @@
-"""Check numbered reports and physical traces shared by the length 13, 14 and 15 sheets."""
+"""Check numbered reports and physical traces shared by the length 13 through 16 sheets."""
 from hashlib import sha256
 import subprocess
+from concurrent.futures import ThreadPoolExecutor
 
 from scan_shape_sources import volunteer_word
 from shape_geometry import MIRROR, edge_pattern
@@ -10,7 +11,20 @@ from verify_extensions import ROOT, record, window, replay, compile_walkers
 COVERAGE = ROOT/"data/coverage"
 
 
-def validate(entries, length, sheet, tmp, blank, pilot, archive, counts):
+def check_walk(tmp,a,d,num,z,s,word,seq):
+    result = subprocess.check_output([tmp/"number",str(num),z["period"],z["major"],z["minor"],
+                                      z["winding"],"500000000"],text=True)
+    dx = a["dx"] if s==word else -a["dx"]
+    assert result.split()==[str(a["certified_from"]),str(dx),str(a["dy"]),seq]
+    replay(a,d,tmp)
+
+
+def validate(*args):
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        return validate_sheet(pool,*args)
+
+
+def validate_sheet(pool,entries, length, sheet, tmp, blank, pilot, archive, counts):
     ledger = {r["rule"]:r for r in records(COVERAGE/"rules.csv") if int(r["length"])<=length}
     assert len(ledger)==(1<<length)-1
     proved = {"atlas","external","replay","repetition"}
@@ -24,13 +38,13 @@ def validate(entries, length, sheet, tmp, blank, pilot, archive, counts):
     if blank:
         compile_walkers(tmp)
         subprocess.run(["c++","-std=c++17","-O3",ROOT/"tools/shape_replay.cpp","-o",tmp/"number"],check=True)
-    items,rows = {},[]
+    items,rows,pending = {},[],[]
     for i,a in enumerate(entries,2):
         s = a["rule"]
         assert set(s)=={"L","R"} and s.startswith("L")
         d = tmp/s
         d.mkdir()
-        compact = length==15 and a["period"]>100000
+        compact = length in (15,16) and a["period"]>100000
         files = ("meta.txt","mirror.txt","reads.bin") if compact else ("trace.csv","window.csv","numbered.txt")
         for name in files:
             (d/name).write_bytes(archive.read(s+"/"+name))
@@ -64,11 +78,7 @@ def validate(entries, length, sheet, tmp, blank, pilot, archive, counts):
             assert seq.count("R")-seq.count("L")==4*int(z["winding"])
             assert len(edge_pattern(t)[2])==a["edges_per_repeat"]
             if blank and (not pilot or a["group"]!="follow-up"):
-                result = subprocess.check_output([tmp/"number",str(num),z["period"],z["major"],z["minor"],
-                                                  z["winding"],"500000000"],text=True)
-                dx = a["dx"] if s==word else -a["dx"]
-                assert result.split()==[str(a["certified_from"]),str(dx),str(a["dy"]),seq]
-                replay(a,d,tmp)
+                pending.append(pool.submit(check_walk,tmp,a,d,num,z,s,word,seq))
             moves = "".join(str(r[2]) for r in trace[1:]+trace[:1])
         items[s] = [moves, a["edges_per_repeat"], a["shape_id"][:20], a["traversal_id"], a["group"]]
         if "stratum" in a:
@@ -78,4 +88,6 @@ def validate(entries, length, sheet, tmp, blank, pilot, archive, counts):
                     f'<td>({a["dx"]}, {a["dy"]})</td><td>{a["path"]:,}</td><td>{a["pose"]:,}</td>'
                     f'<td>{a["full"]:,}</td><td>{delay:,}</td><td>{num}</td><td>{z["id"]}</td>'
                     f'<td>{a["group"]}</td></tr>')
+    for future in pending:
+        future.result()
     return items,rows

@@ -3,16 +3,17 @@
 <title>Rule coverage · Turmite Highway Atlas</title>
 <meta name="description" content="Highway proofs, reports, exclusions and search horizons for every L-first blank-start rule of lengths one through sixteen.">
 <link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="coverage.css">
-<script defer src="data/coverage/fields.js"></script><script defer src="data/coverage/references.js?v=8t"></script><script defer src="coverage.js?v=guide15"></script><link rel="stylesheet" href="navigation.css"></head>
+<script defer src="data/coverage/fields.js"></script><script defer src="data/coverage/references.js?v=8t"></script><script defer src="coverage.js?v=sheet16"></script><link rel="stylesheet" href="navigation.css"></head>
 <body><a class="skip-atlas" href="#main">Skip to content</a>
 <header class="atlas-head"><div class="mast-inner">
 <a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
 <nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html" aria-current="page">Coverage</a><a href="studies.html">Studies</a><a href="guide.html">Guide</a></nav></div></header>
 <main id="main" class="wrap coverage"><h1>Rule coverage</h1>
 <p>Every word of 1–16 letters beginning with L has a record here. These 65,535 words start with one ant facing north on a blank grid. Each spelling counts once. A proof of a highway establishes that the path eventually repeats forever with a fixed nonzero shift.</p>
-<p><strong>6,256 proved highways</strong> include 3,560 illustrated rules. Another <strong>3,740 words</strong> have proofs ruling out a highway. The remaining rows separate reports awaiting proof from finite searches.</p>
+<p><strong>8,475 proved highways</strong> include 3,560 illustrated rules. Another <strong>3,740 words</strong> have proofs ruling out a highway. All reports in this inventory have proofs. Finite searches leave 53,320 words open.</p>
 <p id="jump" hidden><a href="#lookup">Look up a word</a> · <a href="#browse-rules">Filter by length or evidence</a> · <a href="coverage-notes.html">Read the evidence guide</a></p>
 <details class="updates"><summary>Proof sheets and recent changes</summary>
+<p>At length sixteen, <a href="sixteen.html">2,219 new replays</a> bring the total to 4,118 proved highways. There are 1,867 exclusions and 26,783 open words at this length.</p>
 <p>Through fifteen letters, 4,357 words have a proved highway, 1,873 have exclusions and 26,537 remain open. See <a href="fifteen.html">1,174 fifteen-letter replays</a>, <a href="fourteen.html">619 fourteen-letter replays</a> and <a href="thirteen.html">303 thirteen-letter replays</a>. The <a href="sweep.html">Field Atlas follow-ups</a> add seven direct proofs, two repeats and four exclusions in this range. See the <a href="nine.html">nine-letter</a>, <a href="ten.html">ten-letter</a> and <a href="eleven.html">eleven-letter</a> replays with exact onset clocks.</p>
 <p>The <a href="sweep.html#squares">sixteen-letter square proof</a> settles a previously open case. <a href="coverage.html#LRLLLLLLLLLLLLRL">Inspect the record</a> or <a href="sweep.html#entry">explore the separate 35-letter trials</a>.</p>
 </details>
@@ -37,7 +38,7 @@
 <tr><th scope="row">13</th><td>4,096</td><td>306</td><td>0</td><td>218</td><td>0</td><td>0</td><td>206</td><td>3,366</td></tr>
 <tr><th scope="row">14</th><td>8,192</td><td>526</td><td>0</td><td>544</td><td>8</td><td>0</td><td>527</td><td>6,587</td></tr>
 <tr><th scope="row">15</th><td>16,384</td><td>801</td><td>0</td><td>1,322</td><td>2</td><td>0</td><td>804</td><td>13,455</td></tr>
-<tr><th scope="row">16</th><td>32,768</td><td>1,639</td><td>0</td><td>248</td><td>12</td><td>2,219</td><td>1,867</td><td>26,783</td></tr></tbody><tfoot><tr><th scope="row">All</th><td>65,535</td><td>3,560</td><td>309</td><td>2,361</td><td>26</td><td>2,219</td><td>3,740</td><td>53,320</td></tr></tfoot></table></div>
+<tr><th scope="row">16</th><td>32,768</td><td>1,639</td><td>0</td><td>2,467</td><td>12</td><td>0</td><td>1,867</td><td>26,783</td></tr></tbody><tfoot><tr><th scope="row">All</th><td>65,535</td><td>3,560</td><td>309</td><td>4,580</td><td>26</td><td>0</td><td>3,740</td><td>53,320</td></tr></tfoot></table></div>
 <p class="references"><a href="data/coverage/by-length.csv">Counts by length (CSV)</a> · <a href="data/coverage/rules.csv">All 65,535 rules (CSV)</a> · <a href="coverage-notes.html">Evidence and detector limits</a></p></section>
 <section id="explorer" hidden aria-labelledby="lookup"><h2 id="lookup">Find a rule</h2>
 <form id="rule-form"><label>Exact L-first word <input id="word" type="search" autocomplete="off" spellcheck="false" maxlength="32" placeholder="e.g. LLRLRL"></label><button>Look up</button></form>

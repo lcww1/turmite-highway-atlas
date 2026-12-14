@@ -58,7 +58,7 @@ int main(int argc,char** argv){
     ifstream meta(dir+"/meta.txt");
     int p,dx,dy,path,pose,full,witness,px,py,ph,x0,y0,h0,wind;
     meta>>word>>p>>dx>>dy>>path>>pose>>full>>witness>>px>>py>>ph>>x0>>y0>>h0>>wind;
-    assert(meta && word.size()==15 && p>0 && p<=40000000 && abs(dx)==abs(dy) && dx);
+    assert(meta && (word.size()==15 || word.size()==16) && p>0 && p<=40000000 && abs(dx)==abs(dy) && dx);
     ifstream file(dir+"/reads.bin",ios::binary);
     file.seekg(full-path+1);
     string reads(p,' '),turns(p,' ');

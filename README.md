@@ -5,7 +5,7 @@ A turmite follows a word of left and right turns on a square grid. A **highway**
 ## Start here
 
 - **[Read a record](https://lcww1.github.io/turmite-highway-atlas/guide.html)** with Langton’s ant. Compare the first repeating position, heading and cell reading.
-- **[Find a turning rule](https://lcww1.github.io/turmite-highway-atlas/index.html#catalogue)** among 3,560 illustrated rules, or check every L-first word through 16 letters in [coverage](https://lcww1.github.io/turmite-highway-atlas/coverage.html). The larger total of 6,256 proved highways includes the illustrated records.
+- **[Find a turning rule](https://lcww1.github.io/turmite-highway-atlas/index.html#catalogue)** among 3,560 illustrated rules, or check every L-first word through 16 letters in [coverage](https://lcww1.github.io/turmite-highway-atlas/coverage.html). The larger total of 8,475 proved highways includes the illustrated records.
 - **[Compare drawings](https://lcww1.github.io/turmite-highway-atlas/shapes.html)** to see how different turn orders can trace the same edges.
 - **[Browse studies by question](https://lcww1.github.io/turmite-highway-atlas/studies.html)** and [proof sheets by length](https://lcww1.github.io/turmite-highway-atlas/studies.html#reports). The [Field Atlas](https://lcww1.github.io/turmite-field-atlas/) follows other behaviours. [TurmiteLean](https://github.com/lcww1/turmite-lean) gives formal proofs for specific results.
 
@@ -54,13 +54,19 @@ The 132 new plates represent 128 ordered traversals. On [one 76-edge drawing](ht
 
 The illustrated index now represents **all 98 drawings** in the thirteen-letter proof sheet. The 72 additions account for 109 rules and 105 ordered traversals. One [36-edge drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/e508ef3d79ac5617da84.html#length13) admits eight periods ranging from 148 to 436 moves. The rule cards credit the original reports and distinguish earlier comparison cycles from cases where drawing priority is still open.
 
+## All reported highways through sixteen letters
+
+[Explore the 2,219 replays](https://lcww1.github.io/turmite-highway-atlas/sixteen.html) · [Certificates](data/sixteen/certificates.csv) · [Evidence](data/sixteen/evidence.zip) · [Verification](METHODS.md#sixteen-letter-pilot)
+
+All 36 pilot cases and all 2,183 follow-ups passed. Together they cover **434 drawings and 1,472 ordered traversals**. The longest period advances [24 repeats in 1,769,928 moves](https://lcww1.github.io/turmite-highway-atlas/sixteen.html#giant). Every report in the reviewed inventory now has a proof. The 53,320 words with only finite evidence may include further highways.
+
 ## All reported highways through fifteen letters
 
 [Explore the 1,174 new replays](https://lcww1.github.io/turmite-highway-atlas/fifteen.html) · [Certificates](data/fifteen/certificates.csv) · [Physical evidence](data/fifteen/evidence.zip) · [Verification](METHODS.md#fifteen-letter-pilot)
 
 The 36-case pilot and all 1,138 follow-ups passed. Their 36,269,034 departures describe **284 drawings and 863 ordered traversals**. The largest period, [34,911,892 moves](https://lcww1.github.io/turmite-highway-atlas/fifteen.html#LLRLRRLRRRLLLLL), advances by 312 repeats of its drawing. Another rule has a colour delay of more than five periods.
 
-Through length fifteen, **4,357** of the 32,767 L-first words have proved highways, 1,873 have exclusions and 26,537 remain open. The remaining reports in this inventory all have length sixteen.
+Through length fifteen, **4,357** of the 32,767 L-first words have proved highways, 1,873 have exclusions and 26,537 remain open.
 
 ## All reported highways through fourteen letters
 
@@ -214,7 +220,7 @@ The [Turmite Field Atlas](https://github.com/lcww1/turmite-field-atlas) provides
 
 ## Which rules are settled?
 
-Across all 65,535 L-first blank starts through length 16, **6,256** have a proved highway. The illustrated catalogue contains 3,560. Another 2,670 have direct certificates from McNamara or archived replays, and 26 inherit a certified head path by literal repetition. A further **3,740** words have proofs excluding a translating highway. Of the remaining words, **2,219** have reports awaiting proof and **53,320** have only finite search evidence in the reviewed sources. Every highway report through fifteen letters in this inventory now has a proof. At length eight, 23 rules have plates, two have later replay proofs, 20 have exclusions and 83 still have only finite evidence.
+Across all 65,535 L-first blank starts through length 16, **8,475** have a proved highway. The illustrated catalogue contains 3,560. Another 4,889 have direct certificates from McNamara or archived replays, and 26 inherit a certified head path by literal repetition. A further **3,740** words have proofs excluding a translating highway. The remaining **53,320** have only finite search evidence in the reviewed sources. Every highway report through sixteen letters in this inventory now has a proof. At length eight, 23 rules have plates, two have later replay proofs, 20 have exclusions and 83 still have only finite evidence.
 
 The coverage index gives a row for each literal, with its source and the actual move horizons of the reviewed searches. For the deep survey it also identifies the windows in which the detector checked periods above 4,096. [Explore the coverage table](https://lcww1.github.io/turmite-highway-atlas/coverage.html) · [Counts by length](data/coverage/by-length.csv) · [All literal rules (CSV)](data/coverage/rules.csv) · [Evidence and detector limits](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html)
 
@@ -241,4 +247,4 @@ python3 tools/build_short_highways.py --check
 python3 tools/verify_llrlrl.py --replay ./replay
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.29.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.29.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.30.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.30.0)

@@ -21,7 +21,7 @@ function loadLength(length) {
     if (!loading.has(length)) {
         const pending = new Promise((resolve, reject) => {
             const script = document.createElement("script");
-            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=8t";
+            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=sheet16";
             script.onload = () => groups.has(length) ? resolve(groups.get(length)) : reject(Error("Missing rule table"));
             script.onerror = () => reject(Error("The rule table could not be loaded."));
             document.head.append(script);
@@ -107,7 +107,7 @@ function renderRecord(r) {
     }
     if (r.replay_ref) {
         const [file, line] = r.replay_ref.split(":");
-        if (["nine", "ten", "eleven", "thirteen", "fourteen", "fifteen", "sweep"].some(sheet => file === sheet + "/certificates.csv")) {
+        if (["nine", "ten", "eleven", "thirteen", "fourteen", "fifteen", "sixteen", "sweep"].some(sheet => file === sheet + "/certificates.csv")) {
             cite(link(file.split("/")[0] + ".html#" + r.rule, "Exact onsets and physical trace"),
                  " · ", link("data/" + file, "Replay certificate"), ", line " + fmt(line) + ".");
         } else cite(link("data/shape-review/" + file, "Certified blank-start turns (CSV.gz)"), ", line " + fmt(line) + ".");
