@@ -813,6 +813,216 @@
         ],
         "checked": "2026-12-13"
       }
+    },
+    {
+      "rule": "LLLLLLLLLLLLLLLLLLLLLLLRL",
+      "period": 1348,
+      "dx": 2,
+      "dy": -2,
+      "certified_from": 9983000000,
+      "path": 9982406879,
+      "pose": 9982406880,
+      "full": 9982407732,
+      "shape_id": "91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0",
+      "traversal_id": "73e1ca7c7116026a240393d1cf11ae09fb7802874d2bfcedf45b1f268f14529e",
+      "segments": [
+        {
+          "phase": 2,
+          "length": 566,
+          "split": [
+            0,
+            0,
+            18
+          ],
+          "head": [
+            1165,
+            -221,
+            0
+          ]
+        },
+        {
+          "phase": 568,
+          "length": 782,
+          "split": [
+            23,
+            21,
+            1
+          ],
+          "head": [
+            1166,
+            -222,
+            0
+          ]
+        }
+      ],
+      "entry": 9982407734,
+      "phase": 2,
+      "offset": 2,
+      "splits": [
+        [
+          0,
+          0,
+          18
+        ],
+        [
+          23,
+          21,
+          1
+        ]
+      ],
+      "nonzero_at_entry": 3621214,
+      "frame_north": 1,
+      "head": [
+        1165,
+        -221,
+        0
+      ],
+      "trace_sha256": "b2227debe82333ac560ff7cc43b6331393fa4efa4f8dd83e5c6c2240693fa64b",
+      "snapshot_sha256": "1d2df748174516f74922b2e7325a046ee2cf301c5f3e6962b2feffb6397a511c",
+      "blocks": [
+        566,
+        782
+      ],
+      "window_sha256": "e3f24b555b725d26430ec826abdb9283455b6fb434b91e1695ab10f294dee6bd",
+      "source_review": {
+        "descriptors": [],
+        "hist": [],
+        "seed_matches": [],
+        "samples": [],
+        "live": {
+          "number": 25165823,
+          "id": 0,
+          "period": 0,
+          "major": 0,
+          "minor": 0,
+          "winding": 0,
+          "iterations": 133333336,
+          "username": "MrCamoga",
+          "date": "2021-02-06 23:48:56",
+          "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=25165823&fields=1023"
+        },
+        "number": 25165823,
+        "assignments": [
+          [
+            "2023-06-27",
+            "0"
+          ],
+          [
+            "2026-09-24",
+            "0"
+          ],
+          [
+            "2026-11-28",
+            "0"
+          ]
+        ],
+        "checked": "2026-12-13"
+      }
+    },
+    {
+      "rule": "LLLLLLLLLLLLLLLLLLLLLLLLRL",
+      "period": 1404,
+      "dx": -2,
+      "dy": 2,
+      "certified_from": 3908000000,
+      "path": 3907175078,
+      "pose": 3907175079,
+      "full": 3907175891,
+      "shape_id": "91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0",
+      "traversal_id": "abdb3c9c6c3f912ff53d2e2972d8d55424bb7a610f795875c3310182960a6b31",
+      "segments": [
+        {
+          "phase": 1,
+          "length": 590,
+          "split": [
+            0,
+            0,
+            19
+          ],
+          "head": [
+            196,
+            840,
+            2
+          ]
+        },
+        {
+          "phase": 591,
+          "length": 814,
+          "split": [
+            24,
+            22,
+            1
+          ],
+          "head": [
+            195,
+            841,
+            2
+          ]
+        }
+      ],
+      "entry": 3907175892,
+      "phase": 1,
+      "offset": 1,
+      "splits": [
+        [
+          0,
+          0,
+          19
+        ],
+        [
+          24,
+          22,
+          1
+        ]
+      ],
+      "nonzero_at_entry": 1777422,
+      "frame_north": 3,
+      "head": [
+        196,
+        840,
+        2
+      ],
+      "trace_sha256": "0bd156e95aa45fa68b1a662e21ae7a7982edfd624654c007e3dac8072fea23a3",
+      "snapshot_sha256": "8a58efc78b5a0e79814455df16ad9417e8f1e4360a3c0879470b34ed8fa1f017",
+      "blocks": [
+        590,
+        814
+      ],
+      "window_sha256": "893b952afae49a06bb88f781d4cc8cff99055997babb89b667d34117dc183050",
+      "source_review": {
+        "descriptors": [],
+        "hist": [],
+        "seed_matches": [],
+        "samples": [],
+        "live": {
+          "number": 50331647,
+          "id": 0,
+          "period": 0,
+          "major": 0,
+          "minor": 0,
+          "winding": 0,
+          "iterations": 133333336,
+          "username": "MrCamoga",
+          "date": "2022-01-28 03:16:30",
+          "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=50331647&fields=1023"
+        },
+        "number": 50331647,
+        "assignments": [
+          [
+            "2023-06-27",
+            "0"
+          ],
+          [
+            "2026-09-24",
+            "0"
+          ],
+          [
+            "2026-11-28",
+            "0"
+          ]
+        ],
+        "checked": "2026-12-13"
+      }
     }
   ],
   "balanced": {
@@ -893,5 +1103,22 @@
       9
     ],
     "trace_sha256": "a91ca51105323cec9bca8aa196fd00792c35d5df6e1ea32bcde950d4c81d79c6"
+  },
+  "balanced26": {
+    "rule": "LLLLLLLLLLLLLLLLLLLLLLLLRL",
+    "head": [
+      0,
+      0,
+      3
+    ],
+    "period": 702,
+    "dx": 1,
+    "dy": 1,
+    "split": [
+      12,
+      11,
+      10
+    ],
+    "trace_sha256": "b3f39e099e263e3cbb2ad99f6441001d719416c0bdee6269cc9fca234f4288ad"
   }
 }

@@ -1,4 +1,4 @@
-"""Compare maximal cyclic runs of left turns in eighteen proved highways."""
+"""Compare maximal cyclic runs of left turns in twenty proved highways."""
 import json
 from pathlib import Path
 
@@ -21,7 +21,7 @@ def panel(rows):
     lines = []
     extended = json.loads((DATA/"single-right/extended/certificates.json").read_text())
     prior = {len(a["rule"]):a["source_review"]["assignments"] for a in extended["blank"]}
-    for n in range(7, 25):
+    for n in range(7, 27):
         word = "L"*(n-2) + "RL"
         url = "../index.html#" + word
         if n <= 16:
@@ -44,11 +44,11 @@ def panel(rows):
                      f'<td>{len(sequence)}</td><td>{squares}</td><td>{int(r["path_onset"]):,}</td>'
                      f'<td>{int(r["full_onset"]):,}</td><td>{label}</td></tr>')
     assert len({tuple(m % 4 for m in v["runs"]) for v in values}) == 1
-    buttons = "".join(f'<button type="button" aria-pressed="false">{n}</button>' for n in range(7, 25))
+    buttons = "".join(f'<button type="button" aria-pressed="false">{n}</button>' for n in range(7, 27))
     return f"""<section id="single-right">
 <h2>Why the period grows by 56 moves</h2>
-<p>Put the only R one place before the end of an otherwise all-L word. For each length from 7 through 24 the blank start reaches this drawing. Each period has <strong>42 right turns</strong>. Between consecutive right turns, every group of four left turns takes the ant around a unit square, back to the same position and heading.</p>
-<p><a href="../single-right.html">Compare eight blank starts with balanced seeds of 478, 534, 590 and 646 moves</a>. Lengths 17 through 24 are separate from the index totals through 16.</p>
+<p>Put the only R one place before the end of an otherwise all-L word. For each length from 7 through 26 the blank start reaches this drawing. Each period has <strong>42 right turns</strong>. Between consecutive right turns, every group of four left turns takes the ant around a unit square, back to the same position and heading.</p>
+<p><a href="../single-right.html">Compare ten blank starts with balanced seeds of 478, 534, 590, 646 and 702 moves</a>. Lengths 17 through 26 are separate from the index totals through 16.</p>
 <div class="sr-console" hidden>
 <div class="sr-lengths" role="group" aria-label="Rule length"><b>Length</b>{buttons}</div>
 <div class="sr-body"><div class="sr-figure">
@@ -62,7 +62,7 @@ def panel(rows):
 <input aria-label="Right turn in the aligned period" type="range" min="1" max="42" step="1">
 <p class="sr-step" aria-live="polite"></p>
 </div></div></div>
-<p>Remove just those complete square circuits from each cyclic run. All eighteen paths leave the same 68 turns up to phase, a 34-turn sequence repeated twice. Each extra letter adds 14 complete squares in total. That gives <strong>68 + 4 × (14<i>n</i> − 30) = 56<i>n</i> − 52</strong> moves at length <i>n</i>.</p>
+<p>Remove just those complete square circuits from each cyclic run. All twenty paths leave the same 68 turns up to phase, a 34-turn sequence repeated twice. Each extra letter adds 14 complete squares in total. That gives <strong>68 + 4 × (14<i>n</i> − 30) = 56<i>n</i> − 52</strong> moves at length <i>n</i>.</p>
 <p>The diagram aligns the runs for comparison. The rule cards retain their physical starting positions and directions. Removing circuits changes cell colours, so the shorter path is a geometric comparison only.</p>
 <h2 id="seeded">What the Lean proof establishes</h2>
 <p>For every length <i>n</i> ≥ 6 an explicit finite seed gives least period <strong>56<i>n</i> − 52</strong>. For even lengths a different, balanced seed gives <strong>28<i>n</i> − 26</strong>. Each block has 21 right turns. At length 12 the two blank-start blocks both last 310 moves, but their turns differ. The full 620 moves are necessary. The balanced seed repeats after 310.</p>
@@ -70,15 +70,47 @@ def panel(rows):
 <div class="sr-scroll" tabindex="0" role="region" aria-label="Onsets and sources by length"><table><thead><tr><th>Length</th><th>Rule</th><th>Period</th><th>Squares</th><th>Path onset</th><th>Full event</th><th>Rule report</th></tr></thead>
 <tbody>{"".join(lines)}</tbody></table></div>
 <p>At length 16 the first repeating position comes <strong>187,948,616 moves after ten billion</strong>. The <a href="../index.html#LLLLLLRLLLLLLLRL">doubled eight-letter word</a> also has length 16. It follows the 396-move path and has two right-turn letters, so it sits outside this comparison.</p>
-<p>All eighteen use an earlier drawing. The eleven apparently novel determinations also have apparently new turn cycles in the sources reviewed. <a href="../data/single-right/certificate.json">First ten trace digests and source checks</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/v1.8.0/SOURCES.md#one-right-turn-in-the-rule">First ten credits</a> · <a href="../single-right.html">Lengths 17–24</a></p>
+<p>All twenty use an earlier drawing. The thirteen apparently novel determinations also have apparently new turn cycles in the sources reviewed. <a href="../data/single-right/certificate.json">First ten trace digests and source checks</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/v1.8.0/SOURCES.md#one-right-turn-in-the-rule">First ten credits</a> · <a href="../single-right.html">Lengths 17–26</a></p>
 <script type="application/json" id="sr-data">{json.dumps(values, separators=(",", ":"))}</script>
 <script src="../single-right.js"></script></section>"""
+
+
+def equal_blocks(info):
+    """Position the right turns using actual events in three 590-move blocks."""
+    root = DATA/"single-right/extended"
+    bars,rows = [],[]
+    for n,source,maximum in [(22,"balanced22",81),(24,"24",89),(26,"26",97)]:
+        seed = n==22
+        a = info["balanced22"] if seed else info["blank"][n-17]
+        start = 0 if seed else a["phase"]
+        cycle = turns(a["rule"],root/source/"trace.csv")
+        t = (cycle+cycle)[start:start+590]
+        assert len(t)==590 and t[0]=="R" and t.count("R")==21
+        marks = [i for i,c in enumerate(t) if c=="R"]
+        gaps = [len(g) for g in t[1:].split("R")]
+        assert max(gaps)==maximum and sum(gaps)==569
+        x = marks[gaps.index(maximum)]+1
+        label = f"{n} · "+("balanced seed" if seed else "first blank block")
+        target = "balanced22" if seed else "n"+source
+        lines = "".join(f'<path d="M{i+.5} 2v26" stroke="#134e53" stroke-width="1.25"/>' for i in marks)
+        bars.append(f'<p><a href="#{target}">{label}</a> · longest run <strong>{maximum} left turns</strong></p>'
+                    f'<svg width="100%" viewBox="0 0 590 30" role="img" aria-label="{label}, 21 right turns, longest left run at moves {x+1} to {x+maximum}">'
+                    f'<rect width="590" height="30" fill="#e1eae6"/>'
+                    f'<rect x="{x}" width="{maximum}" height="30" fill="#cf642b"/>{lines}</svg>')
+        rows.append(gaps)
+    table = "".join(f"<tr><td>{i+1}</td><td>{a}</td><td>{b}</td><td>{c}</td></tr>"
+                    for i,(a,b,c) in enumerate(zip(*rows)))
+    return f"""<section id="three-590"><h2>Three different ways to take 590 moves</h2>
+<p>The balanced seed at length 22 repeats after 590 moves. At lengths 24 and 26 the first block from the checked entrance also lasts 590 moves. All three contain 21 right turns and 569 left turns. The longest runs show why their orders differ.</p>
+<p>Read each bar from left to right. Each dark tick is a right turn. Orange marks the longest uninterrupted run of left turns.</p>
+<div style="max-width:760px">{''.join(bars)}</div>
+<details><summary>Left turns after each of the 21 right turns</summary><div class="sr-scroll"><table><thead><tr><th>Right turn</th><th>22 · seed</th><th>24 · blank</th><th>26 · blank</th></tr></thead><tbody>{table}</tbody></table></div></details></section>"""
 
 
 def extension_body():
     root = "data/single-right/extended"
     info = json.loads((DATA/"single-right/extended/certificates.json").read_text())
-    repo = "https://github.com/lcww1/turmite-highway-atlas/blob/v1.23.0/"
+    repo = "https://github.com/lcww1/turmite-highway-atlas/blob/v1.26.0/"
     drawing = "shapes/91bc7006e78512e53b53.html#single-right"
     clocks, splits, plates = [], [], []
     bars = []
@@ -92,9 +124,11 @@ def extension_body():
         left,right = a["blocks"]
         first,second = map(tuple,a["splits"])
         splits.append(f"<tr><td>{n} · blank</td><td>{first}</td><td>{left}</td><td>{second}</td><td>{right}</td><td>{p:,}</td></tr>")
-        if n in (19,20,21,22,23,24):
+        if n >= 19:
             bars.append((f"{n} · blank",left,right))
         notes = {
+            26: "The head moves two cells west and two north per period. Its two blocks take 590 and 814 moves. A different finite seed with counts (12, 11, 10) repeats after a single 702-move block.",
+            25: "The head moves two cells east and two south per period. The two blocks take 566 and 782 moves. Their triples are (0, 0, 18) and (23, 21, 1).",
             24: "From the checked entrance, the first block takes 590 moves and the next 702. The head travels two cells west and two south. The 27-cell seed below divides those 1,292 moves equally and repeats after just 646.",
             23: "The head travels two cells east and two north. The two blocks take 670 and 566 moves. All three complementary totals are odd, so an integer triple cannot stay fixed after a single block.",
             22: "The two blocks contain 169 and 109 complete square circuits. The head travels two cells west and two south per period. The balanced seed below uses 139 circuits in each block.",
@@ -125,23 +159,24 @@ def extension_body():
 <p>Use the same word, start at (0, 0) facing west and set these <a href="{root}/{key}/seed.csv">27 nonzero cells</a>. Every other cell starts at zero. With counts {triple} each block advances one cell east and one north in <a href="{root}/{key}/trace.csv">{q} moves</a>. The plate retains the orientation of the mathematical seed. <a href="{driver}">Lean driver</a></p></section>""")
     chart = "".join(f'<div><b>{label}</b><div style="width:{100*(a+b)/max(x+y for _,x,y in bars):.4f}%"><span style="flex:{a}">{a}</span><span style="flex:{b}">{b}</span></div></div>'
                     for label,a,b in bars)
-    return f"""<p class="breadcrumb">Research supplement · <a href="{drawing}">Explore all eighteen lengths</a></p>
+    return f"""<p class="breadcrumb">Research supplement · <a href="{drawing}">Explore all twenty lengths</a></p>
 <h1>One rule, two periods</h1>
-<p>At length 24 the ant takes <strong>1,292 moves</strong> to repeat its path from blank. Starting with 27 coloured cells it can repeat in <strong>646</strong>. The two walks cover the same 20-edge drawing up to a lattice symmetry.</p>
-<p>Only the penultimate colour turns the ant right. From lengths 7 through 24, eighteen consecutive blank starts now satisfy <strong>56<i>n</i> − 52</strong>. The last eight lengths sit outside the <a href="coverage.html">length 1–16 survey</a>.</p>
+<p>At length 26 the blank-start highway has least period <strong>1,404 moves</strong>. Starting with 27 coloured cells it can repeat in <strong>702 moves</strong>. The two walks cover the same 20-edge drawing up to a lattice symmetry.</p>
+<p>Only the penultimate colour turns the ant right. From lengths 7 through 26, twenty consecutive blank starts now satisfy <strong>56<i>n</i> − 52</strong>. The last ten lengths sit outside the <a href="coverage.html">length 1–16 survey</a>.</p>
 <h2>Two successive blocks</h2>
 <p>Each block contains 21 right turns. The bars show the number of moves in each block, starting at a checked entrance.</p>
 <div class="block-lengths">{chart}</div>
-<p>At length 23 the two blocks last 670 and 566 moves. At length 24 the first block lasts 590 moves, exactly the period of the <a href="#balanced22">balanced length-22 seed</a>. Their turns differ. The longest run of left turns in the block lasts 89 moves, compared with 81 in that seed. The second blank block takes 702 moves. The <a href="#balanced24">length-24 seed</a> repeats the same 646-move block twice.</p>
+<p>At the checked entrances both new blank walks begin with the same pattern of counts, (0, 0, <i>n</i> − 7). The next triple is (<i>n</i> − 2, <i>n</i> − 4, 1). This gives 566 and 782 moves at length 25, then 590 and 814 at length 26. <a href="#three-590">Compare three different 590-move blocks</a>.</p>
 <div class="sr-scroll" tabindex="0" role="region" aria-label="Onsets in completed moves"><table><thead><tr><th>Start</th><th>Period</th><th>Drift</th><th>Path</th><th>Heading too</th><th>Full event</th><th>Checked entrance</th></tr></thead>
 <tbody>{''.join(clocks)}</tbody></table></div>
 <h2>When does the period halve?</h2>
 <p>After one block the three adjustable square counts (<i>a</i>, <i>b</i>, <i>c</i>) become (<i>n</i> − 2 − <i>a</i>, <i>n</i> − 4 − <i>b</i>, <i>n</i> − 6 − <i>c</i>). A second block restores them. One block suffices only when all three counts return unchanged.</p>
 <div class="sr-scroll" tabindex="0" role="region" aria-label="Two successive blocks"><table><thead><tr><th>Start</th><th>First triple</th><th>Moves</th><th>Next triple</th><th>Moves</th><th>Least period</th></tr></thead>
 <tbody>{''.join(splits)}<tr><td><a href="index.html#LLLLLLLLLLRL">12 · blank</a></td><td>(0, 7, 5)</td><td>310</td><td>(10, 1, 1)</td><td>310</td><td>620</td></tr></tbody></table></div>
-<p>The two 310-move blocks at length 12 have different turns. Equal duration alone cannot halve the period. <a href="{drawing}">Compare the square circuits in all eighteen blank runs</a>.</p>
+<p>The two 310-move blocks at length 12 have different turns. Equal duration alone cannot halve the period. <a href="{drawing}">Compare the square circuits in all twenty blank runs</a>.</p>
+{equal_blocks(info)}
 {''.join(plates)}
 <h2>Evidence and priority</h2>
-<p>The <a href="https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=1572863&amp;fields=1023">length-21 highway</a> appears in the June 2023 assignment map. The blank-start determinations and ordered cycles at lengths 17–20 and 22–24 appear new in the sources reviewed. The <a href="https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=11&amp;fields=1023">drawing was reported in 2019</a>. The live volunteer pages for lengths 21–24 were unavailable on 13 December 2026. The review used archived maps, descriptors, histograms and turn sequences.</p>
+<p>The <a href="https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=1572863&amp;fields=1023">length-21 highway</a> appears in the June 2023 assignment map. The blank-start determinations and ordered cycles at lengths 17–20 and 22–26 appear new in the sources reviewed. The <a href="https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=11&amp;fields=1023">drawing was reported in 2019</a>. The live volunteer pages for lengths 21–24 were unavailable on 13 December 2026. For lengths 25 and 26 we also checked the live volunteer pages on 14 December 2026. Both record 133,333,336 iterations with no assigned highway, well before the observed path onsets. The review includes archived maps, descriptors, histograms and turn sequences.</p>
 <p>Two independent programs replayed each blank trajectory. Lean verifies the propagation and least-period theorems given an entrance. Its executable checker accepted each recorded entrance. The long prefixes are computational results. Universal reachability from blank remains open.</p>
-<p><a href="{root}/certificates.json">Certificates and source review</a> · <a href="{repo}METHODS.md#lengths-23-and-24">Reproduce the checks</a> · <a href="{repo}SOURCES.md#lengths-23-and-24">Prior work</a></p>"""
+<p><a href="{root}/certificates.json">Certificates and source review</a> · <a href="{repo}METHODS.md#lengths-25-and-26">Reproduce the checks</a> · <a href="{repo}SOURCES.md#lengths-25-and-26">Prior work</a></p>"""

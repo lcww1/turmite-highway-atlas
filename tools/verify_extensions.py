@@ -105,7 +105,7 @@ def check_entrance(board, index, width, height, x, y, n, complement, north):
 
 def verify_family(tmp, selected=()):
     data = json.loads((DATA/"certificates.json").read_text())
-    assert [len(r["rule"]) for r in data["blank"]] == list(range(17,25))
+    assert [len(r["rule"]) for r in data["blank"]] == list(range(17,27))
     for a in data["blank"]:
         n = len(a["rule"])
         folder = DATA/str(n)
@@ -126,6 +126,17 @@ def verify_family(tmp, selected=()):
                 assert volunteer_word(review["number"])==a["rule"].translate(MIRROR)
                 assert turns.count("R")==42
                 assert [a["dx"],a["dy"]]==([2,2] if n==23 else [-2,-2])
+                assert f'{a["period"]} physical events and translated endpoint matched.' in (folder/"check.txt").read_text()
+            if n in (25,26):
+                live = review["live"]
+                assert live["id"]==live["period"]==0 and live["number"]==review["number"]
+                assert live["iterations"]==133333336<a["path"]
+                assert [date for date,_ in review["assignments"]]==["2023-06-27","2026-09-24","2026-11-28"]
+                assert volunteer_word(review["number"])==a["rule"].translate(MIRROR)
+                assert turns.count("R")==42
+                assert [a["dx"],a["dy"]]==([2,-2] if n==25 else [-2,2])
+                assert a["splits"]==[[0,0,n-7],[n-2,n-4,1]]
+                assert a["blocks"]==[24*n-34,32*n-18]
                 assert f'{a["period"]} physical events and translated endpoint matched.' in (folder/"check.txt").read_text()
             if n==21:
                 assert [k for _,k in review["assignments"]]==["22704"]*3
@@ -151,6 +162,12 @@ def verify_family(tmp, selected=()):
         assert first != second and [x+y for x,y in zip(first,second)] == [n-2,n-4,n-6]
         blocks = [block(n, triple) for triple in a["splits"]]
         assert [len(b) for b in blocks] == a["blocks"]
+        if n == 26:
+            cycles = [block(22,data["balanced22"]["split"]),
+                      block(24,data["blank"][24-17]["splits"][0]),blocks[0]]
+            assert all(len(b)==590 for b in cycles)
+            assert [max(map(len,b.split("R"))) for b in cycles]==[81,89,97]
+            assert len({shape_word(b) for b in cycles})==3
         if n == 24:
             earlier = block(22, data["balanced22"]["split"])
             assert len(earlier)==len(blocks[0])==590
@@ -197,10 +214,12 @@ def verify_family(tmp, selected=()):
             assert board[loc] == c
             board[loc] = (c+1)%n
         print(n, "from blank", a["period"], "moves, blocks", a["blocks"])
-    for n, key in [(18,"balanced"),(20,"balanced20"),(22,"balanced22"),(24,"balanced24")]:
+    for n, key in [(18,"balanced"),(20,"balanced20"),(22,"balanced22"),(24,"balanced24"),(26,"balanced26")]:
         a = data[key]
         ref = data["blank"][n-17]
         assert a["rule"] == ref["rule"]
+        if n==26:
+            assert sha256((DATA/key/"trace.csv").read_bytes()).hexdigest()==a["trace_sha256"]
         verify_seed(n, a, DATA/key, ref["shape_id"])
 
 
@@ -235,7 +254,7 @@ if __name__ == "__main__":
         raise SystemExit("Run with assertions enabled")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--blank", action="store_true")
-    parser.add_argument("--length", type=int, choices=range(17,25), action="append",
+    parser.add_argument("--length", type=int, choices=range(17,27), action="append",
                         help="Restrict fresh --blank replays to this length, repeatable")
     args = parser.parse_args()
     if args.length and not args.blank:

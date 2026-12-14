@@ -221,3 +221,16 @@ All 109 rule determinations credit Langton’s Ant Project. Their numbers and hi
 We compared the cycles with [McNamara’s earlier seed table](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv) and the [archived volunteer replays](data/shape-review/). The [comparison table](data/expansion-13/witnesses.csv) has 53 McNamara entries covering 29 drawings, plus 116 replay entries, bringing the total to 34 drawings with separate evidence. Across the 105 traversal classes, 13 have an earlier matching order in the seed table. The other 92 are labelled by their atlas archive date. For the remaining 38 drawings the review found no separate earlier cycle. Their historical priority remains open. An earlier rule descriptor alone cannot establish an ordered geometric match.
 
 The [membership CSV](data/expansion-13/members.csv) points to the comparison table by line including the header. The latter points to the original TSV or decompressed CSV by the same convention. The separate fourteen-letter sheet supplies additional comparisons without changing these priority judgements.
+
+## Lengths 25 and 26
+
+Both blank determinations and their ordered traversals appear new in the sources reviewed. The [20-edge drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/91bc7006e78512e53b53.html#single-right) has been reported since 2019. The 702-move finite seed instantiates the existing balanced theorem.
+
+The exact whole-word mirrors had prior finite searches by MrCamoga. We checked the live Langton’s Ant Project records on 14 December 2026.
+
+| Length | Volunteer rule | Recorded date | Iterations | Highway ID |
+|---|---|---|---:|---:|
+| 25 | [25,165,823](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=25165823&fields=1023) | 6 February 2021 | 133,333,336 | 0 |
+| 26 | [50,331,647](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=50331647&fields=1023) | 28 January 2022 | 133,333,336 | 0 |
+
+Both records have period zero and both searches end before path onset. All three assignment maps from June 2023, September 2026 and November 2026 also give ID 0. The descriptor and histogram archives contain no compatible period, absolute drift and absolute winding tuples, including integer multiples of (1348, 2, 2, 316) and (1404, 2, 2, 330). No matching ordered cycle was found in [the archived replays](data/shape-review/) or [McNamara’s seed table](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv). [Review records](data/single-right/extended/certificates.json) · [Methods](METHODS.md#lengths-25-and-26)

@@ -393,3 +393,22 @@ Subtract the 74 v1.24.0 drawing identifiers from the 98 distinct drawings in [th
 The [comparison records](data/expansion-13/witnesses.csv) use one row per distinct matching turn string within each source file. For a candidate drift (x, y), divide both components by their greatest common divisor. Compare absolute sorted components and transverse span first. The span is the range of the determinant of that primitive vector and the visited positions. Both tests are invariant under translation and lattice symmetry. For surviving pairs compare canonical edge sets, then primitive turn cycles up to cyclic phase and reflection.
 
 Run `python3 tools/verify_expansion13.py` to compare every new plate trace with the original ZIP, reconstruct the witnesses and independently check edges in a common translation cell. Pass `--seeds PATH` to compare the preserved cycles with the pinned McNamara TSV. The checker also verifies 107 matching fourteen-letter walks on 32 drawings. Forty have an order already represented on the corresponding thirteen-letter page. The others use a different order. The supplementary matches do not enter the illustrated rule totals.
+
+## Lengths 25 and 26
+
+The [lengths 23 and 24 procedure](#lengths-23-and-24) was repeated with periods 1,348 at length 25 and 702 and 1,404 at length 26, checking the shorter candidate first. Both words start on the blank lattice facing north.
+
+| Length | Path onset | Heading onset | Full event | Checked entrance | Propagation witness | Drift |
+|---|---:|---:|---:|---:|---:|---|
+| 25 | 9,982,406,879 | 9,982,406,880 | 9,982,407,732 | 9,982,407,734 | 9,983,000,000 | (+2, −2) |
+| 26 | 3,907,175,078 | 3,907,175,079 | 3,907,175,891 | 3,907,175,892 | 3,908,000,000 | (−2, +2) |
+
+Run `python3 tools/verify_extensions.py --blank --length 25 --length 26` for fresh C++ propagation checks and independent C onset windows and snapshots. Without flags this also checks the archived periods, blocks, complete entrance regions, seed trajectories and translated rays. The C++ checker verifies leastness against every proper divisor.
+
+For the two new cases, the triples at the checked entrances are (0, 0, n − 7), then (n − 2, n − 4, 1). Substitution into the block time 16n + 22 + 8(a + b + c) gives 24n − 34 followed by 32n − 18 moves. The two examples share this split. No assumption about the splits of other blank starts is needed.
+
+The [length-25 driver](data/single-right/extended/25/Check25.lean) advances the full-onset snapshot by two moves to (1,165, −221) facing north, with 3,621,214 nonzero cells. The [length-26 driver](data/single-right/extended/26/Check26.lean) advances one move to (196, 840) facing south, with 1,777,422 nonzero cells. Each accepted the entrance, rejected a deliberately obstructed control and matched every departure and the translated endpoint. The seven SingleRight modules passed kernel replay again. The Lean drivers require the same separate SingleRight project as the preceding checks. These computations link the recorded entrances to the conditional theorem. The long blank prefixes remain computational results.
+
+The [balanced 26-letter driver](data/single-right/extended/balanced26/Balanced26.lean) constructs the fixed triple (12, 11, 10) and its 27-cell seed. The head starts at the origin facing west and advances (+1, +1) every 702 moves. Independent replay checks propagation and leastness.
+
+The [590-move comparison](https://lcww1.github.io/turmite-highway-atlas/single-right.html#three-590) starts each blank block at the checked entrance and the balanced 22-letter walk at its seed. Each begins with a right turn. Counting left turns after each of the 21 right turns gives maxima of 81, 89 and 97 respectively. The checker also compares the three canonical turn strings.

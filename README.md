@@ -68,11 +68,13 @@ All 24 pilot cases passed, including the 63,500-move highway. The other 279 pass
 
 ## Beyond length 16
 
-[Compare lengths 17 through 24](https://lcww1.github.io/turmite-highway-atlas/single-right.html). Eighteen consecutive blank starts at lengths 7–24 reach the same 20-edge drawing with least period **56n − 52**. Length 23 first repeats its path after **21,742,120,030 moves**, the latest in this family so far. It takes 1,236 moves per period. At length 24 the blank run takes 1,292 moves and a [27-cell seed](https://lcww1.github.io/turmite-highway-atlas/single-right.html#balanced24) repeats after 646.
+[Compare lengths 17 through 26](https://lcww1.github.io/turmite-highway-atlas/single-right.html). Twenty consecutive blank starts at lengths 7–26 reach the same 20-edge drawing with least period **56n − 52**. The latest onset among these remains length 23 at 21,742,120,030 moves.
 
-The length-21 result appears in the June 2023 volunteer map. The blank-start determinations and turn cycles at lengths 17–20 and 22–24 appear new in the reviewed sources. This supplement is separate from the length 1–16 ledger. Universal blank-start reachability remains open.
+Lengths 25 and 26 have least periods **1,348 and 1,404**. At length 26 a [27-cell seed](https://lcww1.github.io/turmite-highway-atlas/single-right.html#balanced26) repeats after 702 moves. [Compare three 590-move blocks](https://lcww1.github.io/turmite-highway-atlas/single-right.html#three-590) at lengths 22, 24 and 26. The longest runs of left turns distinguish their orders.
 
-[Traces, plates and full snapshots](data/single-right/extended) · [Methods](METHODS.md#lengths-23-and-24) · [Sources](SOURCES.md#lengths-23-and-24)
+The length-21 result appears in the June 2023 volunteer map. The blank-start determinations and turn cycles at lengths 17–20 and 22–26 appear new in the reviewed sources. This supplement is separate from the length 1–16 ledger. Universal blank-start reachability remains open.
+
+[Traces, plates and full snapshots](data/single-right/extended) · [Methods](METHODS.md#lengths-25-and-26) · [Sources](SOURCES.md#lengths-25-and-26)
 
 ## All 49 primitive short highways
 
@@ -207,4 +209,4 @@ python3 tools/build_short_highways.py --check
 python3 tools/verify_llrlrl.py --replay ./replay
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.25.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.25.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.26.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.26.0)
