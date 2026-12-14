@@ -144,3 +144,9 @@ For a proposed length, repeat the corresponding prefix and compare all 20 letter
 ## A third match from length thirteen
 
 The [32-edge drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/6ca95678eb8ebcc43639.html#crossings) first entered the illustrated catalogue with three distinct periods in v1.22.0. The eleven-letter proof sheet matched the earlier 268-move example to a 620-move walk. The thirteen-letter batch then supplied a 288-move walk. [Evidence](SOURCES.md#the-32-edge-drawing) · [Crossing counts](METHODS.md#the-32-edge-drawing)
+
+## All drawings in the thirteen-letter replay sheet
+
+[Browse 72 additions](https://lcww1.github.io/turmite-highway-atlas/shapes.html?set=13#browse) or [limit the index to the 32 shared with the fourteen-letter batch](https://lcww1.github.io/turmite-highway-atlas/shapes.html?set=shared#browse). The other 26 of the 98 drawings were already illustrated. Each new page lists the thirteen-letter walks in order of increasing period and links to the other sheet where the same drawing occurs.
+
+On [one strip of 36 edges](https://lcww1.github.io/turmite-highway-atlas/shapes/e508ef3d79ac5617da84.html#length13), eight thirteen-letter rules have eight different periods. They take 148, 152, 164, 216, 240, 244, 372 and 436 moves. [Sources](SOURCES.md#the-72-thirteen-letter-drawings) · [Verification](METHODS.md#the-72-thirteen-letter-drawings)

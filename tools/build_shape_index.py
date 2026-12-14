@@ -9,6 +9,7 @@ from collections import defaultdict
 from html import escape
 from pathlib import Path
 
+from expansion import expansion, comparison as expansion_panel
 from shape_geometry import edge_pattern, shape_word
 from verify_shapes import read_rows
 
@@ -91,6 +92,8 @@ def assessment(group):
         return "Previously reported drawing"
     if "Apparently new footprint" in statuses:
         return "Apparently new drawing in reviewed sources"
+    if "In v1.21.0 · priority open" in statuses:
+        return "Recorded in v1.21.0, historical priority open"
     return "Drawing priority unassessed"
 
 
@@ -103,7 +106,7 @@ def document(title, header, body, depth=""):
 '''
 
 
-def group_page(group):
+def group_page(group, additions=None):
     rep, rules = group["rep"], group["rules"]
     ordered = sorted(group["traversals"].items(), key=lambda t: (int(t[1][0]["least_period"]), word_order(t[1][0]["rule"])))
     witnesses = list({w["number"]: w for w in group["witnesses"]}.values())
@@ -121,6 +124,8 @@ def group_page(group):
     if rep == "LLRRLRLRL":
         from drawing_620 import panel
         parts.append(panel())
+    if additions is not None:
+        parts.append(expansion_panel(group, additions))
     if rep == "LRLRLRRLR":
         from drawing_512 import panel
         parts.append(panel())
@@ -202,6 +207,8 @@ def group_page(group):
         assessment_row = earlier or ref
         priority = "Previously reported traversal" if earlier else assessment_row["traversal_status"]
         evidence = assessment_row["source"]
+        if priority == "Archived in v1.21.0":
+            evidence = assessment_row["second_source"]
         if assessment_row["traversal_status"] == "Earlier traversal":
             evidence = assessment_row["geometry_source"] or evidence
         onset_values = [int(r["path_onset"]) for r in members]
@@ -228,11 +235,14 @@ def build():
     catalogue, repmap, groups = collect()
     summaries, memberships, cards, markdown = [], [], [], []
     sections = {}
+    added = expansion()
     for sid, g in groups.items():
         rep, rules = g["rep"], g["rules"]
         url = "shapes/" + sid[:20] + ".html"
         assert url not in sections
-        sections[url] = group_page(g)
+        matches = added.get(sid, [])
+        sections[url] = group_page(g, added.get(sid))
+        category = "shared" if matches else "added" if sid in added else "existing"
         periods = sorted({int(r["least_period"]) for r in rules})
         nt = len(g["traversals"])
         summaries.append(dict(shape_id=sid, representative=rep, spatial_repeat_major=g["a"], spatial_repeat_minor=g["b"],
@@ -245,7 +255,9 @@ def build():
                                     full_onset=row["full_onset"], dx=row["dx"], dy=row["dy"]))
         words = " ".join([r["rule"] for r in rules] + [w["word"] for w in g["witnesses"]])
         period_keys = " ".join(map(str, sorted(set(periods) | {w["period"] for w in g["witnesses"]})))
-        cards.append(f'<article data-words="{words}" data-periods="{period_keys}"><a href="{url}"><img loading="lazy" '
+        words += "".join(" "+r["rule"] for r in matches)
+        period_keys += "".join(" "+r["period"] for r in matches)
+        cards.append(f'<article data-set="{category}" data-words="{words}" data-periods="{period_keys}"><a href="{url}"><img loading="lazy" '
                      f'src="images/{rep}.png" alt="Highway plate for {rep}" width="1000" height="470"><h2>{rep}</h2></a>'
                      f'<p>{plural(nt,"traversal")} · {plural(len(rules),"rule")} · {g["edges"]:,} edges per repeat</p><p class="caption">{assessment(g)}</p></article>')
         markdown.append(f'| [{rep}]({SITE}{url}) | {g["a"]}, {g["b"]} | {g["edges"]:,} | {nt:,} | {len(rules):,} | [{rep}](../{rules[0]["page"]}) |')
@@ -258,6 +270,7 @@ def build():
     parts = ['<h1>Highway shape index</h1><p>'+intro+'</p>',
              '<p>A drawing groups the repeating unit edges up to translation, rotation and reflection. A traversal keeps the order of turns. '
              +link(long_url,'Compare the 35,592- and 35,156-move highways')+'.</p>',
+             '<p>Added in v1.25.0 · '+link("shapes.html?set=13#browse","72 drawings from 109 thirteen-letter rules")+' · '+link("shapes.html?set=shared#browse","32 also found among the fourteen-letter reports")+'</p>',
              '<p>Added in v1.22.0 · '+link("shapes/"+repmap["LLRRLRLRL"][0][:20]+".html#crossings","Three walks on the 32-edge strip")+'</p>',
              '<p>Added in v1.19.0 · '+link("shapes/"+repmap["LLLLLRLRRL"][0][:20]+".html#equal-distance","How adding one L changes the cost of six repeats")+'</p>',
              '<p>Added in v1.15.0 · '+link("shapes/"+repmap["LRLRLRRLR"][0][:20]+".html#half-step","LRLRLRRLR · the 11 edges that rule out a half shift")+'</p>',
@@ -272,7 +285,7 @@ def build():
              '<p>Added in v1.5.0 · '+link("shapes/"+repmap["LLLRL"][0][:20]+".html","A fifth traversal of the 24-edge drawing")+'</p>',
              '<p>First added in v1.3.0 · '+link(new_url,"The 216- and 168-move traversals of one drawing")+'</p>',
              '<p>'+link("data/shapes.csv","Drawing table (CSV)")+' · '+link("data/shape-members.csv","Rule and traversal mapping (CSV)")+'</p>',
-             '<div class="shape-search" hidden><label>Find an exact rule or period<input type="search" id="shape-search" autocomplete="off" placeholder="e.g. LLR or 268"></label><p id="shape-count" aria-live="polite"></p></div>',
+             '<div class="shape-search" id="browse" hidden><label>Show<select id="shape-set"><option value="all">All drawings</option><option value="13">72 additions from length 13</option><option value="shared">32 with length-14 matches</option></select></label><label>Find an exact rule or period<input type="search" id="shape-search" autocomplete="off" placeholder="e.g. LLR or 268"></label><p id="shape-count" aria-live="polite"></p></div>',
              '<div class="drawing-grid">'+"\n".join(cards)+'</div><script defer src="shape-search.js"></script>']
     from single_right import extension_body
     sections["single-right.html"] = document("Lengths 17 through 24",

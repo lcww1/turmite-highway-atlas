@@ -6,7 +6,7 @@ The original 3,254 rule determinations were reviewed on **9 December 2026**. The
 
 | Assessment | Rules | Basis |
 |---|---:|---|
-| Previously reported | 3,279 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
+| Previously reported | 3,388 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
 | Previously reported family | 2 | The literal rule extends a publicly described opening whose later letters never affect the walk. |
 | Repetition of a reported rule | 8 | Repeating a reported five-, seven- or eight-letter turn word gives the same head path. Each literal colour trace has a separate atlas proof. |
 | Earlier escape flag | 1 | The volunteer database recorded an unclassified escape. The present result determines its period and proves propagation. |
@@ -213,3 +213,11 @@ The descriptor and histogram files contain no compatible period, drift magnitude
 All 619 rules credit Langton’s Ant Project and its volunteers. For every numbered word, the [June 2023, September 2026 and November 2026 assignments](data/coverage/evidence/assignments.csv) agree. The numbers lead to 484 distinct [highway IDs](data/coverage/evidence/descriptors.csv). Those are source labels. The [replays](data/fourteen/certificates.csv) independently give 177 undirected drawings and 492 ordered traversals within the batch. No historical novelty follows from these counts.
 
 The source supplies period, sorted absolute drift components and signed winding for the numbered word. The computations recover the physical signed drift, exact onsets and literal turn order. [Pilot and verification procedure](METHODS.md#fourteen-letter-pilot)
+
+## The 72 thirteen-letter drawings
+
+All 109 rule determinations credit Langton’s Ant Project. Their numbers and highway IDs agree across the [three assignment maps](data/coverage/evidence/assignments.csv). The [v1.21.0 proof sheet](data/thirteen/certificates.csv) records their exact onsets and ordered walks.
+
+We compared the cycles with [McNamara’s earlier seed table](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv) and the [archived volunteer replays](data/shape-review/). The [comparison table](data/expansion-13/witnesses.csv) has 53 McNamara entries covering 29 drawings, plus 116 replay entries, bringing the total to 34 drawings with separate evidence. Across the 105 traversal classes, 13 have an earlier matching order in the seed table. The other 92 are labelled by their atlas archive date. For the remaining 38 drawings the review found no separate earlier cycle. Their historical priority remains open. An earlier rule descriptor alone cannot establish an ordered geometric match.
+
+The [membership CSV](data/expansion-13/members.csv) points to the comparison table by line including the header. The latter points to the original TSV or decompressed CSV by the same convention. The separate fourteen-letter sheet supplies additional comparisons without changing these priority judgements.

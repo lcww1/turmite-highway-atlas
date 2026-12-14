@@ -148,3 +148,8 @@
 #cross-bars span{flex:1;background:#27676d}#cross-bars span+span{background:#9d4a23}#cross-bars span+span+span{background:#574d88}
 #cross-tool b{color:#27676d}#cross-tool b+b{color:#9d4a23}#cross-tool b+b+b{color:#574d88}
 #cross-count{display:block;font-variant-numeric:tabular-nums;margin:16px 0}
+
+#browse{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:end;scroll-margin-top:12px}
+#browse[hidden]{display:none}
+#browse select{display:block;max-width:100%;font:inherit;background:#fff;border:1px solid #78928b;border-radius:4px;color:inherit;padding:9px;margin-top:6px}
+#browse label,#browse input{box-sizing:border-box;max-width:100%;min-width:0}

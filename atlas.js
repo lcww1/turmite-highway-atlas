@@ -49,6 +49,7 @@ function showRule(word) {
         if (word === "LLLLLLLRL") label = "Published turn cycle";
         if (word === "LLLLLLLLLLLRL") label = "Earlier volunteer record";
         if (word === "LLLLRLRRL") label = "Earlier 484-move example";
+        if (row.geometry_source.endsWith(".csv.gz")) label = "Archived comparison turns";
         el("shape").append(" ", link(row.geometry_source, label));
     }
     el("shape-page").href="shapes/"+atlasShapePages[row.trace_rule]+".html";
