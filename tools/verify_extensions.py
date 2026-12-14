@@ -105,7 +105,7 @@ def check_entrance(board, index, width, height, x, y, n, complement, north):
 
 def verify_family(tmp, selected=()):
     data = json.loads((DATA/"certificates.json").read_text())
-    assert [len(r["rule"]) for r in data["blank"]] == list(range(17,27))
+    assert [len(r["rule"]) for r in data["blank"]] == list(range(17,29))
     for a in data["blank"]:
         n = len(a["rule"])
         folder = DATA/str(n)
@@ -126,6 +126,21 @@ def verify_family(tmp, selected=()):
                 assert volunteer_word(review["number"])==a["rule"].translate(MIRROR)
                 assert turns.count("R")==42
                 assert [a["dx"],a["dy"]]==([2,2] if n==23 else [-2,-2])
+                assert f'{a["period"]} physical events and translated endpoint matched.' in (folder/"check.txt").read_text()
+            if n in (25,26,27,28):
+                assert review["checked"]=="2026-12-14"
+            if n in (27,28):
+                live = review["live"]
+                assert live["id"]==live["period"]==0 and live["number"]==review["number"]
+                assert live["iterations"]=={27:120000240,28:120000000}[n]<a["path"]
+                days = ["2023-06-27","2026-09-24","2026-11-28"]
+                if n==28:
+                    assert review["june_2023_limit"]["lines"]==200000000<review["number"]
+                    days = days[1:]
+                assert [day for day,_ in review["assignments"]]==days
+                assert volunteer_word(review["number"])==a["rule"].translate(MIRROR)
+                assert turns.count("R")==42 and (a["dx"],a["dy"])==(-2,2)
+                assert [0,0,n-7] not in a["splits"]
                 assert f'{a["period"]} physical events and translated endpoint matched.' in (folder/"check.txt").read_text()
             if n in (25,26):
                 live = review["live"]
@@ -154,7 +169,7 @@ def verify_family(tmp, selected=()):
                     result = subprocess.check_output([tmp/"number","1572863","1124","2","2","260","30000000"],text=True)
                     assert result.split()==[str(numbered[k]) for k in ("clock","dx","dy","turns")]
             else:
-                assert [k for _,k in review["assignments"]]==["0"]*3
+                assert [k for _,k in review["assignments"]]==["0"]*(2 if n==28 else 3)
                 assert all(not review[k] for k in ("descriptors","hist","samples","seed_matches"))
         i = a["phase"]
         first, second = a["splits"]
@@ -214,11 +229,11 @@ def verify_family(tmp, selected=()):
             assert board[loc] == c
             board[loc] = (c+1)%n
         print(n, "from blank", a["period"], "moves, blocks", a["blocks"])
-    for n, key in [(18,"balanced"),(20,"balanced20"),(22,"balanced22"),(24,"balanced24"),(26,"balanced26")]:
+    for n, key in [(18,"balanced"),(20,"balanced20"),(22,"balanced22"),(24,"balanced24"),(26,"balanced26"),(28,"balanced28")]:
         a = data[key]
         ref = data["blank"][n-17]
         assert a["rule"] == ref["rule"]
-        if n==26:
+        if n in (26,28):
             assert sha256((DATA/key/"trace.csv").read_bytes()).hexdigest()==a["trace_sha256"]
         verify_seed(n, a, DATA/key, ref["shape_id"])
 
@@ -254,7 +269,7 @@ if __name__ == "__main__":
         raise SystemExit("Run with assertions enabled")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--blank", action="store_true")
-    parser.add_argument("--length", type=int, choices=range(17,27), action="append",
+    parser.add_argument("--length", type=int, choices=range(17,29), action="append",
                         help="Restrict fresh --blank replays to this length, repeatable")
     args = parser.parse_args()
     if args.length and not args.blank:

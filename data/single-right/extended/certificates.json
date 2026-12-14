@@ -916,7 +916,7 @@
             "0"
           ]
         ],
-        "checked": "2026-12-13"
+        "checked": "2026-12-14"
       }
     },
     {
@@ -1021,7 +1021,217 @@
             "0"
           ]
         ],
-        "checked": "2026-12-13"
+        "checked": "2026-12-14"
+      }
+    },
+    {
+      "rule": "LLLLLLLLLLLLLLLLLLLLLLLLLRL",
+      "period": 1460,
+      "dx": -2,
+      "dy": 2,
+      "certified_from": 134000000,
+      "path": 133115655,
+      "pose": 133115656,
+      "full": 133116426,
+      "shape_id": "91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0",
+      "traversal_id": "a1824f32b2392a1955f4a7458fcf79279691f2a141a04650ee735ec995ce7d96",
+      "segments": [
+        {
+          "phase": 2,
+          "length": 686,
+          "split": [
+            2,
+            23,
+            4
+          ],
+          "head": [
+            -214,
+            -186,
+            2
+          ]
+        },
+        {
+          "phase": 688,
+          "length": 774,
+          "split": [
+            23,
+            0,
+            17
+          ],
+          "head": [
+            -215,
+            -185,
+            2
+          ]
+        }
+      ],
+      "entry": 133116428,
+      "phase": 2,
+      "offset": 2,
+      "splits": [
+        [
+          2,
+          23,
+          4
+        ],
+        [
+          23,
+          0,
+          17
+        ]
+      ],
+      "nonzero_at_entry": 165077,
+      "frame_north": 3,
+      "head": [
+        -214,
+        -186,
+        2
+      ],
+      "trace_sha256": "728fff1b5a8a1340ed0fefeedf4c48f6bd00ea4a6f20bb0cb17e1ab92c270e76",
+      "snapshot_sha256": "d36708b291a76416138e9de3585235e16cdbdf61beb5ef20d6c91ae9e3112cd3",
+      "blocks": [
+        686,
+        774
+      ],
+      "window_sha256": "8aaa2f7d2651f68dbba0eb7baeab9b16b8d9bbddb812b2170aaaa92e3f21ceba",
+      "source_review": {
+        "descriptors": [],
+        "hist": [],
+        "seed_matches": [],
+        "samples": [],
+        "live": {
+          "number": 100663295,
+          "id": 0,
+          "period": 0,
+          "major": 0,
+          "minor": 0,
+          "winding": 0,
+          "iterations": 120000240,
+          "username": "Wicmage",
+          "date": "2022-08-02 06:14:01",
+          "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=100663295&fields=1023"
+        },
+        "number": 100663295,
+        "assignments": [
+          [
+            "2023-06-27",
+            "0"
+          ],
+          [
+            "2026-09-24",
+            "0"
+          ],
+          [
+            "2026-11-28",
+            "0"
+          ]
+        ],
+        "checked": "2026-12-14"
+      }
+    },
+    {
+      "rule": "LLLLLLLLLLLLLLLLLLLLLLLLLLRL",
+      "period": 1516,
+      "dx": -2,
+      "dy": 2,
+      "certified_from": 5519000000,
+      "path": 5518394531,
+      "pose": 5518394532,
+      "full": 5518395026,
+      "shape_id": "91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0",
+      "traversal_id": "504687267c19a2bb1a5d62ab82031e81e7e9a9778087ac9a8b6be3ebb11a2510",
+      "segments": [
+        {
+          "phase": 186,
+          "length": 846,
+          "split": [
+            24,
+            23,
+            0
+          ],
+          "head": [
+            572,
+            742,
+            2
+          ]
+        },
+        {
+          "phase": 1032,
+          "length": 670,
+          "split": [
+            2,
+            1,
+            22
+          ],
+          "head": [
+            571,
+            743,
+            2
+          ]
+        }
+      ],
+      "entry": 5518395212,
+      "phase": 186,
+      "offset": 186,
+      "splits": [
+        [
+          24,
+          23,
+          0
+        ],
+        [
+          2,
+          1,
+          22
+        ]
+      ],
+      "nonzero_at_entry": 2253086,
+      "frame_north": 3,
+      "head": [
+        572,
+        742,
+        2
+      ],
+      "trace_sha256": "91f45e7e02749b656a530341be8f38cc47e944bcc5a61bd5522da35dd7d01266",
+      "snapshot_sha256": "e761fc14ac7d62d16b4b4cffaf112b97a9c1b65e46ae00639ed94cdded6fe226",
+      "blocks": [
+        846,
+        670
+      ],
+      "window_sha256": "dd501ce20e2fb5d7f4a4f2155ed596aefd1ffe0ee00886b116c33a47c03f6f12",
+      "source_review": {
+        "descriptors": [],
+        "hist": [],
+        "seed_matches": [],
+        "samples": [],
+        "live": {
+          "number": 201326591,
+          "id": 0,
+          "period": 0,
+          "major": 0,
+          "minor": 0,
+          "winding": 0,
+          "iterations": 120000000,
+          "username": "Juli29",
+          "date": "2023-06-28 21:35:08",
+          "source": "https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=201326591&fields=1023"
+        },
+        "number": 201326591,
+        "assignments": [
+          [
+            "2026-09-24",
+            "0"
+          ],
+          [
+            "2026-11-28",
+            "0"
+          ]
+        ],
+        "checked": "2026-12-14",
+        "june_2023_limit": {
+          "lines": 200000000,
+          "sha256": "74091424ee863b6aeb090c264fd5564743ab0ebf277ac13595de176f39ca5fb9"
+        }
       }
     }
   ],
@@ -1120,5 +1330,22 @@
       10
     ],
     "trace_sha256": "b3f39e099e263e3cbb2ad99f6441001d719416c0bdee6269cc9fca234f4288ad"
+  },
+  "balanced28": {
+    "rule": "LLLLLLLLLLLLLLLLLLLLLLLLLLRL",
+    "head": [
+      0,
+      0,
+      3
+    ],
+    "period": 758,
+    "dx": 1,
+    "dy": 1,
+    "split": [
+      13,
+      12,
+      11
+    ],
+    "trace_sha256": "a3fe6ecac4a9bb2ac14b7ca6d72c6da6febb1f74fcf09fa449e1a6ef60d42506"
   }
 }

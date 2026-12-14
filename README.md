@@ -98,13 +98,15 @@ All 24 pilot cases passed, including the 63,500-move highway. The other 279 pass
 
 ## Beyond length 16
 
-[Compare lengths 17 through 26](https://lcww1.github.io/turmite-highway-atlas/single-right.html). Twenty consecutive blank starts at lengths 7–26 reach the same 20-edge drawing with least period **56n − 52**. The latest onset among these remains length 23 at 21,742,120,030 moves.
+[Compare lengths 17 through 28](https://lcww1.github.io/turmite-highway-atlas/single-right.html). Twenty-two consecutive blank starts at lengths 7–28 reach the same 20-edge drawing with least period **56n − 52**. The latest onset among these remains length 23 at 21,742,120,030 moves.
 
-Lengths 25 and 26 have least periods **1,348 and 1,404**. At length 26 a [27-cell seed](https://lcww1.github.io/turmite-highway-atlas/single-right.html#balanced26) repeats after 702 moves. [Compare three 590-move blocks](https://lcww1.github.io/turmite-highway-atlas/single-right.html#three-590) at lengths 22, 24 and 26. The longest runs of left turns distinguish their orders.
+Length 27 takes **1,460 moves** per period. Length 28 takes **1,516 moves** from blank and **758** from a [27-cell balanced seed](https://lcww1.github.io/turmite-highway-atlas/single-right.html#balanced28).
 
-The length-21 result appears in the June 2023 volunteer map. The blank-start determinations and turn cycles at lengths 17–20 and 22–26 appear new in the reviewed sources. This supplement is separate from the length 1–16 ledger. The [later TurmiteLean draft](https://github.com/lcww1/turmite-lean/pull/1) proves a different blank-start period, **80n − 68**, at lengths **65, 143 and 283**. It proves **56n − 52** for every n ≥ 690. [The finite reduction](https://github.com/lcww1/turmite-lean/blob/fb5c575b6fb1be60aa7c7bc6759cefde8232d826/docs/single_right_finite.md) leaves 608 lengths to settle before the three exceptions can be called exhaustive.
+[Does the split at lengths 25 and 26 recur?](https://lcww1.github.io/turmite-highway-atlas/single-right.html#split-test) Both blocks were checked at every length from 7 through 28. The wider TurmiteLean survey supplies one more match, at [length 236](https://lcww1.github.io/turmite-highway-atlas/single-right.html#n236). Our independent blank replay gives least period 13,164 and path onset 8,718,569,572. [Compare three 590-move blocks](https://lcww1.github.io/turmite-highway-atlas/single-right.html#three-590) at lengths 22, 24 and 26.
 
-[Traces, plates and full snapshots](data/single-right/extended) · [Methods](METHODS.md#lengths-25-and-26) · [Sources](SOURCES.md#lengths-25-and-26)
+The length-21 result appears in the June 2023 volunteer map. The earlier atlas review identified lengths 17–20 as apparently new. The [TurmiteLean entrance table](https://github.com/lcww1/turmite-lean/blob/680978aa1eb5c1302b06b6823dc2336b4a92fb29/docs/single_right_blank_data/entrances.csv) predates the atlas releases at lengths 22–28. The atlas adds independent traces and exact onset clocks. This supplement is separate from the length 1–16 ledger. The [later TurmiteLean draft](https://github.com/lcww1/turmite-lean/pull/1) proves a different blank-start period, **80n − 68**, at lengths **65, 143 and 283**. It proves **56n − 52** for every n ≥ 690. [The finite reduction](https://github.com/lcww1/turmite-lean/blob/fb5c575b6fb1be60aa7c7bc6759cefde8232d826/docs/single_right_finite.md) leaves 608 lengths to settle before the three exceptions can be called exhaustive.
+
+[Traces, plates and full snapshots](data/single-right/extended) · [Methods](METHODS.md#lengths-27-and-28) · [Sources](SOURCES.md#lengths-27-and-28)
 
 ## All 49 primitive short highways
 
@@ -239,4 +241,4 @@ python3 tools/build_short_highways.py --check
 python3 tools/verify_llrlrl.py --replay ./replay
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.28.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.28.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.29.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.29.0)

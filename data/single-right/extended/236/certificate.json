@@ -1,0 +1,72 @@
+{
+  "rule": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLRL",
+  "period": 13164,
+  "dx": -2,
+  "dy": -2,
+  "certified_from": 8718814975,
+  "path": 8718569572,
+  "pose": 8718569573,
+  "full": 8718578021,
+  "shape_id": "91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0",
+  "traversal_id": "93636e0298802ec83db485ef0df40bd534559da99bfddf0176cd1ec840bb49fd",
+  "segments": [
+    {
+      "phase": 2,
+      "length": 5630,
+      "split": [
+        0,
+        0,
+        229
+      ],
+      "head": [
+        -352,
+        -425,
+        1
+      ]
+    },
+    {
+      "phase": 5632,
+      "length": 7534,
+      "split": [
+        234,
+        232,
+        1
+      ],
+      "head": [
+        -353,
+        -426,
+        1
+      ]
+    }
+  ],
+  "entry": 8718578023,
+  "phase": 2,
+  "offset": 2,
+  "splits": [
+    [
+      0,
+      0,
+      229
+    ],
+    [
+      234,
+      232,
+      1
+    ]
+  ],
+  "nonzero_at_entry": 725364,
+  "frame_north": 2,
+  "head": [
+    -352,
+    -425,
+    1
+  ],
+  "trace_sha256": "5120bf9fa60e1f5b022585be80e6c472a875209d26b164939342fb97e5fe72a2",
+  "snapshot_sha256": "d515d06950db0dff8383e3853f6e6e494c04d34337204c1370c1f24b9333eeca",
+  "blocks": [
+    5630,
+    7534
+  ],
+  "window_sha256": "7e5054e854db2eae55e8c2d15b03916477abe6644753bf3735af2916eaf7455d",
+  "source": "https://github.com/lcww1/turmite-lean/blob/680978aa1eb5c1302b06b6823dc2336b4a92fb29/docs/single_right_blank_data/entrances.csv#L231"
+}

@@ -454,8 +454,43 @@ Run `python3 tools/verify_expansion14.py` for the plate, geometry and comparison
 
 ## Single-right classification from blank
 
-The rule is L repeated n−2 times, then RL. The local atlas compares the 20 blank trajectories of lengths 7–26. The [TurmiteLean research branch](https://github.com/lcww1/turmite-lean/pull/1) goes further. Its [theorems, axiom audit and remaining list](https://github.com/lcww1/turmite-lean/blob/fb5c575b6fb1be60aa7c7bc6759cefde8232d826/docs/single_right_finite.md) prove the least period 80n − 68 from blank at 65, 143 and 283 and the ordinary period 56n − 52 at 72 other lengths below 690 and every length from 690 onwards. The 14 December proof snapshot reduces exhaustiveness to 608 outstanding lengths, 51 of them below 65. A computational entrance and a full proof from the initial blank state have different verification requirements. Those 608 are obligations for the Lean classification. They can include lengths with atlas checks.
+The rule is L repeated n−2 times, then RL. The local atlas compares the 22 consecutive blank trajectories of lengths 7–28 and separately checks length 236. The [TurmiteLean research branch](https://github.com/lcww1/turmite-lean/pull/1) goes further. Its [theorems, axiom audit and remaining list](https://github.com/lcww1/turmite-lean/blob/fb5c575b6fb1be60aa7c7bc6759cefde8232d826/docs/single_right_finite.md) prove the least period 80n − 68 from blank at 65, 143 and 283 and the ordinary period 56n − 52 at 72 other lengths below 690 and every length from 690 onwards. The 14 December proof snapshot reduces exhaustiveness to 608 outstanding lengths, 51 of them below 65. A computational entrance and a full proof from the initial blank state have different verification requirements. Those 608 are obligations for the Lean classification. They can include lengths with atlas checks.
 
 ## Site navigation and example
 
 From the repository root use Python 3.11 or newer. Run `python3 tools/build_example.py --check` to verify the illustrated LR walk against the stored trace. Run `python3 tools/check_navigation.py` to check internal links, section targets, static navigation and headline counts. For shared navigation changes, update `tools/atlas_navigation.py`, run it to refresh the hand-written pages and rebuild the drawing, coverage, short-rule and replay sheets using their existing generators. The landing example uses an SVG path from 9,976 moves on blank cells followed by copies of the verified 104-move path. The slider changes only how many copies are highlighted.
+
+## Lengths 27 and 28
+
+We repeated the [single-right procedure](#lengths-23-and-24) from blank facing north with candidate periods 1,460 for length 27, then 758 and 1,516 for length 28. The blank length-28 cycle requires both blocks.
+
+| Length | Path onset | Heading onset | Full event | Checked entrance | Propagation witness | Drift |
+|---|---:|---:|---:|---:|---:|---|
+| 27 | 133,115,655 | 133,115,656 | 133,116,426 | 133,116,428 | 134,000,000 | (−2, +2) |
+| 28 | 5,518,394,531 | 5,518,394,532 | 5,518,395,026 | 5,518,395,212 | 5,519,000,000 | (−2, +2) |
+
+Use `python3 tools/verify_extensions.py --blank --length 27 --length 28` for the two C++ forward-ray proofs and independent C replays. The checks compare the exact clocks, literal traces, onset windows and full tape snapshots and test every proper period divisor. Without flags the checker verifies the archived observations and six finite seeds.
+
+The [length-27 driver](data/single-right/extended/27/Check27.lean) advances two moves from the snapshot to (−214, −186) facing south, with 165,077 nonzero cells. The [length-28 driver](data/single-right/extended/28/Check28.lean) advances 186 moves to (572, 742) facing south, with 2,253,086 nonzero cells. The seven SingleRight modules passed kernel replay. Both drivers accepted the complete computed support and rejected obstructed controls. They checked all 2,976 departures and the translated endpoints. These executable checks require the separate SingleRight project. The long prefixes from blank remain computational results.
+
+The [balanced driver](data/single-right/extended/balanced28/Balanced28.lean) uses fixed counts (13, 12, 11). Its [27-cell seed](data/single-right/extended/balanced28/seed.csv) starts at the origin facing west and advances (+1, +1) every 758 moves. The independent replay verifies the heading period and all translated future rays.
+
+### Testing both block starts
+
+Run `python3 tools/verify_splits.py` to check [the 44 starts](data/single-right/extended/splits.csv) or use `--write` to regenerate them. Each block starts on a right turn. At every one of the 42 candidate phases we count subsequent left turns after each right turn. Runs after right turns 6, 19 and 21 encode four times the three adjustable counts. Test the bounds, form the complement and require that both generated blocks reproduce the entire cyclic word. Exactly two phases qualify per blank period. Each leads to the other at the measured block duration.
+
+At lengths 8, 10, 21, 22, 25 and 26, a block begins with a = b = 0. Only 25 and 26 also have c = n − 7. The 27-letter walk uses (2, 23, 4) and (23, 0, 17), taking 686 and 774 moves. The 28-letter walk uses (24, 23, 0) and (2, 1, 22), taking 846 and 670 moves. This test concerns the 22 measured blank trajectories. It does not constrain other seeds or later lengths.
+
+### The wider split search and length 236
+
+Run `python3 tools/verify_splits.py --blank` for a fresh length-236 check. The [copied entrance table](data/single-right/extended/entrances.csv) matches [the TurmiteLean source](https://github.com/lcww1/turmite-lean/blob/680978aa1eb5c1302b06b6823dc2336b4a92fb29/docs/single_right_blank_data/entrances.csv) byte for byte. The checker tests every row from 7 through 689. It separates the three 29-right-turn exceptions and reads both triples in each of the other 680 rows. Eighty lengths admit a block with first two counts zero. Only 25, 26 and 236 also have the proposed third count. The [published tail construction](https://github.com/lcww1/turmite-lean/blob/199f05bdafdbfa1d394fc09fb5afe79b355bbbcd/docs/single_right_blank.md#690-and-above) uses (2, 0, n − 6) and (n − 4, n − 4, 0), so neither of its two displayed blocks has the target split for n ≥ 690. This is a comparison of the recorded entrances, with an independent replay at 236. It does not certify all 683 prefixes afresh.
+
+At each of the 23 locally traced lengths the script divides the difference between the recorded entrance time and full onset by the least period. The quotient gives the number of translations and the remainder gives the phase. It checks the exact published position and heading and reconstructs both blocks in the recorded order. This also detects a swapped block pair, even when the periods agree.
+
+At length 236 the [earlier witness](https://github.com/lcww1/turmite-lean/blob/680978aa1eb5c1302b06b6823dc2336b4a92fb29/docs/single_right_blank_data/entrances.csv#L231) is at step 8,718,814,975. The ray replay and independent forward walk give the following clocks.
+
+| Path | Heading | Full event | Checked entrance | Least period | Drift |
+|---:|---:|---:|---:|---:|---|
+| 8,718,569,572 | 8,718,569,573 | 8,718,578,021 | 8,718,578,023 | 13,164 | (−2, −2) |
+
+The [driver](data/single-right/extended/236/Check236.lean) reaches (−352, −425) facing east with 725,364 nonzero cells. It accepts the entrance, rejects the obstructed control and checks the 13,164 physical departures plus translated endpoint. The two blocks contain 5,630 and 7,534 moves. The earlier witness is exactly 18 periods after this checked entrance. The three independent replay cases at 27, 28 and 236 use the separate SingleRight project for the executable Lean checks. The Atlas makes no claim to have kernel-replayed the later classification branch.

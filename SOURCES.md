@@ -188,7 +188,7 @@ Both rules use the [20-edge drawing](https://lcww1.github.io/turmite-highway-atl
 
 **Length 21 was reported earlier.** The exact whole-word mirror is [volunteer 1,572,863](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=1572863&fields=1023). The maps dated 27 June 2023, 24 September 2026 and 28 November 2026 all assign ID 22,704. Its descriptor has period 1,124, absolute drift (2, 2) and winding +260. The numbered replay at move 18,152,100 gives the mirrored turn sequence at phase 73 of the atlas trace. Its signed departure histogram agrees with histogram row ID 38,576. This is a reconstruction of the earlier rule, with credited prior determination and order. The public records used here do not establish the onset clocks.
 
-**Length 22 appears new in this review.** [Volunteer 3,145,727](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=3145727&fields=1023) has ID 0 in all three maps. No descriptor or histogram row matched period 1,180, both drift magnitudes 2 and absolute winding 274, even allowing common positive integer multiples. We found no matching ordered cycle in the reviewed turn collections. This assessment applies to the blank-start rule and traversal. The 590-move seeded example instantiates the [earlier balanced theorem](METHODS.md#finite-seeds-for-the-single-right-family).
+**Length 22 has an earlier TurmiteLean entry.** See [the revised priority note](#related-turmitelean-evidence). [Volunteer 3,145,727](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=3145727&fields=1023) has ID 0 in all three maps. No descriptor or histogram row matched period 1,180, both drift magnitudes 2 and absolute winding 274, even allowing common positive integer multiples. We found no matching ordered cycle in the reviewed turn collections. That search was limited to the cited collections. The 590-move seeded example instantiates the [earlier balanced theorem](METHODS.md#finite-seeds-for-the-single-right-family).
 
 ## Thirteen-letter reports
 
@@ -202,7 +202,7 @@ Tim McNamara’s [268-move cycle](https://github.com/timClicks/turmite-autoresea
 
 ## Lengths 23 and 24
 
-The [20-edge drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/91bc7006e78512e53b53.html#single-right) was reported under volunteer 11 in 2019. Both new blank determinations and their exact turn orders appear new in this review. The length-24 finite seed instantiates the earlier balanced theorem.
+The [20-edge drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/91bc7006e78512e53b53.html#single-right) was reported under volunteer 11 in 2019. The [revised priority note](#related-turmitelean-evidence) credits the earlier TurmiteLean entries for both periods and turn orders. The length-24 finite seed instantiates the earlier balanced theorem.
 
 The whole-word mirrors are [6,291,455](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=6291455&fields=1023) and [12,582,911](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=12582911&fields=1023). Both had ID 0 in the June 2023, September 2026 and November 2026 assignment maps. The live pages returned HTTP 521 on 13 December 2026. The [recorded checks](data/single-right/extended/certificates.json) use the archived [volunteer data](https://langtonsant.es/downloads.php?lang=en).
 
@@ -224,7 +224,7 @@ The [membership CSV](data/expansion-13/members.csv) points to the comparison tab
 
 ## Lengths 25 and 26
 
-Both blank determinations and their ordered traversals appear new in the sources reviewed. The [20-edge drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/91bc7006e78512e53b53.html#single-right) has been reported since 2019. The 702-move finite seed instantiates the existing balanced theorem.
+The [revised priority note](#related-turmitelean-evidence) credits both orders and periods to the earlier TurmiteLean entries. The [20-edge drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/91bc7006e78512e53b53.html#single-right) has been reported since 2019. The 702-move finite seed instantiates the existing balanced theorem.
 
 The exact whole-word mirrors had prior finite searches by MrCamoga. We checked the live Langton’s Ant Project records on 14 December 2026.
 
@@ -248,3 +248,24 @@ Langton’s Ant Project reported all 132 determinations. The [v1.24.0 replay she
 We found separate evidence for **19 drawings** and seven of the 128 ordered traversals. The [34 comparison records](data/expansion-14/witnesses.csv) include 15 turn strings from [McNamara’s seed table](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv), 16 from [archived volunteer replays](data/shape-review/) and three from earlier [nine-letter](data/nine/certificates.csv) and [ten-letter](data/ten/certificates.csv) proof sheets. [Membership lines](data/expansion-14/members.csv) refer to that table. Upstream line numbers count the header as line one.
 
 For the other 92 drawings historical priority remains open. The v1.24.0 label identifies an archived record and makes no claim of discovery. The comparisons with the subsequent fifteen-letter proof sheet are presented separately.
+
+## Lengths 27 and 28
+
+The [earlier entrance table](https://github.com/lcww1/turmite-lean/blob/680978aa1eb5c1302b06b6823dc2336b4a92fb29/docs/single_right_blank_data/entrances.csv) gives the periods, signed drifts and both triples at lengths 27 and 28. These triples determine the cyclic orders. The atlas supplies independent physical replays and exact onsets. Both share the [earlier 20-edge drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/91bc7006e78512e53b53.html#single-right). The 758-move seeded walk is an instance of the earlier balanced theorem.
+
+Langton’s Ant Project records finite searches of the exact whole-word mirrors. Both live entries checked on 14 December 2026 gave ID 0 and period 0. The reported endpoints precede the observed path onsets.
+
+| Length | Volunteer rule | Contributor | Date | Iterations |
+|---|---|---|---|---:|
+| 27 | [100,663,295](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=100663295&fields=1023) | Wicmage | 2 August 2022 | 120,000,240 |
+| 28 | [201,326,591](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=201326591&fields=1023) | Juli29 | 28 June 2023 | 120,000,000 |
+
+All three dated maps assign the length-27 mirror ID 0. The June 2023 map ends at row 200,000,000 and does not cover the length-28 mirror. The September and November 2026 maps both assign it ID 0. The [review records](data/single-right/extended/certificates.json) include this distinction and the earlier map digest. The v1.29.0 records also correct the length-25 and length-26 review dates to 14 December 2026, consistent with their saved source checks.
+
+There are no compatible period, absolute drift and absolute winding tuples in the descriptor or histogram files, including integer multiples of (1460, 2, 2, 344) and (1516, 2, 2, 358). The [archived volunteer turns](data/shape-review/) and [McNamara cycles](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv) contain no matching orders. [Verification](METHODS.md#lengths-27-and-28)
+
+### Related TurmiteLean evidence
+
+The [entrance ledger](https://github.com/lcww1/turmite-lean/blob/680978aa1eb5c1302b06b6823dc2336b4a92fb29/docs/single_right_blank_data/entrances.csv) in lcww1/turmite-lean was published with the [13 December research draft](https://github.com/lcww1/turmite-lean/pull/1) before the atlas releases for lengths 22–28. This supersedes the earlier priority assessments for 22–26. Both block triples, the phase at the reported time and the drift agree with the atlas replays. The archived copy has SHA-256 `53af58efc75b3bdcbeccdc1ecd2f1c3a5f246989b2f9c331752ad3847a835bc8`.
+
+The draft includes a [length-27 theorem from blank](https://github.com/lcww1/turmite-lean/blob/199f05bdafdbfa1d394fc09fb5afe79b355bbbcd/TurmiteLean/Highways/SingleRight/Checked27.lean). Lengths 28 and 236 remain on its [608-length list](https://github.com/lcww1/turmite-lean/blob/199f05bdafdbfa1d394fc09fb5afe79b355bbbcd/docs/single_right_finite_data/outstanding.csv). The new length-236 replay used the recorded step as a sufficient witness. The exact onsets at all three lengths were computed independently. [Reproduction](METHODS.md#the-wider-split-search-and-length-236)
