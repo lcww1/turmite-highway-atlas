@@ -55,10 +55,18 @@ function showRule(word) {
         el("shape").append(" ", link(row.geometry_source, label));
     }
     el("shape-page").href="shapes/"+atlasShapePages[row.trace_rule]+".html";
-    el("trace").href="data/traces/"+row.trace_rule+".csv";
+    const compact = row.least_period>100000;
+    const sheet = word.length===15 ? "fifteen" : "sixteen";
+    el("trace").textContent=compact ? "Compact trace and pose (ZIP)" : "Download period CSV";
+    el("trace").href=compact ? "data/"+sheet+"/evidence.zip" : "data/traces/"+row.trace_rule+".csv";
     el("proof-note").textContent=row.proof.includes("Prefix theorem")
         ? "The opening "+row.trace_rule+" fixes the head path and every read for any finite suffix. The matching rules share this plate."
         : row.proof+". The recorded period starts at the first repeating full event. Each trace row gives the physical position, incoming heading and symbol read.";
+    if (compact) {
+        el("proof-note").textContent=row.proof+". The last period of reads.bin and the full-onset pose in meta.txt reconstruct each departure. ";
+        el("proof-note").append(link("data/"+sheet+"/"+word+"-detail.png", "Full-resolution period map"),
+            " · ", link(sheet+".html#"+word, "Inspect crossing counts"));
+    }
     if (word === "LLRLRRLR") {
         el("proof-note").append(" ", link("sweep.html#family", "Compare finite starting colours with least periods 272 + 64k."));
     }

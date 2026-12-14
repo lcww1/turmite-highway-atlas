@@ -21,7 +21,7 @@ function loadLength(length) {
     if (!loading.has(length)) {
         const pending = new Promise((resolve, reject) => {
             const script = document.createElement("script");
-            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=sheet16";
+            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=edition31";
             script.onload = () => groups.has(length) ? resolve(groups.get(length)) : reject(Error("Missing rule table"));
             script.onerror = () => reject(Error("The rule table could not be loaded."));
             document.head.append(script);

@@ -7,7 +7,7 @@ DATA = Path(__file__).resolve().parents[1]/"data"
 
 
 def expansion(n):
-    next_sheet = {13:"fourteen",14:"fifteen"}[n]
+    next_sheet = {13:"fourteen",14:"fifteen",15:"sixteen"}[n]
     groups = {r["shape_id"]:[] for r in read_rows(DATA/f"expansion-{n}/members.csv")}
     for r in read_rows(DATA/next_sheet/"certificates.csv"):
         if r["shape_id"] in groups:
@@ -20,6 +20,7 @@ def comparison(group, matches):
     name,other,edition,count = {
         13: ("thirteen","fourteen","v1.21.0",72),
         14: ("fourteen","fifteen","v1.24.0",111),
+        15: ("fifteen","sixteen","v1.27.0",154),
     }[n]
     rules = sorted(group["rules"], key=lambda r:(int(r["least_period"]), r["rule"]))
     lines = []

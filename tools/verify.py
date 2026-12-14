@@ -1,6 +1,7 @@
 """Check the public catalogue, phase traces and the unbounded prefix-family argument."""
 from collections import Counter
 import csv
+from compact_periods import LONG, compact
 import itertools
 import json
 from pathlib import Path
@@ -71,7 +72,7 @@ def main():
     if not __debug__:raise RuntimeError("run without Python -O")
     rows=records(ROOT/"data/highways.csv")
     by_word={r["rule"]:r for r in rows}
-    assert len(by_word)==len(rows)==3560
+    assert len(by_word)==len(rows)==3735
     sources = (ROOT/"SOURCES.md").read_text()
     readme = (ROOT/"README.md").read_text()
     categories = Counter(r["prior_status"] for r in rows)
@@ -89,9 +90,15 @@ def main():
         assert 0<=t<=u<=v and r["source"].startswith("https://")
         assert (ROOT/r["page"]).is_file()
         if base not in cache:
-            trace=read_trace(base)
-            assert len(trace)==p
-            check_trace(base,trace,dx,dy)
+            if base in LONG:
+                a=LONG[base]
+                assert (p,dx,dy,t,u,v)==tuple(a[k] for k in ("period","dx","dy","path","pose","full"))
+                compact(base)
+                trace=None  # Full dynamical and geometry checks live in verify_fifteen and verify_sixteen.
+            else:
+                trace=read_trace(base)
+                assert len(trace)==p
+                check_trace(base,trace,dx,dy)
             png=(ROOT/r["image"]).read_bytes()
             assert png[:8]==b"\x89PNG\r\n\x1a\n" and struct.unpack(">II",png[16:24])==(1000,470)
             cache[base]=trace

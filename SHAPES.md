@@ -156,3 +156,7 @@ On [one strip of 36 edges](https://lcww1.github.io/turmite-highway-atlas/shapes/
 [Browse the 111 additions](https://lcww1.github.io/turmite-highway-atlas/shapes.html?set=14#browse) · [See the 44 with fifteen-letter matches](https://lcww1.github.io/turmite-highway-atlas/shapes.html?set=shared15#browse)
 
 Six fourteen-letter rules share [a drawing with 76 unit edges per repeat](https://lcww1.github.io/turmite-highway-atlas/shapes/504c147b42e021eb2288.html#length14). Two walks take 264 moves each. Their turn strings remain different after cyclic alignment and reflection. [Earlier evidence](SOURCES.md#the-111-fourteen-letter-drawings) · [Verification](METHODS.md#the-111-fourteen-letter-drawings)
+
+## Length fifteen and the long comparison
+
+In v1.31.0 all 284 drawings from the fifteen-letter reports are represented. The [154 additions](data/expansion-15/members.csv) include 61 that recur in the next length’s proof sheet. Those matches remain separate from illustrated membership. A further sixteen-letter plate compares two diagonal walks with the same spatial shift and different edges. See the [comparison](https://lcww1.github.io/turmite-highway-atlas/shapes/28c5d3d4669e100d41ad.html#long-pair), [earlier sources](SOURCES.md#the-154-fifteen-letter-drawings) and [checks](METHODS.md#the-154-fifteen-letter-drawings).

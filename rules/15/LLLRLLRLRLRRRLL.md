@@ -1,0 +1,19 @@
+# LLLRLLRLRLRRRLL
+
+[Open the plate](https://lcww1.github.io/turmite-highway-atlas/index.html#LLLRLLRLRLRRRLL) · [Drawing and traversals](https://lcww1.github.io/turmite-highway-atlas/shapes/46b04b6b9e7c44681806.html) · [All lengths](../../catalogue/README.md)
+
+![Twelve periods and one enlarged period of LLLRLLRLRLRRRLL](../../images/LLLRLLRLRLRRRLL.png)
+
+| Quantity | Value |
+|---|---:|
+| First repeating position | 117,527 |
+| Position and incoming heading | 117,528 |
+| Full read/write event | 117,530 |
+| Least period | 1,012 |
+| Displacement (east, north) | (+2, +10) |
+
+**Previously reported.** Volunteer 25,271 is the whole-word mirror. All three dated maps assign it to highway 1364. The atlas archived the physical trace in v1.27.0. [Volunteer record](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=25271&fields=1023) · [Dated assignments](../../data/coverage/evidence/assignments.csv#L25272) · [Archived certificate](https://github.com/lcww1/turmite-highway-atlas/blob/v1.27.0/data/fifteen/certificates.csv#L1104)
+
+**Drawing and traversal.** 204 edges per shortest spatial repeat. The v1.27.0 replay establishes this drawing and order. The comparison set supplied no separate earlier cycle for this drawing. Historical priority remains open. [Evidence and scope](../../SOURCES.md#the-154-fifteen-letter-drawings)
+
+The propagation check holds at move 130,548 and again at full onset. No proper divisor preserves the headings. [Physical trace](../../data/traces/LLLRLLRLRLRRRLL.csv) · [Onset window and numbered turns](../../data/fifteen/evidence.zip) · [Verification](../../METHODS.md#the-154-fifteen-letter-drawings)

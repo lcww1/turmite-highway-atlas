@@ -4,7 +4,7 @@ const shapeCards = [...document.querySelectorAll(".drawing-grid article")];
 const shapeCount = document.getElementById("shape-count");
 const shapeSet = document.getElementById("shape-set");
 const initialSet = new URLSearchParams(location.search).get("set");
-if (["13","shared","14","shared15"].includes(initialSet)) shapeSet.value=initialSet;
+if (["13","shared","14","shared15","15","shared16"].includes(initialSet)) shapeSet.value=initialSet;
 function filterDrawings() {
     const query = shapeSearch.value.trim().toUpperCase().replaceAll(",", "");
     let visible = 0;
@@ -12,7 +12,8 @@ function filterDrawings() {
         const terms = /^\d+$/.test(query) ? card.dataset.periods : card.dataset.words;
         const group=card.dataset.set;
         const inSet = {all:true, "13":["added","shared"].includes(group), shared:group==="shared",
-            "14":["next","next-shared"].includes(group), shared15:group==="next-shared"}[shapeSet.value];
+            "14":["next","next-shared"].includes(group), shared15:group==="next-shared",
+            "15":["15","15-shared"].includes(group), shared16:group==="15-shared"}[shapeSet.value];
         const match = inSet && (!query || terms.split(" ").includes(query));
         card.hidden = !match;
         if (match) visible++;

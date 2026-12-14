@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import zipfile
 
+from compact_periods import LONG, compact
 from build_shape_index import draw_id, digest
 from shape_geometry import edge_pattern, shape_word
 from verify_extensions import record
@@ -18,15 +19,19 @@ DATA = ROOT/"data"
 
 
 def check(seeds, length=13):
-    assert length in (13,14)
+    assert length in (13,14,15)
     if length==13:
         sheet,other,edition = "thirteen","fourteen","v1.25.0"
         drawings,words,orders,steps,evidence,prior,equal = 72,109,105,117174,169,34,13
         linked,shared,matched = 107,32,40
-    else:
+    elif length==14:
         sheet,other,edition = "fourteen","fifteen","v1.28.0"
         drawings,words,orders,steps,evidence,prior,equal = 111,132,128,153908,34,19,7
         linked,shared,matched = 81,44,42
+    else:
+        sheet,other,edition = "fifteen","sixteen","v1.31.0"
+        drawings,words,orders,steps,evidence,prior,equal = 154,174,172,36041422,455,25,1
+        linked,shared,matched = 125,61,51
     added = DATA/f"expansion-{length}"
     members = read_rows(added/"members.csv")
     include = {a["rule"] for a in members}
@@ -37,6 +42,13 @@ def check(seeds, length=13):
     atlas = {r["rule"]:r for r in read_rows(DATA/"shape-members.csv")}
     proofs = {r["rule"]:r for r in json.loads((DATA/"proof-records.json").read_text())
               if r.get("edition")==edition}
+    if length==15:
+        companion, = [w for w in LONG if len(w)==16]
+        compact(companion)
+        a = LONG[companion]
+        assert a["trace_sha256"]==proofs.pop(companion)["trace_sha256"]
+        assert all(atlas[companion][k]==a[k] for k in ("shape_id","traversal_id"))
+        assert a["shape_id"] not in ids
     assert set(proofs)==include
     assert {a["rule"] for a in source.values() if a["shape_id"] in ids}==include
     assert {a["shape_id"] for a in source.values()}<={r["shape_id"] for r in atlas.values()}
@@ -54,6 +66,12 @@ def check(seeds, length=13):
             assert a["certified_from"]==proofs[w]["certified_from"]
             for k in ("path","pose","full"):
                 assert a[k]==int(atlas[w][k+"_onset"])
+            if w in LONG:
+                compact(w)
+                assert not item["witness_line"] and item["same_order"]=="0"
+                assert sum(r["shape_id"]==a["shape_id"] for r in members)==1
+                assert not any(r["shape_id"]==a["shape_id"] for r in witnesses)
+                continue
             file = DATA/"traces"/(w+".csv")
             assert file.read_bytes()==archive.read(w+"/trace.csv")
             _,t = record(a,file)
@@ -68,7 +86,7 @@ def check(seeds, length=13):
                 assert witnesses[int(item["witness_line"])-2] in (same or candidates)
     assert len({r["traversal_id"] for r in members if r["same_order"]=="1"})==equal
     samples = {}
-    for name in {r["source"] for r in witnesses} - {"seeds.tsv","nine/certificates.csv","ten/certificates.csv"}:
+    for name in {r["source"] for r in witnesses} - {"seeds.tsv","nine/certificates.csv","ten/certificates.csv","sweep/certificates.csv"}:
         with gzip.open(DATA/"shape-review"/name,"rt") as f:
             samples[name] = list(csv.DictReader(f))
     if seeds:
@@ -80,10 +98,12 @@ def check(seeds, length=13):
             if seeds:
                 row = source_rows[int(a["line"])-2]
                 assert (row["rule"],row["highway_word"])==(a["word"],t)
-        elif a["source"] in ("nine/certificates.csv","ten/certificates.csv"):
+        elif a["source"] in ("nine/certificates.csv","ten/certificates.csv","sweep/certificates.csv"):
             row = read_rows(DATA/a["source"])[int(a["line"])-2]
             assert row["rule"]==a["word"]
             steps_file = (DATA/a["source"]).parent/a["word"]/"trace.csv"
+            if a["source"]=="sweep/certificates.csv":
+                steps_file = DATA/"sweep"/(a["word"]+".csv")
             t = "".join(a["word"][int(q["read"])] for q in read_rows(steps_file))
             assert t==a["turns"]
         else:

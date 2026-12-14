@@ -1,5 +1,9 @@
 """Render atlas plates from first-full-onset physical traces. Requires Pillow."""
 import argparse
+import hashlib
+import subprocess
+import tempfile
+from compact_periods import LONG, compact
 import csv
 from math import ceil
 from pathlib import Path
@@ -15,6 +19,22 @@ GRID = "#e2e4db"
 S = 2
 
 def render(trace_name, period, dx, dy, target):
+    if trace_name in LONG:
+        a = LONG[trace_name]
+        assert [period,dx,dy]==[a[k] for k in ("period","dx","dy")]
+        with tempfile.TemporaryDirectory() as folder:
+            d = Path(folder)
+            x,y,_ = compact(trace_name,d)
+            subprocess.run(["c++","-O3","-std=c++17",ROOT/"tools/long_geometry.cpp","-o",d/"geometry"],check=True)
+            dimensions = list(map(int,subprocess.check_output([d/"geometry",d]).split()))
+            assert dimensions==a["size"]
+            w,h,xmin,ymax,_,_ = dimensions
+            raw = (d/"raster.bin").read_bytes()
+            assert hashlib.sha256(raw).hexdigest()==a["raster_sha256"]
+            mask = Image.frombytes("L",(w,h),raw).point([0]+[255]*255)
+            bounds = [(xmin,ymax),(xmin+(w-1)//2,ymax-(h-1)//2)]
+            panels([(x,y),*bounds,(x+dx,y+dy)],dx,dy,target,mask)
+        return
     render_trace(ROOT / "data/traces" / (trace_name + ".csv"), period, dx, dy, target)
 
 
@@ -23,6 +43,10 @@ def render_trace(trace, period, dx, dy, target):
         points = [(int(r["x"]), int(r["y"])) for r in csv.DictReader(stream)]
     assert len(points) == period
     points.append((points[0][0] + dx, points[0][1] + dy))
+    panels(points,dx,dy,target)
+
+
+def panels(points, dx, dy, target, mask=None):
     image = Image.new("RGB", (1000*S, 470*S), PAPER)
     draw = ImageDraw.Draw(image)
     def text(x, y, s, size, color=INK):
@@ -46,9 +70,20 @@ def render_trace(trace, period, dx, dy, target):
             xx=project(i*unit,0)[0];line([(xx,70),(xx,387)],GRID,0.6)
         for i in range(ceil(gy/unit),ceil((gy+317/scale)/unit)):
             yy=project(0,i*unit)[1];line([(left,yy),(right,yy)],GRID,0.6)
+        if mask is not None:
+            # The mask has a mark at each visited vertex and crossed edge midpoint.
+            w,h = mask.size
+            dims = tuple(max(1,round((d-1)*S*scale/2)+1) for d in (w,h))
+            layer = mask.resize(dims,Image.Resampling.BOX).point(lambda p:min(255,p*3))
         for k in range(copies):
-            path=[project(x+k*dx,y+k*dy) for x,y in points]
-            line(path, ORANGE if k==copies-1 else BLUE, min(3.2,max(0.85,scale*0.32)))
+            colour = ORANGE if k==copies-1 else BLUE
+            if mask is None:
+                path=[project(x+k*dx,y+k*dy) for x,y in points]
+                line(path, colour, min(3.2,max(0.85,scale*0.32)))
+            else:
+                x,y = project(points[1][0]+k*dx,points[1][1]+k*dy)
+                left_px,top_px = round(x*S),round(y*S)
+                image.paste(colour,(left_px,top_px,left_px+layer.width,top_px+layer.height),layer)
         for point, fill in ((project(*points[0]),PAPER),(project(points[-1][0]+(copies-1)*dx,points[-1][1]+(copies-1)*dy),INK)):
             xx,yy=point; rad=3.6
             draw.ellipse([(int((xx-rad)*S),int((yy-rad)*S)),(int((xx+rad)*S),int((yy+rad)*S))],fill=fill,outline=INK,width=S)

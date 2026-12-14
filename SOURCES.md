@@ -6,7 +6,7 @@ The original 3,254 rule determinations were reviewed on **9 December 2026**. The
 
 | Assessment | Rules | Basis |
 |---|---:|---|
-| Previously reported | 3,520 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
+| Previously reported | 3,695 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
 | Previously reported family | 2 | The literal rule extends a publicly described opening whose later letters never affect the walk. |
 | Repetition of a reported rule | 8 | Repeating a reported five-, seven- or eight-letter turn word gives the same head path. Each literal colour trace has a separate atlas proof. |
 | Earlier escape flag | 1 | The volunteer database recorded an unclassified escape. The present result determines its period and proves propagation. |
@@ -275,3 +275,9 @@ The draft includes a [length-27 theorem from blank](https://github.com/lcww1/tur
 Each of the [2,219 certificates](data/sixteen/certificates.csv) records a Langton’s Ant Project number, highway ID and spelling. The [three assignment snapshots](data/coverage/evidence/assignments.csv) agree in every case. The [descriptors](data/coverage/evidence/descriptors.csv) supply period, unsigned drift components and winding. We recovered signed coordinates, onset clocks, propagation, drawings and traversal orders by replay. All these rule outcomes were already reported. An unmatched drawing in this sheet alone does not establish historical priority.
 
 The [long walk](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=64587&fields=1023) is highway 2749. Its numbered spelling is the reflection of the L-first atlas spelling. See the [physical evidence](data/sixteen/evidence.zip) and [verification method](METHODS.md#sixteen-letter-pilot).
+
+## The 154 fifteen-letter drawings
+
+The [membership table](data/expansion-15/members.csv) includes every fifteen-letter report whose drawing was missing in v1.30.0. All 174 outcomes credit Langton’s Ant Project volunteers. The [v1.27.0 replay](https://github.com/lcww1/turmite-highway-atlas/blob/v1.27.0/data/fifteen/certificates.csv) established the clocks and traversals. The companion at length sixteen first appeared in [v1.30.0](https://github.com/lcww1/turmite-highway-atlas/blob/v1.30.0/data/sixteen/certificates.csv).
+
+Our [455 comparison rows](data/expansion-15/witnesses.csv) comprise 13 cycles from [Tim McNamara’s pinned seeds](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv), 439 from the [archived volunteer samples](data/shape-review), two from the [ten-letter replays](data/ten/certificates.csv) and one from the [sweep](data/sweep/certificates.csv). Line numbers include the header and refer to decompressed data. Several records can describe the same cycle. There are separate earlier witnesses for 25 drawings and one of the 172 orders. For the other 129 drawings and the sixteen-letter companion, historical priority remains open. The later sixteen-letter comparisons are displayed separately.
