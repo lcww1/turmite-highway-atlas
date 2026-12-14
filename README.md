@@ -26,6 +26,14 @@ The path of `LLRRRLRR` begins repeating after **1,526,265,038,883 moves**. Each 
 
 [LLRRLRLRL](rules/09/LLRRLRLRL.md) · [LLRRLRLRLRRLL](rules/13/LLRRLRLRLRRLL.md) · [LLLLLLLRRRL](rules/11/LLLLLLLRRRL.md)
 
+## All reported highways through fourteen letters
+
+[Explore 619 new replays](https://lcww1.github.io/turmite-highway-atlas/fourteen.html) · [Pilot design](METHODS.md#fourteen-letter-pilot) · [Certificates and timings](data/fourteen/certificates.csv) · [Traces and windows](data/fourteen/evidence.zip)
+
+All 36 pilot cases and 583 follow-ups passed. The new sheet contains **177 drawings and 492 ordered traversals**. Seven walks need at least a whole period for colour readings to settle. For [LLRRRLLLLLRLLL](https://lcww1.github.io/turmite-highway-atlas/fourteen.html#LLRRRLLLLLRLLL) that delay spans two complete 484-move periods and another 115 moves.
+
+Of the 16,383 L-first words through length fourteen, **2,232** now have proved highways, 1,069 have exclusions and 13,082 remain open. The new proofs credit the existing volunteer reports.
+
 ## All reported highways through thirteen letters
 
 [Inspect the 303 new replays](https://lcww1.github.io/turmite-highway-atlas/thirteen.html) · [Certificates and timings](data/thirteen/certificates.csv) · [Traces and onset windows](data/thirteen/evidence.zip)
@@ -166,7 +174,7 @@ The [Turmite Field Atlas](https://github.com/lcww1/turmite-field-atlas) provides
 
 ## Which rules are settled?
 
-Across all 65,535 L-first blank starts through length 16, **4,463** have a proved highway. The illustrated catalogue contains 3,319. Another 1,118 have direct certificates from McNamara or archived replays, and 26 inherit a certified head path by literal repetition. A further **3,739** words have proofs excluding a translating highway. Of the remaining words, **4,012** have reports awaiting proof and **53,321** have only finite search evidence in the reviewed sources. Every highway report through thirteen letters in this inventory now has a proof. At length eight, 23 rules have plates, two have later replay proofs, 20 have exclusions and 83 still have only finite evidence.
+Across all 65,535 L-first blank starts through length 16, **5,082** have a proved highway. The illustrated catalogue contains 3,319. Another 1,737 have direct certificates from McNamara or archived replays, and 26 inherit a certified head path by literal repetition. A further **3,739** words have proofs excluding a translating highway. Of the remaining words, **3,393** have reports awaiting proof and **53,321** have only finite search evidence in the reviewed sources. Every highway report through fourteen letters in this inventory now has a proof. At length eight, 23 rules have plates, two have later replay proofs, 20 have exclusions and 83 still have only finite evidence.
 
 The coverage index gives a row for each literal, with its source and the actual move horizons of the reviewed searches. For the deep survey it also identifies the windows in which the detector checked periods above 4,096. [Explore the coverage table](https://lcww1.github.io/turmite-highway-atlas/coverage.html) · [Counts by length](data/coverage/by-length.csv) · [All literal rules (CSV)](data/coverage/rules.csv) · [Evidence and detector limits](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html)
 
@@ -193,4 +201,4 @@ python3 tools/build_short_highways.py --check
 python3 tools/verify_llrlrl.py --replay ./replay
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.23.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.23.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.24.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.24.0)

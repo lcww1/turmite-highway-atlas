@@ -134,11 +134,12 @@ def build():
         assert assigns[number(word)]["november_2026"] == a["highway_id"]
         replays[word] = (vector(a), f"eleven/certificates.csv:{line}")
 
-    for line, a in enumerate(records(ROOT / "data/thirteen/certificates.csv"), 2):
-        word = a["rule"]
-        assert word not in replays and literal(int(a["number"])) == word
-        assert assigns[number(word)]["november_2026"] == a["highway_id"]
-        replays[word] = (vector(a), f"thirteen/certificates.csv:{line}")
+    for sheet in ("thirteen", "fourteen"):
+        for line, a in enumerate(records(ROOT / "data" / sheet / "certificates.csv"), 2):
+            word = a["rule"]
+            assert word not in replays and literal(int(a["number"])) == word
+            assert assigns[number(word)]["november_2026"] == a["highway_id"]
+            replays[word] = (vector(a), f"{sheet}/certificates.csv:{line}")
 
     for line, a in enumerate(records(ROOT / "data/sweep/certificates.csv"), 2):
         word = a["rule"]

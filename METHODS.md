@@ -369,3 +369,19 @@ Run `python3 tools/verify_extensions.py --blank --length 23 --length 24` to repr
 The [length-23](data/single-right/extended/23/Check23.lean) and [length-24](data/single-right/extended/24/Check24.lean) drivers use the same SingleRight project as the earlier checks. Unpack the snapshot for each length and pass its tape.bin and trace.csv to `lake env lean --run` after the corresponding driver filename. Each driver advances from full onset to the stated phase, checks the complete nonzero support, rejects an obstructed control, then compares one full period and the translated endpoint. The private project was rebuilt and its seven modules kernel replayed. The executable checks take the computed snapshots as inputs. The long blank prefixes remain computational evidence.
 
 At length 23 the successive triples are (4, 18, 13) and (17, 1, 4). At length 24 they are (0, 20, 3) and (22, 0, 15). The first 590 moves contain a run of 89 left turns. In the balanced length-22 seed the longest run is 81, so these equal durations represent different orders. Both blocks begin with a right turn, so no run of left turns straddles the boundary. For the [balanced seed](data/single-right/extended/balanced24/seed.csv) the triple (11, 10, 9) stays fixed. The 646 departures start at (0, 0) facing west and translate by (+1, +1). [Lean driver](data/single-right/extended/balanced24/Balanced24.lean)
+
+## Fourteen-letter pilot
+
+Start with all 619 length-14 rows marked report at [v1.23.0](https://github.com/lcww1/turmite-highway-atlas/blob/v1.23.0/data/coverage/rules.csv). A zero minor drift is axial. Equal positive magnitudes are diagonal. Other positive pairs are oblique. Split each group again by whether the volunteer word spells the L-first rule or its complement. Sort by period and then by volunteer number. From a group of size N select zero-based ranks floor(i × (N − 1) / 5) for i from 0 through 5.
+
+| Drift | Literal | Mirror | Pilot | Follow-up |
+|---|---:|---:|---:|---:|
+| Axial | 8 | 13 | 12 | 9 |
+| Diagonal | 255 | 304 | 12 | 547 |
+| Oblique | 18 | 21 | 12 | 27 |
+
+The procedure intentionally overrepresents rare drifts. It tests feasibility and edge cases. The 36 pilot cases took 6.965 seconds across the three serial commands. The other 583 took 87.066 seconds. These are summed subprocess wall times, including startup and excluding compilation, analysis and packaging. They are observations from one run.
+
+The [three checks](#thirteen-letter-pilot-and-follow-up) apply unchanged. From blank, recover the numbered witness and winding, independently prove propagation for the exact literal rule, and check every event near onset with a separate forward C walk. Never cap the colour lag at one period. The longest lag relative to period in this batch is 1,083 / 484. It occurred outside the pilot.
+
+Run `python3 tools/verify_fourteen.py --pilot` to repeat the pilot or `python3 tools/verify_fourteen.py --blank` for all 619. Without flags the checker validates the stored evidence, stratification, clocks, hashes, page and coverage totals. With `--write` it rebuilds the page. The [ZIP](data/fourteen/evidence.zip) has a directory per word with the replayed numbered turns, physical period and onset window. In [the table](data/fourteen/certificates.csv), group gives the batch and stratum gives the drift and spelling.

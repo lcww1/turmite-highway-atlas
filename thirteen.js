@@ -5,6 +5,8 @@
   const words = Object.keys(data), rows = words.map(w => get("row-" + w));
   const canvas = get("map13"), scope = get("scope13"), query = get("query13");
   const catalogue = new Set(Object.values(atlasShapePages));
+  const direction = get("direction"), orientation = get("orientation");
+  const initial = direction ? "LLRRRLLLLLRLLL" : "LLLLLRRLLRRRL";
   let selected;
   function draw() {
     const width = canvas.clientWidth, height = canvas.clientHeight;
@@ -49,15 +51,18 @@
       const match = {all:true, pilot:batch!=="follow-up", follow:batch==="follow-up",
         lag:Number(row.cells[6].textContent.replaceAll(",",""))>=moves.length,
         same:id===data[selected][2]}[scope.value];
-      row.hidden=!(match && (word.includes(q) || String(moves.length)===q));
+      const [bearing,spelling]=(data[word][5] || "").split("-");
+      const subset=(!direction?.value || direction.value===bearing) &&
+                   (!orientation?.value || orientation.value===spelling);
+      row.hidden=!(match && subset && (word.includes(q) || String(moves.length)===q));
       row.classList.toggle("active", word===selected);
       if (!row.hidden) n++;
     });
-    get("count13").textContent=n+" of 303";
+    get("count13").textContent=n+" of "+words.length;
   }
   function show() {
     const hash=location.hash.slice(1);
-    selected=words.includes(hash) ? hash : "LLLLLRRLLRRRL";
+    selected=words.includes(hash) ? hash : initial;
     const [,edges,id,,group]=data[selected];
     const cells=Array.from(get("row-"+selected).cells,cell=>cell.textContent);
     get("word13").textContent=selected;
@@ -77,6 +82,8 @@
     draw();
     if (words.includes(hash)) get("walk13").scrollIntoView();
   }
+  direction?.addEventListener("change",filter);
+  orientation?.addEventListener("change",filter);
   query.addEventListener("input",filter);
   scope.addEventListener("change",filter);
   get("table13").addEventListener("click",e=>{

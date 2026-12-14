@@ -207,3 +207,9 @@ The [20-edge drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/91bc7
 The whole-word mirrors are [6,291,455](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=6291455&fields=1023) and [12,582,911](https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=12582911&fields=1023). Both had ID 0 in the June 2023, September 2026 and November 2026 assignment maps. The live pages returned HTTP 521 on 13 December 2026. The [recorded checks](data/single-right/extended/certificates.json) use the archived [volunteer data](https://langtonsant.es/downloads.php?lang=en).
 
 The descriptor and histogram files contain no compatible period, drift magnitudes and absolute winding, including integer multiples. For lengths 23 and 24 the required tuples are (1,236, 2, 2, 288) and (1,292, 2, 2, 302). We also compared ordered cycles with the [archived replays](data/shape-review/) and [McNamara’s turn sequences](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv). These searches bound the priority claim.
+
+## Fourteen-letter reports
+
+All 619 rules credit Langton’s Ant Project and its volunteers. For every numbered word, the [June 2023, September 2026 and November 2026 assignments](data/coverage/evidence/assignments.csv) agree. The numbers lead to 484 distinct [highway IDs](data/coverage/evidence/descriptors.csv). Those are source labels. The [replays](data/fourteen/certificates.csv) independently give 177 undirected drawings and 492 ordered traversals within the batch. No historical novelty follows from these counts.
+
+The source supplies period, sorted absolute drift components and signed winding for the numbered word. The computations recover the physical signed drift, exact onsets and literal turn order. [Pilot and verification procedure](METHODS.md#fourteen-letter-pilot)

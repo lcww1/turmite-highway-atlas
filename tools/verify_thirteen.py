@@ -1,32 +1,19 @@
 """Check the 303 length-thirteen replays, sampled pilot and published viewer."""
 import argparse
-from hashlib import sha256
 import json
 from pathlib import Path
-import subprocess
 import tempfile
 import zipfile
 
 from build_shape_index import document
-from scan_shape_sources import volunteer_word
-from shape_geometry import MIRROR, edge_pattern
-from verify import records
-from verify_extensions import ROOT, record, window, replay, compile_walkers
+from replay_sheet import validate
+from verify_extensions import ROOT
 from verify_nine import cases
 
 DATA = ROOT/"data/thirteen"
-COVERAGE = ROOT/"data/coverage"
 
 
 def check(tmp, blank, pilot, archive):
-    ledger = {r["rule"]:r for r in records(COVERAGE/"rules.csv") if int(r["length"])<=13}
-    assert len(ledger)==8191
-    proved = {"atlas","external","replay","repetition"}
-    assert sum(r["status"] in proved for r in ledger.values())==1154
-    assert sum(r["status"]=="excluded" for r in ledger.values())==542
-    assert sum(r["status"]=="finite" for r in ledger.values())==6495
-    assigns = records(COVERAGE/"evidence/assignments.csv")
-    desc = {r["id"]:r for r in records(COVERAGE/"evidence/descriptors.csv")}
     entries = list(cases(DATA/"certificates.csv"))
     assert len({a["rule"] for a in entries})==len(entries)==303
     assert entries==sorted(entries,key=lambda a:(a["period"],int(a["number"])))
@@ -40,56 +27,9 @@ def check(tmp, blank, pilot, archive):
     assert len(pool)==297
     systematic = [pool[(2*j+1)*len(pool)//36] for j in range(18)]
     assert sum(a["period"] for a in stress+systematic)==76102
-    assert len(archive.namelist())==909
-    if blank:
-        compile_walkers(tmp)
-        subprocess.run(["c++","-std=c++17","-O3",ROOT/"tools/shape_replay.cpp","-o",tmp/"number"],check=True)
-    items,rows = {},[]
-    for i,a in enumerate(entries,2):
+    for a in entries:
         assert a["group"]==("stress" if a in stress else "systematic" if a in systematic else "follow-up")
-        s = a["rule"]
-        assert set(s)=={"L","R"} and s.startswith("L")
-        d = tmp/s
-        d.mkdir()
-        for name in ("trace.csv","window.csv","numbered.txt"):
-            (d/name).write_bytes(archive.read(s+"/"+name))
-        assert len(s)==13
-        line = ledger[s]
-        assert line["status"] in proved and line["replay_ref"]==f"thirteen/certificates.csv:{i}"
-        num = int(a["number"])
-        assert line["volunteer_number"]==str(num)
-        assert list(assigns[num-1].values())==[str(num)]+[a["highway_id"]]*3
-        z = desc[a["highway_id"]]
-        assert int(z["period"])==a["period"]
-        assert [int(z[k]) for k in ("major","minor")]==sorted([abs(a["dx"]),abs(a["dy"])],reverse=True)
-        assert a["winding"]==z["winding"]
-        word = volunteer_word(num)
-        assert word==a["numbered_word"] and word in (s,s.translate(MIRROR))
-        for key in ("trace","window"):
-            assert sha256((d/(key+".csv")).read_bytes()).hexdigest()==a[key+"_sha256"]
-        trace,t = record(a,d/"trace.csv")
-        assert window(a,d,trace)==(a["path"]-1,a["full"]+4*a["period"])
-        phase = int(a["phase"])
-        assert phase==(a["certified_from"]-a["full"])%a["period"]
-        seq = t[phase:]+t[:phase]
-        if word!=s:
-            seq = seq.translate(MIRROR)
-        assert seq==(d/"numbered.txt").read_text().strip()
-        assert seq.count("R")-seq.count("L")==4*int(z["winding"])
-        assert len(edge_pattern(t)[2])==a["edges_per_repeat"]
-        if blank and (not pilot or a["group"]!="follow-up"):
-            result = subprocess.check_output([tmp/"number",str(num),z["period"],z["major"],z["minor"],
-                                              z["winding"],"500000000"],text=True)
-            dx = a["dx"] if s==word else -a["dx"]
-            assert result.split()==[str(a["certified_from"]),str(dx),str(a["dy"]),seq]
-            replay(a,d,tmp)
-        moves = "".join(str(r[2]) for r in trace[1:]+trace[:1])
-        items[s] = [moves, a["edges_per_repeat"], a["shape_id"][:20], a["traversal_id"], a["group"]]
-        delay = a["full"]-a["path"]
-        rows.append(f'<tr id="row-{s}"><td><a href="#{s}">{s}</a></td><td>{a["period"]:,}</td>'
-                    f'<td>({a["dx"]}, {a["dy"]})</td><td>{a["path"]:,}</td><td>{a["pose"]:,}</td>'
-                    f'<td>{a["full"]:,}</td><td>{delay:,}</td><td>{num}</td><td>{z["id"]}</td>'
-                    f'<td>{a["group"]}</td></tr>')
+    items,rows = validate(entries,13,"thirteen",tmp,blank,pilot,archive,(1154,542,6495))
     return page(items, rows)
 
 
