@@ -1,9 +1,12 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Coverage evidence and search horizons · Turmite Highway Atlas</title><link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="coverage.css"></head>
-<body><header><div class="wrap mast"><a href="index.html">Turmite Highway Atlas</a><nav><a href="coverage.html">Rule coverage</a><a href="shapes.html">Shapes</a></nav></div></header>
-<main class="wrap coverage"><h1>Coverage evidence</h1>
-<p>Coverage updated 13 December 2026. The table covers every L-first word of lengths 1–16. Each starts at the origin facing north on an unbounded square lattice with every cell in the first rule state. Time counts completed physical moves. A highway repeats its head path indefinitely with nonzero translation.</p>
+<title>Coverage evidence and search horizons · Turmite Highway Atlas</title><link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="coverage.css"><link rel="stylesheet" href="navigation.css"></head>
+<body><!-- mast --><a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html" aria-current="page">Coverage</a><a href="studies.html">Studies</a><a href="guide.html">Guide</a></nav></div></header><!-- /mast -->
+<main id="main" class="wrap coverage"><h1>Coverage evidence</h1>
+<p><a href="coverage.html">Return to rule coverage</a> · Updated 14 December 2026. The table covers every L-first word of lengths 1–16. Each starts at the origin facing north on an unbounded square lattice with every cell in the first rule state. Time counts completed physical moves. A highway repeats its head path indefinitely with nonzero translation.</p>
 
 <h2>What the counts measure</h2>
 <p>Each word has one headline status. The table gives priority to an illustrated atlas proof, then to an external propagation certificate, then to an archived propagation replay, then to a proof from a repeated spelling. Separate columns retain overlapping evidence. Each length has exactly 2<sup>length − 1</sup> rows. Coverage does not establish priority of discovery. The individual atlas plates document prior determinations and prior drawings.</p>
@@ -26,4 +29,9 @@
 <p>The complete CSV uses one row per literal word in volunteer-number order. Periods count physical moves. Displacement uses signed atlas coordinates, with east and north positive. Report-only rows carry the period supported by the cited report. Their signed displacement is empty when only a volunteer descriptor is available. The field <code>proof_basis</code> names the spelling that supplies a proof. <code>equivalent_report</code> points to a reported spelling with the same primitive root. The volunteer number is present even for IDs 0 and 1.</p>
 <p>Line numbers in <code>mc_certificate_line</code> and <code>mc_report_line</code> refer to the offline McNamara evidence CSV, counting the header as line 1. That CSV gives the pinned upstream source path and line. <code>historical_report_line</code> and <code>roster_line</code> use the same convention in their respective evidence files. <code>replay_ref</code> names a compressed shape-review CSV and its decompressed line, or the row in <a href="data/nine/certificates.csv">nine/certificates.csv</a>, <a href="data/ten/certificates.csv">ten/certificates.csv</a>, <a href="data/eleven/certificates.csv">eleven/certificates.csv</a>, <a href="data/thirteen/certificates.csv">thirteen/certificates.csv</a>, <a href="data/fourteen/certificates.csv">fourteen/certificates.csv</a>, <a href="data/fifteen/certificates.csv">fifteen/certificates.csv</a> or <a href="data/sweep/certificates.csv">sweep/certificates.csv</a>. <code>wide_windows</code> counts archived extended-ceiling intervals for that word. <a href="data/coverage/rules.csv">Complete rule table</a> · <a href="data/coverage/by-length.csv">Totals by length</a></p>
 <p>From the unzipped release, run <code>python3 tools/build_coverage.py --check</code> to reproduce the table, counts and browser files from the included inputs. The source manifest identifies original extracts by SHA-256. With the corresponding frozen research checkouts, <code>tools/extract_coverage.py --research-root PATH</code> regenerates those extracts. The private research archives are represented here by their evidence rows and fingerprints. <a href="tools/build_coverage.py">Index builder</a> · <a href="tools/extract_coverage.py">Extraction procedure</a> · <a href="data/coverage/evidence/sources.json">Pinned sources</a></p>
-</main></body></html>
+</main><!-- foot --><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer><!-- /foot --></body></html>

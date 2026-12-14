@@ -1,5 +1,6 @@
 """Rebuild the illustrated footprint → traversal → literal rule index from the atlas."""
 import argparse
+from atlas_navigation import mast, foot
 import csv
 import gzip
 import hashlib
@@ -99,12 +100,12 @@ def assessment(group):
     return "Drawing priority unassessed"
 
 
-def document(title, header, body, depth=""):
+def document(title, section, body, depth=""):
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{escape(title)} · Turmite Highway Atlas</title><link rel="stylesheet" href="{depth}atlas.css"></head>
-<body><header><div class="wrap mast">{link(depth + "index.html", "Turmite Highway Atlas")}<nav>{header}</nav></div></header>
-<main class="wrap shape-index">{body}</main></body></html>
+<title>{escape(title)} · Turmite Highway Atlas</title><link rel="stylesheet" href="{depth}atlas.css"><link rel="stylesheet" href="{depth}navigation.css"></head>
+<body>{mast(section, depth)}
+<main id="main" class="wrap shape-index">{body}</main>{foot(depth)}</body></html>
 '''
 
 
@@ -230,7 +231,7 @@ def group_page(group, additions=None):
                          f'<code>{w["word"]}</code> · {w["period"]:,} moves · {match}.</li>')
         parts.append('</ul>')
     parts.append('<p>'+link("../data/shape-members.csv","Download the rule and traversal mapping")+'</p>')
-    return document(rep + " drawing", link("../shapes.html","Shape index"), "\n".join(parts), "../")
+    return document(rep + " drawing", "Drawings", '<p class="breadcrumb"><a href="../shapes.html#browse">← All drawings</a></p>' + "\n".join(parts), "../")
 
 
 def build():
@@ -275,9 +276,11 @@ def build():
              'Choose a drawing to see the traversals that produce it and the rules for each traversal.')
     long_url = "shapes/" + repmap[LONG][0][:20] + ".html#comparison"
     new_url = "shapes/" + repmap["LLLLLRLRR"][0][:20] + ".html"
-    parts = ['<h1>Highway shape index</h1><p>'+intro+'</p>',
+    parts = ['<h1>Highway drawings</h1><p>'+intro+'</p>',
              '<p>A drawing groups the repeating unit edges up to translation, rotation and reflection. A traversal keeps the order of turns. '
              +link(long_url,'Compare the 35,592- and 35,156-move highways')+'.</p>',
+             '<p class="index-links">'+link("studies.html#geometry","Guided comparisons")+' · '+link("guide.html#drawings","How drawings are grouped")+' · '+link("data/shapes.csv","Drawing table (CSV)")+' · '+link("data/shape-members.csv","Rule and traversal mapping (CSV)")+'</p>',
+             '<details class="updates"><summary>Drawing studies and additions by release</summary>',
              '<p>Added in v1.28.0 · '+link("shapes.html?set=14#browse","111 drawings from 132 fourteen-letter rules")+' · '+link("shapes.html?set=shared15#browse","44 also found among the fifteen-letter reports")+'</p>',
              '<p>Added in v1.25.0 · '+link("shapes.html?set=13#browse","72 drawings from 109 thirteen-letter rules")+' · '+link("shapes.html?set=shared#browse","32 also found among the fourteen-letter reports")+'</p>',
              '<p>Added in v1.22.0 · '+link("shapes/"+repmap["LLRRLRLRL"][0][:20]+".html#crossings","Three walks on the 32-edge strip")+'</p>',
@@ -293,13 +296,13 @@ def build():
              '<p>Added in v1.6.0 · '+link("shapes/"+repmap["LLLLLRL"][0][:20]+".html#period-340","One period-340 path, two colour onsets")+'</p>',
              '<p>Added in v1.5.0 · '+link("shapes/"+repmap["LLLRL"][0][:20]+".html","A fifth traversal of the 24-edge drawing")+'</p>',
              '<p>First added in v1.3.0 · '+link(new_url,"The 216- and 168-move traversals of one drawing")+'</p>',
-             '<p>'+link("data/shapes.csv","Drawing table (CSV)")+' · '+link("data/shape-members.csv","Rule and traversal mapping (CSV)")+'</p>',
+             '</details>',
              '<div class="shape-search" id="browse" hidden><label>Show<select id="shape-set"><option value="all">All drawings</option><option value="14">111 additions from length 14</option><option value="shared15">44 with length-15 matches</option><option value="13">72 additions from length 13</option><option value="shared">32 with length-14 matches</option></select></label><label>Find an exact rule or period<input type="search" id="shape-search" autocomplete="off" placeholder="e.g. LLR or 268"></label><p id="shape-count" aria-live="polite"></p></div>',
-             '<div class="drawing-grid">'+"\n".join(cards)+'</div><script defer src="shape-search.js"></script>']
+             '<div class="drawing-grid">'+"\n".join(cards)+'</div><script defer src="shape-search.js?v=14"></script>']
     from single_right import extension_body
     sections["single-right.html"] = document("Lengths 17 through 26",
-        link("shapes.html","Shapes")+link("coverage.html","Coverage"), extension_body())
-    sections["shapes.html"] = document("Shape index", link("index.html#catalogue","Rule catalogue") + link("coverage.html","Coverage"), "\n".join(parts))
+        "Studies", extension_body())
+    sections["shapes.html"] = document("Shape index", "Drawings", "\n".join(parts))
     sections["catalogue/shapes.md"] = ("# Highway shape index\n\n"+intro+" [Illustrated index]("+SITE+"shapes.html) · "
         +"[Compare the 35,592- and 35,156-move highways]("+SITE+long_url+") · [All rule-to-traversal memberships](../data/shape-members.csv)\n\n"
         +"| Drawing | Spatial repeat | Edges per repeat | Traversals | Rules | Representative card |\n|---|---|---:|---:|---:|---|\n"

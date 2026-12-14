@@ -1,6 +1,15 @@
 # Turmite Highway Atlas
 
-A public archive of **3,560 blank-start turmite rules** with proved highways. Each rule has an illustrated record, its exact onset in physical moves, its least period and signed displacement, and a source-checked account of who had already reported it.
+A turmite follows a word of left and right turns on a square grid. A **highway** is a path that eventually repeats forever with a fixed nonzero shift. This atlas records which rules produce a highway from blank, the first move where it begins and the evidence that it persists.
+
+## Start here
+
+- **[Read a record](https://lcww1.github.io/turmite-highway-atlas/guide.html)** with Langton’s ant. Compare the first repeating position, heading and cell reading.
+- **[Find a turning rule](https://lcww1.github.io/turmite-highway-atlas/index.html#catalogue)** among 3,560 illustrated rules, or check every L-first word through 16 letters in [coverage](https://lcww1.github.io/turmite-highway-atlas/coverage.html). The larger total of 6,256 proved highways includes the illustrated records.
+- **[Compare drawings](https://lcww1.github.io/turmite-highway-atlas/shapes.html)** to see how different turn orders can trace the same edges.
+- **[Browse studies by question](https://lcww1.github.io/turmite-highway-atlas/studies.html)** and [proof sheets by length](https://lcww1.github.io/turmite-highway-atlas/studies.html#reports). The [Field Atlas](https://lcww1.github.io/turmite-field-atlas/) follows other behaviours. [TurmiteLean](https://github.com/lcww1/turmite-lean) gives formal proofs for specific results.
+
+## An illustrated example
 
 **[Browse the interactive atlas](https://lcww1.github.io/turmite-highway-atlas/) · [Browse by drawing](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Check all 65,535 rules](https://lcww1.github.io/turmite-highway-atlas/coverage.html) · [Browse on GitHub](catalogue/) · [Download the plate table](data/highways.csv)**
 
@@ -93,7 +102,7 @@ All 24 pilot cases passed, including the 63,500-move highway. The other 279 pass
 
 Lengths 25 and 26 have least periods **1,348 and 1,404**. At length 26 a [27-cell seed](https://lcww1.github.io/turmite-highway-atlas/single-right.html#balanced26) repeats after 702 moves. [Compare three 590-move blocks](https://lcww1.github.io/turmite-highway-atlas/single-right.html#three-590) at lengths 22, 24 and 26. The longest runs of left turns distinguish their orders.
 
-The length-21 result appears in the June 2023 volunteer map. The blank-start determinations and turn cycles at lengths 17–20 and 22–26 appear new in the reviewed sources. This supplement is separate from the length 1–16 ledger. Universal blank-start reachability remains open.
+The length-21 result appears in the June 2023 volunteer map. The blank-start determinations and turn cycles at lengths 17–20 and 22–26 appear new in the reviewed sources. This supplement is separate from the length 1–16 ledger. The [later TurmiteLean draft](https://github.com/lcww1/turmite-lean/pull/1) proves a different blank-start period, **80n − 68**, at lengths **65, 143 and 283**. It proves **56n − 52** for every n ≥ 690. [The finite reduction](https://github.com/lcww1/turmite-lean/blob/fb5c575b6fb1be60aa7c7bc6759cefde8232d826/docs/single_right_finite.md) leaves 608 lengths to settle before the three exceptions can be called exhaustive.
 
 [Traces, plates and full snapshots](data/single-right/extended) · [Methods](METHODS.md#lengths-25-and-26) · [Sources](SOURCES.md#lengths-25-and-26)
 
@@ -136,7 +145,7 @@ Four determinations and their ordered traversals appear new in the sources check
 | [LLLLLLLLLLLLLRL](rules/15/LLLLLLLLLLLLLRL.md) | 788 | 841,401,084 | 841,401,379 | (+2, +2) |
 | [LLLLLLLLLLLLLLRL](rules/16/LLLLLLLLLLLLLLRL.md) | 844 | 10,187,948,616 | 10,187,948,653 | (+2, +2) |
 
-The length-16 path starts **187,948,616 moves after ten billion**. A [Lean proof for finite seeds](METHODS.md#finite-seeds-for-the-single-right-family) establishes least period *56n − 52* for every length from six and a balanced alternative of *28n − 26* at even lengths. Blank-start reachability in general remains open. The [eight-letter rule](rules/08/LLLLLLRL.md) and its [double](rules/16/LLLLLLRLLLLLLLRL.md) have the same 396-move path with different read states at 160 phases. [How the checks work](METHODS.md#one-right-turn-in-the-rule) · [Earlier sources and review limits](SOURCES.md#one-right-turn-in-the-rule)
+The length-16 path starts **187,948,616 moves after ten billion**. A [Lean proof for finite seeds](METHODS.md#finite-seeds-for-the-single-right-family) establishes least period *56n − 52* for every length from six and a balanced alternative of *28n − 26* at even lengths. The blank start has [three proved exceptions to that period](#beyond-length-16). The [eight-letter rule](rules/08/LLLLLLRL.md) and its [double](rules/16/LLLLLLRLLLLLLLRL.md) have the same 396-move path with different read states at 160 phases. [How the checks work](METHODS.md#one-right-turn-in-the-rule) · [Earlier sources and review limits](SOURCES.md#one-right-turn-in-the-rule)
 
 ## Ten ways to cover 40 edges
 

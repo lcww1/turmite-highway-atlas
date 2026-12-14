@@ -18,6 +18,8 @@ function link(url,label) {
 function showRule(word) {
     const row=byWord.get(word);
     if (!row) return;
+    el("specimen").hidden=false;
+    el("evidence-link").href="coverage.html#"+word;
     selected=word;
     document.title=word+" · Turmite Highway Atlas";
     el("rule-name").textContent=word;
@@ -99,8 +101,13 @@ function renderList() {
     const query=el("search").value.trim().toUpperCase(), status=el("priority").value;
     const shape=el("shape-filter").value, traversal=el("traversal-filter").value;
     const later = el("later-record");
-    later.hidden = !sweepRules.has(query);
-    if (!later.hidden) later.replaceChildren(link("sweep.html#"+query,query+" · view the later highway proof and trace"));
+    const isWord = /^L[LR]{0,15}$/.test(query);
+    later.hidden = !isWord || byWord.has(query);
+    if (!later.hidden) {
+        const extra = sweepRules.has(query);
+        later.replaceChildren(link((extra ? "sweep.html#" : "coverage.html#") + query,
+            query + (extra ? " · view the later highway proof and trace" : " · check evidence in rule coverage")));
+    }
     const filtered=rows.filter(r=>(!status || r.prior_status===status) &&
         (!shape || r.shape_status===shape) && (!traversal || r.traversal_status===traversal) &&
         r.rule.includes(query));
@@ -114,7 +121,7 @@ function renderList() {
     const pages=Math.ceil(filtered.length/perPage);
     page=Math.min(page,Math.max(0,pages-1));
     const visible=filtered.slice(page*perPage,(page+1)*perPage);
-    el("count").textContent=filtered.length ? fmt(filtered.length)+(filtered.length===1?" matching rule":" matching rules") : "No matching rules. Try a shorter word or another assessment.";
+    el("count").textContent=!filtered.length && !later.hidden ? "No exact plate in this catalogue." : filtered.length ? fmt(filtered.length)+(filtered.length===1?" matching rule":" matching rules") : "No matching rules. Try a shorter word or another assessment.";
     el("list").replaceChildren(...visible.map(r=>{
         const tr=document.createElement("tr");
         if(r.rule===selected) tr.className="selected";
@@ -133,10 +140,41 @@ function renderList() {
 function route(scroll) {
     const word=location.hash.slice(1).toUpperCase();
     if(sweepRules.has(word)){location.replace("sweep.html#"+word);return;}
-    if(byWord.has(word)){showRule(word);if(scroll)el("specimen").scrollIntoView();}
-    else if(!selected)showRule(featured);
+    const detail = byWord.has(word) || word==="SPECIMEN";
+    if (detail) {
+        showRule(byWord.has(word) ? word : selected || featured);
+    } else {
+        document.title = "Turmite Highway Atlas";
+        el("specimen").hidden = true;
+    }
     renderList();
+    if (detail) {
+        el("specimen").focus({preventScroll:true});
+        el("specimen").scrollIntoView({behavior:scroll ? "auto" : "instant"});
+    } else if (word==="CATALOGUE") {
+        el("catalogue").scrollIntoView({behavior:"instant"});
+    }
 }
+el("catalogue-search").addEventListener("submit", event => {
+    event.preventDefault();
+    const word = el("search").value.trim().toUpperCase();
+    if (!/^L[LR]{0,15}$/.test(word)) {
+        el("search-feedback").textContent="Enter 1 to 16 letters, L or R, beginning with L. For a mirror word, swap every L and R.";
+    } else if (byWord.has(word) || sweepRules.has(word)) {
+        if (location.hash === "#"+word) route(true);
+        else location.hash = word;
+    } else location.assign("coverage.html#"+word);
+});
+el("catalogue-search").addEventListener("reset", event => {
+    event.preventDefault();
+    for (const id of ["search","priority","shape-filter","traversal-filter"]) el(id).value="";
+    el("order").value="late";
+    el("search-feedback").textContent="";
+    page=0;
+    renderList();
+    el("search").focus();
+});
+el("search").addEventListener("input", () => {el("search-feedback").textContent="";});
 for(const id of ["search","order","priority","shape-filter","traversal-filter"])
     el(id).addEventListener(id==="search"?"input":"change",()=>{page=0;renderList();});
 el("previous").addEventListener("click",()=>{page--;renderList();el("catalogue").scrollIntoView();});
@@ -144,6 +182,7 @@ el("next").addEventListener("click",()=>{page++;renderList();el("catalogue").scr
 window.addEventListener("hashchange",()=>route(true));
 const initialView=new URLSearchParams(location.search).get("view");
 if (["determinations","traversals","footprints"].includes(initialView)) {
+    el("assessments").open=true;
     el("priority").value="Apparently novel";
     if (initialView==="traversals") el("traversal-filter").value="Apparently new traversal";
     if (initialView==="footprints") el("shape-filter").value="Apparently new footprint";

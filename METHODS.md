@@ -298,7 +298,7 @@ At length 20, the square count per block is 77 + 2(a + b + c), with the sum rang
 
 Run `python3 -B tools/verify_extensions.py` for the physical traces, snapshots, support checks and both finite seeds. To replay the two new blank prefixes as well, use `python3 -B tools/verify_extensions.py --blank --length 19 --length 20`. Run `python3 -B tools/build_shape_index.py --check` to reproduce the supplement and the length selector. To check the Lean drivers, use the [separate portable project](#finite-seeds-for-the-single-right-family) and the archive instructions for lengths 17 and 18, substituting the appropriate length and files. The [balanced driver](data/single-right/extended/balanced20/Balanced20.lean) takes no arguments. All seven SingleRight modules passed kernel replay again on 13 December 2026. The proof project is a separate dependency. The public Python, C and C++ checks work without it.
 
-The blank prefixes are computational. The formal theorem supplies propagation and leastness once its entrance conditions hold. Whether every length from seven onwards reaches the family from blank remains open.
+The blank prefixes are computational. The formal theorem supplies propagation and leastness once its entrance conditions hold. The [later blank-start results](#single-right-classification-from-blank) identify exceptions.
 
 ## Eleven-letter reports
 
@@ -335,7 +335,7 @@ A block takes 16n + 22 + 8(a + b + c) moves. The two triples (0, 0, 0) and (19, 
 
 **Reproduction.** Run `python3 -B tools/verify_extensions.py` to check the retained tapes, trajectories, block counts and balanced seeds. Add `--blank --length 21 --length 22` for both literal blank walks at both lengths and the numbered length-21 replay. The Python entrance check uses the actual frame at each entrance. The family display and all sixteen length controls are built by `python3 -B tools/build_shape_index.py`.
 
-For the separate [Lean project](#finite-seeds-for-the-single-right-family), follow the [snapshot instructions](#lengths-17-and-18) with the appropriate length. The [balanced driver](data/single-right/extended/balanced22/Balanced22.lean) takes no arguments. All seven modules passed kernel replay again. Both blank drivers rejected an obstructed entrance, checked the actual supported tape and matched the complete subsequent period and endpoint. The finite blank prefixes rely on computational replay. The general question of blank-start reachability remains open.
+For the separate [Lean project](#finite-seeds-for-the-single-right-family), follow the [snapshot instructions](#lengths-17-and-18) with the appropriate length. The [balanced driver](data/single-right/extended/balanced22/Balanced22.lean) takes no arguments. All seven modules passed kernel replay again. Both blank drivers rejected an obstructed entrance, checked the actual supported tape and matched the complete subsequent period and endpoint. The finite blank prefixes rely on computational replay. See the [later blank-start classification](#single-right-classification-from-blank).
 
 ## Thirteen-letter pilot and follow-up
 
@@ -451,3 +451,11 @@ Long geometry uses the diagonal case of the standard edge quotient. After orient
 The v1.27.0 shape index represented 66 of the 177 drawings in [the fourteen-letter proof sheet](data/fourteen/certificates.csv). We took every rule on the other 111 drawings and retained the exact orientation and phase of all 153,908 departures. These 132 rules already counted towards the overall proof total.
 
 Run `python3 tools/verify_expansion14.py` for the plate, geometry and comparison checks. The checker uses the [same independent common-strip test](#the-72-thirteen-letter-drawings) and accepts the same optional `--seeds` TSV. It checks the separate nine- and ten-letter matches against their saved physical traces. Of 81 linked length-fifteen rules on 44 of the drawings, 42 follow a represented order and 39 follow different orders. These links leave the illustrated membership counts unchanged.
+
+## Single-right classification from blank
+
+The rule is L repeated n−2 times, then RL. The local atlas compares the 20 blank trajectories of lengths 7–26. The [TurmiteLean research branch](https://github.com/lcww1/turmite-lean/pull/1) goes further. Its [theorems, axiom audit and remaining list](https://github.com/lcww1/turmite-lean/blob/fb5c575b6fb1be60aa7c7bc6759cefde8232d826/docs/single_right_finite.md) prove the least period 80n − 68 from blank at 65, 143 and 283 and the ordinary period 56n − 52 at 72 other lengths below 690 and every length from 690 onwards. The 14 December proof snapshot reduces exhaustiveness to 608 outstanding lengths, 51 of them below 65. A computational entrance and a full proof from the initial blank state have different verification requirements. Those 608 are obligations for the Lean classification. They can include lengths with atlas checks.
+
+## Site navigation and example
+
+From the repository root use Python 3.11 or newer. Run `python3 tools/build_example.py --check` to verify the illustrated LR walk against the stored trace. Run `python3 tools/check_navigation.py` to check internal links, section targets, static navigation and headline counts. For shared navigation changes, update `tools/atlas_navigation.py`, run it to refresh the hand-written pages and rebuild the drawing, coverage, short-rule and replay sheets using their existing generators. The landing example uses an SVG path from 9,976 moves on blank cells followed by copies of the verified 104-move path. The slider changes only how many copies are highlighted.

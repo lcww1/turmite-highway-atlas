@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studies and proof sheets · Turmite Highway Atlas</title>
+<meta name="description" content="Explore short highways, long waits, common drawings, finite starts and the evidence for reported turmite highways by rule length.">
+<link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="navigation.css"><link rel="stylesheet" href="discovery.css">
+</head><body><!-- mast --><a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="studies.html" aria-current="page">Studies</a><a href="guide.html">Guide</a></nav></div></header><!-- /mast -->
+<main id="main" class="wrap editorial">
+<p class="rubric">Studies and proof sheets</p>
+<h1>Questions behind the atlas</h1>
+<p class="lead">Start with the short rules, compare paths that use the same edges or follow a reported highway back to the evidence for its first repeating move.</p>
+<div class="contents"><a href="#short">Short rules</a><a href="#geometry">Geometry</a><a href="#families">Starting colours</a><a href="#reports">Proofs by length</a><a href="#limits">Open questions</a></div>
+<section id="short"><h2>How long can a highway take to appear?</h2><div class="group">
+<h3><a href="short-proof-index.html">49 highways in 236 short words</a></h3>
+<p>Explore all primitive rules through eight letters that have a proved highway in the sweep. Compare their paths, drift and onset times. The <a href="https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/">Field Atlas sweep</a> also shows the other outcomes.</p>
+<h3><a href="sweep.html#LLRRRLRR">A first repeat after 1.526 trillion moves</a></h3>
+<p>The eight-letter word <code>LLRRRLRR</code> eventually settles into a 1,940-move highway. The <a href="sweep.html#seven">seven later proofs</a> include four short words and three eleven-letter words. Compare the route with the <a href="https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/eight-trillion/#depth-lab">22 walks still compact at eight trillion</a>.</p>
+</div></section>
+<section id="geometry"><h2>How can two walks draw the same highway?</h2><div class="group">
+<h3><a href="shapes/6ca95678eb8ebcc43639.html#crossings">Three ways through the same 32 edges</a></h3>
+<p>Compare periods 268, 288 and 620. The same edges can carry different patterns of repeated crossings. On another strip, <a href="shapes/64646b02f4ecc12a4a25.html#equal-distance">compare equal distances</a> for walks of 484, 488 and 1,772 moves.</p>
+<h3><a href="shapes/66a75acc868aee19a25b.html#comparison">What distinguishes two very long periods?</a></h3>
+<p>Compare paths of 35,592 and 35,156 moves or look for the first difference between <a href="shapes/64646b02f4ecc12a4a25.html#comparison">two paths with period 484</a>. The <a href="shapes.html">drawing index</a> includes more comparisons and their release history.</p>
+<p><a href="shapes.html?set=14#browse">111 drawings added from length 14</a> · <a href="shapes.html?set=shared15#browse">44 with length-15 matches</a></p>
+<p><a href="shapes.html?set=13#browse">72 drawings added from length 13</a> · <a href="shapes.html?set=shared#browse">32 with length-14 matches</a> · <a href="short-highways.html">Earlier ten-drawing collection</a></p>
+</div></section>
+<section id="families"><h2>What changes when the start changes?</h2><div class="group">
+<h3><a href="llrlrl.html">One rule, two period-220 highways</a></h3>
+<p>Compare the blank <code>LLRLRL</code> walk with a prepared example from Gajardo, Lutfalla and Rao. Six consecutive reads tell the two routes apart.</p>
+<h3><a href="sweep.html#family">One rule, infinitely many least periods</a></h3>
+<p>On blank cells <code>LLRLRRLR</code> has period 1,000. With finitely many starting colours specified, each inserted strip adds 64 moves to a 272-move highway. <a href="https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/eight-trillion/#construction">Try the construction</a> or <a href="https://github.com/lcww1/turmite-lean/tree/b778a82591a37b917489a9938c323fc2fde68c0d/studies/eight-trillion/highway">inspect its Lean proof</a>.</p>
+<h3><a href="sweep.html#entry">Can a blank grid reach the same route?</a></h3>
+<p>Search 384 trials of 35-letter rules. Two reached the target turn order early. A competitor followed <a href="sweep.html#long-period">a 197,076-move highway</a>. These words fall outside the 16-letter coverage table.</p>
+<h3><a href="single-right.html">One R in a rule of length n</a></h3>
+<p>With one R in the penultimate position, the ant follows the same 20-edge drawing from blank for every checked length from 7 to 26. The period there is 56n − 52. <a href="single-right.html#classification">Three proved exceptions at later lengths</a> show why that formula needs a qualification. Compare <a href="single-right.html#three-590">three different 590-move blocks</a> and the shorter periods found from prepared starts.</p>
+</div></section>
+<section id="reports"><h2>Where are the proofs for a given length?</h2><div>
+<p>Use <a href="coverage.html#lookup">rule coverage</a> for a specific word. The sheets below revisit earlier reports. Together with the catalogue and other certificates, they settle every reported highway in the reviewed inventory through fifteen letters. Many other words remain open.</p>
+<ul>
+<li><a href="short-proof-index.html">1–8 letters</a> · The primitive short highways and their repeated spellings.</li>
+<li><a href="nine.html">9 letters</a> · Seven late highways.</li>
+<li><a href="ten.html">10 letters</a> · Fourteen traces, including a period of 1,772.</li>
+<li><a href="eleven.html">11–12 letters</a> · The four reports that completed the earlier inventory through length 12. <a href="sweep.html#seven">Three further eleven-letter proofs</a> came from the later sweep.</li>
+<li><a href="thirteen.html">13 letters</a> · 303 replays on 98 drawings.</li>
+<li><a href="fourteen.html">14 letters</a> · 619 replays on 177 drawings, with a <a href="fourteen.html#pilot">36-rule pilot</a>.</li>
+<li><a href="fifteen.html">15 letters</a> · 1,174 replays, including a <a href="fifteen.html#LLRLRRLRRRLLLLL">34,911,892-move period</a> that advances by 312 repeats of its drawing.</li>
+<li><a href="coverage.html#by-length">16 letters</a> · All 2,219 remaining reports in this inventory are at this length.</li>
+</ul>
+</div></section>
+<section id="limits"><h2>What if the path keeps growing?</h2><div>
+<p><a href="sweep.html#squares">Expanding squares</a> show how a walk can escape every finite region while ruling out a highway. Another possibility is a walk that returns to its start indefinitely, such as <a href="coverage.html#LLRR"><code>LLRR</code></a>.</p>
+<p>For questions about long waits and the rate of discovery, visit the <a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>. For proofs and the limits of what they establish, see <a href="https://github.com/lcww1/turmite-lean#growth-of-the-visited-region">TurmiteLean’s growth results</a>.</p>
+</div></section>
+</main><!-- foot --><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer><!-- /foot --></body></html>

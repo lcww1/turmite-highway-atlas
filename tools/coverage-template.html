@@ -3,13 +3,16 @@
 <title>Rule coverage · Turmite Highway Atlas</title>
 <meta name="description" content="Highway proofs, reports, exclusions and search horizons for every L-first blank-start rule of lengths one through sixteen.">
 <link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="coverage.css">
-<script defer src="data/coverage/fields.js"></script><script defer src="data/coverage/references.js?v=8t"></script><script defer src="coverage.js?v=8t"></script></head>
-<body><header><div class="wrap mast"><a href="index.html">Turmite Highway Atlas</a><nav><a href="index.html#catalogue">Rules</a><a href="shapes.html">Shapes</a></nav></div></header>
-<main class="wrap coverage"><h1>Rule coverage</h1>
-<p>All 65,535 L-first words of lengths 1–16 start on the same blank lattice, facing north. A highway has a repeating head path with a nonzero displacement. Each literal spelling counts once. <strong>6,256 have proved highways</strong> and <strong>3,740 have proofs excluding a highway</strong>.</p>
+<script defer src="data/coverage/fields.js"></script><script defer src="data/coverage/references.js?v=8t"></script><script defer src="coverage.js?v=guide15"></script><link rel="stylesheet" href="navigation.css"></head>
+<body><!-- MAST -->
+<main id="main" class="wrap coverage"><h1>Rule coverage</h1>
+<p>Every word of 1–16 letters beginning with L has a record here. These 65,535 words start with one ant facing north on a blank grid. Each spelling counts once. A proof of a highway establishes that the path eventually repeats forever with a fixed nonzero shift.</p>
+<p><strong>6,256 proved highways</strong> include 3,560 illustrated rules. Another <strong>3,740 words</strong> have proofs ruling out a highway. The remaining rows separate reports awaiting proof from finite searches.</p>
+<p id="jump" hidden><a href="#lookup">Look up a word</a> · <a href="#browse-rules">Filter by length or evidence</a> · <a href="coverage-notes.html">Read the evidence guide</a></p>
+<details class="updates"><summary>Proof sheets and recent changes</summary>
 <p>Through fifteen letters, 4,357 words have a proved highway, 1,873 have exclusions and 26,537 remain open. See <a href="fifteen.html">1,174 fifteen-letter replays</a>, <a href="fourteen.html">619 fourteen-letter replays</a> and <a href="thirteen.html">303 thirteen-letter replays</a>. The <a href="sweep.html">Field Atlas follow-ups</a> add seven direct proofs, two repeats and four exclusions in this range. See the <a href="nine.html">nine-letter</a>, <a href="ten.html">ten-letter</a> and <a href="eleven.html">eleven-letter</a> replays with exact onset clocks.</p>
 <p>The <a href="sweep.html#squares">sixteen-letter square proof</a> settles a previously open case. <a href="coverage.html#LRLLLLLLLLLLLLRL">Inspect the record</a> or <a href="sweep.html#entry">explore the separate 35-letter trials</a>.</p>
-<p id="jump" hidden><a href="#lookup">Look up a rule or filter by evidence</a></p>
+</details>
 <section aria-labelledby="by-length"><h2 id="by-length">Evidence by rule length</h2>
 <p>The first four highway columns count proved paths. A reported highway awaits a propagation proof in the reviewed sources. A finite search leaves the long-term outcome open.</p>
 <p class="scroll-hint">Scroll across to see all evidence columns.</p>
@@ -21,8 +24,8 @@
 <section id="explorer" hidden aria-labelledby="lookup"><h2 id="lookup">Find a rule</h2>
 <form id="rule-form"><label>Exact L-first word <input id="word" type="search" autocomplete="off" spellcheck="false" maxlength="32" placeholder="e.g. LLRLRL"></label><button>Look up</button></form>
 <p id="feedback" role="status"></p><article id="record" hidden aria-live="polite"></article>
-<h2>Browse rules</h2><div class="filters"><label>Length <select id="length"></select></label><label>Evidence <select id="status"></select></label></div>
+<h2 id="browse-rules">Browse rules</h2><div class="filters"><label>Length <select id="length"></select></label><label>Evidence <select id="status"></select></label></div>
 <p id="results-count" role="status"></p><ul id="results"></ul>
 <div class="page-controls"><button id="back" type="button">Previous</button><button id="next" type="button">Next</button></div></section>
 <noscript><p>The full rule table is available above as a CSV. Open it to look up individual words.</p></noscript>
-</main></body></html>
+</main><!-- FOOT --></body></html>

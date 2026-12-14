@@ -102,7 +102,7 @@ def verify(tmp):
 <p>Each open circle marks the starting position. The orange dot marks the translated endpoint. North is up. The 14 rules use {len({r['shape_id'] for r in entries})} distinct drawings. Links identify matches to the v1.15.0 index or the nine-letter sheet. An unmatched diagram here carries no priority claim.</p>
 <div class="drawing-grid">{''.join(items)}</div>
 <p><a href="data/ten/certificates.csv">All certificates and digests</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/v1.16.0/METHODS.md#ten-letter-reports">Reproduction</a> · <a href="nine.html">Nine-letter reports</a></p>"""
-    return document("Ten-letter reports", '<a href="coverage.html">Coverage</a><a href="shapes.html">Shapes</a>', body)
+    return document("Ten-letter reports", "Studies", body)
 
 
 if __name__=="__main__":

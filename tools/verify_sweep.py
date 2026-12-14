@@ -256,7 +256,7 @@ def build():
 <p><a href="{LIVE}two-trillion/#square">Compare the four square plans</a> · <a href="{LIVE}two-trillion/#entry">Can a near match predict entry?</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/tree/main/data/sweep">Reproduction guide</a></p>'''
     files[ROOT / "sweep.html"] = document(
         "Highways and expanding squares",
-        '<a href="coverage.html">Coverage</a><a href="short-proof-index.html">Short highways</a>',
+        "Studies",
         body,
     )
     return files

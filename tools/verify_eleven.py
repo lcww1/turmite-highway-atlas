@@ -107,7 +107,7 @@ def check(tmp):
 <p>North is up. The open circle starts a full period and the orange dot marks its end. The 236- and 276-move walks share the same 20-edge drawing. All three drawings have earlier examples. The numbered turn files are reconstructions from the published rules.</p>
 <div class="drawing-grid">{''.join(items)}</div>
 <p>All three archived assignment maps agree. The individual volunteer pages were unavailable during the checks. <a href="data/eleven/certificates.csv">Certificates and digests</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/v1.18.0/SOURCES.md#eleven-letter-reports">Archived sources</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/v1.18.0/METHODS.md#eleven-letter-reports">Reproduction</a></p>"""
-    return document("Eleven-letter reports",'<a href="coverage.html">Coverage</a><a href="shapes.html">Shapes</a>',body)
+    return document("Eleven-letter reports","Studies",body)
 
 
 if __name__=="__main__":

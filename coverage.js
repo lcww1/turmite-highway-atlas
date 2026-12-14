@@ -203,7 +203,7 @@ async function lookup(word) {
 }
 
 function openHash() {
-    if (location.hash === "#lookup" || location.hash === "#by-length") return;
+    if (["#lookup", "#by-length", "#main", "#browse-rules"].includes(location.hash)) return;
     if (location.hash.length > 1) lookup(location.hash.slice(1).toUpperCase());
     else { ++lookupVersion; get("record").hidden = true; get("feedback").textContent = ""; get("word").value = ""; }
 }

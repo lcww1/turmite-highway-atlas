@@ -1,31 +1,120 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Turmite Highway Atlas</title>
-<meta name="description" content="Exact onset times, illustrated paths and prior reports for 3,560 proved blank-start turmite highways.">
-<link rel="stylesheet" href="atlas.css"><script defer src="data/atlas.js"></script><script defer src="data/shape-map.js"></script><script defer src="atlas.js?v=8t"></script>
+<meta name="description" content="Which turning rules lead to a path that repeats forever? Explore proved turmite highways, their geometry, and the evidence for every L-first rule through 16 letters.">
+<link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="navigation.css"><link rel="stylesheet" href="discovery.css">
+<script defer src="example.js"></script><script defer src="data/atlas.js?v=14"></script><script defer src="data/shape-map.js?v=14"></script><script defer src="atlas.js?v=guide1"></script>
 </head>
 <body>
-<header><div class="wrap mast"><a href="./">Turmite research</a><nav><a href="#catalogue">Rules</a><a href="shapes.html">Shapes</a><a href="coverage.html">Coverage</a><a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/METHODS.md">Methods</a><a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></nav></div></header>
-<main class="wrap">
-<section class="intro"><h1>Highway atlas</h1><p>One ant starts on a blank lattice. These <strong>3,560 rules</strong> eventually build a path that repeats forever, shifted by a fixed number of cells on every period. <a href="shapes.html">Browse the 257 drawings by shape</a> or <a href="short-proof-index.html">explore all 49 primitive short highways</a>. <a href="sweep.html">Seven later highways</a> have their own proof sheet, including the 1,940-move path. <a href="sweep.html#entry">Search 384 entry trials</a> or <a href="sweep.html#family">build a family of highways</a>. <a href="shapes/6ca95678eb8ebcc43639.html#crossings">Compare 268, 288 and 620 moves</a>. <a href="shapes.html?set=13#browse">Browse 72 additions from length thirteen</a> and <a href="shapes.html?set=14#browse">111 from length fourteen</a>. See the <a href="nine.html">nine-letter</a>, <a href="ten.html">ten-letter</a> and <a href="eleven.html">eleven-letter</a> proof sheets. <a href="thirteen.html">Explore 303 thirteen-letter replays</a>, <a href="fourteen.html">619 fourteen-letter replays</a> and <a href="fifteen.html">1,174 fifteen-letter replays</a>. <a href="llrlrl.html">Compare two period-220 highways for LLRLRL</a>. <a href="single-right.html">Explore lengths 17 through 26</a>.</p></section>
-<noscript><p>Browse the illustrated <a href="https://github.com/lcww1/turmite-highway-atlas/tree/main/catalogue">Markdown catalogue</a>.</p></noscript>
-<section id="specimen" aria-labelledby="rule-name">
-<div class="rule-top"><div><div class="category" id="collection"></div><h2 id="rule-name"></h2></div><a id="permalink" href="#specimen">Rule record ↗</a></div>
+<!-- mast --><a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="studies.html">Studies</a><a href="guide.html">Guide</a></nav></div></header><!-- /mast -->
+<main id="main" class="wrap home">
+<section class="welcome" aria-labelledby="opening">
+<div class="mission">
+<p class="rubric">Generalised Langton’s ants</p>
+<h1 id="opening">When does a walk become a highway?</h1>
+<p>A turmite is an ant on a square grid. It turns left or right according to the colour underfoot, changes that colour and steps forward.</p>
+<p>A <strong>highway</strong> begins when the path repeats forever, shifting by a fixed distance and direction each time. This atlas shows which rules produce highways from a blank grid, when they start and how we know they last.</p>
+<div class="actions"><a class="primary" href="#catalogue">Browse rules <span aria-hidden="true">↓</span></a><a href="guide.html">How to read a record <span aria-hidden="true">→</span></a></div>
+</div>
+<figure class="demo">
+<div class="plot">
+<svg viewBox="0 0 600 384" role="img" aria-labelledby="lr-title lr-desc">
+<title id="lr-title">The LR walk from a blank grid</title>
+<desc id="lr-desc">The teal path wanders near the start. After 9,976 moves a highway in orange runs two cells east and two south every 104 moves.</desc>
+<image href="images/langton-start.svg" width="600" height="384"/>
+<defs><path id="one-repeat" d="M0 0h1v1h1v1h-1v1h1v-1h-1v-1h1v-1h1v1h1v-1h-1v1h-1v-1h-1v1h1v-1h1v1h1v1h1v-1h-1v1h-1v1h-1v-1h1v1h1v-1h-1v1h-1v1h1v1h1v-1h-1v1h-1v-1h1v1h1v1h1v-1h-1v1h-1v1h1v-1h-1v-1h1v1h-1v1h-1v1h1v-1h-1v-1h-1v-1h1v-1h-1v-1h1v1h-1v1h1v1h-1v1h1v-1h-1v-1h1v-1h-1v-1h-1v-1h1v-1h1v1"/></defs>
+<g transform="translate(300 96) scale(6)" fill="none" stroke="#bb431a" stroke-linecap="round" stroke-linejoin="round" stroke-width=".57" id="repeats">
+<use href="#one-repeat" x="0" y="0"/>
+<use href="#one-repeat" x="2" y="2"/>
+<use href="#one-repeat" x="4" y="4"/>
+<use href="#one-repeat" x="6" y="6"/>
+<use href="#one-repeat" x="8" y="8"/>
+<use href="#one-repeat" x="10" y="10"/>
+<use href="#one-repeat" x="12" y="12"/>
+<use href="#one-repeat" x="14" y="14"/>
+<use href="#one-repeat" x="16" y="16"/>
+<use href="#one-repeat" x="18" y="18"/>
+<use href="#one-repeat" x="20" y="20"/>
+<use href="#one-repeat" x="22" y="22"/>
+<use href="#one-repeat" x="24" y="24"/>
+<use href="#one-repeat" x="26" y="26"/>
+<use href="#one-repeat" x="28" y="28"/>
+<use href="#one-repeat" x="30" y="30"/>
+<use href="#one-repeat" x="32" y="32"/>
+<use href="#one-repeat" x="34" y="34"/>
+<use href="#one-repeat" x="36" y="36"/>
+<use href="#one-repeat" x="38" y="38"/>
+</g>
+<path d="M300 96L360 36H388" stroke="#79301c" fill="none" stroke-width="1.4"/>
+<circle cx="300" cy="96" r="5" stroke="#bc431a" stroke-width="2.8" fill="white"/>
+<text x="398" y="39" fill="#82361b" font-size="17" font-weight="600">Highway begins</text>
+<text x="398" y="62" fill="#82361b" font-size="16">Move 9,976</text>
+<circle cx="216" cy="156" r="5.5" fill="#fcfbf7" stroke="#123c40" stroke-width="2.8"/>
+<circle id="ant" cx="540" cy="336" r="6" fill="#c44b21" stroke="#fffaf0" stroke-width="2"/>
+<g transform="translate(27 312)" font-size="16" font-weight="600" fill="#1d4544">
+<path d="M0 0H23" stroke="#14555a" stroke-width="4"/><text x="34" y="5">Initial walk</text>
+<path d="M0 27H23" stroke="#bb431a" stroke-width="4"/><text x="34" y="32">Repeating path</text>
+</g>
+</svg>
+</div>
+<figcaption>
+<div class="example-name"><a href="#LR">Langton’s ant · LR <span aria-hidden="true">↗</span></a><span id="move-total">12,056 moves</span></div>
+<p>Once the highway begins, every 104 moves take the ant two cells east and two south.</p>
+<div id="repeat-controls" hidden>
+<label for="periods">Repeats</label><input type="range" id="periods" min="0" max="20" value="20" step="1"><output for="periods" id="repeat-total">20</output>
+</div>
+</figcaption>
+</figure>
+</section>
+<section aria-label="Ways to explore the atlas" class="routes">
+<a href="#catalogue"><span class="rubric">Rule catalogue</span><strong>3,560 illustrated rules</strong><span>Find a turning word, see its path and download the moves in one period.</span></a>
+<a href="shapes.html"><span class="rubric">Drawing index</span><strong>257 drawings</strong><span>Compare 404 ways of travelling along the edges of these repeating paths.</span></a>
+<a href="coverage.html"><span class="rubric">Rule coverage</span><strong>65,535 starting rules</strong><span>Check every L-first word up to 16 letters. The 6,256 proved highways include all the illustrated rules.</span></a>
+</section>
+<section class="home-studies" aria-labelledby="study-title">
+<div class="subhead"><h2 id="study-title">Questions to explore</h2><a href="studies.html">All studies <span aria-hidden="true">→</span></a></div>
+<div class="questions">
+<a href="short-proof-index.html"><span>Short rules</span>What can eight letters do?</a>
+<a href="fifteen.html#LLRLRRLRRRLLLLL"><span>Long periods</span>What takes 34,911,892 moves to repeat?</a>
+<a href="sweep.html#family"><span>Starting colours</span>Can one rule have infinitely many highways?</a>
+</div>
+</section>
+<noscript><p>Find a rule in the <a href="https://github.com/lcww1/turmite-highway-atlas/tree/main/catalogue">illustrated catalogue on GitHub</a>. The search and individual rule viewer below require JavaScript.</p></noscript>
+<section id="specimen" hidden tabindex="-1" aria-labelledby="rule-name">
+<div class="subnav"><a href="#catalogue">← Rules</a><a href="guide.html#clocks">Reading the plate</a><a id="evidence-link">Coverage</a></div>
+<div class="rule-top"><div><div class="category" id="collection"></div><h2 id="rule-name"></h2></div><a id="permalink" href="#specimen">GitHub record ↗</a></div>
 <div class="plate"><a id="full-plate" aria-label="Open full-size highway plate"><img id="plate" alt="Highway path" width="1000" height="470"></a></div>
-<p class="caption">Orange marks one complete period. Each panel follows the head from the open circle to the filled circle.</p>
+<p class="caption">The left panel follows twelve repeats. The right enlarges one period in orange. Each path runs from the open circle to the solid dot.</p>
 <div class="metrics" id="metrics"></div>
 <div class="notes"><div><h3>Rule determination</h3><strong id="prior-title"></strong><p id="prior-note"></p><p class="sources" id="prior-links"></p></div><div><h3>Highway geometry</h3><dl class="status-pair"><dt>Drawing</dt><dd id="shape-title"></dd><dt>Traversal</dt><dd id="order-title"></dd></dl><p id="shape"></p><p class="sources"><a id="shape-page">Explore this drawing and its traversals</a></p></div><div><h3>Proof and trace</h3><p id="proof-note"></p><p class="sources"><a id="trace">Download period CSV</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/METHODS.md">Check the proof</a></p></div></div>
 </section>
-<section id="catalogue"><div class="catalogue-title"><h2>Rule catalogue</h2><a href="data/highways.csv" download>Download CSV ↓</a></div>
+<section id="catalogue" tabindex="-1"><div class="catalogue-title"><h2>Rule catalogue</h2><a href="data/highways.csv" download>Download CSV ↓</a></div>
+<p class="scope">Search the 3,560 illustrated rules. On successive visits to a cell, L means turn left and R means turn right. Select a word to open its record. The <a href="coverage.html#lookup">coverage table</a> also includes words without illustrations.</p>
+<div class="quick-examples">Try <a href="#LR">LR</a> · <a href="#LLRLLR">LLRLLR</a> · <a href="#LLRLRRLR">LLRLRRLR</a> · <a href="#LLRLLLLRLLRLLRRR">LLRLLLLRLLRLLRRR</a></div>
+<form id="catalogue-search"><label for="search">Find a rule</label><div class="exact">
+<input id="search" type="search" placeholder="Type part or all of an L/R word" autocomplete="off" spellcheck="false" autocapitalize="characters">
+<button type="submit">Open exact word</button><button type="reset">Clear</button>
+</div><p id="search-feedback" role="status"></p></form>
+<details class="updates" id="assessments"><summary>Filter by prior reports, drawing or traversal</summary>
 <p class="results-note">All <a href="?view=determinations#catalogue">29 apparently novel rule determinations</a> have an earlier drawing. <a href="?view=traversals#catalogue">Twelve of their ordered traversals</a> still appear new in the reviewed sources.</p>
 <p class="filter-note">A drawing records which lattice edges the highway covers. A traversal also records the order of moves. <a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SHAPES.md">See the shape comparisons</a>.</p>
-<div class="controls"><label>Find a rule<input id="search" type="search" placeholder="Enter an L/R word" autocomplete="off" spellcheck="false"></label><label>Rule determination<select id="priority"><option value="">All determinations</option><option>Apparently novel</option><option>Previously reported</option><option>Previously reported family</option><option>Repetition of a reported rule</option><option>Earlier escape flag</option></select></label><label>Drawing<select id="shape-filter"><option value="">All drawings</option><option>Earlier footprint</option><option>In v1.21.0 · priority open</option><option>In v1.24.0 · priority open</option><option>Apparently new footprint</option><option>Earlier rule report</option><option>Unassessed</option></select></label><label>Traversal<select id="traversal-filter"><option value="">All traversals</option><option>Earlier traversal</option><option>Archived in v1.21.0</option><option>Archived in v1.24.0</option><option>First archived here in reviewed sources</option><option>Apparently new traversal</option><option>Earlier rule report</option><option>Unassessed</option></select></label><label>Sort by<select id="order"><option value="late">Latest onset first</option><option value="early">Earliest onset first</option><option value="period">Longest period first</option><option value="word">Word length, then A–Z</option></select></label></div>
+<div class="controls"><label>Rule determination<select id="priority"><option value="">All determinations</option><option>Apparently novel</option><option>Previously reported</option><option>Previously reported family</option><option>Repetition of a reported rule</option><option>Earlier escape flag</option></select></label><label>Drawing<select id="shape-filter"><option value="">All drawings</option><option>Earlier footprint</option><option>In v1.21.0 · priority open</option><option>In v1.24.0 · priority open</option><option>Apparently new footprint</option><option>Earlier rule report</option><option>Unassessed</option></select></label><label>Traversal<select id="traversal-filter"><option value="">All traversals</option><option>Earlier traversal</option><option>Archived in v1.21.0</option><option>Archived in v1.24.0</option><option>First archived here in reviewed sources</option><option>Apparently new traversal</option><option>Earlier rule report</option><option>Unassessed</option></select></label></div></details>
+<div class="sort-row"><label>Sort by<select id="order"><option value="late">Latest onset first</option><option value="early">Earliest onset first</option><option value="period">Longest period first</option><option value="word">Word length, then A–Z</option></select></label><p id="count" class="count" aria-live="polite"></p></div>
 <p id="later-record" hidden></p>
-<p id="count" class="count" aria-live="polite"></p>
-<div class="scroller"><table><thead><tr><th>Literal rule</th><th>Path onset</th><th>Period</th><th>Drift (E, N)</th><th>Rule determination</th><th>Drawing</th><th>Traversal</th></tr></thead><tbody id="list"></tbody></table></div>
+
+<div class="scroller" tabindex="0" role="region" aria-label="Illustrated rules"><table><thead><tr><th>Rule</th><th>Path onset</th><th>Period</th><th>Drift (E, N)</th><th>Rule determination</th><th>Drawing</th><th>Traversal</th></tr></thead><tbody id="list"></tbody></table></div>
 <div class="pager"><button id="previous" type="button">← Previous</button><span id="page"></span><button id="next" type="button">Next →</button></div>
 </section>
-</main><footer><div class="wrap">12 December 2026 · Blank start, one north-facing ant · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources and attribution</a></div></footer>
+
+</main><!-- foot --><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer><!-- /foot -->
 </body></html>

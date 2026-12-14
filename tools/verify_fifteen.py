@@ -90,7 +90,7 @@ def page(items,rows,summary):
 <p>All 36 passed, then all 1,138 follow-ups passed the same numbered, literal and independent forward checks. Langton’s Ant Project volunteers had already reported the highways. Counts of distinct drawings and orders describe this sheet alone.</p>
 <p><a href="data/fifteen/certificates.csv">Certificates and timings</a> · <a href="data/fifteen/evidence.zip">Traces, windows and compact read streams (ZIP)</a> · <a href="data/coverage/evidence/assignments.csv">Volunteer assignments</a> · <a href="data/coverage/evidence/descriptors.csv">Highway descriptors</a> · <a href="tools/verify_fifteen.py">Checker</a></p>
 <script id="paths13" type="application/json">{json.dumps(items,separators=(',',':'))}</script><script src="data/shape-map.js"></script><script src="thirteen.js"></script>"""
-    return document("Fifteen-letter reports",'<a href="coverage.html">Coverage</a><a href="shapes.html">Shapes</a>',body)
+    return document("Fifteen-letter reports","Studies",body)
 
 
 if __name__=="__main__":

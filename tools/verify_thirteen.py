@@ -53,7 +53,7 @@ def page(items, rows):
 <p>We tested 18 evenly spaced ranks and six extreme cases first. All 24 passed, then all 279 remaining cases passed. Each result includes a numbered replay, a literal propagation check and an independent forward walk. The 148,626 departures are available below. The volunteer reports already identify the highways. Distinct drawings here count within this sheet and imply no priority claim.</p>
 <p><a href="data/thirteen/certificates.csv">Certificates and timings</a> · <a href="data/thirteen/evidence.zip">All traces, onset windows and numbered turns (ZIP)</a> · <a href="data/coverage/evidence/assignments.csv">Volunteer assignments</a> · <a href="data/coverage/evidence/descriptors.csv">Highway descriptors</a> · <a href="tools/verify_thirteen.py">Checker</a></p>
 <script id="paths13" type="application/json">{json.dumps(items,separators=(',',':'))}</script><script src="data/shape-map.js"></script><script src="thirteen.js"></script>"""
-    return document("Thirteen-letter reports",'<a href="coverage.html">Coverage</a><a href="shapes.html">Shapes</a>',body)
+    return document("Thirteen-letter reports","Studies",body)
 
 
 if __name__=="__main__":

@@ -86,7 +86,7 @@ def verify(tmp):
 <p>Each diagram shows a single period from the first repeating full event, north up. The open circle marks the start and the orange dot marks the end. The source rows establish an earlier report of each rule. They do not contain the ordered turns. We make no claim of a new shape or traversal.</p>
 <div class="drawing-grid">{''.join(items)}</div>
 <p><a href="data/nine/certificates.csv">All certificates and digests</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/v1.13.0/METHODS.md#nine-letter-reports">Reproduction</a></p>"""
-    return document("Seven late highways", '<a href="coverage.html">Coverage</a><a href="shapes.html">Shapes</a>', body)
+    return document("Seven late highways", "Studies", body)
 
 
 if __name__ == "__main__":

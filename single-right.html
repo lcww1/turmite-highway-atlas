@@ -1,8 +1,11 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lengths 17 through 26 · Turmite Highway Atlas</title><link rel="stylesheet" href="atlas.css"></head>
-<body><header><div class="wrap mast"><a href="index.html">Turmite Highway Atlas</a><nav><a href="shapes.html">Shapes</a><a href="coverage.html">Coverage</a></nav></div></header>
-<main class="wrap shape-index"><p class="breadcrumb">Research supplement · <a href="shapes/91bc7006e78512e53b53.html#single-right">Explore all twenty lengths</a></p>
+<title>Lengths 17 through 26 · Turmite Highway Atlas</title><link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="navigation.css"></head>
+<body><a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="studies.html" aria-current="page">Studies</a><a href="guide.html">Guide</a></nav></div></header>
+<main id="main" class="wrap shape-index"><p class="breadcrumb">Research supplement · <a href="shapes/91bc7006e78512e53b53.html#single-right">Explore all twenty lengths</a></p>
 <h1>One rule, two periods</h1>
 <p>At length 26 the blank-start highway has least period <strong>1,404 moves</strong>. Starting with 27 coloured cells it can repeat in <strong>702 moves</strong>. The two walks cover the same 20-edge drawing up to a lattice symmetry.</p>
 <p>Only the penultimate colour turns the ant right. From lengths 7 through 26, twenty consecutive blank starts now satisfy <strong>56<i>n</i> − 52</strong>. The last ten lengths sit outside the <a href="coverage.html">length 1–16 survey</a>.</p>
@@ -85,5 +88,12 @@
 <p><a href="data/single-right/extended/17/trace.csv">Physical period</a> · <a href="data/single-right/extended/17/window.csv">Onset window</a> · <a href="data/single-right/extended/17/snapshot.zip">Full snapshot</a> · <a href="data/single-right/extended/17/frame.txt">Bounds</a> · <a href="data/single-right/extended/17/Check17.lean">Lean driver</a> · <a href="data/single-right/extended/17/check.txt">Result</a></p></section>
 <h2>Evidence and priority</h2>
 <p>The <a href="https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=1572863&amp;fields=1023">length-21 highway</a> appears in the June 2023 assignment map. The blank-start determinations and ordered cycles at lengths 17–20 and 22–26 appear new in the sources reviewed. The <a href="https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=11&amp;fields=1023">drawing was reported in 2019</a>. The live volunteer pages for lengths 21–24 were unavailable on 13 December 2026. For lengths 25 and 26 we also checked the live volunteer pages on 14 December 2026. Both record 133,333,336 iterations with no assigned highway, well before the observed path onsets. The review includes archived maps, descriptors, histograms and turn sequences.</p>
-<p>Two independent programs replayed each blank trajectory. Lean verifies the propagation and least-period theorems given an entrance. Its executable checker accepted each recorded entrance. The long prefixes are computational results. Universal reachability from blank remains open.</p>
-<p><a href="data/single-right/extended/certificates.json">Certificates and source review</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/v1.26.0/METHODS.md#lengths-25-and-26">Reproduce the checks</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/v1.26.0/SOURCES.md#lengths-25-and-26">Prior work</a></p></main></body></html>
+<p>Two independent programs replayed each blank trajectory. Lean verifies the propagation and least-period theorems given an entrance. Its executable checker accepted each recorded entrance. The long prefixes in this atlas comparison are computational results.</p>
+<h2 id="classification">Where does the blank-start formula fail?</h2>
+<p>The atlas checks lengths 7–26. A <a href="https://github.com/lcww1/turmite-lean/pull/1">TurmiteLean research draft</a> proves that at 65, 143 and 283 the least period from blank is <strong>80<i>n</i> − 68</strong>. For every <i>n</i> ≥ 690 it proves <strong>56<i>n</i> − 52</strong>. The <a href="https://github.com/lcww1/turmite-lean/blob/fb5c575b6fb1be60aa7c7bc6759cefde8232d826/docs/single_right_finite.md">14 December proof and audit</a> leave 608 lengths to check in Lean before the list of exceptions is exhaustive. The finite-seed construction still applies at the exceptional lengths.</p>
+<p><a href="data/single-right/extended/certificates.json">Certificates and source review</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/v1.26.0/METHODS.md#lengths-25-and-26">Reproduce the checks</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/v1.26.0/SOURCES.md#lengths-25-and-26">Prior work</a></p></main><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer></body></html>

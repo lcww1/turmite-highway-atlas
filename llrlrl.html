@@ -23,10 +23,14 @@ small,.foot{display:block;font-size:14px;color:#47625f}small{max-width:850px}
 .notes{margin-top:25px;padding-top:16px;border-top:2px solid #296367}.notes p{margin:0 0 14px}.foot{margin:20px 0 38px;border-top:1px solid #b4c4bc;padding-top:14px}
 @media(max-width:680px){.panels,.notes{gap:12px}.notes{grid-template-columns:1fr}article h2{font-size:clamp(16px,4.2vw,23px)}.output{display:block}.output span{display:block;font-size:12px}.controls label{width:100%}#mark{flex:1}output{font-size:19px}.lead{font-size:16px}nav a{font-size:16px}.kicker{margin-top:20px}.foot{overflow-wrap:anywhere}}
 </style>
-</head>
+<link rel="stylesheet" href="navigation.css"></head>
 <body>
-<nav><a href="index.html#LLRLRL">Turmite Highway Atlas</a><a href="data/traces/LLRLRL.csv" download>Period CSV ↓</a></nav>
-<main>
+<!-- mast --><a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="studies.html" aria-current="page">Studies</a><a href="guide.html">Guide</a></nav></div></header><!-- /mast -->
+<nav aria-label="Rule links"><a href="index.html#LLRLRL">← LLRLRL record</a><a href="data/traces/LLRLRL.csv" download>Period CSV ↓</a></nav>
+<main id="main">
 <p class="kicker">LLRLRL &nbsp; / &nbsp; PERIOD 220</p>
 <h1>One rule, two highways</h1>
 <p class="lead">From a blank grid the ant enters a permanent colour cycle after <strong>1,076,356,750 moves</strong>. The prepared example in Figure 14 of Gajardo, Lutfalla and Rao also takes 220 moves. Six consecutive reads distinguish the two.</p>
@@ -113,4 +117,9 @@ el("mark").onclick=()=>render(104);
 el("cut").onclick=()=>render(170);
 render(104);
 </script>
-</body></html>
+<!-- foot --><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer><!-- /foot --></body></html>

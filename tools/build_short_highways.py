@@ -90,7 +90,7 @@ def build(checkout):
 <div id="short-grid" class="drawing-grid">{"".join(cards)}</div>
 <h2>Six repeated spellings</h2><p>The atlas also illustrates six repeated words through length eight. Their paths agree with those of their shorter roots. Each has its own rule card.</p>
 <div class="member-list">{extras}</div><script src="short-proof-index.js"></script>'''
-    html = document("Short highways", '<a href="shapes.html">Shapes</a><a href="coverage.html">Coverage</a>', body)
+    html = document("Short highways", "Studies", body)
     md = ["# Short highways", "", intro, "", "[Browse all plates](https://lcww1.github.io/turmite-highway-atlas/short-proof-index.html) · [Coverage](https://lcww1.github.io/turmite-highway-atlas/coverage.html)", "",
           "| Rule | Period | Drift (E, N) | Path onset | Pose onset | Full event | Field Atlas |",
           "|---|---:|---|---:|---:|---:|---|", *rows, "", "## Six repeated spellings", "",

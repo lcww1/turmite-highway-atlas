@@ -1,5 +1,6 @@
 """Build the blank-start rule coverage index from the archived evidence, or verify it offline."""
 import argparse
+from atlas_navigation import mast, foot
 import csv
 import gzip
 import io
@@ -278,6 +279,7 @@ def products(rows):
     def render_row(r):
         return "<tr><th scope=\"row\">" + str(r["length"]) + "</th>" + "".join(f"<td>{v:,}</td>" for k, v in r.items() if k != "length") + "</tr>"
     template = (ROOT / "tools/coverage-template.html").read_text()
+    template = template.replace("<!-- MAST -->", mast("Coverage")).replace("<!-- FOOT -->", foot())
     files["coverage.html"] = template.replace("<!-- LENGTH_ROWS -->", "\n".join(map(render_row, counts[:-1]))).replace(
         "<!-- TOTAL_ROW -->", render_row(counts[-1]))
     return files
