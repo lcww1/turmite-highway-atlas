@@ -265,8 +265,13 @@ def build():
     sections = {}
     old_set,new_set = expansion(13),expansion(14)
     latest = expansion(15)
-    added = {**old_set, **new_set, **latest}
-    assert len(added)==len(old_set)+len(new_set)+len(latest)
+    final_set = expansion(16)
+    added = {**old_set, **new_set, **latest, **final_set}
+    assert len(added)==len(old_set)+len(new_set)+len(latest)+len(final_set)
+    sheet16 = defaultdict(list)
+    for report in read_rows(DATA/"sixteen/certificates.csv"):
+        sheet16[report["shape_id"]].append(report)
+    assert len(sheet16)==434 and set(sheet16)<=set(groups)
     for sid, g in groups.items():
         rep, rules = g["rep"], g["rules"]
         url = "shapes/" + sid[:20] + ".html"
@@ -280,6 +285,8 @@ def build():
             category = "next-shared" if matches else "next"
         elif sid in latest:
             category = "15-shared" if matches else "15"
+        elif sid in final_set:
+            category = "16"
         periods = sorted({int(r["least_period"]) for r in rules})
         nt = len(g["traversals"])
         summaries.append(dict(shape_id=sid, representative=rep, spatial_repeat_major=g["a"], spatial_repeat_minor=g["b"],
@@ -294,9 +301,16 @@ def build():
         period_keys = " ".join(map(str, sorted(set(periods) | {w["period"] for w in g["witnesses"]})))
         words += "".join(" "+r["rule"] for r in matches)
         period_keys += "".join(" "+r["period"] for r in matches)
-        cards.append(f'<article data-set="{category}" data-words="{words}" data-periods="{period_keys}"><a href="{url}"><img loading="lazy" '
+        sheet_link = ""
+        if sid in sheet16:
+            more = sheet16[sid]
+            words += "".join(" "+r["rule"] for r in more)
+            period_keys += "".join(" "+r["period"] for r in more)
+            url16 = "sixteen.html?scope=same#"+more[0]["rule"]
+            sheet_link = '<p>'+link(url16,plural(len(more),"walk")+" on the length-16 sheet")+'</p>'
+        cards.append(f'<article data-sheet16="{int(bool(sheet_link))}" data-set="{category}" data-words="{words}" data-periods="{period_keys}"><a href="{url}"><img loading="lazy" '
                      f'src="images/{rep}.png" alt="Highway plate for {rep}" width="1000" height="470"><h2>{rep}</h2></a>'
-                     f'<p>{plural(nt,"traversal")} · {plural(len(rules),"rule")} · {g["edges"]:,} edges per repeat</p><p class="caption">{assessment(g)}</p></article>')
+                     f'<p>{plural(nt,"traversal")} · {plural(len(rules),"rule")} · {g["edges"]:,} edges per repeat</p><p class="caption">{assessment(g)}</p>{sheet_link}</article>')
         markdown.append(f'| [{rep}]({SITE}{url}) | {g["a"]}, {g["b"]} | {g["edges"]:,} | {nt:,} | {len(rules):,} | [{rep}](../{rules[0]["page"]}) |')
     memberships.sort(key=lambda r: word_order(r["rule"]))
     ntrav = len({r["traversal_id"] for r in memberships})
@@ -309,6 +323,7 @@ def build():
              +link(long_url,'Compare the 35,592- and 35,156-move highways')+'.</p>',
              '<p class="index-links">'+link("studies.html#geometry","Guided comparisons")+' · '+link("guide.html#drawings","How drawings are grouped")+' · '+link("data/shapes.csv","Drawing table (CSV)")+' · '+link("data/shape-members.csv","Rule and traversal mapping (CSV)")+'</p>',
              '<details class="updates"><summary>Drawing studies and additions by release</summary>',
+             '<p>Added in v1.33.0 · '+link("shapes.html?set=16#browse","224 drawings from 249 sixteen-letter rules")+' · '+link("shapes.html?set=sheet16#browse","All 434 drawings on the sheet")+' · '+link("shapes/08be7819ff361ee04b69.html#length16","Four walks on 38 edges")+'</p>',
              '<p>Added in v1.31.0 · '+link("shapes.html?set=15#browse","154 drawings from 174 fifteen-letter rules")+' · '+link("shapes.html?set=shared16#browse","61 also found at length sixteen")+' · '+link("shapes/28c5d3d4669e100d41ad.html#long-pair","Compare the two long 14-cell repeats")+'</p>',
              '<p>Added in v1.28.0 · '+link("shapes.html?set=14#browse","111 drawings from 132 fourteen-letter rules")+' · '+link("shapes.html?set=shared15#browse","44 also found among the fifteen-letter reports")+'</p>',
              '<p>Added in v1.25.0 · '+link("shapes.html?set=13#browse","72 drawings from 109 thirteen-letter rules")+' · '+link("shapes.html?set=shared#browse","32 also found among the fourteen-letter reports")+'</p>',
@@ -326,8 +341,8 @@ def build():
              '<p>Added in v1.5.0 · '+link("shapes/"+repmap["LLLRL"][0][:20]+".html","A fifth traversal of the 24-edge drawing")+'</p>',
              '<p>First added in v1.3.0 · '+link(new_url,"The 216- and 168-move traversals of one drawing")+'</p>',
              '</details>',
-             '<div class="shape-search" id="browse" hidden><label>Show<select id="shape-set"><option value="all">All drawings</option><option value="15">154 additions from length 15</option><option value="shared16">61 with length-16 matches</option><option value="14">111 additions from length 14</option><option value="shared15">44 with length-15 matches</option><option value="13">72 additions from length 13</option><option value="shared">32 with length-14 matches</option></select></label><label>Find an exact rule or period<input type="search" id="shape-search" autocomplete="off" placeholder="e.g. LLR or 268"></label><p id="shape-count" aria-live="polite"></p></div>',
-             '<div class="drawing-grid">'+"\n".join(cards)+'</div><script defer src="shape-search.js?v=15"></script>']
+             '<div class="shape-search" id="browse" hidden><label>Show<select id="shape-set"><option value="all">All drawings</option><option value="16">224 additions from length 16</option><option value="sheet16">All 434 on the length-16 sheet</option><option value="15">154 additions from length 15</option><option value="shared16">61 with length-16 matches</option><option value="14">111 additions from length 14</option><option value="shared15">44 with length-15 matches</option><option value="13">72 additions from length 13</option><option value="shared">32 with length-14 matches</option></select></label><label>Find an exact rule or period<input type="search" id="shape-search" autocomplete="off" placeholder="e.g. LLR or 268"></label><p id="shape-count" aria-live="polite"></p></div>',
+             '<div class="drawing-grid">'+"\n".join(cards)+'</div><script defer src="shape-search.js?v=33"></script>']
     from single_right import extension_body
     sections["single-right.html"] = document("Lengths 17 through 28",
         "Studies", extension_body())

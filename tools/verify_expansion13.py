@@ -19,7 +19,7 @@ DATA = ROOT/"data"
 
 
 def check(seeds, length=13):
-    assert length in (13,14,15)
+    assert length in (13,14,15,16)
     if length==13:
         sheet,other,edition = "thirteen","fourteen","v1.25.0"
         drawings,words,orders,steps,evidence,prior,equal = 72,109,105,117174,169,34,13
@@ -28,10 +28,13 @@ def check(seeds, length=13):
         sheet,other,edition = "fourteen","fifteen","v1.28.0"
         drawings,words,orders,steps,evidence,prior,equal = 111,132,128,153908,34,19,7
         linked,shared,matched = 81,44,42
-    else:
+    elif length==15:
         sheet,other,edition = "fifteen","sixteen","v1.31.0"
         drawings,words,orders,steps,evidence,prior,equal = 154,174,172,36041422,455,25,1
         linked,shared,matched = 125,61,51
+    else:
+        sheet,edition = "sixteen","v1.33.0"
+        drawings,words,orders,steps,evidence,prior,equal = 224,249,247,452624,50,10,0
     added = DATA/f"expansion-{length}"
     members = read_rows(added/"members.csv")
     include = {a["rule"] for a in members}
@@ -114,6 +117,13 @@ def check(seeds, length=13):
         assert digest(shape_word(t))==a["traversal_id"]
         assert draw_id(edge_pattern(t))==a["shape_id"]
         assert common_strip_match(drawn[a["shape_id"]],t)
+    if length==16:
+        assert len({r["shape_id"] for r in source.values()})==434
+        pages = (ROOT/"shapes.html").read_text()
+        assert pages.count('data-sheet16="1"')==434 and pages.count('data-set="16"')==224
+        assert all("sixteen.html#"+w in (ROOT/"shapes"/(atlas[w]["shape_id"][:20]+".html")).read_text()
+                   for w in include)
+        return
     matches = [a for a in cases(DATA/other/"certificates.csv") if a["shape_id"] in ids]
     assert len(matches)==linked and len({a["shape_id"] for a in matches})==shared
     assert sum(a["traversal_id"] in {r["traversal_id"] for r in members} for a in matches)==matched

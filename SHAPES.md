@@ -160,3 +160,7 @@ Six fourteen-letter rules share [a drawing with 76 unit edges per repeat](https:
 ## Length fifteen and the long comparison
 
 In v1.31.0 all 284 drawings from the fifteen-letter reports are represented. The [154 additions](data/expansion-15/members.csv) include 61 that recur in the next length’s proof sheet. Those matches remain separate from illustrated membership. A further sixteen-letter plate compares two diagonal walks with the same spatial shift and different edges. See the [comparison](https://lcww1.github.io/turmite-highway-atlas/shapes/28c5d3d4669e100d41ad.html#long-pair), [earlier sources](SOURCES.md#the-154-fifteen-letter-drawings) and [checks](METHODS.md#the-154-fifteen-letter-drawings).
+
+## Sixteen-letter coverage
+
+All [434 drawings from the sixteen-letter sheet](https://lcww1.github.io/turmite-highway-atlas/shapes.html?set=sheet16#browse) are represented. The [224 additions](data/expansion-16/members.csv) include 203 drawings with one rule, 18 with two, two with three and one with four. The count here concerns the 249 added rules. See [earlier comparisons](SOURCES.md#the-224-sixteen-letter-drawings) and [verification](METHODS.md#the-224-sixteen-letter-drawings).

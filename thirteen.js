@@ -115,6 +115,7 @@
   direction?.addEventListener("change",filter);
   orientation?.addEventListener("change",filter);
   query.addEventListener("input",filter);
+  if (new URLSearchParams(location.search).get("scope")==="same") scope.value="same";
   scope.addEventListener("change",filter);
   get("table13").addEventListener("click",e=>{
     if (e.target.hash && e.target.hash===location.hash) show();
