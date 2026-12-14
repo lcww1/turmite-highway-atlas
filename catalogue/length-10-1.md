@@ -14,6 +14,7 @@
 | [LLLRLLLRLR](../rules/10/LLLRLLLRLR.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLRLLLRRL](../rules/10/LLLRLLLRRL.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLRLLLRRR](../rules/10/LLLRLLLRRR.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLRLLRLLR](../rules/10/LLLRLLRLLR.md) | 59,167,953,343 | 59,167,953,627 | 288 | (-2, -2) | Previously reported | Earlier footprint | Archived in v1.16.0 |
 | [LLLRLRRRRL](../rules/10/LLLRLRRRRL.md) | 163,365 | 163,366 | 168 | (-2, -2) | Previously reported | Earlier footprint | Earlier traversal |
 | [LLLRRRLLLR](../rules/10/LLLRRRLLLR.md) | 98 | 99 | 38 | (+1, +1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRLLRLLLL](../rules/10/LLRLLRLLLL.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
@@ -34,4 +35,8 @@
 | [LLRLLRRRRR](../rules/10/LLRLLRRRRR.md) | 38 | 55 | 18 | (-1, -1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRLRLRRLL](../rules/10/LLRLRLRRLL.md) | 900,683,144 | 900,683,146 | 332 | (+2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLRRLRLLLL](../rules/10/LLRRLRLLLL.md) | 886,984,171 | 886,984,277 | 204 | (+2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LRLLLRLRLL](../rules/10/LRLLLRLRLL.md) | 13,868,369,365 | 13,868,369,366 | 248 | (-2, -2) | Previously reported | In v1.16.0 · priority open | Archived in v1.16.0 |
+| [LRLLRLRLLL](../rules/10/LRLLRLRLLL.md) | 9,843,070,163 | 9,843,070,164 | 592 | (+4, -4) | Previously reported | Earlier footprint | Earlier traversal |
 | [LRLRLRLRLR](../rules/10/LRLRLRLRLR.md) | 9,976 | 10,077 | 104 | (+2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LRLRLRLRRL](../rules/10/LRLRLRLRRL.md) | 287,240,145 | 287,240,146 | 392 | (+4, +4) | Previously reported | Earlier footprint | Earlier traversal |
+| [LRLRRRLRRR](../rules/10/LRLRRRLRRR.md) | 643,494,213 | 643,494,214 | 362 | (+1, +3) | Previously reported | Earlier footprint | Earlier traversal |

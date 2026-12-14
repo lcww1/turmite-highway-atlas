@@ -88,6 +88,29 @@ def check(seeds, length=13):
             if candidates:
                 assert witnesses[int(item["witness_line"])-2] in (same or candidates)
     assert len({r["traversal_id"] for r in members if r["same_order"]=="1"})==equal
+    check_witnesses(witnesses,drawn,seeds)
+    if length==16:
+        assert len({r["shape_id"] for r in source.values()})==434
+        pages = (ROOT/"shapes.html").read_text()
+        assert pages.count('data-sheet16="1"')==434 and pages.count('data-set="16"')==224
+        assert all("sixteen.html#"+w in (ROOT/"shapes"/(atlas[w]["shape_id"][:20]+".html")).read_text()
+                   for w in include)
+        return
+    matches = [a for a in cases(DATA/other/"certificates.csv") if a["shape_id"] in ids]
+    assert len(matches)==linked and len({a["shape_id"] for a in matches})==shared
+    assert sum(a["traversal_id"] in {r["traversal_id"] for r in members} for a in matches)==matched
+    with zipfile.ZipFile(DATA/other/"evidence.zip") as archive:
+        for a in matches:
+            w = a["rule"]
+            rows = csv.DictReader(archive.read(w+"/trace.csv").decode().splitlines())
+            t = "".join(w[int(q["read"])] for q in rows)
+            assert common_strip_match(drawn[a["shape_id"]],t)
+            assert digest(shape_word(t))==a["traversal_id"]
+            page = ROOT/"shapes"/(a["shape_id"][:20]+".html")
+            assert other+".html#"+w in page.read_text()
+
+
+def check_witnesses(witnesses,drawn,seeds):
     samples = {}
     for name in {r["source"] for r in witnesses} - {"seeds.tsv","nine/certificates.csv","ten/certificates.csv","sweep/certificates.csv"}:
         with gzip.open(DATA/"shape-review"/name,"rt") as f:
@@ -117,25 +140,6 @@ def check(seeds, length=13):
         assert digest(shape_word(t))==a["traversal_id"]
         assert draw_id(edge_pattern(t))==a["shape_id"]
         assert common_strip_match(drawn[a["shape_id"]],t)
-    if length==16:
-        assert len({r["shape_id"] for r in source.values()})==434
-        pages = (ROOT/"shapes.html").read_text()
-        assert pages.count('data-sheet16="1"')==434 and pages.count('data-set="16"')==224
-        assert all("sixteen.html#"+w in (ROOT/"shapes"/(atlas[w]["shape_id"][:20]+".html")).read_text()
-                   for w in include)
-        return
-    matches = [a for a in cases(DATA/other/"certificates.csv") if a["shape_id"] in ids]
-    assert len(matches)==linked and len({a["shape_id"] for a in matches})==shared
-    assert sum(a["traversal_id"] in {r["traversal_id"] for r in members} for a in matches)==matched
-    with zipfile.ZipFile(DATA/other/"evidence.zip") as archive:
-        for a in matches:
-            w = a["rule"]
-            rows = csv.DictReader(archive.read(w+"/trace.csv").decode().splitlines())
-            t = "".join(w[int(q["read"])] for q in rows)
-            assert common_strip_match(drawn[a["shape_id"]],t)
-            assert digest(shape_word(t))==a["traversal_id"]
-            page = ROOT/"shapes"/(a["shape_id"][:20]+".html")
-            assert other+".html#"+w in page.read_text()
 
 
 if __name__=="__main__":

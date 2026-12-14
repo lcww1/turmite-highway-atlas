@@ -24,6 +24,7 @@
 | [LLLLRRLRRLR](../rules/11/LLLLRRLRRLR.md) | 1,189,146 | 1,189,232 | 98 | (-1, +1) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLLRRLRRRL](../rules/11/LLLLRRLRRRL.md) | 736 | 759 | 140 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLLRRRRLRL](../rules/11/LLLLRRRRLRL.md) | 534 | 535 | 148 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
+| [LLLRLLLLRLL](../rules/11/LLLRLLLLRLL.md) | 4,533,001,697 | 4,533,001,700 | 1,152 | (+4, +4) | Previously reported | In v1.21.0 · priority open | Archived in v1.21.0 |
 | [LLLRLLLRLLL](../rules/11/LLLRLLLRLLL.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLRLLLRLLR](../rules/11/LLLRLLLRLLR.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LLLRLLLRLRL](../rules/11/LLLRLLLRLRL.md) | 78 | 79 | 52 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |

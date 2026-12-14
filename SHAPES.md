@@ -164,3 +164,7 @@ In v1.31.0 all 284 drawings from the fifteen-letter reports are represented. The
 ## Sixteen-letter coverage
 
 All [434 drawings from the sixteen-letter sheet](https://lcww1.github.io/turmite-highway-atlas/shapes.html?set=sheet16#browse) are represented. The [224 additions](data/expansion-16/members.csv) include 203 drawings with one rule, 18 with two, two with three and one with four. The count here concerns the 249 added rules. See [earlier comparisons](SOURCES.md#the-224-sixteen-letter-drawings) and [verification](METHODS.md#the-224-sixteen-letter-drawings).
+
+## Closing the shorter gaps
+
+The [ten shorter cards](data/expansion-short/members.csv) give eight additional drawings and two cross-length comparisons. In the nine-letter example LLRLRLRRL the longer walk takes four additional moves. In the eight-letter example LLRRRLRR the longer walk takes 1,232 additional moves. [Verification](METHODS.md#eight-shorter-drawings) · [Sources](SOURCES.md#eight-shorter-drawings)

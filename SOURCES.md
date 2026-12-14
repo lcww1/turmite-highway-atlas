@@ -6,7 +6,7 @@ The original 3,254 rule determinations were reviewed on **9 December 2026**. The
 
 | Assessment | Rules | Basis |
 |---|---:|---|
-| Previously reported | 3,944 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
+| Previously reported | 3,954 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
 | Previously reported family | 2 | The literal rule extends a publicly described opening whose later letters never affect the walk. |
 | Repetition of a reported rule | 8 | Repeating a reported five-, seven- or eight-letter turn word gives the same head path. Each literal colour trace has a separate atlas proof. |
 | Earlier escape flag | 1 | The volunteer database recorded an unclassified escape. The present result determines its period and proves propagation. |
@@ -293,3 +293,9 @@ The [formal update](https://github.com/lcww1/turmite-lean/blob/199f05bdafdbfa1d3
 All 249 determinations were reported by Langton’s Ant Project volunteers. Each plate links to the numbered record and the corresponding [v1.30.0 blank-start replay](https://github.com/lcww1/turmite-highway-atlas/blob/v1.30.0/data/sixteen/certificates.csv). An assignment establishes a rule report. Identifying a drawing or traversal also requires geometry or a turn sequence.
 
 The [50 earlier records](data/expansion-16/witnesses.csv) comprise four [McNamara cycles](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv), 44 archived [volunteer examples](data/shape-review), the [nine-letter replay](data/nine/certificates.csv) of LLRLRLRRL and the [Field Atlas follow-up](data/sweep/certificates.csv) for LLRRRLRR. Decompressed line numbers count the header. They establish earlier evidence for ten drawings. None matches a new traversal order. Historical priority remains open for the other 214 drawings and for the 247 orders. The reviewed sources are a finite sample.
+
+## Eight shorter drawings
+
+The ten added cards cover [two nine-letter reports](data/nine/certificates.csv) and [five ten-letter reports](data/ten/certificates.csv) from Tim McNamara, together with [three Field Atlas proofs](data/sweep/certificates.csv). These include the two very late eight-letter records and the eleven-letter period-1,152 highway. The [membership table](data/expansion-short/members.csv) identifies the sheet and exact line of each record. Each card links directly to its source.
+
+The [ten comparison records](data/expansion-short/witnesses.csv) give evidence for four drawings and three orders in the archived McNamara and volunteer samples. The six other drawings have open historical priority. The length-sixteen matches for LLRLRLRRL and LLRRRLRR are later examples of those drawings. All ten rule outcomes were previously reported.

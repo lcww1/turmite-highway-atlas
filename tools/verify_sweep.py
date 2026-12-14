@@ -287,7 +287,7 @@ if __name__ == "__main__":
             for n in range(1, 16 // len(w) + 1):
                 r = ledger[w * n]
                 assert r["proof_basis"] == w and r["status"] == (
-                    "replay" if n == 1 else "repetition"
+                    "atlas" if n==1 and w in {"LLRRRLRR","LRRLRRRL","LLLRLLLLRLL"} else "replay" if n==1 else "repetition"
                 )
                 assert all(r[k] == a[k] for k in ("period", "dx", "dy"))
                 if n == 1:

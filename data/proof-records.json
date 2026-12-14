@@ -1729,6 +1729,16 @@
     "edition": "v1.5.0"
   },
   {
+    "rule": "LLLRLLLLRLL",
+    "kind": "Field Atlas blank-start certificate",
+    "period": 1152,
+    "dx": 4,
+    "dy": 4,
+    "certified_from": 4600000000,
+    "trace_sha256": "fe80405bd452684b2e070bf28b84168fcf739b28b2346dd6778ad972c76f1597",
+    "edition": "v1.34.0"
+  },
+  {
     "rule": "LLLRLLLLRLLLLRL",
     "kind": "Blank-start forward-ray certificate",
     "period": 332,
@@ -1837,6 +1847,16 @@
     "certified_from": 10969500,
     "trace_sha256": "ba3c0ace0c08ffd9e3e4cd67334a765bb83c521d3b9263760f45c0d0471f042c",
     "edition": "v1.31.0"
+  },
+  {
+    "rule": "LLLRLLRLLR",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 288,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 59167954495,
+    "trace_sha256": "8ff928c84c01ab242a1e509daa390b4b1e8a51157f5219bad9e45b61479938bc",
+    "edition": "v1.34.0"
   },
   {
     "rule": "LLLRLLRLLRLLL",
@@ -3329,6 +3349,16 @@
     "trace_sha256": "38af826485b33fd967fbf1ab162115d3d3536cb1630f23b4183b890ee0ede478"
   },
   {
+    "rule": "LLRLLLRRL",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 324,
+    "dx": 2,
+    "dy": 2,
+    "certified_from": 1535480003,
+    "trace_sha256": "d658a999b4bea9059d1ed129020d5ee2128aea7a576fbd6259f27adb1aeda8d4",
+    "edition": "v1.34.0"
+  },
+  {
     "rule": "LLRLLLRRLLLRLRRL",
     "kind": "Blank-start forward-ray certificate",
     "period": 292,
@@ -4054,6 +4084,16 @@
     "certified_from": 7028892,
     "trace_sha256": "c06cde111304ab43249920553977b151c8a7df20274da3afb682f3fd6485ece5",
     "edition": "v1.33.0"
+  },
+  {
+    "rule": "LLRLRLRRL",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 260,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 32293739304,
+    "trace_sha256": "654d52a274742590fb5df671dd2b09f940c31452ada1a46761bf6e8ae4226a5d",
+    "edition": "v1.34.0"
   },
   {
     "rule": "LLRLRLRRLL",
@@ -6224,6 +6264,16 @@
     "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
   },
   {
+    "rule": "LLRRRLRR",
+    "kind": "Field Atlas blank-start certificate",
+    "period": 1940,
+    "dx": 10,
+    "dy": 10,
+    "certified_from": 1526269720976,
+    "trace_sha256": "2e41ed4762e35e2794283ba29e669f634c5bd1dcb449f267e5db1c9b14a98b90",
+    "edition": "v1.34.0"
+  },
+  {
     "rule": "LLRRRLRRLLLRL",
     "kind": "Blank-start forward-ray certificate",
     "period": 660,
@@ -6371,6 +6421,16 @@
     "edition": "v1.33.0"
   },
   {
+    "rule": "LRLLLRLRLL",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 248,
+    "dx": -2,
+    "dy": -2,
+    "certified_from": 13868370357,
+    "trace_sha256": "fc6a4dd6a603ec557cfdda6939aa3e5de5c17fcf7e73966d4028a353e30a7435",
+    "edition": "v1.34.0"
+  },
+  {
     "rule": "LRLLLRLRRLLLLL",
     "kind": "Blank-start forward-ray certificate",
     "period": 928,
@@ -6458,6 +6518,16 @@
     "certified_from": 31851293,
     "trace_sha256": "e4e514175868e289b554c00d054610d1e88072e96e9662441e606baaa53b3cc9",
     "edition": "v1.31.0"
+  },
+  {
+    "rule": "LRLLRLRLLL",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 592,
+    "dx": 4,
+    "dy": -4,
+    "certified_from": 9843072531,
+    "trace_sha256": "1edb433b466e189ac7cfad05ce60cd521d189386740d67345ee28910e35ee241",
+    "edition": "v1.34.0"
   },
   {
     "rule": "LRLLRLRLLRLLRRLL",
@@ -7224,6 +7294,16 @@
     "certified_from": 1489,
     "declaration": "TurmiteLean.Highways.Atlas.LRLRLRLRLRRRRRR",
     "archived_source_sha256": "14b4170bfb1d2191ce6e48a1e84c7d2879ca6aa9a18f8380a392c7719d08bfb0"
+  },
+  {
+    "rule": "LRLRLRLRRL",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 392,
+    "dx": 4,
+    "dy": 4,
+    "certified_from": 287241713,
+    "trace_sha256": "51ef72ea0c9f101d924d0a72e542360b54960b80a8e1322a83bf22320b906bdd",
+    "edition": "v1.34.0"
   },
   {
     "rule": "LRLRLRLRRLLRLL",
@@ -8273,6 +8353,16 @@
     "edition": "v1.33.0"
   },
   {
+    "rule": "LRLRRRLRRR",
+    "kind": "Blank-start forward-ray certificate",
+    "period": 362,
+    "dx": 1,
+    "dy": 3,
+    "certified_from": 643495661,
+    "trace_sha256": "3c0a8618df5455cbfa060e0274b8b27fc6c1e4be3e1be4047c8311a98866e1b4",
+    "edition": "v1.34.0"
+  },
+  {
     "rule": "LRLRRRLRRRLRLRL",
     "kind": "Blank-start forward-ray certificate",
     "period": 1092,
@@ -8750,6 +8840,16 @@
     "certified_from": 4644948,
     "trace_sha256": "8ef85f595f590a312cc72a5c654b76e3a5904c21e80a6587de0543ee97d8c052",
     "edition": "v1.31.0"
+  },
+  {
+    "rule": "LRRLRRRL",
+    "kind": "Field Atlas blank-start certificate",
+    "period": 188,
+    "dx": -2,
+    "dy": 2,
+    "certified_from": 284918183083,
+    "trace_sha256": "665fa27d14ca2b3dfd34a0dde1793ddbffe592f235554c5ebec1a2167e9061d1",
+    "edition": "v1.34.0"
   },
   {
     "rule": "LRRRLLRLRLLLLLLL",

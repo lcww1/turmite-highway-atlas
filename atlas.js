@@ -147,7 +147,7 @@ function renderList() {
 }
 function route(scroll) {
     const word=location.hash.slice(1).toUpperCase();
-    if(sweepRules.has(word)){location.replace("sweep.html#"+word);return;}
+    if(!byWord.has(word) && sweepRules.has(word)){location.replace("sweep.html#"+word);return;}
     const detail = byWord.has(word) || word==="SPECIMEN";
     if (detail) {
         showRule(byWord.has(word) ? word : selected || featured);

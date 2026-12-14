@@ -19,10 +19,11 @@ def build(checkout):
     line = {r["rule"]: i for i, r in enumerate(ledger, 2)}
     atlas = {r["rule"]: r for r in read_rows(DATA / "highways.csv") if len(r["rule"]) <= 8}
     shapes = {r["rule"]: r for r in read_rows(DATA / "shape-members.csv")}
-    assert len(atlas) == 51
+    assert len(atlas) == 53
     assert len(line) == len(ledger) == 45
-    assert set(line) == {w for w in atlas if primitive(w) == w}
-    assert {primitive(w) for w in atlas} == set(line)
+    later = {"LLRRRLRR", "LRRLRRRL"}
+    assert set(line) | later == {w for w in atlas if primitive(w) == w}
+    assert {primitive(w) for w in atlas} == set(line) | later
     expected = defaultdict(list)
     if checkout:
         folder = checkout / "data/short-sweep"
@@ -68,15 +69,19 @@ def build(checkout):
         period, path, pose, full = (int(a[k]) for k in ("period", "path", "pose", "full"))
         drift = f'({int(a["dx"]):+d}, {int(a["dy"]):+d})'
         source = BASE + a["source"]
+        plate = ""
+        if w in later:
+            assert read_rows(DATA/"traces"/(w+".csv")) == read_rows(DATA/"sweep"/(w+".csv"))
+            plate = f'<a href="index.html#{w}">Twelve periods</a> · '
         cards.insert(0, f"""<article data-rule="{w}" data-period="{period}" data-path="{path}">
 <a href="sweep.html#{w}"><img alt="Highway of {w}" width="1000" height="470" src="data/sweep/{w}.svg"></a>
 <h2><a href="sweep.html#{w}">{w}</a></h2>
 <p>Period <strong>{period:,}</strong> · drift {drift}</p>
 <p>Path onset <strong>{path:,}</strong><br>Full event {full:,}</p>
-<p><a href="data/sweep/{w}.csv">Physical trace</a> · <a href="{source}">Field Atlas proof</a></p></article>""")
+<p>{plate}<a href="data/sweep/{w}.csv">Physical trace</a> · <a href="{source}">Field Atlas proof</a></p></article>""")
         rows.insert(0, f'| [{w}](https://lcww1.github.io/turmite-highway-atlas/sweep.html#{w}) | {period:,} | {drift} | {path:,} | {pose:,} | {full:,} | [Proof]({source}) |')
     assert total == 14110
-    repeat = sorted(set(atlas) - set(line), key=lambda w: (len(w), w))
+    repeat = sorted(set(atlas) - set(line) - later, key=lambda w: (len(w), w))
     extras = " · ".join(f'<a href="index.html#{w}">{w}</a>' for w in repeat)
     options = "".join(f'<option value="{i}">{i} letters</option>' for i in range(2, 9))
     intro = ("All 49 primitive highway proofs in the Field Atlas short sweep have illustrated records here. "

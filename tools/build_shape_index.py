@@ -101,7 +101,7 @@ def assessment(group):
         return "Previously reported drawing"
     if "Apparently new footprint" in statuses:
         return "Apparently new drawing in reviewed sources"
-    for edition in ("v1.27.0","v1.30.0"):
+    for edition in ("v1.13.0","v1.16.0","v1.27.0","v1.30.0"):
         if f"In {edition} · priority open" in statuses:
             return f"Recorded in {edition}, historical priority open"
     if "In v1.24.0 · priority open" in statuses:
@@ -145,6 +145,12 @@ def group_page(group, additions=None):
             parts.append('<section id="long-pair"><h2>Two drawings with a 14-cell repeat</h2>'
                          '<p>Adding one L at the end changes the drawing. The fifteen-letter rule advances 312 spatial repeats over 34,911,892 moves, with 20,189 edges per repeat. The sixteen-letter one advances 24 repeats over 1,769,928 moves, with 13,749 edges per repeat.</p>'
                          +link(other["shape_id"][:20]+".html", "Compare "+other["rule"])+'</section>')
+    if rep in ("LLRLRLRRL","LLRRRLRR"):
+        longer, = [r for r in rules if len(r["rule"])==16]
+        parts.append('<section id="shorter"><h2>Two lengths on one drawing</h2>'
+                     +f'<p>The shorter rule takes {int(rules[0]["least_period"]):,} moves. '
+                     +link("../index.html#"+longer["rule"],longer["rule"])
+                     +f' covers the same edges in {int(longer["least_period"]):,} moves, in a different order.</p></section>')
     if rep == "LLRRLRLRL":
         from drawing_620 import panel
         parts.append(panel())
@@ -268,6 +274,8 @@ def build():
     final_set = expansion(16)
     added = {**old_set, **new_set, **latest, **final_set}
     assert len(added)==len(old_set)+len(new_set)+len(latest)+len(final_set)
+    shorter = {r["shape_id"] for r in read_rows(DATA/"expansion-short/members.csv") if r["already_indexed"]=="0"}
+    assert len(shorter)==8 and shorter.isdisjoint(added)
     sheet16 = defaultdict(list)
     for report in read_rows(DATA/"sixteen/certificates.csv"):
         sheet16[report["shape_id"]].append(report)
@@ -287,6 +295,8 @@ def build():
             category = "15-shared" if matches else "15"
         elif sid in final_set:
             category = "16"
+        elif sid in shorter:
+            category = "short"
         periods = sorted({int(r["least_period"]) for r in rules})
         nt = len(g["traversals"])
         summaries.append(dict(shape_id=sid, representative=rep, spatial_repeat_major=g["a"], spatial_repeat_minor=g["b"],
@@ -323,6 +333,7 @@ def build():
              +link(long_url,'Compare the 35,592- and 35,156-move highways')+'.</p>',
              '<p class="index-links">'+link("studies.html#geometry","Guided comparisons")+' · '+link("guide.html#drawings","How drawings are grouped")+' · '+link("data/shapes.csv","Drawing table (CSV)")+' · '+link("data/shape-members.csv","Rule and traversal mapping (CSV)")+'</p>',
              '<details class="updates"><summary>Drawing studies and additions by release</summary>',
+             '<p>Added in v1.34.0 · '+link("shapes.html?set=short#browse","Eight shorter drawings")+' · '+link("shapes/acf250d4077a893a2357.html#shorter","260 and 264 moves")+' · '+link("shapes/37e7f3c79caeb3787bdb.html#shorter","1,940 and 3,172 moves")+'</p>',
              '<p>Added in v1.33.0 · '+link("shapes.html?set=16#browse","224 drawings from 249 sixteen-letter rules")+' · '+link("shapes.html?set=sheet16#browse","All 434 drawings on the sheet")+' · '+link("shapes/08be7819ff361ee04b69.html#length16","Four walks on 38 edges")+'</p>',
              '<p>Added in v1.31.0 · '+link("shapes.html?set=15#browse","154 drawings from 174 fifteen-letter rules")+' · '+link("shapes.html?set=shared16#browse","61 also found at length sixteen")+' · '+link("shapes/28c5d3d4669e100d41ad.html#long-pair","Compare the two long 14-cell repeats")+'</p>',
              '<p>Added in v1.28.0 · '+link("shapes.html?set=14#browse","111 drawings from 132 fourteen-letter rules")+' · '+link("shapes.html?set=shared15#browse","44 also found among the fifteen-letter reports")+'</p>',
@@ -341,8 +352,8 @@ def build():
              '<p>Added in v1.5.0 · '+link("shapes/"+repmap["LLLRL"][0][:20]+".html","A fifth traversal of the 24-edge drawing")+'</p>',
              '<p>First added in v1.3.0 · '+link(new_url,"The 216- and 168-move traversals of one drawing")+'</p>',
              '</details>',
-             '<div class="shape-search" id="browse" hidden><label>Show<select id="shape-set"><option value="all">All drawings</option><option value="16">224 additions from length 16</option><option value="sheet16">All 434 on the length-16 sheet</option><option value="15">154 additions from length 15</option><option value="shared16">61 with length-16 matches</option><option value="14">111 additions from length 14</option><option value="shared15">44 with length-15 matches</option><option value="13">72 additions from length 13</option><option value="shared">32 with length-14 matches</option></select></label><label>Find an exact rule or period<input type="search" id="shape-search" autocomplete="off" placeholder="e.g. LLR or 268"></label><p id="shape-count" aria-live="polite"></p></div>',
-             '<div class="drawing-grid">'+"\n".join(cards)+'</div><script defer src="shape-search.js?v=33"></script>']
+             '<div class="shape-search" id="browse" hidden><label>Show<select id="shape-set"><option value="all">All drawings</option><option value="short">Eight shorter additions</option><option value="16">224 additions from length 16</option><option value="sheet16">All 434 on the length-16 sheet</option><option value="15">154 additions from length 15</option><option value="shared16">61 with length-16 matches</option><option value="14">111 additions from length 14</option><option value="shared15">44 with length-15 matches</option><option value="13">72 additions from length 13</option><option value="shared">32 with length-14 matches</option></select></label><label>Find an exact rule or period<input type="search" id="shape-search" autocomplete="off" placeholder="e.g. LLR or 268"></label><p id="shape-count" aria-live="polite"></p></div>',
+             '<div class="drawing-grid">'+"\n".join(cards)+'</div><script defer src="shape-search.js?v=34"></script>']
     from single_right import extension_body
     sections["single-right.html"] = document("Lengths 17 through 28",
         "Studies", extension_body())

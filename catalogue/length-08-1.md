@@ -23,7 +23,9 @@
 | [LLRLRRLR](../rules/08/LLRLRRLR.md) | 57,230,891 | 57,230,892 | 1,000 | (+6, -6) | Previously reported | Earlier footprint | Earlier traversal |
 | [LLRRRLLL](../rules/08/LLRRRLLL.md) | 1,543,280 | 1,543,281 | 248 | (+2, -2) | Previously reported | Earlier footprint | Earlier traversal |
 | [LLRRRLRL](../rules/08/LLRRRLRL.md) | 79,450 | 79,451 | 58 | (-1, +1) | Previously reported | Earlier footprint | Earlier traversal |
+| [LLRRRLRR](../rules/08/LLRRRLRR.md) | 1,526,265,038,883 | 1,526,265,038,884 | 1,940 | (+10, +10) | Previously reported | In v1.21.0 · priority open | Archived in v1.21.0 |
 | [LRLRLRLL](../rules/08/LRLRLRLL.md) | 4,172 | 4,174 | 88 | (-2, -2) | Previously reported | Earlier footprint | Earlier traversal |
 | [LRLRLRLR](../rules/08/LRLRLRLR.md) | 9,976 | 10,077 | 104 | (+2, -2) | Previously reported | Earlier rule report | Earlier rule report |
 | [LRLRRLRR](../rules/08/LRLRRLRR.md) | 129,215 | 129,218 | 120 | (+2, +2) | Previously reported | Earlier footprint | Earlier traversal |
+| [LRRLRRRL](../rules/08/LRRLRRRL.md) | 284,915,644,005 | 284,915,644,006 | 188 | (-2, +2) | Previously reported | In v1.21.0 · priority open | Archived in v1.21.0 |
 | [LRRRLRRL](../rules/08/LRRRLRRL.md) | 9,528,886,230 | 9,528,886,481 | 564 | (-4, +4) | Previously reported | Earlier footprint | Earlier traversal |
