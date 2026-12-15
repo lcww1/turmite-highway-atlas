@@ -1,0 +1,28 @@
+Lean 4.34.1 · TurmiteLean 199f05bdafdbfa1d394fc09fb5afe79b355bbbcd
+
+$ lake env lean Audit.lean
+'TurmiteLean.Highways.SingleRight.Second.Atlas.same_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.physical_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.traversal_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.undirected' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.canonical' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.exact_period_quotient' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.clip_gaps' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.cases_count' does not depend on any axioms
+'TurmiteLean.Highways.SingleRight.Second.Atlas.listed' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.realised' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.all_cases' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.physical_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.drawing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.one_translation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.translations' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+$ lake env leanchecker --verbose TurmiteLean.Orders TurmiteLean.Geometry
+replaying TurmiteLean.Geometry
+replaying TurmiteLean.Orders

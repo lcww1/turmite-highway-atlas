@@ -25,7 +25,7 @@ Here a drawing is the infinite repeating set of undirected unit edges up to latt
 3. At $n=5$, both $a,A$ are zero. Exactly one of $b,B$ is positive, and the pair $c,C$ has three possible patterns of positivity. This gives six patterns. For $n\ge6$ at least one count in each pair is positive. Each pair has at most three patterns. All $3^3=27$ possibilities occur at $n=7$, where the sums are 2, 3 and 5.
 4. The [33 reduced walks](data/family-24/masks.csv) are exhaustive. Each has shortest translation (1,1) up to grid symmetry and 24 undirected edges per repeat. Each canonical edge set equals the one from the original five-letter trace. A second comparison lays the physical paths over a common translation cell and tests equality directly. The first column of the CSV gives the six positivity bits in the order $a,b,c,A,B,C$. Keep leading zeros.
 
-Thus the stripe drawn by this family is independent of both length and split. This finite reduction plus the explicit comparisons is a computer-assisted geometry argument.
+Thus the stripe drawn by this family is independent of both length and split. The Lean proof below works directly with the edges of the physical period. The CSV provides an independent enumeration.
 
 ### How many distinct traversal orders?
 
@@ -67,9 +67,19 @@ The two entrance phases are 120 and 278. The translated return follows exactly 3
 ### What is checked
 
 - The C++ proof walker verifies the future rays, leastness and three clocks from blank. The independent C walk reconstructs the [window](data/family-24/window.csv) and [full snapshot](data/family-24/snapshot.zip). The tape is a row-major array of bytes in increasing y and x order with the inclusive bounds in [frame.txt](data/family-24/frame.txt). Outside the rectangle the tape is blank.
-- The [Lean module](data/family-24/CheckFive.lean) specialises the upstream least-period theorem to the supplied entrance, proves that the four representatives exhaust the length-five splits up to block exchange and checks the durations. The executable projects the physical tape onto all thirteen protected rays, checks both starts and the translated return, and compares every read and pose through one period. A changed colour 100 diagonal steps ahead must cause rejection each time. The kernel replay covers the added module and the imported second-highway theorem. The blank-to-entrance computation, the general counting argument and the 33 geometry comparisons are outside that kernel proof.
+- The [Lean module](data/family-24/CheckFive.lean) specialises the upstream least-period theorem to the supplied entrance, proves that the four representatives exhaust the length-five splits up to block exchange and checks the durations. The executable projects the physical tape onto all thirteen protected rays, checks both starts and the translated return, and compares every read and pose through one period. A changed colour 100 diagonal steps ahead must cause rejection each time. The kernel replay covers the added module and the imported second-highway theorem. The computation from blank to this entrance is separate from the proofs for all finite seeds.
 - Native Golly 5.0 RuleLoader and pinned TurmiteCore agreed on the [38-cell projection](data/family-24/entrance.json) and all four finite seeds at the first block end, one period and two periods. [The 15 endpoint records](data/family-24/endpoints.json) preserve the absolute clock, exact head, nonzero population and SHA-256 of the canonical state. They test finite initial patterns. They do not measure visited history or reproduce the entire blank transient in Golly.
 - The [census](data/family-24/walks.csv) covers the illustrated catalogue plus the eight replay sheets for lengths through sixteen. Each cited line includes the header in the count. The 132 words produce 121 orders and 70 periods. This is a comparison within that collection. The sixteen-letter [period-332 walk](https://lcww1.github.io/turmite-highway-atlas/sixteen.html#LLLRRLRLLLLLLRLL) has 86 right turns and 246 left turns. Neither choice of orientation gives the 58 required here.
+
+## Lean proofs
+
+For every $n\ge5$, both results use the actual departures of the seeded highway. The proofs live in `TurmiteLean.Highways.SingleRight.Second.Atlas`.
+
+- [Orders.lean](data/family-24/Orders.lean) proves `same_iff` for cyclic cuts of the full turn string, including cuts inside a left run. A whole-word reflection swaps left and right. The counts exclude that possibility. The marker then forces either the original split or the exchanged split. The theorem `traversal_count` constructs a list of the stated length, proves that it covers every split and that no two representatives give equivalent orders.
+- [Geometry.lean](data/family-24/Geometry.lean) proves `clip_gaps` for arbitrarily many laps. The theorems `cases_count`, `listed` and `realised` show that the 33 ordered patterns are distinct, exhaustive and attainable. Lengths five and seven supply witnesses. The proof checks eight reduced blocks in each of the two starting positions. Each stays in the target strip, and a block with a positive third count already covers it. At least one of the two third counts is positive.
+- To check that the edges repeat after one diagonal step, orient each undirected edge towards increasing $y-x$. Record the lower value of $y-x$, the axis and the parity of the lower endpoint’s $x$ coordinate. The theorem `exact_period_quotient` identifies precisely the translates by multiples of $(2,2)$. Both parities occur on both axes for each diagonal from $-6$ through $5$, and nowhere else. Thus `drawing` gives 48 classes over the two-cell period, or 24 per $(1,1)$ repeat in the seed frame. The theorem `translations` also rules out any translation off that diagonal. The five-letter blank walk uses the rotated frame.
+
+The [audit](data/family-24/Audit.lean) and [kernel replay log](data/family-24/general-lean.txt) record the dependencies. Only the standard Lean principles `propext`, `Classical.choice` and `Quot.sound` occur. Neither proof imports a CSV, a tape snapshot or an assumed entrance.
 
 ## Reproduction
 
@@ -81,9 +91,21 @@ python3 tools/verify_family24.py --blank
 python3 tools/build_shape_index.py --check
 ```
 
-For the Lean check, set `atlas` to the absolute atlas path. In a scratch copy of [TurmiteLean at 199f05bd](https://github.com/lcww1/turmite-lean/tree/199f05bdafdbfa1d394fc09fb5afe79b355bbbcd) with Lean 4.34.1, run the following. These commands build the selected dependencies and the additional module.
+For the Lean check, set `atlas` to the absolute atlas path. In a scratch copy of [TurmiteLean at 199f05bd](https://github.com/lcww1/turmite-lean/tree/199f05bdafdbfa1d394fc09fb5afe79b355bbbcd) with Lean 4.34.1, run the following. These commands build the selected dependencies and the atlas modules.
 
 ```sh
+cp "$atlas/data/family-24/Orders.lean" TurmiteLean/
+cp "$atlas/data/family-24/Geometry.lean" TurmiteLean/
+cp "$atlas/data/family-24/Audit.lean" .
+lake build TurmiteLean.Geometry
+lake env lean Audit.lean
+lake env leanchecker --verbose TurmiteLean.Orders TurmiteLean.Geometry
+
+# Compare all 33 exported masks and walks in file order.
+cp "$atlas/data/family-24/Export.lean" .
+lake env lean --run Export.lean > lean-masks.csv
+tail -n +2 "$atlas/data/family-24/masks.csv" | cut -d, -f1-2 | diff - lean-masks.csv
+
 cp "$atlas/data/family-24/CheckFive.lean" TurmiteLean/AtlasFive.lean
 unzip -p "$atlas/data/family-24/snapshot.zip" tape.bin > tape.bin
 lake build TurmiteLean.AtlasFive
