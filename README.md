@@ -66,7 +66,7 @@ The illustrated index now represents **all 98 drawings** in the thirteen-letter 
 
 [Browse the eight additions](https://lcww1.github.io/turmite-highway-atlas/shapes.html?set=short#browse) · [Ten cards](data/expansion-short/members.csv) · [Sources](SOURCES.md#eight-shorter-drawings)
 
-Every drawing on the eight replay sheets now has an illustrated representative. Two new shorter plates share their drawings with sixteen-letter rules. Compare [260 and 264 moves](https://lcww1.github.io/turmite-highway-atlas/shapes/acf250d4077a893a2357.html#shorter) or [1,940 and 3,172 moves](https://lcww1.github.io/turmite-highway-atlas/shapes/37e7f3c79caeb3787bdb.html#shorter). Each pair follows a different order over the same edges.
+Every drawing on the eight replay sheets as of v1.34.0 has an indexed representative. The later [LRRLRLLR plate](data/sweep/LRRLRLLR.svg) is shown separately on the sweep page. Two new shorter plates share their drawings with sixteen-letter rules. Compare [260 and 264 moves](https://lcww1.github.io/turmite-highway-atlas/shapes/acf250d4077a893a2357.html#shorter) or [1,940 and 3,172 moves](https://lcww1.github.io/turmite-highway-atlas/shapes/37e7f3c79caeb3787bdb.html#shorter). Each pair follows a different order over the same edges.
 
 ## All 434 drawings in the sixteen-letter report sheet
 

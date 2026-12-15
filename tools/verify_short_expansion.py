@@ -7,7 +7,7 @@ from pathlib import Path
 from verify_expansion13 import DATA, check_witnesses
 from verify_extensions import record, window
 from verify_shapes import read_rows, common_strip_match
-from verify_sweep import check_period
+from verify_sweep import check_period, picture
 
 
 def check(seeds):
@@ -60,7 +60,13 @@ def check(seeds):
     check_witnesses(witnesses,drawn,seeds)
     indexed = {a["shape_id"] for a in atlas.values()}
     for sheet in ("nine","ten","eleven","sweep","thirteen","fourteen","fifteen","sixteen"):
-        assert {a["shape_id"] for a in read_rows(DATA/sheet/"certificates.csv")}<=indexed
+        rows = read_rows(DATA/sheet/"certificates.csv")
+        outside = [a for a in rows if a["shape_id"] not in indexed]
+        # v1.36.0 added a standalone plate after the v1.34.0 index closed.
+        assert [a["rule"] for a in outside] == (["LRRLRLLR"] if sheet=="sweep" else [])
+        for a in outside:
+            points = check_period(a)
+            assert (DATA/sheet/(a["rule"]+".svg")).read_text()==picture(a["rule"],points)
 
 
 if __name__=="__main__":
