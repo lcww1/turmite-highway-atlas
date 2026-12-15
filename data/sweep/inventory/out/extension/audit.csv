@@ -1,0 +1,2 @@
+word,group,period,dx,dy,path,pose,full,winding_literal,site_orbits,peak_visits,ray_checks,sites_in_period,turn_initial,turn_min,turn_max,turn_phase,turn_ties,read_initial,read_min,read_max,read_phase,read_ties,unique_colours_at_turn_min,exact_at_turn_phase,x,y,h,norm_dx,norm_dy
+LLRLRRLRRRLLLLLLL,extension,320374420,19320,-19320,58839766,58839767,58839770,-3645660,29146980,22,29167706,29161005,12521,10886,12608,137460634,5,14025,12315,14127,137460633,6,8556,12315,14412,-14528,2,-19320,19320

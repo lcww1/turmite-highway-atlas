@@ -85,6 +85,14 @@ def survey():
     assert list(rows)==list(range(7,690)) and len(pending)==608
     assert set(pending)<set(rows) and not set(pending).intersection(SPECIAL)
     assert sum(n<65 for n in pending)==51
+    # The old list is still an input. Verify both later batches and their intersection.
+    low = read(HERE/"low-newly_checked.csv","8bbfe427417d3b898a1b42812ac2bb23a3d78b0946ab7fb8ffd53d2d47451c38")
+    reuse = read(HERE/"reuse.csv","004ee76960b1ee7eb1465ecd16cc539269f12e7a6eff552763c37ef4be03e347")
+    current = read(HERE/"pending.csv","c6288ed820cc6b44c029e9f33973e822cbbf74f450e1c98563a276ca3cfa3c1d")
+    assert len(low)==16 and len(reuse)==24 and set(low)&set(reuse)=={14,30,33,49,50,53}
+    assert all(r==pending[n] for part in [low,reuse,current] for n,r in part.items())
+    assert set(current)==set(pending)-set(low)-set(reuse)
+    assert len(current)==574 and sum(n<65 for n in current)==34
     result = []
     for n,r in rows.items():
         if n in pending:
@@ -110,7 +118,7 @@ def survey():
         expected = "a4f247deee76e60d0f99" if special else "91bc7006e78512e53b53"
         assert sid[:20]==expected,(n,sid)
         result.append(dict(**r,first_moves=len(first),second_moves=len(second),shape_id=sid,
-                           lean_status="outstanding" if n in pending else "verified"))
+                           lean_status="outstanding" if n in current else "verified"))
     return result
 
 
@@ -150,4 +158,4 @@ if __name__=="__main__":
     parser.add_argument("--write",action="store_true",help="Rebuild the classification and certificate tables.")
     args = parser.parse_args()
     check(args.blank,args.write)
-    print("683 splits, 75 formal cases, 608 outstanding, 3 exceptional periods and the 24-edge match checked.")
+    print("683 splits, 109 formal cases across two branches, 574 outstanding, 3 exceptional periods and the 24-edge match checked.")

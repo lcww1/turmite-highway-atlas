@@ -1,0 +1,23 @@
+sixteen all dual certificates and witness files agree 2219
+turn_initial min median max total 4 23 3204 81492
+turn_min min median max total 2 18 2663 64829
+read_min min median max total 2 22 3092 79971
+peak_visits min median max total 9 16 101 39679
+Strict phase saving 2165
+Strict turn/read saving 2156
+Total ray points 614015
+Blank steps 16862162068
+Delays at least a period Counter({'follow-up': 54})
+Fewest seeds [('LLLLLLLLLLLLLLLR', '244', '4')]
+fifteen all dual certificates and witness files agree 1174
+turn_initial min median max total 4 22.0 5404 54237
+turn_min min median max total 2 17.0 4609 44322
+read_min min median max total 2 21.0 5302 52922
+peak_visits min median max total 9 16.0 145 21126
+Strict phase saving 1145
+Strict turn/read saving 1137
+Total ray points 3523877
+Blank steps 8613526692
+Delays at least a period Counter({'follow-up': 25})
+Fewest seeds [('LLLLLLLLLLLLLLR', '228', '4')]
+Shortest cyclic words carrying the common prefix [(15, 'LLRLRRLRRRLLLLL'), (16, 'LLRLRRLRRRLLLLLL'), (17, 'LLRLRRLRRRLLLLLLL')]

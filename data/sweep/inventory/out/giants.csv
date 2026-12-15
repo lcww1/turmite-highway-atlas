@@ -1,0 +1,3 @@
+word,group,period,dx,dy,path,pose,full,winding_literal,site_orbits,peak_visits,ray_checks,sites_in_period,turn_initial,turn_min,turn_max,turn_phase,turn_ties,read_initial,read_min,read_max,read_phase,read_ties,unique_colours_at_turn_min,exact_at_turn_phase,x,y,h,norm_dx,norm_dy,edge_dx,edge_dy,weighted_dx,weighted_dy,edges_per_repeat
+LLRLRRLRRRLLLLLL,pilot,1769928,-336,336,65141344,65141345,65141349,-19724,165528,17,170764,169193,3204,2663,3300,1038340,20,3663,3092,3784,1038341,9,1990,3093,-3413,3278,1,-336,-336,-14,14,-336,336,13749
+LLRLRRLRRRLLLLL,pilot,34911892,-4368,-4368,37866034,37866035,37866039,-396342,3156504,17,3163532,3162646,5404,4609,5451,29710258,5,6137,5302,6200,29710257,6,3451,5302,-5575,-5628,3,-4368,4368,-14,-14,-4368,-4368,20189

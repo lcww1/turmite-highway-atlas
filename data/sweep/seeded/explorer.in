@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Highways from finite seeds · Turmites</title>
+<style>
+:root{color-scheme:light;--ink:#153e3a;--muted:#476561;--line:#c8d5cf;--orange:#ae4c29;--teal:#007569;--paper:#f5f5ef;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;background:var(--paper);color:var(--ink);margin:0}main{max-width:1210px;margin:0 auto;padding:30px clamp(14px,4.3vw,56px)}
+.flag{font:600 12px/1.6 var(--mono);letter-spacing:.12em;color:var(--teal);text-transform:uppercase}
+h1,h2{font:normal clamp(32px,5vw,60px)/1.05 Georgia,serif;letter-spacing:-.035em;margin:12px 0 16px}h2{font-size:25px;letter-spacing:-.025em;margin:0 0 8px}p{margin:5px 0 14px}header p{max-width:850px;font-size:clamp(16px,2vw,19px)}
+.options,.figures,.bar,.group{display:flex;gap:12px;align-items:end;flex-wrap:wrap}
+button,select,input{font:inherit;color:inherit;border:1px solid #9bb3ab;background:white;border-radius:6px;padding:.45em .65em;min-height:42px;max-width:100%}button,select{cursor:pointer}button:hover{background:#e0ede9}button.primary{background:var(--ink);color:white;border-color:var(--ink)}button.primary:hover{background:var(--teal)}button:disabled{opacity:.44;cursor:auto}*:focus-visible{outline:3px solid #e7903b;outline-offset:3px}
+.options{margin:22px 0 10px;padding:18px 0;border:solid var(--line);border-width:1px 0;gap:14px}.group{display:flex;gap:5px}label{display:grid;gap:4px;font-size:13px;font-weight:600}label :is(input,select){font-size:16px;font-weight:400}input,code,#word,output{font-family:var(--mono);font-variant-numeric:tabular-nums}#rank{width:17ch}#n{width:5em}#why{font-size:15px;color:var(--muted);overflow-wrap:anywhere}#error{color:#96310e;font-weight:600}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:15px 0 20px}.stats b{display:block;font:normal clamp(19px,2.8vw,32px) var(--mono);letter-spacing:-.055em}small,figcaption,footer{font-size:14px;color:var(--muted)}figure{margin:0;flex:1 1 360px;min-width:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px}canvas{aspect-ratio:1.32;display:block;width:100%;height:auto}figcaption{min-height:3.3em;margin-top:10px}figcaption span{white-space:nowrap}.figures{align-items:stretch}.bar{margin:14px 0 18px;align-items:center;gap:8px}.bar input{min-width:140px;padding:0;flex:auto;accent-color:var(--teal);cursor:pointer}.bar output{min-width:15ch;font-size:14px}.note{border-top:1px solid var(--line);padding-top:14px;line-height:1.65}.note p{max-width:850px}.nav{margin-top:22px}summary{font-weight:650;cursor:pointer;margin-bottom:10px}#save{margin-left:auto}.first{color:#087c70}.second{color:#ae4824}#legend{font:13px var(--mono);display:flex;flex-wrap:wrap;gap:9px}.chip::before{content:'';display:inline-block;width:.78em;height:.78em;background:var(--colour);margin-right:4px;border-radius:2px}#head{font-family:var(--mono);font-size:13px}#legend,#head{margin:5px 0 0}#play{min-width:80px}[hidden]{display:none!important}
+@media(max-width:750px){.stats{grid-template-columns:1fr 1fr}.bar input{order:6;flex:0 0 100%}#save{margin-left:0}.bar{gap:6px}#rank{width:15ch}main{padding-top:21px}figure{padding:12px}#series{width:100%}.options{gap:10px}.group{max-width:100%}figcaption{min-height:0}}
+</style>
+<main>
+<header>
+<div class="flag">Turmite research &nbsp; / &nbsp; Seeded highways</div>
+<h1>One rule, infinitely many highways</h1>
+<p>Paint a finite set of cells, then follow the same turn rule. Change the starting pattern to select a different route, even at the same period. Every example here repeats its moves and colour readings from the start.</p>
+</header>
+<div class="options">
+<label>Rule<select id="word"><option>LLRLRRL</option><option>LLRLRRLL</option><option>LLRLRRLLL</option></select></label>
+<label>Construction<select id="series"><option value="0">168 + 64n</option><option value="1">216 + 64n</option><option value="2">328 + 128n</option><option value="3">376 + 128n</option><option value="4">Finite graph</option></select></label>
+<label id="nLabel">n<input id="n" type="number" min="0" max="40" step="1" value="3"></label>
+<div class="group"><label>Route number<input id="rank" autocomplete="off" inputmode="numeric" value="1"></label>
+<button id="apply" class="primary">Show</button><button id="next" title="Next route">Next</button></div>
+</div>
+<div id="error" role="alert"></div>
+<p id="why"></p>
+<div class="stats">
+<div><small>Least period</small><b id="period"></b></div>
+<div><small>Drift per period</small><b>(+2, −2)</b></div>
+<div><small>Painted cells</small><b id="size"></b></div>
+<div><small>Route number</small><b id="number" style="overflow-wrap:anywhere"></b></div>
+</div>
+<div class="figures">
+<figure><h2>Starting colours</h2><canvas id="seed" width="1320" height="1000" aria-label="All initially painted cells and north-facing head"></canvas>
+<figcaption>Unmarked cells start at zero. The arrow starts at the origin facing north.</figcaption><div id="legend"></div></figure>
+<figure><h2>Two periods of the walk</h2><canvas id="track" width="1320" height="1000" aria-label="The path shifts two cells east and two south each period"></canvas>
+<figcaption><span class="first">● First period</span> &nbsp; <span class="second">● Second period</span><br>The arrow marks the next cell to read.</figcaption>
+<div id="head"></div></figure>
+</div>
+<div class="bar"><button class="primary" id="play">Play</button><button id="reset">Reset</button><button id="step">Step</button>
+<input type="range" id="slider" value="0" min="0" aria-label="Completed physical moves"><output id="clock" for="slider"></output>
+<button id="save">Save seed &amp; route</button>
+</div>
+<div class="note"><details><summary>How to read the experiment</summary>
+<p>A cell's colour selects a letter of the rule, counting from zero. Turn 90° left or right, increment that colour modulo the length of the rule, then move one cell. A highway repeats up to translation. Here the heading and the old label read at every step repeat as well. The entire painted board need not repeat.</p>
+<p>The first two constructions each give at least 4<sup>n</sup> distinct cyclic turn orders at each displayed period. The selector lists the orders built by this proof. The next two series use a different middle section. All four allow unbounded n in the mathematics. This viewer limits n to 40. The same orders work for every word whose infinite repetition begins <code>LLRLRRLLL</code>.</p>
+<p>The finite graph is a separate count of 2,962,074,298 paths at 120 least periods. Some also occur in the infinite constructions. Do not add those counts together. Route numbers start at 1 in this viewer. The downloaded record includes a zero-based index for the Python generator.</p>
+<p>For these examples the seed preserves all colour readings from the first move. A smaller pattern may preserve only the route. No random choices or blank-start frequencies are involved.</p>
+</details></div>
+<footer>Exact square-lattice trajectories · East and north positive · Seed coordinates are unbounded in the simulation.</footer>
+</main>
+<script>
+"use strict";
+const lib=__FAMILY__, [vertices,edges]=__GRAPH__;
+const $=key=>document.getElementById(key), assert=b=>{if(!b)throw Error("Consistency check failed.")};
+const adj=vertices.map(()=>[]),weights=new Map([[-1,1n]]);
+edges.forEach(([a],i)=>adj[a].push(i));
+function ways(a){if(!weights.has(a))weights.set(a,adj[a].reduce((s,i)=>s+ways(edges[i][1]),0n));return weights.get(a)}
+assert(ways(0)===2962074298n);
+const DX=[0,1,0,-1],DY=[1,0,-1,0], palette=['#fff','#007468','#ad4826','#685095','#b37d0c','#225b92','#982e62','#354037','#628442'];
+function info(series,n){
+ const p=series%2;
+ if(series===4)return {total:ways(0)};
+ const extra=series>=2, P=extra?328+48*p+128*n:168+48*p+64*n;
+ if(!extra&&n<2)return {P,total:BigInt(lib.small[P].length),small:true};
+ const k=extra?n:Math.floor(n/2)-1,r=extra?1:2*(n%2);
+ return {P,p,k,r,total:[16n,40n,80n][r]*16n**BigInt(k)};
+}
+function makePlan(series,n,index){
+ const {P,p,k,r,total,small}=info(series,n);
+ assert(index>=0n&&index<total);
+ const plan=[],add=(list,j)=>list.forEach(i=>plan.push([i,j]));
+ if(series===4){
+   let a=0;
+   while(a!==-1){
+     let done=false;for(let i of adj[a]){
+       const next=edges[i][1],w=ways(next);
+       if(index<w){plan.push([i,0]);a=next;done=true;break}index-=w;
+     }assert(done);
+   }return plan
+ }
+ if(small){add(lib.small[P][Number(index)],0);return plan}
+ function take(d=2){const a=Number(index%BigInt(d));index/=BigInt(d);return a}
+ let a=take();add(lib.left[p][a][take()],0);
+ for(let j=0;j<k;j++){let b=take();add(lib.advance[a][b],3*j);a=b}
+ let b=take();const list=lib.middle[r][a][b];add(list[take(list.length)],3*k);
+ for(let j=3*k-1;j>=0;j--){let c=take();add(lib.return[b][c],j);b=c}
+ add(lib.right[b],0);assert(!index);return plan
+}
+function simulate(series,n,index,word){
+ const rows=[],plan=makePlan(series,n,index);
+ let anchor=0,P=0;
+ for(const [i,shift] of plan){
+    const [a,b,d,r]=edges[i];rows.push(r.map(([x,h,g])=>[x+anchor-(x<=-6?shift:0),h,g]));anchor+=d;P+=r.length;
+ }
+ if(series!==4)assert(P===info(series,n).P);
+ const use=rows.map(()=>0),rays=new Map(),labels=[],cycle=[];
+ let x=0,y=0,h=2;
+ for(let t=0;t<P;t++){
+    const m=x+y,[u,d,g]=rows[m][use[m]++];assert(x===u&&h===d);
+    const key=2*m+(x&1);
+    if(!rays.has(key))rays.set(key,[]);rays.get(key).push([x,t]);
+    cycle.push((g-d+4)%4===1?'R':'L');
+    x+=DX[g];y+=DY[g];h=g;
+ }
+ assert(x===-2&&y===2&&h===2&&rows.every((r,i)=>r.length===use[i]));
+ const cells=[];
+ for(const [key,visits]of rays){
+    visits.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
+    visits.forEach(([a,t],i)=>{labels[t]=i%word.length;assert(word[labels[t]]===cycle[t])});
+    const level=Math.floor(key/2);
+    for(let a=visits[0][0]+2;a<=visits.at(-1)[0];a+=2){
+       const c=visits.filter(([u])=>u<a).length%word.length;
+       if(c)cells.push([-a,a-level,c])
+    }
+ }
+ cells.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
+ const board=new Map(cells.map(([x,y,c])=>[x+','+y,c])),trace=[];
+ x=y=h=0;
+ for(let t=0;t<=2*P;t++){
+   const key=x+','+y, c=board.get(key)||0;
+   assert(c===labels[t%P]);
+   trace.push([x,y,h,c]);
+   if(t%P===0)assert(x===2*t/P&&y===-2*t/P&&!h);
+   board.set(key,(c+1)%word.length);
+   h=(h+(word[c]==='L'?3:1))%4;
+   x+=DX[h];y+=DY[h]
+ }
+ return {rule:word,period:P,drift:[2,-2],head:[0,0,0],cells,turns:cycle.join(''),reads:labels,trace}
+}
+let current,moving=false,stamp=0,serial=0n;
+function arrow(ctx,x,y,h,d){
+ ctx.save();ctx.translate(x,y);ctx.rotate(h*Math.PI/2);ctx.beginPath();ctx.moveTo(0,-d);ctx.lineTo(d*.73,d*.68);ctx.lineTo(0,d*.36);ctx.lineTo(-d*.73,d*.68);ctx.closePath();ctx.lineJoin='round';ctx.strokeStyle='white';ctx.lineWidth=6;ctx.stroke();ctx.fillStyle='#112a2b';ctx.fill();ctx.restore();
+}
+function frame(canvas,points){
+ const ctx=canvas.getContext('2d'),w=canvas.width,h=canvas.height,
+ x=points.map(p=>p[0]),y=points.map(p=>p[1]),l=Math.min(...x),b=Math.min(...y),r=Math.max(...x),t=Math.max(...y);
+ const size=Math.min((w-64)/(r-l+1),(h-64)/(t-b+1)),X=v=>w/2+(v-(l+r)/2)*size,Y=v=>h/2-(v-(b+t)/2)*size;
+ ctx.fillStyle='#fbfcf8';ctx.fillRect(0,0,w,h);
+ if(size>=9){ctx.strokeStyle='#e2ebe4';ctx.lineWidth=1.3;ctx.beginPath();
+ for(let p=l-1;p<=r+2;p++){ctx.moveTo(X(p-.5),Y(t+1.5));ctx.lineTo(X(p-.5),Y(b-1.5))}
+ for(let p=b-1;p<=t+2;p++){ctx.moveTo(X(l-1.5),Y(p-.5));ctx.lineTo(X(r+1.5),Y(p-.5))}ctx.stroke()}
+ return {ctx,X,Y,size}
+}
+function drawSeed(){
+ const {ctx,X,Y,size}=frame($('seed'),current.cells.concat([[0,0]])),d=size>.1?size*.93:1;
+ for(const [x,y,c]of current.cells){
+   ctx.fillStyle=palette[c];ctx.fillRect(X(x)-d/2,Y(y)-d/2,d,d)
+   if(size>45){ctx.fillStyle='white';ctx.font='600 '+size*.51+'px monospace';ctx.textAlign='center';ctx.fillText(c,X(x),Y(y)+size*.17)}
+ }
+ arrow(ctx,X(0),Y(0),0,Math.max(19,size*.46));
+ $('legend').innerHTML=palette.slice(1,current.rule.length).map((c,i)=>'<span class="chip" style="--colour:'+c+'">'+(i+1)+'</span>').join('');
+}
+function draw(t){
+ $('slider').value=t;
+ const {trace,period:P,rule}=current;
+ const {ctx,X,Y,size}=frame($('track'),trace);
+ function stroke(a,b,colour,thick){
+    ctx.beginPath();ctx.lineJoin='round';ctx.lineCap='round';ctx.strokeStyle=colour;ctx.lineWidth=thick;
+    for(let i=a;i<=b;i++){const [x,y]=trace[i];if(i===a)ctx.moveTo(X(x),Y(y));else ctx.lineTo(X(x),Y(y))}
+    ctx.stroke()
+ }
+ const d=Math.max(2,Math.min(13,size*.28));
+ stroke(0,2*P,'#d1ddd5',d*.85);stroke(0,Math.min(t,P),'#007569',d);
+ if(t>P)stroke(P,t,'#bd4f25',d*.71);
+ const [x,y,h,c]=trace[t];arrow(ctx,X(x),Y(y),h,Math.max(19,size*.5));
+ $('clock').textContent=t+' / '+2*P+' moves';
+ $('head').textContent='('+x+', '+y+') · '+['north','east','south','west'][h]+' · '+c+' → '+rule[c];
+}
+function stop(){moving=false;$('play').textContent='Play'}
+function update(reset=false,advance=false){
+ stop();
+ const s=+$('series').value;
+ $('nLabel').hidden=s===4;
+ $('error').textContent='';
+ try{
+   const n=s===4?0:+$('n').value;
+   if(!Number.isInteger(n)||n<0||n>40)throw Error('Choose a whole number from 0 to 40 for n.');
+   const {total}=info(s,n);
+   if(reset)$('rank').value='1';
+   if(advance)$('rank').value=(serial%total+1n).toString();
+   if(!/^\d+$/.test($('rank').value)||BigInt($('rank').value)<1n||BigInt($('rank').value)>total)throw Error('Choose a route from 1 to '+total.toLocaleString('en-GB')+'.');
+   serial=BigInt($('rank').value);
+   const q=simulate(s,n,serial-1n,$('word').value);
+   q.index=String(serial-1n);q.n=n;q.construction=$('series').selectedOptions[0].textContent;
+   current=q;
+   $('period').textContent=q.period.toLocaleString('en-GB');
+   $('size').textContent=q.cells.length.toLocaleString('en-GB');
+   $('number').textContent=serial.toLocaleString('en-GB');
+   $('slider').max=q.period*2;
+   $('why').textContent=total.toLocaleString('en-GB')+(total===1n?' route':' routes')+(s===4?' in the finite graph across 120 periods.':' in this construction at period '+q.period.toLocaleString('en-GB')+'.')+' The same rule drives the walk on every step.';
+   drawSeed();draw(q.period*2);
+   $('save').disabled=false;
+ }catch(e){$('error').textContent=e.message;$('save').disabled=true}
+}
+function play(ts){
+ if(!moving)return;
+ const t=+$('slider').value;
+ if(ts-stamp>26){stamp=ts;draw(Math.min(2*current.period,t+Math.max(1,Math.ceil(current.period/280))))}
+ if(+$('slider').value>=2*current.period)stop();else requestAnimationFrame(play)
+}
+$('play').onclick=()=>{if(moving){stop();return}if(+$('slider').value===2*current.period)draw(0);moving=true;$('play').textContent='Pause';requestAnimationFrame(play)};
+$('slider').oninput=()=>{stop();draw(+$('slider').value)};
+$('reset').onclick=()=>{stop();draw(0)};
+$('step').onclick=()=>{stop();draw((+$('slider').value+1)%(2*current.period+1))};
+$('series').onchange=$('n').onchange=()=>update(true);
+$('word').onchange=()=>update();
+$('next').onclick=()=>update(false,true);
+$('apply').onclick=()=>update();
+$('rank').onkeydown=e=>{if(e.key==='Enter')update()};
+$('save').onclick=()=>{
+ const {trace,...obj}=current;
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(obj)+'\n'],{type:'application/json'}));
+ a.download=obj.rule+'-'+obj.period+'-'+(BigInt(obj.index)+1n)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+};
+update();
+</script>
+</html>

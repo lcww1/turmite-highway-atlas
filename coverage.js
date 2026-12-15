@@ -21,7 +21,7 @@ function loadLength(length) {
     if (!loading.has(length)) {
         const pending = new Promise((resolve, reject) => {
             const script = document.createElement("script");
-            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=edition34";
+            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=edition36";
             script.onload = () => groups.has(length) ? resolve(groups.get(length)) : reject(Error("Missing rule table"));
             script.onerror = () => reject(Error("The rule table could not be loaded."));
             document.head.append(script);
@@ -120,7 +120,7 @@ function renderRecord(r) {
             link("https://arxiv.org/html/math/9501233", "Gale, Propp, Sutherland and Troubetzkoy, §§4–5"));
         else if (r.exclusion === "expanding square (strip induction)")
             cite(link("sweep.html#squares", "Expanding square · " + r.proof_basis),
-                 ["LRLLLLLLLLRL", "LRLLLLLLLLLLLLRL"].includes(r.proof_basis)
+                 ["LRLLLLLLLLRL", "LRLLLLLLLLLLLLRL", "LLLRLLLLLLLLLR", "LLLRLLLLLLLLLLR"].includes(r.proof_basis)
                     ? " · Lean proof from blank, including the infinite continuation."
                     : " · computer-assisted induction, finite trace and proof links.");
         else cite("Certified " + r.exclusion + ". ", link(evidencePath + "non-highway-roster.csv",
@@ -157,6 +157,16 @@ function renderRecord(r) {
         clocks.append(element("li", link("https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/eight-trillion/" + page, title),
             " · " + fmt(moves) + " physical moves · " + outcome + ". ",
             link("https://github.com/lcww1/turmite-field-atlas/blob/76131091b5aac8055859e7e30ff68fbef38f8d1f/data/short-sweep/eight-trillion/" + source, "Source row")));
+    }
+    if (coverageRefs.replication[r.rule]) {
+        const [moves, study, outcome, source] = coverageRefs.replication[r.rule];
+        const reserved = study === "reserve";
+        const place = reserved ? (r.rule === "LRRLRLLR" ? "exit" : r.rule) : "growth";
+        clocks.append(element("li", link("https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/replication/#" + place,
+            reserved ? "Held-back phase" : "Gap-four test"), " · " + fmt(moves) + " physical moves · " + outcome + ". ",
+            link("https://github.com/lcww1/turmite-field-atlas/blob/903c2f787572c5910269fe02a933e511c33c0910/data/short-sweep/replication/" + source, "Source row")));
+        if (r.rule === "LRLRLRRL") clocks.append(element("li", link("https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/replication/#limit",
+            "Separate continuation to 8,000,000,000,000 moves"), " · 2,005,039,921 sites, outside the primary score."));
     }
     if (r.primary_phase2 || r.primary_phase3) clocks.append(element("li",
         link(evidencePath + "search-clocks.csv", "Deep survey"), " · phase 1–2 reached " + fmt(r.primary_phase2)

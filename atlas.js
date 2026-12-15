@@ -107,7 +107,7 @@ function showRule(word) {
         el("proof-note").append(" ", link("https://github.com/lcww1/turmite-highway-atlas/pull/1", "Tim McNamara (timClicks) contributed this card, its onset measurements, illustration and trace."));
     }
 }
-const sweepRules = new Set(["LRLRL", "LRRLR", "LRRLRRRL", "LLRRRLRR", "LLLLRLLLLLR", "LLLRLLLLRLL", "LLRLRRLRLRR"]);
+const sweepRules = new Set(["LRRLRLLR", "LRLRL", "LRRLR", "LRRLRRRL", "LLRRRLRR", "LLLLRLLLLLR", "LLLRLLLLRLL", "LLRLRRLRLRR"]);
 function renderList() {
     const query=el("search").value.trim().toUpperCase(), status=el("priority").value;
     const shape=el("shape-filter").value, traversal=el("traversal-filter").value;

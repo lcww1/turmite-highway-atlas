@@ -1,7 +1,8 @@
-"""Verify the seven Field Atlas additions. Use --field PATH to compare the pinned originals."""
+"""Verify the eight Field Atlas additions. Use --field PATH to compare the pinned originals."""
 
 import argparse
 import sweep_followup as followup
+import sweep_replication as replication
 import itertools
 from collections import defaultdict
 from pathlib import Path
@@ -18,6 +19,7 @@ LIVE = "https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/"
 LONG = {"LLLRLLLLRLL", "LLLLRLLLLLR", "LLRLRRLRLRR"}
 TRACE = ["phase", "x", "y", "incoming_heading", "read"]
 SQUARES = {
+    **replication.SQUARES,
     "LRRRLR": ("120,843,081,688", "½", "two-trillion/squares/PROOF.md"),
     "LRRRRLLR": ("14,997,281,622", "½", "trillion/square/PROOF.md"),
     "LRLLLLLLLLRL": ("17,582,860", "¼", "eight-trillion/twelve/README.md"),
@@ -143,12 +145,14 @@ def collect(field):
                 trace,
             )
     assert len(clocks) == len({r["rule"] for r in clocks}) == 271
+    outputs["replication.csv"] = replication.collect(s, add)
+    assert (DATA/"exit.png").read_bytes() == (s/"replication/reserve/analysis/exit.png").read_bytes()
     for name, table in (("certificates", certs), ("observations", clocks)):
         outputs[name + ".csv"] = csv_text(
             table[0].keys(), sorted(table, key=lambda a: (len(a["rule"]), a["rule"]))
         )
     for w, (_, _, file) in SQUARES.items():
-        assert w in (s / file).read_text()
+        assert w in (s / file.split("#")[0]).read_text()
     latest = s / "eight-trillion"
     outputs.update(followup.collect(latest))
     image = "route-197076.png"
@@ -203,10 +207,13 @@ def picture(w, points):
 def build():
     entries = get_rows(DATA / "certificates.csv")
     by_word = {a["rule"]: a for a in entries}
-    assert set(by_word) == LONG | {"LRLRL", "LRRLR", "LRRLRRRL", "LLRRRLRR"}
+    assert set(by_word) == LONG | {replication.EXIT, "LRLRL", "LRRLR", "LRRLRRRL", "LLRRRLRR"}
     assert by_word["LRLRL"]["shape_id"] == by_word["LLLLRLLLLLR"]["shape_id"]
     assert by_word["LRLRL"]["traversal_id"] != by_word["LLLLRLLLLLR"]["traversal_id"]
     clocks = {r["rule"]: r["moves"] for r in records(DATA / "observations.csv")}
+    latest = get_rows(DATA / "replication.csv")
+    replication.check(latest)
+    clocks.update({a["rule"]:a["moves"] for a in latest})
     files, cards, rows = {}, [], []
     for a in sorted(entries, key=lambda r: -int(r["path"])):
         w = a["rule"]
@@ -223,8 +230,10 @@ def build():
 <a href="data/sweep/{w}.svg"><img alt="One period of {w}" width="1000" height="470" src="data/sweep/{w}.svg"></a>
 <p>Path from {path:,} · drift ({dx:+}, {dy:+})<br>Heading from {pose:,} · full event from {full:,}</p>
 <p>{a["edges"]} edges per spatial repeat · physical stop {int(a["physical_stop"]):,}</p>
-<p><a href="data/sweep/{w}.csv">Trace</a> · <a href="{BASE + a["source"]}">Source</a> · <a href="coverage.html#{w}">Coverage</a></p></article>''')
+<p><a href="data/sweep/{w}.csv">Trace</a> · <a href="{(replication.BASE if w == replication.EXIT else BASE) + a["source"]}">Source</a> · <a href="coverage.html#{w}">Coverage</a></p></article>''')
     def source(file):
+        if file.startswith("replication/"):
+            return replication.BASE + file
         if file.startswith("eight-trillion/"):
             return followup.BASE + file.split("/", 1)[1]
         return BASE + file
@@ -235,23 +244,29 @@ def build():
     )
     body = f'''<p class="breadcrumb"><a href="short-proof-index.html">Short highways</a> · <a href="{LIVE}">Field Atlas sweep</a></p>
 <h1>Highways and expanding squares in the short-rule sweep</h1>
-<p><a href="#seven">Seven later highways</a> · <a href="#squares">Expanding squares</a> · <a href="#entry">384 entry trials</a> · <a href="#long-period">197,076 moves</a> · <a href="#family">A family of least periods</a></p>
-<h2 id="seven">Seven highways beyond the earlier survey</h2>
-<p>Three short walks settled by one trillion moves. The fourth, <a href="#LLRRRLRR">LLRRRLRR</a>, kept spreading for another half trillion. The short survey now has 49 verified highways among 236 primitive words. A separate test of starting colours added three eleven-letter highways.</p>
+<p><a href="#seven">Eight later highways</a> · <a href="#multiplicity">Exponentially many orders</a> · <a href="#squares">Expanding squares</a> · <a href="#entry">384 entry trials</a> · <a href="#long-period">197,076 moves</a> · <a href="#family">A family of least periods</a></p>
+<h2 id="seven">The 50th short highway</h2>
+<p>The position of <a href="#LRRLRLLR">LRRLRLLR</a> starts translating at <strong>3,623,949,267,462</strong> moves. Heading and colour join one move later. Every 1,580 moves the walk shifts eight east and eight south, adding 196 sites. Detection came 3,556,602 moves after the first repeating position.</p>
+<p>An independent replay from blank matched the three complete saved grids, including all 1,560,698,534 cells of the detection rectangle. Lean proves continuation from the recorded field. The approach from blank is computational evidence. <a href="{replication.LIVE}#exit">See the escape and the forecast test</a> · <a href="{replication.BASE}replication/exit/README.md">Exact onset and area</a> · <a href="{replication.LEAN}exit">Lean hypotheses</a></p>
+<a href="data/sweep/exit.png"><img class="comparison" src="data/sweep/exit.png" alt="A thin highway leaves the compact region to the southeast. The first two complete blocks each move the ant eight cells east and eight south."></a>
+<p><a href="{replication.LIVE}#forecast">Compare all 69 walks</a> · <a href="#multiplicity">Explore the infinite family</a> · <a href="exceptions.html#lookup">Look up single-right proof status</a></p>
+<h3>Eight later arrivals</h3>
+<p>Three short walks settled by one trillion moves. The fourth, <a href="#LLRRRLRR">LLRRRLRR</a>, kept spreading for another half trillion. The fifth came from the 69 held-back phases. The short survey now has 50 verified highways among 236 primitive words. A separate test of starting colours added three eleven-letter highways.</p>
 <p>Clocks count completed moves from a blank grid. Path means positions alone. Pose adds the incoming heading. The full event also repeats the colour read. Drift is east, north. A physical stop can fall well after a first repeating position.</p>
 <div class="sr-scroll" tabindex="0" role="region" aria-label="Onsets in completed moves"><table><thead><tr><th>Rule</th><th>Period</th><th>Drift</th><th>Path</th><th>Pose</th><th>Full event</th></tr></thead>
 <tbody>{"".join(rows)}</tbody></table></div>
-<p><a href="data/sweep/certificates.csv">All onsets</a> · <a href="data/sweep/observations.csv">271 physical stops</a> · <a href="{LIVE}two-trillion/#depth">Step through the periods</a></p>
+<p><a href="data/sweep/certificates.csv">All onsets</a> · <a href="data/sweep/observations.csv">271 earlier stops</a> · <a href="data/sweep/replication.csv">98 later observations</a> · <a href="{LIVE}two-trillion/#depth">Step through the periods</a></p>
 <h2>Same drawing, different order</h2>
 <p>The 252 moves of <a href="#LRLRL">LRLRL</a> and the 396 moves of <a href="#LLLLRLLLLLR">LLLLRLLLLLR</a> trace the same 24 undirected edges per spatial repeat. Their turns differ even after reflection and a change of starting phase. For the 272-move route, <a href="{LIVE}two-trillion/#families">3,676 compatible volunteer assignments</a> reproduced the same order. Those cases were selected by archive labels.</p>
 <p>Each drawing shows one period at full onset, north up. The open circle marks the start and the orange dot marks the finish. The trace files retain absolute lattice coordinates.</p>
 <div class="drawing-grid">{"".join(cards)}</div>
-<h2 id="squares">Four expanding squares</h2><p>Quadratic area growth in the block number and linear growth in box width give a square of positive limiting fill. A translating path would stay in a strip of bounded width and could visit only linearly many cells in those boxes. The listed entrances suffice for the recurrence. The six- and eight-letter results combine checked traces and written inductions. Lean now proves the twelve- and sixteen-letter results from blank.</p>
+<h2 id="squares">Seven expanding squares</h2><p>Quadratic area growth in the block number and linear growth in box width give a square of positive limiting fill. A translating path would stay in a strip of bounded width and could visit only linearly many cells in those boxes. The listed entrances suffice for the recurrence. The six- and eight-letter results combine checked traces and written inductions. Lean proves the twelve- and sixteen-letter results from blank. The three new gap-four inductions below use the later entrances of the written constructions. Lean also proves the two words starting LLL from earlier entrances at moves 3,232 and 13,302. The reflected word starting LRRR uses a separate written argument. <a href="{replication.LIVE}#growth">Gap-four results</a> · <a href="{replication.LEAN}squares">Two new Lean proofs</a></p>
 <ul>{squares}</ul>
 <p>After 100 million moves, <a href="coverage.html#LRLLLLLLLLLLLLRL">LRLLLLLLLLLLLLRL</a> had visited just 1,276 sites. Its last return to the origin comes at move 124,245,760. At move 124,255,940 it reaches height 32 with 3,884 sites, enough to certify perpetual expansion. This settles one previously open coverage record.</p>
 <p><a href="{followup.PROOFS}sixteen">16-letter Lean proof</a> · <a href="{followup.PROOFS}twelve">12-letter Lean proof</a> · <a href="{followup.LIVE}#squares">Compare three starting colours</a> · <a href="{followup.PROOFS}cubic">The cubic entrance law</a></p>
 <h3>What happened to the compact walks?</h3>
-<p>One walk per cycle continued from two to eight trillion moves. <a href="{followup.LIVE}#depth-lab">All 22 stayed compact</a> through both doublings. Another 69 have forecasts only. The <a href="{followup.LIVE}#census">115-phase census</a> distinguishes slow growth from permanent confinement. Read the <a href="data/sweep/follow-up.csv">observations and square checkpoints</a> alongside the earlier records.</p>
+<p>One walk per cycle continued from two to eight trillion moves. <a href="{followup.LIVE}#depth-lab">All 22 stayed compact</a> through both doublings. Of <a href="{replication.LIVE}#ledger">the other 69</a>, 67 finished compact, one reached the site limit and one became the 50th short highway. Among the 67 survivors the pooled area forecast beat the fixed ⅔ prediction by 0.0682 percentage points, reversing the earlier result. The <a href="{followup.LIVE}#census">115-phase census</a> distinguishes slow growth from permanent confinement. Read the <a href="data/sweep/follow-up.csv">observations and square checkpoints</a> alongside the earlier records.</p>
+{replication.entry()}
 {followup.section(DATA)}
 <p><a href="{LIVE}two-trillion/#square">Compare the four square plans</a> · <a href="{LIVE}two-trillion/#entry">Can a near match predict entry?</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/tree/main/data/sweep">Reproduction guide</a></p>'''
     files[ROOT / "sweep.html"] = document(
@@ -297,7 +312,7 @@ if __name__ == "__main__":
                 r = ledger[w * n]
                 assert r["status"] == "excluded" and r["proof_basis"] == w
                 assert r["exclusion"] == "expanding square (strip induction)"
-        checkpoints = get_rows(DATA / "follow-up.csv")
+        checkpoints = get_rows(DATA / "follow-up.csv") + get_rows(DATA / "replication.csv")
         assert all(r["rule"] in ledger for r in checkpoints)
         for r in checkpoints:
             if r["study"] == "squares":
@@ -305,5 +320,5 @@ if __name__ == "__main__":
             if r["outcome"] == "highway":
                 assert ledger[r["rule"]]["period"]
     print(
-        "Seven full periods, translated read counts, geometry and illustrations checked."
+        "Eight full periods, translated read counts, geometry and illustrations checked."
     )

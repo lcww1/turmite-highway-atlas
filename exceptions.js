@@ -45,8 +45,8 @@
         get("period-result").textContent = "Length "+format(n)+" · "+format(period)+" moves · "+
             (special ? "80n − 68" : "56n − 52");
         get("proof-result").textContent = n>=690n ? "Lean proves the formula for every length from 690 onward."
-            : verified ? "Lean verifies this blank-start period in the 14 December draft."
-            : "The computational survey gives this period. This length remains on the draft’s list of 608 formal checks.";
+            : verified ? "This blank-start period has a Lean proof in the published developments."
+            : "The computational survey gives this period. This length is among the 574 still awaiting a formal proof across both branches.";
         get("entrance-result").textContent = "Sufficient entrance at move "+format(step)+
             " · drift ("+dx+", "+dy+") · "+(special?24:20)+" edges per spatial repeat.";
         const link=get("entry-plate");

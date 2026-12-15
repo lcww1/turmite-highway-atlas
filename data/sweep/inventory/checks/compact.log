@@ -1,0 +1,11 @@
+366 interfaces, 460 transitions, 3568 chains
+376 interfaces, 474 transitions, 10704 chains
+3568 ordered paths, 81 already in the input 60 periods
+Range 168 1240 most frequent [(808, 449), (856, 449), (644, 288), (692, 288), (680, 197)]
+Added 48
+366 interfaces, 508 transitions, 79546 chains
+Distinct generator lengths 66
+Distinct cyclic orders 79546
+Least periods 66
+Period range 168 to 1240
+All 79,546 orders checked. Five-stage count and decompressed SHA-256 verified.

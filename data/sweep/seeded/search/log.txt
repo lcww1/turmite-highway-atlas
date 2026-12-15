@@ -1,0 +1,14 @@
+366 interfaces, 508 transitions, 79546 chains
+Searching mid0 366 0 66986
+Finished mid0 659 summary LLRLRRLLL 2 66986 0 25721834
+372 interfaces, 522 transitions, 97190 chains
+Searching mid1 372 366 2256
+Finished mid1 14 summary LLRLRRLLL 2 2256 0 854106
+Searching tri0 372 0 69142
+Finished tri0 1128 summary LLRLRRLLL 3 69142 0 4424868339
+528 interfaces, 877 transitions, 2962074298 chains
+Searching mid2 528 372 70200
+Finished mid2 563 summary LLRLRRLLL 2 70200 0 33346137
+Searching tri1 528 372 70200
+Finished tri1 906 summary LLRLRRLLL 3 70200 0 6702883312
+{(((0, 1), (0, 2), (0, 1), (1, 2), (1, 1), (-2, 2)), 0, ((0, 2, 1), (0, 2, 1), (1, 2, 1))): ('LLRLRRLLLLR', 0, 0)}

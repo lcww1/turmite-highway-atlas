@@ -146,7 +146,7 @@ def build():
         word = a["rule"]
         assert word not in replays and word in clocks
         replays[word] = (vector(a), f"sweep/certificates.csv:{line}")
-    squares = {"LRRRLR", "LRRRRLLR", "LRLLLLLLLLRL", "LRLLLLLLLLLLLLRL"}
+    squares = {"LLLRLLLLLLLLLR", "LLLRLLLLLLLLLLR", "LRRRLRRRRRRRRRR", "LRRRLR", "LRRRRLLR", "LRLLLLLLLLRL", "LRLLLLLLLLLLLLRL"}
     field = {r["rule"]: vector(r, "period") for r in records(EVIDENCE / "field-highways.csv")}
     positive, negative, by_root, report_root = {}, {}, defaultdict(list), defaultdict(list)
     for word in words:
@@ -261,6 +261,9 @@ def products(rows):
         tallies[a["study"]] += 1
     assert len(latest) == 155 and tallies == dict(depth=44, census=115, delay=2, squares=22)
     detail_data["followup"] = latest
+    replication = list(records(ROOT / "data/sweep/replication.csv"))
+    detail_data["replication"] = {r["rule"]: [int(r["moves"]), r["study"], r["outcome"], r["source"]] for r in replication}
+    assert len(detail_data["replication"]) == len(replication) == 98
     counts = []
     files = {}
     files["data/coverage/references.js"] = "const coverageRefs = " + json.dumps(detail_data, separators=(",", ":")) + ";\n"

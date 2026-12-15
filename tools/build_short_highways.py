@@ -4,7 +4,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from build_coverage import primitive
-from verify_sweep import BASE, check_period
+from verify_sweep import BASE, check_period, replication
 from build_shape_index import document
 from verify_shapes import read_rows
 
@@ -59,16 +59,16 @@ def build(checkout):
     assert len({shapes[w]["shape_id"] for w in line}) == 22
     assert len({shapes[w]["traversal_id"] for w in line}) == 39
     added = [a for a in read_rows(DATA / "sweep/certificates.csv") if len(a["rule"]) <= 8]
-    assert len(added) == 4 and not set(line).intersection(a["rule"] for a in added)
+    assert len(added) == 5 and not set(line).intersection(a["rule"] for a in added)
     all_records = [shapes[w] for w in line] + added
-    assert len({a["shape_id"] for a in all_records}) == 25
-    assert len({a["traversal_id"] for a in all_records}) == 43
+    assert len({a["shape_id"] for a in all_records}) == 26
+    assert len({a["traversal_id"] for a in all_records}) == 44
     for a in sorted(added, key=lambda r: int(r["path"])):
         w = a["rule"]
         total += len(check_period(a)) - 1
         period, path, pose, full = (int(a[k]) for k in ("period", "path", "pose", "full"))
         drift = f'({int(a["dx"]):+d}, {int(a["dy"]):+d})'
-        source = BASE + a["source"]
+        source = (replication.BASE if w==replication.EXIT else BASE) + a["source"]
         plate = ""
         if w in later:
             assert read_rows(DATA/"traces"/(w+".csv")) == read_rows(DATA/"sweep"/(w+".csv"))
@@ -80,15 +80,15 @@ def build(checkout):
 <p>Path onset <strong>{path:,}</strong><br>Full event {full:,}</p>
 <p>{plate}<a href="data/sweep/{w}.csv">Physical trace</a> · <a href="{source}">Field Atlas proof</a></p></article>""")
         rows.insert(0, f'| [{w}](https://lcww1.github.io/turmite-highway-atlas/sweep.html#{w}) | {period:,} | {drift} | {path:,} | {pose:,} | {full:,} | [Proof]({source}) |')
-    assert total == 14110
+    assert total == 15690
     repeat = sorted(set(atlas) - set(line) - later, key=lambda w: (len(w), w))
     extras = " · ".join(f'<a href="index.html#{w}">{w}</a>' for w in repeat)
     options = "".join(f'<option value="{i}">{i} letters</option>' for i in range(2, 9))
-    intro = ("All 49 primitive highway proofs in the Field Atlas short sweep have illustrated records here. "
-             "Together they cover 25 drawings in 43 turn orders. A primitive word cannot be written as "
+    intro = ("All 50 primitive highway proofs in the Field Atlas short sweep have illustrated records here. "
+             "Together they cover 26 drawings in 44 turn orders. A primitive word cannot be written as "
              "repetitions of a shorter word. This collection covers the known proofs. Other blank starts remain unresolved.")
     body = f'''<h1>Short highways</h1><p>{intro}</p>
-<p><a href="https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/">Field Atlas sweep</a> · <a href="data/coverage/evidence/field-highways.csv">Original 45 records</a> · <a href="sweep.html">Four later short highways and three longer ones</a> · <a href="coverage.html">Check all rules</a></p>
+<p><a href="https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/">Field Atlas sweep</a> · <a href="data/coverage/evidence/field-highways.csv">Original 45 records</a> · <a href="sweep.html">Five later short highways and three longer ones</a> · <a href="coverage.html">Check all rules</a></p>
 <div id="short-tools" hidden><label>Word length<select id="short-length"><option value="0">All lengths</option>{options}</select></label>
 <label>Order by<select id="short-sort"><option value="path">Latest path onset</option><option value="period">Longest period</option><option value="word">Length and spelling</option></select></label>
 <p id="short-total" role="status"></p></div>
@@ -115,4 +115,4 @@ if __name__ == "__main__":
             assert file.read_text() == source, file
         else:
             file.write_text(source)
-    print("49 primitive rules, 14,110 departures, 43 orders, 25 drawings and six repeated spellings checked.")
+    print("50 primitive rules, 15,690 departures, 44 orders, 26 drawings and six repeated spellings checked.")

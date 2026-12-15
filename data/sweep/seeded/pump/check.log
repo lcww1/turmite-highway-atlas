@@ -1,0 +1,8 @@
+Base graph multiplicities [(168, 1), (216, 1), (232, 5), (280, 5)]
+Variable rows verified at both parities 62 distinct edges
+Checked 86 pieces across 26 endpoint pairs and types
+Base support constants by middle type [('M40', [(30, 8)]), ('M72', [(52, 4), (53, 16)]), ('M104', [(77, 32), (84, 8)])]
+Direct two-period simulations with k 0 passed 272
+Direct two-period simulations with k 1 passed 4352
+Direct two-period simulations with k 2 passed 18
+Direct two-period simulations with k 9 passed 18

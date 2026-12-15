@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One seven-letter word, 79,546 highways</title>
+<style>
+*{box-sizing:border-box}html{background:#fcfbf7;color:#163b3b;font:17px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}body{margin:0}main{max-width:1160px;padding:32px 28px;margin:auto}h1,h2{font:normal clamp(32px,5vw,60px)/1.03 Georgia,serif;letter-spacing:-1.1px;margin:14px 0}h2{font-size:29px}.flag{color:#a23d1e;font:bold 13px/1.5 system-ui;letter-spacing:1.8px}p{margin:8px 0 16px}#intro{max-width:940px;font-size:19px;color:#415e5b}.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.controls{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:16px;border-block:1px solid #afc2bb;padding:20px 0;align-items:end}[hidden]{display:none!important}.choices{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}.choices button[aria-pressed=true]{background:#006460;color:#fff}.choose{display:flex;gap:8px;align-items:center}.choose input{min-width:0;flex:1;font:17px ui-monospace,monospace;padding:10px;border:1px solid #809993;border-radius:6px}.choose button{padding:8px}.full{width:100%}label,small{display:block;color:#395654;font-size:14px}label{font-weight:600}button,select{color:#123f40;font:inherit;padding:9px;border:1px solid #809993;border-radius:6px;background:#fff;cursor:pointer;max-width:100%}select{display:block;width:100%;font:15px ui-monospace,Menlo,monospace;margin-top:6px}button:hover{background:#e0f1eb}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #a23d1e;outline-offset:3px}button:disabled{opacity:.45;cursor:default}figure{min-width:0;margin:8px 0 12px}canvas{width:100%;display:block;background:#fff;border:1px solid #c8d5cf;border-radius:6px;aspect-ratio:5/4}figcaption{font-size:15px;color:#395654;margin-top:8px}.mono,code,output{font-family:ui-monospace,Menlo,monospace;font-size:.95em}.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:4px 0 16px}.toolbar label{flex:1;min-width:125px}input{display:block;accent-color:#006460;width:100%;margin:8px 0}#clock{min-width:110px;text-align:right}.stat{font:normal 23px Georgia,serif}#play{background:#006460;color:#fff;min-width:86px}.foot{padding-top:14px;border-top:1px solid #afc2bb;color:#395654}a{color:#005c5b}.dot{display:inline-block;min-width:22px;text-align:center;margin:0 1px;color:white;border-radius:4px}#info{min-height:1.5em}#error{color:#a23d1e}#palette{margin-top:8px}summary{cursor:pointer;font-weight:600}
+@media(max-width:810px){.controls{grid-template-columns:1fr 1fr}.controls>div:last-child{grid-column:1/-1}.grid{gap:12px}h2{font-size:24px}main{padding:22px 18px}}
+@media(max-width:640px){.controls,.grid{grid-template-columns:1fr}.grid{gap:0}.toolbar label{display:block;flex-basis:100%;order:6}#clock{min-width:80px;font-size:15px;margin-left:auto}html{font-size:16px}#intro{font-size:17px}}
+</style>
+<main>
+<div class="flag">TURMITE HIGHWAYS &nbsp; / &nbsp; FINITE STARTS</div>
+<h1>One seven-letter word, 79,546 highways</h1>
+<p id="intro">Change a finite set of painted cells and the same ant follows a different route. All 79,546 constructions work with <code>LLRLRRL</code>. They include 81 paths that the Atlas records from blank across several rules. Every prepared walk starts at the origin facing north and repeats immediately.</p>
+<div class="choices"><button id="built" aria-pressed="true">Constructed paths</button><button id="known" aria-pressed="false">Atlas sources</button></div>
+<section class="controls">
+<label>Turn word<select id="word"></select></label>
+<div id="choose-new"><label for="number">Path number from 1 to 79,546</label><div class="choose"><input id="number" type="number" min="1" max="79546" value="255"><button id="go">Show</button><button id="random">Random</button></div></div>
+<label id="choose-known" hidden>Path by period and source rule<select id="case"></select></label>
+<div><span class="stat" id="availability"></span><small>Available in this collection</small></div>
+</section>
+<div class="grid">
+<figure><h2 id="seedTitle">Minimum seed</h2><canvas id="seed" width="1200" height="960" aria-label="The finite seed, with a black arrow at the starting pose"></canvas><figcaption>Colours give the old label before the first move. Blank cells carry label 0. The black arrow marks the head.</figcaption><div id="palette"></div></figure>
+<figure><h2 id="walkTitle">The repeating path</h2><canvas id="walk" width="1200" height="960" aria-label="The head path to the selected time"></canvas><figcaption>Alternating teal and rust mark successive periods. The path is drawn from the selected word and seed. North is up and east is right.</figcaption></figure>
+</div>
+<section class="toolbar">
+<button id="play">Play</button><button id="restart">Reset</button><button id="next">Step</button>
+<label>Physical moves<input id="time" type="range" min="0" value="0"></label><output id="clock"></output>
+</section>
+<p id="info"></p><p id="error" role="alert"></p>
+<div class="choices"><button id="download">Save this seed and path</button></div>
+<div class="foot">
+<details><summary>What was checked</summary>
+<p>The constructed paths come from joining compatible diagonal sections of the 81 measured orders. In Atlas mode the selector names the blank-start record that supplied a path. The eight- and nine-letter words support one and two extra measured paths respectively, outside the construction. The selected turn word drives the walk shown here. At each step, read the label, turn, increment the old label modulo the length of the word and move one unit. The explorer checks the first six periods against the supplied turns and drift.</p>
+<p>The minimum counts initially nonzero sites for this immediate ordered path over all cyclic cuts. A different path or an allowed transient could cost less. A separate finite proof checks all future visits. The source library contains routes extracted from 8,475 known positive entries through length 16. The collection gives a lower bound on what each word can do.</p>
+</details>
+</div>
+<noscript>JavaScript is needed for the simulator.</noscript>
+</main>
+<script>
+'use strict';
+const routes=__RECORDS__;
+const graph=__GRAPH__;
+__REACH__
+const el=id=>document.getElementById(id);
+const palette=['#fff','#00655e','#a7391a','#6652a0','#956400','#146b98','#a73867','#3f6116','#353b60','#7d352c','#365d5e'];
+const prefix='LLRLRRLLLLL', direction=[[0,1],[1,0],[0,-1],[-1,0]];
+let path=[],active,timer=0,at=0,mode=true;
+for(let n=7;n<=11;n++)el('word').add(new Option(prefix.slice(0,n),prefix.slice(0,n)));
+el('word').selectedIndex=0;
+function pick(){
+ el('choose-known').hidden=mode;el('choose-new').hidden=!mode;
+ el('built').setAttribute('aria-pressed',String(mode));el('known').setAttribute('aria-pressed',String(!mode));
+ if(mode){el('availability').textContent='79,546 paths · 66 periods';choose();return}
+ const target=el('case').value||'LLRLRRL',word=el('word').value;
+ const ok=routes.filter(r=>word.repeat(2).startsWith(prefix.slice(0,r.k)));
+ el('availability').textContent=ok.length+' paths · '+new Set(ok.map(r=>r.cycle.length)).size+' periods';
+ el('case').replaceChildren();
+ for(const r of ok)el('case').add(new Option(r.cycle.length+' · '+r.source,r.source));
+ if(ok.some(r=>r.source===target))el('case').value=target;
+ choose();
+}
+function choose(){
+ stop();
+ const rule=el('word').value;
+ const id=Math.max(1,Math.min(79546,Math.trunc(Number(el('number').value)||1)));
+ el('number').value=id;
+ active=mode?assemble(id):routes.find(r=>r.source===el('case').value);
+ const board=new Map(active.seed.map(([x,y,c])=>[x+','+y,c]));
+ let x=0,y=0,h=0;path=[];
+ for(let t=0;t<=6*active.cycle.length;t++){
+   const key=x+','+y,c=board.get(key)||0;
+   path.push([x,y,h,c]);
+   if(rule[c]!==active.cycle[t%active.cycle.length])throw new Error('Turn mismatch at move '+t);
+   if(t%active.cycle.length===0&&(h!==0||x!==t/active.cycle.length*active.delta[0]||y!==t/active.cycle.length*active.delta[1]))throw new Error('Drift mismatch');
+   board.set(key,(c+1)%rule.length);
+   h=(h+(rule[c]==='L'?3:1))%4;
+   x+=direction[h][0];y+=direction[h][1];
+ }
+ el('seedTitle').textContent=active.seed.length+' painted cells';
+ el('walkTitle').textContent=active.cycle.length+' moves per period';
+ el('time').max=path.length-1;
+ el('palette').replaceChildren();
+ for(let c=1;c<rule.length;c++){
+   const a=document.createElement('span');a.textContent=c;a.className='dot';a.style.background=palette[c];el('palette').append(a);
+ }
+ paint('seed',active.seed.concat([[0,0]]),0);
+ seek(path.length-1);
+}
+function paint(id,pts,time){
+ const ctx=el(id).getContext('2d'),xx=pts.map(z=>z[0]),yy=pts.map(z=>z[1]);
+ const x0=Math.min(...xx),x1=Math.max(...xx),y0=Math.min(...yy),y1=Math.max(...yy);
+ const size=Math.min(1120/(x1-x0+2),880/(y1-y0+2));
+ const px=x=>600+size*(x-(x0+x1)/2),py=y=>480-size*(y-(y0+y1)/2);
+ ctx.clearRect(0,0,1200,960);
+ if(size>11){
+   ctx.fillStyle='#d7e1da';
+   for(let x=x0-1;x<=x1+1;x++)for(let y=y0-1;y<=y1+1;y++)ctx.fillRect(px(x)-1,py(y)-1,2,2);
+ }
+ const mark=id==='seed'?[0,0,0]:pts[time];
+ if(id==='seed'){
+   for(const [x,y,c]of active.seed){ctx.fillStyle=palette[c];ctx.fillRect(px(x)-size*.46,py(y)-size*.46,size*.92,size*.92)}
+ }else{
+   for(let start=0;start<time;start+=active.cycle.length){
+     const end=Math.min(time,start+active.cycle.length);
+     ctx.beginPath();ctx.moveTo(px(pts[start][0]),py(pts[start][1]));
+     for(let j=start+1;j<=end;j++)ctx.lineTo(px(pts[j][0]),py(pts[j][1]));
+     ctx.lineWidth=Math.max(1.8,Math.min(7,.24*size));ctx.lineJoin='round';
+     ctx.strokeStyle=(start/active.cycle.length)%2?'#b04220':'#007065';ctx.stroke();
+   }
+ }
+ const [x,y,h]=mark;
+ ctx.save();ctx.translate(px(x),py(y));ctx.rotate(h*Math.PI/2);
+ const u=Math.max(8,Math.min(20,size*.46));ctx.beginPath();ctx.moveTo(0,-u*1.3);ctx.lineTo(-u,u);ctx.lineTo(0,u*.6);ctx.lineTo(u,u);ctx.closePath();ctx.lineWidth=3;ctx.strokeStyle='white';ctx.stroke();ctx.fillStyle='#101f21';ctx.fill();ctx.restore();
+}
+function seek(t){
+ at=Math.min(t,path.length-1);el('time').value=at;el('next').disabled=at===path.length-1;
+ el('clock').textContent=at+' / '+(path.length-1);
+ const [x,y,h,c]=path[at];
+ el('info').textContent='Head ('+x+', '+y+') facing '+['north','east','south','west'][h]+', reading '+c+'. Drift per period ('+active.delta.join(', ')+').';
+ paint('walk',path,at);
+}
+function stop(){clearInterval(timer);timer=0;el('play').textContent='Play'}
+el('play').onclick=()=>{
+ if(timer){stop();return}
+ if(at===path.length-1)seek(0);
+ el('play').textContent='Pause';timer=setInterval(()=>{seek(at+Math.ceil(active.cycle.length/80));if(at>=path.length-1)stop()},32);
+};
+el('next').onclick=()=>{stop();seek(at+1)};
+el('restart').onclick=()=>{stop();seek(0)};
+el('time').oninput=e=>{stop();seek(+e.target.value)};
+el('word').onchange=pick;el('case').onchange=choose;
+el('built').onclick=()=>{mode=true;pick()};
+el('known').onclick=()=>{mode=false;pick()};
+el('go').onclick=choose;
+el('random').onclick=()=>{el('number').value=1+Math.floor(Math.random()*79546);choose()};
+el('number').onkeydown=e=>{if(e.key==='Enter')choose()};
+el('download').onclick=()=>{
+ const data={word:el('word').value,origin:[0,0],heading:0,period:active.cycle.length,displacement:active.delta,cells:active.seed,turns:active.cycle,source:active.source};
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}));a.download='seed-'+data.word+'-'+(active.id||active.source)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+window.addEventListener('error',e=>el('error').textContent=e.message);
+pick();
+</script>
+</html>

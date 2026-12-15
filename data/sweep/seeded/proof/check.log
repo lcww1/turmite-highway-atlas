@@ -1,0 +1,6 @@
+Graph SHA-256 efd5765c7f311c22677182449a40fcc854bac1c8743459a9c72074ea92ad7f41
+period values 120 min 168 max 1560 paths 2962074298 weighted sum 4345898026336
+rows values 44 min 15 max 103 paths 2962074298 weighted sum 286437901330
+bottom_seed values 915 min 40 max 2398 paths 2962074298 weighted sum 6601257951584
+Most frequent [(1512, 1073741824), (1560, 1073741824), (1448, 201326592), (1496, 201326592)]
+Absent periods 548 and 1252 True

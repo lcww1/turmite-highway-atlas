@@ -1,0 +1,8 @@
+Ledger endpoints matched for 59 rows. External onset references matched for 23.
+58 rows with cyclic reduced left-run counts 000021200020011100012000021200020011100012
+1 rows with cyclic reduced left-run counts 0000102100012001000120000202200001021000120010001200002022
+all 59 {'step': 278089724536, 'completed_rights': 9397676355, 'at_most_to_path': 67325, 'at_most_to_full': 66329}
+pending 51 {'step': 276903771791, 'completed_rights': 9369528704, 'at_most_to_path': 61626, 'at_most_to_full': 60740}
+pilot 5 {'step': 1724887181, 'completed_rights': 44937216, 'at_most_to_path': 6875, 'at_most_to_full': 6789}
+Path precedes full events by more than a period 52 4092 2860
+All finite trace and consistency checks passed.

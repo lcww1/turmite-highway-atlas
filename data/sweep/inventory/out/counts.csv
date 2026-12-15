@@ -1,0 +1,7 @@
+scope,rules,ordered_routes,prefixes,multiple,max_orders,max_periods,maximum_prefix
+sixteen,2219,1472,1345,460,51,25,LLRLRRLLL
+fifteen,1174,863,802,189,31,18,LLRLRRLLL
+combined,3393,2042,1841,771,70,28,LLRLRRLLL
+sample,3394,2043,1842,772,70,28,LLRLRRLLL
+through16,8475,3225,2906,1292,83,36,LLRLRRLLLLL
+expanded,8476,3226,2907,1293,83,36,LLRLRRLLLLL
