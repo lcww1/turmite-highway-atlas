@@ -49,7 +49,7 @@ def study():
 <p>Explore the literal blank start for any integer <i>n</i> ≥ 7. The <a href="{FOLDER}/classification.csv">683-row table</a> covers lengths through 689. At 690 and above, a single symbolic calculation supplies the entrance.</p>
 <section class="sr-console" id="exception-lab" hidden style="overflow-wrap:anywhere">
 <div class="sr-lengths"><label>Length <input type="text" inputmode="numeric" id="length-input" size="6" value="65" style="font:inherit;padding:7px;width:7em"></label>
-{''.join(f'<button type="button" data-length="{n}">{n}</button>' for n in [7,27,65,143,283,690])}</div>
+{''.join(f'<button type="button" data-length="{n}">{n}</button>' for n in [7,9,27,41,45,65,143,283,690])}</div>
 <div aria-live="polite"><h3 id="period-result"></h3><p id="proof-result"></p></div>
 <div id="split-view"><p id="entrance-result"></p>
 <p>Each bar counts complete left-turn squares after one right turn. Compare the same turn in both blocks by moving the slider. The rows share a scale.</p>
@@ -59,7 +59,7 @@ def study():
 <output id="turn-counts" for="turn-index" style="display:block;margin:6px 0 0"></output>
 <p id="period-sum"></p><a href="#n65" id="entry-plate">Open this plate</a></div></section>
 <script type="application/json" id="classification-data">{json.dumps(info,separators=(',',':'))}</script>
-<script defer src="exceptions.js?v=36"></script>
+<script defer src="exceptions.js?v=advance16"></script>
 <h2 id="mechanism">Why the period changes</h2>
 <p>At length five, outside the survey range, <a href="family24.html">LLLRL reaches this same 29-right-turn mechanism</a> from blank. The two blocks take 158 and 174 moves.</p>
 <p>Every four successive left turns trace a square and restore the head’s pose. Divide each run of left turns after a right turn into complete squares plus a remainder. The three adjustable counts in a block determine the next block.</p>
@@ -70,8 +70,8 @@ def study():
 <p>The second mechanism adds 20 square circuits per extra letter. Its 58 right turns and 34 remaining left turns account for 92 moves. Thus 4(20<i>n</i> − 40) + 92 = 80<i>n</i> − 68.</p>
 <p>The two blocks translate the head by two cells on each axis. A shorter generator would have to halve that translation and the period. Identical halves would require both <i>n</i> − 5 and <i>n</i> − 4 to be even. Consecutive integers cannot satisfy both conditions. The <a href="single-right.html">balanced finite seeds</a> use the other mechanism.</p>
 <h2 id="scope">How far does the proof go?</h2>
-<p>The <a href="{DOCS}/single_right_blank.md">computer-assisted survey</a> found these three exceptions. The <a href="{DOCS}/single_right_finite.md">earlier reduction</a> settled 75 cases through length 689 and every length from 690 on. The <a href="https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep/classification">two later proof batches</a> add 24 and 16 cases, six in common. Their union covers 109 of 683 lengths. The <a href="{FOLDER}/pending.csv">574 remaining cases</a> include 34 below 65. These figures combine the two published lists. Neither a joint Lean theorem nor an exhaustive classification is claimed.</p>
-<p><a href="https://github.com/lcww1/turmite-highway-atlas/tree/main/data/sweep/single-right">Independent replay of lengths 7–65</a> · <a href="data/sweep/single-right/all.csv">59 onset records</a> · <a href="https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep/classification/below65.csv">34 remaining below 65</a></p>
+<p>The <a href="{DOCS}/single_right_blank.md">computer-assisted survey</a> found these three exceptions. The <a href="{DOCS}/single_right_finite.md">earlier reduction</a> settled 75 cases through length 689 and every length from 690 on. The <a href="https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep/classification">two later proof batches</a> add 24 and 16 cases, six in common. Their union covers 109 of 683 lengths. The <a href="https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance/classification">joint proof and two further lengths, 41 and 45</a>, followed by <a href="https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance/nine">length 9</a>, raise this to <strong>112 of 683</strong>. The <a href="{FOLDER}/pending.csv">571 remaining cases</a> include <a href="{FOLDER}/pending-low.csv">31 below 65</a>. The first-exception claim remains open.</p>
+<p><a href="sweep-results.html#single-right">Why the first position precedes the repeating read</a> · <a href="data/sweep/single-right/all.csv">59 onset records</a> · <a href="https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance/nine/lean/TurmiteLean/Highways/SingleRight/NineProgress.lean">Reduction in Lean</a></p>
 <p>The atlas reconstructed both blocks and the signed drift for all 683 recorded entrances. For the three exceptional lengths it also walked from blank twice, compared every departure with the earlier records and checked propagation and leastness. These studies sit outside the 1–16 coverage totals.</p>
 <p><a href="{LEAN}/FiniteProgress.lean#L67">Formal scope</a> · <a href="{LEAN}/Three.lean">Three exceptional periods</a> · <a href="{LEAN}/SecondPattern.lean">Square counts</a> · <a href="{LEAN}/SecondHighway.lean">Leastness</a></p>
 {''.join(plates)}

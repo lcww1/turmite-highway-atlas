@@ -5,9 +5,15 @@ A turmite follows a word of left and right turns on a square grid. A **highway**
 ## Start here
 
 - **[Read a record](https://lcww1.github.io/turmite-highway-atlas/guide.html)** with Langton’s ant. Compare the first repeating position, heading and cell reading.
-- **[Find a turning rule](https://lcww1.github.io/turmite-highway-atlas/index.html#catalogue)** among 3,994 illustrated rules, or check every L-first word through 16 letters in [coverage](https://lcww1.github.io/turmite-highway-atlas/coverage.html). The larger total of 8,477 proved highways includes the illustrated records.
+- **[Find a turning rule](https://lcww1.github.io/turmite-highway-atlas/index.html#catalogue)** among 3,994 illustrated rules, or check every L-first word through 16 letters in [coverage](https://lcww1.github.io/turmite-highway-atlas/coverage.html). The larger total of 8,478 proved highways includes the illustrated records.
 - **[Compare drawings](https://lcww1.github.io/turmite-highway-atlas/shapes.html)** to see how different turn orders can trace the same edges.
 - **[Browse studies by question](https://lcww1.github.io/turmite-highway-atlas/studies.html)** and [proof sheets by length](https://lcww1.github.io/turmite-highway-atlas/studies.html#reports). The [Field Atlas](https://lcww1.github.io/turmite-field-atlas/) follows other behaviours. [TurmiteLean](https://github.com/lcww1/turmite-lean) gives formal proofs for specific results.
+
+## [Beyond the short-rule sweep](https://lcww1.github.io/turmite-highway-atlas/sweep-results.html)
+
+Two nine-letter rules now have proofs from blank. One fills an [expanding triangle](https://lcww1.github.io/turmite-highway-atlas/sweep-results.html#triangle), the other follows a [452-step highway](https://lcww1.github.io/turmite-highway-atlas/sweep-results.html#single-right). A long LLRR replay found [two counterexamples](https://lcww1.github.io/turmite-highway-atlas/sweep-results.html#llrr) to the proposed overflow-square bound. The [forecast test](https://lcww1.github.io/turmite-highway-atlas/sweep-results.html#forecast) separates advance highway warnings from temporary changes of growth.
+
+[Explore 16 reconstructed orders](https://lcww1.github.io/turmite-highway-atlas/data/sweep/advance/orders.html) · [Try the radial assignment](https://lcww1.github.io/turmite-highway-atlas/data/sweep/advance/packing.html) · [Lean results](https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance) · [Data and replay](https://github.com/lcww1/turmite-field-atlas/tree/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/advance) · [Offline download](https://github.com/lcww1/turmite-field-atlas/releases/tag/sweep-advance-20261216)
 
 ## A late exit and a choice of highways
 
@@ -15,7 +21,7 @@ A turmite follows a word of left and right turns on a square grid. A **highway**
 
 **[One word, exponentially many highways](https://lcww1.github.io/turmite-highway-atlas/sweep.html#multiplicity)**. A finite choice of starting colours lets `LLRLRRL` realise at least 4ⁿ cyclic turn orders at each of the least periods 168 + 64n and 216 + 64n for every n ≥ 0. The same construction covers `LLRLRRLL`. [Try a route](https://lcww1.github.io/turmite-highway-atlas/data/sweep/seeded/explorer.html) · [Read the argument](data/sweep/seeded/) · [Lean proof](https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep/seeded)
 
-[Three giant paths](data/sweep/inventory/Giants.md) · [Which single-right lengths remain open?](https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep/classification) · [Test the growth forecasts](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/replication/#forecast) · [Evidence guide](data/sweep/)
+[Three giant paths](data/sweep/inventory/Giants.md) · [Which single-right lengths remain open?](https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance/nine) · [Test the growth forecasts](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/replication/#forecast) · [Evidence guide](data/sweep/)
 
 ## An illustrated example
 
@@ -84,7 +90,7 @@ The 174 illustrated rules add 172 traversal orders. Of the 125 sixteen-letter ma
 
 [Explore the 2,219 replays](https://lcww1.github.io/turmite-highway-atlas/sixteen.html) · [Certificates](data/sixteen/certificates.csv) · [Evidence](data/sixteen/evidence.zip) · [Verification](METHODS.md#sixteen-letter-pilot)
 
-All 36 pilot cases and all 2,183 follow-ups passed. Together they cover **434 drawings and 1,472 ordered traversals**. The longest period advances [24 repeats in 1,769,928 moves](https://lcww1.github.io/turmite-highway-atlas/sixteen.html#giant). Every report in the reviewed inventory now has a proof. The 53,315 words with only finite evidence may include further highways.
+All 36 pilot cases and all 2,183 follow-ups passed. Together they cover **434 drawings and 1,472 ordered traversals**. The longest period advances [24 repeats in 1,769,928 moves](https://lcww1.github.io/turmite-highway-atlas/sixteen.html#giant). Every report in the reviewed inventory now has a proof. The 53,283 words with only finite evidence may include further highways.
 
 ## All reported highways through fifteen letters
 
@@ -92,7 +98,7 @@ All 36 pilot cases and all 2,183 follow-ups passed. Together they cover **434 dr
 
 The 36-case pilot and all 1,138 follow-ups passed. Their 36,269,034 departures describe **284 drawings and 863 ordered traversals**. The largest period, [34,911,892 moves](https://lcww1.github.io/turmite-highway-atlas/fifteen.html#LLRLRRLRRRLLLLL), advances by 312 repeats of its drawing. Another rule has a colour delay of more than five periods.
 
-Through length fifteen, **4,358** of the 32,767 L-first words have proved highways, 1,876 have exclusions and 26,533 remain open.
+Through length fifteen, **4,358** of the 32,767 L-first words have proved highways, 1,892 have exclusions and 26,517 remain open.
 
 ## All reported highways through fourteen letters
 
@@ -100,17 +106,17 @@ Through length fifteen, **4,358** of the 32,767 L-first words have proved highwa
 
 All 36 pilot cases and 583 follow-ups passed. The new sheet contains **177 drawings and 492 ordered traversals**. Seven walks need at least a whole period for colour readings to settle. For [LLRRRLLLLLRLLL](https://lcww1.github.io/turmite-highway-atlas/fourteen.html#LLRRRLLLLLRLLL) that delay spans two complete 484-move periods and another 115 moves.
 
-Of the 16,383 L-first words through length fourteen, **2,233** now have proved highways, 1,070 have exclusions and 13,080 remain open. The new proofs credit the existing volunteer reports.
+Of the 16,383 L-first words through length fourteen, **2,233** now have proved highways, 1,079 have exclusions and 13,071 remain open. The new proofs credit the existing volunteer reports.
 
 ## All reported highways through thirteen letters
 
 [Inspect the 303 new replays](https://lcww1.github.io/turmite-highway-atlas/thirteen.html) · [Certificates and timings](data/thirteen/certificates.csv) · [Traces and onset windows](data/thirteen/evidence.zip)
 
-All 24 pilot cases passed, including the 63,500-move highway. The other 279 passed the same checks. Between them these 303 reports cover **98 drawings and 257 ordered traversals**. Five take at least a whole period for the colour readings to catch up with the path. Through length thirteen, **1,155** of the 8,191 words have proved highways, 542 have exclusions and 6,494 remain open.
+All 24 pilot cases passed, including the 63,500-move highway. The other 279 passed the same checks. Between them these 303 reports cover **98 drawings and 257 ordered traversals**. Five take at least a whole period for the colour readings to catch up with the path. Through length thirteen, **1,155** of the 8,191 words have proved highways, 548 have exclusions and 6,488 remain open.
 
 ## All reported highways through twelve letters
 
-[Four eleven-letter replays](https://lcww1.github.io/turmite-highway-atlas/eleven.html) complete the reported set through length 12. Of 4,095 words, **631 have proved highways**, 336 have exclusions and 3,128 have finite evidence only. The last four cases share three earlier drawings. The 620-move case takes another 619 moves after the path starts repeating before the full event repeats. [Certificates](data/eleven/certificates.csv) · [Methods](METHODS.md#eleven-letter-reports) · [Sources](SOURCES.md#eleven-letter-reports)
+[Four eleven-letter replays](https://lcww1.github.io/turmite-highway-atlas/eleven.html) complete the reported set through length 12. Of 4,095 words, **631 have proved highways**, 339 have exclusions and 3,125 have finite evidence only. The last four cases share three earlier drawings. The 620-move case takes another 619 moves after the path starts repeating before the full event repeats. [Certificates](data/eleven/certificates.csv) · [Methods](METHODS.md#eleven-letter-reports) · [Sources](SOURCES.md#eleven-letter-reports)
 
 ## Fourteen ten-letter highways
 
@@ -126,7 +132,7 @@ All 24 pilot cases passed, including the 63,500-move highway. The other 279 pass
 
 ## Seven late nine-letter highways
 
-[See all seven traces and onset clocks](https://lcww1.github.io/turmite-highway-atlas/nine.html). Each rule had a prior report by Tim McNamara. The blank-start proofs agree with all seven reported path onsets, from 1,535,478,707 to 61,403,828,133 moves. These proofs complete the known nine-letter reports, leaving 197 rules with finite evidence only. [Certificates and sources](data/nine/certificates.csv) · [Reproduction](METHODS.md#nine-letter-reports)
+[See all seven traces and onset clocks](https://lcww1.github.io/turmite-highway-atlas/nine.html). Each rule had a prior report by Tim McNamara. The blank-start proofs agree with all seven reported path onsets, from 1,535,478,707 to 61,403,828,133 moves. These proofs complete the known nine-letter reports, leaving 197 rules with finite evidence only at that stage. The [triangle proof](https://lcww1.github.io/turmite-highway-atlas/sweep-results.html#triangle) reduces that count to 196. [Certificates and sources](data/nine/certificates.csv) · [Reproduction](METHODS.md#nine-letter-reports)
 
 ## All four orders from blank
 
@@ -154,7 +160,7 @@ From blank, the rule with <i>n</i> − 2 Ls followed by RL takes the **24-edge d
 | [143](https://lcww1.github.io/turmite-highway-atlas/exceptions.html#n143) | 11,372 | 12,884,999,570 | 12,884,999,571 | 12,885,006,365 |
 | [283](https://lcww1.github.io/turmite-highway-atlas/exceptions.html#n283) | 22,572 | 52,119,433,745 | 52,119,433,746 | 52,119,433,750 |
 
-The [earlier reduction](https://github.com/lcww1/turmite-lean/blob/199f05bdafdbfa1d394fc09fb5afe79b355bbbcd/docs/single_right_finite.md) proved the least periods at 75 lengths through 689 and at every length from 690 on. Two later batches of 24 and 16 proofs overlap at six lengths. Their [reconciled lists](https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep/classification) leave [574 cases](data/single-right/exceptions/pending.csv), including 34 below 65. The [independent replay](data/sweep/single-right/) agrees with the ordinary formula at all lengths from 7 through 64. Proving that 65 is the first exception remains open.
+The [earlier reduction](https://github.com/lcww1/turmite-lean/blob/199f05bdafdbfa1d394fc09fb5afe79b355bbbcd/docs/single_right_finite.md) proved the least periods at 75 lengths through 689 and at every length from 690 on. Two later batches of 24 and 16 proofs overlap at six lengths. Their [reconciled lists](https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep/classification) covered 109 lengths. The [new reduction](https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance/nine) includes lengths 41, 45 and 9, leaving [571 cases](data/single-right/exceptions/pending.csv), including [31 below 65](data/single-right/exceptions/pending-low.csv). The [independent replay](data/sweep/single-right/) agrees with the ordinary formula at all lengths from 7 through 64. Proving that 65 is the first exception remains open.
 
 ## Beyond length 16
 
@@ -164,7 +170,7 @@ Length 27 takes **1,460 moves** per period. Length 28 takes **1,516 moves** from
 
 [Does the split at lengths 25 and 26 recur?](https://lcww1.github.io/turmite-highway-atlas/single-right.html#split-test) Both blocks were checked at every length from 7 through 28. The wider TurmiteLean survey supplies one more match, at [length 236](https://lcww1.github.io/turmite-highway-atlas/single-right.html#n236). Our independent blank replay gives least period 13,164 and path onset 8,718,569,572. [Compare three 590-move blocks](https://lcww1.github.io/turmite-highway-atlas/single-right.html#three-590) at lengths 22, 24 and 26.
 
-The length-21 result appears in the June 2023 volunteer map. The earlier atlas review identified lengths 17–20 as apparently new. The [TurmiteLean entrance table](https://github.com/lcww1/turmite-lean/blob/680978aa1eb5c1302b06b6823dc2336b4a92fb29/docs/single_right_blank_data/entrances.csv) predates the atlas releases at lengths 22–28. The atlas adds independent traces and exact onset clocks. This supplement is separate from the length 1–16 ledger. The [later TurmiteLean draft](https://github.com/lcww1/turmite-lean/pull/1) proves a different blank-start period, **80n − 68**, at lengths **65, 143 and 283**. It proves **56n − 52** for every n ≥ 690. [The finite reduction](https://github.com/lcww1/turmite-lean/blob/fb5c575b6fb1be60aa7c7bc6759cefde8232d826/docs/single_right_finite.md) left 608 lengths. The [combined ledger](https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep/classification) now leaves 574.
+The length-21 result appears in the June 2023 volunteer map. The earlier atlas review identified lengths 17–20 as apparently new. The [TurmiteLean entrance table](https://github.com/lcww1/turmite-lean/blob/680978aa1eb5c1302b06b6823dc2336b4a92fb29/docs/single_right_blank_data/entrances.csv) predates the atlas releases at lengths 22–28. The atlas adds independent traces and exact onset clocks. This supplement is separate from the length 1–16 ledger. The [later TurmiteLean draft](https://github.com/lcww1/turmite-lean/pull/1) proves a different blank-start period, **80n − 68**, at lengths **65, 143 and 283**. It proves **56n − 52** for every n ≥ 690. [The finite reduction](https://github.com/lcww1/turmite-lean/blob/fb5c575b6fb1be60aa7c7bc6759cefde8232d826/docs/single_right_finite.md) left 608 lengths. The [combined ledger](https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep/classification) left 574. The [new proof](https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance/nine) brings the list down to 571.
 
 [Traces, plates and full snapshots](data/single-right/extended) · [Methods](METHODS.md#lengths-27-and-28) · [Sources](SOURCES.md#lengths-27-and-28)
 
@@ -274,7 +280,7 @@ The [Turmite Field Atlas](https://github.com/lcww1/turmite-field-atlas) provides
 
 ## Which rules are settled?
 
-Across all 65,535 L-first blank starts through length 16, **8,477** have a proved highway. The illustrated catalogue contains 3,994. Another 4,456 have direct certificates from McNamara or archived replays, and 27 inherit a certified head path by literal repetition. A further **3,743** words have proofs excluding a translating highway. The remaining **53,315** have only finite search evidence in the reviewed sources. Every highway report through sixteen letters in this inventory now has a proof. At length eight, 26 have proved highways including 25 catalogue plates, 20 have exclusions and 82 still have only finite evidence.
+Across all 65,535 L-first blank starts through length 16, **8,478** have a proved highway. The illustrated catalogue contains 3,994. Another 4,457 have direct certificates from McNamara or archived replays, and 27 inherit a certified head path by literal repetition. A further **3,774** words have proofs excluding a translating highway. The remaining **53,283** have only finite search evidence in the reviewed sources. Every highway report through sixteen letters in this inventory now has a proof. At length eight, 26 have proved highways including 25 catalogue plates, 20 have exclusions and 82 still have only finite evidence.
 
 The coverage index gives a row for each literal, with its source and the actual move horizons of the reviewed searches. For the deep survey it also identifies the windows in which the detector checked periods above 4,096. [Explore the coverage table](https://lcww1.github.io/turmite-highway-atlas/coverage.html) · [Counts by length](data/coverage/by-length.csv) · [All literal rules (CSV)](data/coverage/rules.csv) · [Evidence and detector limits](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html)
 

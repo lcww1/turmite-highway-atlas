@@ -457,7 +457,7 @@ LLLRRRLLL,9,atlas,LLLRRRLLL,488,-2,-2,455,53,2450,,2449,56,,,,100000,0,control,,
 LLLRLLRRR,9,finite,,,,,456,0,,,,,,,,100000,1955525376,resource_paused,,100000000,,100000000,1000000000,6437550933,,0
 LRRLRRLLL,9,finite,,,,,457,0,,,,,,,,100000,1000000000,completed,,100000000,,100000000,1000000000,100000000000,,0
 LRLRLLRRR,9,finite,,,,,458,0,,,,,,,,100000,1000000000,completed,,100000000,,100000000,1000000000,100000000000,,0
-LLRLRRLLL,9,finite,,,,,459,0,,,,,,,,100000,2171909376,resource_paused,,100000000,,100000000,447501260,,,0
+LLRLRRLLL,9,excluded,LLRLRRLLL,,,,459,0,,,,,,expanding triangle (Lean),,100000,2171909376,resource_paused,,100000000,,100000000,447501260,,,0
 LLRRLLRRR,9,finite,,,,,460,0,,,,,,,,100000,1000000000,completed,,100000000,,100000000,1000000000,100000000000,,0
 LRLLRRLLL,9,finite,,,,,461,0,,,,,,,,100000,1000000000,completed,,100000000,,100000000,1000000000,100000000000,,0
 LRRRLLRRR,9,finite,,,,,462,0,,,,,,,,100000,1000000000,completed,,100000000,,100000000,1000000000,100000000000,,0
@@ -1993,7 +1993,7 @@ LLLRRRLLLLL,11,external,LLLRRRLLLLL,560,-2,2,1991,192,2464,,2463,,,,,100000,1000
 LLLRLLRRRRR,11,finite,,,,,1992,0,,,,,,,,100000,1000000000,completed,,0,,100000000,,,,0
 LRRLRRLLLLL,11,finite,,,,,1993,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLRLLRRRRR,11,finite,,,,,1994,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
-LLRLRRLLLLL,11,finite,,,,,1995,0,,,,,,,,100000,1000000000,completed,,0,,100000000,,,,0
+LLRLRRLLLLL,11,excluded,LLRLRRLLLLL,,,,1995,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,100000000,,,,0
 LLRRLLRRRRR,11,finite,,,,,1996,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLLRRLLLLL,11,finite,,,,,1997,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRRRLLRRRRR,11,finite,,,,,1998,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
@@ -4041,7 +4041,7 @@ LLLRRRLLLLLL,12,external,LLLRRRLLLLLL,596,2,2,4039,335,2471,,2470,,,,,100000,100
 LLLRLLRRRRRR,12,finite,,,,,4040,0,,,,,,,,100000,1000000000,completed,,0,,100000000,,,,0
 LRRLRRLLLLLL,12,finite,,,,,4041,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLRLLRRRRRR,12,finite,,,,,4042,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
-LLRLRRLLLLLL,12,finite,,,,,4043,0,,,,,,,,100000,1000000000,completed,,0,,100000000,,,,0
+LLRLRRLLLLLL,12,excluded,LLRLRRLLLLLL,,,,4043,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,100000000,,,,0
 LLRRLLRRRRRR,12,excluded,LLRRLLRRRRRR,,,,4044,0,,,,,,even cyclic runs,,100000,0,excluded,,0,,100000000,,,,0
 LRLLRRLLLLLL,12,finite,,,,,4045,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRRRLLRRRRRR,12,finite,,,,,4046,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
@@ -5065,7 +5065,7 @@ LLLRRRLLLLRRL,13,finite,,,,,5063,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLRLLRRRRLLR,13,finite,,,,,5064,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRRLRRLLLLRRL,13,finite,,,,,5065,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRRRLLR,13,finite,,,,,5066,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLRLRRLLLLRRL,13,finite,,,,,5067,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLLRRL,13,excluded,LLRLRRLLLLRRL,,,,5067,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LLRRLLRRRRLLR,13,finite,,,,,5068,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLLRRLLLLRRL,13,finite,,,,,5069,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRRRLLRRRRLLR,13,finite,,,,,5070,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -7218,7 +7218,7 @@ LLLLRRLLLLRRR,13,finite,,,,,7216,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRLLL,13,finite,,,,,7217,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLRRR,13,finite,,,,,7218,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LLRRLLRRRRLLL,13,finite,,,,,7219,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLRRR,13,finite,,,,,7220,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLLRRR,13,excluded,LLRLRRLLLLRRR,,,,7220,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LRLRLLRRRRLLL,13,finite,,,,,7221,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRRLRRLLLLRRR,13,finite,,,,,7222,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRLLL,13,finite,,,,,7223,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
@@ -8137,7 +8137,7 @@ LLLRRRLLLLLLL,13,replay,LLLRRRLLLLLLL,632,2,-2,8135,564,,thirteen/certificates.c
 LLLRLLRRRRRRR,13,finite,,,,,8136,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRRLRRLLLLLLL,13,finite,,,,,8137,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRRRRRR,13,finite,,,,,8138,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLLLL,13,finite,,,,,8139,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLLLLL,13,excluded,LLRLRRLLLLLLL,,,,8139,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LLRRLLRRRRRRR,13,finite,,,,,8140,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLRRLLLLLLL,13,finite,,,,,8141,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRRRLLRRRRRRR,13,finite,,,,,8142,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
@@ -10290,7 +10290,7 @@ LLLLRRLLLLLRLR,14,finite,,,,,10288,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRLRL,14,finite,,,,,10289,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLRLR,14,finite,,,,,10290,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRRLRL,14,finite,,,,,10291,0,,,,,,,,100000,10000000000,completed,,0,,,,,,0
-LLRLRRLLLLLRLR,14,finite,,,,,10292,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLLLRLR,14,excluded,LLRLRRLLLLLRLR,,,,10292,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LRLRLLRRRRRLRL,14,finite,,,,,10293,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLLLRLR,14,finite,,,,,10294,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRRLRL,14,finite,,,,,10295,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
@@ -11314,7 +11314,7 @@ LLLLRRLLLLRRLR,14,finite,,,,,11312,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRLLRL,14,finite,,,,,11313,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLRRLR,14,finite,,,,,11314,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRLLRL,14,finite,,,,,11315,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLRRLR,14,finite,,,,,11316,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLLRRLR,14,excluded,LLRLRRLLLLRRLR,,,,11316,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LRLRLLRRRRLLRL,14,finite,,,,,11317,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLLRRLR,14,finite,,,,,11318,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRLLRL,14,finite,,,,,11319,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
@@ -16329,7 +16329,7 @@ LLLRRRLLLLLLLL,14,replay,LLLRRRLLLLLLLL,668,-2,-2,16327,984,,fourteen/certificat
 LLLRLLRRRRRRRR,14,finite,,,,,16328,0,,,,,,,,100000,10000000,completed,1000000000,0,,,,,,0
 LRRLRRLLLLLLLL,14,finite,,,,,16329,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRRRRRRR,14,finite,,,,,16330,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLLLLL,14,finite,,,,,16331,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLLLLLL,14,excluded,LLRLRRLLLLLLLL,,,,16331,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LLRRLLRRRRRRRR,14,excluded,LLRRLLRRRRRRRR,,,,16332,0,,,,,,even cyclic runs,,100000,0,excluded,,0,,,,,,0
 LRLLRRLLLLLLLL,14,finite,,,,,16333,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRRRR,14,finite,,,,,16334,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
@@ -18482,7 +18482,7 @@ LLLLRRLLLLLRLLR,15,finite,,,,,18480,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRLRRL,15,finite,,,,,18481,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLRLLR,15,finite,,,,,18482,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRRLRRL,15,finite,,,,,18483,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLLRLLR,15,finite,,,,,18484,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLLLRLLR,15,excluded,LLRLRRLLLLLRLLR,,,,18484,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LRLRLLRRRRRLRRL,15,finite,,,,,18485,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLLLRLLR,15,finite,,,,,18486,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLRLLRRRRRLRRL,15,finite,,,,,18487,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
@@ -22473,7 +22473,7 @@ LLLRRRLLLLLRLRL,15,finite,,,,,22471,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRRLRLR,15,finite,,,,,22472,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRRLRRLLLLLRLRL,15,finite,,,,,22473,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRRRRLRLR,15,finite,,,,,22474,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLLRLRL,15,finite,,,,,22475,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
+LLRLRRLLLLLRLRL,15,excluded,LLRLRRLLLLLRLRL,,,,22475,0,,,,,,expanding path (integer schedule),,100000,100000000,completed,,0,,,,,,0
 LLRRLLRRRRRLRLR,15,finite,,,,,22476,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLRLRL,15,finite,,,,,22477,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRLRLR,15,finite,,,,,22478,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -22985,7 +22985,7 @@ LLLRRRLLLRRLLRL,15,atlas,LLLRRRLLLRRLLRL,38,1,1,22983,152,,,,,,,,100000,10000000
 LLLRLLRRRLLRRLR,15,finite,,,,,22984,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLRRLLRL,15,finite,,,,,22985,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRRLLRRLR,15,finite,,,,,22986,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLRRLLRL,15,finite,,,,,22987,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLRRLLRL,15,excluded,LLRLRRLLLRRLLRL,,,,22987,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LLRRLLRRRLLRRLR,15,finite,,,,,22988,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLRRLLRL,15,finite,,,,,22989,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRLLRRLR,15,finite,,,,,22990,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -28722,7 +28722,7 @@ LLLLRRLLLLLLRRR,15,replay,LLLLRRLLLLLLRRR,1088,-4,4,28720,1534,,spatial-replays.
 LRRRLLRRRRRRLLL,15,finite,,,,,28721,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLLRRR,15,finite,,,,,28722,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRRRLLL,15,finite,,,,,28723,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLLLRRR,15,finite,,,,,28724,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLLLLRRR,15,excluded,LLRLRRLLLLLLRRR,,,,28724,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LRLRLLRRRRRRLLL,15,finite,,,,,28725,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLLLLRRR,15,finite,,,,,28726,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRRRLLL,15,finite,,,,,28727,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -29746,7 +29746,7 @@ LLLLRRLLLLRLRRR,15,finite,,,,,29744,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRLRLLL,15,finite,,,,,29745,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLRRLLLLRLRRR,15,finite,,,,,29746,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRLRLLL,15,atlas,LLRRLLRRRRLRLLL,552,0,-4,29747,1559,,fifteen/certificates.csv:1049,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLRLRRR,15,finite,,,,,29748,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLLRLRRR,15,excluded,LLRLRRLLLLRLRRR,,,,29748,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LRLRLLRRRRLRLLL,15,finite,,,,,29749,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLLRLRRR,15,finite,,,,,29750,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRLRLLL,15,finite,,,,,29751,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
@@ -30770,7 +30770,7 @@ LLLLRRLLLLLRRRR,15,finite,,,,,30768,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRLLLL,15,finite,,,,,30769,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLRRRR,15,finite,,,,,30770,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRRLLLL,15,finite,,,,,30771,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLLRRRR,15,finite,,,,,30772,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLLLRRRR,15,excluded,LLRLRRLLLLLRRRR,,,,30772,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LRLRLLRRRRRLLLL,15,finite,,,,,30773,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLLLRRRR,15,finite,,,,,30774,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRRLLLL,15,finite,,,,,30775,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
@@ -32713,7 +32713,7 @@ LLLRRRLLLLLLLLL,15,replay,LLLRRRLLLLLLLLL,704,-2,-2,32711,1687,,fifteen/certific
 LLLRLLRRRRRRRRR,15,finite,,,,,32712,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRRLRRLLLLLLLLL,15,finite,,,,,32713,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRRRRRRRR,15,finite,,,,,32714,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLLLLLL,15,finite,,,,,32715,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLLLLLLL,15,excluded,LLRLRRLLLLLLLLL,,,,32715,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LLRRLLRRRRRRRRR,15,finite,,,,,32716,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLLRRLLLLLLLLL,15,finite,,,,,32717,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRRRRR,15,finite,,,,,32718,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -32818,7 +32818,7 @@ LLLLRRLLLLLLLLLR,16,finite,,,,,32816,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRRRLLRRRRRRRRRL,16,finite,,,,,32817,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLLLLLR,16,finite,,,,,32818,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRRRRRRL,16,finite,,,,,32819,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLLLLLLR,16,finite,,,,,32820,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLRLRRLLLLLLLLLR,16,replay,LLRLRRLLLLLLLLLR,232,2,-2,32820,0,,sweep/advance/blank.csv:19,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRRRRRRRRL,16,finite,,,,,32821,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLLLLLLLR,16,finite,,,,,32822,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRRRRRRL,16,finite,,,,,32823,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -33737,7 +33737,7 @@ LLLRRRLLLLRRRRRL,16,finite,,,,,33735,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LLLRLLRRRRLLLLLR,16,finite,,,,,33736,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLLRRRRRL,16,finite,,,,,33737,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRRRLLLLLR,16,finite,,,,,33738,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLRRRRRL,16,finite,,,,,33739,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLLRRRRRL,16,excluded,LLRLRRLLLLRRRRRL,,,,33739,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LLRRLLRRRRLLLLLR,16,finite,,,,,33740,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLRRRRRL,16,finite,,,,,33741,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRLLLLLR,16,finite,,,,,33742,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -36914,7 +36914,7 @@ LLLLRRLLLLLLRLLR,16,finite,,,,,36912,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRRRLLRRRRRRLRRL,16,finite,,,,,36913,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLLRLLR,16,finite,,,,,36914,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRRRLRRL,16,finite,,,,,36915,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLLLRLLR,16,finite,,,,,36916,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLRLRRLLLLLLRLLR,16,excluded,LLRLRRLLLLLLRLLR,,,,36916,0,,,,,,expanding path (integer schedule),,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRRRRRLRRL,16,finite,,,,,36917,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLLLLRLLR,16,finite,,,,,36918,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRRRLRRL,16,finite,,,,,36919,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
@@ -41010,7 +41010,7 @@ LLLLRRLLLLLLLRLR,16,finite,,,,,41008,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRRRLLRRRRRRRLRL,16,finite,,,,,41009,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLLLRLR,16,finite,,,,,41010,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRRRRLRL,16,finite,,,,,41011,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLLLLRLR,16,finite,,,,,41012,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
+LLRLRRLLLLLLLRLR,16,excluded,LLRLRRLLLLLLLRLR,,,,41012,0,,,,,,expanding path (integer schedule),,100000,100000000,completed,,0,,,,,,0
 LRLRLLRRRRRRRLRL,16,finite,,,,,41013,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLLLLLRLR,16,finite,,,,,41014,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRRRRLRL,16,finite,,,,,41015,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
@@ -42546,7 +42546,7 @@ LLLLRRLLLRRLLRLR,16,finite,,,,,42544,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRRRLLRRRLLRRLRL,16,finite,,,,,42545,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLRRLLRLR,16,finite,,,,,42546,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRLLRRLRL,16,finite,,,,,42547,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLRRLLRLR,16,finite,,,,,42548,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLRRLLRLR,16,excluded,LLRLRRLLLRRLLRLR,,,,42548,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LRLRLLRRRLLRRLRL,16,finite,,,,,42549,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLRRLLRLR,16,finite,,,,,42550,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRLLRRLRL,16,finite,,,,,42551,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
@@ -45001,7 +45001,7 @@ LLLRRRLLLLLLRLRL,16,finite,,,,,44999,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LLLRLLRRRRRRLRLR,16,finite,,,,,45000,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLLLLRLRL,16,finite,,,,,45001,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRRRRRLRLR,16,finite,,,,,45002,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLLLRLRL,16,finite,,,,,45003,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLRLRRLLLLLLRLRL,16,excluded,LLRLRRLLLLLLRLRL,,,,45003,0,,,,,,expanding path (integer schedule),,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRRRLRLR,16,finite,,,,,45004,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLLRLRL,16,finite,,,,,45005,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRRLRLR,16,finite,,,,,45006,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
@@ -46025,7 +46025,7 @@ LLLRRRLLLLRRLLRL,16,atlas,LLLRRRLLLLRRLLRL,680,-6,6,46023,2152,,sixteen/certific
 LLLRLLRRRRLLRRLR,16,finite,,,,,46024,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRRLRRLLLLRRLLRL,16,finite,,,,,46025,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRRRLLRRLR,16,finite,,,,,46026,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLRRLLRL,16,finite,,,,,46027,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLLRRLLRL,16,excluded,LLRLRRLLLLRRLLRL,,,,46027,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LLRRLLRRRRLLRRLR,16,finite,,,,,46028,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLRRLLRL,16,finite,,,,,46029,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRLLRRLR,16,finite,,,,,46030,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -48178,7 +48178,7 @@ LLLLRRLLLLRRRRLR,16,finite,,,,,48176,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRRRLLRRRRLLLLRL,16,finite,,,,,48177,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLRRRRLR,16,finite,,,,,48178,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRLLLLRL,16,finite,,,,,48179,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLRRRRLR,16,finite,,,,,48180,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLLRRRRLR,16,excluded,LLRLRRLLLLRRRRLR,,,,48180,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LRLRLLRRRRLLLLRL,16,finite,,,,,48181,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLLRRRRLR,16,finite,,,,,48182,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRLLLLRL,16,finite,,,,,48183,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -48690,7 +48690,7 @@ LLLLRRLLLRRRRRLR,16,finite,,,,,48688,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRRRLLRRRLLLLLRL,16,finite,,,,,48689,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLRRRRRLR,16,finite,,,,,48690,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRLLLLLRL,16,finite,,,,,48691,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLRRRRRLR,16,finite,,,,,48692,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLRRRRRLR,16,excluded,LLRLRRLLLRRRRRLR,,,,48692,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LRLRLLRRRLLLLLRL,16,finite,,,,,48693,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLRRRRRLR,16,finite,,,,,48694,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRLLLLLRL,16,finite,,,,,48695,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
@@ -50738,7 +50738,7 @@ LLLLRRLLLRRLLLRR,16,finite,,,,,50736,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRRRLLRRRLLRRRLL,16,finite,,,,,50737,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLRRLLLRR,16,finite,,,,,50738,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRLLRRRLL,16,finite,,,,,50739,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLRRLLLRR,16,finite,,,,,50740,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLRRLLLRR,16,excluded,LLRLRRLLLRRLLLRR,,,,50740,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LRLRLLRRRLLRRRLL,16,finite,,,,,50741,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLRRLLLRR,16,finite,,,,,50742,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRLLRRRLL,16,finite,,,,,50743,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
@@ -51145,7 +51145,7 @@ LLLRRRLLLLLRRRLL,16,finite,,,,,51143,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LLLRLLRRRRRLLLRR,16,finite,,,,,51144,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRRLRRLLLLLRRRLL,16,finite,,,,,51145,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRRRRLLLRR,16,finite,,,,,51146,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLLRRRLL,16,finite,,,,,51147,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLLLRRRLL,16,excluded,LLRLRRLLLLLRRRLL,,,,51147,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LLRRLLRRRRRLLLRR,16,finite,,,,,51148,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLRRRLL,16,finite,,,,,51149,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRLLLRR,16,finite,,,,,51150,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -51657,7 +51657,7 @@ LLLRRRLLLRRLRRLL,16,atlas,LLLRRRLLLRRLRRLL,38,1,1,51655,152,,,,,,,,100000,100000
 LLLRLLRRRLLRLLRR,16,finite,,,,,51656,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRRLRRLLLRRLRRLL,16,finite,,,,,51657,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRRLLRLLRR,16,finite,,,,,51658,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLRRLRRLL,16,finite,,,,,51659,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLRRLRRLL,16,excluded,LLRLRRLLLRRLRRLL,,,,51659,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LLRRLLRRRLLRLLRR,16,finite,,,,,51660,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLRRLRRLL,16,finite,,,,,51661,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRLLRLLRR,16,finite,,,,,51662,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -53298,7 +53298,7 @@ LLLLRRLLLLLLRLRR,16,finite,,,,,53296,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRRRLLRRRRRRLRLL,16,finite,,,,,53297,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLLRLRR,16,finite,,,,,53298,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLRRLLRRRRRRLRLL,16,finite,,,,,53299,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLLLRLRR,16,finite,,,,,53300,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLLLLRLRR,16,excluded,LLRLRRLLLLLLRLRR,,,,53300,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LRLRLLRRRRRRLRLL,16,finite,,,,,53301,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLLLLRLRR,16,finite,,,,,53302,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRRRLRLL,16,finite,,,,,53303,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -60466,7 +60466,7 @@ LLLLRRLLLLRRLRRR,16,finite,,,,,60464,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRRRLLRRRRLLRLLL,16,finite,,,,,60465,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLRRLRRR,16,finite,,,,,60466,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRLLRLLL,16,finite,,,,,60467,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLRRLRRR,16,finite,,,,,60468,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLLRRLRRR,16,excluded,LLRLRRLLLLRRLRRR,,,,60468,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LRLRLLRRRRLLRLLL,16,finite,,,,,60469,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRRLLLLRRLRRR,16,finite,,,,,60470,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLLRRRRLLRLLL,16,finite,,,,,60471,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -64457,7 +64457,7 @@ LLLRRRLLLLRLLLLL,16,finite,,,,,64455,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LLLRLLRRRRLRRRRR,16,finite,,,,,64456,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRRLRRLLLLRLLLLL,16,finite,,,,,64457,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRRRLRRRRR,16,finite,,,,,64458,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLRLLLLL,16,finite,,,,,64459,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLLRLLLLL,16,excluded,LLRLRRLLLLRLLLLL,,,,64459,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LLRRLLRRRRLRRRRR,16,finite,,,,,64460,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLRLLLLL,16,finite,,,,,64461,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRLRRRRR,16,finite,,,,,64462,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
@@ -65481,7 +65481,7 @@ LLLRRRLLLLLLLLLL,16,replay,LLLRRRLLLLLLLLLL,740,-2,-2,65479,2764,,sixteen/certif
 LLLRLLRRRRRRRRRR,16,finite,,,,,65480,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRRLRRLLLLLLLLLL,16,finite,,,,,65481,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLLRRRRRRRRRR,16,finite,,,,,65482,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLRLRRLLLLLLLLLL,16,finite,,,,,65483,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLRLRRLLLLLLLLLL,16,excluded,LLRLRRLLLLLLLLLL,,,,65483,0,,,,,,expanding path (integer schedule),,100000,1000000000,completed,,0,,,,,,0
 LLRRLLRRRRRRRRRR,16,excluded,LLRRLLRRRRRRRRRR,,,,65484,0,,,,,,even cyclic runs,,100000,0,excluded,,0,,,,,,0
 LRLLRRLLLLLLLLLL,16,finite,,,,,65485,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRRRRRR,16,finite,,,,,65486,0,,,,,,,,100000,10000000,completed,,0,,,,,,0

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A triangle, a highway and two counterexamples · Turmite Highway Atlas</title>
+<meta name="description" content="Follow the short-rule sweep into two nine-letter proofs, reconstructed highways, LLRR counterexamples and advance warnings on held-out walks.">
+<link rel="stylesheet" href="navigation.css"><link rel="stylesheet" href="sweep-results.css">
+</head><body>
+<a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="studies.html" aria-current="page">Studies</a><a href="guide.html">Guide</a></nav></div></header>
+<main id="main">
+<div class="top"><a href="sweep.html#advance">← Short-rule sweep</a><span>Research update · 16 December 2026</span></div>
+<h1>When does a walk settle into a highway?</h1>
+<p class="lead">Start two nine-letter rules on blank grids. One fills an expanding triangle forever. The other begins a repeating journey after 756,289,068 moves. We can now prove both outcomes, including the exact moment the second path starts to repeat.</p>
+<div class="sheet">
+<aside><nav aria-label="On this page">
+<a href="#triangle">The growing triangle</a>
+<a href="#single-right">The first repeat</a>
+<a href="#orders">Highways from paint</a>
+<a href="#prefix">The blank-start tests</a>
+<a href="#llrr">LLRR counterexamples</a>
+<a href="#waits">A long wait</a>
+<a href="#forecast">Advance warnings</a>
+<a href="#evidence">Data and proofs</a>
+</nav></aside>
+<div class="story">
+<section id="triangle">
+<span class="label">Blank grid · Proved in Lean</span>
+<h2>Six more columns, every time</h2>
+<p>A rule gives the turn for each cell colour. The walker reads the colour, advances it cyclically, turns according to the old colour and takes one step. Every unpainted cell starts at colour zero. A highway repeats a sequence of positions shifted by a fixed nonzero distance each period.</p>
+<p>For <a href="coverage.html#LLRLRRLLL"><code>LLRLRRLLL</code></a>, a different pattern begins at move 500,195. Every block adds six columns to the east, but each block takes 480 moves longer than the last. The path keeps widening. No fixed period can translate it forever.</p>
+<figure><a href="data/sweep/advance/triangle.png"><img width="2016" height="1008" src="data/sweep/advance/triangle.png" alt="Triangle at blocks zero and sixty, with an eastern sweep and two oblique returns. North, south and east advance in that order six times per block."></a>
+<figcaption>The region approaches half its bounding box. In the long run, the walker discovers three new sites per twenty moves. A discovery counts the first arrival at a site even if its colour later returns to zero.</figcaption></figure>
+<p><strong>The starting colours can change the outcome.</strong> On blank grids <a href="index.html#LLRLRRL"><code>LLRLRRL</code></a> and <a href="index.html#LLRLRRLL"><code>LLRLRRLL</code></a> enter highways of periods 296 and 436. The same pattern of 26,188 painted cells gives them both the triangular path. In fact it works whenever the cyclic rule starts with the decisions <code>LLRLRRLLL</code>.</p>
+<p class="links"><a href="https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance/triangle">Proof and side clocks</a><a href="https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance/triangle/family">Common grid and seeds</a><a href="https://github.com/lcww1/turmite-field-atlas/blob/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/advance/triangle/examples/shared/golly.csv">28 Golly checks</a></p>
+</section>
+<section id="single-right">
+<span class="label">Blank grid · Proved in Lean</span>
+<h2>Which move counts as the first repeat?</h2>
+<p>The other rule, <a href="index.html#LLLLLLLRL"><code>LLLLLLLRL</code></a>, turns right only at colour 7. Its least period is <strong>452 moves</strong>, shifting two cells west and two north. The positions begin to repeat before the incoming headings and colours do.</p>
+<table><caption>Earliest clocks for the length-nine highway</caption><thead><tr><th>What repeats</th><th>First move</th></tr></thead><tbody>
+<tr><th>Position</th><td>756,289,068</td></tr>
+<tr><th>Position and heading</th><td>756,289,069</td></tr>
+<tr><th>Position, heading and colour read</th><td>756,289,256</td></tr>
+</tbody></table>
+<p>The proof rules out earlier starts at any positive lag. It joins 86 verified pieces in 11 groups. Together with proofs at lengths 41 and 45, this settles 112 of the 683 lengths from 7 through 689. There are <strong>571 cases left</strong>, including 31 below 65. It remains open whether 65 is the first exception to the usual period 56<var>n</var> − 52 for <var>n</var> ≥ 7.</p>
+<p class="links"><a href="exceptions.html#lookup">Look up a length</a><a href="https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance/nine">Proof from blank</a><a href="https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance/classification">Lengths 41 and 45</a><a href="data/single-right/exceptions/pending-low.csv">31 open lengths</a></p>
+</section>
+<section id="orders">
+<span class="label">Prepared grids · Proved in Lean</span>
+<h2>One rule, every fourth period</h2>
+<p>Choose the 12-letter rule <code>LLRLRRLLLRLL</code>. For <strong>every multiple of four from 872 onward</strong>, a finite painted grid can make that value the least period with displacement (−2, +2). No other periods in this range work for this displacement. The 16-letter rule <code>LLRLRRLLLRLLLLRR</code> reaches the same result from 808. Each period may need its own grid. Neither threshold is known to be optimal.</p>
+<p>The clue came from blank highways with periods 424, 552 and 908. Two needed different endings. A route near the end of the third could return to an earlier row, opening two more classes of period.</p>
+<a class="action" href="data/sweep/advance/orders.html">Step through 16 reconstructed highways <span aria-hidden="true">→</span></a>
+<figure><a href="data/sweep/advance/periods.png"><img width="2160" height="1344" loading="lazy" src="data/sweep/advance/periods.png" alt="Period coverage by residue modulo 64. Two new residue classes fill the remaining gaps above 868."></a><figcaption>A dot records an available period. Matching a particular highway also requires the same cyclic sequence of turns and colours. The explorer shows these matches from prepared starts.</figcaption></figure>
+<p class="links"><a href="https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance/routes">Period and counting proofs</a><a href="data/sweep/advance/matches.csv">Matched orders</a><a href="sweep.html#multiplicity">Earlier construction</a></p>
+</section>
+<section id="prefix">
+<span class="label">Blank grids · Checked constructions and prospective tests</span>
+<h2>Which of those routes appear from blank?</h2>
+<p>The earlier prefix study settled 32 open starts through length 16. One, <a href="coverage.html#LLRLRRLLLLLLLLLR"><code>LLRLRRLLLLLLLLLR</code></a>, starts translating at move 242,031,893, with period 232 and drift (+2, −2). The other 31 expand without settling into a highway. Their schedules are checked with integer arithmetic. The triangle above also has a Lean proof.</p>
+<p>Two fresh groups of longer rules tested whether a construction could recover the actual highway from a blank grid. The original model matched 117 of the 130 observed highways. Enlarging it added <strong>zero matches</strong> in the tests. All 13 misses could be reconstructed after inspecting the outcomes.</p>
+<table><caption>Selected starts with the shared prefix</caption><thead><tr><th>Letters</th><th>Tested</th><th>Highway</th><th>Expanding</th><th>Open</th></tr></thead><tbody>
+<tr><th>19</th><td>64</td><td>58</td><td>5</td><td>1</td></tr>
+<tr><th>20</th><td>80</td><td>72</td><td>8</td><td>0</td></tr>
+</tbody></table>
+<p>For the open rule <code>LLRLRRLLLRLLLLLLLLL</code>, predictions for position, heading and area matched at 10,077 further column entrances. The time between columns still resists the same description.</p>
+<p class="links"><a href="https://github.com/lcww1/turmite-field-atlas/tree/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/prefix">32 coverage records</a><a href="data/sweep/advance/scores.csv">Original scores</a><a href="https://github.com/lcww1/turmite-field-atlas/tree/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/advance/growth">Length 19</a><a href="https://github.com/lcww1/turmite-field-atlas/tree/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/advance/growth/twenty">Length 20</a></p>
+</section>
+<section id="llrr">
+<span class="label">Blank LLRR · Two counterexamples</span>
+<h2>Enough space, even when the square bound fails</h2>
+<p>What forces the walker to find new ground? Look between consecutive discoveries. A <strong>light site</strong> is a cell the walker departs from one to 32 times inside that gap. Write <var>s</var><sub>32</sub> for the number of light sites and <var>s</var> for all distinct departure sites.</p>
+<p>The argument counts outward pressure on each row or column. Matching pairs of exits move a running balance up or down. Each unit above the allowed upper limit counts as one outward overflow. Write <var>O</var> for the total.</p>
+<p>The proposed bound <strong>O² ≤ 40s<sub>32</sub></strong> held in the earlier 60-billion-move study. Two complete gaps now contradict it. The opening area counts sites discovered by the first endpoint.</p>
+<table><caption>Both squares exceed their proposed budgets</caption><thead><tr><th>Opening area</th><th>O²</th><th>40s<sub>32</sub></th></tr></thead><tbody>
+<tr><th>7,472,366</th><td>163,891,204</td><td>115,273,480</td></tr>
+<tr><th>8,063,730</th><td>156,625,225</td><td>144,831,080</td></tr>
+</tbody></table>
+<p>The intended consequence, <strong>64O ≤ s</strong>, passed all 1,397,332 complete gaps in the new interval from around 130 to 180 billion moves. Even the two failures allow 225 and 289 distinct light sites per overflow, all at least as far from the gate as the landing they serve. Only 13 other gaps needed nearer sites to meet a quota of 64. The greatest distance allowance was seven.</p>
+<a class="action" href="data/sweep/advance/packing.html">Test the quota at each radius <span aria-hidden="true">→</span></a>
+<figure><a href="data/sweep/advance/census.png"><img width="1972" height="1000" loading="lazy" src="data/sweep/advance/census.png" alt="Of 65,587 gaps with positive older gain, one exceeds the direct requirement and two exceed the joint requirement."></a><figcaption>Two related tests count contributions from earlier visits. A point above the line needs more light sites than the gap contains. The two failures on the right also break the overflow-square bound in the table.</figcaption></figure>
+<p>Separate simulations checked the path. Lean verified the arithmetic on the extracted counts. These two gaps refute the universal bound. It could still hold beyond some later threshold.</p>
+<p class="links"><a href="https://github.com/lcww1/turmite-field-atlas/blob/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/advance/joint/PARENTS.md">How overflow is counted</a><a href="https://github.com/lcww1/turmite-field-atlas/tree/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/advance/joint">Measurements and clocks</a><a href="https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance/joint">Scope of the proof</a><a href="data/sweep/advance/exceptions.csv">15 cases</a></p>
+</section>
+<section id="waits">
+<span class="label">Long continuations · Finite observations</span>
+<h2>Thirteen new sites in 83 moves</h2>
+<p>The 18-letter walk <code>LLRLRRLLLLLLLLLLLR</code> waited 325,618,487,397 moves between discoveries. It then reached (−44, −11), one of 338 candidates, at move 1,101,171,052,667. The next 12 discoveries all followed within 83 moves. The box never grew during this burst.</p>
+<figure><a href="data/sweep/advance/burst.png"><img width="1863" height="1021" loading="lazy" src="data/sweep/advance/burst.png" alt="The 13 new sites cluster west of the previous discovery. Distance was a poor guide to the earliest cases."></a><figcaption>The new site was the nearest candidate to the previous discovery. This ranking was chosen after the burst. The next rankings are recorded before further observation.</figcaption></figure>
+<p>Given the actual arrival point and heading, the field saved at one trillion moves reproduces the 13 discoveries, then predicts a spurious fourteenth. Correcting just three old colours can recover the exact list of discoveries through the next 1,024 moves. Recovering every position, heading and read over that interval requires 221 corrections. This comparison uses the known arrival. Predicting the wait remains open.</p>
+<p>At 1.25 trillion moves this walk had visited 13,382 sites. The separate 23-letter walk still had 2,084 at eight trillion. Its next discovery remains unknown. A long pause alone does not prove confinement.</p>
+<p class="links"><a href="https://github.com/lcww1/turmite-field-atlas/tree/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/advance/arrivals">Arrival records and replay</a><a href="data/sweep/advance/ranked.csv">Next-site rankings</a></p>
+</section>
+<section id="forecast">
+<span class="label">Held-out forecasts · 704 new cycles</span>
+<h2>Can we see a highway coming?</h2>
+<p>We trained on 192 cycles of length 17 and reserved 512 others. The test followed 5,136 phases that still looked compact at 100 million moves. A useful warning had to arrive more than ten million moves before the highway began.</p>
+<p>Of 146 certified highways, 128 offered enough lead. Physical measurements lowered mean squared probability error by just <strong>0.016%</strong> compared with using elapsed time alone. Of 8,223 flagged windows with known outcomes and sufficient lead, only 44 contained a qualifying onset.</p>
+<figure><a href="data/sweep/advance/forecast.png"><img width="1885" height="928" loading="lazy" src="data/sweep/advance/forecast.png" alt="Compared with their respective baselines, error fell 31.9 percent for one failed grade, 13.4 percent for two consecutive failures and only 0.016 percent for highway timing."></a><figcaption>Leaving the compact grade is easier to predict. Its reference is the rate in the training population. The highway test uses elapsed time. The comparison on the right accounts for when warnings were issued.</figcaption></figure>
+<p>The model cut error by 13.4% for two consecutive losses of compact grade. Even then, 57 phases later passed the grade again. Replaying all 14 site-limit stops with more space left the main findings unchanged.</p>
+<p class="links"><a href="https://github.com/lcww1/turmite-field-atlas/blob/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/advance/forecast/plans/protocol.md">Study design</a><a href="https://github.com/lcww1/turmite-field-atlas/tree/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/advance/forecast">Analysis and controls</a><a href="data/sweep/advance/test-brier.csv">Held-out scores</a></p>
+</section>
+<section id="evidence">
+<span class="label">Evidence and scope</span>
+<h2>Which counts belong together?</h2>
+<p>The original survey covers <a href="short-proof-index.html">236 primitive words through eight letters</a>. Its total remains 50 highways. The <a href="coverage.html">coverage table</a> counts 65,535 L-first spellings through length 16, including repetitions. Longer tests and experiments with painted grids have their own denominators.</p>
+<p>The download includes the interactive files, figures, source, replay instructions and checksums. Extract the ZIP before opening the two explorers.</p>
+<p class="links"><a href="https://github.com/lcww1/turmite-field-atlas/releases/tag/sweep-advance-20261216">Download the study and checksum</a><a href="https://github.com/lcww1/turmite-field-atlas/tree/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/advance">Complete evidence</a><a href="https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance">Lean guide</a><a href="https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/#advance">Field Atlas</a></p>
+<p><a href="sweep.html#advance">← Back to the sweep</a></p>
+</section></div></div>
+</main><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer></body></html>

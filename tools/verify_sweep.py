@@ -3,6 +3,7 @@
 import argparse
 import sweep_followup as followup
 import sweep_replication as replication
+import sweep_advance as advance
 import itertools
 from collections import defaultdict
 from pathlib import Path
@@ -243,8 +244,9 @@ def build():
         for w, (t, rate, file) in SQUARES.items()
     )
     body = f'''<p class="breadcrumb"><a href="short-proof-index.html">Short highways</a> · <a href="{LIVE}">Field Atlas sweep</a></p>
-<h1>Highways and expanding squares in the short-rule sweep</h1>
-<p><a href="#seven">Eight later highways</a> · <a href="#multiplicity">Exponentially many orders</a> · <a href="#squares">Expanding squares</a> · <a href="#entry">384 entry trials</a> · <a href="#long-period">197,076 moves</a> · <a href="#family">A family of least periods</a></p>
+<h1>The short-rule sweep</h1>
+<p><a href="#advance">New results</a> · <a href="#seven">Eight later highways</a> · <a href="#multiplicity">Exponentially many orders</a> · <a href="#squares">Expanding squares</a> · <a href="#entry">384 entry trials</a> · <a href="#long-period">197,076 moves</a> · <a href="#family">A family of least periods</a></p>
+{advance.intro()}
 <h2 id="seven">The 50th short highway</h2>
 <p>The position of <a href="#LRRLRLLR">LRRLRLLR</a> starts translating at <strong>3,623,949,267,462</strong> moves. Heading and colour join one move later. Every 1,580 moves the walk shifts eight east and eight south, adding 196 sites. Detection came 3,556,602 moves after the first repeating position.</p>
 <p>An independent replay from blank matched the three complete saved grids, including all 1,560,698,534 cells of the detection rectangle. Lean proves continuation from the recorded field. The approach from blank is computational evidence. <a href="{replication.LIVE}#exit">See the escape and the forecast test</a> · <a href="{replication.BASE}replication/exit/README.md">Exact onset and area</a> · <a href="{replication.LEAN}exit">Lean hypotheses</a></p>
@@ -270,7 +272,7 @@ def build():
 {followup.section(DATA)}
 <p><a href="{LIVE}two-trillion/#square">Compare the four square plans</a> · <a href="{LIVE}two-trillion/#entry">Can a near match predict entry?</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/tree/main/data/sweep">Reproduction guide</a></p>'''
     files[ROOT / "sweep.html"] = document(
-        "Highways and expanding squares",
+        "The short-rule sweep",
         "Studies",
         body,
     )

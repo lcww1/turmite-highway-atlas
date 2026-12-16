@@ -21,7 +21,7 @@ function loadLength(length) {
     if (!loading.has(length)) {
         const pending = new Promise((resolve, reject) => {
             const script = document.createElement("script");
-            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=edition36";
+            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=advance16";
             script.onload = () => groups.has(length) ? resolve(groups.get(length)) : reject(Error("Missing rule table"));
             script.onerror = () => reject(Error("The rule table could not be loaded."));
             document.head.append(script);
@@ -107,7 +107,11 @@ function renderRecord(r) {
     }
     if (r.replay_ref) {
         const [file, line] = r.replay_ref.split(":");
-        if (["nine", "ten", "eleven", "thirteen", "fourteen", "fifteen", "sixteen", "sweep"].some(sheet => file === sheet + "/certificates.csv")) {
+        if (file === "sweep/advance/blank.csv") {
+            cite(link("sweep-results.html#prefix", "Period 232 and the first onsets"), " · ",
+                 link("data/sweep/advance/LLRLRRLLLLLLLLLR.proof", "Ray certificate"), " · ",
+                 link("https://github.com/lcww1/turmite-field-atlas/blob/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/prefix/source/certificate.cpp", "Independent checker"));
+        } else if (["nine", "ten", "eleven", "thirteen", "fourteen", "fifteen", "sixteen", "sweep"].some(sheet => file === sheet + "/certificates.csv")) {
             cite(link(file.split("/")[0] + ".html#" + r.rule, "Exact onsets and physical trace"),
                  " · ", link("data/" + file, "Replay certificate"), ", line " + fmt(line) + ".");
         } else cite(link("data/shape-review/" + file, "Certified blank-start turns (CSV.gz)"), ", line " + fmt(line) + ".");
@@ -118,7 +122,12 @@ function renderRecord(r) {
         if (r.exclusion === "four-cell square") cite("Every departure turns left. The head circles four cells forever.");
         else if (r.exclusion === "even cyclic runs") cite("Even cyclic runs force arbitrarily late returns to the starting cell. ",
             link("https://arxiv.org/html/math/9501233", "Gale, Propp, Sutherland and Troubetzkoy, §§4–5"));
-        else if (r.exclusion === "expanding square (strip induction)")
+        else if (r.exclusion === "expanding triangle (Lean)" || r.exclusion === "expanding path (integer schedule)") {
+            cite(link("sweep-results.html#prefix", "Verified expanding path from blank"), " · ",
+                 link("https://github.com/lcww1/turmite-field-atlas/blob/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/prefix/output/polygons/" + r.proof_basis + ".json", "Schedule"),
+                 " · ", link("https://github.com/lcww1/turmite-field-atlas/blob/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/prefix/source/verify_poly.py", "Integer checker"));
+            if (r.proof_basis === "LLRLRRLLL") cite(link("https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance/triangle", "Lean proof of the triangle and both limits"));
+        } else if (r.exclusion === "expanding square (strip induction)")
             cite(link("sweep.html#squares", "Expanding square · " + r.proof_basis),
                  ["LRLLLLLLLLRL", "LRLLLLLLLLLLLLRL", "LLLRLLLLLLLLLR", "LLLRLLLLLLLLLLR"].includes(r.proof_basis)
                     ? " · Lean proof from blank, including the infinite continuation."

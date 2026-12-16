@@ -1,5 +1,6 @@
 """Build the blank-start rule coverage index from the archived evidence, or verify it offline."""
 import argparse
+from hashlib import sha256
 from atlas_navigation import mast, foot
 import csv
 import gzip
@@ -146,6 +147,26 @@ def build():
         word = a["rule"]
         assert word not in replays and word in clocks
         replays[word] = (vector(a), f"sweep/certificates.csv:{line}")
+    # The longer prefix panel is disjoint from the eight earlier sweep plays.
+    advance = ROOT / "data/sweep/advance"
+    for filename, digest in {'blank.csv': 'eecb344c1af1d311c2f0c3e3a16ba4aa3df59de94d6c7a50b6d9e956d8018646', 'validated.csv': '46593998945871b7432432331d78f16690ebec815981ca4d9cfee7fcba5021f8', 'LLRLRRLLLLLLLLLR.proof': '9f5a356f13623f738026453a50060fb2855caffed6f27ad5bdfe426ec8847f39'}.items():
+        assert sha256((advance / filename).read_bytes()).hexdigest() == digest
+    plans = {r["rule"]: r for r in records(advance / "validated.csv")}
+    assert len(plans) == 31
+    fresh = list(records(advance / "blank.csv"))
+    assert len(fresh) == len({r["rule"] for r in fresh}) == 32
+    for line, a in enumerate(fresh, 2):
+        word = a["rule"]
+        assert len(word) <= 16 and word.startswith("LLRLRRLLL") and word not in replays
+        if word in plans:
+            assert a["outcome"] == "Expansion" and a["limit"] == plans[word]["limit"]
+            assert a["prefix"] == plans[word]["first_t"]
+        else:
+            assert word == "LLRLRRLLLLLLLLLR" and a["outcome"] == "Highway"
+            certificate = (advance / (word+".proof")).read_text().splitlines()
+            assert certificate[0].split()[:5] == [word, a["protocol_stop"], a["period"], a["dx"], a["dy"]]
+            assert certificate[1].split()[:3] == [a["path_onset"], a["pose_onset"], a["read_onset"]]
+            replays[word] = (vector(a), f"sweep/advance/blank.csv:{line}")
     squares = {"LLLRLLLLLLLLLR", "LLLRLLLLLLLLLLR", "LRRRLRRRRRRRRRR", "LRRRLR", "LRRRRLLR", "LRLLLLLLLLRL", "LRLLLLLLLLLLLLRL"}
     field = {r["rule"]: vector(r, "period") for r in records(EVIDENCE / "field-highways.csv")}
     positive, negative, by_root, report_root = {}, {}, defaultdict(list), defaultdict(list)
@@ -164,6 +185,9 @@ def build():
             assert len({v for kind, v in proofs}) == 1, (word, proofs)
             positive[word] = proofs[0]
         family = exclusion(word) or rosters.get(word, ("",))[0]
+        if word in plans:
+            assert not family and word not in positive
+            family = "expanding triangle (Lean)" if word == "LLRLRRLLL" else "expanding path (integer schedule)"
         if word in squares:
             assert not family
             family = "expanding square (strip induction)"

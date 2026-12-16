@@ -72,13 +72,13 @@ def verify(tmp):
     assert [a["period"] for a in entries] == [212,232,260,280,308,324,484]
     assert len({r["rule"] for r in entries}) == 7
     all_rows = [r for r in records(ROOT/"data/coverage/rules.csv") if r["length"] == "9"]
-    assert len(all_rows)==256 and sum(r["status"]=="excluded" for r in all_rows)==12
-    assert sum(r["status"]=="finite" for r in all_rows)==197
+    assert len(all_rows)==256 and sum(r["status"]=="excluded" for r in all_rows)==13
+    assert sum(r["status"]=="finite" for r in all_rows)==196
     assert sum(r["status"] in ("atlas","external","replay","repetition") for r in all_rows)==47
     items, rows = check_reports(tmp, entries, all_rows, "nine", 9)
     body = f"""<p class="breadcrumb"><a href="coverage.html">Rule coverage</a> · Length 9</p>
 <h1>Seven late highways</h1>
-<p>All 47 reported nine-letter highways in the survey now have propagation proofs. Of the 256 rules, 12 have proofs excluding a highway and 197 remain unresolved. These seven were the last reports awaiting proof. Every one starts repeating after more than a billion moves.</p>
+<p>All 47 reported nine-letter highways in the survey now have propagation proofs. Of the 256 rules, 13 have proofs excluding a highway and 196 remain unresolved. These seven were the last reports awaiting proof. Every one starts repeating after more than a billion moves.</p>
 <p>Tim McNamara reported the mirrored rules and path onsets. We replayed each literal word from blank, proved perpetual translation and checked the least period. The path onset agrees in all seven cases. A second program checked the onset clocks and all 2,100 departures.</p>
 <div class="sr-scroll" tabindex="0" role="region" aria-label="Onsets in completed moves"><table><thead><tr><th>Rule</th><th>Period</th><th>Drift</th><th>Path</th><th>Heading too</th><th>Full event</th><th>Full − path</th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div>

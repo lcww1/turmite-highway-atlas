@@ -1,4 +1,21 @@
-# Five short highways, three longer ones and seven square exclusions
+# Short-rule sweep and longer follow-ups
+
+[**Read the illustrated update**](https://lcww1.github.io/turmite-highway-atlas/sweep-results.html) · [Formal results](https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance) · [Measured evidence](https://github.com/lcww1/turmite-field-atlas/tree/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/advance) · [Offline study](https://github.com/lcww1/turmite-field-atlas/releases/tag/sweep-advance-20261216)
+
+The [advance folder](advance/) holds the two interactive views, five figures and selected tables. The [earlier 32 prefix records](advance/blank.csv) resolve one highway and 31 expanding paths among previously open coverage entries. The [schedule checks and the period-232 source](https://github.com/lcww1/turmite-field-atlas/tree/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/prefix) are in the Field Atlas. The 144 later starts have separate [frozen scores](advance/scores.csv). Neither group changes the count of 50 highways in 236 short words.
+
+Run the checks from the repository root with Python 3.11 or newer. To compare the public explorers and tables with the full study, supply a checkout of turmite-field-atlas containing the [pinned evidence](https://github.com/lcww1/turmite-field-atlas/tree/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep). The only changes to the offline explorers are navigation links for the website. Add --write with --field to rebuild those assets.
+
+~~~sh
+python3 -B tools/sweep_advance.py
+python3 -B tools/sweep_advance.py --field ../turmite-field-atlas
+python3 -B tools/verify_sweep.py
+python3 -B tools/verify_exceptions.py
+python3 -B tools/build_coverage.py --check
+python3 -B tools/check_navigation.py
+~~~
+
+## Five short highways, three longer ones and seven square exclusions
 
 [Illustrated proof sheet](https://lcww1.github.io/turmite-highway-atlas/sweep.html) · [50 short highways](https://lcww1.github.io/turmite-highway-atlas/short-proof-index.html) · [Coverage by word](https://lcww1.github.io/turmite-highway-atlas/coverage.html) · [Field study](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/two-trillion/)
 
@@ -9,7 +26,7 @@ The original [45 short proofs](../coverage/evidence/field-highways.csv) remain a
 - [Physical observations](replication.csv) include the 69 stops and 29 gap-four phases, including controls. The site limit remained in the primary ledger even after a separate continuation. Results obtained by exact continuation are in the [Field Atlas](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/replication/).
 - [Three further square inductions](https://github.com/lcww1/turmite-field-atlas/tree/903c2f787572c5910269fe02a933e511c33c0910/data/short-sweep/replication/gap-four/SQUARE.md) rule out translating tails. The listed clocks on the proof sheet refer to the written constructions. The [two Lean proofs](https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep/squares) use earlier sufficient entrances.
 - [Prepared routes](seeded/) explain the exponential lower bound on cyclic turn orders. The [preceding finite inventory](inventory/) describes the earlier graph of 79,546 orders. Its open question about infinity is resolved by the later construction. Counts of prepared paths never enter the blank-start totals. [Compare three giant paths](inventory/Giants.md).
-- [Single-right measurements](single-right/) include 59 numerical checks, all lengths 7 through 65. The [two formal lists](https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep/classification) leave 34 obligations below 65. The exact clock of a sufficient entrance can be later than the onset.
+- [Single-right measurements](single-right/) include 59 numerical checks, all lengths 7 through 65. The [two formal lists](https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep/classification) left 34 obligations below 65. The [current proof](https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance/nine) leaves 31. The exact clock of a sufficient entrance can be later than the onset.
 
 The [interactive explorer](https://lcww1.github.io/turmite-highway-atlas/data/sweep/seeded/explorer.html) and the [proof guide](https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep) use opposite initial headings, related by a rotation through 180 degrees.
 

@@ -88,11 +88,17 @@ def survey():
     # The old list is still an input. Verify both later batches and their intersection.
     low = read(HERE/"low-newly_checked.csv","8bbfe427417d3b898a1b42812ac2bb23a3d78b0946ab7fb8ffd53d2d47451c38")
     reuse = read(HERE/"reuse.csv","004ee76960b1ee7eb1465ecd16cc539269f12e7a6eff552763c37ef4be03e347")
-    current = read(HERE/"pending.csv","c6288ed820cc6b44c029e9f33973e822cbbf74f450e1c98563a276ca3cfa3c1d")
+    combined = read(HERE/"pending-574.csv","c6288ed820cc6b44c029e9f33973e822cbbf74f450e1c98563a276ca3cfa3c1d")
     assert len(low)==16 and len(reuse)==24 and set(low)&set(reuse)=={14,30,33,49,50,53}
-    assert all(r==pending[n] for part in [low,reuse,current] for n,r in part.items())
-    assert set(current)==set(pending)-set(low)-set(reuse)
-    assert len(current)==574 and sum(n<65 for n in current)==34
+    assert all(r==pending[n] for part in [low,reuse,combined] for n,r in part.items())
+    assert set(combined)==set(pending)-set(low)-set(reuse)
+    assert len(combined)==574 and sum(n<65 for n in combined)==34
+    # The joint reduction now also uses the blank proofs for 41, 45 and 9.
+    current = read(HERE/"pending.csv","e4c88d40c9f9fd8addf01859774414b0e452cf84ea072779f68b779c39f9fd29")
+    below = read(HERE/"pending-low.csv","ff7967e0386114569840ceb9c6632756a689c22ab4aaafc74634fe6f689eb562")
+    assert current=={n:r for n,r in combined.items() if n not in (9,41,45)}
+    assert below=={n:r for n,r in current.items() if n<65}
+    assert len(current)==571 and len(below)==31 and sum(x["completed_rights"] for x in below.values())==8638096128
     result = []
     for n,r in rows.items():
         if n in pending:
@@ -158,4 +164,4 @@ if __name__=="__main__":
     parser.add_argument("--write",action="store_true",help="Rebuild the classification and certificate tables.")
     args = parser.parse_args()
     check(args.blank,args.write)
-    print("683 splits, 109 formal cases across two branches, 574 outstanding, 3 exceptional periods and the 24-edge match checked.")
+    print("683 splits, 112 formal cases, 571 outstanding (31 below 65), 3 exceptional periods and the 24-edge match checked.")

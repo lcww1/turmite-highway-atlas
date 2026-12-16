@@ -29,14 +29,14 @@ def check(tmp, blank, pilot, archive):
     assert sum(a["period"] for a in stress+systematic)==76102
     for a in entries:
         assert a["group"]==("stress" if a in stress else "systematic" if a in systematic else "follow-up")
-    items,rows = validate(entries,13,"thirteen",tmp,blank,pilot,archive,(1155,542,6494))
+    items,rows = validate(entries,13,"thirteen",tmp,blank,pilot,archive,(1155,548,6488))
     return page(items, rows)
 
 
 def page(items, rows):
     body = f"""<p class="breadcrumb"><a href="coverage.html">Rule coverage</a> · Length 13</p>
 <h1>303 highways from blank</h1>
-<p>These were the last thirteen-letter reports awaiting proof. The ant traces <strong>98 drawings</strong> in <strong>257 distinct orders</strong>. Through length thirteen, 1,155 rules now have proved highways, 542 have exclusions and 6,494 remain unresolved.</p>
+<p>These were the last thirteen-letter reports awaiting proof. The ant traces <strong>98 drawings</strong> in <strong>257 distinct orders</strong>. Through length thirteen, 1,155 rules now have proved highways, 548 have exclusions and 6,488 remain unresolved.</p>
 <section id="walk13" hidden><h2><a id="word13" href="coverage.html"></a></h2>
 <p id="details13"></p><canvas id="map13" role="img" aria-label="One full period, north up"></canvas>
 <p>North is up. The open circle marks the start of the full event cycle. The orange dot marks its end. <a id="shape13" hidden>See this drawing in the catalogue</a></p>
