@@ -49,6 +49,8 @@ The [literal window](data/family-24/selection/miss56.csv) agrees with the predic
 
 ## Why longer rules can use the same order
 
+The [formal proof and follow-up study](MULTIPLICITY.md) establish the profile and forced prefix in Lean, test the last effective switch in four walks, and apply the restriction to three larger constructions.
+
 Take a site far ahead of the transient and count all its departures across translated copies of the cycle. In local coordinates classify sites by diagonal $k=y-x$ and parity of $x$. Copies differ by (2, 2), so these labels identify individual site classes. Both parities have the following multiplicities.
 
 | Diagonal | Departures |

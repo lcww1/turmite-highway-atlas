@@ -45,6 +45,7 @@ def study():
 <script id="selectionData" type="application/json">{json.dumps(rows,separators=(',',':'))}</script>
 <script defer src="selection.js"></script>
 <h2>Same first 1,614 moves, four different outcomes</h2>
+<p><a href="multiplicity.html#switches">See the last move at which a suffix change can select a different order.</a></p>
 <p>These four 46-letter rules begin with the same 29 letters, <code class="prefix24">{shared}</code>. At move 1,614 the head faces north at (−1, −3) and reads colour 29 for the first time. The remaining letters can change its approach. Once the highway settles, none of the four walks reads a colour higher than 26.</p>
 <div class="sr-scroll" role="region" aria-label="Four rules sharing the first 29 letters" tabindex="0"><table><thead><tr><th>Order</th><th>Last 17 letters</th><th>Path onset</th></tr></thead><tbody>{''.join(examples)}</tbody></table></div>
 <h2 id="read">Three cells identify a traversal</h2>

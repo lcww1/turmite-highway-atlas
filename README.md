@@ -134,6 +134,12 @@ All 24 pilot cases passed, including the 63,500-move highway. The other 279 pass
 
 [See all seven traces and onset clocks](https://lcww1.github.io/turmite-highway-atlas/nine.html). Each rule had a prior report by Tim McNamara. The blank-start proofs agree with all seven reported path onsets, from 1,535,478,707 to 61,403,828,133 moves. These proofs complete the known nine-letter reports, leaving 197 rules with finite evidence only at that stage. The [triangle proof](https://lcww1.github.io/turmite-highway-atlas/sweep-results.html#triangle) reduces that count to 196. [Certificates and sources](data/nine/certificates.csv) · [Reproduction](METHODS.md#nine-letter-reports)
 
+## The busiest cells and five new blank starts
+
+[Explore the thirteen diagonals](https://lcww1.github.io/turmite-highway-atlas/multiplicity.html) · [Study and reproduction](MULTIPLICITY.md) · [Lean proof](data/family-24/multiplicity/Multiplicity.lean)
+
+Lean proves the busiest cells receive exactly $6n-3$ departures in the 29-right construction. A search using this prefix restriction found five additional primitive words with distinct blank-start traversals of the 24-edge drawing, including alternatives for lengths 65, 143 and 283. Four separate rule-switch experiments pinpoint the last move at which changing the final 17 letters can change a 46-letter walk’s eventual order.
+
 ## All four orders from blank
 
 [Browse the longer rules](https://lcww1.github.io/turmite-highway-atlas/selection.html) · [Selection study](SELECTION.md) · [Three-cell theorem](data/family-24/selection/Selector.lean)
@@ -307,4 +313,4 @@ python3 tools/build_short_highways.py --check
 python3 tools/verify_llrlrl.py --replay ./replay
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.39.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.39.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.40.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.40.0)

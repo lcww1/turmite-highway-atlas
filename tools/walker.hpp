@@ -13,7 +13,7 @@
 
 #ifdef WIDE_TAPE
 using Colour = std::uint16_t;
-constexpr int colour_limit = 283;
+constexpr int colour_limit = 2048;
 #else
 using Colour = std::uint8_t;
 constexpr int colour_limit = 255;

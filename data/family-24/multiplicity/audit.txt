@@ -1,0 +1,22 @@
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Multiplicity.same_site' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Multiplicity.plan_eq' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Multiplicity.evaluate' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Multiplicity.checked_rows' depends on axioms: [propext]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Multiplicity.profile_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Multiplicity.maximum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Multiplicity.eventual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Multiplicity.busiest_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Multiplicity.forced_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+replaying TurmiteLean.Multiplicity
+replaying TurmiteLean.Geometry
+replaying TurmiteLean.Orders

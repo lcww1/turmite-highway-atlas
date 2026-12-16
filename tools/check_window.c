@@ -8,7 +8,7 @@
 #define MID 16384
 #ifdef WIDE_TAPE
 typedef uint16_t Colour;
-#define COLOUR_LIMIT 283
+#define COLOUR_LIMIT 2048
 #else
 typedef uint8_t Colour;
 #define COLOUR_LIMIT 255

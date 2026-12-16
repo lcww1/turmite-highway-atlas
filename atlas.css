@@ -200,3 +200,26 @@
  #orders24 button {font-size:.88rem;padding:6px 3px}
 }
 .prefix24 {overflow-wrap:anywhere}
+
+#frequency h2,#switch-panel>h3 {margin-top:0}
+#frequency .sr-lengths,#switch-panel .sr-lengths {display:flex;flex-wrap:wrap}
+#frequency button,#switch-panel button {padding:5px 13px}
+.diagonals {font-size:.95rem;font-variant-numeric:tabular-nums;max-width:780px}
+.diagonals>div {display:grid;grid-template-columns:52px 1fr 72px 84px;align-items:center;gap:14px;min-height:27px;text-align:right}
+.diagonals>div>span:last-child {text-align:left;white-space:nowrap}
+.diagonals .key {font-size:.85em;color:#496663;font-weight:600}
+.diagonals .key span:nth-child(2) {text-align:left}
+.diagonals i {display:block;background:#dfE6de}
+.diagonals b {display:block;height:11px;background:#2b7072}
+.diagonals .peak {color:#9b3919;font-weight:600}
+.diagonals .peak b {background:#b44821}
+.multi-case {border-top:1px solid #bfd2ce;margin:28px 0}
+.multi-case img {display:block;width:100%;max-width:1000px;height:auto}
+.multi-case details code {display:block;line-height:1.45;margin:14px 0}
+#switch-panel code {overflow-wrap:anywhere}
+@media(max-width:600px){
+ .diagonals>div {font-size:.86rem;gap:7px;grid-template-columns:34px 1fr 48px 52px}
+ #switch-panel .sr-lengths {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ #switch-panel button {padding:5px 2px;font-size:.9rem}
+ #switch-panel .f24-panels {grid-template-columns:1fr}
+}
