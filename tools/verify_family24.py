@@ -211,6 +211,34 @@ def census():
     return found
 
 
+def check_chain_files(proposals=None):
+    """Check manifest continuity and the published source assembly. Run Lean for the proof."""
+    folder = FOLDER/"blank"
+    rows = read_rows(folder/"segments.csv")
+    assert len(rows)==1680
+    rights = blocks = 0
+    for i,row in enumerate(rows):
+        assert int(row["part"])==i and int(row["first_completed_rights"])==rights
+        end = int(row["next_completed_rights"])
+        assert end==min(rights+1048576,1761316214) and end>rights
+        count = int(row["kernel_blocks"])
+        assert count==(end-rights+32767)//32768
+        h = row["start_file_sha256"]
+        if i:
+            assert len(h)==64 and bytes.fromhex(h).hex()==h
+            if proposals:
+                assert sha256((proposals/f"{i}.txt").read_bytes()).hexdigest()==h, i
+        else:
+            assert h=="blank"
+        blocks += count
+        rights = end
+    assert (rights,blocks)==(1761316214,53752)
+    imports = "\n".join(f"import Parts.Five{i:04d}" for i in range(len(rows)))
+    template = (folder/"BlankFive.lean").read_text()
+    assert template.count("-- INSERT IMPORTS")==1
+    assert template.replace("-- INSERT IMPORTS",imports)==(folder/"BlankProof.lean").read_text()
+
+
 def verify(blank=False,write=False):
     reference = check_entry(blank)
     assert draw_id(edge_pattern(reference))==SID
@@ -241,6 +269,8 @@ if __name__=="__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--blank",action="store_true",help="Recompute the physical snapshot and exact clocks")
     parser.add_argument("--write",action="store_true",help="Regenerate the three derived CSVs")
+    parser.add_argument("--proposals",type=Path,help="Compare the 1,679 proposal files with the Lean manifest")
     args = parser.parse_args()
+    check_chain_files(args.proposals)
     verify(args.blank,args.write)
     print("33 masks, four length-five orders, 15 endpoints, 132 records and 121 orders verified.")

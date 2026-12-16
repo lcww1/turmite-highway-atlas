@@ -1,0 +1,7 @@
+Lean 4.34.1, TurmiteLean 56b2de7639d43bfc49d7fc929bc225a9afd0a76f
+53752 blocks checked during compilation
+'AtlasBlankFive.end_test' depends on axioms: [propext, Quot.sound]
+'AtlasBlankFive.from_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasBlankFive.entered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtlasBlankFive.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 1680 parts, 1761316214 right turns and 1679 joins.

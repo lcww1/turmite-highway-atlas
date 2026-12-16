@@ -1,0 +1,4 @@
+BadOffset.lean:15:0: error: (kernel) application type mismatch
+  TurmiteLean.Highways.SingleRight.KernelMachine.Quick.blank first12._join11
+BadSeam.lean:9:0: error: (kernel) application type mismatch
+  TurmiteLean.Highways.SingleRight.KernelMachine.Quick.join fivePart0 fivePart1
