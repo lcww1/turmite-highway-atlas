@@ -97,6 +97,13 @@
                                  ["diff",()=>difference],["end",()=>slider.max]]) {
         get(id+"24").onclick=()=>{slider.value=target();draw();};
     }
-    choose(0);
+    function loadOrder() {
+        const key = /^#order([0-3])$/.exec(location.hash);
+        choose(key ? Number(key[1]) : 0);
+    }
+    loadOrder();
+    window.addEventListener("hashchange", () => {
+        if (/^#order[0-3]$/.test(location.hash)) loadOrder();
+    });
     get("lab24").hidden=false;
 })();

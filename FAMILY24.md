@@ -62,7 +62,7 @@ The original [period-332 record](rules/05/LLLRL.md) gives a path onset of 8,817,
 | 8,817,704,356 | (1084, −1442) | (0,0,3) | 174 | 35 |
 | 8,817,704,530 | (1085, −1443) | (0,1,0) | 158 | 38 |
 
-The two entrance phases are 120 and 278. The translated return follows exactly 332 departures. The other three splits in [splits.csv](data/family-24/splits.csv) are prepared starts. In the 166 + 166 case the first 71 turns in each block agree. Move 72 turns left in the first block and right in the second. The equal block lengths do not halve the period.
+The two entrance phases are 120 and 278. The translated return follows exactly 332 departures. The other three splits in [splits.csv](data/family-24/splits.csv) use prepared starts for this five-letter word. [Longer primitive words realise all four orders from blank](SELECTION.md). In the 166 + 166 case the first 71 turns in each block agree. Move 72 turns left in the first block and right in the second. The equal block lengths do not halve the period.
 
 ### Unconditional entrance from blank
 

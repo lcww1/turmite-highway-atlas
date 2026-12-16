@@ -26,11 +26,12 @@ def study():
     return f"""<p class="breadcrumb"><a href="studies.html#geometry">Studies</a> · <a href="shapes/a4f247deee76e60d0f99.html">The 24-edge drawing</a></p>
 <h1>Four ways to take 332 steps</h1>
 <p>The five-letter word <a href="index.html#LLLRL"><code>LLLRL</code></a> reaches the same two-block mechanism as the <a href="exceptions.html">exceptions at lengths 65, 143 and 283</a>. It is the smallest length admitted by that construction. Each block contains 29 right turns. Together they advance the ant by two cells along each axis.</p>
+<p><strong>All four orders occur from blank.</strong> <a href="selection.html">Compare the 22 longer rules</a> and see how three cells identify an order at a certified entrance.</p>
 <p><a href="#four">Compare the four seeds</a> · <a href="#entrance">Find the entrance from blank</a> · <a href="#count">Count the orders</a> · <a href="#census">Browse 132 records</a></p>
 <h2 id="four">Same edges, different timing</h2>
 <p>For this comparison the ant faces east in local coordinates. Its first step is a right turn. Every four consecutive left turns complete a square. Changing the initial colours shifts some of those circuits from one block to the other.</p>
 <section class="sr-console" id="lab24" hidden>
-<div class="sr-lengths" id="seeds24" aria-label="Moves in the first and second block">{''.join(f'<button type="button" data-c="{c}">{s[0]} + {332-s[0]}</button>' for c,s in enumerate(choices))}</div>
+<div class="sr-lengths" id="seeds24" aria-label="Moves in the first and second block">{''.join(f'<button type="button" id="order{c}" data-c="{c}">{s[0]} + {332-s[0]}</button>' for c,s in enumerate(choices))}</div>
 <div class="f24-panels"><div><h3 id="left-title"></h3><svg id="left24" viewBox="0 0 376 324" role="img" aria-labelledby="left-title"></svg><output id="left-value"></output></div>
 <div><h3 id="right-title"></h3><svg id="right24" viewBox="0 0 376 324" role="img" aria-labelledby="right-title"></svg><output id="right-value"></output></div></div>
 <p>The two views align the starts of the blocks. Pale lines show the whole block, coloured lines the path so far. Each arrow shows the incoming heading. The readout gives the next turn.</p>

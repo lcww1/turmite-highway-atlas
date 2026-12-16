@@ -185,3 +185,18 @@
  .f24-panels h3{font-size:15px}
  .f24-panels output{font-size:13px;min-height:60px}
 }
+
+#selection h2 {margin-top:0}
+#selection label {display:block;font-weight:600;margin-top:1em}
+#word24 {font:inherit;color:#17484b;border:1px solid #99b0a8;background:#fffdf7;padding:7px;max-width:100%;margin:6px 0 12px}
+#chosen24 {display:block;overflow-wrap:anywhere;font-size:1rem;line-height:1.5}
+#selection #clocks24 {font-size:.96rem;font-variant-numeric:tabular-nums;margin:6px 0 12px}
+#selection img {display:block;width:100%;height:auto;margin:0 auto}
+.selection-formula {padding:10px 16px;background:#f6f4ec;font-variant-numeric:tabular-nums;line-height:1.9}
+.selection-formula b {color:#14676a}
+@media(max-width:600px){
+ #selection {padding:13px}
+ #orders24 {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ #orders24 button {font-size:.88rem;padding:6px 3px}
+}
+.prefix24 {overflow-wrap:anywhere}

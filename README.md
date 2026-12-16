@@ -128,6 +128,12 @@ All 24 pilot cases passed, including the 63,500-move highway. The other 279 pass
 
 [See all seven traces and onset clocks](https://lcww1.github.io/turmite-highway-atlas/nine.html). Each rule had a prior report by Tim McNamara. The blank-start proofs agree with all seven reported path onsets, from 1,535,478,707 to 61,403,828,133 moves. These proofs complete the known nine-letter reports, leaving 197 rules with finite evidence only. [Certificates and sources](data/nine/certificates.csv) · [Reproduction](METHODS.md#nine-letter-reports)
 
+## All four orders from blank
+
+[Browse the longer rules](https://lcww1.github.io/turmite-highway-atlas/selection.html) · [Selection study](SELECTION.md) · [Three-cell theorem](data/family-24/selection/Selector.lean)
+
+The 22 longer primitive words in this study realise all four of the period-332 turn orders from a blank grid. For the literal single-right family, only lengths 5, 65, 143 and 283 matched through 689. At length 56 one cell spoils a promising run after 5,306 matching turns. The new records have their own plates and certificates outside the original illustrated census.
+
 ## Four ways to take 332 steps
 
 [Compare the blocks](https://lcww1.github.io/turmite-highway-atlas/family24.html) · [Argument and verification](FAMILY24.md) · [Lean proofs](FAMILY24.md#lean-proofs) · [132 recorded walks](data/family-24/walks.csv)
@@ -295,4 +301,4 @@ python3 tools/build_short_highways.py --check
 python3 tools/verify_llrlrl.py --replay ./replay
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.38.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.38.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.39.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.39.0)

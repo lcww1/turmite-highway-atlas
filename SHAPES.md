@@ -172,3 +172,5 @@ The [ten shorter cards](data/expansion-short/members.csv) give eight additional 
 ## One drawing across the second single-right family
 
 For every admissible split of the 29-right-turn construction at every length from five, a [33-case reduction proved in Lean](FAMILY24.md#lean-proofs) gives the 24-edge footprint of `LLLRL`. The [four orders at length five](https://lcww1.github.io/turmite-highway-atlas/family24.html#four) include the observed blank traversal. The prepared seeds are separate experiments and do not add blank-start records or change the index totals.
+
+[The selection study](SELECTION.md) supplies separate blank-start certificates for longer words in all four period-332 orders. Its comparison table is independent of the original illustrated census.
