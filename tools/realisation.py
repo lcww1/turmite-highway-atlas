@@ -17,9 +17,16 @@ def study():
     big = rows("../multiplicity/rules.csv")
     designs = rows("designs.csv")
     six = rows("six.csv")
-    ps = [r for r in rows("prefixes.csv") if r["n"]!="6"] + rows("../period-412/bounds.csv")
+    ps = [r for r in rows("prefixes.csv") if r["n"]!="6"] + rows("../period-412/bounds.csv") + rows("../period-492/bounds.csv")
     fixed = rows("../period-412/fixed.csv")
+    short = {n:rows(f"../period-492/fixed{n}.csv") for n in range(5,8)}
     for r in ps:
+        n=int(r["n"])
+        if n in short:
+            a,b,c=[int(r[z]) for z in "abc"]
+            j=(a*(n-3)+b)*(n-1)+c
+            idx=min(j,len(short[n])*2-1-j)
+            r["direct"]=[short[n][idx]["rule"],short[n][idx]["path"]]
         if r["n"]=="6":
             row=fixed[int(r["order"])]
             r["fixed"]=row["rule"]
@@ -71,7 +78,7 @@ def study():
 </section>
 <script id="make-data" type="application/json">{json.dumps(ps,separators=(',',':'))}</script>
 <script defer src="realisation.js"></script>
-<p>The builder covers {covered} orders. At reference lengths five and six, Lean verifies the length bounds directly. At larger lengths, the bounds use recorded visit counts and the general extension theorem. Changing the block taken first only moves the starting phase. The construction keeps the required prefix and fills any extra positions with L. If this gives a repeated word, switching the final extra letter to R guarantees a primitive word. <a href="{BASE}/prefixes.csv">Earlier prefixes</a> · <a href="data/family-24/period-412/bounds.csv">Updated period-412 bounds</a> · <a href="{BASE}/target.py">Search and construction code</a></p>
+<p>The builder covers {covered} orders. <a href="period492.html">Compare the 36 orders at seven and the shorter rules at five and six.</a> At reference lengths five through seven, Lean verifies the length bounds directly. At larger lengths, the bounds use recorded visit counts and the general extension theorem. Changing the block taken first only moves the starting phase. The construction keeps the required prefix and fills any extra positions with L. If this gives a repeated word, switching the final extra letter to R guarantees a primitive word. <a href="{BASE}/prefixes.csv">Earlier prefixes</a> · <a href="data/family-24/period-412/bounds.csv">Period-412 bounds</a> · <a href="data/family-24/period-492/bounds.csv">Period-492 bounds</a> · <a href="{BASE}/target.py">Search and construction code</a></p>
 <h2 id="five-proofs">Five larger proofs from blank</h2>
 <p>Lean verifies the approach from blank, the ordered turns of both blocks and the least period. The single 389-letter example belongs to the length-65 construction, the next three to length 143 and the last to length 283. Each proved clock is a block boundary. Path onset is the earlier computational measurement.</p>
 {table(big)}

@@ -1,0 +1,11 @@
+name,n,min_letters,max_letters,clocks,mode,min_rights,max_rights,first_index,stop_index
+pilot,7,61,61,160000,scan,,,,
+full,7,61,61,850000,scan,,,,
+short62,7,62,62,90000,scan,,,,
+spread64,7,64,64,260000,sample,0,10,0,33554432
+rich64,7,64,64,155000,sample,11,25,0,33554432
+try5,5,41,43,5000000,scan,,,,
+narrow5,5,44,45,3100000,scan,,,,
+try6,6,53,53,1700000,scan,,,,
+deeper5,5,43,43,24000000,scan,,,,
+try54,6,54,54,1300000,scan,,,,

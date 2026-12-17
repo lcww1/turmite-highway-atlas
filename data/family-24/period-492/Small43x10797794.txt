@@ -1,0 +1,23 @@
+runSmall43x10797794: 131072 of 2424759 right turns
+runSmall43x10797794: 262144 of 2424759 right turns
+runSmall43x10797794: 393216 of 2424759 right turns
+runSmall43x10797794: 524288 of 2424759 right turns
+runSmall43x10797794: 655360 of 2424759 right turns
+runSmall43x10797794: 786432 of 2424759 right turns
+runSmall43x10797794: 917504 of 2424759 right turns
+runSmall43x10797794: 1048576 of 2424759 right turns
+runSmall43x10797794: 1179648 of 2424759 right turns
+runSmall43x10797794: 1310720 of 2424759 right turns
+runSmall43x10797794: 1441792 of 2424759 right turns
+runSmall43x10797794: 1572864 of 2424759 right turns
+runSmall43x10797794: 1703936 of 2424759 right turns
+runSmall43x10797794: 1835008 of 2424759 right turns
+runSmall43x10797794: 1966080 of 2424759 right turns
+runSmall43x10797794: 2097152 of 2424759 right turns
+runSmall43x10797794: 2228224 of 2424759 right turns
+runSmall43x10797794: 2359296 of 2424759 right turns
+'Small43x10797794.primitive' depends on axioms: [propext, Quot.sound]
+'Small43x10797794.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Small43x10797794.entered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Small43x10797794.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Small43x10797794.least' depends on axioms: [propext, Classical.choice, Quot.sound]

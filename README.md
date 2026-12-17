@@ -140,6 +140,12 @@ All 24 pilot cases passed, including the 63,500-move highway. The other 279 pass
 
 [See all seven traces and onset clocks](https://lcww1.github.io/turmite-highway-atlas/nine.html). Each rule had a prior report by Tim McNamara. The blank-start proofs agree with all seven reported path onsets, from 1,535,478,707 to 61,403,828,133 moves. These proofs complete the known nine-letter reports, leaving 197 rules with finite evidence only at that stage. The [triangle proof](https://lcww1.github.io/turmite-highway-atlas/sweep-results.html#triangle) reduces that count to 196. [Certificates and sources](data/nine/certificates.csv) · [Reproduction](METHODS.md#nine-letter-reports)
 
+## All 36 period-492 orders from blank
+
+[Compare the walks](https://lcww1.github.io/turmite-highway-atlas/period492.html) · [Proofs, data and reproduction](PERIOD492.md) · [Combined Lean theorem](data/family-24/period-492/Orders7.lean)
+
+The 72 splits at reference length seven give 36 orders on the same 24-edge drawing. Every order occurs at length 64 and at every length from 134 onwards. At 143 letters each has at least 256 primitive rules. The common lengths for periods 332 and 412 are now down to 43 and 54 letters. Minimality remains open.
+
 ## All fifteen period-412 orders
 
 [Compare the walks](https://lcww1.github.io/turmite-highway-atlas/period412.html) · [Proofs, data and reproduction](PERIOD412.md) · [Combined Lean theorem](data/family-24/period-412/AllFifteen.lean)
@@ -331,4 +337,4 @@ python3 tools/build_short_highways.py --check
 python3 tools/verify_llrlrl.py --replay ./replay
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.42.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.42.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.43.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.43.0)

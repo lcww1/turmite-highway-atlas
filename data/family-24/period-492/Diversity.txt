@@ -1,0 +1,9 @@
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Diversity.many' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Diversity.measured' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Diversity.any_realised' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

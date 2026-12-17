@@ -1,0 +1,9 @@
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Itinerary.fixed_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Itinerary.free_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Itinerary.common' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

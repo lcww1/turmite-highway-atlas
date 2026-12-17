@@ -63,23 +63,37 @@
         by("make-save").hidden=true;
         if (!current) return;
         const length=size.valueAsNumber, B=+current.B;
-        const fixed=length===55 && !!current.fixed;
+        const old=length===55 && !!current.fixed;
+        const direct=current.direct && length===current.direct[0].length;
+        const fixed=old||direct;
         if (!fixed && (!size.checkValidity()||!Number.isInteger(length)||length<+current.threshold)) {
-            by("make-reason").textContent=(current.fixed?"Choose 55 or a whole number from ":"Choose a whole number from ")+fmt(current.threshold)+" to 1,000,000.";
+            const choices=current.direct ? current.direct[0].length+(current.fixed?", 55":"")+" or " : "";
+            by("make-reason").textContent="Choose "+choices+"a whole number from "+fmt(current.threshold)+" to 1,000,000.";
             return;
         }
-        let s=fixed?current.fixed:current.rule.repeat(Math.ceil(B/current.rule.length)).slice(0,B)+"L".repeat(length-B);
+        let s=direct?current.direct[0]:old?current.fixed:current.rule.repeat(Math.ceil(B/current.rule.length)).slice(0,B)+"L".repeat(length-B);
         const change=(s+s).indexOf(s,1)<length;
         if (change) s=s.slice(0,-1)+"R";
         by("make-word").value=s;
         const extra=length-B;
-        if (current.fixed) {
-            const link=by("make-proof");
-            link.href="data/family-24/period-412/"+(fixed?current.proof55:"Bound"+current.order.padStart(2,"0"))+".lean";
-            link.textContent=fixed?"Lean proof for this word":"Lean proof for every length from "+fmt(current.threshold);
-            link.nextElementSibling.href="data/family-24/period-412/"+(fixed?"fixed":"bounds")+".csv";
+        const link=by("make-proof"), n=+current.n;
+        const root="data/family-24/";
+        if (fixed) {
+            const dir=root+(old?"period-412/":"period-492/");
+            link.href=dir+(old?current.proof55:"Small"+length+"x"+current.direct[1])+".lean";
+            link.nextElementSibling.href=dir+(old?"fixed":"fixed"+n)+".csv";
+            link.textContent="Lean proof for this word";
+        } else if (n===6||n===7) {
+            const dir=root+"period-"+(80*n-68)+"/";
+            link.href=dir+"Bound"+current.order.padStart(2,"0")+".lean";
+            link.nextElementSibling.href=dir+"bounds.csv";
+            link.textContent="Lean proof for every length from "+fmt(current.threshold);
+        } else {
+            link.href=root+"realisation/"+(n===5?"Order5x"+current.B+".lean":"Completion.lean");
+            link.nextElementSibling.href=root+"realisation/prefixes.csv";
+            link.textContent=n===5?"Lean proof for every length from "+fmt(current.threshold):"General theorem for measured bounds";
         }
-        by("make-reason").textContent=fixed?"Direct 55-letter witness from the period-412 comparison.":"Keep "+fmt(B)+" cyclic letters"+(extra?
+        by("make-reason").textContent=fixed?"Direct "+length+"-letter witness for period "+(80*n-68)+".":"Keep "+fmt(B)+" cyclic letters"+(extra?
             " and add "+fmt(extra)+" more"+(change?" with a final R to avoid repetition.":", all L.") :
             ". This prefix is already primitive.");
         url=URL.createObjectURL(new Blob([s+"\n"],{type:"text/plain"}));
@@ -118,14 +132,10 @@
         if (current) {
             note.textContent="A blank start is known. The two block phases describe the same order.";
             by("make-source").textContent="The "+fmt(current.rule.length)+"-letter source reaches ("+[current.a,current.b,current.c].join(", ")+") at "+fmt(current.time)+" moves. The guarantee starts at length "+fmt(current.threshold)+".";
-            const proof=by("make-proof");
-            proof.href=n===6?"data/family-24/period-412/Bound"+current.order.padStart(2,"0")+".lean":"data/family-24/realisation/"+(n<=6?"Order"+n+"x"+current.B+".lean":"Completion.lean");
-            proof.textContent=n<=6?"Lean proof for every length from "+fmt(current.threshold):"General theorem for measured bounds";
-            if (n===6) {
-                by("make-source").textContent+=" A 55-letter rule also works.";
-                by("make-proof").nextElementSibling.href="data/family-24/period-412/bounds.csv";
-            } else by("make-proof").nextElementSibling.href="data/family-24/realisation/prefixes.csv";
-            size.min=n===6?55:current.threshold;
+            if (current.direct) {
+                by("make-source").textContent+=" Also available at "+current.direct[0].length+(current.fixed?" and 55":"")+" letters.";
+            }
+            size.min=current.direct?current.direct[0].length:current.threshold;
             size.value=current.threshold;
             download();
         } else {

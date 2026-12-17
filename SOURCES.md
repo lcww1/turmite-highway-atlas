@@ -335,3 +335,7 @@ The [period-412 certificates](data/family-24/realisation/six.csv) are atlas dete
 ## Completing the period-412 orders
 
 The [nine additional orders and 116 literal words](PERIOD412.md) were found by this atlas search. Their novelty is assessed relative to [the six earlier orders](https://github.com/lcww1/turmite-highway-atlas/blob/v1.41.0/data/family-24/realisation/six.csv). The seeded traversal family and its drawing were known. The proof uses the [fixed-word replay and finite-history criterion](data/family-24/realisation/), the [order classification](data/family-24/Orders.lean) and the [pinned TurmiteLean project](https://github.com/lcww1/turmite-lean/tree/56b2de7639d43bfc49d7fc929bc225a9afd0a76f). No global priority claim is made.
+
+## Realising the period-492 orders
+
+The [36 orders from blank](PERIOD492.md) are new determinations relative to the [v1.42.0 tables](https://github.com/lcww1/turmite-highway-atlas/tree/v1.42.0/data/family-24). The seeded orders and their 24-edge drawing were already known. The search extends the [three-cell formula](data/family-24/period-412/Readout.lean) using the [finite-history criterion](data/family-24/realisation/Reachability.lean), [order classification](data/family-24/Orders.lean) and [pinned TurmiteLean project](https://github.com/lcww1/turmite-lean/tree/56b2de7639d43bfc49d7fc929bc225a9afd0a76f). The smaller common lengths use the same search, including earlier examples credited in the report. No claim of worldwide priority is made.

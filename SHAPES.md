@@ -180,3 +180,5 @@ For every admissible split of the 29-right-turn construction at every length fro
 The [prescribed-order explorer](https://lcww1.github.io/turmite-highway-atlas/realisation.html) gives blank proofs for the five larger traversals, adds period-412 examples and lets readers generate further primitive rules. All are supplementary to the main index.
 
 [All 15 period-412 orders](https://lcww1.github.io/turmite-highway-atlas/period412.html) now have blank-start witnesses, including 15 at the same rule length. All belong to the existing 24-edge drawing. The supplementary rules leave the main catalogue totals unchanged.
+
+[All 36 period-492 orders](https://lcww1.github.io/turmite-highway-atlas/period492.html) now have blank-start witnesses. All 122 certificates in this supplementary study belong to the existing 24-edge drawing. The main catalogue totals are unchanged.
