@@ -1,0 +1,3 @@
+'Carrier1644.entered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Carrier1644.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Carrier1644.least' depends on axioms: [propext, Classical.choice, Quot.sound]

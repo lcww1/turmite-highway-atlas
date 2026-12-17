@@ -1,0 +1,2 @@
+'Order6x73.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Order6x73.every' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -4,6 +4,8 @@
 
 A cell on the busiest diagonal of the 29-right highway receives exactly $6n-3$ departures. This gives a necessary opening for another rule to produce the same traversal. We used it to find **five further orders from blank**, including alternatives for all three larger exceptional lengths. A separate intervention on four length-46 walks identifies the last instant at which changing a suffix can change the eventual order.
 
+The [follow-up proof](REALISATION.md) verifies all five blank entrances, orders and least periods in Lean. The account below describes the original discovery and computational verification.
+
 ## A formula for every diagonal
 
 Here $n$ is the length of the reference word $L^{n-2}RL$, with $n\ge5$. A different rule may have a different length. The reference block starts at the origin facing east. Each block moves by $(1,1)$ and the period of two blocks moves by $(2,2)$. The [split construction](FAMILY24.md) allows free counts $(a,b,c)$ in the first block and counts $(n-5-a,n-4-b,n-2-c)$ in the second.

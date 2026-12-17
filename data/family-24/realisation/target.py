@@ -1,0 +1,173 @@
+"""Construct a blank-start word for a prescribed 29-right traversal.
+
+The table is a cache of certified finite histories. --search explores a
+bounded prefix tree even if a cached history exists. No negative proof is
+inferred from exhaustion of a finite horizon.
+"""
+import argparse
+from collections import Counter
+import csv
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent
+D = ((0,1),(1,0),(0,-1),(-1,0))
+LOW = (3,2,-1,-2,-2,-3,-3,-4,-4,-4,-4,-5,-5)
+
+
+def zone(x,y):
+    return -6<=y-x<=6 and x>=LOW[y-x+6]
+
+
+def flip(n,d):
+    return tuple(i-j for i,j in zip((n-5,n-4,n-2),d))
+
+
+def key(n,d):
+    if n<5 or len(d)!=3 or min(*d,*flip(n,d))<0:
+        raise ValueError("The counts must lie in 0..n−5, 0..n−4 and 0..n−2.")
+    return min(d,flip(n,d))
+
+
+def prefix(n):
+    return (("L"*(n-2)+"RL")*6)[:6*n-3]
+
+
+def history(n,d):
+    """Lift.prior in a frame with the incoming heading east at (0,0)."""
+    key(n,d)
+    x=y=0
+    h=1
+    m=n-2
+    counts=Counter()
+    def step(right,weight=1):
+        nonlocal x,y,h
+        counts[x,y]+=weight
+        h=(h+(1 if right else -1))%4
+        x+=D[h][0]
+        y+=D[h][1]
+    for a,b,c in (d,flip(n,d)):
+        for gap in [0,0,1,2,8,4,4*(m-1),4*(m-1),2,4*(a+2),4*a+2,2,8,4*(b+1),
+                    4*b,4*(m-1),1,8,2,1,4*m,4*c,4*c,1,4*(m-1)+2,4*(m-1),0,1,4*m]:
+            step(True)
+            q,r=divmod(gap,4)
+            if q:
+                for _ in range(4):
+                    step(False,q)
+            for _ in range(r):
+                step(False)
+    assert (x,y,h)==(2,2,1) and sum(counts.values())==80*n-68
+    target=Counter()
+    for (x,y),v in counts.items():
+        while zone(x-2,y-2):
+            x-=2
+            y-=2
+            target[x,y]+=v
+    return target
+
+
+def cycle(w,k):
+    return (w*((k+len(w)-1)//len(w)))[:k]
+
+
+def repeated(s):
+    return (s+s).find(s,1)<len(s)
+
+
+def threshold(s):
+    return len(s)+int(repeated(s))
+
+
+def extend(s,length):
+    """Keep all of s. At most one of the two final letters gives a power."""
+    if not s or length<threshold(s):
+        raise ValueError("Choose a length at or above the primitive threshold.")
+    w=s+"L"*(length-len(s))
+    if repeated(w):
+        assert length>len(s)
+        w=w[:-1]+"R"
+    assert not repeated(w)
+    return w
+
+
+def load():
+    with (BASE/"prefixes.csv").open() as f:
+        return list(csv.DictReader(f))
+
+
+def lookup(n,d):
+    target=key(n,d)
+    matches=[r for r in load() if int(r["n"])==n and
+             key(n,tuple(int(r[z]) for z in "abc"))==target]
+    if not matches:
+        return None
+    r=min(matches,key=lambda u:int(u["B"]))
+    return cycle(r["rule"],int(r["B"])),int(r["time"]),tuple(int(r[z]) for z in "abc")
+
+
+def matches(g,x,y,h,target):
+    dx,dy=D[h]
+    lx,ly=D[(h-1)%4]
+    for (a,b),v in target.items():
+        if g.get((x+a*dx+b*lx,y+a*dy+b*ly),0)!=v:
+            return False
+    for (X,Y),v in g.items():
+        a=(X-x)*dx+(Y-y)*dy
+        b=(X-x)*lx+(Y-y)*ly
+        if zone(a,b) and target.get((a,b),0)!=v:
+            return False
+    return True
+
+
+def search(n,d,horizon):
+    """Exact depth-first search, branching only on first use of a new index.
+
+    Every move increments one unwrapped count. The set of queried indices is
+    therefore contiguous. Both children below use the same history up to the
+    branching move. The time cap makes the tree finite.
+    """
+    wanted={a:history(n,a) for a in (d,flip(n,d))}
+    # A target's head count has to agree even before the other cells are tested.
+    stack=[(prefix(n),0,0,0,0,{})]
+    while stack:
+        s,i,x,y,h,g=stack.pop()
+        while i<=horizon:
+            j=g.get((x,y),0)
+            for a,t in wanted.items():
+                if j==t.get((0,0),0) and matches(g,x,y,h,t):
+                    return s,i,a
+            if i==horizon:
+                break
+            if j==len(s):
+                stack.append((s+"R",i,x,y,h,g.copy()))
+                s+="L"
+            g[x,y]=j+1
+            h=(h+(1 if s[j]=="R" else -1))%4
+            x+=D[h][0]
+            y+=D[h][1]
+            i+=1
+    return None
+
+
+if __name__=="__main__":
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("n",type=int)
+    parser.add_argument("counts",type=int,nargs=3)
+    parser.add_argument("--length",type=int,help="desired primitive length, at least B for a primitive prefix, otherwise B+1")
+    parser.add_argument("--output",type=Path,help="write the complete L/R word to a new file")
+    parser.add_argument("--search",type=int,metavar="STEPS",help="explore both choices at every free read through STEPS")
+    a=parser.parse_args()
+    d=tuple(a.counts)
+    key(a.n,d)
+    result=lookup(a.n,d) if a.search is None else search(a.n,d,a.search)
+    if result is None:
+        message="No cached witness" if a.search is None else f"No witness through {a.search} steps"
+        print(message+". Later entrances remain open.")
+    else:
+        s,t,first=result
+        w=extend(s,threshold(s) if a.length is None else a.length)
+        print(f"Length {len(w)}. Retained prefix {len(s)}. First split {first} at {t} moves. Least period {80*a.n-68}.")
+        if a.output:
+            with a.output.open("x") as out:
+                out.write(w+"\n")
+        else:
+            print(w)

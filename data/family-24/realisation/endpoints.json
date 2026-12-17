@@ -1,0 +1,90 @@
+[
+  {
+    "rule": "LLLRL",
+    "step": 1034,
+    "head": [
+      -1,
+      -3,
+      2,
+      1
+    ],
+    "sha256": "059c72081a185f41e99d948b22a5aa89d5d9c8e65e7a455e015a95131c4994d9"
+  },
+  {
+    "rule": "LLLRL",
+    "step": 1035,
+    "head": [
+      0,
+      -3,
+      1,
+      1
+    ],
+    "sha256": "ab71858208dea1ad22d3d993fd8832dc1caa58e4c2bfb0db8a58767bbb958dff"
+  },
+  {
+    "rule": "LLLLRL",
+    "step": 2112,
+    "head": [
+      -4,
+      0,
+      2,
+      1
+    ],
+    "sha256": "6c10b1d9e474bc4208e7cf8dec8cf274bb6c1c1e340eeea10118839659952133"
+  },
+  {
+    "rule": "LLLLRL",
+    "step": 2113,
+    "head": [
+      -3,
+      0,
+      1,
+      1
+    ],
+    "sha256": "08c07b74131d585bdb68cd50661feefbc63ad76619b419d571f104d9242f11c6"
+  },
+  {
+    "rule": "LLLLLRL",
+    "step": 1645,
+    "head": [
+      -1,
+      -2,
+      1,
+      1
+    ],
+    "sha256": "af29f2c911e5d791cf47a803557974e96883cfbd28fb464ce5408d653cedb88a"
+  },
+  {
+    "rule": "LLLLLRL",
+    "step": 1646,
+    "head": [
+      -1,
+      -1,
+      0,
+      1
+    ],
+    "sha256": "50e2ef5069d6a3fafd4fbe841d560a905b0690bbcaeae1e673be2cbf2f385db2"
+  },
+  {
+    "rule": "LLLLLLRL",
+    "step": 1913,
+    "head": [
+      -1,
+      -2,
+      1,
+      1
+    ],
+    "sha256": "d3556cdc065ee8eeea971c76240752a584a32d5cd9e8df2c91c8db087b482dbc"
+  },
+  {
+    "rule": "LLLLLLRL",
+    "step": 1914,
+    "head": [
+      -1,
+      -1,
+      0,
+      1
+    ],
+    "sha256": "16699fbb42d6aeee17aecc88a7efe0aac5303a5010b5f1967ca6a3ce340a4d91"
+  }
+]

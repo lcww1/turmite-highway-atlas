@@ -1,0 +1,4 @@
+runSmall348x449700: 131072 of 143497 right turns
+'Small348x449700.entered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Small348x449700.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Small348x449700.least' depends on axioms: [propext, Classical.choice, Quot.sound]

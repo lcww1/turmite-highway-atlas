@@ -223,3 +223,25 @@
  #switch-panel button {padding:5px 2px;font-size:.9rem}
  #switch-panel .f24-panels {grid-template-columns:1fr}
 }
+
+#make-order h2{margin-top:0}
+#make-order [hidden]{display:none!important}
+.make-fields,.make-detail{display:grid;gap:16px}
+.make-fields{grid-template-columns:1.5fr repeat(3,1fr)}
+.make-detail{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.make-detail h3{margin:4px 0;font-size:22px;color:#205a5e}
+#make-order label{font-size:15px;color:#244746;font-weight:600;display:block}
+#make-order input,#make-order select,#make-word{display:block;font:inherit;font-size:16px;color:#103c3d;background:#fffdf8;box-sizing:border-box;min-width:0;width:100%;padding:7px;border:1px solid #8aa59f;border-radius:3px;margin-top:4px}
+#make-order input:invalid{border:2px solid #a53f1d}
+#make-order svg{width:100%;display:block;max-width:460px;margin:auto}
+#make-order textarea{font:14px/1.45 monospace;overflow-wrap:anywhere;resize:vertical}
+.make-known{margin-top:14px}
+#make-order .save-word{display:inline-block;margin:12px 0 0;font-size:15px;font-weight:600}
+#make-order .caption,#make-order #make-reason{font-size:14px}
+#make-note{font-size:16px;font-weight:600}
+@media(max-width:720px){
+  .make-detail{grid-template-columns:1fr;gap:12px}
+  .make-fields{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .make-fields label:first-child{grid-column:1/-1}
+  #make-order .caption{margin:0}
+}

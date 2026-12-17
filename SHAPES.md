@@ -176,3 +176,5 @@ For every admissible split of the 29-right-turn construction at every length fro
 [The selection study](SELECTION.md) supplies separate blank-start certificates for longer words in all four period-332 orders. Its comparison table is independent of the original illustrated census.
 
 [The multiplicity study](MULTIPLICITY.md) proves the per-site counts and adds five supplementary blank-start orders for periods 5,132, 11,372 and 22,572. These contribute no additional drawing.
+
+The [prescribed-order explorer](https://lcww1.github.io/turmite-highway-atlas/realisation.html) gives blank proofs for the five larger traversals, adds period-412 examples and lets readers generate further primitive rules. All are supplementary to the main index.

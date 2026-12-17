@@ -177,6 +177,7 @@ def group_page(group, additions=None):
                      + link("../index.html#LLLRL","Inspect the period-332 plate") + '.</p></section>')
         parts.append('<p>'+link("../family24.html","Explore four 332-move orders and the 132 recorded rules on these edges")+'. '+link("../selection.html","Which blank starts choose these orders?")+'</p>')
         parts.append('<p>'+link("../multiplicity.html","Why the busiest cells force the opening, and five further traversals from blank")+'</p>')
+        parts.append('<p>'+link("../realisation.html","Choose a split, inspect the entrance and construct a blank-start rule")+'</p>')
         parts.append('<section id="exceptional"><h2>Three longer rules on these edges</h2>'
                      '<p>The blank-start walks at lengths 65, 143 and 283 take 5,132, 11,372 and 22,572 moves. Each covers the 24 edges of this drawing with a different traversal. '
                      +link("../exceptions.html","Compare the three plates and the 29-right-turn blocks")
@@ -335,7 +336,8 @@ def build():
              +link(long_url,'Compare the 35,592- and 35,156-move highways')+'.</p>',
              '<p class="index-links">'+link("studies.html#geometry","Guided comparisons")+' · '+link("guide.html#drawings","How drawings are grouped")+' · '+link("data/shapes.csv","Drawing table (CSV)")+' · '+link("data/shape-members.csv","Rule and traversal mapping (CSV)")+'</p>',
              '<details class="updates"><summary>Drawing studies and additions by release</summary>',
-             '<p>New study · '+link("multiplicity.html","Departure counts, suffix changes and five new orders")+'</p>',
+             '<p>New study · '+link("realisation.html","Blank proofs and a construction for prescribed orders")+'</p>',
+             '<p>Related study · '+link("multiplicity.html","Departure counts, suffix changes and five new orders")+'</p>',
              '<p>Related study · '+link("selection.html","All four 332-move orders from blank")+'</p>',
              '<p>Related study · '+link("family24.html","Four orders, one 24-edge drawing and the length-five entrance")+'</p>',
              '<p>Added in v1.34.0 · '+link("shapes.html?set=short#browse","Eight shorter drawings")+' · '+link("shapes/acf250d4077a893a2357.html#shorter","260 and 264 moves")+' · '+link("shapes/37e7f3c79caeb3787bdb.html#shorter","1,940 and 3,172 moves")+'</p>',
@@ -363,6 +365,8 @@ def build():
     sections["single-right.html"] = document("Lengths 17 through 28",
         "Studies", extension_body())
     from exception_study import study
+    from realisation import study as make_study
+    sections["realisation.html"] = document("Choose a traversal from blank", "Studies", make_study())
     from multiplicity import study as multiplicity_study
     sections["multiplicity.html"] = document("How often is a cell used?", "Studies", multiplicity_study())
     from selection import study as selection_study

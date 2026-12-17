@@ -1,0 +1,84 @@
+"""Build a blank-start order explorer with local data for offline use."""
+from pathlib import Path
+from collections import Counter
+import csv,json
+
+BASE = "data/family-24/realisation"
+ROOT = Path(__file__).resolve().parents[1]
+LARGE = "data/family-24/multiplicity"
+
+
+def rows(file):
+    with (ROOT/BASE/file).open() as f:
+        return list(csv.DictReader(f))
+
+
+def study():
+    big = rows("../multiplicity/rules.csv")
+    designs = rows("designs.csv")
+    six = rows("six.csv")
+    ps = rows("prefixes.csv")
+    times = rows("segments.csv")
+    orders = len({s["traversal_id"] for s in six})
+    covered = len({(p["n"], min(tuple(int(p[i]) for i in "abc"),
+                  tuple(int(p["n"])-int(p[i])-k for i,k in zip("abc",[5,4,2])))) for p in ps})
+    def table(records):
+        tr=[]
+        for r in records:
+            n = int(r.get("n",6))
+            length = len(r["rule"])
+            stem = (f"Carrier{length}" if n>6 else f"Small{length}x{r['path']}")
+            folder = f"{LARGE}/{n}-{r['index']}" if n>6 else f"{BASE}/{stem}"
+            split = ", ".join(r[i] for i in "abc")
+            first = 28*(n-2)+8*sum(int(r[i]) for i in "abc")+66
+            key = "-".join([str(n),*(r[i] for i in "abc")])
+            tr.append(f"""<tr><th scope="row"><a href="{folder}/plate.png">{length:,}</a></th>
+<td><a href="#make-order" data-choice="{key}">({split})</a></td>
+<td>{first:,} + {int(r['period'])-first:,}</td><td>{int(r['path']):,}</td>
+<td>{int(r['certified_from']):,}</td><td><a href="{BASE}/{stem}.lean">Lean</a> · <a href="{BASE}/{stem}.txt">Audit</a> · <a href="{folder}/trace.csv">Trace</a> · <a href="{folder}/window.csv">Onset</a></td></tr>""")
+        return f"""<div class="sr-scroll" role="region" aria-label="Blank proof and computational onset" tabindex="0">
+<table><thead><tr><th>Letters · plate</th><th>First split</th><th>Block moves</th><th>Path onset</th><th>Proved from</th><th>Evidence</th></tr></thead><tbody>{''.join(tr)}</tbody></table></div>"""
+    return f"""<p class="breadcrumb"><a href="studies.html#geometry">Studies</a> · <a href="family24.html">24 edges</a> · <a href="multiplicity.html">Departure counts</a></p>
+<h1>Choose a traversal from blank</h1>
+<p>Choose a pair of blocks on the 24-edge drawing. The grid shows the earlier departures needed at each cell. Where we have a blank start, you can build a primitive rule of any sufficiently large length for that order.</p>
+<p><a href="#five-proofs">Five larger proofs</a> · <a href="#first-free">The first free turn</a> · <a href="#six-proofs">Length six</a> · <a href="#designs">Five constructed rules</a> · <a href="REALISATION.md">Mathematics and reproduction</a></p>
+<section class="sr-console" id="make-order" hidden>
+<h2>Build a rule</h2>
+<div class="make-fields">
+<label>Reference length <i>n</i><input id="ref-n" type="number" min="5" max="1000000" value="5"></label>
+<label>Count <i>a</i><input id="ref-a" type="number" min="0" value="0"></label>
+<label>Count <i>b</i><input id="ref-b" type="number" min="0" value="1"></label>
+<label>Count <i>c</i><input id="ref-c" type="number" min="0" value="3"></label>
+</div>
+<label class="make-known">Recorded orders <select id="known-orders"></select></label>
+<p id="make-note" aria-live="polite"></p>
+<div id="make-detail" class="make-detail">
+<div><svg id="make-grid" viewBox="0 0 370 346" role="img" aria-label="Prior departures on the protected diagonals"></svg>
+<p class="caption">The head enters the orange cell facing east. Each number counts prior departures without wrapping. Blank cells in the protected region require zero.</p></div>
+<div><h3 id="make-period"></h3><p id="make-pair"></p><p id="make-branch"></p>
+<div id="make-download"><p id="make-source"></p>
+<p><a id="make-proof"></a> · <a href="{BASE}/prefixes.csv">Source history</a></p>
+<label>New word length <input id="make-size" type="number" max="1000000"></label>
+<p id="make-reason"></p>
+<textarea id="make-word" readonly rows="4" aria-label="Complete primitive word"></textarea>
+<a id="make-save" class="save-word" download>Download L/R word</a></div>
+</div></div>
+</section>
+<script id="make-data" type="application/json">{json.dumps(ps,separators=(',',':'))}</script>
+<script defer src="realisation.js"></script>
+<p>The builder covers {covered} orders. At reference lengths five and six, Lean verifies the length bounds directly. At larger lengths, the bounds use recorded visit counts and the general extension theorem. Changing the block taken first only moves the starting phase. The construction keeps the required prefix and fills any extra positions with L. If this gives a repeated word, switching the final extra letter to R guarantees a primitive word. <a href="{BASE}/prefixes.csv">All prefix lengths</a> · <a href="{BASE}/target.py">Search and construction code</a></p>
+<h2 id="five-proofs">Five larger proofs from blank</h2>
+<p>Lean verifies the approach from blank, the ordered turns of both blocks and the least period. The single 389-letter example belongs to the length-65 construction, the next three to length 143 and the last to length 283. Each proved clock is a block boundary. Path onset is the earlier computational measurement.</p>
+{table(big)}
+<p>Across {len(times)} segments the kernel checks {sum(int(r['blocks']) for r in times):,} blocks. At each join it compares the entire grid, the clock and the head. <a href="{BASE}/segments.csv">Segment boundaries</a> · <a href="{BASE}/CarrierSound.lean">Replay proof</a> · <a href="{BASE}/CarrierLift.lean">Propagation</a></p>
+<h2 id="first-free">The first free turn</h2>
+<p>In the standard orientation, the first 6<i>n</i> − 3 letters of the cyclic rule are forced. For every <i>n</i> ≥ 7, the first visit that can use another letter comes at <strong>268<i>n</i> − 231</strong> completed moves at (−1, −2), facing east. For lengths five and six the clocks are 1,034 and 2,112. A shorter cyclic word may already have fixed that next letter.</p>
+<p><a href="{BASE}/FirstLetter.lean">First-read theorems</a> · <a href="{BASE}/endpoints.json">Golly and TurmiteCore endpoints</a></p>
+<h2 id="six-proofs">Which of the 15 orders at six occur?</h2>
+<p>We found {len(six)} fixed words for {orders} orders of period 412. Each of the six orders also occurs at every length from 227 onwards. The screen covered 262,143 primitive candidates through length 50 and a million possible starting clocks per word. Nine orders remain open. Two other words matched for 576 and 2,276 turns before diverging. Even five matching periods can end.</p>
+{table(six)}
+<p><a href="{BASE}/six.csv">Literal rules and three onset clocks</a> · <a href="{BASE}/screen.csv">Search totals</a> · <a href="{BASE}/matches.csv">Matches of 64 or more turns</a></p>
+<h2 id="designs">Four orders at one length</h2>
+<p>Each 348-letter rule follows a recorded blank path. Lean proves that <strong>every length from 174 onwards</strong> works for all four orders. The shortest retained prefix uses only 57 letters and is itself primitive. The generated words have new spellings of known orders. The length guarantee can exceed the shortest possible word.</p>
+{table(designs)}
+<p><a href="{BASE}/designs.csv">Construction records</a> · <a href="{BASE}/AllFour.lean">All four orders from length 174</a> · <a href="{BASE}/Completion.lean">Last-letter proof</a> · <a href="{BASE}/Reachability.lean">Finite criterion and primitive extensions</a> · <a href="{BASE}/audit.txt">Axiom report</a> · <a href="{BASE}/kernel.txt">Supporting kernel replay</a></p>"""
