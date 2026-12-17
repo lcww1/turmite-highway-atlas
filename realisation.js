@@ -17,7 +17,19 @@
         const [n,...d] = label.split("-").map(Number);
         choose.add(new Option("n = "+n+"   ·   ("+d.join(", ")+")   /   ("+flip(n,d).join(", ")+")",label));
     }
+    let earlier=false, gridURL;
+    const field=JSON.parse(by("target-panel").textContent);
+    const modes=[...by("target-stage").children];
+    modes.forEach((btn,j)=>btn.addEventListener("click",()=>{
+        earlier=j===1;
+        modes.forEach((b,k)=>b.setAttribute("aria-pressed",String(j===k)));
+        const [n,...d]=inputs.map(x=>x.valueAsNumber);
+        lift(n,d);
+    }));
     function lift(n,d) {
+        const asked=d;
+        if (earlier && d[2]>n-2-d[2]) d=flip(n,d);
+        const pose=earlier?[2,-3,"N"]:[0,0,"E"];
         const count=new Map(), directions=[[0,1],[1,0],[0,-1],[-1,0]];
         const low=[3,2,-1,-2,-2,-3,-3,-4,-4,-4,-4,-5,-5];
         let x=0,y=0,h=1;
@@ -40,6 +52,29 @@
                 for (let j=0;j<g%4;j++) step(-1);
             }
         }
+        if (earlier) {
+            count.clear();
+            for (const row of field) {
+                const delta=row.variable ? d["abc".indexOf(row.variable)] : 0;
+                const v=n*Number(row.factor)-Number(row.subtract)-delta;
+                if (v) count.set(row.x+","+row.y,v);
+            }
+        }
+        const total=[...count.values()].reduce((a,b)=>a+b,0);
+        const clock=earlier?12*n-21:0;
+        const note=earlier?"Start at (2, −3) facing north for split ("+d.join(", ")+"). "+
+            (asked!==d?"The other phase gives the short approach. ":"")+
+            "The entrance is "+fmt(clock)+" moves ahead.":"The head enters at (0, 0) facing east.";
+        by("target-description").textContent=note+" The orange site marks the head. The grid shows "+fmt(total)+
+            " prior departures. Blank sites on these rays must have zero departures, including all sites ahead.";
+        if (gridURL) URL.revokeObjectURL(gridURL);
+        const target={reference:n,split:d,requested:asked,period:80*n-68,stage:earlier?"reduced":"full",
+            head:pose,movesToEntrance:clock,axes:"x east, y north, relative to the full entrance",
+            zone:"-6 <= y-x <= 6 and x >= lower[y-x+6]. Unlisted sites in this zone must be zero.",
+            lower:low,unwrappedDepartures:Object.fromEntries(count)};
+        gridURL=URL.createObjectURL(new Blob([JSON.stringify(target,null,2)+String.fromCharCode(10)],{type:"application/json"}));
+        by("target-save").href=gridURL;
+        by("target-save").download="target-"+n+"-"+d.join("-")+"-"+target.stage+".json";
         const max=Math.max(...count.values());
         let svg='<title>Prior departures for length '+n+', split '+d.join(", ")+'</title>';
         for(let x=-5;x<=4;x++) for(let y=3;y>=-5;y--) {
@@ -47,7 +82,7 @@
             const v=count.get(x+","+y)||0;
             const zone=x>=low[y-x+6];
             if (!zone) continue;
-            const head=x===0&&y===0, strong=v/max>.54;
+            const head=x===pose[0]&&y===pose[1], strong=v/max>.54;
             const fill=head?"#af421d":v?(strong?"#1c6060":"#b7d9cf"):"#fffdf8";
             const ink=(head||strong)?"#fff":"#112f32";
             svg+='<g data-cell="'+x+','+y+'"><title>('+x+', '+y+') · '+fmt(v)+' departures</title><rect x="'+X+'" y="'+Y+'" width="34" height="34" fill="'+fill+'" stroke="#bbccc4"/>';
@@ -55,7 +90,7 @@
             svg+='</g>';
         }
         grid.innerHTML=svg;
-        grid.setAttribute("aria-label","Required earlier departures. "+count.size+" occupied sites, peak "+fmt(max)+". Head at the origin, facing east.");
+        grid.setAttribute("aria-label","Required earlier departures. "+count.size+" occupied sites, peak "+fmt(max)+". "+note);
     }
     function download() {
         if (url) {URL.revokeObjectURL(url);url=null;}
@@ -65,13 +100,14 @@
         const length=size.valueAsNumber, B=+current.B;
         const old=length===55 && !!current.fixed;
         const direct=current.direct && length===current.direct[0].length;
-        const fixed=old||direct;
+        const extraWord=current.extra && length===53;
+        const fixed=old||direct||extraWord;
         if (!fixed && (!size.checkValidity()||!Number.isInteger(length)||length<+current.threshold)) {
-            const choices=current.direct ? current.direct[0].length+(current.fixed?", 55":"")+" or " : "";
+            const choices=current.extra?"53, 54, 55 or ":current.direct ? current.direct[0].length+(current.fixed?", 55":"")+" or " : "";
             by("make-reason").textContent="Choose "+choices+"a whole number from "+fmt(current.threshold)+" to 1,000,000.";
             return;
         }
-        let s=direct?current.direct[0]:old?current.fixed:current.rule.repeat(Math.ceil(B/current.rule.length)).slice(0,B)+"L".repeat(length-B);
+        let s=extraWord?current.extra[0]:direct?current.direct[0]:old?current.fixed:current.rule.repeat(Math.ceil(B/current.rule.length)).slice(0,B)+"L".repeat(length-B);
         const change=(s+s).indexOf(s,1)<length;
         if (change) s=s.slice(0,-1)+"R";
         by("make-word").value=s;
@@ -79,11 +115,11 @@
         const link=by("make-proof"), n=+current.n;
         const root="data/family-24/";
         if (fixed) {
-            const dir=root+(old?"period-412/":"period-492/");
-            link.href=dir+(old?current.proof55:"Small"+length+"x"+current.direct[1])+".lean";
+            const dir=root+(old?"period-412/":(extraWord||n===8)?"period-572/":"period-492/");
+            link.href=dir+(old?current.proof55:"Small"+length+"x"+(extraWord?current.extra:current.direct)[1])+".lean";
             link.nextElementSibling.href=dir+(old?"fixed":"fixed"+n)+".csv";
             link.textContent="Lean proof for this word";
-        } else if (n===6||n===7) {
+        } else if (n===6||n===7||n===8) {
             const dir=root+"period-"+(80*n-68)+"/";
             link.href=dir+"Bound"+current.order.padStart(2,"0")+".lean";
             link.nextElementSibling.href=dir+"bounds.csv";
@@ -133,9 +169,9 @@
             note.textContent="A blank start is known. The two block phases describe the same order.";
             by("make-source").textContent="The "+fmt(current.rule.length)+"-letter source reaches ("+[current.a,current.b,current.c].join(", ")+") at "+fmt(current.time)+" moves. The guarantee starts at length "+fmt(current.threshold)+".";
             if (current.direct) {
-                by("make-source").textContent+=" Also available at "+current.direct[0].length+(current.fixed?" and 55":"")+" letters.";
+                by("make-source").textContent+=current.extra?" Also available at 53, 54 and 55 letters.":" Also available at "+current.direct[0].length+" letters.";
             }
-            size.min=current.direct?current.direct[0].length:current.threshold;
+            size.min=current.extra?53:current.direct?current.direct[0].length:current.threshold;
             size.value=current.threshold;
             download();
         } else {

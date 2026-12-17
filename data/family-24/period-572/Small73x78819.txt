@@ -1,0 +1,5 @@
+'Small73x78819.primitive' depends on axioms: [propext, Quot.sound]
+'Small73x78819.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Small73x78819.entered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Small73x78819.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Small73x78819.least' depends on axioms: [propext, Classical.choice, Quot.sound]

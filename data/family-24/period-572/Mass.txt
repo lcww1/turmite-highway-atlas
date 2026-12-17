@@ -1,0 +1,9 @@
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Peel.outside_panel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Peel.entrance_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Peel.approach_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

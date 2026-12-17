@@ -1,5 +1,7 @@
 # All fifteen period-412 orders from blank
 
+**Update in v1.44.0** — [The period-572 study](PERIOD572.md) gives all 70 orders at eight, all period-412 orders at 53 letters and a general formula for the last approach.
+
 **Update in v1.43.0** — [The period-492 study](PERIOD492.md) supplies all 36 orders at seven, improves the common lengths at five and six to 43 and 54, and proves a turn-by-turn criterion for a blank approach. The original results follow.
 
 [Compare the walks](https://lcww1.github.io/turmite-highway-atlas/period412.html) · [Build a rule](https://lcww1.github.io/turmite-highway-atlas/realisation.html#target-6-0-0-2) · [Combined Lean theorem](data/family-24/period-412/AllFifteen.lean) · [All 116 records](data/family-24/period-412/witnesses.csv) · [Sources](SOURCES.md#completing-the-period-412-orders)

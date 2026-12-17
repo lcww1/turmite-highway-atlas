@@ -1,0 +1,2 @@
+'Bound31.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bound31.every' depends on axioms: [propext, Classical.choice, Quot.sound]

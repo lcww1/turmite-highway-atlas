@@ -17,9 +17,11 @@ def study():
     big = rows("../multiplicity/rules.csv")
     designs = rows("designs.csv")
     six = rows("six.csv")
-    ps = [r for r in rows("prefixes.csv") if r["n"]!="6"] + rows("../period-412/bounds.csv") + rows("../period-492/bounds.csv")
+    ps = [r for r in rows("prefixes.csv") if r["n"]!="6"] + rows("../period-412/bounds.csv") + rows("../period-492/bounds.csv") + rows("../period-572/bounds.csv")
     fixed = rows("../period-412/fixed.csv")
     short = {n:rows(f"../period-492/fixed{n}.csv") for n in range(5,8)}
+    short[8]=rows("../period-572/fixed8.csv")
+    shorter=rows("../period-572/fixed6.csv")
     for r in ps:
         n=int(r["n"])
         if n in short:
@@ -29,6 +31,7 @@ def study():
             r["direct"]=[short[n][idx]["rule"],short[n][idx]["path"]]
         if r["n"]=="6":
             row=fixed[int(r["order"])]
+            r["extra"]=[shorter[idx]["rule"],shorter[idx]["path"]]
             r["fixed"]=row["rule"]
             r["proof55"]="Small55x"+row["path"]
     times = rows("segments.csv")
@@ -65,8 +68,11 @@ def study():
 <label class="make-known">Recorded orders <select id="known-orders"></select></label>
 <p id="make-note" aria-live="polite"></p>
 <div id="make-detail" class="make-detail">
-<div><svg id="make-grid" viewBox="0 0 370 346" role="img" aria-label="Prior departures on the protected diagonals"></svg>
-<p class="caption">The head enters the orange cell facing east. Each number counts prior departures without wrapping. Blank cells in the protected region require zero.</p></div>
+<div><div id="target-stage" class="sr-lengths"><button type="button" aria-pressed="true">Entrance</button><button type="button" aria-pressed="false">Earlier target</button></div>
+<svg id="make-grid" viewBox="0 0 370 346" role="img" aria-label="Prior departures on the protected diagonals"></svg>
+<p class="caption" id="target-description"></p>
+<a id="target-save" download>Download required history</a> · <a href="period572.html#approach572">Why three squares?</a>
+<script type="application/json" id="target-panel">{json.dumps([r for r in rows("../period-572/field.csv") if r["stage"]=="reduced"],separators=(',',':'))}</script></div>
 <div><h3 id="make-period"></h3><p id="make-pair"></p><p id="make-branch"></p>
 <div id="make-download"><p id="make-source"></p>
 <p><a id="make-proof"></a> · <a href="{BASE}/prefixes.csv">Source history</a></p>
@@ -78,7 +84,7 @@ def study():
 </section>
 <script id="make-data" type="application/json">{json.dumps(ps,separators=(',',':'))}</script>
 <script defer src="realisation.js"></script>
-<p>The builder covers {covered} orders. <a href="period492.html">Compare the 36 orders at seven and the shorter rules at five and six.</a> At reference lengths five through seven, Lean verifies the length bounds directly. At larger lengths, the bounds use recorded visit counts and the general extension theorem. Changing the block taken first only moves the starting phase. The construction keeps the required prefix and fills any extra positions with L. If this gives a repeated word, switching the final extra letter to R guarantees a primitive word. <a href="{BASE}/prefixes.csv">Earlier prefixes</a> · <a href="data/family-24/period-412/bounds.csv">Period-412 bounds</a> · <a href="data/family-24/period-492/bounds.csv">Period-492 bounds</a> · <a href="{BASE}/target.py">Search and construction code</a></p>
+<p>The builder covers {covered} orders. <a href="period492.html">Compare the 36 orders at seven and the shorter rules at five and six.</a> <a href="period572.html">Inspect all 70 orders at eight and both approaches.</a> At reference lengths five through eight, Lean verifies the length bounds directly. At larger lengths, the bounds use recorded visit counts and the general extension theorem. Changing the block taken first only moves the starting phase. The construction keeps the required prefix and fills any extra positions with L. If this gives a repeated word, switching the final extra letter to R guarantees a primitive word. <a href="{BASE}/prefixes.csv">Earlier prefixes</a> · <a href="data/family-24/period-412/bounds.csv">Period-412 bounds</a> · <a href="data/family-24/period-492/bounds.csv">Period-492 bounds</a> · <a href="data/family-24/period-572/bounds.csv">Period-572 bounds</a> · <a href="{BASE}/target.py">Search and construction code</a></p>
 <h2 id="five-proofs">Five larger proofs from blank</h2>
 <p>Lean verifies the approach from blank, the ordered turns of both blocks and the least period. The single 389-letter example belongs to the length-65 construction, the next three to length 143 and the last to length 283. Each proved clock is a block boundary. Path onset is the earlier computational measurement.</p>
 {table(big)}
@@ -87,7 +93,7 @@ def study():
 <p>In the standard orientation, the first 6<i>n</i> − 3 letters of the cyclic rule are forced. For every <i>n</i> ≥ 7, the first visit that can use another letter comes at <strong>268<i>n</i> − 231</strong> completed moves at (−1, −2), facing east. For lengths five and six the clocks are 1,034 and 2,112. A shorter cyclic word may already have fixed that next letter.</p>
 <p><a href="{BASE}/FirstLetter.lean">First-read theorems</a> · <a href="{BASE}/endpoints.json">Golly and TurmiteCore endpoints</a></p>
 <h2 id="six-proofs">All 15 orders at six occur</h2>
-<p><a href="period412.html">Inspect all 15 orders and 116 new blank starts</a>. Every order has a primitive rule at length 55 and at every length from 108 onwards. The builder accepts both options.</p>
+<p><a href="period412.html">Inspect all 15 orders and 116 new blank starts</a>. Every order has a primitive rule at lengths 53, 54 and 55 and at every length from 108 onwards. The builder accepts all of these options.</p>
 <h3>The original ten examples</h3>
 <p>The first screen yielded {len(six)} fixed words for six orders of period 412. It covered 262,143 primitive candidates through length 50 and a million possible starting clocks per word. Two other words matched for 576 and 2,276 turns before diverging. Even five matching periods can end.</p>
 {table(six)}

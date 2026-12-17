@@ -1,5 +1,7 @@
 # Choosing a traversal from blank
 
+**Update in v1.44.0** — [The period-572 study](PERIOD572.md) gives all 70 orders at eight, all period-412 orders at 53 letters and a general formula for the last approach.
+
 **Update in v1.43.0** — [The period-492 study](PERIOD492.md) supplies all 36 orders at seven, improves the common lengths at five and six to 43 and 54, and proves a turn-by-turn criterion for a blank approach. The original results follow.
 
 [Interactive construction and plates](https://lcww1.github.io/turmite-highway-atlas/realisation.html) · [Proof sources](data/family-24/realisation/) · [Previous five determinations](MULTIPLICITY.md) · [Sources](SOURCES.md#prescribed-traversal-orders)

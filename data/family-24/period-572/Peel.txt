@@ -1,0 +1,2 @@
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Peel.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Peel.loops' depends on axioms: [propext, Classical.choice, Quot.sound]

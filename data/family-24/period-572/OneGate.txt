@@ -1,0 +1,4 @@
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Peel.change_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Peel.one_gate' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Peel.safe_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Peel.earliest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Peel.encode' depends on axioms: [propext, Classical.choice, Quot.sound]

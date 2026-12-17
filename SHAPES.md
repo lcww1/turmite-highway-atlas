@@ -182,3 +182,5 @@ The [prescribed-order explorer](https://lcww1.github.io/turmite-highway-atlas/re
 [All 15 period-412 orders](https://lcww1.github.io/turmite-highway-atlas/period412.html) now have blank-start witnesses, including 15 at the same rule length. All belong to the existing 24-edge drawing. The supplementary rules leave the main catalogue totals unchanged.
 
 [All 36 period-492 orders](https://lcww1.github.io/turmite-highway-atlas/period492.html) now have blank-start witnesses. All 122 certificates in this supplementary study belong to the existing 24-edge drawing. The main catalogue totals are unchanged.
+
+[All 70 period-572 orders](https://lcww1.github.io/turmite-highway-atlas/period572.html) now have blank-start witnesses. The 184 supplementary rules at periods 412 and 572 all follow the existing 24-edge drawing. The main catalogue totals are unchanged.

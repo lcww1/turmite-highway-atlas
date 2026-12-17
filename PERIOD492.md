@@ -1,5 +1,7 @@
 # All 36 period-492 orders from blank
 
+**Update in v1.44.0** — [The period-572 study](PERIOD572.md) gives all 70 orders at eight, all period-412 orders at 53 letters and a general formula for the last approach.
+
 [Compare every order](https://lcww1.github.io/turmite-highway-atlas/period492.html) · [Choose a rule length](https://lcww1.github.io/turmite-highway-atlas/realisation.html#target-7-1-1-2) · [Data and proofs](data/family-24/period-492/)
 
 **Every admissible order at reference length seven occurs from blank.** There is a primitive 64-letter rule for each order and a primitive rule at every length from 134 onwards. At length 143 there are at least 256 distinct choices per order. These results concern the same [24-edge drawing](https://lcww1.github.io/turmite-highway-atlas/shapes/a4f247deee76e60d0f99.html). A new order here means a newly verified blank realisation relative to [v1.42.0](https://github.com/lcww1/turmite-highway-atlas/tree/v1.42.0/data/family-24). Seeded versions of all these orders were already known.

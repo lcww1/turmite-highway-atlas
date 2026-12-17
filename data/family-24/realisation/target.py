@@ -94,19 +94,30 @@ def load():
         return list(csv.DictReader(f))
 
 
-DIRECT={5:(43,),6:(54,55),7:(64,)}
+DIRECT={5:(43,),6:(53,54,55),7:(64,),8:(72, 73)}
+
+
+def direct_lengths(n,d):
+    if n!=8:
+        return DIRECT.get(n,())
+    a,b,c=key(n,d)
+    order=(a*5+b)*7+c
+    with (BASE.parent/"period-572/fixed8.csv").open() as f:
+        return (len(next(r["rule"] for r in csv.DictReader(f) if int(r["order"])==order)),)
 
 
 def lookup(n,d,length=None):
     target=key(n,d)
     if n in DIRECT:
-        folder=BASE.parent/"period-492"
+        folder=BASE.parent/("period-572" if n==8 or (n==6 and length==53) else "period-492")
         index=(target[0]*(n-3)+target[1])*(n-1)+target[2]
-        direct=length==DIRECT[n][0]
-        if direct or n==7:
+        direct=length in DIRECT[n] and length!=55
+        if direct or n in (7,8):
             file=folder/(f"fixed{n}.csv" if direct else "bounds.csv")
             with file.open() as f:
                 r=next(r for r in csv.DictReader(f) if int(r["order"])==index)
+            if n==8 and direct and length!=len(r["rule"]):
+                return lookup(n,d)
             s=r["rule"] if direct else cycle(r["rule"],int(r["B"]))
             return s,int(r["time"]),tuple(int(r[z]) for z in "abc")
     if n==6:
@@ -173,7 +184,7 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("n",type=int)
     parser.add_argument("counts",type=int,nargs=3)
-    parser.add_argument("--length",type=int,help="desired primitive length, at least B for a primitive prefix, otherwise B+1. Also accepts the direct witness lengths in DIRECT")
+    parser.add_argument("--length",type=int,help="desired primitive length, at least B for a primitive prefix, otherwise B+1. Direct lengths are 43 at five, 53 to 55 at six, 64 at seven and 72 or 73 at eight")
     parser.add_argument("--output",type=Path,help="write the complete L/R word to a new file")
     parser.add_argument("--search",type=int,metavar="STEPS",help="explore both choices at every free read through STEPS")
     a=parser.parse_args()
@@ -187,9 +198,9 @@ if __name__=="__main__":
         s,t,first=result
         if a.length is not None and a.length<threshold(s):
             parser.error(f"The selected construction needs at least {threshold(s)} letters."
-                         + (" Direct lengths include "+", ".join(map(str,DIRECT[a.n]))+"." if a.n in DIRECT and a.search is None else ""))
+                         + (" Direct lengths include "+", ".join(map(str,direct_lengths(a.n,d)))+"." if a.n in DIRECT and a.search is None else ""))
         w=extend(s,threshold(s) if a.length is None else a.length)
-        description="Direct witness." if a.length in DIRECT.get(a.n,()) and a.search is None else f"Retained prefix {len(s)}."
+        description="Direct witness." if a.length in direct_lengths(a.n,d) and a.search is None else f"Retained prefix {len(s)}."
         print(f"Length {len(w)}. {description} First split {first} at {t} moves. Least period {80*a.n-68}.")
         if a.output:
             with a.output.open("x") as out:
