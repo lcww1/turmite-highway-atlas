@@ -57,9 +57,16 @@ def files(study):
 
 
 def intro():
-    return """<section id="advance" aria-labelledby="advance-title" style="border-block:1px solid #a9bfba;margin:1.6rem 0;padding:.4rem 0">
+    return """<section id="decisions" aria-labelledby="decisions-title" style="margin:1.6rem 0;padding:1rem 1.3rem;background:#eff5ef;border-left:4px solid #176561">
+<p style="margin:0;font-size:.9rem">17 December 2026 · Beyond the 236 short words</p>
+<h2 id="decisions-title" style="margin-top:.45rem"><a href="sweep-decisions.html">How much of a turmite’s future can we predict?</a></h2>
+<p>A formula got 17,710 consecutive crossing times exactly right. It was right only once in the next 21,895. <a href="sweep-decisions.html#timing">Explore the point where the forecast fails</a>.</p>
+<p>Among 304 longer words, 265 reached highways and 37 have verified expanding paths. Two remain open. <a href="sweep-switches.html">Try the 265 last-turn switches</a> or see <a href="sweep-decisions.html#memory">why finite memory characterises a highway</a>.</p>
+<p><a href="sweep-decisions.html#discovery">LLRR after 250 billion moves</a> · <a href="sweep-decisions.html#single">Five new blank-start proofs</a> · <a href="sweep-decisions.html#evidence">Evidence and download</a></p>
+</section>
+<section id="advance" aria-labelledby="advance-title" style="border-block:1px solid #a9bfba;margin:1.6rem 0;padding:.4rem 0">
 <h2 id="advance-title" style="margin-top:.6rem"><a href="sweep-results.html">When does a walk keep growing instead of repeating?</a></h2>
-<p>One nine-letter rule fills a triangle forever. Another starts repeating after 756,289,068 moves. Follow the new proofs and experiments beyond the original 236 short words. Their count remains <strong>50 verified highways</strong>.</p>
+<p>One nine-letter rule fills a triangle forever. Another starts repeating after 756,289,068 moves. These two proofs extend the original survey. Its 236 short words still include <strong>50 verified highways</strong>.</p>
 <p><a href="sweep-results.html#triangle">The triangle proof</a> · <a href="sweep-results.html#single-right">The first repeat</a> · <a href="sweep-results.html#orders">Sixteen reconstructed highways</a> · <a href="sweep-results.html#llrr">Two LLRR counterexamples</a> · <a href="sweep-results.html#waits">Thirteen discoveries</a> · <a href="sweep-results.html#forecast">Forecasts</a></p>
 </section>"""
 
@@ -102,7 +109,7 @@ def verify():
         ("18","-46","-13"),("23","-24","2"),("23","-23","3")]
     with (ROOT/"data/single-right/exceptions/pending.csv").open()as fp:
         open_cases={int(r["n"])for r in csv.DictReader(fp)}
-    assert len(open_cases)==571 and sum(n<65 for n in open_cases)==31 and not {9,41,45}&open_cases
+    assert len(open_cases)==566 and sum(n<65 for n in open_cases)==26 and not {9,41,45,61,38,55,48,42}&open_cases
 
 
 def main():
@@ -124,7 +131,7 @@ def main():
     html=page()
     if args.write:(ROOT/"sweep-results.html").write_text(html)
     assert (ROOT/"sweep-results.html").read_text()==html
-    print("Verified the two explorers, figures, coverage slice, 571 obligations, 15 exceptional gaps and held-out scores.")
+    print("Verified the two explorers, figures, coverage slice, 566 obligations, 15 exceptional gaps and held-out scores.")
 
 
 if __name__=="__main__":

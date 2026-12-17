@@ -9,6 +9,7 @@
 <main id="main">
 <div class="top"><a href="sweep.html#advance">← Short-rule sweep</a><span>Research update · 16 December 2026</span></div>
 <h1>When does a walk settle into a highway?</h1>
+<p><strong>17 December follow-up</strong> · <a href="sweep-decisions.html">Exact forecasts and their first failure</a> · <a href="sweep-decisions.html#memory">A test for eventual translation</a> · <a href="sweep-switches.html">265 switches</a> · <a href="sweep-decisions.html#discovery">LLRR to 250 billion moves</a></p>
 <p class="lead">Start two nine-letter rules on blank grids. One fills an expanding triangle forever. The other begins a repeating journey after 756,289,068 moves. We can now prove both outcomes, including the exact moment the second path starts to repeat.</p>
 <div class="sheet">
 <aside><nav aria-label="On this page">
@@ -41,7 +42,7 @@
 <tr><th>Position and heading</th><td>756,289,069</td></tr>
 <tr><th>Position, heading and colour read</th><td>756,289,256</td></tr>
 </tbody></table>
-<p>The proof rules out earlier starts at any positive lag. It joins 86 verified pieces in 11 groups. Together with proofs at lengths 41 and 45, this settles 112 of the 683 lengths from 7 through 689. There are <strong>571 cases left</strong>, including 31 below 65. It remains open whether 65 is the first exception to the usual period 56<var>n</var> − 52 for <var>n</var> ≥ 7.</p>
+<p>The proof rules out earlier starts at any positive lag. It joins 86 verified pieces in 11 groups. Together with proofs at lengths 41 and 45, this settles 112 of the 683 lengths from 7 through 689. The <a href="sweep-decisions.html#single">next five proofs</a> bring that total to 117. There are now <strong>566 cases left</strong>, including 26 below 65. It remains open whether 65 is the first exception to the usual period 56<var>n</var> − 52 for <var>n</var> ≥ 7.</p>
 <p class="links"><a href="exceptions.html#lookup">Look up a length</a><a href="@PROOF@/nine">Proof from blank</a><a href="@PROOF@/classification">Lengths 41 and 45</a><a href="data/single-right/exceptions/pending-low.csv">31 open lengths</a></p>
 </section>
 <section id="orders">

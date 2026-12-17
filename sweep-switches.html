@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>One last turn, 265 comparisons · Turmite Highway Atlas</title>
+<meta name="description" content="Inspect all 265 switched walks on the same board, with least-period comparisons and five expanding outcomes.">
+<link rel="stylesheet" href="sweep-switches.css"><link rel="stylesheet" href="navigation.css"></head>
+<body><a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="studies.html" aria-current="page">Studies</a><a href="guide.html">Guide</a></nav></div></header>
+<main id="main">
+<nav><a href="sweep-decisions.html#memory">← Forecasts and memory</a><a href="sweep.html#decisions">Short-rule sweep</a><a href="https://github.com/lcww1/turmite-field-atlas/tree/aba673f8d781bb1646cca7c53b756be6e2bac657/data/short-sweep/decisions/selection">Study and evidence ↗</a></nav>
+<h1>What can one last turn change?</h1>
+<p class=lead>Each of these 265 walks reaches a highway from a blank grid. The repeating route leaves some of the rule unused. Reverse the last turn that consults one of those colours and keep the new rule from then on. The walker continues from the same board and heading.</p>
+<div id=facts></div>
+<p class=details>Totals include extended follow-up. The first test alone found 60 changed orders, 161 unchanged orders and 44 unresolved outcomes.</p>
+<section class=picker>
+<label>Edited outcome<select id=filter><option value=all>All starts</option><option value=changed>Changed order</option><option value=tie>Changed order, same period</option><option value=same>Same order</option><option value=different>Same order, changed drift</option><option value=expanding>Expanding</option><option value=open>Open</option></select></label>
+<label>Original rule<select id=item></select></label>
+<div class=row><button type=button id=back aria-label="Previous rule">←</button><button type=button id=next aria-label="Next rule">→</button><span id=pos></span></div>
+</section>
+<p id=status aria-live=polite></p><p id=explain></p>
+<section class=charts><article id=old style="--ink:#006b63"></article><article id=newpath style="--ink:#a44c20"></article></section>
+<p class=details>Each highway drawing shows four periods at its own scale, north up and east right. Dark ink marks the first period at the certificate clock. The start ring and dot are one drift apart. The slider inspects the outgoing moves within that period.</p>
+<label>Fraction of the first period <input type=range min=0 max=1000 step=1 value=0 id=phase style="vertical-align:middle;width:min(100%,430px)"></label>
+<details><summary>How the switch was tested</summary>
+<p>Count colours from zero. K is the largest number of departures in a translation class of the certified route. The old colours in the repeating tail are below K for all these examples. After the final earlier read at K or higher, changing any of the letters at those indices leaves every subsequent move intact. At that final read, reversing just its letter forces a different next move. We keep the new rule permanently and preserve the existing board and pose.</p>
+<p>The edited examples are interventions. Only the left-hand walks are unmodified blank starts. Every highway has a scalar certificate. Five edited walks have <a href="https://github.com/lcww1/turmite-field-atlas/tree/aba673f8d781bb1646cca7c53b756be6e2bac657/data/short-sweep/decisions/forks">verified expansion schedules</a>. Orders are compared by turns up to a cyclic shift. Two equal orders can face different directions. An undecided edit may still produce a highway later.</p>
+<p><a href="data/sweep/decisions/edited-outcomes.csv">Download all comparisons</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/aba673f8d781bb1646cca7c53b756be6e2bac657/data/short-sweep/decisions/selection/plans/edits.md">First test design</a> · <a href="data/sweep/decisions/starts.csv">Original starts</a></p>
+</details></main>
+<script defer src="data/sweep/decisions/pairs.js"></script>
+<script defer src="sweep-switches.js"></script><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer></body></html>

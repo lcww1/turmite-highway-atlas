@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5f1;color:#132c30;font:16px/1.55 system-ui,sans-serif}
+main{max-width:1080px;padding:32px 24px;margin:auto}
+a{color:#086761}h1,h2,p{margin:0 0 .75rem}h1{font:500 clamp(33px,4vw,56px)/1.12 Georgia;letter-spacing:-.03em}
+.lead{max-width:73ch;font-size:17px}
+.rubric{font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:#215e58}
+main nav,.charts,.picker,.row{display:flex;flex-wrap:wrap;align-items:center;gap:1rem}
+main nav{justify-content:space-between;border-bottom:1px solid #c8d2cf;margin-bottom:24px;padding-bottom:13px}
+main nav a{font-size:14px}
+#facts{padding:.9rem 0;display:flex;gap:1.4rem;flex-wrap:wrap}
+#facts span{font-size:15px}#facts b{font:500 30px/1.1 Georgia;display:block}
+.picker{padding:16px 0;border-top:1px solid #bacbc8;margin-top:10px;align-items:end}
+label{font-size:13px;color:#395055;max-width:100%}
+select,button{display:block;padding:9px 10px;border:1px solid #91a9a6;background:#fff;font-size:15px;color:inherit;border-radius:5px;margin-top:5px;max-width:100%}
+select#item{font:15px ui-monospace,Menlo,monospace;max-width:100%}button{background:#184945;color:#fff;cursor:pointer}
+#status{font-weight:650}#explain{max-width:90ch}
+.charts{align-items:stretch;gap:18px;margin:18px 0}
+article{background:white;flex:1 1 340px;padding:18px 20px;min-width:0;border-top:4px solid var(--ink)}
+article h2{font-size:15px;color:var(--ink)}article b{font-weight:600}
+code{font:500 clamp(14px,2vw,21px) ui-monospace,monospace;letter-spacing:.035em}
+mark{background:#ffe3b4;color:#512200;border-bottom:2px solid #964a08}svg{margin:14px auto;display:block;width:100%;background:#fafbf9}
+.details{font-size:15px;color:#425954;margin:5px 0}
+details{margin:22px 0 0;padding-top:14px;border-top:1px solid #bacbc8}
+summary{cursor:pointer;font-size:16px;font-weight:650;margin-bottom:.6rem}
+@media(max-width:600px){main{padding:18px 14px}article{padding:14px}.picker{gap:.6rem}#facts{gap:.7rem;justify-content:space-between}#facts span{font-size:13px}.lead{font-size:16px}}
+
+main nav a,main .links a,main .top a,main p a{overflow-wrap:anywhere}main nav{flex-wrap:wrap} main button:disabled{opacity:.56} .atlas-head svg{margin:0} .atlas-head a{text-decoration:none}
+main nav{row-gap:8px} .atlas-head svg{background:transparent;width:33px;height:33px}main select{max-width:100%}main #item{min-width:23ch;font:14px ui-monospace,monospace}

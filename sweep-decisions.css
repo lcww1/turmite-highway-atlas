@@ -1,0 +1,64 @@
+*{box-sizing:border-box}
+:root{--ground:#f6f5f1;--paper:#fff;--ink:#102f33;--dark:#506669;--rule:#b9ccc8;--green:#00675c;--rust:#a44115}
+body{margin:0;font:17px/1.56 system-ui,sans-serif;color:var(--ink);background:var(--ground)}
+main{max-width:1060px;margin:auto;padding:28px 30px 60px}
+h1,h2,h3,p,figure{margin:0 0 16px}h1,h2{font-family:Georgia,serif;font-weight:500;letter-spacing:-.025em}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.08;max-width:830px;margin:29px 0 21px}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.13}h3{font-size:19px;line-height:1.3}
+a{color:var(--green);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--rust)}
+.eyebrow{color:var(--green);font-size:12px;letter-spacing:.12em;font-weight:730;text-transform:uppercase}
+header>p{max-width:76ch;font-size:19px}main nav,.top,.group{display:flex;align-items:center;gap:14px 26px;flex-wrap:wrap}
+main nav,.top{font-size:15px;border-bottom:1px solid var(--rule);padding-bottom:15px}
+.top{justify-content:space-between}
+main nav{margin:20px 0 0;padding:16px 0;border-top:1px solid var(--rule)}
+section{padding:32px 0 24px;border-bottom:1px solid var(--rule)}
+section>p{max-width:79ch}
+.label{font-size:13px;color:var(--green);letter-spacing:.06em;font-weight:700;text-transform:uppercase;display:block;margin-bottom:9px}
+figure{padding:20px 26px;background:var(--paper);border-top:4px solid var(--green)}
+.group{align-items:flex-start}
+.group>div{flex:1 1 320px;min-width:0}
+figure img{height:auto;width:100%;display:block}
+.muted,figcaption,footer{color:var(--dark);font-size:15px}
+footer{margin-top:24px}
+.card{margin:14px 0 0;padding:16px 0}
+code{font-size:.92em;overflow-wrap:anywhere}
+.buttons{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin-bottom:12px}
+button,input{font:inherit;color:var(--ink)}
+button{cursor:pointer;border-radius:3px;padding:6px 11px;background:#e1f1ed;border:1px solid #afcbc5;font-size:14px;font-weight:600}
+button[aria-pressed=true]{background:var(--green);color:white}button:hover{background:#cce3de}
+#step{width:100%;accent-color:var(--green);margin:0;cursor:pointer}
+#move{font-variant-numeric:tabular-nums;font-weight:680;font-size:19px}
+#overview{width:100%;height:118px;display:block;cursor:crosshair}
+.extent{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums;font-size:13px}
+.facts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:16px;font-variant-numeric:tabular-nums}
+.facts b{display:block;font:500 clamp(27px,3.5vw,39px)/1.2 Georgia;margin-top:3px}
+.facts span{font-size:14px;color:var(--dark)}
+.facts p{margin:0}
+.formula{font-variant-numeric:tabular-nums;font-size:16px}
+#choice{font-size:15px;font-weight:650}
+.ok{color:var(--green)}
+.links{font-size:15px;display:flex;flex-wrap:wrap;gap:10px 20px}
+ol{padding-left:1.3em}li{margin-bottom:7px}
+table{font-variant-numeric:tabular-nums;font-size:15px;border-collapse:collapse;width:100%;background:#fff}
+th,td{text-align:right;padding:10px;border-bottom:1px solid var(--rule)}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--green)}
+@media(max-width:650px){
+main{padding:17px 15px}header>p{font-size:17px}figure{padding:14px 13px}
+section{padding:25px 0 20px}.group{gap:4px}.card{padding:8px 0}
+#move{width:100%}.facts{display:flex;flex-wrap:wrap;gap:8px 21px}.facts span{font-size:13px}
+.facts b{font-size:24px}table{font-size:13px}th,td{padding:8px 5px}
+main nav{gap:9px 20px}h1{margin-top:20px}.top{gap:7px}
+}
+
+main nav a,main .links a,main .top a,main p a{overflow-wrap:anywhere}main nav{flex-wrap:wrap} main button:disabled{opacity:.56} .atlas-head svg{margin:0} .atlas-head a{text-decoration:none}
+.twins{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.twins canvas{width:100%;height:auto;display:block;margin:10px 0}
+.twins output{font-variant-numeric:tabular-nums;font-size:14px;color:#2c4d50}
+.trajectories figcaption{margin:12px 0 0}
+#seed-note{min-height:3.1em}
+.follow{padding:1.1rem 1.4rem;background:#e6efec;border-left:4px solid var(--green);margin:22px 0}
+.follow p:last-child{margin-bottom:0}
+#evidence{border:0}
+@media(max-width:600px){.twins{gap:8px}.twins b{font-size:14px}.twins output{font-size:12px}.trajectories{padding:12px 9px}.follow{padding:.8rem 1rem}}

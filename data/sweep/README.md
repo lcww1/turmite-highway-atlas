@@ -1,5 +1,9 @@
 # Short-rule sweep and longer follow-ups
 
+[**Prediction, memory and five proofs · 17 December**](https://lcww1.github.io/turmite-highway-atlas/sweep-decisions.html) · [Last-turn comparisons](https://lcww1.github.io/turmite-highway-atlas/sweep-switches.html) · [Complete evidence](https://github.com/lcww1/turmite-field-atlas/tree/aba673f8d781bb1646cca7c53b756be6e2bac657/data/short-sweep/decisions) · [Lean](https://github.com/lcww1/turmite-lean/tree/b540e60e23b4f4d7cb036508c5cb5b643829d8e8/studies/short-sweep/decisions)
+
+The [decisions folder](decisions/) contains the records behind the clock and switch explorers. The 304 blank starts and 265 edited contexts are distinct. Run `python3 -B tools/sweep_decisions.py` from the repository root to verify the published data. Pass `--field /path/to/turmite-field-atlas` to compare against the complete study.
+
 [**Read the illustrated update**](https://lcww1.github.io/turmite-highway-atlas/sweep-results.html) · [Formal results](https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance) · [Measured evidence](https://github.com/lcww1/turmite-field-atlas/tree/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/advance) · [Offline study](https://github.com/lcww1/turmite-field-atlas/releases/tag/sweep-advance-20261216)
 
 The [advance folder](advance/) holds the two interactive views, five figures and selected tables. The [earlier 32 prefix records](advance/blank.csv) resolve one highway and 31 expanding paths among previously open coverage entries. The [schedule checks and the period-232 source](https://github.com/lcww1/turmite-field-atlas/tree/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/prefix) are in the Field Atlas. The 144 later starts have separate [frozen scores](advance/scores.csv). Neither group changes the count of 50 highways in 236 short words.
