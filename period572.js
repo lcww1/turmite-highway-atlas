@@ -1,11 +1,13 @@
 (() => {
     "use strict";
-    const get=id=>document.getElementById(id+"572");
+    const ref=document.getElementById("lab652")?9:8;
+    const period=80*ref-68;
+    const get=id=>document.getElementById(id+period);
     const data=JSON.parse(get("data").textContent);
     const select=get("carrier"),slider=get("phase"),svg=get("walk");
     const buttons=[...document.querySelectorAll("[data-order]")];
     const fmt=n=>Number(n).toLocaleString("en-GB");
-    const root="data/family-24/period-572/";
+    const root="data/family-24/period-"+period+"/";
     const dx=[0,1,0,-1],dy=[1,0,-1,0],compass=["N","E","S","W"];
     let index,group,poses,url;
     function draw() {
@@ -15,23 +17,23 @@
         let grid="";
         for(let x=0;x<11;x++)grid+='<path d="M'+(36+x*36)+' 31v288"/>';
         for(let y=0;y<9;y++)grid+='<path d="M36 '+(31+y*36)+'h360"/>';
-        const state=i===572?"Period complete":(i<b?"Block 1":"Block 2")+" · "+(group.turns[i]==="R"?"Right":"Left");
-        svg.innerHTML='<title>Move '+i+' of 572. '+state+'</title><g stroke="#dae0d7" stroke-width="1">'+grid+
-            '</g><g fill="none" stroke-linejoin="round" stroke-linecap="round">'+stroke(0,572,"#bdcac5",4)+
+        const state=i===period?"Period complete":(i<b?"Block 1":"Block 2")+" · "+(group.turns[i]==="R"?"Right":"Left");
+        svg.innerHTML='<title>Move '+i+' of '+period+'. '+state+'</title><g stroke="#dae0d7" stroke-width="1">'+grid+
+            '</g><g fill="none" stroke-linejoin="round" stroke-linecap="round">'+stroke(0,period,"#bdcac5",4)+
             stroke(0,Math.min(i,b),"#12615e",5)+(i>b?stroke(b,i,"#ae401c",5):"")+
             '</g><circle cx="216" cy="139" r="5" fill="#fffdf7" stroke="#12615e" stroke-width="2"/>'+
             '<g transform="translate('+p.s+') rotate('+90*p.h+')"><circle r="13" fill="#fffdf7" stroke="#192e30" stroke-width="2"/><path d="M0 -10 L8 7 0 4 -8 7Z" fill="#192e30"/></g>';
         svg.setAttribute("aria-label",state+". At ("+p.x+", "+p.y+") facing "+compass[p.h]);
-        get("tick").textContent=fmt(i)+" / 572 · "+state;
+        get("tick").textContent=fmt(i)+" / "+period+" · "+state;
         get("head").textContent="("+p.x+", "+p.y+") "+compass[p.h];
         slider.setAttribute("aria-valuetext",get("tick").textContent+" "+get("head").textContent);
     }
     function showWord(){
         const r=group.cases[select.selectedIndex];
-        const path=root+"Small"+r.rule.length+"x"+r.path;
+        const path=r.folder+"/Small"+r.rule.length+"x"+r.path;
         get("word").textContent=r.rule;
         get("source").textContent="The proof enters at ("+[r.a,r.b,r.c].join(", ")+") with physical shift ("+r.dx+", "+r.dy+"). "+
-            ([r.a,r.b,r.c].join(",")!==group.d.join(",")?"The displayed first block starts "+(572-group.first)+" moves later.":"The displayed first block begins at that clock.");
+            ([r.a,r.b,r.c].join(",")!==group.d.join(",")?"The displayed first block starts "+(period-group.first)+" moves later.":"The displayed first block begins at that clock.");
         const link=(p,s)=>'<a href="'+p+'">'+s+'</a>';
         get("links").innerHTML=[link(path+"/plate.png","Plate"),link(path+".lean","Lean proof"),
             link(path+".txt","Axioms"),link(path+"/trace.csv","Trace"),link(path+"/window.csv","Onset window"),
@@ -40,8 +42,9 @@
         if(url)URL.revokeObjectURL(url);
         url=URL.createObjectURL(new Blob([r.rule+"\n"],{type:"text/plain"}));
         get("save").href=url;
+        loadTrips(r);
         gateLoad(group.d[2]<=group.e[2]?0:1);
-        get("save").download="period-572-"+r.rule.length+"-"+r.path+".txt";
+        get("save").download="period-"+period+"-"+r.rule.length+"-"+r.path+".txt";
     }
     // The normalised approach is tied to a specific phase of the selected proof.
     const gateSlider=get("gate-phase");
@@ -150,6 +153,112 @@
         save.href=ruleURL;
         save.download="order-"+group.d.join("-")+"-"+w.length+".txt";
     }
+    // Observe only visits inside the protected region. Every entry
+    // starts a deterministic segment using the forced prefix.
+    const field=document.getElementById.bind(document);
+    const trip=field("trip-position");
+    const ports={A:[-5,0,0],B:[-4,-3,0],C:[-4,-2,1],D:[-3,-4,0],
+        E:[-2,-5,0],F:[-1,-5,3],G:[0,-4,3],H:[2,-3,0]};
+    const low=[3,2,-1,-2,-2,-3,-3,-4,-4,-4,-4,-5,-5];
+    const inside=(x,y)=>x>=low[y-x+6];
+    let prescribed,real,comparison,firstDifference,tripURL;
+    function project(calls){
+        const g={},steps=[{total:0,g:{},path:[]}];
+        let total=0;
+        for(const name of calls){
+            let [x,y,h]=ports[name];
+            const path=[[x,y]];
+            while(inside(x,y)){
+                const cell=x+","+y,rank=g[cell]||0;
+                if(rank>=6*ref-3)throw Error("Unexpected free departure");
+                h=(h+(rank%ref===ref-2?1:3))%4;
+                g[cell]=rank+1;
+                total++;
+                x+=dx[h];y+=dy[h];
+                path.push([x,y]);
+            }
+            steps.push({name,total,g:{...g},path,exit:[x,y,h]});
+        }
+        return steps;
+    }
+    function panel(id,steps,i){
+        const state=steps[i],g=state.g;
+        const X=x=>21+34*(x+6),Y=y=>19+34*(2-y);
+        const paint={a:"#9bd6c8",b:"#ffcd99",c:"#b6cafa"};
+        let cells="";
+        for(let y=1;y>=-5;y--)for(let x=-5;x<=3;x++){
+            if(!inside(x,y))continue;
+            const k=x+","+y,v=g[k]||0;
+            const fill=paint[group.cells[k]]||(v?"#d8e8e1":"#fffef9");
+            cells+='<g data-visit="'+k+'"><title>('+x+', '+y+') · '+v+' departures</title>'+
+                '<rect x="'+(X(x)-16)+'" y="'+(Y(y)-16)+'" width="32" height="32" rx="2" fill="'+fill+'" stroke="#abbfb7"/>'+
+                '<text x="'+X(x)+'" y="'+(Y(y)+5)+'" text-anchor="middle" fill="'+(v?'#142e2d':'#72817e')+'">'+v+'</text></g>';
+        }
+        for(const [name,[x,y,h]] of Object.entries(ports)){
+            const cx=X(x-dx[h]),cy=Y(y-dy[h]),active=name===state.name;
+            const exit=i&&state.exit[0]===x-dx[h]&&state.exit[1]===y-dy[h];
+            cells+='<g><circle cx="'+cx+'" cy="'+cy+'" r="11" fill="'+(active?'#155a5e':'#f1efe4')+'" stroke="'+(exit?'#ac4315':'#b7bda9')+'" stroke-width="'+(exit?3:1)+'"/>'+
+              '<text x="'+cx+'" y="'+(cy+4)+'" text-anchor="middle" font-size="12" fill="'+(active?'#fff':'#445958')+'">'+name+'</text></g>';
+        }
+        const points=state.path.map(([x,y])=>X(x)+","+Y(y)).join(" ");
+        const inlet=state.path[0];
+        let path="";
+        if(i){
+            path='<polyline points="'+points+'" fill="none" stroke="#ac4315" stroke-width="3" opacity=".62" stroke-linejoin="round"/>'+
+                '<circle r="14" cx="'+X(inlet[0])+'" cy="'+Y(inlet[1])+'" fill="none" stroke="#0e514e" stroke-width="3"/>'+
+                '<circle r="5" cx="'+(X(state.exit[0])-.32*34*dx[state.exit[2]])+'" cy="'+(Y(state.exit[1])+.32*34*dy[state.exit[2]])+'" fill="#ac4315"/>';
+        }
+        field(id).innerHTML='<title>'+state.total+' departures in '+i+' trips</title>'+cells+path;
+        let note="No protected departures yet.";
+        if(i){
+            const k=state.path.length-1;
+            const clock=id==="actual"?" · entry at move "+fmt(comparison.clocks[i-1]):"";
+            note="Inlet "+state.name+" · "+k+(k===1?" move":" moves")+clock+". Total "+fmt(state.total)+".";
+        }
+        field(id+"-result").textContent=note;
+    }
+    function displayTrips(){
+        const i=Number(trip.value);
+        panel("ideal",prescribed,i);
+        panel("actual",real,i);
+        const a=prescribed[i].g,b=real[i].g;
+        const n=[...new Set([...Object.keys(a),...Object.keys(b)])].filter(k=>a[k]!==b[k]).length;
+        const tally="Trip "+i+" of "+trip.max+" · "+(n?n+(n===1?" count differs":" counts differ"):"All counts agree");
+        field("trip-caption").textContent=tally;
+        trip.setAttribute("aria-valuetext",tally);
+    }
+    function loadTrips(r){
+        comparison=r.visits;
+        const rs=comparison;
+        prescribed=project(rs.proposed);
+        real=project(rs.observed);
+        if(real.length!==prescribed.length)throw Error("Trip lengths differ");
+        const f=[...rs.proposed].findIndex((s,i)=>s!==rs.observed[i]);
+        firstDifference=f<0?0:f+1;
+        trip.max=real.length-1;
+        trip.value=firstDifference||Math.round(+trip.max*.7);
+        field("trip-keys").querySelector('[data-trip="compare"]').disabled=!firstDifference;
+        field("trip-about").textContent="For ("+rs.split.join(", ")+"), both routes build the same target in "+trip.max+
+          " trips through the region. Compare the order proved in Lean with the actual history of the selected rule.";
+        field("trip-verdict").textContent=firstDifference?
+          "The first different inlet is at trip "+firstDifference+". "+(rs.samePairs?
+          "Each inlet and exit pair occurs equally often on both sides.":
+          "The pairings change. The individual inlet and exit totals still agree."):"Both inlet sequences agree throughout.";
+        if(tripURL)URL.revokeObjectURL(tripURL);
+        tripURL=URL.createObjectURL(new Blob([JSON.stringify({reference:ref,rule:r.rule,ports,
+            headings:compass,...rs},null,2)+"\n"],{type:"application/json"}));
+        field("trip-json").href=tripURL;
+        field("trip-json").download="boundary-"+ref+"-"+index+"-"+r.path+".json";
+        field("boundary").hidden=false;
+        displayTrips();
+    }
+    trip.addEventListener("input",displayTrips);
+    for(const button of field("trip-keys").children)button.addEventListener("click",()=>{
+        const op=button.dataset.trip;
+        trip.value=op==="start"?0:op==="end"?trip.max:op==="compare"?firstDifference:+trip.value+Number(op);
+        displayTrips();
+    });
+
     function choose(k){
         index=k;
         group=data[k];
@@ -157,15 +266,15 @@
         buttons.forEach((btn,j)=>btn.setAttribute("aria-pressed",String(j===k)));
         document.querySelectorAll("[data-line]").forEach(row=>row.classList.toggle("active",+row.dataset.line===k));
         get("pair").textContent="("+group.d.join(", ")+") and ("+group.e.join(", ")+")";
-        get("numbers").textContent=group.first+" + "+(572-group.first)+" moves · "+group.cases.length+(group.cases.length===1?" verified rule":" verified rules");
-        get("build").href="realisation.html#target-8-"+group.d.join("-");
+        get("numbers").textContent=group.first+" + "+(period-group.first)+" moves · "+group.cases.length+(group.cases.length===1?" verified rule":" verified rules");
+        get("build").href="realisation.html#target-"+ref+"-"+group.d.join("-");
         select.replaceChildren(...group.cases.map(r=>new Option(r.rule.length+" letters · "+fmt(r.path)+" moves",r.path)));
         select.selectedIndex=0;
         poses=[];
         let x=0,y=0,h=1;
-        for(let i=0;i<=572;i++){
+        for(let i=0;i<=period;i++){
             poses.push({x,y,h,s:(216+x*36)+","+(139-y*36)});
-            if(i===572)break;
+            if(i===period)break;
             h=(h+(group.turns[i]==="R"?1:3))%4;
             x+=dx[h];y+=dy[h];
         }
@@ -174,8 +283,8 @@
         draw();
     }
     function fromURL(){
-        const m=/^#pick-([0-9]|[1-6][0-9])$/.exec(location.hash);
-        if(m){
+        const m=/^#pick-([0-9]|[1-9][0-9]|1[01][0-9])$/.exec(location.hash);
+        if(m && +m[1]<data.length){
             choose(+m[1]);
             get("lab").scrollIntoView();
         }
@@ -200,7 +309,7 @@
     get("tail").addEventListener("input",carry);
     get("carry").hidden=false;
     get("approach").hidden=false;
-    choose(66);
+    choose(ref===9?84:66);
     get("lab").hidden=false;
     fromURL();
 })();

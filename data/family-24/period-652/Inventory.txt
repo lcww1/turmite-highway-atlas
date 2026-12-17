@@ -1,0 +1,3 @@
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Boundary.flux' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Boundary.size' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Boundary.duration' depends on axioms: [propext, Quot.sound]

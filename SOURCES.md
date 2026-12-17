@@ -343,3 +343,7 @@ The [36 orders from blank](PERIOD492.md) are new determinations relative to the 
 ## The period-572 orders and the final approach
 
 [The 70 blank-start realisations](PERIOD572.md) and the reduced entrance formulas come from the atlas search and proof project. Novelty here is relative to the [v1.43.0 tables](https://github.com/lcww1/turmite-highway-atlas/tree/v1.43.0/data/family-24). The seeded orders and the 24-edge drawing were already known. The [earlier search](data/family-24/period-492/proposals.csv) already identified 14 orders at 53 letters. The study uses the [three-cell readout](data/family-24/period-412/Readout.lean), [finite-history theorem](data/family-24/realisation/Reachability.lean) and [pinned TurmiteLean sources](https://github.com/lcww1/turmite-lean/tree/56b2de7639d43bfc49d7fc929bc225a9afd0a76f). No worldwide priority claim is made.
+
+## The period-652 orders and controlled preparation
+
+The [120 period-652 orders and the shorter rules at eight](PERIOD652.md) are original blank-grid computations in the atlas project. The [v1.44.0 release](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.44.0) is the comparison point. The 24-edge drawing and the seeded existence results were already in the atlas. No global priority claim is made. The external returns needed for a general blank construction remain open.

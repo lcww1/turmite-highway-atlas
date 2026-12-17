@@ -2,6 +2,8 @@
 
 [Compare the walks](https://lcww1.github.io/turmite-highway-atlas/period572.html) · [Build a rule](https://lcww1.github.io/turmite-highway-atlas/realisation.html#target-8-1-4-3) · [Proofs, tables and plates](data/family-24/period-572/)
 
+**Update in v1.45.0** — [The new study](PERIOD652.md) gives every period-572 order at 72 letters, all 120 period-652 orders at 82 letters and an explicit preparation inside the protected region. The tables below retain the v1.44.0 witnesses.
+
 **Every admissible order at reference length eight is realisable from blank.** The [70 selected words](data/family-24/period-572/fixed8.csv) include 68 at 72 letters and 2 at 73 letters. Every order also occurs at every primitive rule length from **132** onwards. [Orders8.every_order](data/family-24/period-572/Orders8.lean) proves the conclusion for all 140 ordered splits, including the chosen phase, a raw entrance and least period 572.
 
 The reference length sets the two-block pattern. A carrier is the literal L/R word run from the blank grid. A common length means there is a separate primitive word of that length for each order. The shortest common lengths and the least eventual thresholds remain open.

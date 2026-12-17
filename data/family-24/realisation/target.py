@@ -94,7 +94,7 @@ def load():
         return list(csv.DictReader(f))
 
 
-DIRECT={5:(43,),6:(53,54,55),7:(64,),8:(72, 73)}
+DIRECT={5:(43,),6:(53,54,55),7:(64,),8:(72,73),9:(82,)}
 
 
 def direct_lengths(n,d):
@@ -103,7 +103,7 @@ def direct_lengths(n,d):
     a,b,c=key(n,d)
     order=(a*5+b)*7+c
     with (BASE.parent/"period-572/fixed8.csv").open() as f:
-        return (len(next(r["rule"] for r in csv.DictReader(f) if int(r["order"])==order)),)
+        return (72,73) if len(next(r["rule"] for r in csv.DictReader(f) if int(r["order"])==order))==73 else (72,)
 
 
 def lookup(n,d,length=None):
@@ -112,7 +112,9 @@ def lookup(n,d,length=None):
         folder=BASE.parent/("period-572" if n==8 or (n==6 and length==53) else "period-492")
         index=(target[0]*(n-3)+target[1])*(n-1)+target[2]
         direct=length in DIRECT[n] and length!=55
-        if direct or n in (7,8):
+        if n==9 or (n==8 and length==72):
+            folder=BASE.parent/"period-652"
+        if direct or n in (7,8,9):
             file=folder/(f"fixed{n}.csv" if direct else "bounds.csv")
             with file.open() as f:
                 r=next(r for r in csv.DictReader(f) if int(r["order"])==index)

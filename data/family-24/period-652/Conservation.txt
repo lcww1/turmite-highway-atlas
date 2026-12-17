@@ -1,0 +1,9 @@
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Boundary.balances' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Boundary.ledger' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Boundary.conservation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

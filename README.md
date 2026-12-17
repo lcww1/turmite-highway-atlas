@@ -140,11 +140,17 @@ All 24 pilot cases passed, including the 63,500-move highway. The other 279 pass
 
 [See all seven traces and onset clocks](https://lcww1.github.io/turmite-highway-atlas/nine.html). Each rule had a prior report by Tim McNamara. The blank-start proofs agree with all seven reported path onsets, from 1,535,478,707 to 61,403,828,133 moves. These proofs complete the known nine-letter reports, leaving 197 rules with finite evidence only at that stage. The [triangle proof](https://lcww1.github.io/turmite-highway-atlas/sweep-results.html#triangle) reduces that count to 196. [Certificates and sources](data/nine/certificates.csv) · [Reproduction](METHODS.md#nine-letter-reports)
 
+## All 120 period-652 orders from blank
+
+[Compare the walks](https://lcww1.github.io/turmite-highway-atlas/period652.html) · [Eight inlets](https://lcww1.github.io/turmite-highway-atlas/period652.html#boundary) · [Mathematics and verification](PERIOD652.md)
+
+Each of the 120 orders at reference length nine has a primitive 82-letter rule from blank, and occurs at every length from 165 onwards. Across reference lengths five to nine all 245 cyclic orders now have proofs. An explicit schedule prepares the protected region at every reference length. Finding the required exterior returns from blank in full generality remains open.
+
 ## All 70 period-572 orders from blank
 
-[Compare the walks and approach histories](https://lcww1.github.io/turmite-highway-atlas/period572.html) · [Proofs and reproduction](PERIOD572.md) · [Three-square formula](data/family-24/period-572/Stencil.lean)
+[Compare the walks and approach histories](https://lcww1.github.io/turmite-highway-atlas/period572.html) · [New 72-letter proofs](PERIOD652.md) · [Previous examples](PERIOD572.md) · [Three-square formula](data/family-24/period-572/Stencil.lean)
 
-Each of the 70 cyclic orders at reference length eight has a primitive 72 or 73-letter witness and occurs at every length from 132 onwards. Lean verifies both initial phases. For arbitrary reference lengths, three disjoint 2×2 squares account for every difference in the entrance history. The common length at period 412 is now down to 53 letters.
+Each of the 70 cyclic orders at reference length eight has a primitive 72-letter witness and occurs at every length from 132 onwards. Lean verifies both initial phases. For arbitrary reference lengths, three disjoint 2×2 squares account for every difference in the entrance history. The common length at period 412 is now down to 53 letters.
 
 ## All 36 period-492 orders from blank
 
@@ -343,4 +349,4 @@ python3 tools/build_short_highways.py --check
 python3 tools/verify_llrlrl.py --replay ./replay
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.44.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.44.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.45.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.45.0)

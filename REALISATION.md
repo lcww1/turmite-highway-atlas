@@ -1,5 +1,7 @@
 # Choosing a traversal from blank
 
+**Update in v1.45.0** — [The new study](PERIOD652.md) gives every period-572 order at 72 letters, all 120 period-652 orders at 82 letters and an explicit preparation inside the protected region.
+
 **Update in v1.44.0** — [The period-572 study](PERIOD572.md) gives all 70 orders at eight, all period-412 orders at 53 letters and a general formula for the last approach.
 
 **Update in v1.43.0** — [The period-492 study](PERIOD492.md) supplies all 36 orders at seven, improves the common lengths at five and six to 43 and 54, and proves a turn-by-turn criterion for a blank approach. The original results follow.

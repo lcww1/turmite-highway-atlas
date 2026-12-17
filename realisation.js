@@ -101,13 +101,14 @@
         const old=length===55 && !!current.fixed;
         const direct=current.direct && length===current.direct[0].length;
         const extraWord=current.extra && length===53;
-        const fixed=old||direct||extraWord;
+        const earlier=current.earlier && length===73;
+        const fixed=old||direct||extraWord||earlier;
         if (!fixed && (!size.checkValidity()||!Number.isInteger(length)||length<+current.threshold)) {
-            const choices=current.extra?"53, 54, 55 or ":current.direct ? current.direct[0].length+(current.fixed?", 55":"")+" or " : "";
+            const choices=current.direct&&current.direct[0].length>=+current.threshold&&!current.earlier?"":current.earlier?"72, 73 or ":current.extra?"53, 54, 55 or ":current.direct ? current.direct[0].length+(current.fixed?", 55":"")+" or " : "";
             by("make-reason").textContent="Choose "+choices+"a whole number from "+fmt(current.threshold)+" to 1,000,000.";
             return;
         }
-        let s=extraWord?current.extra[0]:direct?current.direct[0]:old?current.fixed:current.rule.repeat(Math.ceil(B/current.rule.length)).slice(0,B)+"L".repeat(length-B);
+        let s=earlier?current.earlier[0]:extraWord?current.extra[0]:direct?current.direct[0]:old?current.fixed:current.rule.repeat(Math.ceil(B/current.rule.length)).slice(0,B)+"L".repeat(length-B);
         const change=(s+s).indexOf(s,1)<length;
         if (change) s=s.slice(0,-1)+"R";
         by("make-word").value=s;
@@ -115,11 +116,11 @@
         const link=by("make-proof"), n=+current.n;
         const root="data/family-24/";
         if (fixed) {
-            const dir=root+(old?"period-412/":(extraWord||n===8)?"period-572/":"period-492/");
-            link.href=dir+(old?current.proof55:"Small"+length+"x"+(extraWord?current.extra:current.direct)[1])+".lean";
+            const dir=root+((n===9||(current.earlier&&direct))?"period-652/":old?"period-412/":(extraWord||n===8)?"period-572/":"period-492/");
+            link.href=dir+(old?current.proof55:"Small"+length+"x"+(earlier?current.earlier:extraWord?current.extra:current.direct)[1])+".lean";
             link.nextElementSibling.href=dir+(old?"fixed":"fixed"+n)+".csv";
             link.textContent="Lean proof for this word";
-        } else if (n===6||n===7||n===8) {
+        } else if (n>=6&&n<=9) {
             const dir=root+"period-"+(80*n-68)+"/";
             link.href=dir+"Bound"+current.order.padStart(2,"0")+".lean";
             link.nextElementSibling.href=dir+"bounds.csv";
@@ -169,9 +170,9 @@
             note.textContent="A blank start is known. The two block phases describe the same order.";
             by("make-source").textContent="The "+fmt(current.rule.length)+"-letter source reaches ("+[current.a,current.b,current.c].join(", ")+") at "+fmt(current.time)+" moves. The guarantee starts at length "+fmt(current.threshold)+".";
             if (current.direct) {
-                by("make-source").textContent+=current.extra?" Also available at 53, 54 and 55 letters.":" Also available at "+current.direct[0].length+" letters.";
+                by("make-source").textContent+=current.earlier?" Also available at 72 and 73 letters.":current.extra?" Also available at 53, 54 and 55 letters.":" Also available at "+current.direct[0].length+" letters.";
             }
-            size.min=current.extra?53:current.direct?current.direct[0].length:current.threshold;
+            size.min=current.extra?53:current.direct?Math.min(current.direct[0].length,+current.threshold):current.threshold;
             size.value=current.threshold;
             download();
         } else {
