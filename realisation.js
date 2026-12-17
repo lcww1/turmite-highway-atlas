@@ -63,16 +63,23 @@
         by("make-save").hidden=true;
         if (!current) return;
         const length=size.valueAsNumber, B=+current.B;
-        if (!size.checkValidity()||!Number.isInteger(length)||length<+current.threshold) {
-            by("make-reason").textContent="Choose a whole number from "+fmt(current.threshold)+" to 1,000,000.";
+        const fixed=length===55 && !!current.fixed;
+        if (!fixed && (!size.checkValidity()||!Number.isInteger(length)||length<+current.threshold)) {
+            by("make-reason").textContent=(current.fixed?"Choose 55 or a whole number from ":"Choose a whole number from ")+fmt(current.threshold)+" to 1,000,000.";
             return;
         }
-        let s=current.rule.repeat(Math.ceil(B/current.rule.length)).slice(0,B)+"L".repeat(length-B);
+        let s=fixed?current.fixed:current.rule.repeat(Math.ceil(B/current.rule.length)).slice(0,B)+"L".repeat(length-B);
         const change=(s+s).indexOf(s,1)<length;
         if (change) s=s.slice(0,-1)+"R";
         by("make-word").value=s;
         const extra=length-B;
-        by("make-reason").textContent="Keep "+fmt(B)+" cyclic letters"+(extra?
+        if (current.fixed) {
+            const link=by("make-proof");
+            link.href="data/family-24/period-412/"+(fixed?current.proof55:"Bound"+current.order.padStart(2,"0"))+".lean";
+            link.textContent=fixed?"Lean proof for this word":"Lean proof for every length from "+fmt(current.threshold);
+            link.nextElementSibling.href="data/family-24/period-412/"+(fixed?"fixed":"bounds")+".csv";
+        }
+        by("make-reason").textContent=fixed?"Direct 55-letter witness from the period-412 comparison.":"Keep "+fmt(B)+" cyclic letters"+(extra?
             " and add "+fmt(extra)+" more"+(change?" with a final R to avoid repetition.":", all L.") :
             ". This prefix is already primitive.");
         url=URL.createObjectURL(new Blob([s+"\n"],{type:"text/plain"}));
@@ -112,9 +119,13 @@
             note.textContent="A blank start is known. The two block phases describe the same order.";
             by("make-source").textContent="The "+fmt(current.rule.length)+"-letter source reaches ("+[current.a,current.b,current.c].join(", ")+") at "+fmt(current.time)+" moves. The guarantee starts at length "+fmt(current.threshold)+".";
             const proof=by("make-proof");
-            proof.href="data/family-24/realisation/"+(n<=6?"Order"+n+"x"+current.B+".lean":"Completion.lean");
+            proof.href=n===6?"data/family-24/period-412/Bound"+current.order.padStart(2,"0")+".lean":"data/family-24/realisation/"+(n<=6?"Order"+n+"x"+current.B+".lean":"Completion.lean");
             proof.textContent=n<=6?"Lean proof for every length from "+fmt(current.threshold):"General theorem for measured bounds";
-            size.min=current.threshold;
+            if (n===6) {
+                by("make-source").textContent+=" A 55-letter rule also works.";
+                by("make-proof").nextElementSibling.href="data/family-24/period-412/bounds.csv";
+            } else by("make-proof").nextElementSibling.href="data/family-24/realisation/prefixes.csv";
+            size.min=n===6?55:current.threshold;
             size.value=current.threshold;
             download();
         } else {

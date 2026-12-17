@@ -17,9 +17,14 @@ def study():
     big = rows("../multiplicity/rules.csv")
     designs = rows("designs.csv")
     six = rows("six.csv")
-    ps = rows("prefixes.csv")
+    ps = [r for r in rows("prefixes.csv") if r["n"]!="6"] + rows("../period-412/bounds.csv")
+    fixed = rows("../period-412/fixed.csv")
+    for r in ps:
+        if r["n"]=="6":
+            row=fixed[int(r["order"])]
+            r["fixed"]=row["rule"]
+            r["proof55"]="Small55x"+row["path"]
     times = rows("segments.csv")
-    orders = len({s["traversal_id"] for s in six})
     covered = len({(p["n"], min(tuple(int(p[i]) for i in "abc"),
                   tuple(int(p["n"])-int(p[i])-k for i,k in zip("abc",[5,4,2])))) for p in ps})
     def table(records):
@@ -66,7 +71,7 @@ def study():
 </section>
 <script id="make-data" type="application/json">{json.dumps(ps,separators=(',',':'))}</script>
 <script defer src="realisation.js"></script>
-<p>The builder covers {covered} orders. At reference lengths five and six, Lean verifies the length bounds directly. At larger lengths, the bounds use recorded visit counts and the general extension theorem. Changing the block taken first only moves the starting phase. The construction keeps the required prefix and fills any extra positions with L. If this gives a repeated word, switching the final extra letter to R guarantees a primitive word. <a href="{BASE}/prefixes.csv">All prefix lengths</a> · <a href="{BASE}/target.py">Search and construction code</a></p>
+<p>The builder covers {covered} orders. At reference lengths five and six, Lean verifies the length bounds directly. At larger lengths, the bounds use recorded visit counts and the general extension theorem. Changing the block taken first only moves the starting phase. The construction keeps the required prefix and fills any extra positions with L. If this gives a repeated word, switching the final extra letter to R guarantees a primitive word. <a href="{BASE}/prefixes.csv">Earlier prefixes</a> · <a href="data/family-24/period-412/bounds.csv">Updated period-412 bounds</a> · <a href="{BASE}/target.py">Search and construction code</a></p>
 <h2 id="five-proofs">Five larger proofs from blank</h2>
 <p>Lean verifies the approach from blank, the ordered turns of both blocks and the least period. The single 389-letter example belongs to the length-65 construction, the next three to length 143 and the last to length 283. Each proved clock is a block boundary. Path onset is the earlier computational measurement.</p>
 {table(big)}
@@ -74,8 +79,10 @@ def study():
 <h2 id="first-free">The first free turn</h2>
 <p>In the standard orientation, the first 6<i>n</i> − 3 letters of the cyclic rule are forced. For every <i>n</i> ≥ 7, the first visit that can use another letter comes at <strong>268<i>n</i> − 231</strong> completed moves at (−1, −2), facing east. For lengths five and six the clocks are 1,034 and 2,112. A shorter cyclic word may already have fixed that next letter.</p>
 <p><a href="{BASE}/FirstLetter.lean">First-read theorems</a> · <a href="{BASE}/endpoints.json">Golly and TurmiteCore endpoints</a></p>
-<h2 id="six-proofs">Which of the 15 orders at six occur?</h2>
-<p>We found {len(six)} fixed words for {orders} orders of period 412. Each of the six orders also occurs at every length from 227 onwards. The screen covered 262,143 primitive candidates through length 50 and a million possible starting clocks per word. Nine orders remain open. Two other words matched for 576 and 2,276 turns before diverging. Even five matching periods can end.</p>
+<h2 id="six-proofs">All 15 orders at six occur</h2>
+<p><a href="period412.html">Inspect all 15 orders and 116 new blank starts</a>. Every order has a primitive rule at length 55 and at every length from 108 onwards. The builder accepts both options.</p>
+<h3>The original ten examples</h3>
+<p>The first screen yielded {len(six)} fixed words for six orders of period 412. It covered 262,143 primitive candidates through length 50 and a million possible starting clocks per word. Two other words matched for 576 and 2,276 turns before diverging. Even five matching periods can end.</p>
 {table(six)}
 <p><a href="{BASE}/six.csv">Literal rules and three onset clocks</a> · <a href="{BASE}/screen.csv">Search totals</a> · <a href="{BASE}/matches.csv">Matches of 64 or more turns</a></p>
 <h2 id="designs">Four orders at one length</h2>

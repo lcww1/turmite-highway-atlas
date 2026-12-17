@@ -94,8 +94,16 @@ def load():
         return list(csv.DictReader(f))
 
 
-def lookup(n,d):
+def lookup(n,d,length=None):
     target=key(n,d)
+    if n==6:
+        folder=BASE.parent/"period-412"
+        src=folder/("fixed.csv" if length==55 else "bounds.csv")
+        if src.exists():
+            with src.open() as f:
+                r=next(r for r in csv.DictReader(f) if int(r["order"])==5*target[1]+target[2])
+            s=r["rule"] if length==55 else cycle(r["rule"],int(r["B"]))
+            return s,int(r["time"]),tuple(int(r[z]) for z in "abc")
     matches=[r for r in load() if int(r["n"])==n and
              key(n,tuple(int(r[z]) for z in "abc"))==target]
     if not matches:
@@ -152,20 +160,24 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("n",type=int)
     parser.add_argument("counts",type=int,nargs=3)
-    parser.add_argument("--length",type=int,help="desired primitive length, at least B for a primitive prefix, otherwise B+1")
+    parser.add_argument("--length",type=int,help="desired primitive length, at least B for a primitive prefix, otherwise B+1. Six also supports length 55")
     parser.add_argument("--output",type=Path,help="write the complete L/R word to a new file")
     parser.add_argument("--search",type=int,metavar="STEPS",help="explore both choices at every free read through STEPS")
     a=parser.parse_args()
     d=tuple(a.counts)
     key(a.n,d)
-    result=lookup(a.n,d) if a.search is None else search(a.n,d,a.search)
+    result=lookup(a.n,d,a.length) if a.search is None else search(a.n,d,a.search)
     if result is None:
         message="No cached witness" if a.search is None else f"No witness through {a.search} steps"
         print(message+". Later entrances remain open.")
     else:
         s,t,first=result
+        if a.length is not None and a.length<threshold(s):
+            parser.error(f"The selected construction needs at least {threshold(s)} letters."
+                         + (" Length 55 is also available." if a.n==6 and a.search is None else ""))
         w=extend(s,threshold(s) if a.length is None else a.length)
-        print(f"Length {len(w)}. Retained prefix {len(s)}. First split {first} at {t} moves. Least period {80*a.n-68}.")
+        description="Direct witness." if a.n==6 and a.length==55 and a.search is None else f"Retained prefix {len(s)}."
+        print(f"Length {len(w)}. {description} First split {first} at {t} moves. Least period {80*a.n-68}.")
         if a.output:
             with a.output.open("x") as out:
                 out.write(w+"\n")

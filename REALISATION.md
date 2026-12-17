@@ -68,7 +68,7 @@ At $n=6$ the 30 possible first splits form 15 orders up to exchange. We found [t
 
 We [screened](data/family-24/realisation/screen.csv) all 262,143 primitive words of lengths 7 through 50 satisfying the forced 33-letter opening in this orientation. For each word we tested the 1,000,000 aligned starting clocks from 0 through 999,999, allowing a further 411 turns to finish the last window. The [shortlist](data/family-24/realisation/matches.csv) contains 3,286 words matching at least 64 turns. Twelve reached 412. The two temporary matches diverged after [576](data/family-24/realisation/miss-LLLLRLLLLLRLLLLLRLLLLLRLLLLLRLLLLRLLRRLRLRRRRLRLL.csv) and [2,276](data/family-24/realisation/miss-LLLLRLLLLLRLLLLLRLLLLLRLLLLLRLLLLRRRLLLLRLLRLLRRLL.csv) turns. The latter lasted more than five periods. A repeated turn pattern can still encounter the wrong history ahead.
 
-**Nine orders at six remain open.** The finite screen makes no exclusion for later clocks, longer words or general reachability.
+**Update in v1.42.0** — [All nine remaining orders now have Lean proofs from blank](PERIOD412.md). The original finite screen makes no exclusion for later clocks, longer words or general reachability.
 
 ## 3. Constructing an order at a prescribed length
 
