@@ -177,6 +177,7 @@ def group_page(group, additions=None):
                      + link("../index.html#LLLRL","Inspect the period-332 plate") + '.</p></section>')
         parts.append('<p>'+link("../family24.html","Explore four 332-move orders and the 132 recorded rules on these edges")+'. '+link("../selection.html","Which blank starts choose these orders?")+'</p>')
         parts.append('<p>'+link("../multiplicity.html","Why the busiest cells force the opening, and five further traversals from blank")+'</p>')
+        parts.append('<p>'+link("../period812.html","All 280 period-812 orders")+'</p>')
         parts.append('<p>'+link("../period732.html","All 189 period-732 orders")+'</p>')
         parts.append('<p>'+link("../period652.html","All 120 period-652 orders from blank")+'</p>')
         parts.append('<p>'+link("../period572.html","All 70 period-572 orders from blank")+'</p>')
@@ -341,7 +342,8 @@ def build():
              +link(long_url,'Compare the 35,592- and 35,156-move highways')+'.</p>',
              '<p class="index-links">'+link("studies.html#geometry","Guided comparisons")+' · '+link("guide.html#drawings","How drawings are grouped")+' · '+link("data/shapes.csv","Drawing table (CSV)")+' · '+link("data/shape-members.csv","Rule and traversal mapping (CSV)")+'</p>',
              '<details class="updates"><summary>Drawing studies and additions by release</summary>',
-             '<p>New study · '+link("period732.html","All 189 period-732 orders from blank")+'</p>',
+             '<p>New study · '+link("period812.html","All 280 period-812 orders from blank")+'</p>',
+             '<p>'+link("period732.html","All 189 period-732 orders from blank")+'</p>',
              '<p>'+link("period652.html","The 120 period-652 orders and the eight boundary inlets")+'</p>',
              '<p>'+link("period572.html","All 70 period-572 orders at 72 letters")+'</p>',
              '<p>Related study · '+link("period492.html","All 36 period-492 orders from blank")+'</p>',
@@ -375,6 +377,8 @@ def build():
     sections["single-right.html"] = document("Lengths 17 through 28",
         "Studies", extension_body())
     from exception_study import study
+    from period812 import study as study812
+    sections["period812.html"] = document("All 280 period-812 orders", "Studies", study812())
     from period732 import study as study732
     sections["period732.html"] = document("All 189 period-732 orders", "Studies", study732())
     from period572 import study as order_study

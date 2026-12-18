@@ -1,0 +1,73 @@
+import CheckPrefix
+
+open TurmiteLean TurmiteLean.Highways TurmiteLean.Highways.SingleRight
+open TurmiteLean.Highways.SingleRight.Second.Atlas
+open KernelMachine
+
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+
+#carrier_part runOrder158 142 0xa00000100200300000000000000000000000000100200300400500600700800900a00b00c00d00e00000100200300400500600700800900a00000100200300400500600700800900a00000100000100200000100000100200000000000100200000100000000000100200300000100000000000100200300400500600700800900a00b00000100200300400500600700800900a00000100200300400500600700800900a00000100200300400500600700800900a00000100200300400500600700800900a000001002003004005006007008009 20 "" 16384 3398
+#last_grid gridOrder158 runOrder158
+
+namespace Order158
+def rule := Lift.literal 141 [9, 20, 31, 42, 53, 65, 66, 67, 69, 73, 74, 75, 77, 80, 81, 82, 85, 87, 90, 92, 103, 114, 129, 130, 131, 132, 133, 134, 135, 136, 140]
+def split : Second.Split 9 := ⟨1,7,8,5,0,1,rfl,rfl,rfl⟩
+def frame : Frame := ⟨(16,9),.north⟩
+def schedule := 0xa00000100200300000000000000000000000000100200300400500600700800900a00b00c00d00e00000100200300400500600700800900a00000100200300400500600700800900a00000100000100200000100000100200000000000100200000100000000000100200300000100000000000100200300400500600700800900a00b00000100200300400500600700800900a00000100200300400500600700800900a00000100200300400500600700800900a00000100200300400500600700800900a000001002003004005006007008009
+
+theorem valid : Carrier.Law rule 142 schedule :=
+  Lift.checked (k:=141) (rs:=[9, 20, 31, 42, 53, 65, 66, 67, 69, 73, 74, 75, 77, 80, 81, 82, 85, 87, 90, 92, 103, 114, 129, 130, 131, 132, 133, 134, 135, 136, 140]) (by decide +kernel)
+
+theorem prefix_agrees : Lift.Compatible 9 rule :=
+  Lift.compatible (k:=141) (rs:=[9, 20, 31, 42, 53, 65, 66, 67, 69, 73, 74, 75, 77, 80, 81, 82, 85, 87, 90, 92, 103, 114, 129, 130, 131, 132, 133, 134, 135, 136, 140]) (by decide +kernel)
+
+theorem blank_chain : Carrier.Chain 142 schedule 3398 (start 20) gridOrder158 := runOrder158
+
+theorem grid : Lift.gate 142 21 20 frame split 32519
+    (Carrier.stop 142 schedule gridOrder158) = true := by decide +kernel
+
+theorem entered : Lift.Entry rule 32519 frame split :=
+  Lift.gate_entry valid blank_chain grid
+
+open Reachability Balance
+
+theorem mass : Balance.test ⟨-16,-16,36,35⟩ 141 20 32519
+    (Carrier.stop 142 schedule gridOrder158) = true := by decide +kernel
+
+theorem bounded (p : Cell) : FreeTurn.count rule p 32519 ≤ 141 :=
+  Balance.measured valid blank_chain mass p
+
+theorem origin : RawEntry rule split 32519 frame :=
+  Balance.raw entered bounded (by decide) (by rw [rule,Lift.length];decide)
+
+def witness := Lift.literal 140 [9, 20, 31, 42, 53, 65, 66, 67, 69, 73, 74, 75, 77, 80, 81, 82, 85, 87, 90, 92, 103, 114, 129, 130, 131, 132, 133, 134, 135, 136, 140]
+
+theorem transferred : RawEntry witness split 32519 frame ∧ Lift.Compatible 9 witness :=
+  Reachability.extend origin prefix_agrees (by decide) (Balance.covered bounded)
+    (CheckPrefix.sound (by decide +kernel))
+
+theorem primitive : Primitive witness := Completion.checked (by decide +kernel)
+
+theorem aligned : AlignedWalk witness split 32519 frame :=
+  Reachability.realised transferred.1.lift transferred.2
+
+theorem traversal : Lift.actions witness 32519 (Lift.period 9) = turns split :=
+  Lift.order (m:=9) (d:=split) (F:=frame) (w:=witness) (T:=32519) transferred.1.lift transferred.2
+
+theorem least : Highway (fun i => orbit witness (32519+i)) 812 (2,2) :=
+  Lift.carried (m:=9) (d:=split) (F:=frame) (w:=witness) (T:=32519) transferred.1.lift transferred.2
+
+theorem every (M : Nat) (h : 141 ≤ M) :
+    ∃ v : Word, v.turns.length = M ∧ Primitive v ∧
+      AlignedWalk v split 32519 frame ∧
+      Highway (fun i => orbit v (32519+i)) (Lift.period 9) (twice frame.unit) :=
+  Completion.every (B:=141) entered prefix_agrees bounded (by decide)
+    (by rw [rule,Lift.length];decide) (by decide) (by decide +kernel) M h
+
+#print axioms transferred
+#print axioms primitive
+#print axioms traversal
+#print axioms least
+#print axioms every
+end Order158

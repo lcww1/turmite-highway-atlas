@@ -1,0 +1,5 @@
+'Order229.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Order229.primitive' depends on axioms: [propext, Quot.sound]
+'Order229.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Order229.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Order229.every' depends on axioms: [propext, Classical.choice, Quot.sound]

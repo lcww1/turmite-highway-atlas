@@ -140,6 +140,14 @@ All 24 pilot cases passed, including the 63,500-move highway. The other 279 pass
 
 [See all seven traces and onset clocks](https://lcww1.github.io/turmite-highway-atlas/nine.html). Each rule had a prior report by Tim McNamara. The blank-start proofs agree with all seven reported path onsets, from 1,535,478,707 to 61,403,828,133 moves. These proofs complete the known nine-letter reports, leaving 197 rules with finite evidence only at that stage. The [triangle proof](https://lcww1.github.io/turmite-highway-atlas/sweep-results.html#triangle) reduces that count to 196. [Certificates and sources](data/nine/certificates.csv) · [Reproduction](METHODS.md#nine-letter-reports)
 
+## All 280 period-812 orders from blank
+
+[Explore the 280 orders](https://lcww1.github.io/turmite-highway-atlas/period812.html) · [See the two clocks](https://lcww1.github.io/turmite-highway-atlas/period812.html#clocks) · [Build a rule](https://lcww1.github.io/turmite-highway-atlas/realisation.html#target-11-2-4-6) · [Read the report](PERIOD812.md)
+
+At reference eleven, **every order occurs from blank at every rule length of 192 or more**. The [joint proof](data/family-24/period-812/All812.lean) covers both phases. This extends complete blank-start coverage to 714 cyclic orders at reference lengths five through eleven.
+
+For every reference length $n\ge7$, [Lean identifies the second free read](PERIOD812.md#when-a-new-letter-can-matter) at move $372n-279$ after an L choice or $288n-235$ after an R choice. A new [finite search theorem](PERIOD812.md#a-constructive-search-for-any-reference) covers every compatible history through any specified deadline. [Two additional rules](PERIOD812.md#two-instructive-blank-orbits) test whether the northbound supply to G’s predecessor can vary.
+
 ## All 189 period-732 orders from blank
 
 [Explore the completed grid](https://lcww1.github.io/turmite-highway-atlas/period732.html#pick-176) · [New plates and onset clocks](CENTRAL732.md#the-last-24-orders) · [Build a rule](https://lcww1.github.io/turmite-highway-atlas/realisation.html#target-10-2-5-5) · [Reproduce the proofs](CENTRAL732.md#reproduction)
@@ -357,4 +365,4 @@ python3 tools/build_short_highways.py --check
 python3 tools/verify_llrlrl.py --replay ./replay
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.47.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.47.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.48.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.48.0)

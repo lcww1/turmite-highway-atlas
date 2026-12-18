@@ -15,6 +15,7 @@ def rows(name):
 
 
 def stem(r):
+    if "module" in r:return r["module"]
     return f"Small{r['length']}x{r['path']}"
 
 

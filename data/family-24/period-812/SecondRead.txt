@@ -1,0 +1,6 @@
+'TurmiteLean.Highways.SingleRight.Second.Atlas.NextFree.second_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.NextFree.second_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

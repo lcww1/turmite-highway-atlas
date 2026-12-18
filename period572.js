@@ -1,6 +1,6 @@
 (() => {
     "use strict";
-    const ref=document.getElementById("lab732")?10:document.getElementById("lab652")?9:8;
+    const ref=document.getElementById("lab812")?11:document.getElementById("lab732")?10:document.getElementById("lab652")?9:8;
     const period=80*ref-68;
     const get=id=>document.getElementById(id+period);
     const data=JSON.parse(get("data").textContent);
@@ -30,7 +30,7 @@
     }
     function showWord(){
         const r=group.cases[select.selectedIndex];
-        const path=r.folder+"/Small"+r.rule.length+"x"+r.path;
+        const path=r.folder+"/"+(r.module||"Small"+r.rule.length+"x"+r.path);
         get("word").textContent=r.rule;
         get("source").textContent="The proof enters at ("+[r.a,r.b,r.c].join(", ")+") with physical shift ("+r.dx+", "+r.dy+"). "+
             ([r.a,r.b,r.c].join(",")!==group.d.join(",")?"The displayed first block starts "+(period-group.first)+" moves later.":"The displayed first block begins at that clock.");
@@ -38,11 +38,17 @@
         const link=(p,s)=>'<a href="'+p+'">'+s+'</a>';
         get("links").innerHTML=[link(path+"/plate.png","Plate"),link(path+".lean","Lean proof"),
             link(path+".txt","Axioms"),link(path+"/trace.csv","Trace"),link(path+"/window.csv","Onset window"),
-            ref===10&&index===75?link("data/family-24/central-732/Direct10.lean","All lengths from 173"):link((ref===10?r.folder+"/":root)+"Bound"+String(index).padStart(2,"0")+".lean","All lengths from "+group.lower)].join(" · ");
+            ref===11?link(root+"All812.lean","All orders from 192"):ref===10&&index===75?link("data/family-24/central-732/Direct10.lean","All lengths from 173"):link((ref===10?r.folder+"/":root)+"Bound"+String(index).padStart(2,"0")+".lean","All lengths from "+group.lower)].join(" · ");
         get("facts").innerHTML=[["Path onset",r.path],["Pose onset",r.pose],["Full read",r.full],["Proved from",r.time]].map(([label,num])=>'<div>'+label+'<b>'+fmt(num)+'</b></div>').join("");
         if(url)URL.revokeObjectURL(url);
         url=URL.createObjectURL(new Blob([r.rule+"\n"],{type:"text/plain"}));
         get("save").href=url;
+        if(ref===11){
+            const [f,j,v,s,g]=r.boundary;
+            get("flow").innerHTML=[["F entries",f],["Visits at J",j],["J to V",v-s],["G entries",g]].map(([label,num])=>'<div>'+label+'<b>'+fmt(num)+'</b></div>').join("");
+            get("flow-note").textContent="Order "+index+" · "+r.rule.length+" letters. V receives "+s+" moves from the north and "+(v-s)+" from the south. "+(f===12?"F gains two entries. G stays at ten.":j===28?"J has 19 extra visits and still sends only nine moves north.":"Both inlet counts are ten.");
+            get("source").textContent+=" This rule gives all lengths from "+r.threshold+".";
+        }
         loadTrips(r);
         gateLoad(group.d[2]<=group.e[2]?0:1);
         get("save").download="period-"+period+"-"+r.rule.length+"-"+r.path+".txt";
@@ -230,10 +236,10 @@
     }
     function loadTrips(r){
         comparison=r.visits;
-        if(ref===10){
+        if(ref>=10){
             const code=field("alternatives").value;
-            comparison={...comparison,proposed:group.programs[code]};
-            field("alternative-proof").href=root+"Ports"+code+".lean";
+            comparison={...comparison,proposed:(r.programs||group.programs)[code]};
+            field("alternative-proof").href="data/family-24/period-732/Ports"+code+".lean";
             field("compared").textContent=r.rule?"From blank":"Standard interior plan";
         }
         const rs=comparison;
@@ -243,7 +249,7 @@
         const f=[...rs.proposed].findIndex((s,i)=>s!==rs.observed[i]);
         firstDifference=f<0?0:f+1;
         trip.max=Math.max(prescribed.length,real.length)-1;
-        trip.value=ref===10?trip.max:firstDifference||Math.round(+trip.max*.7);
+        trip.value=ref>=10?trip.max:firstDifference||Math.round(+trip.max*.7);
         field("trip-keys").querySelector('[data-trip="compare"]').disabled=!firstDifference;
         field("trip-about").textContent="For ("+rs.split.join(", ")+"), both routes build the same target in "+trip.max+
           " trips through the region. Compare the order proved in Lean with the actual history of the selected rule.";
@@ -254,6 +260,11 @@
         if(ref===10){
             field("trip-about").textContent="The target is ("+group.split.join(", ")+"). The selected plan uses "+trip.max+" trips and the comparison uses "+(real.length-1)+". The shorter plan stops when it finishes.";
             field("trip-verdict").textContent="Each route takes "+fmt(real.at(-1).total)+" protected moves. "+(r.rule?"The blank orbit enters F and G nine times each.":"Both sides use prescribed returns. A blank route is still unknown.");
+        }
+        if(ref===11){
+            const [f,j,v,s,g]=r.boundary;
+            field("trip-about").textContent="The target is ("+rs.split.join(", ")+"). The selected plan uses "+(prescribed.length-1)+" trips and the blank rule uses "+(real.length-1)+".";
+            field("trip-verdict").textContent="Both routes take "+fmt(real.at(-1).total)+" protected moves. The blank walker enters F "+f+" times and G "+g+" times.";
         }
         if(ref===9 && prescribed.length!==real.length){
             field("trip-about").textContent="This blank orbit takes 99 trips. It enters F ten times and G eight times. The 97-trip plan uses each inlet eight times.";
@@ -277,6 +288,7 @@
     function tenTrips(){
         loadTrips(group.cases[0]||{path:"plan",visits:{observed:group.programs["00"],split:group.split,clocks:[]}});
     }
+    if(ref===11)field("alternatives").addEventListener("change",()=>loadTrips(group.cases[select.selectedIndex]));
     if(ref===10)field("alternatives").addEventListener("change",tenTrips);
     function choose(k){
         index=k;
@@ -287,7 +299,7 @@
         get("pair").textContent="("+group.d.join(", ")+") and ("+group.e.join(", ")+")";
         get("numbers").textContent=group.first+" + "+(period-group.first)+" moves · "+group.cases.length+(group.cases.length===1?" verified rule":" verified rules");
         get("build").href="realisation.html#target-"+ref+"-"+group.d.join("-");
-        select.replaceChildren(...group.cases.map(r=>new Option(r.rule.length+" letters · "+fmt(r.path)+" moves"+(ref===9&&r.visits.observed.length===99?" · F × 10":""),r.path)));
+        select.replaceChildren(...group.cases.map(r=>new Option(r.rule.length+" letters · "+fmt(r.path)+" moves"+(ref===11&&r.module.startsWith("Supply")?" · extra":"")+(ref===9&&r.visits.observed.length===99?" · F × 10":""),r.path)));
         select.selectedIndex=0;
         poses=[];
         let x=0,y=0,h=1;
@@ -313,7 +325,7 @@
         draw();
     }
     function fromURL(){
-        const m=/^#pick-([0-9]|[1-9][0-9]|1[0-8][0-9])$/.exec(location.hash);
+        const m=/^#pick-([0-9]|[1-9][0-9]|[12][0-9][0-9])$/.exec(location.hash);
         if(m && +m[1]<data.length){
             choose(+m[1]);
             get("lab").scrollIntoView();
@@ -339,7 +351,34 @@
     get("tail").addEventListener("input",carry);
     get("carry").hidden=false;
     get("approach").hidden=false;
-    choose(ref===10?176:ref===9?84:66);
+    if(ref===11){
+        function clocks(){
+            const n=+get("size").value,first=268*n-231,right=288*n-235,left=372*n-279;
+            get("value").value=n;
+            const p=151+284*(right-first)/(left-first);
+            get("fork").innerHTML='<title>Read times from blank for reference '+n+'</title>'+
+              '<path d="M18 79H126" stroke="#324749" stroke-width="3"/>'+
+              '<path d="M126 79Q148 79 155 38H434" stroke="#156060" fill="none" stroke-width="4"/>'+
+              '<path d="M126 79Q148 79 155 120H'+p+'" stroke="#a0401b" fill="none" stroke-width="4"/>'+
+              '<circle cx="126" cy="79" r="6" fill="#324749"/><circle cx="434" cy="38" r="6" fill="#156060"/>'+
+              '<circle cx="'+p+'" cy="120" r="6" fill="#a0401b"/>'+
+              '<g font-size="20" font-family="system-ui,sans-serif">'+
+              '<text x="14" y="48" fill="#203d41">First read</text><text x="14" y="71" fill="#203d41">'+fmt(first)+'</text>'+
+              '<text x="170" y="27" fill="#155a5e">L · west</text><text x="434" y="67" text-anchor="middle" fill="#155a5e">'+fmt(left)+'</text>'+
+              '<text x="170" y="149" fill="#953c12">R · east</text><text x="'+(p+14)+'" y="125" fill="#953c12">'+fmt(right)+'</text></g>';
+            get("delay").textContent="Choice L leaves "+fmt(left-first)+" moves between the reads. Choice R leaves "+fmt(right-first)+". After the first choice, the next new index is "+(6*n-2)+".";
+        }
+        get("size").addEventListener("input",clocks);
+        clocks();
+        for(const b of get("samples").children)b.addEventListener("click",()=>{
+            const t=b.dataset.trial;
+            if(t!=="base")choose(+t);
+            select.selectedIndex=t==="base"?0:1;
+            showWord();
+            history.replaceState(null,"","#pick-"+index);
+        });
+    }
+    choose(ref===11?206:ref===10?176:ref===9?84:66);
     get("lab").hidden=false;
     fromURL();
 })();

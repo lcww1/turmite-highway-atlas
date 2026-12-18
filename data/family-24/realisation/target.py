@@ -98,10 +98,11 @@ DIRECT={5:(43,),6:(53,54,55),7:(64,),8:(72,73),9:(82,)}
 
 
 def direct_lengths(n,d):
-    if n==10:
+    if n in (10,11):
+        folder="central-732" if n==10 else "period-812"
         a,b,c=key(n,d)
-        with (BASE.parent/"central-732/lengths.csv").open() as f:
-            r=next(q for q in csv.DictReader(f) if int(q["order"])==(a*7+b)*9+c)
+        with (BASE.parent/f"{folder}/lengths.csv").open() as f:
+            r=next(q for q in csv.DictReader(f) if int(q["order"])==(a*(n-3)+b)*(n-1)+c)
         return tuple(map(int,r["isolated"].split()))+tuple(range(int(r["earliest_contiguous"]),int(r["width"])+1))
     if n!=8:
         return DIRECT.get(n,())
@@ -113,9 +114,10 @@ def direct_lengths(n,d):
 
 def lookup(n,d,length=None):
     target=key(n,d)
-    if n==10:
-        index=(target[0]*7+target[1])*9+target[2]
-        with (BASE.parent/"central-732/bounds.csv").open() as f:
+    if n in (10,11):
+        folder="central-732" if n==10 else "period-812"
+        index=(target[0]*(n-3)+target[1])*(n-1)+target[2]
+        with (BASE.parent/f"{folder}/bounds.csv").open() as f:
             r=next(q for q in csv.DictReader(f) if int(q["order"])==index)
         B=int(r["B"])
         s=cycle(r["rule"],B)
@@ -215,7 +217,7 @@ if __name__=="__main__":
         s,t,first=result
         if a.length is not None and a.length<threshold(s):
             parser.error(f"The selected construction needs at least {threshold(s)} letters."
-                         + (" Direct lengths include "+", ".join(map(str,direct_lengths(a.n,d)))+"." if (a.n in DIRECT or a.n==10) and a.search is None else ""))
+                         + (" Direct lengths include "+", ".join(map(str,direct_lengths(a.n,d)))+"." if (a.n in DIRECT or a.n in (10,11)) and a.search is None else ""))
         w=extend(s,threshold(s) if a.length is None else a.length)
         description="Direct witness." if a.length in direct_lengths(a.n,d) and a.search is None else f"Retained prefix {len(s)}."
         print(f"Length {len(w)}. {description} First split {first} at {t} moves. Least period {80*a.n-68}.")

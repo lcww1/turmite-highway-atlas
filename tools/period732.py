@@ -63,7 +63,7 @@ def study():
         data.append(rec)
     extra=[dict(r,folder=FINAL)for r in rows('../central-732/extra75.csv')]
     bonus=[dict(r,folder=TEN) for r in rows('../period-732/extras10.csv')]
-    return f"""<p class="breadcrumb"><a href="studies.html#geometry">Studies</a> · <a href="family24.html">24 edges</a> · <a href="period652.html">Period 652</a></p>
+    return f"""<p class="breadcrumb"><a href="studies.html#geometry">Studies</a> · <a href="family24.html">24 edges</a> · <a href="period652.html">Period 652</a> · <a href="period812.html">Period 812</a></p>
 <h1>Period 732 · {total} of 189 orders proved from blank</h1>
 <p>All 189 walks on this 24-edge drawing occur from blank at <strong>every rule length of 173 or more</strong>. Choose a cell for a word, its onset clocks and its proof. <a href="#pick-176">Order 176</a> closed the last gap.</p>
 <p><a href="{FINAL}/Direct10.lean">All orders in Lean</a> · <a href="{FINAL}/lengths.csv">Exact lengths for each recorded history</a> · <a href="CENTRAL732.md">Search and proof report</a></p>

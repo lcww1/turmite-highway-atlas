@@ -1,0 +1,5 @@
+'Order256.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Order256.primitive' depends on axioms: [propext, Quot.sound]
+'Order256.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Order256.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Order256.every' depends on axioms: [propext, Classical.choice, Quot.sound]

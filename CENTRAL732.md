@@ -1,5 +1,7 @@
 # All 189 period-732 orders from blank
 
+[Period 812 in v1.48.0](PERIOD812.md) adds all 280 orders at reference eleven, the second free-read clocks and a [restriction on northbound supply](PERIOD812.md#northbound-supply).
+
 [Explore the completed grid](https://lcww1.github.io/turmite-highway-atlas/period732.html) · [Build a rule](https://lcww1.github.io/turmite-highway-atlas/realisation.html#target-10-2-5-5) · [Full order index](data/family-24/central-732/orders.csv) · [Reproduction](#reproduction)
 
 **For every one of the 189 orders and every integer length $M\ge173$, a primitive $M$-letter rule reaches that order from the blank lattice.** The [combined Lean theorem](data/family-24/central-732/Direct10.lean) covers all 378 choices of starting phase. The 24 new blank proofs close the last gaps at reference ten. This brings the total for reference lengths five through ten to 434 cyclic orders.
