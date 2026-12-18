@@ -24,3 +24,17 @@ Tim McNamara (timClicks) contributed this card, its exact-onset measurements, il
 ```
 
 [Open this rule in the atlas](https://lcww1.github.io/turmite-highway-atlas/#LLRLRRLRLLRL) · [Browse the catalogue](../../catalogue/)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LLRLRRLRLLRL/highway`, `LLRLRRLRLLRL/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LLRLRRLRLLRL` in the evidence tables.
+
+`python3 tools/evidence.py LLRLRRLRLLRL`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LLRLRRLRLLRL.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LLRLRRLRLLRL 936 6 6 98841127
+```
+<!-- /claim-evidence -->

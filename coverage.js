@@ -87,6 +87,11 @@ function renderRecord(r) {
             + fmt(r.period) + " moves" + drift + "."));
     }
     if (r.status === "atlas") cite(link("index.html#" + r.rule, "Illustrated atlas record and exact onsets"));
+    if (r.roster_line) cite(link("https://github.com/lcww1/turmite-highway-atlas/tree/main/data/coverage/proofs", "Source tables and verification scope"),
+        " · ", link("https://github.com/lcww1/turmite-lean/tree/e9352f3a74b5a93beb9fddc16df1a159bd3a9af3/studies/coverage", "Selected Lean proofs"));
+    if (r.rule === "LRRLRLLR") cite(link("https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep/exit",
+        "Conditional continuation in Lean"), " · The approach from blank was simulated.");
+    cite(link("https://github.com/lcww1/turmite-highway-atlas/blob/main/VERIFICATION.md#look-up-a-claim", "Look up the evidence for " + r.rule));
     if (coverageRefs.field[r.rule]) {
         const [line, path, pose, full] = coverageRefs.field[r.rule];
         cite(link("https://github.com/lcww1/turmite-field-atlas/blob/418d722c3c4c8c0fc264b9e171241bf27ced81c0/data/short-sweep/highways.csv#L"+line, "Field Atlas propagation check"),

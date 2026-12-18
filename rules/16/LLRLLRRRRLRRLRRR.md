@@ -18,3 +18,23 @@ Every 18 moves the ant advances **(-1, -1)** in (east, north) coordinates. The o
 **Proof.** Prefix theorem. The opening `LLRLLR` determines the position, heading and old symbol for every finite suffix. The first full event above passes the forward-ray check from a blank replay. [Proof records](../../data/proof-records.json) · [Verification method](../../METHODS.md) · [Every departure of one period](../../data/traces/LLRLLR.csv)
 
 [Open this rule in the atlas](https://lcww1.github.io/turmite-highway-atlas/#LLRLLRRRRLRRLRRR) · [Browse the catalogue](../../catalogue/)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LLRLLRRRRLRRLRRR/highway`, `LLRLLRRRRLRRLRRR/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LLRLLRRRRLRRLRRR` in the evidence tables.
+
+`python3 tools/evidence.py LLRLLRRRRLRRLRRR`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LLRLLR.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LLRLLRRRRLRRLRRR 18 -1 -1 55
+```
+
+[Lean entry for `LLRLLR`](https://github.com/lcww1/turmite-lean/blob/2dc0a68f4153b6b07f2fc59315c0f20cdb7b6393/TurmiteLean/Highways/Atlas.lean) covers every suffix, including the empty one. It certifies the translating tail and its least period. [Axiom audit](https://github.com/lcww1/turmite-lean/blob/e9352f3a74b5a93beb9fddc16df1a159bd3a9af3/studies/verification/prefix-axioms.txt)
+
+[Exact path and read onsets](https://github.com/lcww1/turmite-lean/blob/2dc0a68f4153b6b07f2fc59315c0f20cdb7b6393/TurmiteLean/Highways/LLRLLR.lean) also have Lean proofs. The replay checks the intermediate pose onset.
+
+The shared trace records old symbols. Compute each write modulo 16 for this literal word.
+<!-- /claim-evidence -->

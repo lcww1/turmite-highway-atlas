@@ -18,3 +18,19 @@ Every 396 moves the ant advances **(-2, -2)** in (east, north) coordinates. The 
 **Proof.** East-frontier theorem. The first full event above passes the forward-ray check from a blank replay. [Proof records](../../data/proof-records.json) · [Verification method](../../METHODS.md) · [Every departure of one period](../../data/traces/LLRLLLLRLLRRRRRL.csv)
 
 [Open this rule in the atlas](https://lcww1.github.io/turmite-highway-atlas/#LLRLLLLRLLRRRRRL) · [Browse the catalogue](../../catalogue/)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LLRLLLLRLLRRRRRL/highway`, `LLRLLLLRLLRRRRRL/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LLRLLLLRLLRRRRRL` in the evidence tables.
+
+`python3 tools/evidence.py LLRLLLLRLLRRRRRL`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LLRLLLLRLLRRRRRL.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LLRLLLLRLLRRRRRL 396 -2 -2 2655234
+```
+
+The [archived record](../../data/proof-records.json) names the Lean declaration and source digest. The replay above provides the executable check in this checkout.
+<!-- /claim-evidence -->

@@ -1,0 +1,37 @@
+{
+  "atlas": 3994,
+  "date": "2026-12-18",
+  "decided": 12252,
+  "drawings": 644,
+  "earlier_drawings": 29,
+  "excluded": 3774,
+  "exclusions": {
+    "clockwise square": 2493,
+    "east square": 662,
+    "even cyclic runs": 494,
+    "expanding path (integer schedule)": 30,
+    "expanding square (strip induction)": 9,
+    "expanding triangle (Lean)": 1,
+    "four-cell square": 16,
+    "widening strip": 69
+  },
+  "external": 309,
+  "finite": 53283,
+  "highways": 8478,
+  "new_orders": 12,
+  "orders": 834,
+  "outside": 4484,
+  "prefix_literals": 3158,
+  "prefixes": 86,
+  "prior": {
+    "Apparently novel": 29,
+    "Earlier escape flag": 1,
+    "Previously reported": 3954,
+    "Previously reported family": 2,
+    "Repetition of a reported rule": 8
+  },
+  "repetition": 27,
+  "replay": 4148,
+  "report": 0,
+  "rules": 65535
+}

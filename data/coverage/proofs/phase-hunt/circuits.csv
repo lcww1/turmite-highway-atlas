@@ -1,0 +1,86 @@
+rule,search_horizon,replay_horizon,entry,linear,south_offset,northwest_landmark,southeast_landmark,entry_peak,max_fitted_raw_read,prior_clock_N,prior_clock_E,prior_clock_S,prior_clock_W,lean_from_blank,nanoda_audited,nanoda_receipt
+LRLLLLLLLLLLLRRR,10000000,20000000,6514480,1100,344,"[-18, 16, 2]","[2, -18, 2]",546203,4,unreached,unreached,unreached,unreached,1,1,nanoda/LRLLLLLLLLLLLRRR/result.json
+LRLLLLLLLLLRLR,10000000,20000000,970586,6764,1839,"[-95, 105, 2]","[55, -108, 1]",395,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLLLLLLRLR/result.json
+LRLLLLLLLLLRRLR,10000000,20000000,6198352,1212,298,"[-4, 18, 2]","[5, -21, 2]",443549,4,unreached,unreached,unreached,unreached,1,1,nanoda/LRLLLLLLLLLRRLR/result.json
+LRLLLLLLLRLLLLR,10000000,20000000,7250434,25092,7104,"[-369, 381, 2]","[175, -391, 0]",397,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLLLLRLLLLR/result.json
+LRLLLLLLLRLLRRLR,10000000,20000000,4560934,10700,2660,"[-125, 163, 2]","[143, -173, 0]",547,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLLLLRLLRRLR/result.json
+LRLLLLLLLRRRLLLL,10000000,20000000,241438,7180,2130,"[-111, 111, 2]","[18, -114, 0]",90,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLLLLRRRLLLL/result.json
+LRLLLLLLRLLLR,50000000,100000000,19414746,31444,9015,"[-463, 493, 2]","[183, -478, 3]",450,4,unreached,unreached,unreached,unreached,1,1,nanoda/LRLLLLLLRLLLR/result.json
+LRLLLLLRLLRLLLRR,10000000,20000000,6480,944,216,"[-2, 12, 2]","[2, -14, 2]",45,20,other record drift or delay,6+0n 10+0n,14+0n 6+0n,18+0n 118+0n,1,1,nanoda/deep/result.json
+LRLLLLLRLLRLLRR,10000000,20000000,476026,5756,1602,"[-61, 85, 2]","[22, -98, 0]",171,4,18+0n 6+0n,6+0n 18+0n,record clock,6+0n 10+0n,1,1,nanoda/LRLLLLLRLLRLLRR/result.json
+LRLLLLLRLLRLLRRR,10000000,20000000,644806,6284,1736,"[-81, 85, 2]","[65, -103, 0]",188,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLLRLLRLLRRR/result.json
+LRLLLLLRLLRLRLLL,10000000,20000000,1550660,16276,4957,"[-246, 252, 2]","[19, -264, 3]",232,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLLRLLRLRLLL/result.json
+LRLLLLLRLLRLRRLL,10000000,20000000,1113122,6700,1947,"[-109, 87, 2]","[37, -108, 3]",274,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLLRLLRLRRLL/result.json
+LRLLLLLRLLRRLLRL,10000000,20000000,695092,7084,1915,"[-86, 106, 2]","[50, -117, 3]",207,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLLRLLRRLLRL/result.json
+LRLLLLLRLRLLRLRR,10000000,20000000,918978,6924,1911,"[-93, 105, 2]","[67, -110, 3]",266,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLLRLRLLRLRR/result.json
+LRLLLLLRLRLRLRLR,10000000,20000000,1112548,6940,2030,"[-90, 106, 2]","[11, -109, 0]",266,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLLRLRLRLRLR/result.json
+LRLLLLLRLRRLRLLR,10000000,20000000,457516,7676,2240,"[-112, 116, 2]","[26, -126, 0]",155,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLLRLRRLRLLR/result.json
+LRLLLLLRLRRRRLRR,10000000,20000000,1156022,6396,1702,"[-57, 101, 2]","[22, -96, 0]",332,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLLRLRRRRLRR/result.json
+LRLLLLLRRRLLRRL,10000000,20000000,822680,6764,1818,"[-80, 100, 2]","[47, -113, 2]",242,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLLRRRLLRRL/result.json
+LRLLLLRLRLLRLLRL,10000000,20000000,7277792,12124,3465,"[-164, 190, 2]","[73, -192, 3]",400,4,unreached,unreached,unreached,unreached,1,1,nanoda/LRLLLLRLRLLRLLRL/result.json
+LRLLLLRLRLLRRL,10000000,20000000,562632,6140,1582,"[-54, 100, 2]","[47, -97, 2]",201,4,record clock,record clock,record clock,10+0n 6+0n,1,1,nanoda/LRLLLLRLRLLRRL/result.json
+LRLLLLRLRLLRRLLL,10000000,20000000,233892,5924,1753,"[-80, 90, 2]","[7, -98, 1]",114,4,6+0n 18+0n,6+0n 18+0n,record clock,record clock,1,1,nanoda/LRLLLLRLRLLRRLLL/result.json
+LRLLLLRLRLLRRRL,10000000,20000000,1026674,7020,1711,"[-61, 109, 2]","[73, -108, 3]",224,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLRLRLLRRRL/result.json
+LRLLLLRLRLRLLRRL,10000000,20000000,1388602,9340,2563,"[-135, 147, 2]","[49, -146, 3]",239,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLRLRLRLLRRL/result.json
+LRLLLLRLRLRLRLL,10000000,20000000,503918,5900,1492,"[-57, 85, 2]","[39, -99, 2]",196,4,6+0n 14+0n,10+0n 6+0n,record clock,record clock,1,1,nanoda/LRLLLLRLRLRLRLL/result.json
+LRLLLLRLRLRLRLLR,10000000,20000000,1604520,7356,2194,"[-116, 96, 2]","[27, -111, 0]",205,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLRLRLRLRLLR/result.json
+LRLLLLRLRLRLRRLL,10000000,20000000,2290370,10220,3113,"[-149, 111, 2]","[66, -149, 3]",334,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLRLRLRLRRLL/result.json
+LRLLLLRLRLRRLLL,10000000,20000000,3336560,11884,3422,"[-156, 162, 2]","[77, -197, 2]",293,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLRLRLRRLLL/result.json
+LRLLLLRLRLRRRLL,10000000,20000000,3335064,12572,3482,"[-176, 208, 2]","[71, -191, 2]",299,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLRLRLRRRLL/result.json
+LRLLLLRLRRRLLLLL,10000000,20000000,768182,7228,1958,"[-91, 115, 2]","[40, -110, 2]",238,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLRLRRRLLLLL/result.json
+LRLLLLRRLRLLRLLR,10000000,20000000,579990,5900,1651,"[-87, 87, 2]","[47, -92, 3]",203,4,10+0n 6+0n,record clock,6+0n 14+0n,record clock,1,1,nanoda/LRLLLLRRLRLLRLLR/result.json
+LRLLLLRRLRLRRL,10000000,20000000,3006186,16140,4658,"[-247, 247, 2]","[100, -258, 2]",326,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLRRLRLRRL/result.json
+LRLLLLRRLRLRRRLL,10000000,20000000,622778,10972,3242,"[-161, 175, 2]","[38, -174, 2]",135,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLRRLRLRRRLL/result.json
+LRLLLLRRLRLRRRR,50000000,100000000,34009294,63100,17828,"[-923, 973, 2]","[489, -1011, 2]",584,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLRRLRLRRRR/result.json
+LRLLLLRRRLRLLRLR,10000000,20000000,1517890,15020,4162,"[-213, 229, 2]","[132, -234, 2]",188,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLRRRLRLLRLR/result.json
+LRLLLLRRRLRLR,10000000,20000000,595172,6828,2000,"[-98, 102, 2]","[28, -108, 2]",195,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLRRRLRLR/result.json
+LRLLLLRRRLRRLRLL,10000000,20000000,567142,5324,1365,"[-57, 85, 2]","[30, -77, 3]",247,4,6+0n 14+0n,6+0n 10+0n,6+0n 14+0n,record clock,1,1,nanoda/LRLLLLRRRLRRLRLL/result.json
+LRLLLLRRRLRRLRLR,10000000,20000000,724712,7708,2136,"[-106, 120, 2]","[64, -118, 0]",242,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLRRRLRRLRLR/result.json
+LRLLLLRRRRLLRLL,10000000,20000000,2086246,8364,2449,"[-119, 135, 2]","[28, -127, 3]",359,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLRRRRLLRLL/result.json
+LRLLLLRRRRLLRRLR,10000000,20000000,2355764,8316,2284,"[-114, 130, 2]","[78, -128, 0]",407,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLRRRRLLRRLR/result.json
+LRLLLLRRRRLLRRRR,10000000,20000000,7124266,13068,3536,"[-111, 195, 2]","[59, -207, 0]",588,4,unreached,unreached,unreached,unreached,1,1,nanoda/LRLLLLRRRRLLRRRR/result.json
+LRLLLLRRRRRLLLLL,10000000,20000000,8084736,15148,4126,"[-224, 230, 2]","[147, -239, 0]",714,4,unreached,unreached,unreached,unreached,1,1,nanoda/LRLLLLRRRRRLLLLL/result.json
+LRLLLLRRRRRLLRRR,10000000,20000000,4532864,10460,2988,"[-154, 164, 2]","[88, -166, 2]",583,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLRRRRRLLRRR/result.json
+LRLLLLRRRRRLRRL,10000000,20000000,1354946,7436,1980,"[-101, 115, 2]","[67, -121, 0]",324,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLRRRRRLRRL/result.json
+LRLLLLRRRRRRLL,10000000,20000000,1179142,7500,2113,"[-117, 117, 2]","[-4, -119, 3]",381,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLRRRRRRLL/result.json
+LRLLLLRRRRRRLRLR,10000000,20000000,1428476,7420,2188,"[-96, 108, 2]","[44, -118, 2]",365,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLLRRRRRRLRLR/result.json
+LRLLLRLLLLLLLLLR,10000000,20000000,1199380,7820,1835,"[-20, 116, 2]","[44, -133, 1]",410,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRLLLLLLLLLR/result.json
+LRLLLRLLLLLLLLRL,10000000,20000000,1063018,7436,1987,"[-109, 111, 2]","[65, -122, 3]",391,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRLLLLLLLLRL/result.json
+LRLLLRLLLLLLLR,10000000,20000000,897532,5980,1888,"[-14, 98, 2]","[10, -92, 0]",335,4,record clock,250+0n 6+0n,6+0n 14+0n,record clock,1,1,nanoda/LRLLLRLLLLLLLR/result.json
+LRLLLRLLLLLLLRR,10000000,20000000,538014,6348,1676,"[-47, 105, 2]","[49, -101, 2]",327,4,record clock,record clock,record clock,6+0n 14+0n,1,1,nanoda/LRLLLRLLLLLLLRR/result.json
+LRLLLRLLLLLLR,10000000,20000000,1938116,9092,2430,"[-86, 136, 2]","[49, -141, 0]",370,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRLLLLLLR/result.json
+LRLLLRLLLLLRR,10000000,20000000,1185888,9148,2552,"[-130, 140, 2]","[38, -136, 2]",247,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRLLLLLRR/result.json
+LRLLLRLLLLLRRLRL,10000000,20000000,2653200,9548,2058,"[-60, 150, 2]","[-61, -139, 2]",363,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRLLLLLRRLRL/result.json
+LRLLLRLLLRLLLLLL,10000000,20000000,1793294,9692,2902,"[-139, 137, 2]","[66, -146, 0]",227,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRLLLRLLLLLL/result.json
+LRLLLRLLLRLLLLLR,10000000,20000000,559942,7372,1958,"[-63, 105, 2]","[36, -124, 0]",158,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRLLLRLLLLLR/result.json
+LRLLLRRLLLRRRR,10000000,20000000,1157220,6220,1845,"[-84, 86, 2]","[53, -92, 3]",362,4,record clock,record clock,10+0n 6+0n,6+0n 14+0n,1,1,nanoda/LRLLLRRLLLRRRR/result.json
+LRLLLRRLLRLLLLRL,10000000,20000000,510200,6908,1926,"[-100, 112, 2]","[55, -101, 0]",161,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRRLLRLLLLRL/result.json
+LRLLLRRLLRLLR,10000000,20000000,2965568,12060,3504,"[-160, 182, 2]","[40, -188, 2]",327,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRRLLRLLR/result.json
+LRLLLRRLLRLLRRLL,10000000,20000000,7519344,14668,3950,"[-192, 220, 2]","[103, -225, 2]",381,4,unreached,unreached,unreached,unreached,1,1,nanoda/LRLLLRRLLRLLRRLL/result.json
+LRLLLRRLLRLRLLR,50000000,100000000,19265436,29436,8342,"[-438, 458, 2]","[193, -461, 0]",461,4,unreached,unreached,unreached,unreached,1,1,nanoda/LRLLLRRLLRLRLLR/result.json
+LRLLLRRLLRLRLLRL,10000000,20000000,826078,5996,1676,"[-87, 93, 2]","[51, -93, 2]",228,4,record clock,record clock,6+0n 10+0n,6+0n 14+0n,1,1,nanoda/LRLLLRRLLRLRLLRL/result.json
+LRLLLRRLLRLRLRRR,10000000,20000000,767182,6988,2138,"[-97, 111, 2]","[14, -108, 0]",200,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRRLLRLRLRRR/result.json
+LRLLLRRLLRRLLRR,10000000,20000000,2494200,9532,2648,"[-132, 152, 2]","[66, -142, 0]",310,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRRLLRRLLRR/result.json
+LRLLLRRLRLLLRRRL,10000000,20000000,3715452,12796,3522,"[-178, 182, 2]","[111, -209, 2]",340,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRRLRLLLRRRL/result.json
+LRLLLRRLRLLLRRRR,10000000,20000000,422806,6444,1763,"[-69, 93, 2]","[55, -110, 3]",138,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRRLRLLLRRRR/result.json
+LRLLLRRLRLLRLL,10000000,20000000,844172,7564,2189,"[-108, 118, 2]","[47, -114, 3]",191,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRRLRLLRLL/result.json
+LRLLLRRLRLLRLLLR,10000000,20000000,311526,7308,2086,"[-107, 113, 2]","[40, -118, 0]",108,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRRLRLLRLLLR/result.json
+LRLLLRRLRLLRLR,10000000,20000000,343734,5268,1534,"[-53, 73, 2]","[48, -86, 0]",150,4,18+0n 6+0n,record clock,10+0n 6+0n,10+0n 6+0n,1,1,nanoda/LRLLLRRLRLLRLR/result.json
+LRLLLRRLRLLRLRLL,10000000,20000000,890536,8700,2464,"[-102, 114, 2]","[38, -138, 0]",224,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRRLRLLRLRLL/result.json
+LRLLLRRLRLRLLRRL,10000000,20000000,364768,6220,1806,"[-72, 96, 2]","[17, -93, 2]",171,4,record clock,record clock,14+0n 6+0n,record clock,1,1,nanoda/LRLLLRRLRLRLLRRL/result.json
+LRLLLRRLRLRRL,10000000,20000000,736788,7020,1882,"[-98, 110, 2]","[37, -103, 2]",208,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRRLRLRRL/result.json
+LRLLLRRLRRLLLRL,50000000,100000000,44110864,27836,8212,"[-412, 434, 2]","[126, -426, 0]",630,4,unreached,unreached,unreached,unreached,1,1,nanoda/LRLLLRRLRRLLLRL/result.json
+LRLLLRRLRRLLR,10000000,20000000,402226,5948,1852,"[-93, 69, 2]","[11, -95, 0]",175,4,14+0n 6+0n,6+0n 14+0n,record clock,record clock,1,1,nanoda/LRLLLRRLRRLLR/result.json
+LRLLLRRLRRLR,10000000,20000000,4242920,13372,3712,"[-198, 184, 2]","[112, -212, 0]",346,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRRLRRLR/result.json
+LRLLLRRLRRLRLLRR,10000000,20000000,377898,6092,1763,"[-83, 99, 2]","[33, -90, 1]",169,4,record clock,record clock,6+0n 10+0n,6+0n 14+0n,1,1,nanoda/LRLLLRRLRRLRLLRR/result.json
+LRLLLRRLRRLRRLLR,10000000,20000000,2909770,13420,3799,"[-191, 211, 2]","[67, -210, 3]",260,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRRLRRLRRLLR/result.json
+LRLLLRRLRRLRRRL,10000000,20000000,716212,7996,2132,"[-92, 116, 2]","[24, -130, 2]",171,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRRLRRLRRRL/result.json
+LRLLLRRLRRRLLLLR,10000000,20000000,216442,5868,1730,"[-91, 97, 2]","[6, -90, 2]",97,4,record clock,6+0n 10+0n,6+0n 14+0n,record clock,1,1,nanoda/LRLLLRRLRRRLLLLR/result.json
+LRLLLRRLRRRLRLL,10000000,20000000,4173906,14652,4154,"[-239, 183, 2]","[116, -216, 0]",341,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRRLRRRLRLL/result.json
+LRLLLRRRLLLLRLR,10000000,20000000,6050476,12556,3425,"[-102, 202, 2]","[21, -184, 3]",521,4,unreached,unreached,unreached,unreached,1,1,nanoda/LRLLLRRRLLLLRLR/result.json
+LRLLLRRRLLLLRRLL,10000000,20000000,374920,7580,2287,"[-122, 128, 2]","[12, -111, 3]",133,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRRRLLLLRRLL/result.json
+LRLLLRRRLRLLLLRR,10000000,20000000,444678,6636,1772,"[-83, 91, 2]","[29, -119, 2]",158,4,6+0n 18+0n,6+0n 10+0n,record clock,record clock,1,1,nanoda/LRLLLRRRLRLLLLRR/result.json
+LRLLLRRRLRLRLRRL,10000000,20000000,788526,6492,1833,"[-83, 99, 2]","[34, -99, 3]",206,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRRRLRLRLRRL/result.json
+LRLLLRRRLRRLLLL,10000000,20000000,2665954,14652,4280,"[-211, 225, 2]","[31, -231, 0]",272,4,record clock,record clock,record clock,record clock,1,1,nanoda/LRLLLRRRLRRLLLL/result.json
+LRLLLRRRLRRLLRL,10000000,20000000,510596,6172,1732,"[-74, 92, 2]","[24, -96, 0]",172,4,10+0n 6+0n,record clock,record clock,record clock,1,1,nanoda/LRLLLRRRLRRLLRL/result.json
+LRLLLRRRRLRRLL,10000000,20000000,370444,5068,1476,"[-68, 74, 2]","[60, -70, 2]",186,4,6+0n 10+0n,record clock,6+0n 10+0n,18+0n 6+0n,1,1,nanoda/LRLLLRRRRLRRLL/result.json

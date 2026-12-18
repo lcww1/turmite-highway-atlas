@@ -20,3 +20,17 @@ The seven- and fourteen-letter walks agree in position and heading at every move
 **Proof.** The blank replay checks propagation at move 1,880,688,632, reverses to the last failed comparisons and certifies the first full event. [Physical trace](../../data/traces/LLRLRLR.csv) · [Certificate](../../data/period-196/certificate.json) · [Reproduction](../../METHODS.md#the-40-edge-drawing)
 
 [Open the illustrated record](https://lcww1.github.io/turmite-highway-atlas/#LLRLRLR) · [Check coverage for this word](https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLRLRLR)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LLRLRLR/highway`, `LLRLRLR/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LLRLRLR` in the evidence tables.
+
+`python3 tools/evidence.py LLRLRLR`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LLRLRLR.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LLRLRLR 196 2 -2 1880688045
+```
+<!-- /claim-evidence -->

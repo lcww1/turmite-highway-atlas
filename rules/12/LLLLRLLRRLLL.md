@@ -18,3 +18,17 @@ Every 404 moves the ant advances **(-2, +2)** in (east, north) coordinates. The 
 **Proof.** Survey certificate. The first full event above passes the forward-ray check from a blank replay. [Proof records](../../data/proof-records.json) · [Verification method](../../METHODS.md) · [Every departure of one period](../../data/traces/LLLLRLLRRLLL.csv)
 
 [Open this rule in the atlas](https://lcww1.github.io/turmite-highway-atlas/#LLLLRLLRRLLL) · [Browse the catalogue](../../catalogue/)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LLLLRLLRRLLL/highway`, `LLLLRLLRRLLL/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LLLLRLLRRLLL` in the evidence tables.
+
+`python3 tools/evidence.py LLLLRLLRRLLL`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LLLLRLLRRLLL.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LLLLRLLRRLLL 404 -2 2 75970884
+```
+<!-- /claim-evidence -->

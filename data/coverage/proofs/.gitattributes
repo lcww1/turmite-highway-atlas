@@ -1,0 +1,4 @@
+# The archived sources must retain their recorded line endings.
+*.csv -text -diff
+*.json -text
+*.txt -text

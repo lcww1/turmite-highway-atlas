@@ -18,3 +18,17 @@ Every 436 moves the ant advances **(-2, +2)** in (east, north) coordinates. The 
 **Proof.** A replay of this literal word from blank certifies propagation at move 112,052. Reversing to the last failed comparisons gives the three onsets above. A second propagation check starts at the first full event. [One period of physical departures](../../data/traces/LLRLRRLL.csv) · [Proof record](../../data/proof-records.json) · [Verification method](../../METHODS.md)
 
 [Open this rule in the atlas](https://lcww1.github.io/turmite-highway-atlas/#LLRLRRLL) · [Browse the catalogue](../../catalogue/)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LLRLRRLL/highway`, `LLRLRRLL/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LLRLRRLL` in the evidence tables.
+
+`python3 tools/evidence.py LLRLRRLL`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LLRLRRLL.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LLRLRRLL 436 -2 2 109818
+```
+<!-- /claim-evidence -->

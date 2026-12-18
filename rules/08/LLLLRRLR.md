@@ -20,3 +20,17 @@ Every 922 moves the ant advances one cell west and five north. The plate starts 
 **Proof.** Starting from blank, the verifier checks propagation at move 2,734,109,696, works back to the last failed comparisons and checks propagation again at the first full event. [Physical trace](../../data/traces/LLLLRRLR.csv) · [Certificate](../../data/period-922/certificate.json) · [Reproduction](../../METHODS.md#period-922)
 
 [Open the illustrated record](https://lcww1.github.io/turmite-highway-atlas/#LLLLRRLR) · [Check coverage for this word](https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLLLRRLR)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LLLLRRLR/highway`, `LLLLRRLR/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LLLLRRLR` in the evidence tables.
+
+`python3 tools/evidence.py LLLLRRLR`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LLLLRRLR.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LLLLRRLR 922 -1 5 2734106018
+```
+<!-- /claim-evidence -->

@@ -20,3 +20,17 @@ The head covers two spatial repeats per period. That works out to 440 moves per 
 **Proof.** The blank replay checks propagation at move 7,920, reverses to the last failed comparisons and certifies the first full event. [Physical trace](../../data/traces/LLLLLLLLLLRLRLLR.csv) · [Certificate](../../data/period-196/certificate.json) · [Reproduction](../../METHODS.md#the-40-edge-drawing)
 
 [Open the illustrated record](https://lcww1.github.io/turmite-highway-atlas/#LLLLLLLLLLRLRLLR) · [Check coverage for this word](https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLLLLLLLLLRLRLLR)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LLLLLLLLLLRLRLLR/highway`, `LLLLLLLLLLRLRLLR/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LLLLLLLLLLRLRLLR` in the evidence tables.
+
+`python3 tools/evidence.py LLLLLLLLLLRLRLLR`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LLLLLLLLLLRLRLLR.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LLLLLLLLLLRLRLLR 880 4 4 3782
+```
+<!-- /claim-evidence -->

@@ -20,3 +20,17 @@ Every 996 moves the ant advances four cells west and four north. The plate start
 **Proof.** Starting from blank, the verifier checks propagation at move 607,741,952, works back to the last failed comparisons and checks propagation again at the first full event. [Physical trace](../../data/traces/LLLLRLRRLLLLRLRR.csv) · [Certificate](../../data/period-996/certificate.json) · [Reproduction](../../METHODS.md#period-996)
 
 [Open the illustrated record](https://lcww1.github.io/turmite-highway-atlas/#LLLLRLRRLLLLRLRR) · [Check coverage for this word](https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLLLRLRRLLLLRLRR)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LLLLRLRRLLLLRLRR/highway`, `LLLLRLRRLLLLRLRR/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LLLLRLRRLLLLRLRR` in the evidence tables.
+
+`python3 tools/evidence.py LLLLRLRRLLLLRLRR`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LLLLRLRRLLLLRLRR.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LLLLRLRRLLLLRLRR 996 -4 4 607738676
+```
+<!-- /claim-evidence -->

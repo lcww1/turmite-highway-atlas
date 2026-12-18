@@ -17,3 +17,17 @@
 **Drawing and traversal.** 50 edges per shortest spatial repeat. The archived replay of volunteer 25,237,012 in volunteer-replays.csv.gz, decompressed line 33, matches the drawing with a different order. [Comparison source](https://github.com/lcww1/turmite-highway-atlas/blob/v1.24.0/data/shape-review/volunteer-replays.csv.gz) [Evidence and scope](../../SOURCES.md#the-111-fourteen-letter-drawings)
 
 The propagation check holds at move 86,327,472 and again at full onset. No proper divisor preserves the headings. [Physical trace](../../data/traces/LLRLRLRRLRRLRL.csv) · [Onset window and numbered turns](../../data/fourteen/evidence.zip) · [Verification](../../METHODS.md#the-111-fourteen-letter-drawings)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LLRLRLRRLRRLRL/highway`, `LLRLRLRRLRRLRL/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LLRLRLRRLRRLRL` in the evidence tables.
+
+`python3 tools/evidence.py LLRLRLRRLRRLRL`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LLRLRLRRLRRLRL.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LLRLRLRRLRRLRL 176 2 -2 86278234
+```
+<!-- /claim-evidence -->

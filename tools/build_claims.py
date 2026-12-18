@@ -1,0 +1,330 @@
+"""Generate claim-specific evidence and the corresponding Markdown rule-card sections."""
+import argparse
+import csv
+from collections import defaultdict
+from functools import lru_cache
+from hashlib import sha256
+import io
+import json
+from pathlib import Path
+
+from compact_periods import LONG, trace_link
+from coverage_summary import ROOT, read, block
+
+LEAN = "lcww1/turmite-lean"
+ATLAS = "lcww1/turmite-highway-atlas"
+PREFIX = "2dc0a68f4153b6b07f2fc59315c0f20cdb7b6393"
+COVERAGE = "e9352f3a74b5a93beb9fddc16df1a159bd3a9af3"
+EXIT = "311e11f12348f532ba13474dce2472d72ba96df5"
+PAIRED = "748bb014b8eb3cdbd3dcae10b881fa91584897d8"
+TRIANGLE = "c4ed13bae311e7c92715c306a3c8eda235ba4492"
+STUDY = "studies/coverage/"
+HWY = "TurmiteLean/Highways/"
+DEEP = "studies/short-sweep/exit/"
+LATE = "LRRLRLLR"
+CLOCKS = ("path", "pose", "read")
+CLAIMS = "claim_id subject start observable assertion value assumptions".split()
+EVIDENCE = ("claim_id method scope basis_claim_id repo commit path locator declaration "
+            "sha256 command audit_path availability").split()
+
+
+@lru_cache(maxsize=None)
+def digest(path):
+    return sha256((ROOT / path).read_bytes()).hexdigest()
+
+
+def table(columns, records):
+    output = io.StringIO(newline="")
+    writer = csv.writer(output, lineterminator="\n")
+    writer.writerow(columns)
+    writer.writerows(records)
+    return output.getvalue()
+
+
+class Catalogue:
+    def __init__(self):
+        self.claims = {}
+        self.records = []
+
+    def add(self, word, key, value, assertion="equals", condition="", start="blank"):
+        cid = word + "/" + key
+        if cid in self.claims:
+            raise ValueError("Duplicate claim " + cid)
+        self.claims[cid] = [cid, word, start, key, assertion, value, condition]
+        return cid
+
+    def cite(self, cid, method, scope, path, *, locator="", basis="", repo=ATLAS, rev="",
+             decl="", command="", audit="", access="included", checksum=""):
+        if repo == ATLAS and not rev:
+            checksum = digest(path)
+            if audit:
+                digest(audit)
+        elif not rev:
+            raise ValueError("Missing revision for " + path)
+        self.records.append([cid, method, scope, basis, repo, rev, path, locator, decl,
+                             checksum, command, audit, access])
+
+    def lean(self, cid, rev, path, declaration, scope, audit="", command="", locator=""):
+        self.cite(cid, "lean", scope, path, repo=LEAN, rev=rev, decl=declaration,
+                  command=command, audit=audit, access="pinned-source", locator=locator)
+
+    def validate(self):
+        if set(self.claims) != {r[0] for r in self.records}:
+            raise ValueError("Evidence without a claim or claim without evidence")
+        for row in self.records:
+            cid, method, _, basis = row[:4]
+            if basis and (basis not in self.claims or basis == cid):
+                raise ValueError(f"Bad dependency {cid} -> {basis}")
+            if method == "lean" and not row[EVIDENCE.index("declaration")]:
+                raise ValueError("Missing declaration " + cid)
+
+
+def plate(c, r, cid, proofs):
+    word, base = r["rule"], r["trace_rule"]
+    command = "./replay " + " ".join(r[k] for k in ("rule", "least_period", "dx", "dy", "full_onset"))
+    trace, _ = trace_link(base)
+    if word in LONG:
+        command = f"python3 tools/verify_{LONG[word]['sheet']}.py"
+    least = c.add(word, "least_period", r["least_period"])
+    onsets = [c.add(word, k + "_onset", r[name + "_onset"])
+              for k, name in zip(CLOCKS, ("path", "pose", "full"))]
+    for claim in [cid, least, *onsets]:
+        c.cite(claim, "replay", "blank and future rays" if word not in LONG else "long-period sheet",
+               trace, command=command, locator=base)
+    for key in dict.fromkeys([base, word]):
+        for number, entry in proofs[key]:
+            if word != key and entry["kind"] != "Prefix theorem":
+                continue
+            c.cite(cid, "certificate", entry["kind"], "data/proof-records.json",
+                   locator=f"item {number}", decl=entry.get("declaration", ""),
+                   basis=base + "/highway" if word != base else "")
+    if base != word and not word.startswith(base):
+        raise ValueError(f"Invalid prefix for {word}")
+    if "Prefix theorem" in r["proof"]:
+        decl = "TurmiteLean.Highways.Atlas." + base
+        for claim, scope in [(cid, "Entry.blank_highway"), (least, "Entry.period_dvd")]:
+            c.lean(claim, PREFIX, HWY + "Atlas.lean", decl, scope + " for every suffix",
+                   command="lake build TurmiteLean.Highways.Atlas", locator=base)
+        c.cite(cid, "axiom-audit", "prefix entry", "studies/verification/prefix-axioms.txt",
+               repo=LEAN, rev=COVERAGE, access="pinned-source", decl=decl,
+               command="python3 studies/verification/check_prefix.py --all")
+    if base == "LLRLLR":
+        for claim, theorem in [(cid, "blank_highway"), (least, "period_multiple_of_eighteen"),
+                               (onsets[0], "exact_path_onset"), (onsets[2], "exact_trace_onset")]:
+            c.lean(claim, PREFIX, HWY + "LLRLLR.lean", "TurmiteLean.Highways.LLRLLR." + theorem,
+                   "every suffix from blank", command="lake build TurmiteLean.Highways.LLRLLR")
+    if word in ("LLR", "LLRLLR"):
+        for claim in [cid, least, *onsets]:
+            c.cite(claim, "independent-replay", "sparse board from blank", "tools/verify_two.py",
+                   command="python3 tools/verify_two.py .")
+    return card(r, command, trace)
+
+
+def card(r, command, trace):
+    word, base = r["rule"], r["trace_rule"]
+    lines = ["## Check the evidence", "",
+             f"Find `{word}/highway`, `{word}/least_period` and the three onset claims by "
+             f"[looking up](../../VERIFICATION.md#look-up-a-claim) `{word}` in the evidence tables.", "",
+             f"`python3 tools/evidence.py {word}`", ""]
+    if word in LONG:
+        lines.append(f"[Long-period evidence](../../{trace}) · [Sheet checks](../../tools/verify_{LONG[word]['sheet']}.py)")
+    else:
+        lines.append(f"[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · "
+                     f"[Period trace](../../{trace}) · [Build instructions](../../VERIFICATION.md#literal-replay)")
+    lines.extend(["", "```sh", command, "```"])
+    if "Prefix theorem" in r["proof"]:
+        lines.extend(["", f"[Lean entry for `{base}`](https://github.com/{LEAN}/blob/{PREFIX}/{HWY}Atlas.lean) "
+                      f"covers every suffix, including the empty one. It certifies the translating tail and its least period. "
+                      f"[Axiom audit](https://github.com/{LEAN}/blob/{COVERAGE}/studies/verification/prefix-axioms.txt)"])
+        if base == "LLRLLR":
+            lines.extend(["", f"[Exact path and read onsets](https://github.com/{LEAN}/blob/{PREFIX}/{HWY}LLRLLR.lean) "
+                          "also have Lean proofs. The replay checks the intermediate pose onset."])
+    elif "East-frontier" in r["proof"]:
+        lines.extend(["", "The [archived record](../../data/proof-records.json) names the Lean declaration "
+                      "and source digest. The replay above provides the executable check in this checkout."])
+    if word != base:
+        lines.extend(["", f"The shared trace records old symbols. Compute each write modulo {len(word)} for this literal word."])
+    path = ROOT / r["page"]
+    text = path.read_text()
+    if "<!-- claim-evidence -->" not in text:
+        text = text.rstrip() + "\n\n<!-- claim-evidence -->\n<!-- /claim-evidence -->\n"
+    return block(text, "claim-evidence", "\n".join(lines))
+
+
+def proof_source(c, cid, module, theorem, scope):
+    c.lean(cid, COVERAGE, STUDY + HWY + module + ".lean", "TurmiteLean.Highways." + theorem,
+           scope, STUDY + "axioms.txt", "cd studies/coverage && lake build TurmiteLean.Highways." + module.replace("/", "."))
+
+
+def exclusions(c, row, cid, roster, extras):
+    w, basis = row["rule"], row["proof_basis"]
+    family = row["exclusion"]
+    if w != basis:
+        c.cite(cid, "repetition", "same path", "coverage-notes.html", basis=basis + "/excluded")
+        return
+    if family == "four-cell square":
+        c.cite(cid, "elementary", "all turns left", "coverage-notes.html")
+    elif family == "even cyclic runs":
+        c.cite(cid, "paired-returns", "cyclic even runs", "coverage-notes.html",
+               locator="Gale et al., sections 4-5")
+        if all(w[j] == w[j + 1] for j in range(0, len(w), 2)):
+            c.lean(cid, PAIRED, HWY + "PairedReturns.lean", "TurmiteLean.Highways.PairAligned.no_translated_tail",
+                   "pair-aligned from index zero", command="lake build TurmiteLean.Highways.PairedReturns")
+    elif family.startswith("expanding square"):
+        c.cite(cid, "strip-induction", "see individual induction and hypotheses", "data/sweep/README.md",
+               locator=basis)
+    elif family.startswith("expanding "):
+        c.cite(cid, "integer-schedule", "expansion from blank", "data/sweep/advance/validated.csv",
+               locator=w, command="python3 -B tools/sweep_advance.py")
+        folder = "data/short-sweep/prefix/"
+        c.cite(cid, "schedule-check", "integer schedule and checker",
+               folder + "output/polygons/" + w + ".json", repo="lcww1/turmite-field-atlas",
+               rev="4cd95bac23cceff39930fbfdaf13c739da95187b", audit=folder + "source/verify_poly.py",
+               access="pinned-source")
+        if w == "LLRLRRLLL":
+            folder = "studies/short-sweep/advance/triangle/"
+            c.lean(cid, TRIANGLE, folder + "Results.lean", "StripMotion.Triangle.noTranslation",
+                   "literal from blank", folder + "checks/Results.log")
+    else:
+        for src in roster[w]:
+            name = src["source"]
+            c.cite(cid, "roster", family, "data/coverage/proofs/" + name, locator=src["source_line"] or w,
+                   command="python3 tools/verify_exclusions.py", access="included-record")
+            if name.startswith("atlas-growth"):
+                proof_source(c, cid, "GrowingStrips/Witnesses/" + w, "GrowingStrips.Witness." + w + ".family",
+                             "apply GrowingStrips.Family.noHighway")
+            elif name.startswith("east-atlas"):
+                if src["receipt_or_batch"] == "shared_fifteen":
+                    proof_source(c, cid, "LLRLL/EastAtlas/Cluster", "LLRLL.EastAtlas.Cluster.expanding", "literal member")
+                else:
+                    proof_source(c, cid, "LLRLL/EastAtlas", "LLRLL.EastAtlas.expanding_no_highway", "individual member")
+            elif name.startswith("clock-squares"):
+                proof_source(c, cid, "AtlasClockSquares", "AtlasClockSquares.square", "panel and opening agreement")
+            elif name.startswith("square-search"):
+                proof_source(c, cid, "AtlasSquareCaptures", "AtlasSquareCaptures.consequences", "capture and opening agreement")
+            elif name.startswith("square-atlas"):
+                proof_source(c, cid, "AtlasSquares", "SquareAtlas.catalogue_verified", "catalogue dynamics and member agreement")
+            elif name.startswith("llrll-captures"):
+                if w == "LLRLL":
+                    proof_source(c, cid, "LLRLL/Geometry", "LLRLL.no_highway", "literal from blank")
+                elif (w + w).index(w, 1) == 5 and w.startswith("LLRLL"):
+                    c.cite(cid, "repetition", "same path", "coverage-notes.html", basis="LLRLL/excluded")
+                else:
+                    proof_source(c, cid, "LLRLL/Variant", "LLRLL.Variant.expanding_no_highway", "variant member")
+            elif name.startswith(("east-complete", "east-residual")):
+                c.cite(cid, "closure-digest", "archived receipt", "data/coverage/proofs/" + name,
+                       locator=src["receipt_or_batch"], access="digest-only")
+        if w == "LRLLLRRLRLL":
+            proof_source(c, cid, w, w + ".literal_no_highway", "literal from blank")
+        if w in extras:
+            path, line, decl = extras[w]
+            c.cite(cid, "archive", "recorded Lean and nanoda checks", "data/coverage/proofs/" + path,
+                   locator=line, decl=decl, access="included-record")
+
+def pilots(c):
+    # A conditional theorem is not an unconditional proof of the approach.
+    trace = "data/sweep/certificates.csv"
+    r = next(r for r in read(trace) if r["rule"] == LATE)
+    gate = c.add(LATE, "entrance", "3623949267461", "observed")
+    c.cite(gate, "simulation", "measured approach", "data/short-sweep/replication/exit/README.md",
+           repo="lcww1/turmite-field-atlas", rev="a82f3ce021d16c59711110e8c022f5f8f70f29ed",
+           access="pinned-record")
+    for key, value, name in [("least_period", r["period"], "least_translation"),
+                             ("path_onset", r["path"], "exact_path"),
+                             ("pose_onset", r["pose"], "exact_pose"),
+                             ("read_onset", r["full"], "exact_event")]:
+        cid = c.add(LATE, key, value, condition="Measured Gate at the entrance")
+        c.cite(cid, "replay", "blank replay and certificate", trace, locator=LATE)
+        c.cite(cid, "lean", "conditional on Gate", DEEP + "Results.lean", basis=gate,
+               repo=LEAN, rev=EXIT, decl="TurmiteLean.Highways.Reserve.Early." + name,
+               audit=DEEP + "upstream.log", command="bash build.sh NEW_DIRECTORY", access="pinned-source")
+
+    folder = "data/family-24/period-812/"
+    r = next(r for r in read(folder + "fixed11.csv") if r["order"] == "206")
+    w = r["rule"]
+    for key, field in zip(CLOCKS, ("path", "pose", "full")):
+        cid = c.add(w, key + "_onset", r[field])
+        c.cite(cid, "replay", "order 206 onset", folder + "fixed11.csv",
+               locator="order 206", command="python3 tools/verify_period812.py")
+    for key, field, decl in [("entrance", "certified_from", "transferred"),
+                             ("least_period", "period", "least")]:
+        cid = c.add(w, key, r[field])
+        c.cite(cid, "lean", "order 206 witness from blank", folder + "Order206.lean",
+               decl="Order206." + decl, command="See PERIOD812.md#reproduction",
+               audit=folder + "Order206.txt")
+
+    file = "data/fixtures/p14784-near-miss/fixture.json"
+    fixture = json.loads((ROOT / file).read_text())
+    for key in ("first_wrong_read", "first_different_turn", "first_different_position"):
+        cid = c.add(fixture["rule"], key, fixture["expected"][key], start="paired finite boards",
+                    condition="offset from each recorded entry")
+        c.cite(cid, "negative-control", "13 departures only", file,
+               command="python3 data/fixtures/p14784-near-miss/verify.py --trace")
+
+
+def products():
+    c = Catalogue()
+    data = read("data/coverage/rules.csv")
+    atlas = {r["rule"]: r for r in read("data/highways.csv")}
+    proofs, roster, extras = defaultdict(list), defaultdict(list), {}
+    for index, item in enumerate(json.loads((ROOT / "data/proof-records.json").read_text()), 1):
+        proofs[item["rule"]].append((index, item))
+    for r in read("data/coverage/evidence/non-highway-roster.csv"):
+        roster[r["rule"]].append(r)
+    for path, key in [("remaining-squares/certification.csv", "atlas_rule"), ("phase-hunt/circuits.csv", "rule")]:
+        for i, r in enumerate(read("data/coverage/proofs/" + path), 2):
+            extras[r[key]] = path, i, r.get("theorem", "")
+    cards = {}
+    for number, r in enumerate(data, 2):
+        w, status = r["rule"], r["status"]
+        if status in ("report", "finite"):
+            cid = c.add(w, "inventory", status, "recorded", "reviewed searches only")
+            c.cite(cid, "inventory", "finite observations", "data/coverage/rules.csv", locator=number)
+        elif status == "excluded":
+            cid = c.add(w, "excluded", r["exclusion"], "no translated tail")
+            exclusions(c, r, cid, roster, extras)
+        else:
+            cid = c.add(w, "highway", " ".join(r[k] for k in ("period", "dx", "dy")), "period dx dy")
+            if status == "atlas":
+                entry = atlas[w]
+                cards[entry["page"]] = plate(c, entry, cid, proofs)
+            if status == "repetition":
+                c.cite(cid, "repetition", "head path only", "coverage-notes.html",
+                       basis=r["proof_basis"] + "/highway")
+            if status == "external" and not r["mc_certificate_line"]:
+                c.cite(cid, "external-certificate", "field study", "data/coverage/evidence/field-highways.csv",
+                       locator=w, access="included-record")
+            if r["mc_certificate_line"]:
+                c.cite(cid, "external-certificate", "McNamara propagation certificate",
+                       "data/coverage/evidence/mcnamara.csv", locator=r["mc_certificate_line"],
+                       audit="data/coverage/evidence/sources.json", access="included-record")
+            if r["replay_ref"]:
+                name, line = r["replay_ref"].split(":")
+                path = ("data/shape-review/" if name.endswith(".gz") else "data/") + name
+                c.cite(cid, "archived-replay", "blank propagation", path, locator=line, access="included-record")
+    pilots(c)
+    c.validate()
+    if len(cards) != len(atlas) or len(data) != len({r["rule"] for r in data}):
+        raise ValueError("Duplicate rule or card")
+    cards["data/claims.csv"] = table(CLAIMS, c.claims.values())
+    cards["data/evidence.csv"] = table(EVIDENCE, c.records)
+    return cards
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true")
+    args = parser.parse_args()
+    files = products()
+    for name, text in files.items():
+        target = ROOT / name
+        if target.exists() and target.read_bytes() == text.encode():
+            continue
+        if args.check:
+            raise SystemExit(f"Evidence differs at {name}")
+        target.write_bytes(text.encode())
+    print(f"Checked {len(files) - 2:,} rule cards and both claim tables.")
+
+
+if __name__ == "__main__":
+    main()

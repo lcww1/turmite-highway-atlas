@@ -17,3 +17,17 @@
 **Drawing and traversal.** 116 edges per shortest spatial repeat. The earlier replay of LLRRRLRR matches the drawing with a different order. [Comparison source](https://github.com/lcww1/turmite-highway-atlas/blob/v1.27.0/data/sweep/certificates.csv#L4) [Evidence and scope](../../SOURCES.md#the-224-sixteen-letter-drawings)
 
 The propagation check holds at move 53,924 and again at full onset. No proper divisor preserves the headings. [Physical trace](../../data/traces/LLLLLLLRRLLRRLRL.csv) · [Onset window and numbered turns](../../data/sixteen/evidence.zip) · [Verification](../../METHODS.md#the-224-sixteen-letter-drawings)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LLLLLLLRRLLRRLRL/highway`, `LLLLLLLRRLLRRLRL/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LLLLLLLRRLLRRLRL` in the evidence tables.
+
+`python3 tools/evidence.py LLLLLLLRRLLRRLRL`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LLLLLLLRRLLRRLRL.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LLLLLLLRRLLRRLRL 3172 -10 10 34328
+```
+<!-- /claim-evidence -->

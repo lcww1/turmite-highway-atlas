@@ -17,3 +17,17 @@
 **Drawing and traversal.** 99 edges per shortest spatial repeat. McNamara’s published cycle for RLRLLLRLLL matches both drawing and order. [Comparison source](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv#L561)
 
 [Physical trace](../../data/traces/LRLRRRLRRR.csv) · [Onset window](../../data/ten/LRLRRRLRRR/window.csv) · [Verification](../../METHODS.md#eight-shorter-drawings) · [Sources](../../SOURCES.md#eight-shorter-drawings)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LRLRRRLRRR/highway`, `LRLRRRLRRR/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LRLRRRLRRR` in the evidence tables.
+
+`python3 tools/evidence.py LRLRRRLRRR`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LRLRRRLRRR.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LRLRRRLRRR 362 1 3 643494214
+```
+<!-- /claim-evidence -->

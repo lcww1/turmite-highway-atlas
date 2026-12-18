@@ -20,3 +20,17 @@ Every 732 moves the head advances two cells east and two south. The first full e
 **Proof.** The blank replay tests propagation at move 150,000,000, reverses to the last failed comparisons and certifies the first full event. [Physical trace](../../data/traces/LLLLLLLLLLLLRL.csv) · [Certificate](../../data/single-right/certificate.json) · [Methods](../../METHODS.md#one-right-turn-in-the-rule) · [Review scope](../../SOURCES.md#one-right-turn-in-the-rule)
 
 [Open the illustrated record](https://lcww1.github.io/turmite-highway-atlas/#LLLLLLLLLLLLRL) · [Check coverage for this word](https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLLLLLLLLLLLRL)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LLLLLLLLLLLLRL/highway`, `LLLLLLLLLLLLRL/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LLLLLLLLLLLLRL` in the evidence tables.
+
+`python3 tools/evidence.py LLLLLLLLLLLLRL`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LLLLLLLLLLLLRL.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LLLLLLLLLLLLRL 732 2 -2 149068554
+```
+<!-- /claim-evidence -->

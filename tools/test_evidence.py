@@ -1,0 +1,76 @@
+"""Regression tests for claim boundaries and generated publication counts."""
+import csv
+import unittest
+from collections import defaultdict
+from pathlib import Path
+from unittest.mock import patch
+
+from build_coverage import products
+from build_claims import Catalogue
+from coverage_summary import ROOT, read
+from verify_two import blank_walk, forward_ray_check
+
+
+class EvidenceTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.claims = {row["claim_id"]: row for row in read("data/claims.csv")}
+        cls.evidence = defaultdict(list)
+        with (ROOT / "data/evidence.csv").open(newline="") as stream:
+            for r in csv.DictReader(stream):
+                cls.evidence[r["claim_id"]].append(r)
+
+    def test_overlap(self):
+        self.assertEqual(self.claims.keys(), self.evidence.keys())
+        methods = {r["method"] for r in self.evidence["LLLLRRLLR/highway"]}
+        self.assertTrue({"archived-replay", "external-certificate"} <= methods)
+        methods = {r["scope"] for r in self.evidence["LLRLLRLRRRRRLR/highway"]}
+        self.assertTrue({"Prefix theorem", "Survey certificate"} <= methods)
+
+    def test_scope(self):
+        def has_lean(claim):
+            return any(r["method"] == "lean" for r in self.evidence[claim])
+        self.assertTrue(has_lean("LLRLLR/read_onset"))
+        self.assertFalse(has_lean("LLRLLR/pose_onset"))
+        self.assertTrue(has_lean("LLRR/excluded"))
+        self.assertFalse(has_lean("LRRLRLLR/entrance"))
+        rule = next(r["rule"] for r in read("data/family-24/period-812/fixed11.csv") if r["order"] == "206")
+        self.assertEqual(self.claims[rule + "/entrance"]["value"], "61965")
+        self.assertTrue(has_lean(rule + "/entrance"))
+        self.assertFalse(has_lean(rule + "/read_onset"))
+        self.assertEqual(self.claims[rule + "/read_onset"]["value"], "61718")
+        gate = [r["basis_claim_id"] for r in self.evidence["LRRLRLLR/read_onset"] if r["method"] == "lean"]
+        self.assertEqual(gate, ["LRRLRLLR/entrance"])
+        self.assertEqual([self.claims["LRRRLLLRLR/" + k]["value"] for k in
+                          ("first_wrong_read", "first_different_turn", "first_different_position")],
+                         ["0", "12", "13"])
+
+    def test_rejects_bad_entrance(self):
+        self.assertEqual(forward_ray_check(*blank_walk("LLRLLR", 54)), "ray mismatch")
+        self.assertEqual(forward_ray_check(*blank_walk("LLRLLR", 55)), "ok")
+
+    def test_rejects_unknown_dependency(self):
+        c = Catalogue()
+        cid = c.add("LLR", "highway", "18 -1 -1")
+        c.cite(cid, "repetition", "path", "coverage-notes.html", basis="absent")
+        with self.assertRaisesRegex(ValueError, "Bad dependency"):
+            c.validate()
+
+    def test_count_drift(self):
+        # Simulate a one-word error without touching any tracked files.
+        rows = read("data/coverage/rules.csv")
+        for row in rows:
+            row["length"] = int(row["length"])
+        notes = ROOT / "coverage-notes.html"
+        original = notes.read_text()
+        # Derive the expected count independently of the displayed text.
+        outside = sum(r["status"] in {"external", "replay", "repetition"} for r in rows)
+        wrong = original.replace(f"other {outside:,}", f"other {outside-1:,}")
+        self.assertNotEqual(wrong, original)
+        original_read = Path.read_text
+        with patch.object(Path, "read_text", lambda p, **kw: wrong if p == notes else original_read(p, **kw)):
+            self.assertEqual(products(rows)["coverage-notes.html"], original)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,314 @@
+[
+  {
+    "word": "LLRLL",
+    "time": 2108,
+    "head": [
+      -4,
+      8,
+      0,
+      1
+    ],
+    "nonzero_cells": 239,
+    "turmitecore_sha256": "0d37df119e90a5cc75c0943fef9f8cef22d400fd428dd56140918123c2486059",
+    "golly_sha256": "8c0df349412ce4db7ee7fb062c6716a3eb4e4bd9dac6b19fc8d2b67d72812b04"
+  },
+  {
+    "word": "LLRLL",
+    "time": 2607,
+    "head": [
+      12,
+      7,
+      1,
+      1
+    ],
+    "nonzero_cells": 322,
+    "turmitecore_sha256": "8ebd5d121422c8b4f38ac5fcab6839bfbb24b534df3b29addbc94202453f11f0",
+    "golly_sha256": "c6d7db5ddc9360d76769e7d9d44466ec9b7125a75aa59fce3428bc3164b73dc2"
+  },
+  {
+    "word": "LLRLL",
+    "time": 78543,
+    "head": [
+      60,
+      55,
+      1,
+      1
+    ],
+    "nonzero_cells": 13090,
+    "turmitecore_sha256": "8e45fa1f9a0db549d1cb2ab354950542db1cefab00b08c5d6550aed066e6f2c0",
+    "golly_sha256": "ef402decfcd31cc74f9f64ad1fa82b5a6386989fd09856b70a5b49fbff082f9e"
+  },
+  {
+    "word": "LLRLLLLRLL",
+    "time": 2108,
+    "head": [
+      -4,
+      8,
+      0,
+      1
+    ],
+    "nonzero_cells": 281,
+    "turmitecore_sha256": "3d05a5eebb6e3f78fb195fbe46944bf8f8a1538cab45b233793a9a4dc3abb76e",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRLL",
+    "time": 2607,
+    "head": [
+      12,
+      7,
+      1,
+      1
+    ],
+    "nonzero_cells": 371,
+    "turmitecore_sha256": "c7f9babb90e586047f0a0275ce1a421b216786e385dc77a18f164a3337f17e3e",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRLL",
+    "time": 78543,
+    "head": [
+      60,
+      55,
+      1,
+      1
+    ],
+    "nonzero_cells": 13331,
+    "turmitecore_sha256": "bab563c4d6959ecaa83525ee7171f0e6e4221277a8181e399b1d995a96ce8daa",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRLLLLRLL",
+    "time": 2108,
+    "head": [
+      -4,
+      8,
+      0,
+      1
+    ],
+    "nonzero_cells": 287,
+    "turmitecore_sha256": "9025198a8717e5609c7bc06375256e49ef7709a09c97683028279faf443ac858",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRLLLLRLL",
+    "time": 2607,
+    "head": [
+      12,
+      7,
+      1,
+      1
+    ],
+    "nonzero_cells": 377,
+    "turmitecore_sha256": "9e12b46a3e65dc69f284ecd37c9eb9029262786ef9abb3d001e38644e1b90da3",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRLLLLRLL",
+    "time": 78543,
+    "head": [
+      60,
+      55,
+      1,
+      1
+    ],
+    "nonzero_cells": 13337,
+    "turmitecore_sha256": "c592a06c686a8908b4b62401eb2b3e60190f5d37caa7ce80f878785622bdf918",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRRLLRL",
+    "time": 888,
+    "head": [
+      -2,
+      6,
+      0,
+      1
+    ],
+    "nonzero_cells": 169,
+    "turmitecore_sha256": "bc223b637926c4b45f8e2d416786875f1e0388b34fc16597aab6d8b750565c0e",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRRLLRL",
+    "time": 2035,
+    "head": [
+      12,
+      5,
+      1,
+      1
+    ],
+    "nonzero_cells": 380,
+    "turmitecore_sha256": "28b49cb0653dabc923de01370f439870224ecceb7fd54c68d7c4ec58ca687afd",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRRLLRL",
+    "time": 77971,
+    "head": [
+      60,
+      53,
+      1,
+      1
+    ],
+    "nonzero_cells": 13340,
+    "turmitecore_sha256": "f4112fd5069a8e7fd967951fa7cd78e58f3f2678d7c6a62112c8ed71a1f591de",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRRLLRLLLR",
+    "time": 888,
+    "head": [
+      -2,
+      6,
+      0,
+      1
+    ],
+    "nonzero_cells": 170,
+    "turmitecore_sha256": "a98a3b312df137583b7a18c19dd4957951a3f202e4b1e71539f8550323bef338",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRRLLRLLLR",
+    "time": 2035,
+    "head": [
+      12,
+      5,
+      1,
+      1
+    ],
+    "nonzero_cells": 381,
+    "turmitecore_sha256": "657f1b27fe05422a9d00918adeee572d36e2fa23d03e72c6ed0df3ae8ea3275c",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRRLLRLLLR",
+    "time": 77971,
+    "head": [
+      60,
+      53,
+      1,
+      1
+    ],
+    "nonzero_cells": 13341,
+    "turmitecore_sha256": "41bea588b8d0eba85bd4206a9effb3d54b778602e15a702505aeea82f3d784ae",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRRLRRLLRR",
+    "time": 896,
+    "head": [
+      -2,
+      6,
+      0,
+      1
+    ],
+    "nonzero_cells": 168,
+    "turmitecore_sha256": "ad72972a3c519412d7ae56fb498d29d762d9f9c933148d88547e1d4e787a1c04",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRRLRRLLRR",
+    "time": 2043,
+    "head": [
+      12,
+      5,
+      1,
+      1
+    ],
+    "nonzero_cells": 379,
+    "turmitecore_sha256": "f0c7c8a3c050bedac92010cb5504a0029f4ea18085893e81d64e3e6b61195b6f",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRRLRRLLRR",
+    "time": 77979,
+    "head": [
+      60,
+      53,
+      1,
+      1
+    ],
+    "nonzero_cells": 13339,
+    "turmitecore_sha256": "cbe36e510c65cd0716143d77375050b1d3cec5d66488a5410cc1793044dfc94d",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRRLRRLRLR",
+    "time": 928,
+    "head": [
+      -2,
+      6,
+      0,
+      1
+    ],
+    "nonzero_cells": 169,
+    "turmitecore_sha256": "82245c70031be7135352e96dc0ba53fb91ba5576620d62e236f2700485f304b4",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRRLRRLRLR",
+    "time": 2075,
+    "head": [
+      12,
+      5,
+      1,
+      1
+    ],
+    "nonzero_cells": 380,
+    "turmitecore_sha256": "ff1088da809173cd916dea5b9efab2adc2b76353ed814de01b04276fa843b0d6",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRRLRRLRLR",
+    "time": 78011,
+    "head": [
+      60,
+      53,
+      1,
+      1
+    ],
+    "nonzero_cells": 13340,
+    "turmitecore_sha256": "2df42a93957c29cb678e68b16c8949c51d397fd89aad1d8d6dcf98ba9736e98e",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRRRRLLRLR",
+    "time": 1036,
+    "head": [
+      -2,
+      6,
+      0,
+      1
+    ],
+    "nonzero_cells": 170,
+    "turmitecore_sha256": "79e2dbd3bdcff76930c7fcbe0cdcdea285a19ea684b95ca58eb54231696c6930",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRRRRLLRLR",
+    "time": 2183,
+    "head": [
+      12,
+      5,
+      1,
+      1
+    ],
+    "nonzero_cells": 381,
+    "turmitecore_sha256": "68d6fd1e5311661e105325bcb3d9e38f942047848473282cff8f987b170e6b5a",
+    "golly_sha256": null
+  },
+  {
+    "word": "LLRLLLLRRRRLLRLR",
+    "time": 78119,
+    "head": [
+      60,
+      53,
+      1,
+      1
+    ],
+    "nonzero_cells": 13341,
+    "turmitecore_sha256": "88edb7ddc6ac0428fe8c8e1f166f9f37205667c251be24aebe74d694f37187da",
+    "golly_sha256": null
+  }
+]

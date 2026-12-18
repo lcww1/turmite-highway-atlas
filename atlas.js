@@ -106,6 +106,8 @@ function showRule(word) {
     if (["LLRRLLRRRLRL", "LLRLRRLRLLRL"].includes(word)) {
         el("proof-note").append(" ", link("https://github.com/lcww1/turmite-highway-atlas/pull/1", "Tim McNamara (timClicks) contributed this card, its onset measurements, illustration and trace."));
     }
+    el("proof-note").append(" ", link(sourceRepo + "rules/" + String(word.length).padStart(2, "0") +
+        "/" + word + ".md#check-the-evidence", "Check the evidence for " + word));
 }
 const sweepRules = new Set(["LRRLRLLR", "LRLRL", "LRRLR", "LRRLRRRL", "LLRRRLRR", "LLLLRLLLLLR", "LLLRLLLLRLL", "LLRLRRLRLRR"]);
 function renderList() {

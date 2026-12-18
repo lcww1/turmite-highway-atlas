@@ -1,0 +1,29 @@
+name: Check atlas evidence
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  ledger:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Reproduce a highway and a failed entry
+        run: |
+          python3 tools/verify_two.py .
+          python3 data/fixtures/p14784-near-miss/verify.py --trace
+          c++ -std=c++17 -O3 tools/replay.cpp -o "$RUNNER_TEMP/replay"
+          "$RUNNER_TEMP/replay" LLRLLR 18 -1 -1 55 > "$RUNNER_TEMP/trace.csv"
+          diff -u data/traces/LLRLLR.csv "$RUNNER_TEMP/trace.csv"
+          if "$RUNNER_TEMP/replay" LLRLLR 18 -1 -1 54; then exit 1; fi
+      - name: Check published counts, evidence, claims and links
+        run: |
+          python3 tools/build_coverage.py --check
+          python3 tools/build_claims.py --check
+          python3 tools/verify_exclusions.py
+          python3 tools/test_evidence.py
+          python3 tools/verify.py
+          python3 tools/check_navigation.py
+          git diff --exit-code

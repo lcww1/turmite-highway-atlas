@@ -20,3 +20,17 @@ Every 564 moves the ant travels four cells west and four north. The plate starts
 **Proof.** The blank replay checks propagation at move 9,528,889,344, works backwards to the last failed comparisons and certifies the first full event. [Physical trace](../../data/traces/LRRRLRRL.csv) · [Certificate](../../data/period-564/certificate.json) · [Reproduction](../../METHODS.md#the-80-edge-drawing)
 
 [Open the illustrated record](https://lcww1.github.io/turmite-highway-atlas/#LRRRLRRL) · [Check coverage for this word](https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRRRLRRL)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LRRRLRRL/highway`, `LRRRLRRL/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LRRRLRRL` in the evidence tables.
+
+`python3 tools/evidence.py LRRRLRRL`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LRRRLRRL.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LRRRLRRL 564 -4 4 9528886481
+```
+<!-- /claim-evidence -->

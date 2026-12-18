@@ -18,3 +18,17 @@ Every 1,440 moves the ant advances **(+6, +6)** in (east, north) coordinates. Th
 **Proof.** Survey certificate. The first full event above passes the forward-ray check from a blank replay. [Proof records](../../data/proof-records.json) · [Verification method](../../METHODS.md) · [Every departure of one period](../../data/traces/LLLRLLRRLRLLLRLR.csv)
 
 [Open this rule in the atlas](https://lcww1.github.io/turmite-highway-atlas/#LLLRLLRRLRLLLRLR) · [Browse the catalogue](../../catalogue/)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LLLRLLRRLRLLLRLR/highway`, `LLLRLLRRLRLLLRLR/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LLLRLLRRLRLLLRLR` in the evidence tables.
+
+`python3 tools/evidence.py LLLRLLRRLRLLLRLR`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LLLRLLRRLRLLLRLR.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LLLRLLRRLRLLLRLR 1440 6 6 827033190
+```
+<!-- /claim-evidence -->

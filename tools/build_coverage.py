@@ -2,6 +2,7 @@
 import argparse
 from hashlib import sha256
 from atlas_navigation import mast, foot
+from coverage_summary import pages
 import csv
 import gzip
 import io
@@ -307,8 +308,9 @@ def products(rows):
         return "<tr><th scope=\"row\">" + str(r["length"]) + "</th>" + "".join(f"<td>{v:,}</td>" for k, v in r.items() if k != "length") + "</tr>"
     template = (ROOT / "tools/coverage-template.html").read_text()
     template = template.replace("<!-- MAST -->", mast("Coverage")).replace("<!-- FOOT -->", foot())
-    files["coverage.html"] = template.replace("<!-- LENGTH_ROWS -->", "\n".join(map(render_row, counts[:-1]))).replace(
+    template = template.replace("<!-- LENGTH_ROWS -->", "\n".join(map(render_row, counts[:-1]))).replace(
         "<!-- TOTAL_ROW -->", render_row(counts[-1]))
+    files.update(pages(rows, counts, template))
     return files
 
 
@@ -316,6 +318,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
+    if not __debug__:
+        raise SystemExit("Run with Python assertions enabled")
     coverage = build()
     for name, content in products(coverage).items():
         path = ROOT / name

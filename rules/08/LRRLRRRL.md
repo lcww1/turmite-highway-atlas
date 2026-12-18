@@ -17,3 +17,17 @@
 **Drawing and traversal.** 52 edges per shortest spatial repeat. The v1.21.0 replay records this drawing and order. Historical priority remains open.
 
 [Physical trace](../../data/traces/LRRLRRRL.csv) · [Field Atlas follow-up](https://lcww1.github.io/turmite-highway-atlas/sweep.html#LRRLRRRL) · [Verification](../../METHODS.md#eight-shorter-drawings) · [Sources](../../SOURCES.md#eight-shorter-drawings)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LRRLRRRL/highway`, `LRRLRRRL/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LRRLRRRL` in the evidence tables.
+
+`python3 tools/evidence.py LRRLRRRL`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LRRLRRRL.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LRRLRRRL 188 -2 2 284915644006
+```
+<!-- /claim-evidence -->

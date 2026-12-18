@@ -182,6 +182,13 @@ def extract(research, output):
         windows.append((a["rule"], "baseline", a["start"], a["detector_fully_primed_after"], a["end"], a["period_ceiling"]))
     write(output / "extended-period-windows.csv", "rule phase start reliable_from end max_period", sorted(set(windows)))
 
+    exclusions = collect_exclusions(proofs, register)
+    write(output / "non-highway-roster.csv", "rule family source source_line receipt_or_batch", sorted(set(exclusions)))
+    (output / "sources.json").write_text(json.dumps(source_files, indent=2, sort_keys=True) + "\n")
+
+
+def collect_exclusions(proofs, register):
+    """Use the same extraction for a research archive or a standalone checkout."""
     exclusions = []
     def roster(name, field_name, family, keep=None, id_field=None):
         path = register(proofs / name, "proofs/" + name)
@@ -206,8 +213,7 @@ def extract(research, output):
     for a in json.loads(register(proofs / name, "proofs/" + name).read_text()):
         exclusions.append((a["word"], "east square", name, "", closure_digest))
     register(proofs / "llrll-captures/README.txt", "proofs/llrll-captures/README.txt")
-    write(output / "non-highway-roster.csv", "rule family source source_line receipt_or_batch", sorted(set(exclusions)))
-    (output / "sources.json").write_text(json.dumps(source_files, indent=2, sort_keys=True) + "\n")
+    return exclusions
 
 
 if __name__ == "__main__":

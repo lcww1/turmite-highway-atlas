@@ -17,3 +17,17 @@
 **Drawing and traversal.** 66 edges per shortest spatial repeat. Volunteer 74,292,971 on decompressed line 96 matches the drawing with a different order. [Comparison source](https://github.com/lcww1/turmite-highway-atlas/blob/v1.32.0/data/shape-review/volunteer-replays.csv.gz)
 
 [Physical trace](../../data/traces/LLLRLLRLLR.csv) · [Onset window](../../data/ten/LLLRLLRLLR/window.csv) · [Verification](../../METHODS.md#eight-shorter-drawings) · [Sources](../../SOURCES.md#eight-shorter-drawings)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LLLRLLRLLR/highway`, `LLLRLLRLLR/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LLLRLLRLLR` in the evidence tables.
+
+`python3 tools/evidence.py LLLRLLRLLR`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LLLRLLRLLR.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LLLRLLRLLR 288 -2 -2 59167953627
+```
+<!-- /claim-evidence -->

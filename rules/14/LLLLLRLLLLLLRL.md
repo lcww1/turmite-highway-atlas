@@ -20,3 +20,17 @@ Every 340 moves the head advances two cells east and two north. This plate start
 **Proof.** A blank replay checks the translated forward rays, the last failed comparisons and the least period. [Physical trace](../../data/traces/LLLLLRLLLLLLRL.csv) · [Certificate and independent checks](../../data/period-340/certificate.json) · [Reproduction](../../METHODS.md#the-period-340-highway)
 
 [Open the illustrated record](https://lcww1.github.io/turmite-highway-atlas/#LLLLLRLLLLLLRL) · [Check coverage for this word](https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLLLLRLLLLLLRL)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LLLLLRLLLLLLRL/highway`, `LLLLLRLLLLLLRL/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LLLLLRLLLLLLRL` in the evidence tables.
+
+`python3 tools/evidence.py LLLLLRLLLLLLRL`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LLLLLRLLLLLLRL.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LLLLLRLLLLLLRL 340 2 2 2380779272
+```
+<!-- /claim-evidence -->

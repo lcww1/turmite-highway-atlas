@@ -3,16 +3,16 @@
 <title>Rule coverage · Turmite Highway Atlas</title>
 <meta name="description" content="Highway proofs, reports, exclusions and search horizons for every L-first blank-start rule of lengths one through sixteen.">
 <link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="coverage.css">
-<script defer src="data/coverage/fields.js"></script><script defer src="data/coverage/references.js?v=replication"></script><script defer src="coverage.js?v=advance16"></script><link rel="stylesheet" href="navigation.css"></head>
+<script defer src="data/coverage/fields.js"></script><script defer src="data/coverage/references.js?v=replication"></script><script defer src="coverage.js?v=proofs1"></script><link rel="stylesheet" href="navigation.css"></head>
 <body><!-- MAST -->
 <main id="main" class="wrap coverage"><h1>Rule coverage</h1>
-<p>Every word of 1–16 letters beginning with L has a record here. These 65,535 words start with one ant facing north on a blank grid. Each spelling counts once. A proof of a highway establishes that the path eventually repeats forever with a fixed nonzero shift.</p>
-<p><strong>8,478 proved highways</strong> include 3,994 illustrated rules. Another <strong>3,774 words</strong> have proofs ruling out a highway. All reports in this inventory have proofs. Finite searches leave 53,283 words open.</p>
+<p>Every word of 1–16 letters beginning with L has a record here. These {{rules}} words start with one ant facing north on a blank grid. Each spelling counts once. A proof of a highway establishes that the path eventually repeats forever with a fixed nonzero shift.</p>
+<p><strong>{{highways}} proved highways</strong> include {{atlas}} illustrated rules. Another <strong>{{excluded}} words</strong> have proofs ruling out a highway. Reports awaiting proof account for {{report}} entries. Finite searches leave {{finite}} words open.</p>
 <p id="jump" hidden><a href="#lookup">Look up a word</a> · <a href="#browse-rules">Filter by length or evidence</a> · <a href="coverage-notes.html">Read the evidence guide</a></p>
 <details class="updates"><summary>Proof sheets and recent changes</summary>
 <p>The <a href="sweep-results.html#prefix">prefix study</a> settled 32 previously open starts. One reaches a highway of period 232 and 31 grow without translating. The <a href="#LLRLRRLLL">nine-letter triangle</a> has a proof in Lean.</p>
-<p>At length sixteen, 4,120 highways now have proofs. These include <a href="sixteen.html">2,219 report replays</a> and <a href="#LRRLRLLRLRRLRLLR">the repeated spelling</a> of the <a href="sweep.html#LRRLRLLR">50th short highway</a>. There are 1,882 exclusions and 26,766 open words at this length.</p>
-<p>Through fifteen letters, 4,358 words have a proved highway, 1,892 have exclusions and 26,517 remain open. See <a href="fifteen.html">1,174 fifteen-letter replays</a>, <a href="fourteen.html">619 fourteen-letter replays</a> and <a href="thirteen.html">303 thirteen-letter replays</a>. The <a href="sweep.html">Field Atlas follow-ups</a> provide eight direct highway proofs and two by repetition through length fifteen. At these lengths the earlier seven sweep exclusions are now joined by 16 expanding paths. See the <a href="nine.html">nine-letter</a>, <a href="ten.html">ten-letter</a> and <a href="eleven.html">eleven-letter</a> replays with exact onset clocks.</p>
+<p>At length sixteen, {{last_highways}} highways now have proofs. These include <a href="sixteen.html">2,219 report replays</a> and <a href="#LRRLRLLRLRRLRLLR">the repeated spelling</a> of the <a href="sweep.html#LRRLRLLR">50th short highway</a>. There are {{last_excluded}} exclusions and {{last_finite}} open words at this length.</p>
+<p>Through fifteen letters, {{through15}} words have a proved highway, {{excluded15}} have exclusions and {{finite15}} remain open. See <a href="fifteen.html">1,174 fifteen-letter replays</a>, <a href="fourteen.html">619 fourteen-letter replays</a> and <a href="thirteen.html">303 thirteen-letter replays</a>. The <a href="sweep.html">Field Atlas follow-ups</a> provide eight direct highway proofs and two by repetition through length fifteen. At these lengths the earlier seven sweep exclusions are now joined by 16 expanding paths. See the <a href="nine.html">nine-letter</a>, <a href="ten.html">ten-letter</a> and <a href="eleven.html">eleven-letter</a> replays with exact onset clocks.</p>
 <p>The <a href="sweep.html#squares">sixteen-letter square proof</a> settles a previously open case. <a href="coverage.html#LRLLLLLLLLLLLLRL">Inspect the record</a> or <a href="sweep.html#entry">explore the separate 35-letter trials</a>.</p>
 </details>
 <section aria-labelledby="by-length"><h2 id="by-length">Evidence by rule length</h2>
@@ -22,7 +22,7 @@
 <thead><tr><th rowspan="2" scope="col">Length</th><th rowspan="2" scope="col">Rules</th><th colspan="4" scope="colgroup">Proved highway</th><th rowspan="2" scope="col">Reported<br>highway</th><th rowspan="2" scope="col">Proved<br>non-highway</th><th rowspan="2" scope="col">Finite<br>only</th></tr>
 <tr><th scope="col">Atlas plate</th><th scope="col">External<br>certificate</th><th scope="col">Archived<br>replay</th><th scope="col">Literal<br>repetition</th></tr></thead>
 <tbody><!-- LENGTH_ROWS --></tbody><tfoot><!-- TOTAL_ROW --></tfoot></table></div>
-<p class="references"><a href="data/coverage/by-length.csv">Counts by length (CSV)</a> · <a href="data/coverage/rules.csv">All 65,535 rules (CSV)</a> · <a href="coverage-notes.html">Evidence and detector limits</a></p></section>
+<p class="references"><a href="data/coverage/by-length.csv">Counts by length (CSV)</a> · <a href="data/coverage/rules.csv">All {{rules}} rules (CSV)</a> · <a href="coverage-notes.html">Evidence and detector limits</a></p></section>
 <section id="explorer" hidden aria-labelledby="lookup"><h2 id="lookup">Find a rule</h2>
 <form id="rule-form"><label>Exact L-first word <input id="word" type="search" autocomplete="off" spellcheck="false" maxlength="32" placeholder="e.g. LLRLRL"></label><button>Look up</button></form>
 <p id="feedback" role="status"></p><article id="record" hidden aria-live="polite"></article>

@@ -17,3 +17,17 @@
 **Drawing and traversal.** 32 edges per shortest spatial repeat. Tim McNamara’s published cycle for RLLRRLRLRLRR matches the drawing with a different order. [Comparison source](https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-highway-preconditions/results/seeds.tsv#L493) [Evidence and scope](../../SOURCES.md#the-72-thirteen-letter-drawings)
 
 The propagation check holds at move 270,468 and again at full onset. No proper divisor preserves the headings. [Physical trace](../../data/traces/LRRLLRLRLRLLL.csv) · [Onset window and numbered turns](../../data/thirteen/evidence.zip) · [Verification](../../METHODS.md#the-72-thirteen-letter-drawings)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LRRLLRLRLRLLL/highway`, `LRRLLRLRLRLLL/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LRRLLRLRLRLLL` in the evidence tables.
+
+`python3 tools/evidence.py LRRLLRLRLRLLL`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LRRLLRLRLRLLL.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LRRLLRLRLRLLL 132 2 2 166793
+```
+<!-- /claim-evidence -->

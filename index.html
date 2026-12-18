@@ -5,7 +5,7 @@
 <title>Turmite Highway Atlas</title>
 <meta name="description" content="Which turning rules lead to a path that repeats forever? Explore proved turmite highways, their geometry, and the evidence for every L-first rule through 16 letters.">
 <link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="navigation.css"><link rel="stylesheet" href="discovery.css">
-<script defer src="example.js"></script><script defer src="data/atlas.js?v=35"></script><script defer src="data/shape-map.js?v=34"></script><script defer src="atlas.js?v=36"></script>
+<script defer src="example.js"></script><script defer src="data/atlas.js?v=35"></script><script defer src="data/shape-map.js?v=34"></script><script defer src="atlas.js?v=37"></script>
 </head>
 <body>
 <!-- mast --><a class="skip-atlas" href="#main">Skip to content</a>
@@ -17,9 +17,10 @@
 <div class="mission">
 <p class="rubric">Generalised Langton’s ants</p>
 <h1 id="opening">When does a walk become a highway?</h1>
-<p>A turmite is an ant on a square grid. It turns left or right according to the colour underfoot, changes that colour and steps forward.</p>
-<p>A <strong>highway</strong> begins when the path repeats forever, shifting by a fixed distance and direction each time. This atlas shows which rules produce highways from a blank grid, when they start and how we know they last.</p>
-<div class="actions"><a class="primary" href="#catalogue">Browse rules <span aria-hidden="true">↓</span></a><a href="guide.html">How to read a record <span aria-hidden="true">→</span></a></div>
+<p>A turmite turns, changes the colour beneath it and takes one step. On a highway its path repeats forever with a fixed nonzero shift.</p>
+<p>How many walks can draw the same stripe? <a href="period812.html">Explore 280 turn orders</a> with a period of 812 moves on one 24-edge drawing. Each occurs from blank at every rule length from 192 onwards.</p>
+<div class="actions"><a class="primary" href="#catalogue">Browse rules ↓</a><a href="guide.html">Read a record →</a></div>
+<p><a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/VERIFICATION.md">Verify a result</a> · <a href="data/coverage/rules.csv" download>Download the ledger</a> · <a href="coverage.html#browse-rules">Find open cases</a></p></div>
 </div>
 <figure class="demo">
 <div class="plot">
@@ -72,9 +73,9 @@
 </figure>
 </section>
 <section aria-label="Ways to explore the atlas" class="routes">
-<a href="#catalogue"><span class="rubric">Rule catalogue</span><strong>3,994 illustrated rules</strong><span>Find a turning word, see its path and download the moves in one period.</span></a>
-<a href="shapes.html"><span class="rubric">Drawing index</span><strong>644 drawings</strong><span>Compare 834 ways of travelling along the edges of these repeating paths.</span></a>
-<a href="coverage.html"><span class="rubric">Rule coverage</span><strong>65,535 starting rules</strong><span>Check every L-first word up to 16 letters. The 8,478 proved highways include all the illustrated rules.</span></a>
+<a href="#catalogue"><span class="rubric">Rule catalogue</span><strong><!-- count atlas -->3,994<!-- /count --> illustrated rules</strong><span>Find a turning word, see its path and download the moves in one period.</span></a>
+<a href="shapes.html"><span class="rubric">Drawing index</span><strong><!-- count drawings -->644<!-- /count --> drawings</strong><span>Compare <!-- count orders -->834<!-- /count --> ways of travelling along the edges of these repeating paths.</span></a>
+<a href="coverage.html"><span class="rubric">Rule coverage</span><strong><!-- count rules -->65,535<!-- /count --> starting rules</strong><span>Check every L-first word up to 16 letters. The <!-- count highways -->8,478<!-- /count --> proved highways include all the illustrated rules.</span></a>
 </section>
 <section class="home-studies" aria-labelledby="study-title">
 <div class="subhead"><h2 id="study-title">Questions to explore</h2><a href="studies.html">All studies <span aria-hidden="true">→</span></a></div>
@@ -94,7 +95,7 @@
 <div class="notes"><div><h3>Rule determination</h3><strong id="prior-title"></strong><p id="prior-note"></p><p class="sources" id="prior-links"></p></div><div><h3>Highway geometry</h3><dl class="status-pair"><dt>Drawing</dt><dd id="shape-title"></dd><dt>Traversal</dt><dd id="order-title"></dd></dl><p id="shape"></p><p class="sources"><a id="shape-page">Explore this drawing and its traversals</a></p></div><div><h3>Proof and trace</h3><p id="proof-note"></p><p class="sources"><a id="trace">Download period CSV</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/METHODS.md">Check the proof</a></p></div></div>
 </section>
 <section id="catalogue" tabindex="-1"><div class="catalogue-title"><h2>Rule catalogue</h2><a href="data/highways.csv" download>Download CSV ↓</a></div>
-<p class="scope">Search the 3,994 illustrated rules. On successive visits to a cell, L means turn left and R means turn right. Select a word to open its record. The <a href="coverage.html#lookup">coverage table</a> also includes words without illustrations.</p>
+<p class="scope">Search the <!-- count atlas -->3,994<!-- /count --> illustrated rules. On successive visits to a cell, L means turn left and R means turn right. Select a word to open its record. The <a href="coverage.html#lookup">coverage table</a> also includes words without illustrations.</p>
 <div class="quick-examples">Try <a href="#LR">LR</a> · <a href="#LLRLLR">LLRLLR</a> · <a href="#LLRLRRLR">LLRLRRLR</a> · <a href="#LLRLLLLRLLRLLRRR">LLRLLLLRLLRLLRRR</a></div>
 <form id="catalogue-search"><label for="search">Find a rule</label><div class="exact">
 <input id="search" type="search" placeholder="Type part or all of an L/R word" autocomplete="off" spellcheck="false" autocapitalize="characters">

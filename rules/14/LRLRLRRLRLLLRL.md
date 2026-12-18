@@ -17,3 +17,17 @@
 **Drawing and traversal.** 299 edges per shortest spatial repeat. The v1.24.0 replay establishes this drawing and order. The comparison set supplied no separate earlier cycle for this drawing. Historical priority remains open. [Evidence and scope](../../SOURCES.md#the-111-fourteen-letter-drawings)
 
 The propagation check holds at move 42,572,470 and again at full onset. No proper divisor preserves the headings. [Physical trace](../../data/traces/LRLRLRRLRLLLRL.csv) · [Onset window and numbered turns](../../data/fourteen/evidence.zip) · [Verification](../../METHODS.md#the-111-fourteen-letter-drawings)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LRLRLRRLRLLLRL/highway`, `LRLRLRRLRLLLRL/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LRLRLRRLRLLLRL` in the evidence tables.
+
+`python3 tools/evidence.py LRLRLRRLRLLLRL`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LRLRLRRLRLLLRL.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LRLRLRRLRLLLRL 1206 3 9 42333023
+```
+<!-- /claim-evidence -->

@@ -17,3 +17,17 @@
 **Drawing and traversal.** 78 edges per shortest spatial repeat. The v1.13.0 replay records this drawing and order. Historical priority remains open. The later sixteen-letter replay of LLRLRLRRLLRRLLLL follows the same drawing with period 264. [Compare the longer walk](../../rules/16/LLRLRLRRLLRRLLLL.md)
 
 [Physical trace](../../data/traces/LLRLRLRRL.csv) · [Onset window](../../data/nine/LLRLRLRRL/window.csv) · [Verification](../../METHODS.md#eight-shorter-drawings) · [Sources](../../SOURCES.md#eight-shorter-drawings)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LLRLRLRRL/highway`, `LLRLRLRRL/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LLRLRLRRL` in the evidence tables.
+
+`python3 tools/evidence.py LLRLRLRRL`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LLRLRLRRL.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LLRLRLRRL 260 -2 -2 32293738265
+```
+<!-- /claim-evidence -->

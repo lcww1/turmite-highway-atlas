@@ -1,0 +1,28 @@
+{
+  "batch": "llrll-captures",
+  "export_sha256": "999153a4aee9908ae67217d6e890a772402482e65447434587f467d2405ef765",
+  "named_theorems": 16,
+  "roots": [
+    "TurmiteLean.Highways.LLRLL.Captures.complete_blank_matches",
+    "TurmiteLean.Highways.LLRLL.Captures.eligible_count",
+    "TurmiteLean.Highways.LLRLL.Captures.eligible_iff",
+    "TurmiteLean.Highways.LLRLL.Captures.eligible_nodup",
+    "TurmiteLean.Highways.LLRLL.Captures.recurrent_six",
+    "TurmiteLean.Highways.LLRLL.Captures.repetitions_follow_from_blank",
+    "TurmiteLean.Highways.LLRLL.Captures.required_opening",
+    "TurmiteLean.Highways.LLRLL.Variant.common_side_tiles",
+    "TurmiteLean.Highways.LLRLL.Variant.expanding_no_highway",
+    "TurmiteLean.Highways.LLRLL.Variant.first_entry",
+    "TurmiteLean.Highways.LLRLL.Variant.first_two_same_from_blank",
+    "TurmiteLean.Highways.LLRLL.Variant.never_joins_reference",
+    "TurmiteLean.Highways.LLRLL.Variant.odd_east_record",
+    "TurmiteLean.Highways.LLRLL.Variant.shared_south_and_west",
+    "TurmiteLean.Highways.LLRLL.Variant.shared_square",
+    "TurmiteLean.Highways.LLRLL.Variant.unequal_transients"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

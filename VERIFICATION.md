@@ -1,0 +1,67 @@
+# Check a claim
+
+Start in the repository root. Python 3 with its standard library suffices for the first example.
+
+```sh
+python3 tools/verify_two.py .
+python3 data/fixtures/p14784-near-miss/verify.py --trace
+```
+
+The first check replays two blank starts on a sparse board, checks the [forward rays](METHODS.md#checking-an-infinite-tail-from-finite-data), tests both trace digests and compares the actual CSV bytes. The path, pose and read clocks are 38, 39, 39 for `LLR` and 38, 39, 55 for `LLRLLR`. The latter fails at 54 despite closing in pose. The second check compares two supplied finite boards. Its first different read, turn and landing are at offsets 0, 12 and 13. This is a failed entry. It leaves later escape open.
+
+## Look up a claim
+
+```sh
+python3 tools/evidence.py LLRLLR
+python3 tools/evidence.py LRRLRLLR
+python3 tools/evidence.py order206
+python3 tools/evidence.py LRLLLRRLRLL
+```
+
+The lookup checks local evidence file hashes, displays source revisions and prints available commands. The literal word preserves the initial phase. The extra `order206` selector resolves the published 189-letter witness. Lookups never execute a command from the CSV or fetch a remote file.
+
+| Source | Unit and interpretation |
+|---|---|
+| [Ledger](data/coverage/rules.csv) | One L-first spelling through length 16. The headline status follows the [coverage rules](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html). |
+| [Claims](data/claims.csv) | A unique `claim_id` names a subject and observable. `start`, `assertion`, `value` and `assumptions` state the proposition or observation. A highway value gives the period and signed east, north displacement. Only a separate least-period claim asserts minimality in this index. |
+| [Evidence](data/evidence.csv) | Join on `claim_id`. Each row gives one method, scope and source. `basis_claim_id` links an inherited or conditional result to its prerequisite. `locator` gives a word, declaration, receipt digest, one-based CSV line including the header, or one-based JSON item. Gzip references use decompressed lines. |
+| [Provenance](data/highways.csv) | Prior reports, drawing matches and traversal matches are independent of verification method. |
+
+A blank commit means the current checkout. The SHA-256 column hashes the entire local source named by `path`. For another checkout use `repo` at `commit` and the named declaration. Audit paths resolve in that same revision. A family theorem requires matching the listed opening or member. Read its hypotheses before transferring it to a word. Commands use the named checkout and study working directory.
+
+**Availability** distinguishes included files, included records, pinned source, pinned records and digest-only dependencies. For digest-only rows the included table identifies a missing export by its digest. A missing audit path means this row supplies no separate axiom report. A blank command means no automatic rerun is specified. A finite inventory entry describes what the search recorded, without a bound on all later behaviour.
+
+## Literal replay
+
+For ordinary illustrated traces compile the C++17 checker. The three largest traces use their own compressed sheet checkers, linked on the cards. Some approaches take billions of moves.
+
+```sh
+c++ -O3 -std=c++17 tools/replay.cpp -o replay
+./replay LLRLLR 18 -1 -1 55 > period.csv
+diff -u data/traces/LLRLLR.csv period.csv
+```
+
+[replay.cpp](tools/replay.cpp) recovers the three earliest clocks and checks leastness. [walker.hpp](tools/walker.hpp) checks the physical period and forward rays. A digest verifies bytes. Only replaying the walk and checking propagation establishes the dynamical claim by this method.
+
+## Formal proofs
+
+[TurmiteLean’s revision guide](https://github.com/lcww1/turmite-lean/tree/e9352f3a74b5a93beb9fddc16df1a159bd3a9af3/studies/verification) includes the Lean 4.34.1 build and axiom commands. From a fresh copy run `python3 studies/verification/check_prefix.py`. Use `--all` for all 86 opening entries. [Check a square or strip exclusion](data/coverage/proofs/).
+
+* For [LLRLLR](rules/06/LLRLLR.md), the universal prefix theorem fixes positions, incoming headings and old symbols. Writes depend on literal length. The path and read onsets have separate Lean proofs.
+* For [LRRLRLLR](https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep/exit), the simulation supplies the entrance from blank. The theorem assumes the pose and colours in the forward rays. Area claims also require prior visitation information.
+* [Order 206](PERIOD812.md) has computational onsets of 61,360, 61,361 and 61,718. The [formal witness](data/family-24/period-812/Order206.lean) uses entrance 61,965. This example belongs to the longer-word study.
+
+## Regenerate and check the release
+
+Use Python 3.12 or later. Update `data/coverage/edition-date.txt` when the inventory changes. Run the two builders without `--check` to regenerate. The coverage builder updates the landing pages and [summary](data/coverage/summary.json). The claims builder owns the marked evidence section in every rule card. The following checks leave the checkout unchanged.
+
+```sh
+python3 -B tools/build_coverage.py --check
+python3 -B tools/build_claims.py --check
+python3 -B tools/verify_exclusions.py
+python3 -B tools/verify.py
+python3 -B tools/check_navigation.py
+python3 -B tools/test_evidence.py
+```
+
+The catalogue checker validates trace consistency, plates and prefix families. It does not repeat every long simulation. [Per-study checks](CHANGELOG.md#reproduce-a-record) cover specialised evidence. For a downloaded release, verify the ZIP against its accompanying SHA-256 file separately.

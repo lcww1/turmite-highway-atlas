@@ -18,3 +18,17 @@ Every 332 moves the head travels two cells east and two south. The full-event cy
 **Proof.** A blank-start replay checks the translated forward rays, locates the last failed position, heading and read comparisons, and checks that the heading cycle is primitive. The three spellings share this plate. Each has its own trace with the physical read state before every departure. [This literal’s 332-step trace](../../data/traces/LLLRLLLLRLLLLRL.csv) · [Certificate and independent checks](../../data/period-332/certificate.json) · [Reproduction](../../METHODS.md#the-period-332-highway)
 
 [Open the illustrated record](https://lcww1.github.io/turmite-highway-atlas/#LLLRLLLLRLLLLRL) · [Check coverage for this word](https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLLRLLLLRLLLLRL)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LLLRLLLLRLLLLRL/highway`, `LLLRLLLLRLLLLRL/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LLLRLLLLRLLLLRL` in the evidence tables.
+
+`python3 tools/evidence.py LLLRLLLLRLLLLRL`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LLLRLLLLRLLLLRL.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LLLRLLLLRLLLLRL 332 2 -2 8817704078
+```
+<!-- /claim-evidence -->

@@ -18,3 +18,17 @@ Every 220 moves the head travels two cells west and two north. At colour onset t
 **Theorem 3.** The authors construct an infinite family from prepared starts. Our check reproduces their period formula 220 + 24n. Its Figure 14 zero-link example and the blank highway have the same period and the same six symbol counts. Their cyclic read words differ. The six consecutive reads `054540` occur in the blank cycle and nowhere in the prepared cycle, even across its end.
 
 [Compare the two paths interactively](https://lcww1.github.io/turmite-highway-atlas/llrlrl.html) · [Certificate, family argument and checks](../../data/period-220/README.md) · [Shape index](https://lcww1.github.io/turmite-highway-atlas/shapes/9dd964f2fc73d04541ac.html) · [Coverage](https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLRLRL)
+
+<!-- claim-evidence -->
+## Check the evidence
+
+Find `LLRLRL/highway`, `LLRLRL/least_period` and the three onset claims by [looking up](../../VERIFICATION.md#look-up-a-claim) `LLRLRL` in the evidence tables.
+
+`python3 tools/evidence.py LLRLRL`
+
+[Blank replay](../../tools/replay.cpp) · [Forward-ray check](../../tools/walker.hpp) · [Period trace](../../data/traces/LLRLRL.csv) · [Build instructions](../../VERIFICATION.md#literal-replay)
+
+```sh
+./replay LLRLRL 220 -2 2 1076356750
+```
+<!-- /claim-evidence -->
