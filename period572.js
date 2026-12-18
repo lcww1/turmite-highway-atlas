@@ -1,6 +1,6 @@
 (() => {
     "use strict";
-    const ref=document.getElementById("lab652")?9:8;
+    const ref=document.getElementById("lab732")?10:document.getElementById("lab652")?9:8;
     const period=80*ref-68;
     const get=id=>document.getElementById(id+period);
     const data=JSON.parse(get("data").textContent);
@@ -212,31 +212,37 @@
         let note="No protected departures yet.";
         if(i){
             const k=state.path.length-1;
-            const clock=id==="actual"?" · entry at move "+fmt(comparison.clocks[i-1]):"";
+            const clock=id==="actual"&&comparison.clocks.length?" · entry at move "+fmt(comparison.clocks[i-1]):"";
             note="Inlet "+state.name+" · "+k+(k===1?" move":" moves")+clock+". Total "+fmt(state.total)+".";
         }
         field(id+"-result").textContent=note;
     }
     function displayTrips(){
-        const i=Number(trip.value);
+        const pos=Number(trip.value),i=Math.min(pos,prescribed.length-1),j=Math.min(pos,real.length-1);
         panel("ideal",prescribed,i);
-        panel("actual",real,i);
-        const a=prescribed[i].g,b=real[i].g;
+        panel("actual",real,j);
+        const a=prescribed[i].g,b=real[j].g;
         const n=[...new Set([...Object.keys(a),...Object.keys(b)])].filter(k=>a[k]!==b[k]).length;
-        const tally="Trip "+i+" of "+trip.max+" · "+(n?n+(n===1?" count differs":" counts differ"):"All counts agree");
+        const tally="Trip "+pos+" of "+trip.max+" · "+(n?n+(n===1?" count differs":" counts differ"):"All counts agree");
         field("trip-caption").textContent=tally;
         trip.setAttribute("aria-valuetext",tally);
     }
     function loadTrips(r){
         comparison=r.visits;
+        if(ref===10){
+            const code=field("alternatives").value;
+            comparison={...comparison,proposed:group.programs[code]};
+            field("alternative-proof").href=root+"Ports"+code+".lean";
+            field("compared").textContent=r.rule?"From blank":"Standard interior plan";
+        }
         const rs=comparison;
         prescribed=project(rs.proposed);
         real=project(rs.observed);
-        if(real.length!==prescribed.length)throw Error("Trip lengths differ");
+
         const f=[...rs.proposed].findIndex((s,i)=>s!==rs.observed[i]);
         firstDifference=f<0?0:f+1;
-        trip.max=real.length-1;
-        trip.value=firstDifference||Math.round(+trip.max*.7);
+        trip.max=Math.max(prescribed.length,real.length)-1;
+        trip.value=ref===10?trip.max:firstDifference||Math.round(+trip.max*.7);
         field("trip-keys").querySelector('[data-trip="compare"]').disabled=!firstDifference;
         field("trip-about").textContent="For ("+rs.split.join(", ")+"), both routes build the same target in "+trip.max+
           " trips through the region. Compare the order proved in Lean with the actual history of the selected rule.";
@@ -244,6 +250,14 @@
           "The first different inlet is at trip "+firstDifference+". "+(rs.samePairs?
           "Each inlet and exit pair occurs equally often on both sides.":
           "The pairings change. The individual inlet and exit totals still agree."):"Both inlet sequences agree throughout.";
+        if(ref===10){
+            field("trip-about").textContent="The target is ("+group.split.join(", ")+"). The selected plan uses "+trip.max+" trips and the comparison uses "+(real.length-1)+". The shorter plan stops when it finishes.";
+            field("trip-verdict").textContent="Each route takes "+fmt(real.at(-1).total)+" protected moves. "+(r.rule?"The blank orbit enters F and G nine times each.":"Both sides use prescribed returns. A blank route is still unknown.");
+        }
+        if(ref===9 && prescribed.length!==real.length){
+            field("trip-about").textContent="This blank orbit takes 99 trips. It enters F ten times and G eight times. The 97-trip plan uses each inlet eight times.";
+            field("trip-verdict").textContent="The left panel stops after trip 97. At trip 99 both routes have made "+real.at(-1).total+" interior departures and all protected counts agree.";
+        }
         if(tripURL)URL.revokeObjectURL(tripURL);
         tripURL=URL.createObjectURL(new Blob([JSON.stringify({reference:ref,rule:r.rule,ports,
             headings:compass,...rs},null,2)+"\n"],{type:"application/json"}));
@@ -259,6 +273,10 @@
         displayTrips();
     });
 
+    function tenTrips(){
+        loadTrips(group.cases[0]||{path:"plan",visits:{observed:group.programs["00"],split:group.split,clocks:[]}});
+    }
+    if(ref===10)field("alternatives").addEventListener("change",tenTrips);
     function choose(k){
         index=k;
         group=data[k];
@@ -268,7 +286,7 @@
         get("pair").textContent="("+group.d.join(", ")+") and ("+group.e.join(", ")+")";
         get("numbers").textContent=group.first+" + "+(period-group.first)+" moves · "+group.cases.length+(group.cases.length===1?" verified rule":" verified rules");
         get("build").href="realisation.html#target-"+ref+"-"+group.d.join("-");
-        select.replaceChildren(...group.cases.map(r=>new Option(r.rule.length+" letters · "+fmt(r.path)+" moves",r.path)));
+        select.replaceChildren(...group.cases.map(r=>new Option(r.rule.length+" letters · "+fmt(r.path)+" moves"+(ref===9&&r.visits.observed.length===99?" · F × 10":""),r.path)));
         select.selectedIndex=0;
         poses=[];
         let x=0,y=0,h=1;
@@ -278,12 +296,23 @@
             h=(h+(group.turns[i]==="R"?1:3))%4;
             x+=dx[h];y+=dy[h];
         }
+        if(ref===10){
+            const open=!group.cases.length;
+            for(const key of ["choices","facts","links","carry","approach"])get(key).hidden=open;
+
+            if(open){
+                get("source").textContent="Order "+index+" has a known traversal and four seeded preparations. No blank certificate has been found.";
+                tenTrips();
+                draw();
+                return;
+            }
+        }
         carry();
         showWord();
         draw();
     }
     function fromURL(){
-        const m=/^#pick-([0-9]|[1-9][0-9]|1[01][0-9])$/.exec(location.hash);
+        const m=/^#pick-([0-9]|[1-9][0-9]|1[0-8][0-9])$/.exec(location.hash);
         if(m && +m[1]<data.length){
             choose(+m[1]);
             get("lab").scrollIntoView();
@@ -309,7 +338,7 @@
     get("tail").addEventListener("input",carry);
     get("carry").hidden=false;
     get("approach").hidden=false;
-    choose(ref===9?84:66);
+    choose(ref===10?57:ref===9?84:66);
     get("lab").hidden=false;
     fromURL();
 })();

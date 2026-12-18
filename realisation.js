@@ -116,11 +116,11 @@
         const link=by("make-proof"), n=+current.n;
         const root="data/family-24/";
         if (fixed) {
-            const dir=root+((n===9||(current.earlier&&direct))?"period-652/":old?"period-412/":(extraWord||n===8)?"period-572/":"period-492/");
+            const dir=root+(n===10?"period-732/":(n===9||(current.earlier&&direct))?"period-652/":old?"period-412/":(extraWord||n===8)?"period-572/":"period-492/");
             link.href=dir+(old?current.proof55:"Small"+length+"x"+(earlier?current.earlier:extraWord?current.extra:current.direct)[1])+".lean";
             link.nextElementSibling.href=dir+(old?"fixed":"fixed"+n)+".csv";
             link.textContent="Lean proof for this word";
-        } else if (n>=6&&n<=9) {
+        } else if (n>=6&&n<=10) {
             const dir=root+"period-"+(80*n-68)+"/";
             link.href=dir+"Bound"+current.order.padStart(2,"0")+".lean";
             link.nextElementSibling.href=dir+"bounds.csv";

@@ -1,0 +1,1 @@
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Bridges.checked' does not depend on any axioms

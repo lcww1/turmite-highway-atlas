@@ -1,0 +1,3 @@
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Collar.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Collar.range' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Collar.second' depends on axioms: [propext, Classical.choice, Quot.sound]

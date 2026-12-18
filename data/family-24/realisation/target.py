@@ -98,6 +98,8 @@ DIRECT={5:(43,),6:(53,54,55),7:(64,),8:(72,73),9:(82,)}
 
 
 def direct_lengths(n,d):
+    if n==10:
+        return (88,) if lookup(n,d,88) else ()
     if n!=8:
         return DIRECT.get(n,())
     a,b,c=key(n,d)
@@ -108,6 +110,15 @@ def direct_lengths(n,d):
 
 def lookup(n,d,length=None):
     target=key(n,d)
+    if n==10:
+        folder=BASE.parent/"period-732"
+        index=(target[0]*7+target[1])*9+target[2]
+        file=folder/("fixed10.csv" if length==88 else "bounds.csv")
+        with file.open() as f:
+            r=next((q for q in csv.DictReader(f) if int(q["order"])==index),None)
+        if r:
+            s=r["rule"] if length==88 else cycle(r["rule"],int(r["B"]))
+            return s,int(r["time"]),tuple(int(r[z]) for z in "abc")
     if n in DIRECT:
         folder=BASE.parent/("period-572" if n==8 or (n==6 and length==53) else "period-492")
         index=(target[0]*(n-3)+target[1])*(n-1)+target[2]

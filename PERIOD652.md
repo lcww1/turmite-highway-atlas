@@ -1,5 +1,7 @@
 # A common length for period 572 and all 120 period-652 orders
 
+**Follow-up in v1.46.0.** [The boundary counts can change independently](PERIOD732.md). Two other 82-letter rules found in the search data below give 99 trips from blank at orders 49 and 104. The 347 selected examples in this report are unchanged.
+
 [The 70 orders at eight](https://lcww1.github.io/turmite-highway-atlas/period572.html#pick-59) · [The 120 orders at nine](https://lcww1.github.io/turmite-highway-atlas/period652.html) · [Build a word](https://lcww1.github.io/turmite-highway-atlas/realisation.html#target-9-2-2-3) · [Data and Lean proofs](data/family-24/period-652/)
 
 All 70 orders at reference length eight now have 72-letter rules from blank. All 120 at reference length nine have 82-letter rules. Together with [the earlier results](PERIOD492.md), this gives **245 out of 245** cyclic orders through reference length nine on the [24-edge drawing](FAMILY24.md).
@@ -119,7 +121,7 @@ $$
 O_E-I_F=m,\qquad O_D-I_G=2m+3.
 $$
 
-Thus conservation alone leaves two unknowns. The observed values $I_F=I_G=m+1$ give the remaining four totals in the table. Whether every possible preparation must give these same values remains open.
+Thus conservation alone leaves two unknowns. The observed values $I_F=I_G=m+1$ give the remaining four totals in the table. [Four constructions](PERIOD732.md#what-the-interior-forces) now show that these values can vary.
 
 ### What the blank histories show
 

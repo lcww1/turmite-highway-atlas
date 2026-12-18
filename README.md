@@ -140,6 +140,12 @@ All 24 pilot cases passed, including the 63,500-move highway. The other 279 pass
 
 [See all seven traces and onset clocks](https://lcww1.github.io/turmite-highway-atlas/nine.html). Each rule had a prior report by Tim McNamara. The blank-start proofs agree with all seven reported path onsets, from 1,535,478,707 to 61,403,828,133 moves. These proofs complete the known nine-letter reports, leaving 197 rules with finite evidence only at that stage. The [triangle proof](https://lcww1.github.io/turmite-highway-atlas/sweep-results.html#triangle) reduces that count to 196. [Certificates and sources](data/nine/certificates.csv) · [Reproduction](METHODS.md#nine-letter-reports)
 
+## Period 732 and the two boundary counts
+
+[All 189 orders](https://lcww1.github.io/turmite-highway-atlas/period732.html) · [Compare the four schedules](https://lcww1.github.io/turmite-highway-atlas/period732.html#boundary) · [Proofs, blank exceptions and reproduction](PERIOD732.md)
+
+At reference ten, **165 of 189** orders have primitive 88-letter witnesses from blank and proofs at every length from 174. The [gap list](data/family-24/period-732/orders.csv) identifies the 24 still open. For every reference length from five, Lean proves that two inlet counts can change independently under prescribed exterior returns. At nine, orders 49 and 104 give actual blank examples with two extra entries at F. A blank example changing G remains unknown.
+
 ## All 120 period-652 orders from blank
 
 [Compare the walks](https://lcww1.github.io/turmite-highway-atlas/period652.html) · [Eight inlets](https://lcww1.github.io/turmite-highway-atlas/period652.html#boundary) · [Mathematics and verification](PERIOD652.md)
@@ -349,4 +355,4 @@ python3 tools/build_short_highways.py --check
 python3 tools/verify_llrlrl.py --replay ./replay
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.45.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.45.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.46.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.46.0)

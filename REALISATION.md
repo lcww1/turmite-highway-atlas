@@ -1,5 +1,7 @@
 # Choosing a traversal from blank
 
+**Update in v1.46.0** — [Period 732](PERIOD732.md) extends the rule builder to 165 orders at reference ten. All 189 have finite exterior seeds. A single word can serve several different seeds.
+
 **Update in v1.45.0** — [The new study](PERIOD652.md) gives every period-572 order at 72 letters, all 120 period-652 orders at 82 letters and an explicit preparation inside the protected region.
 
 **Update in v1.44.0** — [The period-572 study](PERIOD572.md) gives all 70 orders at eight, all period-412 orders at 53 letters and a general formula for the last approach.

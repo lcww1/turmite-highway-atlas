@@ -62,12 +62,15 @@ def study(n=8):
         for r in rows("../"+section.split("/")[-1]+"/"+table):
             r["folder"]=section
             allrules.append(r)
-    visits={q['rule']:q for q in rows("../period-652/visits.csv")}
+    ten="data/family-24/period-732"
+    if n==9:
+        allrules.extend(dict(r,folder=ten)for r in rows("../period-732/extras9.csv"))
+    visits={q['rule']:q for q in rows("../period-652/visits.csv")+rows("../period-732/alternate.csv")}
     import sys
     sys.path.insert(0,str(ROOT/BASE))
     import approach
     by={}
-    for entry in rows("gates.csv")+rows("../period-652/gates.csv"):
+    for entry in rows("gates.csv")+rows("../period-652/gates.csv")+rows("../period-732/extra_gates.csv"):
         by.setdefault(entry["rule"],[]).append(entry)
     cells={r["x"]+","+r["y"]:r["variable"] for r in rows("field.csv") if r["variable"]}
     def stage(d):
@@ -106,6 +109,9 @@ def study(n=8):
     more='<a href="period652.html">Period 652</a> · ' if n==8 else ''
     files=f'<a href="{NEW}/roster{n}.csv">New records at {letters}</a>'
     if n==8:files+=f' · <a href="{BASE}/roster8.csv">Earlier examples at eight</a>'
+    if n==9:
+        files+=f' · <a href="{ten}/extras9.csv">Four exterior exceptions</a>'
+        more='<a href="period732.html">Period 732</a> · <a href="PERIOD732.md">F counterexamples</a> · '
     proof="Direct"+str(n)
     return f"""<p class="breadcrumb"><a href="studies.html#geometry">Studies</a> · <a href="family24.html">24 edges</a> · <a href="period{prior}.html">Period {prior}</a></p>
 <h1>All {total} period-{p} orders</h1>
@@ -151,6 +157,7 @@ def study(n=8):
 </section>
 <section class="sr-console boundary-study" id="boundary" hidden>
 <h2>Eight ways into the protected region</h2>
+{"" if n!=9 else '<p>Orders <a href="#pick-49">49</a> and <a href="#pick-104">104</a> each have a second rule that enters F ten times. Select it under “Rule length and path onset” to compare 99 trips with the usual 97. <a href="PERIOD732.md">Read the result</a>.</p>'}
 <p id="trip-about"></p>
 <div class="six-layout">
 <div>
@@ -169,7 +176,7 @@ def study(n=8):
 <div class="sr-lengths" id="trip-keys"><button data-trip="start">Empty</button><button data-trip="-1" aria-label="Previous trip">−1</button><button data-trip="compare">First difference</button><button data-trip="1" aria-label="Next trip">+1</button><button data-trip="end">Target</button></div>
 <p id="trip-verdict"></p>
 <p>The diagrams count departures. Letters A to H mark the inlets. The dark ring marks the first cell of the most recent trip. A trip starts when the walker enters the region and finishes when it steps out. The orange line marks the last trip, with repeated circuits drawn over each other. The prescribed order specifies where to return each time. Only the blank run includes the intervening moves outside.</p>
-<div class="six-links"><a id="trip-json" download>Download both schedules</a> · <a href="{NEW}/visits.csv">All observations</a> · <a href="{NEW}/Supply.lean">Sufficiency proof</a> · <a href="{NEW}/Lock.lean">Why late changes fail</a></div>
+<div class="six-links"><a id="trip-json" download>Download both schedules</a> · <a href="{NEW}/visits.csv">Original observations</a> · <a href="{ten}/alternate.csv">Four further observations</a> · <a href="{NEW}/Supply.lean">Sufficiency proof</a> · <a href="{NEW}/Lock.lean">Why late changes fail</a></div>
 </section>
 <section class="sr-console" id="carry{p}" hidden>
 <h2>Choose the extra turns</h2>

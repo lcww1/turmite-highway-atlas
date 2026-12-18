@@ -1,0 +1,53 @@
+// Replay full blank prefixes in local coordinates. Input fields are
+// reference, word, entrance clock, phase index, x, y and heading (NESW).
+#include <array>
+#include <cstdint>
+#include <iostream>
+#include <map>
+#include <string>
+#include <utility>
+#include <vector>
+#include <stdexcept>
+using namespace std;
+int main(){
+    int n,t,id,X,Y,H;
+    const int dx[]={0,1,0,-1},dy[]={1,0,-1,0};
+    const int side=2048;
+    string w;
+    vector<int> g(side*side);
+    vector<int> touched;
+    while(cin>>n>>w>>t>>id>>X>>Y>>H){
+        int a=id/(n-1)/(n-3),b=(id/(n-1))%(n-3),c=id%(n-1);
+        int u=dx[H],v=dy[H];
+        if(c==n-2){
+            X+=u-v;Y+=v+u;
+            t+=28*(n-2)+66+8*(a+b+c);
+        }
+        int x=-u*X-v*Y, y=v*X-u*Y, h=(5-H)%4;
+        auto index=[](int x,int y){
+            if(abs(x)>=side/2||abs(y)>=side/2)throw runtime_error("larger grid required");
+            return x+side/2+side*(y+side/2);
+        };
+        int S[2]={},L[2]={},W[2]={},R[2]={};
+        for(int i=0;i<t-12*n+21;i++){
+            int z=index(x,y);
+            if(g[z]==0)touched.push_back(z);
+            int r=w[g[z]++%w.size()]=='R';
+            if((x==0||x==1)&&y==x-5){
+                if(h%2)throw runtime_error("alignment");
+                S[x]+=(h==2);
+                R[x]+=(h==2&&r);
+                L[x]+=(h==0&&r);
+            }
+            if(h==3&&(x==-1||x==0)&&y==x-4)W[x+1]++;
+            h=(h+(r?1:3))%4;
+            x+=dx[h];y+=dy[h];
+        }
+        if(x!=2||y!=-3||h!=0)throw runtime_error("incorrect endpoint");
+        for(int j=0;j<2;j++)
+            cout<<W[j]<<' '<<g[index(j,j-5)]<<' '<<g[index(j+1,j-5)]<<' '<<S[j]<<' '<<R[j]<<' '<<L[j]<<' ';
+        cout<<'\n';
+        for(int z:touched)g[z]=0;
+        touched.clear();
+    }
+}
