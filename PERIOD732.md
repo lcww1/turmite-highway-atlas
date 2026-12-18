@@ -1,5 +1,9 @@
 # Four ways to prepare the same highway
 
+**v1.47.0** · [All 189 period-732 orders are now proved from blank](CENTRAL732.md), with a common sufficient length of 173. [Complete index](data/family-24/central-732/orders.csv) · [Length table](data/family-24/central-732/lengths.csv)
+
+The following study records the first period-732 release. Its coverage, search results and open list refer to v1.46.0.
+
 [Compare the schedules](https://lcww1.github.io/turmite-highway-atlas/period732.html#boundary) · [All 189 orders at ten](https://lcww1.github.io/turmite-highway-atlas/period732.html) · [Index and gaps](data/family-24/period-732/orders.csv) · [Reproduce the results](#reproduction)
 
 **The two inlet counts can vary independently inside the protected region.** We also found two genuine blank starts that change the count at F. Whether a blank start can change G remains open.
@@ -95,7 +99,7 @@ Orders 54 and 66 show that the four-cell test is sufficient without being necess
 
 There are $6\cdot7\cdot9=378$ ordered phases. Pairing $(a,b,c)$ with $(5-a,6-b,8-c)$ gives 189 distinct cyclic orders of least period 732. Use the smaller of $63a+9b+c$ and $377-(63a+9b+c)$ for the order number. The two blocks move the head by $(2,2)$ in the local frame.
 
-**165 orders now have blank proofs.** Every one has a primitive 88-letter witness, and every length from 174 works for all 165. The [per-order bounds](data/family-24/period-732/bounds.csv) can be smaller. A counting lower bound for a common length covering all 189 orders is 65. After 57 forced letters, seven extra letters offer only 128 possibilities. Each word selects at most one cyclic order.
+**The first search proved 165 orders from blank.** Every one has a primitive 88-letter witness, and every length from 174 works for all 165. The [per-order bounds](data/family-24/period-732/bounds.csv) can be smaller. A counting lower bound for a common length covering all 189 orders is 65. After 57 forced letters, seven extra letters offer only 128 possibilities. Each word selects at most one cyclic order.
 
 [Fixed witnesses and exact onsets](data/family-24/period-732/fixed10.csv) · [All phases of the final approaches](data/family-24/period-732/gates.csv) · [Blank trip histories](data/family-24/period-732/visits.csv) · [Build a rule](https://lcww1.github.io/turmite-highway-atlas/realisation.html#target-10-0-0-0)
 
@@ -105,7 +109,7 @@ Every selected blank record uses 109 trips. 58 use precisely the original inlet 
 
 The [plans](data/family-24/period-732/plans.csv) cover 943,718,400 distinct suffix indices. An odd multiplier permutes the 31 free bits. The CPU and Metal pilot tested the same 4,194,304 indices to 114,000 moves and agreed on 55 positive words. Subsequent blocks used disjoint intervals and exclusive deadlines of 44,000 or 52,500 moves. The [filter receipts](data/family-24/period-732/filters.csv) include the grid and count limits. All marked indices return to the CPU for exact matching. The [screen ledger](data/family-24/period-732/screen.csv) and [positive records](data/family-24/period-732/proposals.csv) retain the pilot overlap. There are 5,552 distinct positive words. A negative screen is a finite observation.
 
-**24 blank starts are open.** The missing order numbers are 12, 23, 32, 39, 40, 59, 77, 84, 86, 94, 95, 104, 111, 112, 113, 121, 129, 140, 156, 167, 175, 176, 184, 185.
+**24 blank starts were open in v1.46.0.** The missing order numbers are 12, 23, 32, 39, 40, 59, 77, 84, 86, 94, 95, 104, 111, 112, 113, 121, 129, 140, 156, 167, 175, 176, 184, 185.
 
 | Smaller of $c$ and $8-c$ | Proved | Open |
 |---:|---:|---:|
@@ -115,7 +119,7 @@ The [plans](data/family-24/period-732/plans.csv) cover 943,718,400 distinct suff
 | 3 | 24 | 18 |
 | 4 | 15 | 6 |
 
-The next search should prioritise the missing central values of $c$, try longer clocks on fresh and previously screened words, and track the exterior predecessor of G in all positive histories. A proof of a general return mechanism from a completely blank lattice remains open.
+The [subsequent search](CENTRAL732.md) covered the missing central values of $c$, tried longer clocks on fresh words and variants of earlier successes, and tracked the exterior predecessor of G in all positive histories. A proof of a general return mechanism from a completely blank lattice remains open.
 
 ## Reproduction
 

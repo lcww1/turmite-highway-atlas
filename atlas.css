@@ -340,8 +340,8 @@
 #lab732 .six-choices b:nth-child(8n+1){text-align:center}
 #lab732 .six-choices b:nth-child(10n+1){text-align:left}
 #lab732 .six-choices button{padding:3px;min-width:0;min-height:27px}
-#lab732 .six-choices button.open{border:1px dashed #8d4a24}
-#lab732 .six-choices button.open[aria-pressed="false"]{background:#fff6e9;color:#87421a}
+#lab732 .six-choices button.added{box-shadow:inset 0 -3px #c45925}
+#lab732 .six-choices button.added[aria-pressed=true]{box-shadow:inset 0 -3px #ffbd79}
 #lab732 [hidden]{display:none}
 #alternatives{max-width:100%;padding:.45em;margin-left:.4em;color:#163836;background:#fff;border:1px solid #899e98;border-radius:.4rem}
 @media(max-width:480px){#lab732 .six-choices{grid-template-columns:2.9em repeat(9,minmax(0,1fr));gap:2px}#lab732 .six-choices b{font-size:11px}#lab732 .six-choices button{padding:1px;font-size:13px}}

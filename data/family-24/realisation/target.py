@@ -99,7 +99,10 @@ DIRECT={5:(43,),6:(53,54,55),7:(64,),8:(72,73),9:(82,)}
 
 def direct_lengths(n,d):
     if n==10:
-        return (88,) if lookup(n,d,88) else ()
+        a,b,c=key(n,d)
+        with (BASE.parent/"central-732/lengths.csv").open() as f:
+            r=next(q for q in csv.DictReader(f) if int(q["order"])==(a*7+b)*9+c)
+        return tuple(map(int,r["isolated"].split()))+tuple(range(int(r["earliest_contiguous"]),int(r["width"])+1))
     if n!=8:
         return DIRECT.get(n,())
     a,b,c=key(n,d)
@@ -111,14 +114,15 @@ def direct_lengths(n,d):
 def lookup(n,d,length=None):
     target=key(n,d)
     if n==10:
-        folder=BASE.parent/"period-732"
         index=(target[0]*7+target[1])*9+target[2]
-        file=folder/("fixed10.csv" if length==88 else "bounds.csv")
-        with file.open() as f:
-            r=next((q for q in csv.DictReader(f) if int(q["order"])==index),None)
-        if r:
-            s=r["rule"] if length==88 else cycle(r["rule"],int(r["B"]))
-            return s,int(r["time"]),tuple(int(r[z]) for z in "abc")
+        with (BASE.parent/"central-732/bounds.csv").open() as f:
+            r=next(q for q in csv.DictReader(f) if int(q["order"])==index)
+        B=int(r["B"])
+        s=cycle(r["rule"],B)
+        if length==len(r["rule"]):s=r["rule"]
+        elif length is not None and 0<length<B and not repeated(s[:length]) and cycle(s[:length],B)==s:
+            s=s[:length]
+        return s,int(r["time"]),tuple(int(r[z]) for z in "abc")
     if n in DIRECT:
         folder=BASE.parent/("period-572" if n==8 or (n==6 and length==53) else "period-492")
         index=(target[0]*(n-3)+target[1])*(n-1)+target[2]
@@ -211,7 +215,7 @@ if __name__=="__main__":
         s,t,first=result
         if a.length is not None and a.length<threshold(s):
             parser.error(f"The selected construction needs at least {threshold(s)} letters."
-                         + (" Direct lengths include "+", ".join(map(str,direct_lengths(a.n,d)))+"." if a.n in DIRECT and a.search is None else ""))
+                         + (" Direct lengths include "+", ".join(map(str,direct_lengths(a.n,d)))+"." if (a.n in DIRECT or a.n==10) and a.search is None else ""))
         w=extend(s,threshold(s) if a.length is None else a.length)
         description="Direct witness." if a.length in direct_lengths(a.n,d) and a.search is None else f"Retained prefix {len(s)}."
         print(f"Length {len(w)}. {description} First split {first} at {t} moves. Least period {80*a.n-68}.")

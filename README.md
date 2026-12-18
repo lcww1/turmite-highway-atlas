@@ -140,11 +140,13 @@ All 24 pilot cases passed, including the 63,500-move highway. The other 279 pass
 
 [See all seven traces and onset clocks](https://lcww1.github.io/turmite-highway-atlas/nine.html). Each rule had a prior report by Tim McNamara. The blank-start proofs agree with all seven reported path onsets, from 1,535,478,707 to 61,403,828,133 moves. These proofs complete the known nine-letter reports, leaving 197 rules with finite evidence only at that stage. The [triangle proof](https://lcww1.github.io/turmite-highway-atlas/sweep-results.html#triangle) reduces that count to 196. [Certificates and sources](data/nine/certificates.csv) · [Reproduction](METHODS.md#nine-letter-reports)
 
-## Period 732 and the two boundary counts
+## All 189 period-732 orders from blank
 
-[All 189 orders](https://lcww1.github.io/turmite-highway-atlas/period732.html) · [Compare the four schedules](https://lcww1.github.io/turmite-highway-atlas/period732.html#boundary) · [Proofs, blank exceptions and reproduction](PERIOD732.md)
+[Explore the completed grid](https://lcww1.github.io/turmite-highway-atlas/period732.html#pick-176) · [New plates and onset clocks](CENTRAL732.md#the-last-24-orders) · [Build a rule](https://lcww1.github.io/turmite-highway-atlas/realisation.html#target-10-2-5-5) · [Reproduce the proofs](CENTRAL732.md#reproduction)
 
-At reference ten, **165 of 189** orders have primitive 88-letter witnesses from blank and proofs at every length from 174. The [gap list](data/family-24/period-732/orders.csv) identifies the 24 still open. For every reference length from five, Lean proves that two inlet counts can change independently under prescribed exterior returns. At nine, orders 49 and 104 give actual blank examples with two extra entries at F. A blank example changing G remains unknown.
+At reference ten, **every order occurs from blank at every rule length of 173 or more**. [Lean covers both starting phases](data/family-24/central-732/Direct10.lean). The final 24 orders all have central values of the third count. The selected 88-letter rules cover 172 orders. The smallest common length across all possible approaches is unknown.
+
+The [new prefix theorem](CENTRAL732.md#which-lengths-reproduce-a-given-approach) specifies exactly when two words give the same approach. Of the [two variable boundary counts](PERIOD732.md), F can change from blank at reference nine. A change at G would require a particular early arrival and a larger count at the neighbouring cell. [Order 104](CENTRAL732.md#what-a-change-at-g-would-require) shows why the arrival alone is insufficient.
 
 ## All 120 period-652 orders from blank
 
@@ -355,4 +357,4 @@ python3 tools/build_short_highways.py --check
 python3 tools/verify_llrlrl.py --replay ./replay
 ```
 
-The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.46.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.46.0)
+The atlas is browsable offline by opening `index.html`. The CSV, trace files, generated plates and Markdown rule cards are also usable individually. [Release v1.47.0](https://github.com/lcww1/turmite-highway-atlas/releases/tag/v1.47.0)

@@ -65,12 +65,13 @@ def study(n=8):
     ten="data/family-24/period-732"
     if n==9:
         allrules.extend(dict(r,folder=ten)for r in rows("../period-732/extras9.csv"))
-    visits={q['rule']:q for q in rows("../period-652/visits.csv")+rows("../period-732/alternate.csv")}
+        allrules.extend(dict(r,folder="data/family-24/central-732") for r in rows("../central-732/east9.csv"))
+    visits={q['rule']:q for q in rows("../period-652/visits.csv")+rows("../period-732/alternate.csv")+rows("../central-732/east_visits.csv")}
     import sys
     sys.path.insert(0,str(ROOT/BASE))
     import approach
     by={}
-    for entry in rows("gates.csv")+rows("../period-652/gates.csv")+rows("../period-732/extra_gates.csv"):
+    for entry in rows("gates.csv")+rows("../period-652/gates.csv")+rows("../period-732/extra_gates.csv")+rows("../central-732/east_gates.csv"):
         by.setdefault(entry["rule"],[]).append(entry)
     cells={r["x"]+","+r["y"]:r["variable"] for r in rows("field.csv") if r["variable"]}
     def stage(d):
@@ -110,7 +111,7 @@ def study(n=8):
     files=f'<a href="{NEW}/roster{n}.csv">New records at {letters}</a>'
     if n==8:files+=f' · <a href="{BASE}/roster8.csv">Earlier examples at eight</a>'
     if n==9:
-        files+=f' · <a href="{ten}/extras9.csv">Four exterior exceptions</a>'
+        files+=f' · <a href="{ten}/extras9.csv">Four exterior exceptions</a> · <a href="data/family-24/central-732/east9.csv">New 138-letter case</a>'
         more='<a href="period732.html">Period 732</a> · <a href="PERIOD732.md">F counterexamples</a> · '
     proof="Direct"+str(n)
     return f"""<p class="breadcrumb"><a href="studies.html#geometry">Studies</a> · <a href="family24.html">24 edges</a> · <a href="period{prior}.html">Period {prior}</a></p>
@@ -157,7 +158,7 @@ def study(n=8):
 </section>
 <section class="sr-console boundary-study" id="boundary" hidden>
 <h2>Eight ways into the protected region</h2>
-{"" if n!=9 else '<p>Orders <a href="#pick-49">49</a> and <a href="#pick-104">104</a> each have a second rule that enters F ten times. Select it under “Rule length and path onset” to compare 99 trips with the usual 97. <a href="PERIOD732.md">Read the result</a>.</p>'}
+{"" if n!=9 else '<p>Orders <a href="#pick-49">49</a> and <a href="#pick-104">104</a> have additional rules that enter F ten times. Select the 138-letter example for order 104 to inspect the <a href="CENTRAL732.md#what-a-change-at-g-would-require">22 visits east of the G predecessor</a>. <a href="PERIOD732.md">Read the result</a>.</p>'}
 <p id="trip-about"></p>
 <div class="six-layout">
 <div>

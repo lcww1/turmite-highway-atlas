@@ -34,10 +34,11 @@
         get("word").textContent=r.rule;
         get("source").textContent="The proof enters at ("+[r.a,r.b,r.c].join(", ")+") with physical shift ("+r.dx+", "+r.dy+"). "+
             ([r.a,r.b,r.c].join(",")!==group.d.join(",")?"The displayed first block starts "+(period-group.first)+" moves later.":"The displayed first block begins at that clock.");
+        if(ref===10)get("source").textContent+=(group.fresh?" New in v1.47.0.":"")+" This approach works at "+group.shortest+" letters and at every length from "+group.fromLength+".";
         const link=(p,s)=>'<a href="'+p+'">'+s+'</a>';
         get("links").innerHTML=[link(path+"/plate.png","Plate"),link(path+".lean","Lean proof"),
             link(path+".txt","Axioms"),link(path+"/trace.csv","Trace"),link(path+"/window.csv","Onset window"),
-            link(root+"Bound"+String(index).padStart(2,"0")+".lean","All lengths from "+group.lower)].join(" · ");
+            ref===10&&index===75?link("data/family-24/central-732/Direct10.lean","All lengths from 173"):link((ref===10?r.folder+"/":root)+"Bound"+String(index).padStart(2,"0")+".lean","All lengths from "+group.lower)].join(" · ");
         get("facts").innerHTML=[["Path onset",r.path],["Pose onset",r.pose],["Full read",r.full],["Proved from",r.time]].map(([label,num])=>'<div>'+label+'<b>'+fmt(num)+'</b></div>').join("");
         if(url)URL.revokeObjectURL(url);
         url=URL.createObjectURL(new Blob([r.rule+"\n"],{type:"text/plain"}));
@@ -338,7 +339,7 @@
     get("tail").addEventListener("input",carry);
     get("carry").hidden=false;
     get("approach").hidden=false;
-    choose(ref===10?57:ref===9?84:66);
+    choose(ref===10?176:ref===9?84:66);
     get("lab").hidden=false;
     fromURL();
 })();

@@ -1,0 +1,3 @@
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Frontier.exact_prefix' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Frontier.fork' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Frontier.prefix_free' depends on axioms: [propext, Quot.sound]

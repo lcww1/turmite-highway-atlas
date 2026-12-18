@@ -83,7 +83,7 @@ def search(raw):
     print(sum(b-a for a,b in intervals),"suffix indices checked",len(words),"positive words")
     return words
 
-def independent(tmp,rows):
+def independent(tmp,rows,folder=BASE):
     for cc,std,file,exe in [("cc","c11","check_window.c","forward"),("c++","c++17","replay.cpp","replay")]:
         subprocess.run([cc,"-O3","-DWIDE_TAPE","-std="+std,ROOT/"tools"/file,"-o",tmp/exe],check=True)
     subprocess.run(["c++","-std=c++17","-O3",LIB/"usage.cpp","-o",tmp/"usage"],check=True)
@@ -93,7 +93,7 @@ def independent(tmp,rows):
     for r,response in zip(rows,output[:-1],strict=True):
         computed=prefix_table.one(r["n"],split(r),r["rule"],r["time"],"orders732",response)
         assert all(r[k]==v for k,v in computed.items())
-        replay(r,BASE/name(r),tmp)
+        replay(r,folder/name(r),tmp)
     for n in (9,10):
         app=tmp/("sparse"+str(n))
         subprocess.run(["c++","-std=c++17","-O3",f"-DREF={n}",BASE/"edge.cpp","-o",app],check=True)
@@ -261,7 +261,7 @@ def check(blank,raw):
             assert [strings(r)for r in data if census.unusual(r)]==odd
             print(len(data),'distinct blank entrance records in the exterior census')
             independent(Path(tmp),rows)
-    print(len(fixed),"period-732 blank orders,",189-len(fixed),"open,",len(checks),"selected exterior observations,",len(mods),"Lean modules.")
+    print("v1.46.0 snapshot",len(fixed),"period-732 blank orders,",189-len(fixed),"open,",len(checks),"selected exterior observations,",len(mods),"Lean modules.")
 
 if __name__=="__main__":
     assert __debug__

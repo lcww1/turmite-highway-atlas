@@ -1,5 +1,7 @@
 # Choosing a traversal from blank
 
+**v1.47.0** · [All 189 period-732 orders are now proved from blank](CENTRAL732.md), with a common sufficient length of 173. [Complete index](data/family-24/central-732/orders.csv) · [Length table](data/family-24/central-732/lengths.csv)
+
 **Update in v1.46.0** — [Period 732](PERIOD732.md) extends the rule builder to 165 orders at reference ten. All 189 have finite exterior seeds. A single word can serve several different seeds.
 
 **Update in v1.45.0** — [The new study](PERIOD652.md) gives every period-572 order at 72 letters, all 120 period-652 orders at 82 letters and an explicit preparation inside the protected region.
