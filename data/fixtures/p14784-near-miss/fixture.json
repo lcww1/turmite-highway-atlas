@@ -1,0 +1,148 @@
+{
+  "rule": "LRRRLLLRLR",
+  "reference_period": 14784,
+  "reference_phase": 9544,
+  "axes": [
+    "east",
+    "north"
+  ],
+  "start_pose": [
+    0,
+    0,
+    "E"
+  ],
+  "reference": {
+    "entry_step": 550901068695,
+    "entry_east_north": [
+      -3920,
+      10953
+    ]
+  },
+  "near_miss": {
+    "entry_step": 553147334137,
+    "entry_east_north": [
+      -13965,
+      -4566
+    ]
+  },
+  "cell_columns": [
+    "east",
+    "north",
+    "reference_colour",
+    "near_miss_colour"
+  ],
+  "cells": [
+    [
+      0,
+      0,
+      8,
+      6
+    ],
+    [
+      0,
+      1,
+      2,
+      1
+    ],
+    [
+      1,
+      1,
+      3,
+      7
+    ],
+    [
+      1,
+      0,
+      7,
+      3
+    ],
+    [
+      1,
+      2,
+      2,
+      7
+    ],
+    [
+      2,
+      2,
+      0,
+      5
+    ],
+    [
+      2,
+      3,
+      4,
+      4
+    ],
+    [
+      1,
+      3,
+      9,
+      1
+    ],
+    [
+      1,
+      4,
+      4,
+      8
+    ],
+    [
+      0,
+      4,
+      3,
+      4
+    ]
+  ],
+  "expected": {
+    "reference_reads": [
+      8,
+      2,
+      3,
+      7,
+      9,
+      3,
+      4,
+      2,
+      0,
+      4,
+      9,
+      4,
+      3
+    ],
+    "near_miss_reads": [
+      6,
+      1,
+      7,
+      3,
+      7,
+      2,
+      8,
+      7,
+      5,
+      4,
+      1,
+      8,
+      4
+    ],
+    "first_wrong_read": 0,
+    "first_different_turn": 12,
+    "first_different_position": 13,
+    "shared_turns": "LRRRRRLRLLRL",
+    "last_shared_pose": [
+      0,
+      4,
+      "W"
+    ],
+    "reference_end_pose": [
+      0,
+      5,
+      "N"
+    ],
+    "near_miss_end_pose": [
+      0,
+      3,
+      "S"
+    ]
+  },
+  "period_sha256": "020e0418876556ecec5883194dc6ca2c68003c53dda0aa98f83d31a18c40f2f0"
+}
