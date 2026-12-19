@@ -6,6 +6,8 @@
 
 Reference length $n$ describes the template. The actual word starts with six copies of $L^{n-2}RL$ with the last three letters removed. This prefix has $6n-3$ letters. Append a shared suffix, then optionally $k$ right turns. Each seven-reference theorem proves a primitive blank-start highway for every $k \ge 0$ at every $n$ from 12 to 18, with least periods **892, 972, 1,052, 1,132, 1,212, 1,292 and 1,372** respectively.
 
+[The next study takes all twelve constructions through nineteen and tests all 128 endings of a new example at order 1,030.](PERIOD1292.md)
+
 ## The minimum for A
 
 Keep all 205 choices following the reference prefix of [Case180x1](data/family-24/period-1052/Case180x1.lean). The old construction added 35 letters. With **30** more, we now have a suffix of **235** and a reference-seventeen rule of **334** letters. All three 30-letter successes also extend to reference eighteen. The [records](data/family-24/period-1212/minimum.csv) give each full word, orientation and split. The final column links to the proof for all six references through seventeen.

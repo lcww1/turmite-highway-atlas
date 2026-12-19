@@ -1,5 +1,7 @@
 # Choosing a traversal from blank
 
+[Period 1,292](PERIOD1292.md) completes reference seventeen. All 2,912 phases occur at every rule length from 461. Twelve suffixes work through nineteen. A separate family at sixteen has seven arbitrary final letters.
+
 [Period 1,212](PERIOD1212.md) completes reference sixteen. All 2,340 phases occur at every rule length from 399. A 249-letter written suffix works at all seven references from twelve to eighteen.
 
 [Period 1,132](PERIOD1132.md) completes reference fifteen. All 1,848 phases occur at every rule length from 387. Three earlier suffixes extend through seventeen.

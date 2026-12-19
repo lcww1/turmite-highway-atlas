@@ -102,9 +102,13 @@
     "status": "Open",
     "reviewed": "2026-12-19",
     "scope": "For every reference length n ≥ 5, does each admissible cyclic order of the 29-right construction arise from some finite primitive word on a blank grid? The witness length may differ from n.",
-    "known": "All 4,459 orders at references five through sixteen have blank witnesses. At sixteen every order occurs at every length from 399. A common suffix works through eighteen. A compatible 21-turn entrance excludes the 29-turn period for every reference length from six. Reachability for arbitrary n and split remains open.",
+    "known": "All 5,915 orders at references five through seventeen have blank witnesses. At seventeen every order occurs at every length from 461. Twelve common suffixes work through nineteen. A compatible 21-turn entrance excludes the 29-turn period for every reference length from six. Reachability for arbitrary n and split remains open.",
     "resolve": "Construct a compatible approach for arbitrary n and split, or rule out every possible blank approach to a particular admissible order. Missing a deadline only excludes that search window.",
     "sources": [
+      {
+        "label": "Period 1,292 and eight references",
+        "href": "period1292.html#shared"
+      },
       {
         "label": "Period 1,212 and seven references",
         "href": "period1212.html#shared"

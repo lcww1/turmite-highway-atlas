@@ -1,0 +1,5 @@
+'MeetB028.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeetB028.primitive' depends on axioms: [propext, Quot.sound]
+'MeetB028.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeetB028.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeetB028.every' depends on axioms: [propext, Classical.choice, Quot.sound]

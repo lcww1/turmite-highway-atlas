@@ -20,6 +20,7 @@ python3 tools/evidence.py 972/389
 python3 tools/evidence.py 1052/160
 python3 tools/evidence.py 1132/610
 python3 tools/evidence.py 1212/251
+python3 tools/evidence.py 1292/14
 python3 tools/evidence.py LRLLLRRLRLL
 ```
 
@@ -55,6 +56,7 @@ diff -u data/traces/LLRLLR.csv period.csv
 * For [LLRLLR](rules/06/LLRLLR.md), the universal prefix theorem fixes positions, incoming headings and old symbols. Writes depend on literal length. The path and read onsets have separate Lean proofs.
 * [Five short exclusions](https://github.com/lcww1/turmite-lean/tree/daa78c05a96bcf2d696c5e1974a9f35bafd7d0d2/studies/short-exclusions) include four proofs from blank. For LRLRRR, the claim records the [externally verified entrance](https://github.com/lcww1/turmite-field-atlas/tree/248f9e86d25cbeaa4a79e2341a9abdb4e4a0240b/data/short-sweep/exclusions) as an assumption of the Lean proof. Exact powers inherit that assumption. Compare `python3 tools/evidence.py LRLRRR` with `python3 tools/evidence.py LLRRLRLL`.
 * For [LRRLRLLR](https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep/exit), the simulation supplies the entrance from blank. The theorem assumes the pose and colours in the forward rays. Area claims also require prior visitation information.
+* The [period-1,292 study](PERIOD1292.md) covers 1,456 orders, eight references and the seven-letter exchange experiment. Use `1292/0` through `1292/1455` or an exact spelling.
 * The [period-1,212 study](PERIOD1212.md) covers 1,170 orders, seven references and the excursion exchange theorem. Use `1212/0` through `1212/1169` or an exact spelling.
 * The [period-1,132 study](PERIOD1132.md) covers 924 orders, the six-reference constructions and the competing 21-turn family. Use `1132/0` through `1132/923` or an exact spelling.
 * The [period-1,052 study](PERIOD1052.md) covers all 715 orders and both extensions to reference sixteen. Use `1052/0` through `1052/714` or an exact spelling. Lean checks the 25-choice constructions and three competing highways. Shortest extension lengths come from separate finite searches.
@@ -82,5 +84,7 @@ The catalogue checker validates trace consistency, plates and prefix families. I
 ## Website and research archive
 
 The [website](https://lcww1.github.io/turmite-highway-atlas/) includes the static pages, their local link targets and the files used by the interactive viewers. The repository and [release ZIP](https://github.com/lcww1/turmite-highway-atlas/releases/latest) include the full research archive. Use either of those for reproduction, including search inputs, deferred branches, source code and individual Markdown rule cards.
+
+For the period-1,292 study and subsequent large studies the deployed site links to evidence files in the same Git revision using GitHub raw URLs. The ZIP keeps relative links to the local copies. A deployment can be reproduced from a tagged checkout with `GITHUB_SHA=$(git rev-parse HEAD) python3 -B tools/build_pages.py /path/to/new-directory`.
 
 The [Pages workflow](.github/workflows/pages.yml) stages a web edition below the [GitHub Pages size limit](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits). Run `python3 -B tools/build_pages.py /path/to/new-directory` from a checkout to inspect it. The builder follows links from published HTML. When adding a download built dynamically in JavaScript, include its path in [the web build](tools/build_pages.py) and check the staged site.

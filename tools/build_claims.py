@@ -416,6 +416,27 @@ def pilots(c):
                        decl=mod + "." + decl, command="See PERIOD1212.md#reproduction",
                        audit=folder + mod + ".txt")
 
+    earlier = {q["rule"] for period, names in
+               (("1132", ("sixth", "extra")), ("1212", ("fixed16", "minimum")))
+               for f in names for q in read("data/family-24/period-" + period + "/" + f + ".csv")}
+    folder = "data/family-24/period-1292/"
+    for source in ("fixed17", "eighth", "group", "extra"):
+        for r in read(folder + source + ".csv"):
+            w = r["rule"]
+            mod = ("Ref17x" + r["order"].zfill(3) if source == "fixed17" else
+                   ("Nineteen" if source == "eighth" else "Meet") + r["source"][5:])
+            scope = f"reference {r['n']}, order {r['order']}"
+            for key, field in zip(CLOCKS, ("path", "pose", "full")):
+                cid = study_claim(w, key + "_onset", r[field])
+                c.cite(cid, "replay", scope, folder + mod + "/window.csv",
+                       locator=source + ".csv, " + scope, command="python3 tools/verify_period1292.py --blank")
+            for key, field, decl in [("entrance", "certified_from", "transferred"),
+                                      ("least_period", "period", "least")]:
+                cid = study_claim(w, key, r[field])
+                c.cite(cid, "lean", scope + " from blank", folder + mod + ".lean",
+                       decl=mod + "." + decl, command="See PERIOD1292.md#reproduction",
+                       audit=folder + mod + ".txt")
+
     file = "data/fixtures/p14784-near-miss/fixture.json"
     fixture = json.loads((ROOT / file).read_text())
     for key in ("first_wrong_read", "first_different_turn", "first_different_position"):

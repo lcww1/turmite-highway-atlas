@@ -1,0 +1,5 @@
+'NineteenA.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NineteenA.primitive' depends on axioms: [propext, Quot.sound]
+'NineteenA.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NineteenA.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NineteenA.every' depends on axioms: [propext, Classical.choice, Quot.sound]

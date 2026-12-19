@@ -1,6 +1,8 @@
 """Stage the web edition. The repository and tagged ZIP hold the complete archive."""
 from pathlib import Path
 import argparse
+import re
+from os import environ
 import shutil
 import subprocess
 from urllib.parse import unquote, urlsplit
@@ -41,7 +43,31 @@ def plan():
             selected.add(path)
         if path.parts[0] in {"LICENSE", "LICENSES", "CITATION.cff", "robots.txt"}:
             selected.add(path)
-    return selected
+    return {p for p in selected if p.parts[:2] != ("data", "family-24") or
+            not re.fullmatch(r"period-\d+", p.parts[2]) or int(p.parts[2][7:]) < 1292}
+
+
+def archive_base():
+    commit = environ.get("GITHUB_SHA") or subprocess.check_output(
+        ["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
+    if not re.fullmatch("[0-9a-f]{40}", commit):
+        raise ValueError("Expected a complete Git revision")
+    return "https://raw.githubusercontent.com/lcww1/turmite-highway-atlas/" + commit + "/"
+
+
+def web_html(src, base):
+    # Data links in the offline ZIP remain relative. Keep the deployed site
+    # and the associated large evidence folders on the same revision.
+    html = src.read_text()
+    def asset(m):
+        kind, path, period = m.groups()
+        if int(period) < 1292:
+            return m.group(0)
+        return kind + base + path
+    html = re.sub(r'((?:href|src)=")(?:[.][.]/)?(data/family-24/period-(\d+)/)', asset, html)
+    if src.name in {"realisation.html","period1292.html"}:
+        html = html.replace("</head>", f'<meta name="atlas-archive" content="{base}"></head>', 1)
+    return html.encode()
 
 
 def main():
@@ -49,7 +75,9 @@ def main():
     parser.add_argument("destination", type=Path)
     args = parser.parse_args()
     files = plan()
-    size = sum((ROOT / p).stat().st_size for p in files)
+    base = archive_base()
+    pages = {p: web_html(ROOT / p, base) for p in files if p.suffix == ".html"}
+    size = sum(len(pages[p]) if p in pages else (ROOT / p).stat().st_size for p in files)
     print(f"Web edition includes {len(files):,} files and {size:,} bytes")
     if size >= 1_000_000_000:
         raise ValueError("The staged site exceeds the Pages size budget")
@@ -60,7 +88,10 @@ def main():
         if src.is_symlink() or not src.is_file():
             raise ValueError(f"Expected a regular file at {path}")
         out.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(src, out)
+        if path in pages:
+            out.write_bytes(pages[path])
+        else:
+            shutil.copyfile(src, out)
 
 
 if __name__ == "__main__":

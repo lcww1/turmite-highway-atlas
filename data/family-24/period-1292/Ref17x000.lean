@@ -1,0 +1,73 @@
+import CheckPrefix
+
+open TurmiteLean TurmiteLean.Highways TurmiteLean.Highways.SingleRight
+open TurmiteLean.Highways.SingleRight.Second.Atlas
+open KernelMachine
+
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+
+#carrier_part runRef17x000 259 0x1000000000100000100200300000100200300000000100000100000100200300000100200300000000000000100200300000100000100000000000000000100000100200000100000100000000100000000100000100000100200300400500600700800000100200300000100000000000000100000000000000100000100200300000100200300400500600000000000100000100200000000000100200000000100200300000000000000000100000000000100200300400500600000100000000100200000000000100000100200300400000100200000100000100200300000100000100200000100000000000000100200300400500600700800900a00b00c00d00e00f00000100200300400500600700800900a00b00c00d00e00f01000000100200300400500600700800900a00b00c00d00e00f01000000100200300400500600700800900a00b00c00d00e00f01000000100200300400500600700800900a00b00c00d00e00f01000000100200300400500600700800900a00b00c00d00e00f 16 "" 16384 20078
+#last_grid gridRef17x000 runRef17x000
+
+namespace Ref17x000
+def rule := Lift.literal 258 [15, 32, 49, 66, 83, 99, 100, 101, 102, 104, 107, 109, 113, 115, 118, 123, 125, 126, 127, 130, 131, 133, 140, 141, 142, 144, 145, 146, 147, 148, 152, 153, 156, 157, 158, 161, 163, 164, 165, 172, 176, 178, 179, 180, 181, 183, 184, 185, 186, 188, 192, 201, 203, 205, 206, 208, 209, 211, 213, 216, 218, 219, 220, 221, 222, 224, 226, 230, 231, 232, 233, 237, 241, 243, 245, 246, 250, 254, 256, 257]
+def split : Second.Split 15 := ⟨0,0,0,12,13,15,rfl,rfl,rfl⟩
+def frame : Frame := ⟨(24,23),.north⟩
+def schedule := 0x1000000000100000100200300000100200300000000100000100000100200300000100200300000000000000100200300000100000100000000000000000100000100200000100000100000000100000000100000100000100200300400500600700800000100200300000100000000000000100000000000000100000100200300000100200300400500600000000000100000100200000000000100200000000100200300000000000000000100000000000100200300400500600000100000000100200000000000100000100200300400000100200000100000100200300000100000100200000100000000000000100200300400500600700800900a00b00c00d00e00f00000100200300400500600700800900a00b00c00d00e00f01000000100200300400500600700800900a00b00c00d00e00f01000000100200300400500600700800900a00b00c00d00e00f01000000100200300400500600700800900a00b00c00d00e00f01000000100200300400500600700800900a00b00c00d00e00f
+
+theorem valid : Carrier.Law rule 259 schedule :=
+  Lift.checked (k:=258) (rs:=[15, 32, 49, 66, 83, 99, 100, 101, 102, 104, 107, 109, 113, 115, 118, 123, 125, 126, 127, 130, 131, 133, 140, 141, 142, 144, 145, 146, 147, 148, 152, 153, 156, 157, 158, 161, 163, 164, 165, 172, 176, 178, 179, 180, 181, 183, 184, 185, 186, 188, 192, 201, 203, 205, 206, 208, 209, 211, 213, 216, 218, 219, 220, 221, 222, 224, 226, 230, 231, 232, 233, 237, 241, 243, 245, 246, 250, 254, 256, 257]) (by decide +kernel)
+
+theorem prefix_agrees : Lift.Compatible 15 rule :=
+  Lift.compatible (k:=258) (rs:=[15, 32, 49, 66, 83, 99, 100, 101, 102, 104, 107, 109, 113, 115, 118, 123, 125, 126, 127, 130, 131, 133, 140, 141, 142, 144, 145, 146, 147, 148, 152, 153, 156, 157, 158, 161, 163, 164, 165, 172, 176, 178, 179, 180, 181, 183, 184, 185, 186, 188, 192, 201, 203, 205, 206, 208, 209, 211, 213, 216, 218, 219, 220, 221, 222, 224, 226, 230, 231, 232, 233, 237, 241, 243, 245, 246, 250, 254, 256, 257]) (by decide +kernel)
+
+theorem blank_chain : Carrier.Chain 259 schedule 20078 (start 16) gridRef17x000 := runRef17x000
+
+theorem grid : Lift.gate 259 13 16 frame split 159167
+    (Carrier.stop 259 schedule gridRef17x000) = true := by decide +kernel
+
+theorem entered : Lift.Entry rule 159167 frame split :=
+  Lift.gate_entry valid blank_chain grid
+
+open Reachability Balance
+
+theorem mass : Balance.test ⟨-12,-27,56,52⟩ 258 16 159167
+    (Carrier.stop 259 schedule gridRef17x000) = true := by decide +kernel
+
+theorem bounded (p : Cell) : FreeTurn.count rule p 159167 ≤ 258 :=
+  Balance.measured valid blank_chain mass p
+
+theorem origin : RawEntry rule split 159167 frame :=
+  Balance.raw entered bounded (by decide) (by rw [rule,Lift.length];decide)
+
+def witness := Lift.literal 257 [15, 32, 49, 66, 83, 99, 100, 101, 102, 104, 107, 109, 113, 115, 118, 123, 125, 126, 127, 130, 131, 133, 140, 141, 142, 144, 145, 146, 147, 148, 152, 153, 156, 157, 158, 161, 163, 164, 165, 172, 176, 178, 179, 180, 181, 183, 184, 185, 186, 188, 192, 201, 203, 205, 206, 208, 209, 211, 213, 216, 218, 219, 220, 221, 222, 224, 226, 230, 231, 232, 233, 237, 241, 243, 245, 246, 250, 254, 256, 257]
+
+theorem transferred : RawEntry witness split 159167 frame ∧ Lift.Compatible 15 witness :=
+  Reachability.extend origin prefix_agrees (by decide) (Balance.covered bounded)
+    (CheckPrefix.sound (by decide +kernel))
+
+theorem primitive : Primitive witness := Completion.checked (by decide +kernel)
+
+theorem aligned : AlignedWalk witness split 159167 frame :=
+  Reachability.realised transferred.1.lift transferred.2
+
+theorem traversal : Lift.actions witness 159167 (Lift.period 15) = turns split :=
+  Lift.order (m:=15) (d:=split) (F:=frame) (w:=witness) (T:=159167) transferred.1.lift transferred.2
+
+theorem least : Highway (fun i => orbit witness (159167+i)) 1292 (2,2) :=
+  Lift.carried (m:=15) (d:=split) (F:=frame) (w:=witness) (T:=159167) transferred.1.lift transferred.2
+
+theorem every (M : Nat) (h : 258 ≤ M) :
+    ∃ v : Word, v.turns.length = M ∧ Primitive v ∧
+      AlignedWalk v split 159167 frame ∧
+      Highway (fun i => orbit v (159167+i)) (Lift.period 15) (twice frame.unit) :=
+  Completion.every (B:=258) entered prefix_agrees bounded (by decide)
+    (by rw [rule,Lift.length];decide) (by decide) (by decide +kernel) M h
+
+#print axioms transferred
+#print axioms primitive
+#print axioms traversal
+#print axioms least
+#print axioms every
+end Ref17x000

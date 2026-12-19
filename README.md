@@ -1,6 +1,6 @@
 # Turmite Highway Atlas
 
-How many ways can an ant trace the same drawing? In [one family](FAMILY24.md) the drawing has 24 edges per spatial repeat, and [1,170 different turn orders](PERIOD1212.md) have least period 1,212. Choose any of those orders and any length of at least 399 letters. A primitive rule of that length reaches it from a blank grid. The smallest common length is open.
+How many ways can an ant trace the same drawing? In [one family](FAMILY24.md) the drawing has 24 edges per spatial repeat, and [1,456 different turn orders](PERIOD1292.md) have least period 1,292. Choose any of those orders and any length of at least 461 letters. A primitive rule of that length reaches it from a blank grid. The smallest common length is open.
 
 **[Browse the atlas](https://lcww1.github.io/turmite-highway-atlas/) · [Rule records by length](catalogue/README.md) · [Open problems](OPEN_PROBLEMS.md) · [Check a rule](#check-a-rule) · [Download the ledger](data/coverage/rules.csv) · [Explore the drawings](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Browse studies](https://lcww1.github.io/turmite-highway-atlas/studies.html)**
 
@@ -53,13 +53,15 @@ The [return and onset calculator](https://lcww1.github.io/turmite-highway-atlas/
 
 [One suffix, seven highways](PERIOD1212.md) extends all seven shortest unwrapped constructions through reference eighteen. [Download the seven rules](https://lcww1.github.io/turmite-highway-atlas/period1212.html#shared) or [see when two excursions can trade places](https://lcww1.github.io/turmite-highway-atlas/period1212.html#exchange).
 
+[One suffix, eight highways](PERIOD1292.md) extends all twelve constructions through reference nineteen. [Choose an extension](https://lcww1.github.io/turmite-highway-atlas/period1292.html#shared) or [explore all 128 endings](https://lcww1.github.io/turmite-highway-atlas/period1292.html#exchange) of a family in which seven free letters preserve the same traversal.
+
 ## What does each proof cover?
 
 The [claims](data/claims.csv) and [evidence](data/evidence.csv) distinguish blank entry, indefinite propagation, least period, earliest onset and exclusion. A numerical approach to a certified entrance can coexist with a formal proof of the future. [Verification guide](VERIFICATION.md) · [Square and strip sources](data/coverage/proofs/)
 
 ## Research beyond the ledger
 
-- [Which orders are reachable?](REALISATION.md) Departure counts constrain the possible opening letters. [Trace the construction through period 1,212](PERIOD1212.md) or [try one suffix at seven references](https://lcww1.github.io/turmite-highway-atlas/period1212.html#shared).
+- [Which orders are reachable?](REALISATION.md) Departure counts constrain the possible opening letters. [Trace the construction through period 1,292](PERIOD1292.md) or [try one suffix at eight references](https://lcww1.github.io/turmite-highway-atlas/period1292.html#shared).
 - [What changed at column 135,608?](https://lcww1.github.io/turmite-highway-atlas/sweep-mechanisms.html) Trace the first different turn, compare the [memory windows](https://lcww1.github.io/turmite-highway-atlas/sweep-mechanisms.html#memory), check the [LLRR growth test](https://lcww1.github.io/turmite-highway-atlas/sweep-mechanisms.html#discovery) and examine [56 prepared entrances](https://lcww1.github.io/turmite-highway-atlas/sweep-mechanisms.html#entrance). [Research data](https://github.com/lcww1/turmite-field-atlas/tree/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms) · [Formal results](https://github.com/lcww1/turmite-lean/tree/4b8b8e7e96eda1ac42ea5b54a083e0713ddb1173/studies/short-sweep/mechanisms) · [All sweep studies](https://lcww1.github.io/turmite-highway-atlas/sweep.html#mechanisms).
 - [How much memory does a highway need?](https://github.com/lcww1/turmite-lean/tree/b540e60e23b4f4d7cb036508c5cb5b643829d8e8/studies/short-sweep/decisions/memory) A finite lookback criterion for mixed words connects local colour reads to an infinite translating tail.
 - [What can finite experiments predict?](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/) Compare late escapes, expanding walks and failed forecasts. Longer words, prepared initial fields and changes made mid-walk are separate studies.

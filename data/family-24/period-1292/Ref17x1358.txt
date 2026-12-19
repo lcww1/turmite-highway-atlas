@@ -1,0 +1,5 @@
+'Ref17x1358.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ref17x1358.primitive' depends on axioms: [propext, Quot.sound]
+'Ref17x1358.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ref17x1358.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ref17x1358.every' depends on axioms: [propext, Classical.choice, Quot.sound]
