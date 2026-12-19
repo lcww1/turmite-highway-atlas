@@ -62,6 +62,7 @@ def study():
         data.append(rec)
     return f"""<p class="breadcrumb"><a href="studies.html#geometry">Studies</a> · <a href="family24.html">24 edges</a> · <a href="period972.html">Period 972</a></p>
 <h1>Period 1,052 · All 715 orders from blank</h1>
+<p><a href="period1132.html#shared">All three shortest suffixes now work through reference seventeen with extra letters.</a></p>
 <p>One drawing has 1,430 starting phases at reference fourteen. Each pair gives a different cyclic walk. All 715 occur at <strong>every rule length from 335</strong>. Choose a cell to see its measured onset, rule and proof.</p>
 <p><a href="#shared">One suffix, five highways</a> · <a href="#supply">Inlet counts</a> · <a href="#boundary">Compare schedules</a> · <a href="#carry1052">Add letters</a> · <a href="#table1052">All orders</a> · <a href="#files1052">Evidence</a></p>
 <section class="sr-console" id="lab{p}" hidden>

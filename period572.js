@@ -1,6 +1,6 @@
 (() => {
     "use strict";
-    const ref=document.getElementById("lab1052")?14:document.getElementById("lab972")?13:document.getElementById("lab892")?12:document.getElementById("lab812")?11:document.getElementById("lab732")?10:document.getElementById("lab652")?9:8;
+    const ref=document.getElementById("lab1132")?15:document.getElementById("lab1052")?14:document.getElementById("lab972")?13:document.getElementById("lab892")?12:document.getElementById("lab812")?11:document.getElementById("lab732")?10:document.getElementById("lab652")?9:8;
     const period=80*ref-68;
     const get=id=>document.getElementById(id+period);
     const data=JSON.parse(get("data").textContent);
@@ -38,7 +38,7 @@
         const link=(p,s)=>'<a href="'+p+'">'+s+'</a>';
         get("links").innerHTML=[link(path+"/plate.png","Plate"),link(path+".lean","Lean proof"),
             link(path+".txt","Axioms"),link(path+"/trace.csv","Trace"),link(path+"/window.csv","Onset window"),
-            ref===14?link(root+"All1052.lean","All orders from 335"):ref===13?link(root+"All972.lean","All orders from 336"):ref===12?link(root+"All892.lean","All orders from 216"):ref===11?link(root+"All812.lean","All orders from 192"):ref===10&&index===75?link("data/family-24/central-732/Direct10.lean","All lengths from 173"):link((ref===10?r.folder+"/":root)+"Bound"+String(index).padStart(2,"0")+".lean","All lengths from "+group.lower)].join(" · ");
+            ref===15?link(root+"All1132.lean","All orders from "+Math.max(...data.map(x=>x.fromLength))):ref===14?link(root+"All1052.lean","All orders from 335"):ref===13?link(root+"All972.lean","All orders from 336"):ref===12?link(root+"All892.lean","All orders from 216"):ref===11?link(root+"All812.lean","All orders from 192"):ref===10&&index===75?link("data/family-24/central-732/Direct10.lean","All lengths from 173"):link((ref===10?r.folder+"/":root)+"Bound"+String(index).padStart(2,"0")+".lean","All lengths from "+group.lower)].join(" · ");
         get("facts").innerHTML=[["Path onset",r.path],["Pose onset",r.pose],["Full read",r.full],["Proved from",r.time]].map(([label,num])=>'<div>'+label+'<b>'+fmt(num)+'</b></div>').join("");
         if(url)URL.revokeObjectURL(url);
         url=URL.createObjectURL(new Blob([r.rule+"\n"],{type:"text/plain"}));
@@ -403,6 +403,92 @@
         for(const b of get("switch").children)b.addEventListener("click",()=>{b.textContent=b.textContent==="R"?"L":"R";clock892(false);});
     }
 
+    if(ref===15){
+        const options=JSON.parse(document.getElementById("choices17").textContent);
+        const picker=get("branch"),pad=get("padding"),links=get("family");
+        const render=()=>{
+            const {key,kept,tail,order,path,dx,dy}=options[picker.selectedIndex];
+            const added=document.createElement("strong");
+            added.textContent=tail.slice(kept);
+            get("suffix").replaceChildren(tail.slice(0,kept),added);
+            const img=get("preview");
+            get("poster").href=img.src=root+"Extend"+key+"/plate.png";
+            img.alt="Branch "+key+", unpadded rule, period 1,292, order "+order;
+            get("joint").href=root+"Six"+key+".lean";
+            links.replaceChildren();
+            if(!pad.value||!pad.checkValidity()){
+                get("explain").textContent="Choose a whole number from 0 to 1,000.";
+                return;
+            }
+            get("explain").textContent="The suffix has "+tail.length+" letters before padding. At seventeen, order "+order+" travels by ("+dx+", "+dy+") every 1,292 moves. The unpadded path starts repeating at move "+fmt(path)+".";
+            for(let n=12;n<=17;n++){
+                const word=("L".repeat(n-2)+"RL").repeat(6).slice(0,-3)+tail+"R".repeat(+pad.value);
+                const a=document.createElement("a");
+                a.href="data:text/plain;charset=utf-8,"+encodeURIComponent(word+"\n");
+                a.download="period-"+(80*n-68)+"-shared-"+key+"-"+word.length+".txt";
+                a.textContent="Period "+fmt(80*n-68)+" · "+fmt(word.length)+" letters";
+                links.append(a);
+            }
+        };
+        picker.addEventListener("change",render);
+        pad.addEventListener("input",render);
+        render();
+        const logs=JSON.parse(document.getElementById("moves17").textContent);
+        const slider=document.getElementById("instant17");
+        const drawSwap=()=>{
+            const t=+slider.value;
+            const xy=(point)=>[(point[0]+12)*10,(13-point[1])*10];
+            document.getElementById("clock17").textContent="After "+fmt(276085+t)+" moves";
+            for(const [j,steps] of logs.entries()){
+                const [x,y,h,r,u]=steps[t];
+                const [X,Y]=xy(steps[t]);
+                const first=j===0?8:648;
+                const path=(start,end,ink,weight)=>end>start?'<polyline points="'+steps.slice(start,end+1).map(q=>xy(q).join(",")).join(" ")+'" stroke="'+ink+'" stroke-width="'+weight+'" fill="none" stroke-linejoin="round"/>':"";
+                const svg=document.getElementById("view17-"+j);
+                const desc="("+x+", "+y+") · facing "+compass[h]+" · read "+r+" · turn "+u;
+                svg.innerHTML='<title>'+desc+'</title>'+path(0,657,"#cddbd8",1.7)+
+                    path(0,Math.min(first,t),j?"#116764":"#b6521e",2.2)+
+                    path(first,Math.min(t,656),j?"#b6521e":"#116764",2.2)+
+                    path(656,t,"#1d3940",2.5)+'<circle cx="150" cy="210" r="3.4" fill="#b6521e"/>'+
+                    '<g transform="translate('+X+' '+Y+') rotate('+(90*h)+')"><circle r="6" fill="white" stroke="#102936"/><path d="M0 -5 L3 4 L0 2 L-3 4Z" fill="#102936"/></g>';
+                svg.setAttribute("aria-label",desc);
+                document.getElementById("here17-"+j).textContent=desc;
+            }
+        };
+        slider.oninput=drawSwap;
+        for(const b of document.querySelectorAll("[data-meet]"))b.onclick=()=>{slider.value=b.dataset.meet;drawSwap();};
+        drawSwap();
+        const el=id=>document.getElementById(id+"17");
+        const trees=JSON.parse(el("trees").textContent);
+        let word="";
+        function branch(value){
+            word=value;
+            const [depth,ends,win,stop]=trees[el("parent").value];
+            const n=2**(depth-word.length);
+            let yes=0,no=0,p=0;
+            for(const [prefix,k] of ends){
+                if(word.startsWith(prefix))p=k;
+                const count=word.startsWith(prefix)?n:prefix.startsWith(word)?2**(depth-prefix.length):0;
+                if(k===1292)yes+=count;
+                else no+=count;
+            }
+            el("bits").textContent=(word||"No new letters yet")+" · "+word.length+"/"+depth;
+            el("outcomes").innerHTML=[["Ways to finish",n],["Period 1,292",yes],["Other highways",no],["Need more choices",n-yes-no]].map(([key,x])=>"<div>"+key+"<b>"+fmt(x)+"</b></div>").join("");
+            el("decision").textContent=p?"Period "+fmt(p)+" is fixed. Later choices cannot change this highway.":word.length===depth?"The walker needs another letter. The search leaves longer continuations open.":"Add L or R to narrow the search.";
+            el("left").disabled=el("right").disabled=!!p||word.length===depth;
+            el("undo").disabled=!word;
+            el("win").disabled=!win;
+            el("stop").disabled=!stop;
+        }
+        el("parent").onchange=()=>branch("");
+        el("win").onclick=()=>branch(trees[el("parent").value][2]);
+        el("stop").onclick=()=>branch(trees[el("parent").value][3]);
+        el("left").onclick=()=>branch(word+"L");
+        el("right").onclick=()=>branch(word+"R");
+        el("undo").onclick=()=>branch(word.slice(0,-1));
+        el("clear").onclick=()=>branch("");
+        branch("");
+    }
     if(ref===14){
         const el=id=>document.getElementById(id+"16");
         const [options,trees]=JSON.parse(el("extensions").textContent);
@@ -528,7 +614,7 @@
         branch("");
         el("choices").hidden=false;
     }
-    choose(ref===14?160:ref===13?11:ref===12?265:ref===11?206:ref===10?176:ref===9?84:66);
+    choose(ref===15?610:ref===14?160:ref===13?11:ref===12?265:ref===11?206:ref===10?176:ref===9?84:66);
     get("lab").hidden=false;
     fromURL();
 })();

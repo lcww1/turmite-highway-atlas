@@ -1,0 +1,1 @@
+'Rival900.all' depends on axioms: [propext, Classical.choice, Quot.sound]

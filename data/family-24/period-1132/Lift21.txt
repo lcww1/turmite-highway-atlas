@@ -1,0 +1,4 @@
+'TurmiteLean.Highways.SingleRight.Twenty.Lifted.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Twenty.Lifted.carried' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Twenty.Lifted.half_carried' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Twenty.Lifted.gate_entry' depends on axioms: [propext, Classical.choice, Quot.sound]

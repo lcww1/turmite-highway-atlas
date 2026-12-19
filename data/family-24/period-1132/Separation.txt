@@ -1,0 +1,6 @@
+'TurmiteLean.Highways.SingleRight.Twenty.Separation.from_gate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Twenty.Separation.no1132' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Twenty.Separation.no1212' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Twenty.Separation.no1292' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'CutC3.cut12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutC3.cut13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutC3.cut14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutC3.cut15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutC3.cut16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutC3.cut17' depends on axioms: [propext, Classical.choice, Quot.sound]

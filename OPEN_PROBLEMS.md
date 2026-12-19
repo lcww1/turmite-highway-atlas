@@ -48,11 +48,11 @@ Give witnesses for every order at one common length and exclude at least one ord
 
 For every reference length n ≥ 5, does each admissible cyclic order of the 29-right construction arise from some finite primitive word on a blank grid? The witness length may differ from n.
 
-All 2,365 orders at references five through fourteen have blank witnesses. At reference fourteen every order occurs at every length from 335. Both shared suffixes extend through reference sixteen. Lean proves that certain prefixes force a competing highway for every continuation. The question for arbitrary n and split remains open.
+All 3,289 orders at references five through fifteen have blank witnesses. At fifteen every order occurs at every length from 387. All three shortest unwrapped constructions through sixteen extend through seventeen. A compatible 21-turn entrance excludes the 29-turn period for every reference length from six. Reachability for arbitrary n and split remains open.
 
 Construct a compatible approach for arbitrary n and split, or rule out every possible blank approach to a particular admissible order. Missing a deadline only excludes that search window.
 
-[Period 1,052 and five references](period1052.html#shared) · [Period 972 and one suffix at four references](period972.html#shared) · [Period 892 and a shared suffix](period892.html#shared) · [Reachability criterion](realisation.html) · [Family construction](family24.html) · [Finite search theorem](https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/PERIOD812.md#a-constructive-search-for-any-reference) · [Prepared and blank entrances](sweep-mechanisms.html#entrance)
+[Period 1,132 and six references](period1132.html#shared) · [Period 1,052 and five references](period1052.html#shared) · [Period 972 and one suffix at four references](period972.html#shared) · [Period 892 and a shared suffix](period892.html#shared) · [Reachability criterion](realisation.html) · [Family construction](family24.html) · [Finite search theorem](https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/PERIOD812.md#a-constructive-search-for-any-reference) · [Prepared and blank entrances](sweep-mechanisms.html#entrance)
 
 ## OP-05 · Does LLRR reach new sites in polynomial time?
 

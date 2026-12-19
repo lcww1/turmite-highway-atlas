@@ -1,0 +1,3 @@
+'TurmiteLean.Highways.SingleRight.Twenty.profile_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Twenty.busiest_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Twenty.forced_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'ExtendC5.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendC5.primitive' depends on axioms: [propext, Quot.sound]
+'ExtendC5.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendC5.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendC5.every' depends on axioms: [propext, Classical.choice, Quot.sound]

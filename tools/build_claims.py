@@ -363,6 +363,39 @@ def pilots(c):
                    decl="Competing.exact" + p, command="See PERIOD1052.md#reproduction",
                    audit=folder + "Competing.txt")
 
+    earlier = {q["rule"] for f in ("branches", "fourth") for q in read("data/family-24/period-972/" + f + ".csv")}
+    folder = "data/family-24/period-1132/"
+    for source in ("fixed15", "sixth", "extra"):
+        for r in read(folder + source + ".csv"):
+            w = r["rule"]
+            mod = ("Ref15x" + r["order"].zfill(3) if source == "fixed15" else
+                   "Extend" + r["source"][5:])
+            scope = f"reference {r['n']}, order {r['order']}"
+            for key, field in zip(CLOCKS, ("path", "pose", "full")):
+                cid = study_claim(w, key + "_onset", r[field])
+                c.cite(cid, "replay", scope, folder + mod + "/window.csv",
+                       locator=source + ".csv, " + scope, command="python3 tools/verify_period1132.py --blank")
+            for key, field, decl in [("entrance", "certified_from", "transferred"),
+                                      ("least_period", "period", "least")]:
+                cid = study_claim(w, key, r[field])
+                c.cite(cid, "lean", scope + " from blank", folder + mod + ".lean",
+                       decl=mod + "." + decl, command="See PERIOD1132.md#reproduction",
+                       audit=folder + mod + ".txt")
+
+    for r in read(folder + "competing.csv"):
+        w = r["rule"]
+        p = r["period"]
+        scope = "Competing period " + p
+        for key, field in zip(CLOCKS, ("path", "pose", "full")):
+            cid = c.add(w, key + "_onset", r[field])
+            c.cite(cid, "replay", scope, folder + "Rival" + p + "/window.csv",
+                   locator="competing.csv, period " + p, command="python3 tools/verify_period1132.py --blank")
+        for key, field in [("entrance", "certified_from"), ("least_period", "period")]:
+            cid = c.add(w, key, r[field])
+            c.cite(cid, "lean", scope + " from blank", folder + "Rival" + p + ".lean",
+                   decl="Rival" + p + ".all", command="See PERIOD1132.md#reproduction",
+                   audit=folder + "Rival" + p + ".txt")
+
     file = "data/fixtures/p14784-near-miss/fixture.json"
     fixture = json.loads((ROOT / file).read_text())
     for key in ("first_wrong_read", "first_different_turn", "first_different_position"):

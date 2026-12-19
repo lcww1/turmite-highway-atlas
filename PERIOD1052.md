@@ -2,6 +2,8 @@
 
 [Download the five rules](https://lcww1.github.io/turmite-highway-atlas/period1052.html#shared) · [Try a continuation](https://lcww1.github.io/turmite-highway-atlas/period1052.html#choices16) · [Explore all 715 orders](https://lcww1.github.io/turmite-highway-atlas/period1052.html) · [Reproduction](#reproduction)
 
+[All three minimum unwrapped continuations now extend through seventeen.](PERIOD1132.md)
+
 ## Five references
 
 Both [suffixes from reference fifteen](PERIOD972.md#four-references) extend to reference sixteen, least period **1,212**. Keep all 180 or 181 letters, in order. The first request for a further letter comes at the same cell, (3, −8), at different times and with opposite headings.

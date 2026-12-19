@@ -1,6 +1,6 @@
 # Turmite Highway Atlas
 
-How many ways can an ant trace the same drawing? In [one family](FAMILY24.md) the drawing has 24 edges per spatial repeat, and [715 different turn orders](PERIOD1052.md) have least period 1,052. Choose any of those orders and any length of at least 335 letters. A primitive rule of that length reaches it from a blank grid. The smallest common length is open.
+How many ways can an ant trace the same drawing? In [one family](FAMILY24.md) the drawing has 24 edges per spatial repeat, and [924 different turn orders](PERIOD1132.md) have least period 1,132. Choose any of those orders and any length of at least 387 letters. A primitive rule of that length reaches it from a blank grid. The smallest common length is open.
 
 **[Browse the atlas](https://lcww1.github.io/turmite-highway-atlas/) · [Rule records by length](catalogue/README.md) · [Open problems](OPEN_PROBLEMS.md) · [Check a rule](#check-a-rule) · [Download the ledger](data/coverage/rules.csv) · [Explore the drawings](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Browse studies](https://lcww1.github.io/turmite-highway-atlas/studies.html)**
 
@@ -49,13 +49,15 @@ The 18 December 2026 cohort began with 157 unresolved literal starts through eig
 
 The [return and onset calculator](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-bounds) tests proposed periods for the four shortest open roots, their doubles and the five phases of LLLRR. The [scan records](data/sweep/short-powers.csv) give the clocks and matching lengths.
 
+[One suffix, six highways](PERIOD1132.md) takes all three shortest constructions through reference seventeen, keeping all 205 or 206 choices. [Compare the continuations](https://lcww1.github.io/turmite-highway-atlas/period1132.html#shared) and see why some choices force periods 788, 844 or 900 instead.
+
 ## What does each proof cover?
 
 The [claims](data/claims.csv) and [evidence](data/evidence.csv) distinguish blank entry, indefinite propagation, least period, earliest onset and exclusion. A numerical approach to a certified entrance can coexist with a formal proof of the future. [Verification guide](VERIFICATION.md) · [Square and strip sources](data/coverage/proofs/)
 
 ## Research beyond the ledger
 
-- [Which orders are reachable?](REALISATION.md) Departure counts constrain the possible opening letters. [Trace the construction through period 1,052](PERIOD1052.md) or [try one suffix at five references](https://lcww1.github.io/turmite-highway-atlas/period1052.html#shared).
+- [Which orders are reachable?](REALISATION.md) Departure counts constrain the possible opening letters. [Trace the construction through period 1,132](PERIOD1132.md) or [try one suffix at six references](https://lcww1.github.io/turmite-highway-atlas/period1132.html#shared).
 - [What changed at column 135,608?](https://lcww1.github.io/turmite-highway-atlas/sweep-mechanisms.html) Trace the first different turn, compare the [memory windows](https://lcww1.github.io/turmite-highway-atlas/sweep-mechanisms.html#memory), check the [LLRR growth test](https://lcww1.github.io/turmite-highway-atlas/sweep-mechanisms.html#discovery) and examine [56 prepared entrances](https://lcww1.github.io/turmite-highway-atlas/sweep-mechanisms.html#entrance). [Research data](https://github.com/lcww1/turmite-field-atlas/tree/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms) · [Formal results](https://github.com/lcww1/turmite-lean/tree/4b8b8e7e96eda1ac42ea5b54a083e0713ddb1173/studies/short-sweep/mechanisms) · [All sweep studies](https://lcww1.github.io/turmite-highway-atlas/sweep.html#mechanisms).
 - [How much memory does a highway need?](https://github.com/lcww1/turmite-lean/tree/b540e60e23b4f4d7cb036508c5cb5b643829d8e8/studies/short-sweep/decisions/memory) A finite lookback criterion for mixed words connects local colour reads to an infinite translating tail.
 - [What can finite experiments predict?](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/) Compare late escapes, expanding walks and failed forecasts. Longer words, prepared initial fields and changes made mid-walk are separate studies.

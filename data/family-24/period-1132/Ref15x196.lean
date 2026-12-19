@@ -1,0 +1,73 @@
+import CheckPrefix
+
+open TurmiteLean TurmiteLean.Highways TurmiteLean.Highways.SingleRight
+open TurmiteLean.Highways.SingleRight.Second.Atlas
+open KernelMachine
+
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+
+#carrier_part runRef15x196 143 0xe00000000000100200300400000000100000100000000100200000000000100200300000100000100200300400500000000000000000000100000000100200000000100000100000100200000000100200000000100200300400500600700800900a00b00c00d00000100200300400500600700800900a00b00c00d00e00000100200300400500600700800900a00b00c00d00e00000100200300400500600700800900a00b00c00d00e00000100200300400500600700800900a00b00c00d00e00000100200300400500600700800900a00b00c00d 14 "" 16384 1783
+#last_grid gridRef15x196 runRef15x196
+
+namespace Ref15x196
+def rule := Lift.literal 142 [13, 28, 43, 58, 73, 87, 88, 91, 92, 95, 97, 99, 100, 103, 104, 106, 107, 108, 109, 110, 111, 117, 119, 123, 124, 125, 128, 129, 131, 133, 134, 139, 140, 141]
+def split : Second.Split 13 := ⟨1,2,0,9,9,13,rfl,rfl,rfl⟩
+def frame : Frame := ⟨(-6,-11),.south⟩
+def schedule := 0xe00000000000100200300400000000100000100000000100200000000000100200300000100000100200300400500000000000000000000100000000100200000000100000100000100200000000100200000000100200300400500600700800900a00b00c00d00000100200300400500600700800900a00b00c00d00e00000100200300400500600700800900a00b00c00d00e00000100200300400500600700800900a00b00c00d00e00000100200300400500600700800900a00b00c00d00e00000100200300400500600700800900a00b00c00d
+
+theorem valid : Carrier.Law rule 143 schedule :=
+  Lift.checked (k:=142) (rs:=[13, 28, 43, 58, 73, 87, 88, 91, 92, 95, 97, 99, 100, 103, 104, 106, 107, 108, 109, 110, 111, 117, 119, 123, 124, 125, 128, 129, 131, 133, 134, 139, 140, 141]) (by decide +kernel)
+
+theorem prefix_agrees : Lift.Compatible 13 rule :=
+  Lift.compatible (k:=142) (rs:=[13, 28, 43, 58, 73, 87, 88, 91, 92, 95, 97, 99, 100, 103, 104, 106, 107, 108, 109, 110, 111, 117, 119, 123, 124, 125, 128, 129, 131, 133, 134, 139, 140, 141]) (by decide +kernel)
+
+theorem blank_chain : Carrier.Chain 143 schedule 1783 (start 14) gridRef15x196 := runRef15x196
+
+theorem grid : Lift.gate 143 13 14 frame split 20439
+    (Carrier.stop 143 schedule gridRef15x196) = true := by decide +kernel
+
+theorem entered : Lift.Entry rule 20439 frame split :=
+  Lift.gate_entry valid blank_chain grid
+
+open Reachability Balance
+
+theorem mass : Balance.test ⟨-10,-12,22,25⟩ 142 14 20439
+    (Carrier.stop 143 schedule gridRef15x196) = true := by decide +kernel
+
+theorem bounded (p : Cell) : FreeTurn.count rule p 20439 ≤ 142 :=
+  Balance.measured valid blank_chain mass p
+
+theorem origin : RawEntry rule split 20439 frame :=
+  Balance.raw entered bounded (by decide) (by rw [rule,Lift.length];decide)
+
+def witness := Lift.literal 141 [13, 28, 43, 58, 73, 87, 88, 91, 92, 95, 97, 99, 100, 103, 104, 106, 107, 108, 109, 110, 111, 117, 119, 123, 124, 125, 128, 129, 131, 133, 134, 139, 140, 141]
+
+theorem transferred : RawEntry witness split 20439 frame ∧ Lift.Compatible 13 witness :=
+  Reachability.extend origin prefix_agrees (by decide) (Balance.covered bounded)
+    (CheckPrefix.sound (by decide +kernel))
+
+theorem primitive : Primitive witness := Completion.checked (by decide +kernel)
+
+theorem aligned : AlignedWalk witness split 20439 frame :=
+  Reachability.realised transferred.1.lift transferred.2
+
+theorem traversal : Lift.actions witness 20439 (Lift.period 13) = turns split :=
+  Lift.order (m:=13) (d:=split) (F:=frame) (w:=witness) (T:=20439) transferred.1.lift transferred.2
+
+theorem least : Highway (fun i => orbit witness (20439+i)) 1132 (-2,-2) :=
+  Lift.carried (m:=13) (d:=split) (F:=frame) (w:=witness) (T:=20439) transferred.1.lift transferred.2
+
+theorem every (M : Nat) (h : 142 ≤ M) :
+    ∃ v : Word, v.turns.length = M ∧ Primitive v ∧
+      AlignedWalk v split 20439 frame ∧
+      Highway (fun i => orbit v (20439+i)) (Lift.period 13) (twice frame.unit) :=
+  Completion.every (B:=142) entered prefix_agrees bounded (by decide)
+    (by rw [rule,Lift.length];decide) (by decide) (by decide +kernel) M h
+
+#print axioms transferred
+#print axioms primitive
+#print axioms traversal
+#print axioms least
+#print axioms every
+end Ref15x196

@@ -1,0 +1,7 @@
+'SixB.unchanged' depends on axioms: [propext, Quot.sound]
+'SixB.at12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixB.at13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixB.at14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixB.at15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixB.at16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixB.at17' depends on axioms: [propext, Classical.choice, Quot.sound]
