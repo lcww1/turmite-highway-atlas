@@ -1,0 +1,67 @@
+"""Stage the web edition. The repository and tagged ZIP hold the complete archive."""
+from pathlib import Path
+import argparse
+import shutil
+import subprocess
+from urllib.parse import unquote, urlsplit
+from check_navigation import Links, ROOT
+
+
+def plan():
+    files = {Path(f) for f in subprocess.check_output(
+        ["git", "ls-files", "-z"], cwd=ROOT, text=True).split("\0") if f}
+    selected = set()
+    for path in files:
+        if path.suffix != ".html" or path.parts[0] == "tools":
+            continue
+        selected.add(path)
+        for ref in Links(ROOT / path).refs:
+            link = urlsplit(ref)
+            if link.scheme or link.netloc or not link.path:
+                continue
+            target = (ROOT / path.parent / unquote(link.path)).resolve().relative_to(ROOT)
+            if target not in files:
+                raise ValueError(f"Missing link from {path} to {target}")
+            selected.add(target)
+    # Keep dynamic downloads, scripts, illustrations and machine-readable indexes.
+    for path in files:
+        if path.suffix in {".css", ".svg", ".ico", ".js", ".png", ".lean", ".xml", ".json", ".zip"}:
+            selected.add(path)
+        if path.suffix == ".txt" and path.with_suffix(".lean") in files:
+            selected.add(path)
+        if path.name in {"trace.csv", "window.csv", "lengths.csv", "bounds.csv", "prefixes.csv"}:
+            selected.add(path)
+        if path.name.startswith("fixed") and path.suffix == ".csv":
+            selected.add(path)
+        if path.parent == Path(".") and path.suffix == ".md":
+            selected.add(path)
+        if path.parts[0] == "data" and path.parts[1] != "family-24" and path.parts[:3] not in {
+            ("data", "sweep", "inventory"), ("data", "sweep", "single-right")
+        }:
+            selected.add(path)
+        if path.parts[0] in {"LICENSE", "LICENSES", "CITATION.cff", "robots.txt"}:
+            selected.add(path)
+    return selected
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("destination", type=Path)
+    args = parser.parse_args()
+    files = plan()
+    size = sum((ROOT / p).stat().st_size for p in files)
+    print(f"Web edition includes {len(files):,} files and {size:,} bytes")
+    if size >= 1_000_000_000:
+        raise ValueError("The staged site exceeds the Pages size budget")
+    dest = args.destination.resolve()
+    dest.mkdir()
+    for path in sorted(files):
+        src, out = ROOT / path, dest / path
+        if src.is_symlink() or not src.is_file():
+            raise ValueError(f"Expected a regular file at {path}")
+        out.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(src, out)
+
+
+if __name__ == "__main__":
+    main()

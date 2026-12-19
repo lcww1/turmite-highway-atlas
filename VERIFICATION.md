@@ -78,3 +78,9 @@ python3 -B tools/test_evidence.py
 ```
 
 The catalogue checker validates trace consistency, plates and prefix families. It does not repeat every long simulation. [Per-study checks](CHANGELOG.md#reproduce-a-record) cover specialised evidence. For a downloaded release, verify the ZIP against its accompanying SHA-256 file separately.
+
+## Website and research archive
+
+The [website](https://lcww1.github.io/turmite-highway-atlas/) includes the static pages, their local link targets and the files used by the interactive viewers. The repository and [release ZIP](https://github.com/lcww1/turmite-highway-atlas/releases/latest) include the full research archive. Use either of those for reproduction, including search inputs, deferred branches, source code and individual Markdown rule cards.
+
+The [Pages workflow](.github/workflows/pages.yml) stages a web edition below the [GitHub Pages size limit](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits). Run `python3 -B tools/build_pages.py /path/to/new-directory` from a checkout to inspect it. The builder follows links from published HTML. When adding a download built dynamically in JavaScript, include its path in [the web build](tools/build_pages.py) and check the staged site.
