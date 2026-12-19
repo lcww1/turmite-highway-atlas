@@ -234,88 +234,88 @@
     "status": "Open",
     "reviewed": "2026-12-19",
     "scope": "Start from blank with LRL, LRR, LRLL, LRRR, their four doubles, or LLLRR, LLRRL, LLRRR, LRRLL and LRRRL. Age counts moves since the previous departure from the same cell. Radius is the largest absolute coordinate change during the trip. The site can vary from trip to trip.",
-    "known": "LRL and LRLLRL force radius at least seven in every 3,636,021 blank moves and in each fresh band of 16 columns. The shorter guarantees are five in 280 moves and six in 105,850. An eventual cap of seven would require translation with at least 82 moves per column of net drift. Every distant last entrance needs at least 16 active sites across six or more columns and five or more rows. A period advancing D columns needs at least 92D/13 useful replacements. At most 6D can last five or more entrances. At least 14D/13 must be used after only one to four entrances. Every pair of gaps must use a write lasting at most three entrances. The total useful writes U satisfy 12U + 398D ≤ 11P for period P, allowing at most 42D at P = 82D. If every entrance has exactly 16 active sites, at least 12 are used within two gaps. At least D/2 replacements must last one entrance and at least 59D/13 must last one or two combined. If also 13U = 92D, at least 31D/13 last exactly two. Lean verifies conditional counting results. The numerical searches remain external. Lean alone forces radius at least four for LRL. Four separate expanding walks have unbounded ages and radii in Lean.",
+    "known": "LRL and LRLLRL force radius at least seven in every 3,636,021 blank moves and in each fresh band of 16 columns. The shorter guarantees are five in 280 moves and six in 105,850. An eventual cap of seven would require translation with at least 82 moves per column of net drift. Every distant last entrance needs at least 16 active sites across six or more columns and five or more rows. A period advancing D columns needs at least 92D/13 useful replacements. At most 6D can last five or more entrances. At least 14D/13 must be used after only one to four entrances. Every pair of gaps must use a write lasting one or two entrances, even with varying stock. In fact L₁ + 2L₂ ≥ D, where Lₖ counts writes lasting k entrances. The total useful writes U satisfy 12U + 398D ≤ 11P for period P, allowing at most 42D at P = 82D. If every entrance has exactly 16 active sites, at least 12 are used within two gaps. At least D/2 replacements must last one entrance and at least 59D/13 must last one or two combined. If also 13U = 92D, at least 31D/13 last exactly two. Lean verifies conditional counting results. The numerical searches remain external. Lean alone forces radius at least four for LRL. Four separate expanding walks have unbounded ages and radii in Lean.",
     "resolve": "Can the required short lifetimes coexist across successive gaps when the active count varies between 16 and 56? Even at constant stock 16 the bounds still allow replenishment. A prepared example has eight replacements with lifetimes one through four in counts 2, 0, 2 and 4, then violates the cap. Excluding a cap of seven would advance the induction one step. Unbounded ages require excluding all larger caps as well.",
     "sources": [
       {
         "label": "One and two entrances",
-        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8f52a3d47daa7a2f5b98e7f2b5131508c748b820/data/short-sweep/induction/seven/renewal/upper/short"
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven/renewal/upper/short"
       },
       {
         "label": "Lean block and rate proofs",
-        "href": "https://github.com/lcww1/turmite-lean/blob/7b2d756185a95b2b72863dd92c2e37f815b11ba5/studies/radius-induction/ShortLife.lean"
+        "href": "https://github.com/lcww1/turmite-lean/blob/c04afa13fc5f8e907878cbaa4b2f49c402aeba80/studies/radius-induction/ShortLife.lean"
       },
       {
         "label": "Block counts",
-        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8f52a3d47daa7a2f5b98e7f2b5131508c748b820/data/short-sweep/induction/seven/renewal/upper/short/blocks"
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven/renewal/upper/short/blocks"
       },
       {
         "label": "Deep reads",
-        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8f52a3d47daa7a2f5b98e7f2b5131508c748b820/data/short-sweep/induction/seven/renewal/upper/short/geometry"
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven/renewal/upper/short/beyond"
       },
       {
         "label": "Stronger ceiling",
-        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8f52a3d47daa7a2f5b98e7f2b5131508c748b820/data/short-sweep/induction/seven/renewal/upper/short/charges"
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven/renewal/upper/short/charges"
       },
       {
         "label": "Lifetime bounds",
-        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8f52a3d47daa7a2f5b98e7f2b5131508c748b820/data/short-sweep/induction/seven/renewal/upper"
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven/renewal/upper"
       },
       {
         "label": "Lean lifetime proof",
-        "href": "https://github.com/lcww1/turmite-lean/blob/7b2d756185a95b2b72863dd92c2e37f815b11ba5/studies/radius-induction/Lifetime.lean"
+        "href": "https://github.com/lcww1/turmite-lean/blob/c04afa13fc5f8e907878cbaa4b2f49c402aeba80/studies/radius-induction/Lifetime.lean"
       },
       {
         "label": "Sixteen-site test",
-        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8f52a3d47daa7a2f5b98e7f2b5131508c748b820/data/short-sweep/induction/seven/renewal/upper/stock"
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven/renewal/upper/stock"
       },
       {
         "label": "Eight replacements in one gap",
-        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8f52a3d47daa7a2f5b98e7f2b5131508c748b820/data/short-sweep/induction/seven/renewal/upper/limits/witness"
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven/renewal/upper/limits/witness"
       },
       {
         "label": "Rate ceilings",
-        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8f52a3d47daa7a2f5b98e7f2b5131508c748b820/data/short-sweep/induction/seven/renewal/upper/charges"
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven/renewal/upper/charges"
       },
       {
         "label": "Earlier exits",
-        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8f52a3d47daa7a2f5b98e7f2b5131508c748b820/data/short-sweep/induction/seven/renewal/upper/early"
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven/renewal/upper/early"
       },
       {
         "label": "Transverse span",
-        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8f52a3d47daa7a2f5b98e7f2b5131508c748b820/data/short-sweep/induction/seven/renewal/upper/strips"
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven/renewal/upper/strips"
       },
       {
         "label": "Replacement across successive crossings",
-        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8f52a3d47daa7a2f5b98e7f2b5131508c748b820/data/short-sweep/induction/seven/renewal"
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven/renewal"
       },
       {
         "label": "Prior excursions and their links",
-        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8f52a3d47daa7a2f5b98e7f2b5131508c748b820/data/short-sweep/induction/seven/renewal/slab/links"
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven/renewal/slab/links"
       },
       {
         "label": "Lean replacement proof",
-        "href": "https://github.com/lcww1/turmite-lean/tree/7b2d756185a95b2b72863dd92c2e37f815b11ba5/studies/radius-induction/#replacement-between-last-crossings"
+        "href": "https://github.com/lcww1/turmite-lean/tree/c04afa13fc5f8e907878cbaa4b2f49c402aeba80/studies/radius-induction/#replacement-between-last-crossings"
       },
       {
         "label": "Cap-seven results",
-        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8f52a3d47daa7a2f5b98e7f2b5131508c748b820/data/short-sweep/induction/seven"
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven"
       },
       {
         "label": "Twenty entries and the speed bound",
-        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8f52a3d47daa7a2f5b98e7f2b5131508c748b820/data/short-sweep/induction/seven/renewal/slab/entries20"
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven/renewal/slab/entries20"
       },
       {
         "label": "Six-column tests",
-        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8f52a3d47daa7a2f5b98e7f2b5131508c748b820/data/short-sweep/induction/seven/columns"
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven/columns"
       },
       {
         "label": "Every late clock",
-        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8f52a3d47daa7a2f5b98e7f2b5131508c748b820/data/short-sweep/induction/seven/clock"
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven/clock"
       },
       {
         "label": "Lean supply and overlap",
-        "href": "https://github.com/lcww1/turmite-lean/tree/7b2d756185a95b2b72863dd92c2e37f815b11ba5/studies/radius-induction/Supply.lean"
+        "href": "https://github.com/lcww1/turmite-lean/tree/c04afa13fc5f8e907878cbaa4b2f49c402aeba80/studies/radius-induction/Supply.lean"
       },
       {
         "label": "Conditional bounds CSV",

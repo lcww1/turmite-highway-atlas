@@ -126,7 +126,7 @@ class RegisterTests(unittest.TestCase):
                   "long_lifetime_min":5,"long_per_column_max":6,"short_per_13_min":14,
                   "at_min_period_max":42,"prior_pairs":29,"next_cut_exits":16,"second_cut_exits":9,
                   "two_gap_min":9,"two_gap_stock16_min":12,"three_gap_min":12,"four_gap_min":13,
-                  "peak6_read_offset_min":4,"pair_max_lifetime":3,"stock16_one_per_2_min":1,
+                  "peak6_read_offset_min":5,"pair_max_lifetime":2,"stock16_one_per_2_min":1,
                   "stock16_short2_per_13_min":59,"stock16_at_floor_exact2_per_13_min":31,
                   "exact2_per_column_max":24}
         for word,row in self.lookup.items():

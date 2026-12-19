@@ -12,8 +12,8 @@ RADIUS_REV = "65f63b42cd2a2a8880ad1e19f5f827fa7ec637d3"
 CUT_REV = "147e2eec8321b9fa45142febbe35d222470864c1"
 PARITY_REV = "2779a226f0f28e9bf6b8808dbb653abec9602576"
 BASE = "studies/return-excursions/"
-SUPPLY_REV = "8f52a3d47daa7a2f5b98e7f2b5131508c748b820"
-SUPPLY_LEAN = "7b2d756185a95b2b72863dd92c2e37f815b11ba5"
+SUPPLY_REV = "8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8"
+SUPPLY_LEAN = "c04afa13fc5f8e907878cbaa4b2f49c402aeba80"
 SUPPLY = "data/sweep/cap-seven.csv"
 CAP_KEYS = ("last_entry_sites", "columns", "rows", "window", "old_sites", "exact_radius_intervals",
             "period_factor", "fresh_entries", "excess_prefix", "renewals_per_column_floor",
@@ -27,7 +27,7 @@ EXPANDING = ("LLLLLRLL", "LLLLRLLL", "LRRRLLLR", "LLRRLRLL")
 
 
 def conditional():
-    if sha256((ROOT / SUPPLY).read_bytes()).hexdigest() != "5caf3bdbc3c3be7c473bd5c43db79deffdf258cfe6269c3686fbb03e35db8bea":
+    if sha256((ROOT / SUPPLY).read_bytes()).hexdigest() != "32f76aec7d814ffcd08a6f431007d5480d7989ef507d73dad09e58ebbaa8e9db":
         raise ValueError("Review the pinned cap-seven tests")
     data, = read(SUPPLY)
     return data
@@ -162,7 +162,7 @@ def add_supply(c,word,root):
     record = conditional()
     short = "renewal/upper/short"
     blocks = short + "/blocks"
-    geometry = short + "/geometry"
+    geometry = short + "/beyond"
     terms = {
         "two_gap_min": ("nonzero first contacts in every two-gap block >=", blocks, "counts.csv"),
         "two_gap_stock16_min": ("nonzero first contacts in two gaps starting with 16 active sites >=", blocks, "counts.csv"),
@@ -230,7 +230,7 @@ def add_supply(c,word,root):
             "stock16_one_per_2_min": ("block_split", "consecutive_one", "sum_pairs"),
             "stock16_short2_per_13_min": ("waiting_room", "two_credit", "sum_credit", "short_rates"),
             "stock16_at_floor_exact2_per_13_min": ("block_split", "short_rates"),
-            "pair_max_lifetime": ("third_source", "peak_pairs"),
+            "pair_max_lifetime": ("deep_short", "after_low", "peak_pairs", "weighted_short"),
         }
         for name in implications.get(key, ()):
             c.lean(cid,SUPPLY_LEAN,KERNEL+"ShortLife.lean","TurmiteLean.Highways.Radius."+name,
