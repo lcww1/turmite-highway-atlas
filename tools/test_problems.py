@@ -101,12 +101,13 @@ class RegisterTests(unittest.TestCase):
         claims = {r["claim_id"]:r for r in read("data/claims.csv")}
         for word, row in self.lookup.items():
             root = row["primitive_root"]
-            self.assertEqual(bool(row["window_radius5"]), root=="LRL")
+            for r in (5,6,7):
+                self.assertEqual(bool(row["window_radius"+str(r)]), root=="LRL")
             self.assertEqual(bool(row["period_min_mod2"]), root in ("LRL","LRLL"))
             if root=="LRL":
-                self.assertEqual(row["return_radius_limsup_ge"],"6")
+                self.assertEqual(row["return_radius_limsup_ge"],"7")
                 self.assertEqual(claims[word+"/kernel_radius"]["value"],"4")
-                for r,wait in ((5,"280"),(6,"105850")):
+                for r,wait in ((5,"280"),(6,"105850"),(7,"3636021")):
                     self.assertEqual(row["window_radius"+str(r)],wait)
                     self.assertEqual(claims[word+"/return_window_"+str(r)]["value"],wait)
             if root in ("LRL","LRLL"):

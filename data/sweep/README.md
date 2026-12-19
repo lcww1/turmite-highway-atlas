@@ -2,9 +2,9 @@
 
 ## Induction for LRL · 19 December
 
-[Kernel proof](https://github.com/lcww1/turmite-lean/tree/65f63b42cd2a2a8880ad1e19f5f827fa7ec637d3/studies/radius-induction) · [Full search and window estimates](https://github.com/lcww1/turmite-field-atlas/tree/75aff53b9795bb621ce105aba3042bdce81aaa0a/data/short-sweep/induction) · [Interactive examples](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/#LRL)
+[Kernel proof](https://github.com/lcww1/turmite-lean/tree/2779a226f0f28e9bf6b8808dbb653abec9602576/studies/radius-induction) · [Full searches and window estimates](https://github.com/lcww1/turmite-field-atlas/tree/147e2eec8321b9fa45142febbe35d222470864c1/data/short-sweep/induction) · [First radius-seven trip](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/#LRL-first)
 
-Lean certifies returns from radius at least four at arbitrarily late times. The higher thresholds and time bounds come from external computations and a separate mathematical argument. Every 280 blank moves include a nonzero read after a trip of radius at least five. Every 105,850 include one of radius at least six. A read may refer to a departure before the window. LRLLRL inherits both statements. A fixed radius result leaves unbounded ages open.
+Lean proves the induction and face-parity reduction and the unconditional radius-four result. External computations and boundary estimates give three uniform guarantees for LRL and LRLLRL. Every 280 blank moves include a nonzero read after reaching radius at least five. Every 105,850 include one of radius at least six and every 3,636,021 include one of radius at least seven. The preceding departure can predate the window. The [next cap](https://github.com/lcww1/turmite-field-atlas/tree/147e2eec8321b9fa45142febbe35d222470864c1/data/short-sweep/induction/seven) requires 12 old sites in at least five rows and columns. Unbounded ages remain open.
 
 ## Returns and memory · 19 December
 

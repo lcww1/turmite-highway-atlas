@@ -226,16 +226,32 @@
     "status": "Open",
     "reviewed": "2026-12-19",
     "scope": "Start from blank with LRL, LRR, LRLL, LRRR, their four doubles, or LLLRR, LLRRL, LLRRR, LRRLL and LRRRL. Age counts moves since the previous departure from the same cell. Radius is the largest absolute coordinate change during the trip. The site can vary from trip to trip.",
-    "known": "Lean proves that unbounded nonzero read ages are equivalent to arbitrarily wide returns. Four expanding walks satisfy both conditions. For LRL, Lean also proves arbitrarily late first returns of radius at least four at distinct cells. Two external searches and a diameter argument force radius at least five in every 280 moves and at least six in every 105,850 moves from blank. LRLLRL inherits these bounds. Neither threshold proves unboundedness. The other seven roots have a radius-four guarantee. All 13 open starts retain the earlier age bounds. An independent radius-four search found eight cycles in 17,433,922,005 states. Its sole drifting candidate reads the wrong colour at move 64.",
-    "resolve": "The next LRL step is to rule out a path whose late nonzero reads never exceed radius six. Such a path would need to attain six in every sufficiently late window of 105,850 moves. To prove unbounded ages by induction, exclude every larger exact radius cap as well. The last-entry test concerns all finite seeds. A failure on different paint does not settle the blank start.",
+    "known": "For LRL and LRLLRL, every 3,636,021 moves from blank include a nonzero first return after reaching radius at least seven. Crossing 16 fresh columns also forces one. Distinct cells therefore witness these returns arbitrarily late. The shorter windows of 280 and 105,850 moves still guarantee radii five and six respectively. Lean proves the moving-square and boundary reductions and the unconditional radius-four result. Two external searches agree on all 32,768 parts of the radius-six exclusion. The other eight roots in this study retain their radius-four guarantee. Four separate expanding walks have unbounded ages and radii in Lean.",
+    "resolve": "Exclude an eventual cap of seven for LRL. Every sufficiently distant last entrance would need to reuse at least 12 sites painted before entry, across at least five rows and five columns. Test whether the previous excursions can supply those colours without a radius-eight nonzero return. Proving unbounded ages requires excluding all larger caps too. A candidate from a finite seed still needs a reachability argument for blank.",
     "sources": [
       {
         "label": "Explore the trips",
         "href": "https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/"
       },
       {
-        "label": "Lean induction and checked base",
-        "href": "https://github.com/lcww1/turmite-lean/tree/65f63b42cd2a2a8880ad1e19f5f827fa7ec637d3/studies/radius-induction"
+        "label": "First radius-seven trip",
+        "href": "https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/#LRL-first"
+      },
+      {
+        "label": "Radius-six exclusion and receipts",
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/147e2eec8321b9fa45142febbe35d222470864c1/data/short-sweep/induction/six"
+      },
+      {
+        "label": "Moving-square time bound",
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/147e2eec8321b9fa45142febbe35d222470864c1/data/short-sweep/induction/six/moving"
+      },
+      {
+        "label": "Constraints on a cap of seven",
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/147e2eec8321b9fa45142febbe35d222470864c1/data/short-sweep/induction/seven"
+      },
+      {
+        "label": "Lean induction and boundary proofs",
+        "href": "https://github.com/lcww1/turmite-lean/tree/2779a226f0f28e9bf6b8808dbb653abec9602576/studies/radius-induction"
       },
       {
         "label": "LRL time bounds",

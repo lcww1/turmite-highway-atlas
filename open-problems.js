@@ -123,7 +123,9 @@ function updateBound() {
     byId("return-limit").textContent = option.value + " has infinitely many nonzero reads at least " + age +
         " moves old, with one forced before crossing each fresh band of " + band + " columns. " +
         (root === "LRL" ? "Every 280 moves contain a nonzero read after a trip of radius at least five. " +
-            "Every 105,850 moves contain one of radius at least six. " :
+            "Every 105,850 moves contain one of radius at least six. " +
+            "Every 3,636,021 moves contain one of radius at least seven. " +
+            "Each fresh band of 16 columns crossed also forces a radius-seven return or wider. " :
             "Infinitely many trips also leave a 7 × 7 square and return. ") +
         "The age and radius bounds may use different trips. " +
         "A diagonal tail would need a transverse span of at least " + diagonal + " in x + y or x − y.";

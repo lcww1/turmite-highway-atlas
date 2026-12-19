@@ -167,6 +167,8 @@ class AtlasPages(unittest.TestCase):
             "https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/#LRL")
         expect(self.page.locator("#return-limit")).to_contain_text("48 moves old")
         expect(self.page.locator("#return-limit")).to_contain_text("105,850")
+        expect(self.page.locator("#return-limit")).to_contain_text("3,636,021")
+        expect(self.page.locator("#return-limit")).to_contain_text("16 columns")
         period.fill("130")
         expect(answer).to_contain_text("No onset")
         expect(speed).to_contain_text("diagonal displacement is impossible")

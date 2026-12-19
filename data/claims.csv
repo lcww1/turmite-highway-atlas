@@ -90043,7 +90043,7 @@ LRRRLRRR/kernel_bound,LRRRLRRR,blank,kernel_bound,onset + period >,65536,if the 
 LRRRLRRR/blank_bound,LRRRLRRR,blank,blank_bound,onset + period >,17179869184,if translating with 1 <= P <= 17179869184
 LRRRLRRR/deep_bound,LRRRLRRR,blank,deep_bound,onset + period >,4059499069440,"if translating with 1 <= P <= 17179869184, using retained LRRR checkpoint 4042319200256"
 LRL/age_limsup,LRL,blank,age_limsup,nonzero read age limsup >=,48,
-LRL/return_radius_limsup,LRL,blank,return_radius_limsup,nonzero first-return radius limsup >=,6,
+LRL/return_radius_limsup,LRL,blank,return_radius_limsup,nonzero first-return radius limsup >=,7,
 LRL/period_factor,LRL,blank,period_factor,period / maximum absolute drift component >=,66,if the path translates with nonzero drift
 LRL/axis_span,LRL,blank,axis_span,span of either coordinate in every tail >=,6,
 LRL/diagonal_span,LRL,blank,diagonal_span,span of either x+y or x-y in every tail >=,12,
@@ -90053,6 +90053,7 @@ LRL/period_mod_2,LRL,blank,period_mod_2,period >=,198,if translating and P mod 4
 LRL/kernel_radius,LRL,blank,kernel_radius,nonzero first-return radius limsup >=,4,
 LRL/return_window_5,LRL,blank,return_window_5,every block of this many departures,280,contains a nonzero first return of radius at least 5
 LRL/return_window_6,LRL,blank,return_window_6,every block of this many departures,105850,contains a nonzero first return of radius at least 6
+LRL/return_window_7,LRL,blank,return_window_7,every block of this many departures,3636021,contains a nonzero first return of radius at least 7
 LRR/age_limsup,LRR,blank,age_limsup,nonzero read age limsup >=,44,
 LRR/return_radius_limsup,LRR,blank,return_radius_limsup,nonzero first-return radius limsup >=,4,
 LRR/period_factor,LRR,blank,period_factor,period / maximum absolute drift component >=,58,if the path translates with nonzero drift
@@ -90097,7 +90098,7 @@ LRRRL/period_factor,LRRRL,blank,period_factor,period / maximum absolute drift co
 LRRRL/axis_span,LRRRL,blank,axis_span,span of either coordinate in every tail >=,6,
 LRRRL/diagonal_span,LRRRL,blank,diagonal_span,span of either x+y or x-y in every tail >=,10,
 LRLLRL/age_limsup,LRLLRL,blank,age_limsup,nonzero read age limsup >=,48,
-LRLLRL/return_radius_limsup,LRLLRL,blank,return_radius_limsup,nonzero first-return radius limsup >=,6,
+LRLLRL/return_radius_limsup,LRLLRL,blank,return_radius_limsup,nonzero first-return radius limsup >=,7,
 LRLLRL/period_factor,LRLLRL,blank,period_factor,period / maximum absolute drift component >=,66,if the path translates with nonzero drift
 LRLLRL/axis_span,LRLLRL,blank,axis_span,span of either coordinate in every tail >=,6,
 LRLLRL/diagonal_span,LRLLRL,blank,diagonal_span,span of either x+y or x-y in every tail >=,12,
@@ -90107,6 +90108,7 @@ LRLLRL/period_mod_2,LRLLRL,blank,period_mod_2,period >=,198,if translating and P
 LRLLRL/kernel_radius,LRLLRL,blank,kernel_radius,nonzero first-return radius limsup >=,4,
 LRLLRL/return_window_5,LRLLRL,blank,return_window_5,every block of this many departures,280,contains a nonzero first return of radius at least 5
 LRLLRL/return_window_6,LRLLRL,blank,return_window_6,every block of this many departures,105850,contains a nonzero first return of radius at least 6
+LRLLRL/return_window_7,LRLLRL,blank,return_window_7,every block of this many departures,3636021,contains a nonzero first return of radius at least 7
 LRRLRR/age_limsup,LRRLRR,blank,age_limsup,nonzero read age limsup >=,44,
 LRRLRR/return_radius_limsup,LRRLRR,blank,return_radius_limsup,nonzero first-return radius limsup >=,4,
 LRRLRR/period_factor,LRRLRR,blank,period_factor,period / maximum absolute drift component >=,58,if the path translates with nonzero drift

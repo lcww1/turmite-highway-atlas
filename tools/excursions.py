@@ -9,12 +9,14 @@ FOLDER = "data/short-sweep/excursions/"
 IND = "data/short-sweep/induction/"
 KERNEL = "studies/radius-induction/"
 RADIUS_REV = "65f63b42cd2a2a8880ad1e19f5f827fa7ec637d3"
+CUT_REV = "147e2eec8321b9fa45142febbe35d222470864c1"
+PARITY_REV = "2779a226f0f28e9bf6b8808dbb653abec9602576"
 BASE = "studies/return-excursions/"
 EXPANDING = ("LLLLLRLL", "LLLLRLLL", "LRRRLLLR", "LLRRLRLL")
 
 
 def bounds():
-    if sha256((ROOT / FILE).read_bytes()).hexdigest() != "eb0bb0cf7e1f4f412b70791dbc089288faa77315149f94a919ee8edd0903f055":
+    if sha256((ROOT / FILE).read_bytes()).hexdigest() != "3b528aa071a62c13fb9e4a086d55271bf3bf7a596c0b2120e5aea5a674863a98":
         raise ValueError("Review the pinned excursion study")
     rows = read(FILE)
     for r in rows:
@@ -43,7 +45,7 @@ def add_excursions(c, words):
                 continue
             c.cite(cid,"derivation","bound from the indicated finite search",FILE,locator=r["line"])
             if root=="LRL" and key=="return_radius_limsup":
-                entrance(c,cid)
+                cut(c,cid)
                 continue
             for program in programs:
                 directory = FOLDER+folder+"/"
@@ -73,7 +75,7 @@ def add_excursions(c, words):
                    "TurmiteLean.Highways.Radius."+("LRL_four" if w==root else "LRL_powers"),
                    "arbitrarily late first returns outside any finite set",KERNEL+"axioms.txt",
                    "python3 -B "+KERNEL+"check.py")
-            for radius,wait in ((5,280),(6,105850)):
+            for radius,wait in ((5,280),(6,105850),(7,3636021)):
                 key="return_window_"+str(radius)
                 cid=c.add(w,key,str(wait),"every block of this many departures",
                           "contains a nonzero first return of radius at least "+str(radius))
@@ -86,12 +88,21 @@ def add_excursions(c, words):
                                IND+"graph/"+unit_name+".cpp",repo="lcww1/turmite-field-atlas",rev=FIELD,
                                audit=IND+"graph/quiet.csv",access="pinned-source",
                                command="python3 -B "+IND+"graph/quiet.py --full")
-                else:
+                elif radius==6:
                     entrance(c,cid)
                     c.cite(cid,"mathematical-proof","diameter induction and boundary pair bound",
                            IND+"ages/QUIET.md",repo="lcww1/turmite-field-atlas",rev=FIELD,
                            audit=IND+"ages/quiet.py",access="pinned-source",
                            command="python3 -B "+IND+"ages/quiet.py")
+                else:
+                    cut(c,cid)
+                    for name,scope,audit in (("zigzag","boundary reversals and shifts","bounds.csv"),
+                                             ("moving","signed charges across unit shifts","check.py")):
+                        base = IND+"six/"+name+"/"
+                        c.cite(cid,"mathematical-proof",scope,base+"README.md",
+                               repo="lcww1/turmite-field-atlas",rev=CUT_REV,
+                               audit=base+audit,access="pinned-source",
+                               command="python3 -B "+IND+"six/verify.py")
     for w in EXPANDING:
         module,mode = ("WestReads","west") if w=="LLRRLRLL" else ("SquareReads","squares")
         cid = c.add(w,"deep_reads","unbounded","ages and radii of nonzero first returns")
@@ -105,3 +116,18 @@ def entrance(c,cid):
         c.cite(cid,"exhaustive-search","last-entry search at r=5",IND+src,
                repo="lcww1/turmite-field-atlas",rev=FIELD,audit=IND+audit,access="pinned-source",
                command="python3 -B "+IND+"entrance/verify.py --full")
+
+
+def cut(c,cid):
+    folder = IND+"six/"
+    for name in ("potential","epochs"):
+        c.cite(cid,"exhaustive-search","parity-constrained last entry at cap six",
+               folder+name+".cpp",repo="lcww1/turmite-field-atlas",rev=CUT_REV,
+               audit=folder+"r6.csv",access="pinned-source",
+               command="python3 -B "+folder+"verify.py --full")
+    c.cite(cid,"mathematical-proof","fresh bands and the arbitrary-window diameter",
+           folder+"README.md",repo="lcww1/turmite-field-atlas",rev=CUT_REV,
+           audit=folder+"bound.csv",access="pinned-source")
+    c.lean(cid,PARITY_REV,KERNEL+"Cut.lean","TurmiteLean.Highways.Radius.cut_iff",
+           "equivalence of constrained and general barriers only",KERNEL+"cut-axioms.txt",
+           "python3 -B "+KERNEL+"check.py --quick")
