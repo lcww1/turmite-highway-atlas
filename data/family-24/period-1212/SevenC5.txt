@@ -1,0 +1,8 @@
+'SevenC5.unchanged' depends on axioms: [propext, Quot.sound]
+'SevenC5.at12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenC5.at13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenC5.at14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenC5.at15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenC5.at16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenC5.at17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenC5.at18' depends on axioms: [propext, Classical.choice, Quot.sound]

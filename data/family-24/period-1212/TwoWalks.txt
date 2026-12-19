@@ -1,0 +1,6 @@
+'TwoWalks.shortFirst' depends on axioms: [propext, Quot.sound]
+'TwoWalks.longSecond' depends on axioms: [propext, Quot.sound]
+'TwoWalks.longFirst' depends on axioms: [propext, Quot.sound]
+'TwoWalks.shortSecond' depends on axioms: [propext, Quot.sound]
+'TwoWalks.localTurns' depends on axioms: [propext, Quot.sound]
+'TwoWalks.reunited' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'SixMin3.unchanged' depends on axioms: [propext, Quot.sound]
+'SixMin3.at12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixMin3.at13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixMin3.at14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixMin3.at15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixMin3.at16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixMin3.at17' depends on axioms: [propext, Classical.choice, Quot.sound]

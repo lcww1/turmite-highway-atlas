@@ -2,6 +2,8 @@
 
 [Download the six rules](https://lcww1.github.io/turmite-highway-atlas/period1132.html#shared) · [Follow one branch](https://lcww1.github.io/turmite-highway-atlas/period1132.html#parent17) · [Explore all orders](https://lcww1.github.io/turmite-highway-atlas/period1132.html) · [Check the proofs](#reproduction)
 
+[The next study resolves the minimum for A, extends all seven shortest unwrapped suffixes through eighteen and proves an exchange criterion.](PERIOD1212.md)
+
 ## Three extensions through seventeen
 
 All three [minimum unwrapped suffixes through reference sixteen](PERIOD1052.md) extend to seventeen without changing any of their 205 or 206 choices. Each row below gives **six primitive blank starts** with least periods **892, 972, 1,052, 1,132, 1,212 and 1,292**. Reference length controls the highway template. Actual rule words are longer.
@@ -50,7 +52,7 @@ The [branching simulator](data/family-24/period-1132/tree.cpp) uses unreduced de
 | [B](data/family-24/period-1132/tBd26.csv) | [1](data/family-24/period-1132/tBd26success.csv) | 888 | 67,107,975 | [358](data/family-24/period-1132/tBd26out.csv) |
 | [C](data/family-24/period-1132/tCd26.csv) | [6](data/family-24/period-1132/tCd26success.csv) | 20,564 | 67,088,294 | [2,813](data/family-24/period-1132/tCd26out.csv) |
 
-B and C require exactly **26 added choices** for this unwrapped entrance. A requires at least 27 and at most 35. The lower bounds concern only these retained prefixes and the tested raw entrance. The [sample ledger](data/family-24/period-1132/shared-runs.csv) records 12,582,912 trials with possible repeats. Only the complete depth-26 trees support negative results.
+B and C require exactly **26 added choices** for this unwrapped entrance. The depth-26 data placed A between 27 and 35. [The deeper search settles the minimum.](PERIOD1212.md#the-minimum-for-a) The lower bounds concern only these retained prefixes and the tested raw entrance. The [sample ledger](data/family-24/period-1132/shared-runs.csv) records 12,582,912 trials with possible repeats. Only the complete depth-26 trees support negative results.
 
 **Writing a cyclic word can save letters.** C3's final five left turns already occur at the start of every reference word. [CutC3](data/family-24/period-1132/CutC3.lean) verifies the shortened rules with one common **227-letter suffix**, of lengths 296, 302, 308, 314, 320 and 326. [CutB1](data/family-24/period-1132/CutB1.lean) and [CutA](data/family-24/period-1132/CutA.lean) each save one letter. The [shortest spellings](data/family-24/period-1132/cuts.csv) reproduce the particular recorded prefixes under cyclic reading. Other histories may admit shorter spellings. Padding uses the entire unwrapped suffix.
 

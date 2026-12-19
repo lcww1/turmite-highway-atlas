@@ -19,6 +19,7 @@ python3 tools/evidence.py 892/265
 python3 tools/evidence.py 972/389
 python3 tools/evidence.py 1052/160
 python3 tools/evidence.py 1132/610
+python3 tools/evidence.py 1212/251
 python3 tools/evidence.py LRLLLRRLRLL
 ```
 
@@ -54,6 +55,7 @@ diff -u data/traces/LLRLLR.csv period.csv
 * For [LLRLLR](rules/06/LLRLLR.md), the universal prefix theorem fixes positions, incoming headings and old symbols. Writes depend on literal length. The path and read onsets have separate Lean proofs.
 * [Five short exclusions](https://github.com/lcww1/turmite-lean/tree/daa78c05a96bcf2d696c5e1974a9f35bafd7d0d2/studies/short-exclusions) include four proofs from blank. For LRLRRR, the claim records the [externally verified entrance](https://github.com/lcww1/turmite-field-atlas/tree/248f9e86d25cbeaa4a79e2341a9abdb4e4a0240b/data/short-sweep/exclusions) as an assumption of the Lean proof. Exact powers inherit that assumption. Compare `python3 tools/evidence.py LRLRRR` with `python3 tools/evidence.py LLRRLRLL`.
 * For [LRRLRLLR](https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep/exit), the simulation supplies the entrance from blank. The theorem assumes the pose and colours in the forward rays. Area claims also require prior visitation information.
+* The [period-1,212 study](PERIOD1212.md) covers 1,170 orders, seven references and the excursion exchange theorem. Use `1212/0` through `1212/1169` or an exact spelling.
 * The [period-1,132 study](PERIOD1132.md) covers 924 orders, the six-reference constructions and the competing 21-turn family. Use `1132/0` through `1132/923` or an exact spelling.
 * The [period-1,052 study](PERIOD1052.md) covers all 715 orders and both extensions to reference sixteen. Use `1052/0` through `1052/714` or an exact spelling. Lean checks the 25-choice constructions and three competing highways. Shortest extension lengths come from separate finite searches.
 * The [period-972 study](PERIOD972.md) covers all 540 orders and the shared suffix extended to reference fifteen. Use `972/0` through `972/539` or a literal spelling. The optimality check is an exhaustive unwrapped computation. Individual highway proofs and the common suffix constructions have separate Lean certificates.

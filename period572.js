@@ -1,6 +1,6 @@
 (() => {
     "use strict";
-    const ref=document.getElementById("lab1132")?15:document.getElementById("lab1052")?14:document.getElementById("lab972")?13:document.getElementById("lab892")?12:document.getElementById("lab812")?11:document.getElementById("lab732")?10:document.getElementById("lab652")?9:8;
+    const ref=document.getElementById("lab1212")?16:document.getElementById("lab1132")?15:document.getElementById("lab1052")?14:document.getElementById("lab972")?13:document.getElementById("lab892")?12:document.getElementById("lab812")?11:document.getElementById("lab732")?10:document.getElementById("lab652")?9:8;
     const period=80*ref-68;
     const get=id=>document.getElementById(id+period);
     const data=JSON.parse(get("data").textContent);
@@ -38,7 +38,7 @@
         const link=(p,s)=>'<a href="'+p+'">'+s+'</a>';
         get("links").innerHTML=[link(path+"/plate.png","Plate"),link(path+".lean","Lean proof"),
             link(path+".txt","Axioms"),link(path+"/trace.csv","Trace"),link(path+"/window.csv","Onset window"),
-            ref===15?link(root+"All1132.lean","All orders from "+Math.max(...data.map(x=>x.fromLength))):ref===14?link(root+"All1052.lean","All orders from 335"):ref===13?link(root+"All972.lean","All orders from 336"):ref===12?link(root+"All892.lean","All orders from 216"):ref===11?link(root+"All812.lean","All orders from 192"):ref===10&&index===75?link("data/family-24/central-732/Direct10.lean","All lengths from 173"):link((ref===10?r.folder+"/":root)+"Bound"+String(index).padStart(2,"0")+".lean","All lengths from "+group.lower)].join(" · ");
+            ref===16?link(root+"All1212.lean","All orders from "+Math.max(...data.map(x=>x.fromLength))):ref===15?link(root+"All1132.lean","All orders from "+Math.max(...data.map(x=>x.fromLength))):ref===14?link(root+"All1052.lean","All orders from 335"):ref===13?link(root+"All972.lean","All orders from 336"):ref===12?link(root+"All892.lean","All orders from 216"):ref===11?link(root+"All812.lean","All orders from 192"):ref===10&&index===75?link("data/family-24/central-732/Direct10.lean","All lengths from 173"):link((ref===10?r.folder+"/":root)+"Bound"+String(index).padStart(2,"0")+".lean","All lengths from "+group.lower)].join(" · ");
         get("facts").innerHTML=[["Path onset",r.path],["Pose onset",r.pose],["Full read",r.full],["Proved from",r.time]].map(([label,num])=>'<div>'+label+'<b>'+fmt(num)+'</b></div>').join("");
         if(url)URL.revokeObjectURL(url);
         url=URL.createObjectURL(new Blob([r.rule+"\n"],{type:"text/plain"}));
@@ -403,6 +403,41 @@
         for(const b of get("switch").children)b.addEventListener("click",()=>{b.textContent=b.textContent==="R"?"L":"R";clock892(false);});
     }
 
+    if(ref===16){
+        const options=JSON.parse(document.getElementById("options18").textContent);
+        const picker=get("branch"),pad=get("padding"),links=get("family");
+        function render(){
+            const {key,kept,tail,order,path,dx,dy,cut}=options[picker.selectedIndex];
+            const extra=document.createElement("strong");
+            extra.textContent=tail.slice(kept);
+            get("suffix").replaceChildren(tail.slice(0,kept),extra);
+            const id=cut?"Cx1":key;
+            const img=get("preview");
+            get("poster").href=img.src=root+"Next"+id+"/plate.png";
+            img.alt="Period 1,372, order "+order+" with displacement ("+dx+", "+dy+")";
+            get("joint").href=root+(cut?"WrittenCx1":"Seven"+key)+".lean";
+            pad.disabled=cut;
+            if(cut)pad.value=0;
+            links.replaceChildren();
+            if(!pad.value||!pad.checkValidity()){
+                get("explain").textContent="Choose a whole number from 0 to 1,000.";
+                return;
+            }
+            get("explain").textContent="Order "+order+" moves by ("+dx+", "+dy+") per period. The path starts repeating at "+fmt(path)+" moves. "+
+                (cut?"The first four left turns supply the last four reads when the rule wraps.":"The shared suffix has "+tail.length+" letters before padding.");
+            for(let n=12;n<=18;n++){
+                const word=("L".repeat(n-2)+"RL").repeat(6).slice(0,-3)+tail+"R".repeat(+pad.value);
+                const a=document.createElement("a");
+                a.href="data:text/plain;charset=utf-8,"+encodeURIComponent(word+"\n");
+                a.download="period-"+(80*n-68)+"-"+key+"-"+word.length+".txt";
+                a.textContent="Period "+fmt(80*n-68)+" · "+fmt(word.length)+" letters";
+                links.append(a);
+            }
+        }
+        picker.addEventListener("change",render);
+        pad.addEventListener("input",render);
+        render();
+    }
     if(ref===15){
         const options=JSON.parse(document.getElementById("choices17").textContent);
         const picker=get("branch"),pad=get("padding"),links=get("family");
@@ -614,7 +649,7 @@
         branch("");
         el("choices").hidden=false;
     }
-    choose(ref===15?610:ref===14?160:ref===13?11:ref===12?265:ref===11?206:ref===10?176:ref===9?84:66);
+    choose(ref===16?251:ref===15?610:ref===14?160:ref===13?11:ref===12?265:ref===11?206:ref===10?176:ref===9?84:66);
     get("lab").hidden=false;
     fromURL();
 })();

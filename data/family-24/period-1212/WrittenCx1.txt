@@ -1,0 +1,7 @@
+'WrittenCx1.cut12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WrittenCx1.cut13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WrittenCx1.cut14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WrittenCx1.cut15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WrittenCx1.cut16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WrittenCx1.cut17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WrittenCx1.cut18' depends on axioms: [propext, Classical.choice, Quot.sound]

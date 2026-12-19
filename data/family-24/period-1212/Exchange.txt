@@ -1,0 +1,2 @@
+'Exchange.criterion' depends on axioms: [propext, Quot.sound]
+'Exchange.reunion' depends on axioms: [propext, Quot.sound]

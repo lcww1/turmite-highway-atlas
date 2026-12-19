@@ -1,0 +1,5 @@
+'NextC3.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextC3.primitive' depends on axioms: [propext, Quot.sound]
+'NextC3.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextC3.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextC3.every' depends on axioms: [propext, Classical.choice, Quot.sound]

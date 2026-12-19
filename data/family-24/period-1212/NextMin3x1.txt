@@ -1,0 +1,5 @@
+'NextMin3x1.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextMin3x1.primitive' depends on axioms: [propext, Quot.sound]
+'NextMin3x1.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextMin3x1.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextMin3x1.every' depends on axioms: [propext, Classical.choice, Quot.sound]

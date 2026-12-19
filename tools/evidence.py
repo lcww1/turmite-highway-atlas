@@ -20,13 +20,16 @@ def select(word):
     if word.startswith("1132/") and word[5:].isdigit():
         with (ROOT / "data/family-24/period-1132/fixed15.csv").open() as stream:
             word = next((r["rule"] for r in csv.DictReader(stream) if r["order"] == word[5:]), word)
+    if word.startswith("1212/") and word[5:].isdigit():
+        with (ROOT / "data/family-24/period-1212/fixed16.csv").open() as stream:
+            word = next((r["rule"] for r in csv.DictReader(stream) if r["order"] == word[5:]), word)
     if word == "order206":
         with (ROOT / "data/family-24/period-812/fixed11.csv").open() as stream:
             word = next(r["rule"] for r in csv.DictReader(stream) if r["order"] == "206")
     with (ROOT / "data/claims.csv").open() as stream:
         claims = {r["claim_id"]: r for r in csv.DictReader(stream) if r["subject"] == word}
     if not claims:
-        raise SystemExit("No entry for this exact spelling. Use an uppercase L-first word, order206, 892/265, 972/389, 1052/160 or 1132/610.")
+        raise SystemExit("No entry for this exact spelling. Use an uppercase L-first word, order206, 892/265, 972/389, 1052/160, 1132/610 or 1212/251.")
     matches = {cid: [] for cid in claims}
     with (ROOT / "data/evidence.csv").open() as stream:
         for r in csv.DictReader(stream):

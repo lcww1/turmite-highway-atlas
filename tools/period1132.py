@@ -62,6 +62,7 @@ def study():
         data.append(rec)
     return f"""<p class="breadcrumb"><a href="studies.html#geometry">Studies</a> · <a href="family24.html">24 edges</a> · <a href="period1052.html">Period 1,052</a></p>
 <h1>Period 1,132 · All 924 orders from blank</h1>
+<p><a href="period1212.html#shared">All seven shortest suffixes extend through reference eighteen.</a> · <a href="period1212.html#minimum">The minimum for A</a> · <a href="period1212.html#exchange">General exchange theorem</a></p>
 <p>One drawing has 1,848 starting phases at reference fifteen. Each pair gives a different cyclic walk. All 924 occur at <strong>every rule length from {max(int(q["earliest_contiguous"]) for q in lengths)}</strong>. Choose a cell to see its measured onset, rule and proof.</p>
 <p><a href="#shared">One suffix, six highways</a> · <a href="#competing">Competing periods</a> · <a href="#supply">Inlet counts</a> · <a href="#boundary">Compare schedules</a> · <a href="#carry1132">Add letters</a> · <a href="#table1132">All orders</a> · <a href="#files1132">Evidence</a></p>
 <section class="sr-console" id="lab{p}" hidden>
@@ -237,7 +238,7 @@ def seventeen():
 <div class="sr-scroll" tabindex="0" role="region" aria-label="Cyclic reductions"><table id="cuts17"><thead><tr><th>Proof</th><th>Saved</th><th>Written suffix</th><th>Length at 17</th><th>Download by period</th></tr></thead><tbody>{''.join(short)}</tbody></table></div>
 <p><a href="{FINAL}/cuts.csv">Shortest written words that reproduce each recorded prefix</a></p>
 <h3>Which branches need the fewest extra letters?</h3>
-<p>C needs exactly 26. Six continuations work, two for order 79 and four for order 95. B also needs exactly 26. A needs between 27 and 35. These bounds concern the retained prefixes and the specified unwrapped entrance. They leave open other entrances and shorter cyclic spellings.</p>
+<p>C needs exactly 26. Six continuations work, two for order 79 and four for order 95. B also needs exactly 26. The original A bounds were 27 to 35. <a href="period1212.html#minimum">The deeper search gives exactly 30.</a> These bounds concern the retained prefixes and the specified unwrapped entrance. They leave open other entrances and shorter cyclic spellings.</p>
 <p>The table counts all 67,108,864 strings of 26 letters per branch. When an earlier prefix already forces a highway, it accounts for every possible ending below it. The last column counts each such competing prefix once.</p>
 <div class="sr-scroll" tabindex="0" role="region" aria-label="All continuations at depth 26"><table><thead><tr><th>Branch</th><th>Period 1,292</th><th>Period 900</th><th>Needs another letter</th><th>Competing prefixes</th></tr></thead><tbody>{''.join(sets)}</tbody></table></div>
 <h3>Follow a prefix</h3>
