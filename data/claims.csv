@@ -100630,12 +100630,12 @@ LRRRLRRR/deep_bound,LRRRLRRR,blank,deep_bound,onset + period >,4059499069440,"if
 LRL/age_limsup,LRL,blank,age_limsup,nonzero read age limsup >=,48,
 LRL/return_radius_limsup,LRL,blank,return_radius_limsup,nonzero first-return radius limsup >=,7,
 LRL/period_factor,LRL,blank,period_factor,period / maximum absolute drift component >=,66,if the path translates with nonzero drift
-LRL/axis_span,LRL,blank,axis_span,span of either coordinate in every tail >=,6,
+LRL/axis_span,LRL,blank,axis_span,span of either coordinate in every tail >=,7,
 LRL/diagonal_span,LRL,blank,diagonal_span,span of either x+y or x-y in every tail >=,12,
 LRL/unit_diagonal,LRL,blank,unit_diagonal,translation with both drift components of magnitude one,impossible,
 LRL/period_mod_0,LRL,blank,period_mod_0,period >=,132,if translating and P mod 4 = 0
 LRL/period_mod_2,LRL,blank,period_mod_2,period >=,198,if translating and P mod 4 = 2
-LRL/cap7_last_entry_sites,LRL,blank,cap7_last_entry_sites,distinct earlier writes used after each distant last crossing >=,15,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRL/cap7_last_entry_sites,LRL,blank,cap7_last_entry_sites,distinct earlier writes used after each distant last crossing >=,16,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
 LRL/cap7_columns,LRL,blank,cap7_columns,columns with reused sites >=,6,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
 LRL/cap7_rows,LRL,blank,cap7_rows,rows with reused sites >=,5,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
 LRL/cap7_window,LRL,blank,cap7_window,late departure window for ten earlier writes,832,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
@@ -100645,10 +100645,17 @@ LRL/cap7_period_factor,LRL,blank,cap7_period_factor,period per maximum absolute 
 LRL/cap7_fresh_entries,LRL,blank,cap7_fresh_entries,completed excursions before a sufficiently distant final entrance >=,20,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
 LRL/cap7_excess_prefix,LRL,blank,cap7_excess_prefix,"within this many gaps, a prefix consumes more than seven active sites per gap on average",13,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
 LRL/cap7_renewals_per_column_floor,LRL,blank,cap7_renewals_per_column_floor,required mean useful writes per column >= this base plus 1/13,7,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
-LRL/cap7_renewal_window,LRL,blank,cap7_renewal_window,consecutive gaps forcing a supply of at least eight in one gap,379,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
-LRL/cap7_renewals_in_gap,LRL,blank,cap7_renewals_in_gap,useful writes in some gap among every 379 consecutive gaps >=,8,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRL/cap7_renewal_window,LRL,blank,cap7_renewal_window,consecutive gaps forcing a supply of at least eight in one gap,366,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRL/cap7_renewals_in_gap,LRL,blank,cap7_renewals_in_gap,useful writes in some gap among every 366 consecutive gaps >=,8,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
 LRL/cap7_pre_entry_links,LRL,blank,cap7_pre_entry_links,nonzero first contacts supplied by earlier excursions before the final entrance >=,27,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
 LRL/cap7_pre_entry_boundary_links,LRL,blank,cap7_pre_entry_boundary_links,such earlier contacts in the first column alone >=,23,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRL/cap7_long_lifetime_min,LRL,blank,cap7_long_lifetime_min,number of last entrances defining long-lived useful writes >=,5,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRL/cap7_long_per_column_max,LRL,blank,cap7_long_per_column_max,writes active across at least five entrances per column <=,6,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRL/cap7_short_per_13_min,LRL,blank,cap7_short_per_13_min,useful writes crossing one to four entrances per 13 columns on average >=,14,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRL/cap7_at_min_period_max,LRL,blank,cap7_at_min_period_max,mean useful replacements per column if P = 82D <=,44,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRL/cap7_prior_pairs,LRL,blank,cap7_prior_pairs,vertical pairs of visits in the entrance column before final entry >=,29,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRL/cap7_next_cut_exits,LRL,blank,cap7_next_cut_exits,westward exits at the next cut before this final entrance >=,16,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRL/cap7_second_cut_exits,LRL,blank,cap7_second_cut_exits,westward exits two cuts ahead before this final entrance >=,9,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
 LRL/kernel_radius,LRL,blank,kernel_radius,nonzero first-return radius limsup >=,4,
 LRL/return_window_5,LRL,blank,return_window_5,every block of this many departures,280,contains a nonzero first return of radius at least 5
 LRL/return_window_6,LRL,blank,return_window_6,every block of this many departures,105850,contains a nonzero first return of radius at least 6
@@ -100699,12 +100706,12 @@ LRRRL/diagonal_span,LRRRL,blank,diagonal_span,span of either x+y or x-y in every
 LRLLRL/age_limsup,LRLLRL,blank,age_limsup,nonzero read age limsup >=,48,
 LRLLRL/return_radius_limsup,LRLLRL,blank,return_radius_limsup,nonzero first-return radius limsup >=,7,
 LRLLRL/period_factor,LRLLRL,blank,period_factor,period / maximum absolute drift component >=,66,if the path translates with nonzero drift
-LRLLRL/axis_span,LRLLRL,blank,axis_span,span of either coordinate in every tail >=,6,
+LRLLRL/axis_span,LRLLRL,blank,axis_span,span of either coordinate in every tail >=,7,
 LRLLRL/diagonal_span,LRLLRL,blank,diagonal_span,span of either x+y or x-y in every tail >=,12,
 LRLLRL/unit_diagonal,LRLLRL,blank,unit_diagonal,translation with both drift components of magnitude one,impossible,
 LRLLRL/period_mod_0,LRLLRL,blank,period_mod_0,period >=,132,if translating and P mod 4 = 0
 LRLLRL/period_mod_2,LRLLRL,blank,period_mod_2,period >=,198,if translating and P mod 4 = 2
-LRLLRL/cap7_last_entry_sites,LRLLRL,blank,cap7_last_entry_sites,distinct earlier writes used after each distant last crossing >=,15,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRLLRL/cap7_last_entry_sites,LRLLRL,blank,cap7_last_entry_sites,distinct earlier writes used after each distant last crossing >=,16,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
 LRLLRL/cap7_columns,LRLLRL,blank,cap7_columns,columns with reused sites >=,6,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
 LRLLRL/cap7_rows,LRLLRL,blank,cap7_rows,rows with reused sites >=,5,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
 LRLLRL/cap7_window,LRLLRL,blank,cap7_window,late departure window for ten earlier writes,832,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
@@ -100714,10 +100721,17 @@ LRLLRL/cap7_period_factor,LRLLRL,blank,cap7_period_factor,period per maximum abs
 LRLLRL/cap7_fresh_entries,LRLLRL,blank,cap7_fresh_entries,completed excursions before a sufficiently distant final entrance >=,20,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
 LRLLRL/cap7_excess_prefix,LRLLRL,blank,cap7_excess_prefix,"within this many gaps, a prefix consumes more than seven active sites per gap on average",13,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
 LRLLRL/cap7_renewals_per_column_floor,LRLLRL,blank,cap7_renewals_per_column_floor,required mean useful writes per column >= this base plus 1/13,7,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
-LRLLRL/cap7_renewal_window,LRLLRL,blank,cap7_renewal_window,consecutive gaps forcing a supply of at least eight in one gap,379,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
-LRLLRL/cap7_renewals_in_gap,LRLLRL,blank,cap7_renewals_in_gap,useful writes in some gap among every 379 consecutive gaps >=,8,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRLLRL/cap7_renewal_window,LRLLRL,blank,cap7_renewal_window,consecutive gaps forcing a supply of at least eight in one gap,366,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRLLRL/cap7_renewals_in_gap,LRLLRL,blank,cap7_renewals_in_gap,useful writes in some gap among every 366 consecutive gaps >=,8,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
 LRLLRL/cap7_pre_entry_links,LRLLRL,blank,cap7_pre_entry_links,nonzero first contacts supplied by earlier excursions before the final entrance >=,27,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
 LRLLRL/cap7_pre_entry_boundary_links,LRLLRL,blank,cap7_pre_entry_boundary_links,such earlier contacts in the first column alone >=,23,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRLLRL/cap7_long_lifetime_min,LRLLRL,blank,cap7_long_lifetime_min,number of last entrances defining long-lived useful writes >=,5,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRLLRL/cap7_long_per_column_max,LRLLRL,blank,cap7_long_per_column_max,writes active across at least five entrances per column <=,6,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRLLRL/cap7_short_per_13_min,LRLLRL,blank,cap7_short_per_13_min,useful writes crossing one to four entrances per 13 columns on average >=,14,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRLLRL/cap7_at_min_period_max,LRLLRL,blank,cap7_at_min_period_max,mean useful replacements per column if P = 82D <=,44,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRLLRL/cap7_prior_pairs,LRLLRL,blank,cap7_prior_pairs,vertical pairs of visits in the entrance column before final entry >=,29,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRLLRL/cap7_next_cut_exits,LRLLRL,blank,cap7_next_cut_exits,westward exits at the next cut before this final entrance >=,16,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRLLRL/cap7_second_cut_exits,LRLLRL,blank,cap7_second_cut_exits,westward exits two cuts ahead before this final entrance >=,9,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
 LRLLRL/kernel_radius,LRLLRL,blank,kernel_radius,nonzero first-return radius limsup >=,4,
 LRLLRL/return_window_5,LRLLRL,blank,return_window_5,every block of this many departures,280,contains a nonzero first return of radius at least 5
 LRLLRL/return_window_6,LRLLRL,blank,return_window_6,every block of this many departures,105850,contains a nonzero first return of radius at least 6

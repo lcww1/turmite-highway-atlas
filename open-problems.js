@@ -134,9 +134,11 @@ function updateBound() {
     let capText = "";
     if (capFactor) {
         capText = "A translating tail would need at least " + capFactor + " moves per column of net drift. " +
-            "With exactly 15 active sites at each last crossing, at least eight must be replaced in one gap out of every " +
-            option.dataset.prefix + " gaps. With a varying count, one gap out of every " +
-            option.dataset.window + " must supply eight or more.";
+            "Each distant last crossing would need at least " + option.dataset.stock + " active sites. " +
+            "At most " + option.dataset.long + " writes per column can last five or more crossings. " +
+            "On average, at least " + option.dataset.short + " per " + option.dataset.prefix +
+            " columns must be used within four crossings. Every " + option.dataset.window +
+            " gaps include one supplying eight or more.";
         if (valid && drift >= (parity ? 3 : 2)) {
             const max = Math.floor(p / capFactor);
             const allowed = max % 2 === parity ? max : max - 1;

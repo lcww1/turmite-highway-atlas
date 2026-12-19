@@ -10,7 +10,11 @@ Five new exclusions leave 152 open spellings and 148 primitive roots. The regist
 
 The `cap7_` fields apply only to LRL and LRLLRL **if all sufficiently late nonzero first returns have radius at most seven**. They are copied from [the conditional bounds table](../sweep/cap-seven.csv). Each field connects to an identically named key in [claims](../claims.csv). The source revision is pinned in [evidence](../evidence.csv). For repetitions the counts refer to colours projected modulo three.
 
-Count only new writes used in a nonzero first read after a later crossing. The required mean per column is the base `renewals_per_column_floor` plus 1/`excess_prefix`, giving 92/13. With 15 active sites at each crossing, at least one gap out of every 13 must supply eight or more. The `renewal_window` of 379 uses varying stock. The `pre_entry_links` include the `pre_entry_boundary_links` in the first column. Both count earlier excursions before the last entrance. These necessary conditions do not settle either rule.
+Count only new writes used in a nonzero first read after a later crossing. The required mean per column is the base `renewals_per_column_floor` plus 1/`excess_prefix`, giving 92/13. A gap runs between successive last entrances. The `renewal_window` of 366 uses the new minimum of 16 active sites. The `pre_entry_links` include the `pre_entry_boundary_links` in the first column. Both count earlier excursions before the last entrance. These necessary conditions do not settle either rule.
+
+* `long_lifetime_min` and `long_per_column_max` bound writes crossing five or more entrances by six per column. `short_per_13_min` is the complementary minimum per 13 columns averaged over a period. An individual block of 13 need not meet it.
+* `at_min_period_max` caps the mean number of useful writes at 44 per column only if P = 82D. In general 12U + 374D ≤ 11P.
+* `prior_pairs` counts earlier vertical pairs in the entrance column. `next_cut_exits` and `second_cut_exits` count earlier westward exits one and two columns farther east.
 
 * `last_entry_sites`, `columns` and `rows` are lower bounds on nonzero first reads and their coordinate projections after a sufficiently distant last entrance.
 * `window` and `old_sites` give a distinct-site reuse minimum in any late block of that many departures. `exact_radius_intervals` is the number of consecutive last-crossing intervals forcing a read of exactly seven.

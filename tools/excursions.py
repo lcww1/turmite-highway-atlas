@@ -12,24 +12,26 @@ RADIUS_REV = "65f63b42cd2a2a8880ad1e19f5f827fa7ec637d3"
 CUT_REV = "147e2eec8321b9fa45142febbe35d222470864c1"
 PARITY_REV = "2779a226f0f28e9bf6b8808dbb653abec9602576"
 BASE = "studies/return-excursions/"
-SUPPLY_REV = "7f6fd5ed75eaabcf2ef860d3873551f904a84032"
-SUPPLY_LEAN = "1a33ff211901aa6b1bfc1f7285fb1ea393d6cc51"
+SUPPLY_REV = "c33d2bcdf652fb64d4e8585062cad5b99e95a3ee"
+SUPPLY_LEAN = "964bc27b2e70287212ce7acc43303e9db2afc887"
 SUPPLY = "data/sweep/cap-seven.csv"
 CAP_KEYS = ("last_entry_sites", "columns", "rows", "window", "old_sites", "exact_radius_intervals",
             "period_factor", "fresh_entries", "excess_prefix", "renewals_per_column_floor",
-            "renewal_window", "renewals_in_gap", "pre_entry_links", "pre_entry_boundary_links")
+            "renewal_window", "renewals_in_gap", "pre_entry_links", "pre_entry_boundary_links",
+            "long_lifetime_min", "long_per_column_max", "short_per_13_min", "at_min_period_max",
+            "prior_pairs", "next_cut_exits", "second_cut_exits")
 EXPANDING = ("LLLLLRLL", "LLLLRLLL", "LRRRLLLR", "LLRRLRLL")
 
 
 def conditional():
-    if sha256((ROOT / SUPPLY).read_bytes()).hexdigest() != "4d6e1c68ae6cc6b67dc7a355b1ccd79e5f2551a2dc2fa2cb25194dcb6769a7e4":
+    if sha256((ROOT / SUPPLY).read_bytes()).hexdigest() != "748842e7cb400e51935971d84b822d1db4ea32ce42e403bde8f4789807f9cda4":
         raise ValueError("Review the pinned cap-seven tests")
     data, = read(SUPPLY)
     return data
 
 
 def bounds():
-    if sha256((ROOT / FILE).read_bytes()).hexdigest() != "3b528aa071a62c13fb9e4a086d55271bf3bf7a596c0b2120e5aea5a674863a98":
+    if sha256((ROOT / FILE).read_bytes()).hexdigest() != "393c1f1ff0d6dbcc1c5774f549a3b0f1711c784e27fd94abf8304acabf9250cd":
         raise ValueError("Review the pinned excursion study")
     rows = read(FILE)
     for r in rows:
@@ -57,6 +59,12 @@ def add_excursions(c, words):
                        FILE,locator=r["line"],basis=root+"/"+key)
                 continue
             c.cite(cid,"derivation","bound from the indicated finite search",FILE,locator=r["line"])
+            if root=="LRL" and key=="axis_span":
+                folder = IND+"seven/renewal/upper/strips/"
+                c.cite(cid,"exhaustive-search","seven rows cannot contain a tail of an unbounded walk",
+                       folder+"README.md",repo="lcww1/turmite-field-atlas",rev=SUPPLY_REV,
+                       audit=folder+"bands.csv",access="pinned-source",command="python3 -B "+folder+"verify.py --full")
+                continue
             if root=="LRL" and key=="return_radius_limsup":
                 cut(c,cid)
                 continue
@@ -150,7 +158,14 @@ def cut(c,cid):
 def add_supply(c,word,root):
     record = conditional()
     terms = {
-        "last_entry_sites": ("distinct earlier writes used after each distant last crossing >=", "quota14", "jobs.csv"),
+        "long_lifetime_min": ("number of last entrances defining long-lived useful writes >=", "renewal/upper", ""),
+        "long_per_column_max": ("writes active across at least five entrances per column <=", "renewal/upper", ""),
+        "short_per_13_min": ("useful writes crossing one to four entrances per 13 columns on average >=", "renewal/upper", ""),
+        "at_min_period_max": ("mean useful replacements per column if P = 82D <=", "renewal/upper/charges", "bounds.csv"),
+        "prior_pairs": ("vertical pairs of visits in the entrance column before final entry >=", "renewal/upper/charges", "bounds.csv"),
+        "next_cut_exits": ("westward exits at the next cut before this final entrance >=", "renewal/upper/early", "one.csv"),
+        "second_cut_exits": ("westward exits two cuts ahead before this final entrance >=", "renewal/upper/early", "two.csv"),
+        "last_entry_sites": ("distinct earlier writes used after each distant last crossing >=", "renewal/upper/stock", "jobs.csv"),
         "columns": ("columns with reused sites >=", "columns", "masks.csv"),
         "rows": ("rows with reused sites >=", "", "masks.csv"),
         "window": ("late departure window for ten earlier writes", "clock", "totals.csv"),
@@ -161,7 +176,7 @@ def add_supply(c,word,root):
         "excess_prefix": ("within this many gaps, a prefix consumes more than seven active sites per gap on average", "renewal", "jobs.csv"),
         "renewals_per_column_floor": ("required mean useful writes per column >= this base plus 1/13", "renewal", "summary.csv"),
         "renewal_window": ("consecutive gaps forcing a supply of at least eight in one gap", "renewal", "jobs.csv"),
-        "renewals_in_gap": ("useful writes in some gap among every 379 consecutive gaps >=", "renewal", "jobs.csv"),
+        "renewals_in_gap": ("useful writes in some gap among every 366 consecutive gaps >=", "renewal", "jobs.csv"),
         "pre_entry_links": ("nonzero first contacts supplied by earlier excursions before the final entrance >=", "renewal/slab/links", "counts.csv"),
         "pre_entry_boundary_links": ("such earlier contacts in the first column alone >=", "renewal/slab/links", "counts.csv"),
     }
@@ -175,6 +190,24 @@ def add_supply(c,word,root):
             continue
         folder = IND+"seven/"+(part+"/" if part else "")
         c.cite(cid,"derivation","conditional bound only",SUPPLY,locator=2)
+        if part == "renewal/upper":
+            c.cite(cid,"derivation","shared untouched interval and six admissible rows per column",
+                   folder+"README.md",repo="lcww1/turmite-field-atlas",rev=SUPPLY_REV,
+                   access="pinned-source",basis=root+"/cap7_columns")
+            if key=="short_per_13_min":
+                c.cite(cid,"derivation","subtract the long-lived contribution from the period minimum",
+                       SUPPLY,locator=2,basis=root+"/cap7_renewals_per_column_floor")
+            for name in (["six_long_from_reuse","short_rate"] if key=="short_per_13_min"
+                         else ["six_long_from_reuse"]):
+                c.lean(cid,SUPPLY_LEAN,KERNEL+"Lifetime.lean","TurmiteLean.Highways.Radius."+name,
+                       "conditional lifetime theorem with explicit hypotheses",KERNEL+"lifetime-axioms.txt",
+                       "python3 -B "+KERNEL+"check.py --quick")
+            continue
+        if key=="at_min_period_max":
+            for name in ("column_zeros","rate_ceiling","rate_at_limit"):
+                c.lean(cid,SUPPLY_LEAN,KERNEL+"Ceiling.lean","TurmiteLean.Highways.Radius."+name,
+                       "pair counts and period arithmetic with external costs",KERNEL+"ceiling-axioms.txt",
+                       "python3 -B "+KERNEL+"check.py --quick")
         c.cite(cid,"exhaustive-search","external computations and supporting argument",
                folder+"README.md",repo="lcww1/turmite-field-atlas",rev=SUPPLY_REV,
                audit=folder+audit,access="pinned-source",command="python3 -B "+folder+"verify.py --full")
@@ -193,6 +226,7 @@ def add_supply(c,word,root):
                 c.lean(cid,SUPPLY_LEAN,KERNEL+module+".lean","TurmiteLean.Highways.Radius."+name,
                        description,KERNEL+"renewal-axioms.txt","python3 -B "+KERNEL+"check.py --quick")
             if key in ("renewal_window", "renewals_in_gap"):
+                c.cite(cid,"derivation","stock floor of sixteen",SUPPLY,locator=2,basis=root+"/cap7_last_entry_sites")
                 c.cite(cid,"derivation","geometric bound of 36 surviving writes after reaching offset six",
                        folder+"pressure/README.md",repo="lcww1/turmite-field-atlas",rev=SUPPLY_REV,
                        access="pinned-source",command="python3 -B "+folder+"pressure/verify.py --full")

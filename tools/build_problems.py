@@ -188,6 +188,8 @@ def products():
                      f'data-min0="{options_by_rule[w]["period_min_mod0"]}" data-min2="{options_by_rule[w]["period_min_mod2"]}" '
                      f'data-cap-seven="{options_by_rule[w]["cap7_period_factor"]}" '
                      f'data-prefix="{options_by_rule[w]["cap7_excess_prefix"]}" data-window="{options_by_rule[w]["cap7_renewal_window"]}" '
+                     f'data-stock="{options_by_rule[w]["cap7_last_entry_sites"]}" data-short="{options_by_rule[w]["cap7_short_per_13_min"]}" '
+                     f'data-long="{options_by_rule[w]["cap7_long_per_column_max"]}" '
                      f'data-radius="{options_by_rule[w]["return_radius_limsup_ge"]}" '
                      f'data-factor="{options_by_rule[w]["period_factor_ge"]}" data-age="{options_by_rule[w]["age_limsup_ge"]}" '
                      f'data-diagonal="{options_by_rule[w]["diagonal_span_ge"]}" data-band="{limits[options_by_rule[w]["primitive_root"]]["age_slice"]}" '

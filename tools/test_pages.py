@@ -178,7 +178,9 @@ class AtlasPages(unittest.TestCase):
         cap = self.page.locator("#cap-seven-result")
         expect(cap).to_contain_text("radius at least eight")
         expect(cap).to_contain_text("82 moves")
-        expect(cap).to_contain_text("13 gaps")
+        expect(cap).to_contain_text("16 active sites")
+        expect(cap).to_contain_text("14 per 13 columns")
+        expect(cap).to_contain_text("Every 366 gaps")
         for period_text in ("156", "160", "234", "242"):
             period.fill(period_text)
             expect(cap).to_contain_text("radius at least eight")

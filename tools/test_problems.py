@@ -105,6 +105,7 @@ class RegisterTests(unittest.TestCase):
                 self.assertEqual(bool(row["window_radius"+str(r)]), root=="LRL")
             self.assertEqual(bool(row["period_min_mod2"]), root in ("LRL","LRLL"))
             if root=="LRL":
+                self.assertEqual(row["axis_span_ge"],"7")
                 self.assertEqual(row["return_radius_limsup_ge"],"7")
                 self.assertEqual(claims[word+"/kernel_radius"]["value"],"4")
                 for r,wait in ((5,"280"),(6,"105850"),(7,"3636021")):
@@ -118,10 +119,12 @@ class RegisterTests(unittest.TestCase):
 
     def test_cap_seven(self):
         claims = {r["claim_id"]:r for r in read("data/claims.csv")}
-        fields = {"last_entry_sites":15,"columns":6,"rows":5,"window":832,"old_sites":10,
+        fields = {"last_entry_sites":16,"columns":6,"rows":5,"window":832,"old_sites":10,
                   "exact_radius_intervals":11,"period_factor":82,"fresh_entries":20,
-                  "renewals_per_column_floor":7,"excess_prefix":13,"renewal_window":379,
-                  "renewals_in_gap":8,"pre_entry_links":27,"pre_entry_boundary_links":23}
+                  "renewals_per_column_floor":7,"excess_prefix":13,"renewal_window":366,
+                  "renewals_in_gap":8,"pre_entry_links":27,"pre_entry_boundary_links":23,
+                  "long_lifetime_min":5,"long_per_column_max":6,"short_per_13_min":14,
+                  "at_min_period_max":44,"prior_pairs":29,"next_cut_exits":16,"second_cut_exits":9}
         for word,row in self.lookup.items():
             for key,n in fields.items():
                 name = "cap7_"+key
