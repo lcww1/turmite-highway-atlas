@@ -4,7 +4,9 @@
 
 [Kernel proof](https://github.com/lcww1/turmite-lean/tree/2779a226f0f28e9bf6b8808dbb653abec9602576/studies/radius-induction) · [Full searches and window estimates](https://github.com/lcww1/turmite-field-atlas/tree/147e2eec8321b9fa45142febbe35d222470864c1/data/short-sweep/induction) · [First radius-seven trip](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/#LRL-first)
 
-Lean proves the induction and face-parity reduction and the unconditional radius-four result. External computations and boundary estimates give three uniform guarantees for LRL and LRLLRL. Every 280 blank moves include a nonzero read after reaching radius at least five. Every 105,850 include one of radius at least six and every 3,636,021 include one of radius at least seven. The preceding departure can predate the window. The [next cap](https://github.com/lcww1/turmite-field-atlas/tree/147e2eec8321b9fa45142febbe35d222470864c1/data/short-sweep/induction/seven) requires 12 old sites in at least five rows and columns. Unbounded ages remain open.
+Lean proves the induction and face-parity reduction and the unconditional radius-four result. External computations and boundary estimates give three uniform guarantees for LRL and LRLLRL. Every 280 blank moves include a nonzero read after reaching radius at least five. Every 105,850 include one of radius at least six and every 3,636,021 include one of radius at least seven. The preceding departure can predate the window.
+
+[An eventual cap of seven](https://github.com/lcww1/turmite-field-atlas/tree/dffa023963f680c54703771746c6813aec3dae0e/data/short-sweep/induction/seven) would require the [conditions in this table](cap-seven.csv), including at least 15 earlier writes in six columns and five rows at every distant last crossing. The [Lean overlap theorem](https://github.com/lcww1/turmite-lean/tree/2857473da3ec147cc7ac5dfd15cba69a73f9355a/studies/radius-induction/Supply.lean) uses two external premises. The period factor of 78 is conditional. The earlier factor of 66 applies without the cap. Unbounded ages remain open.
 
 ## Returns and memory · 19 December
 

@@ -94720,6 +94720,13 @@ LRL/diagonal_span,LRL,blank,diagonal_span,span of either x+y or x-y in every tai
 LRL/unit_diagonal,LRL,blank,unit_diagonal,translation with both drift components of magnitude one,impossible,
 LRL/period_mod_0,LRL,blank,period_mod_0,period >=,132,if translating and P mod 4 = 0
 LRL/period_mod_2,LRL,blank,period_mod_2,period >=,198,if translating and P mod 4 = 2
+LRL/cap7_last_entry_sites,LRL,blank,cap7_last_entry_sites,distinct earlier writes used after each distant last crossing >=,15,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRL/cap7_columns,LRL,blank,cap7_columns,columns with reused sites >=,6,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRL/cap7_rows,LRL,blank,cap7_rows,rows with reused sites >=,5,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRL/cap7_window,LRL,blank,cap7_window,late departure window for ten earlier writes,832,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRL/cap7_old_sites,LRL,blank,cap7_old_sites,earlier writes used in each 832 late departures >=,10,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRL/cap7_exact_radius_intervals,LRL,blank,cap7_exact_radius_intervals,consecutive late crossing intervals forcing radius exactly seven,11,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRL/cap7_period_factor,LRL,blank,cap7_period_factor,period per maximum absolute drift component >=,78,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
 LRL/kernel_radius,LRL,blank,kernel_radius,nonzero first-return radius limsup >=,4,
 LRL/return_window_5,LRL,blank,return_window_5,every block of this many departures,280,contains a nonzero first return of radius at least 5
 LRL/return_window_6,LRL,blank,return_window_6,every block of this many departures,105850,contains a nonzero first return of radius at least 6
@@ -94775,6 +94782,13 @@ LRLLRL/diagonal_span,LRLLRL,blank,diagonal_span,span of either x+y or x-y in eve
 LRLLRL/unit_diagonal,LRLLRL,blank,unit_diagonal,translation with both drift components of magnitude one,impossible,
 LRLLRL/period_mod_0,LRLLRL,blank,period_mod_0,period >=,132,if translating and P mod 4 = 0
 LRLLRL/period_mod_2,LRLLRL,blank,period_mod_2,period >=,198,if translating and P mod 4 = 2
+LRLLRL/cap7_last_entry_sites,LRLLRL,blank,cap7_last_entry_sites,distinct earlier writes used after each distant last crossing >=,15,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRLLRL/cap7_columns,LRLLRL,blank,cap7_columns,columns with reused sites >=,6,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRLLRL/cap7_rows,LRLLRL,blank,cap7_rows,rows with reused sites >=,5,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRLLRL/cap7_window,LRLLRL,blank,cap7_window,late departure window for ten earlier writes,832,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRLLRL/cap7_old_sites,LRLLRL,blank,cap7_old_sites,earlier writes used in each 832 late departures >=,10,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRLLRL/cap7_exact_radius_intervals,LRLLRL,blank,cap7_exact_radius_intervals,consecutive late crossing intervals forcing radius exactly seven,11,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+LRLLRL/cap7_period_factor,LRLLRL,blank,cap7_period_factor,period per maximum absolute drift component >=,78,"if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
 LRLLRL/kernel_radius,LRLLRL,blank,kernel_radius,nonzero first-return radius limsup >=,4,
 LRLLRL/return_window_5,LRLLRL,blank,return_window_5,every block of this many departures,280,contains a nonzero first return of radius at least 5
 LRLLRL/return_window_6,LRLLRL,blank,return_window_6,every block of this many departures,105850,contains a nonzero first return of radius at least 6

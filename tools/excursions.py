@@ -12,7 +12,18 @@ RADIUS_REV = "65f63b42cd2a2a8880ad1e19f5f827fa7ec637d3"
 CUT_REV = "147e2eec8321b9fa45142febbe35d222470864c1"
 PARITY_REV = "2779a226f0f28e9bf6b8808dbb653abec9602576"
 BASE = "studies/return-excursions/"
+SUPPLY_REV = "dffa023963f680c54703771746c6813aec3dae0e"
+SUPPLY_LEAN = "2857473da3ec147cc7ac5dfd15cba69a73f9355a"
+SUPPLY = "data/sweep/cap-seven.csv"
+CAP_KEYS = ("last_entry_sites", "columns", "rows", "window", "old_sites", "exact_radius_intervals", "period_factor")
 EXPANDING = ("LLLLLRLL", "LLLLRLLL", "LRRRLLLR", "LLRRLRLL")
+
+
+def conditional():
+    if sha256((ROOT / SUPPLY).read_bytes()).hexdigest() != "52bf6fc2e0a7e86b8e19f9147040f0dae8e045087e2a73edc8e0420ea035e521":
+        raise ValueError("Review the pinned cap-seven tests")
+    data, = read(SUPPLY)
+    return data
 
 
 def bounds():
@@ -70,6 +81,7 @@ def add_excursions(c, words):
                 if parity:
                     c.cite(cid,"derivation","unit diagonal displacement excluded", FILE,basis=unit,locator=r["line"])
         if root=="LRL":
+            add_supply(c,w,root)
             cid = c.add(w,"kernel_radius","4","nonzero first-return radius limsup >=")
             c.lean(cid,RADIUS_REV,KERNEL+"Applications.lean",
                    "TurmiteLean.Highways.Radius."+("LRL_four" if w==root else "LRL_powers"),
@@ -131,3 +143,34 @@ def cut(c,cid):
     c.lean(cid,PARITY_REV,KERNEL+"Cut.lean","TurmiteLean.Highways.Radius.cut_iff",
            "equivalence of constrained and general barriers only",KERNEL+"cut-axioms.txt",
            "python3 -B "+KERNEL+"check.py --quick")
+
+
+def add_supply(c,word,root):
+    record = conditional()
+    terms = {
+        "last_entry_sites": ("distinct earlier writes used after each distant last crossing >=", "quota14", "jobs.csv"),
+        "columns": ("columns with reused sites >=", "columns", "masks.csv"),
+        "rows": ("rows with reused sites >=", "", "masks.csv"),
+        "window": ("late departure window for ten earlier writes", "clock", "totals.csv"),
+        "old_sites": ("earlier writes used in each 832 late departures >=", "clock", "totals.csv"),
+        "exact_radius_intervals": ("consecutive late crossing intervals forcing radius exactly seven", "columns", "masks.csv"),
+        "period_factor": ("period per maximum absolute drift component >=", "entries", "counts.csv"),
+    }
+    for key in CAP_KEYS:
+        label, part, audit = terms[key]
+        cid = c.add(word,"cap7_"+key,record[key],label,
+                    "if all sufficiently late nonzero first returns have radius at most seven, projected modulo three")
+        if word != root:
+            c.cite(cid,"repetition","positions and projected colours agree",SUPPLY,
+                   basis=root+"/cap7_"+key,locator=2)
+            continue
+        folder = IND+"seven/"+(part+"/" if part else "")
+        c.cite(cid,"derivation","conditional bound only",SUPPLY,locator=2)
+        c.cite(cid,"exhaustive-search","external computations and supporting argument",
+               folder+"README.md",repo="lcww1/turmite-field-atlas",rev=SUPPLY_REV,
+               audit=folder+audit,access="pinned-source",command="python3 -B "+folder+"verify.py --full")
+        if key=="exact_radius_intervals":
+            cut(c,cid)
+            c.lean(cid,SUPPLY_LEAN,KERNEL+"Supply.lean","TurmiteLean.Highways.Radius.eleven",
+                   "overlap implication with both numerical premises explicit",KERNEL+"supply-axioms.txt",
+                   "python3 -B "+KERNEL+"check.py --quick")

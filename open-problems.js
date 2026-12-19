@@ -129,6 +129,20 @@ function updateBound() {
             "Infinitely many trips also leave a 7 × 7 square and return. ") +
         "The age and radius bounds may use different trips. " +
         "A diagonal tail would need a transverse span of at least " + diagonal + " in x + y or x − y.";
+    const capFactor = Number(option.dataset.capSeven);
+    byId("cap-seven").hidden = !capFactor;
+    let capText = "";
+    if (capFactor) {
+        capText = "A translating tail would need at least " + capFactor + " moves per column of net drift.";
+        if (valid && drift >= (parity ? 3 : 2)) {
+            const max = Math.floor(p / capFactor);
+            const allowed = max % 2 === parity ? max : max - 1;
+            capText += allowed < (parity ? 3 : 2)
+                ? " A period of " + format(p) + " would therefore force a nonzero return of radius at least eight in every sufficiently late period."
+                : " With this cap and period, the magnitude of each drift component could be at most " + format(allowed) + ".";
+        }
+    }
+    byId("cap-seven-result").textContent = capText;
     byId("trip-link").href = "https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/#" + root;
     byId("trip-link").textContent = "Explore a first return for " + root;
     byId("bound-answer").textContent = answer;

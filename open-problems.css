@@ -112,3 +112,6 @@
 #calculator .limits { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 14px; line-height: 1.55; }
 .limits strong { display: block; margin-bottom: 4px; color: var(--teal); }
 #return-limit { margin: .5em 0 .8em; }
+
+#cap-seven {border-left:3px solid var(--teal);padding:0 1em;margin:1em 0}
+#cap-seven p {margin:.45em 0}

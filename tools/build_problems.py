@@ -9,7 +9,7 @@ import re
 from atlas_navigation import ROOT, mast, foot
 from build_coverage import primitive, csv_text
 from coverage_summary import POSITIVE, read
-from excursions import EXPANDING, bounds as excursion_bounds
+from excursions import CAP_KEYS, conditional, EXPANDING, bounds as excursion_bounds
 from page_jump import insert_controls
 from short_bounds import observations, ROOTS, SLOW, WORDS, FILE
 
@@ -23,7 +23,7 @@ FIELDS = """id rule length primitive_root copies baseline_status current_status 
 field_moves field_stop field_line followup_outcome followup_moves followup_file followup_line
 coverage_url claim_id scan_root scan_clock period_cap onset_plus_period_gt scan_claim_id
 age_limsup_ge return_radius_limsup_ge period_factor_ge axis_span_ge diagonal_span_ge return_claim_id
-window_radius5 window_radius6 window_radius7 period_min_mod0 period_min_mod2""".split()
+window_radius5 window_radius6 window_radius7 period_min_mod0 period_min_mod2""".split() + ["cap7_"+k for k in CAP_KEYS]
 
 
 def require(ok, detail):
@@ -58,6 +58,7 @@ def short_rules():
                 follow[w] = dict(r, file=path, line=i)
     tests = observations()
     limits = excursion_bounds()
+    cap7 = conditional()
     for w in ROOTS:
         i, r = tests[w, "deep"]
         require(int(live[w]["historical_depth"]) == int(r["start"]), "Checkpoint depth mismatch")
@@ -87,6 +88,7 @@ def short_rules():
             age_limsup_ge=bound.get("age",""), return_radius_limsup_ge=bound.get("radius",""),
             period_factor_ge=bound.get("period_factor",""), axis_span_ge=bound.get("axis_span",""),
             diagonal_span_ge=bound.get("diagonal_span",""),
+            **{"cap7_"+k:cap7[k] if root=="LRL" else "" for k in CAP_KEYS},
             window_radius5=280 if root=="LRL" else "",
             window_radius6=105850 if root=="LRL" else "",
             window_radius7=3636021 if root=="LRL" else "",
@@ -184,6 +186,7 @@ def products():
     limits = excursion_bounds()
     bounds = "".join(f'<option value="{w}" data-limit="{options_by_rule[w]["onset_plus_period_gt"]}" '
                      f'data-min0="{options_by_rule[w]["period_min_mod0"]}" data-min2="{options_by_rule[w]["period_min_mod2"]}" '
+                     f'data-cap-seven="{options_by_rule[w]["cap7_period_factor"]}" '
                      f'data-radius="{options_by_rule[w]["return_radius_limsup_ge"]}" '
                      f'data-factor="{options_by_rule[w]["period_factor_ge"]}" data-age="{options_by_rule[w]["age_limsup_ge"]}" '
                      f'data-diagonal="{options_by_rule[w]["diagonal_span_ge"]}" data-band="{limits[options_by_rule[w]["primitive_root"]]["age_slice"]}" '

@@ -116,6 +116,22 @@ class RegisterTests(unittest.TestCase):
                     self.assertEqual(row["period_min_mod"+str(residue)],expected)
                     self.assertEqual(claims[word+"/period_mod_"+str(residue)]["value"],expected)
 
+    def test_cap_seven(self):
+        claims = {r["claim_id"]:r for r in read("data/claims.csv")}
+        fields = {"last_entry_sites":15,"columns":6,"rows":5,"window":832,"old_sites":10,
+                  "exact_radius_intervals":11,"period_factor":78}
+        for word,row in self.lookup.items():
+            for key,n in fields.items():
+                name = "cap7_"+key
+                if word not in ("LRL","LRLLRL"):
+                    self.assertFalse(row[name])
+                    continue
+                self.assertEqual(row[name],str(n))
+                claim = claims[word+"/"+name]
+                self.assertEqual(claim["value"],str(n))
+                self.assertIn("if all sufficiently late",claim["assumptions"])
+                self.assertEqual(row["period_factor_ge"],"66")
+
     def test_questions(self):
         problems = json.loads((DATA / "problems.json").read_text())
         self.assertTrue(all(p["sources"] and p["known"] and p["scope"] and p["resolve"] for p in problems))

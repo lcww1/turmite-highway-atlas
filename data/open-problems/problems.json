@@ -230,9 +230,33 @@
     "status": "Open",
     "reviewed": "2026-12-19",
     "scope": "Start from blank with LRL, LRR, LRLL, LRRR, their four doubles, or LLLRR, LLRRL, LLRRR, LRRLL and LRRRL. Age counts moves since the previous departure from the same cell. Radius is the largest absolute coordinate change during the trip. The site can vary from trip to trip.",
-    "known": "For LRL and LRLLRL, every 3,636,021 moves from blank include a nonzero first return after reaching radius at least seven. Crossing 16 fresh columns also forces one. Distinct cells therefore witness these returns arbitrarily late. The shorter windows of 280 and 105,850 moves still guarantee radii five and six respectively. Lean proves the moving-square and boundary reductions and the unconditional radius-four result. Two external searches agree on all 32,768 parts of the radius-six exclusion. The other eight roots in this study retain their radius-four guarantee. Four separate expanding walks have unbounded ages and radii in Lean.",
-    "resolve": "Exclude an eventual cap of seven for LRL. Every sufficiently distant last entrance would need to reuse at least 12 sites painted before entry, across at least five rows and five columns. Test whether the previous excursions can supply those colours without a radius-eight nonzero return. Proving unbounded ages requires excluding all larger caps too. A candidate from a finite seed still needs a reachability argument for blank.",
+    "known": "LRL and LRLLRL force radius at least seven in every 3,636,021 blank moves and in each fresh band of 16 columns. The shorter guarantees are five in 280 moves and six in 105,850. Lean proves the boundary and overlap arguments. The numerical tests use external computations. An eventual cap of seven would require a translating tail with at least 78 moves per column of net drift. At each sufficiently distant last crossing the walk must reuse 15 earlier writes in at least six columns and five rows. Every 832 late moves must reuse ten earlier writes. A nonzero return of exactly seven is required in every eleven consecutive last-crossing intervals. The unconditional Lean radius bound for LRL is four. Four separate expanding walks have unbounded ages and radii in Lean.",
+    "resolve": "Determine whether one walk can keep supplying those sites across all successive cuts without a nonzero return of radius eight or more. Track the actual colours before entry, including paint outside the region used by the future walk. Excluding seven would advance the induction one step. Unbounded ages require excluding every larger cap as well.",
     "sources": [
+      {
+        "label": "Cap-seven results",
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/dffa023963f680c54703771746c6813aec3dae0e/data/short-sweep/induction/seven"
+      },
+      {
+        "label": "Nineteen entries and the speed bound",
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/dffa023963f680c54703771746c6813aec3dae0e/data/short-sweep/induction/seven/entries"
+      },
+      {
+        "label": "Six-column tests",
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/dffa023963f680c54703771746c6813aec3dae0e/data/short-sweep/induction/seven/columns"
+      },
+      {
+        "label": "Every late clock",
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/dffa023963f680c54703771746c6813aec3dae0e/data/short-sweep/induction/seven/clock"
+      },
+      {
+        "label": "Lean supply and overlap",
+        "href": "https://github.com/lcww1/turmite-lean/tree/2857473da3ec147cc7ac5dfd15cba69a73f9355a/studies/radius-induction/Supply.lean"
+      },
+      {
+        "label": "Conditional bounds CSV",
+        "href": "data/sweep/cap-seven.csv"
+      },
       {
         "label": "Explore the trips",
         "href": "https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/"
@@ -248,10 +272,6 @@
       {
         "label": "Moving-square time bound",
         "href": "https://github.com/lcww1/turmite-field-atlas/tree/147e2eec8321b9fa45142febbe35d222470864c1/data/short-sweep/induction/six/moving"
-      },
-      {
-        "label": "Constraints on a cap of seven",
-        "href": "https://github.com/lcww1/turmite-field-atlas/tree/147e2eec8321b9fa45142febbe35d222470864c1/data/short-sweep/induction/seven"
       },
       {
         "label": "Lean induction and boundary proofs",

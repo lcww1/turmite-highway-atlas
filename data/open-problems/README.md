@@ -6,6 +6,14 @@
 
 Five new exclusions leave 152 open spellings and 148 primitive roots. The register retains all 157 IDs and updates each live claim. Select **Settled** on the website or filter the CSV on `current_status=excluded`. [Proof scopes](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html#short-exclusions)
 
+## Testing a cap of seven
+
+The `cap7_` fields apply only to LRL and LRLLRL **if all sufficiently late nonzero first returns have radius at most seven**. They are copied from [the conditional bounds table](../sweep/cap-seven.csv). Each field connects to an identically named key in [claims](../claims.csv). The source revision is pinned in [evidence](../evidence.csv). For repetitions the counts refer to colours projected modulo three.
+
+* `last_entry_sites`, `columns` and `rows` are lower bounds on nonzero first reads and their coordinate projections after a sufficiently distant last entrance.
+* `window` and `old_sites` give a distinct-site reuse minimum in any late block of that many departures. `exact_radius_intervals` is the number of consecutive last-crossing intervals forcing a read of exactly seven.
+* `period_factor` is the conditional minimum period per unit of maximum absolute drift. The unconditional `period_factor_ge` stays 66 for both rules. The calculator tests the [nineteen-entry inequality](https://github.com/lcww1/turmite-field-atlas/tree/dffa023963f680c54703771746c6813aec3dae0e/data/short-sweep/induction/seven/entries/) together with displacement parity and the unit diagonal exclusion. A period that forces a wider return is not excluded by that fact alone.
+
 ## Finite period tests · 19 December
 
 The [calculator](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-bounds) covers 13 open words. For the four roots and their doubles the longest test starts at a retained checkpoint. Five slow phases use a shorter blank test. In the register CSV, `scan_root` identifies the walk supplying the evidence. Its `scan_clock` is T, and `onset_plus_period_gt` is the strict threshold T − 128 for periods through `period_cap`. The scan statement has its own `scan_claim_id`. No highway status changes. The original `claim_id` still refers to the classification.
