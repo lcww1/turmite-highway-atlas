@@ -1,6 +1,6 @@
 # Open problems
 
-[Interactive register](https://lcww1.github.io/turmite-highway-atlas/open-problems.html) · [Short-rule CSV](data/open-problems/short-rules.csv) · [Questions and references](data/open-problems/problems.json) · [Data and update policy](data/open-problems/)
+[Interactive register](https://lcww1.github.io/turmite-highway-atlas/open-problems.html) · [Short-rule CSV](data/open-problems/short-rules.csv) · [Onset calculator](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-bounds) · [Questions and references](data/open-problems/problems.json) · [Data and update policy](data/open-problems/)
 
 The 157 spellings in the original register represent 153 primitive roots. The current ledger leaves 152 spellings open, representing 148 primitive roots.
 
@@ -12,11 +12,11 @@ These questions are open in the cited research at the dates shown. A finite obse
 
 Start each L-first word of one to eight letters on a blank grid, with the head at the origin facing north. A highway repeats the head path from some move onwards, with a positive period and a fixed nonzero displacement.
 
-Five of the original 157 starts now have exclusions. Lean proves the expansions of LLLLLRLL, LLLLRLLL, LRRRLLLR and LLRRLRLL from blank. For LRLRRR, independent blank replays supply the entrance to a Lean continuation proof. The 152 remaining spellings represent 148 primitive words.
+Five of the original 157 starts now have exclusions. Lean proves the expansions of LLLLLRLL, LLLLRLLL, LRRRLLLR and LLRRLRLL from blank. For LRLRRR, independent blank replays supply the entrance to a Lean continuation proof. The 152 remaining spellings represent 148 primitive words. The four shortest roots and their doubles have new onset bounds. For these eight and the five phases of LLLRR, Lean proves that onset plus period must exceed 65,536. The larger bounds use external computations.
 
 For each start, supply a verified entrance and propagation argument from blank, or prove that every nonzero translating tail is impossible. A longer finite run can improve a record without settling it.
 
-[Browse the short rules](#short-rules) · [Five exclusions and proof scopes](coverage-notes.html#short-exclusions) · [Evidence and detector limits](coverage-notes.html#search-horizons) · [How to prove propagation](https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/METHODS.md#checking-an-infinite-tail-from-finite-data)
+[Browse the short rules](#short-rules) · [Test a proposed period](#short-bounds) · [Power transfer and finite bounds](https://github.com/lcww1/turmite-lean/tree/2f9e597075ba7234190c3e9b0aa0c8505f4b1632/studies/short-powers) · [Replay records](https://github.com/lcww1/turmite-field-atlas/tree/09baea6f83c2f6d53227904054b888265262aeba/data/short-sweep/short-powers) · [Five exclusions and proof scopes](coverage-notes.html#short-exclusions) · [Evidence and detector limits](coverage-notes.html#search-horizons) · [How to prove propagation](https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/METHODS.md#checking-an-infinite-tail-from-finite-data)
 
 ## OP-02 · Is 65 the first exceptional length?
 

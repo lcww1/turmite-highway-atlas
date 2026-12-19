@@ -6,12 +6,24 @@
     "status": "Open",
     "reviewed": "2026-12-19",
     "scope": "Start each L-first word of one to eight letters on a blank grid, with the head at the origin facing north. A highway repeats the head path from some move onwards, with a positive period and a fixed nonzero displacement.",
-    "known": "Five of the original 157 starts now have exclusions. Lean proves the expansions of LLLLLRLL, LLLLRLLL, LRRRLLLR and LLRRLRLL from blank. For LRLRRR, independent blank replays supply the entrance to a Lean continuation proof. The 152 remaining spellings represent 148 primitive words.",
+    "known": "Five of the original 157 starts now have exclusions. Lean proves the expansions of LLLLLRLL, LLLLRLLL, LRRRLLLR and LLRRLRLL from blank. For LRLRRR, independent blank replays supply the entrance to a Lean continuation proof. The 152 remaining spellings represent 148 primitive words. The four shortest roots and their doubles have new onset bounds. For these eight and the five phases of LLLRR, Lean proves that onset plus period must exceed 65,536. The larger bounds use external computations.",
     "resolve": "For each start, supply a verified entrance and propagation argument from blank, or prove that every nonzero translating tail is impossible. A longer finite run can improve a record without settling it.",
     "sources": [
       {
         "label": "Browse the short rules",
         "href": "#short-rules"
+      },
+      {
+        "label": "Test a proposed period",
+        "href": "#short-bounds"
+      },
+      {
+        "label": "Power transfer and finite bounds",
+        "href": "https://github.com/lcww1/turmite-lean/tree/2f9e597075ba7234190c3e9b0aa0c8505f4b1632/studies/short-powers"
+      },
+      {
+        "label": "Replay records",
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/09baea6f83c2f6d53227904054b888265262aeba/data/short-sweep/short-powers"
       },
       {
         "label": "Five exclusions and proof scopes",

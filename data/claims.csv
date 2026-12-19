@@ -86258,3 +86258,37 @@ LLLLLLLLLLLLLRLLLLLLLLLLLLLLRLLLLLLLLLLLLLLRLLLLLLLLLLLLLLRLLLLLLLLLLLLLLRLLLLLL
 LRRRLLLRLR/first_wrong_read,LRRRLLLRLR,paired finite boards,first_wrong_read,equals,0,offset from each recorded entry
 LRRRLLLRLR/first_different_turn,LRRRLLLRLR,paired finite boards,first_different_turn,equals,12,offset from each recorded entry
 LRRRLLLRLR/first_different_position,LRRRLLLRLR,paired finite boards,first_different_position,equals,13,offset from each recorded entry
+LRL/kernel_bound,LRL,blank,kernel_bound,onset + period >,65536,if the head path translates with positive period
+LRL/blank_bound,LRL,blank,blank_bound,onset + period >,17179869184,if translating with 1 <= P <= 17179869184
+LRL/deep_bound,LRL,blank,deep_bound,onset + period >,3866141655040,"if translating with 1 <= P <= 17179869184, using retained LRL checkpoint 3848961785856"
+LRR/kernel_bound,LRR,blank,kernel_bound,onset + period >,65536,if the head path translates with positive period
+LRR/blank_bound,LRR,blank,blank_bound,onset + period >,17179869184,if translating with 1 <= P <= 17179869184
+LRR/deep_bound,LRR,blank,deep_bound,onset + period >,10017189134336,"if translating with 1 <= P <= 17179869184, using retained LRR checkpoint 10000009265152"
+LRLL/kernel_bound,LRLL,blank,kernel_bound,onset + period >,65536,if the head path translates with positive period
+LRLL/blank_bound,LRLL,blank,blank_bound,onset + period >,17179869184,if translating with 1 <= P <= 17179869184
+LRLL/deep_bound,LRLL,blank,deep_bound,onset + period >,3925801435136,"if translating with 1 <= P <= 17179869184, using retained LRLL checkpoint 3908621565952"
+LRRR/kernel_bound,LRRR,blank,kernel_bound,onset + period >,65536,if the head path translates with positive period
+LRRR/blank_bound,LRRR,blank,blank_bound,onset + period >,17179869184,if translating with 1 <= P <= 17179869184
+LRRR/deep_bound,LRRR,blank,deep_bound,onset + period >,4059499069440,"if translating with 1 <= P <= 17179869184, using retained LRRR checkpoint 4042319200256"
+LLLRR/kernel_bound,LLLRR,blank,kernel_bound,onset + period >,65536,if the head path translates with positive period
+LLLRR/blank_bound,LLLRR,blank,blank_bound,onset + period >,17179869184,if translating with 1 <= P <= 17179869184
+LLRRL/kernel_bound,LLRRL,blank,kernel_bound,onset + period >,65536,if the head path translates with positive period
+LLRRL/blank_bound,LLRRL,blank,blank_bound,onset + period >,17179869184,if translating with 1 <= P <= 17179869184
+LLRRR/kernel_bound,LLRRR,blank,kernel_bound,onset + period >,65536,if the head path translates with positive period
+LLRRR/blank_bound,LLRRR,blank,blank_bound,onset + period >,17179869184,if translating with 1 <= P <= 17179869184
+LRRLL/kernel_bound,LRRLL,blank,kernel_bound,onset + period >,65536,if the head path translates with positive period
+LRRLL/blank_bound,LRRLL,blank,blank_bound,onset + period >,17179869184,if translating with 1 <= P <= 17179869184
+LRRRL/kernel_bound,LRRRL,blank,kernel_bound,onset + period >,65536,if the head path translates with positive period
+LRRRL/blank_bound,LRRRL,blank,blank_bound,onset + period >,17179869184,if translating with 1 <= P <= 17179869184
+LRLLRL/kernel_bound,LRLLRL,blank,kernel_bound,onset + period >,65536,if the head path translates with positive period
+LRLLRL/blank_bound,LRLLRL,blank,blank_bound,onset + period >,17179869184,if translating with 1 <= P <= 17179869184
+LRLLRL/deep_bound,LRLLRL,blank,deep_bound,onset + period >,3866141655040,"if translating with 1 <= P <= 17179869184, using retained LRL checkpoint 3848961785856"
+LRRLRR/kernel_bound,LRRLRR,blank,kernel_bound,onset + period >,65536,if the head path translates with positive period
+LRRLRR/blank_bound,LRRLRR,blank,blank_bound,onset + period >,17179869184,if translating with 1 <= P <= 17179869184
+LRRLRR/deep_bound,LRRLRR,blank,deep_bound,onset + period >,10017189134336,"if translating with 1 <= P <= 17179869184, using retained LRR checkpoint 10000009265152"
+LRLLLRLL/kernel_bound,LRLLLRLL,blank,kernel_bound,onset + period >,65536,if the head path translates with positive period
+LRLLLRLL/blank_bound,LRLLLRLL,blank,blank_bound,onset + period >,17179869184,if translating with 1 <= P <= 17179869184
+LRLLLRLL/deep_bound,LRLLLRLL,blank,deep_bound,onset + period >,3925801435136,"if translating with 1 <= P <= 17179869184, using retained LRLL checkpoint 3908621565952"
+LRRRLRRR/kernel_bound,LRRRLRRR,blank,kernel_bound,onset + period >,65536,if the head path translates with positive period
+LRRRLRRR/blank_bound,LRRRLRRR,blank,blank_bound,onset + period >,17179869184,if translating with 1 <= P <= 17179869184
+LRRRLRRR/deep_bound,LRRRLRRR,blank,deep_bound,onset + period >,4059499069440,"if translating with 1 <= P <= 17179869184, using retained LRRR checkpoint 4042319200256"

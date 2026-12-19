@@ -91,3 +91,20 @@
 }
 
 @media (max-width: 368px) { .distribution li b { display: inline; font-size: 14px; } .distribution ul { gap: 5px; font-size: 13px; } }
+
+#calculator:not([hidden]) {
+    display: grid;
+    grid-template-columns: minmax(9rem,1fr) minmax(11rem,1.1fr) minmax(0,2.6fr);
+    align-items: center;
+    gap: 18px;
+    padding: 18px;
+    margin: 20px 0;
+    border-left: 3px solid var(--teal);
+    background: #edf2ec;
+}
+#calculator label { font-size: 14px; font-weight: 600; color: var(--teal); }
+#calculator :is(input,select) { width: 100%; min-width: 0; height: 43px; margin-top: 6px; padding: 7px 10px; font: 16px ui-monospace, monospace; box-sizing: border-box; }
+#bound-answer { font-size: 17px; line-height: 1.5; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+@media (max-width: 750px) {
+    #calculator:not([hidden]) { grid-template-columns: minmax(0,1fr); gap: 12px; }
+}

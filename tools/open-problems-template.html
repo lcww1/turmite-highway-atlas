@@ -15,7 +15,7 @@
 <div><p class="kicker">Coverage as of <!-- DATE --></p>
 <h1>Open problems</h1>
 <p>Which walks eventually repeat with a nonzero shift? Start with the shortest undecided words, or explore the questions behind the proofs.</p>
-<div class="jump-links"><a href="#short-rules">Short rules ↓</a><a href="#questions">Research questions ↓</a><a href="#evidence">Report progress ↓</a></div></div>
+<div class="jump-links"><a href="#short-rules">Short rules ↓</a><a href="#short-bounds">Onset bounds ↓</a><a href="#questions">Research questions ↓</a><a href="#evidence">Report progress ↓</a></div></div>
 <!-- BREAKDOWN -->
 </header>
 <section id="short-rules" aria-labelledby="short-title">
@@ -23,9 +23,9 @@
 <a class="download" href="data/open-problems/short-rules.csv" download>Download CSV ↓</a></div>
 <p class="summary"><!-- SUMMARY --> Each walk starts at the origin facing north on a blank grid. Select a word for its coverage record and search limits.</p>
 <details class="scope"><summary>What do the labels and clocks mean?</summary>
-<p>“Open” means the reviewed evidence gives neither a highway proof nor an exclusion. A finite stop does not bound the first possible highway. A <em>square</em> or <em>confined</em> observation describes a sampled walk and leaves its eventual behaviour open.</p>
-<p>The two time columns count completed physical moves in separate studies. The first uses the original <a href="data/open-problems/field-sweep.csv">Field Atlas sweep</a>. The second shows the furthest stop in the three linked short-rule follow-ups. The separate continuation of <a href="coverage.html#LRLRLRRL">LRLRLRRL</a> is outside its site-limited trial. A dash means no matching observation in that study.</p>
-<p>The primitive root is the shortest word whose exact repetition gives the spelling. Those repetitions preserve the head path, although their read colours can differ. The original sweep omitted repeated spellings. No clock is copied from the shorter word. Rotations keep separate records.</p>
+<p>“Open” means the reviewed evidence gives neither a highway proof nor an exclusion. A finite stop alone cannot settle eventual translation. A mismatch test can constrain the onset for a specified period. A <em>square</em> or <em>confined</em> observation describes a sampled walk and leaves its eventual behaviour open.</p>
+<p>The two time columns count completed physical moves in separate studies. The first uses the original <a href="data/open-problems/field-sweep.csv">Field Atlas sweep</a>. The second shows the furthest stop in the linked short-rule follow-ups, including the latest checkpoint extensions. The separate continuation of <a href="coverage.html#LRLRLRRL">LRLRLRRL</a> is outside its site-limited trial. A dash means no matching observation in that study.</p>
+<p>The primitive root is the shortest word whose exact repetition gives the spelling. Those repetitions preserve the head path, although their read colours can differ. The original sweep omitted repeated spellings. Follow-up clocks are literal. A separate bound can transfer from the shorter word. Rotations keep separate records.</p>
 <p><a href="coverage-notes.html#search-horizons">Detector windows</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/tree/main/data/open-problems">Methods and data</a></p></details>
 <div id="filters" hidden>
 <div class="filter-row">
@@ -46,6 +46,19 @@
 <!-- ROWS -->
 </tbody></table>
 <!-- pager-bottom --><!-- /pager-bottom -->
+</section>
+<section id="short-bounds" aria-labelledby="bound-title">
+<div class="section-title"><h2 id="bound-title">How late could a highway start?</h2>
+<a class="download" href="data/sweep/short-powers.csv" download>Scan results ↓</a></div>
+<p class="summary">All 13 spellings here remain open. Choose a period to see a lower bound on the onset from the last 128 moves of the tested path. Exact repetitions inherit the root’s head path.</p>
+<div id="calculator" hidden>
+<label>Literal rule<select id="bound-word"><!-- BOUNDS --></select></label>
+<label>Period in moves<input id="bound-period" inputmode="numeric" value="65536" maxlength="15" autocomplete="off"></label>
+<output id="bound-answer" for="bound-word bound-period" aria-live="polite"></output>
+</div>
+<noscript>For each scan with zero matches, subtract 128 and the candidate period from the stop clock and add one. Only use even periods up to the stated cap.</noscript>
+<p class="summary">A translating path would repeat the last block one period earlier if both blocks fell in the tail. The test covers periods up to 17,179,869,184. The late scans for LRL, LRR, LRLL and LRRR use retained checkpoints. The five-letter scans start from blank. Lean independently proves that onset plus period exceeds 65,536 from blank for all 13 spellings.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/tree/09baea6f83c2f6d53227904054b888265262aeba/data/short-sweep/short-powers">Replay evidence and limits</a> · <a href="https://github.com/lcww1/turmite-lean/tree/2f9e597075ba7234190c3e9b0aa0c8505f4b1632/studies/short-powers">Lean proofs</a></p>
 </section>
 <section id="questions" aria-labelledby="questions-title">
 <div class="section-title"><h2 id="questions-title">Research questions</h2><a href="data/open-problems/problems.json" download>Download JSON ↓</a></div>

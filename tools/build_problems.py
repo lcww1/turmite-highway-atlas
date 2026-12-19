@@ -10,6 +10,7 @@ from atlas_navigation import ROOT, mast, foot
 from build_coverage import primitive, csv_text
 from coverage_summary import POSITIVE, read
 from page_jump import insert_controls
+from short_bounds import observations, ROOTS, SLOW, WORDS, FILE
 
 DATA = ROOT / "data/open-problems"
 SITE = "https://lcww1.github.io/turmite-highway-atlas/"
@@ -19,7 +20,7 @@ FROZEN = {
 }
 FIELDS = """id rule length primitive_root copies baseline_status current_status field_label
 field_moves field_stop field_line followup_outcome followup_moves followup_file followup_line
-coverage_url claim_id""".split()
+coverage_url claim_id scan_root scan_clock period_cap onset_plus_period_gt scan_claim_id""".split()
 
 
 def require(ok, detail):
@@ -52,10 +53,18 @@ def short_rules():
             w = r["rule"]
             if w in original and int(r["moves"]) > int(follow.get(w, {}).get("moves", 0)):
                 follow[w] = dict(r, file=path, line=i)
+    tests = observations()
+    for w in ROOTS:
+        i, r = tests[w, "deep"]
+        require(int(live[w]["historical_depth"]) == int(r["start"]), "Checkpoint depth mismatch")
+        if int(r["stop"]) > int(follow.get(w, {}).get("moves", 0)):
+            follow[w] = dict(file=FILE, line=i, moves=r["stop"], outcome="finite scan")
     result = []
     for w in sorted(original, key=lambda word: (len(word), word)):
         root = primitive(w)
         field, later = sweep.get(w, {}), follow.get(w, {})
+        kind = "deep" if root in ROOTS else "blank"
+        scan = tests[root, kind][1] if w in WORDS else {}
         status = live[w]["status"]
         obs = "highway" if status in POSITIVE else "excluded" if status == "excluded" else "inventory"
         result.append(dict(
@@ -65,7 +74,11 @@ def short_rules():
             field_stop=field.get("stop", ""), field_line=field.get("line", ""),
             followup_outcome=later.get("outcome", ""), followup_moves=later.get("moves", ""),
             followup_file=later.get("file", ""), followup_line=later.get("line", ""),
-            coverage_url=SITE + "coverage.html#" + w, claim_id=f"{w}/{obs}"))
+            coverage_url=SITE + "coverage.html#" + w, claim_id=f"{w}/{obs}",
+            scan_root=root if scan else "", scan_clock=scan.get("stop", ""),
+            period_cap=scan.get("period_cap", ""),
+            onset_plus_period_gt=int(scan["stop"]) - 128 if scan else "",
+            scan_claim_id=f"{w}/{kind}_bound" if scan else ""))
     return result, Counter(r["status"] for r in live.values())
 
 
@@ -88,6 +101,10 @@ def row_html(r):
     if r["followup_moves"]:
         stop = " · site limit" if r["followup_outcome"] == "site limit" else ""
         further = f'<a href="{r["followup_file"]}">{int(r["followup_moves"]):,}</a>{stop}'
+    if r["scan_claim_id"]:
+        ref = "Onset bound" if w == root else f"Bound via {root}"
+        link = f'<a href="#short-bounds" data-bound="{w}">{ref}</a>'
+        further = link if further == "—" else further + "<br>" + link
     resolved = r["current_status"] not in ("finite", "report")
     state = "" if not resolved else ("Excluded" if r["current_status"] == "excluded" else "Highway")
     return f'''<tr id="{w}" data-label="{escape(obs)}" data-copies="{r['copies']}" data-state="{'settled' if resolved else 'open'}">
@@ -111,6 +128,7 @@ def chart(counts):
 def markdown(problems, rows, summary):
     lines = ["# Open problems", "", f"[Interactive register]({SITE}open-problems.html) · "
              "[Short-rule CSV](data/open-problems/short-rules.csv) · "
+             f"[Onset calculator]({SITE}open-problems.html#short-bounds) · "
              "[Questions and references](data/open-problems/problems.json) · "
              "[Data and update policy](data/open-problems/)", "",
              summary, "", "These questions are open in the cited research at the dates shown. "
@@ -145,6 +163,10 @@ def products():
     if len(active) != len(rows):
         roots = len({r["primitive_root"] for r in active})
         summary += f" The current ledger leaves {len(active)} spellings open, representing {roots} primitive roots."
+    options_by_rule = {r["rule"]: r for r in rows if r["scan_claim_id"]}
+    bounds = "".join(f'<option value="{w}" data-limit="{options_by_rule[w]["onset_plus_period_gt"]}" '
+                     f'data-cap="{options_by_rule[w]["period_cap"]}" data-root="{options_by_rule[w]["primitive_root"]}">{w}</option>'
+                     for w in WORDS)
     lengths = Counter(r["length"] for r in rows)
     choices = [(0, len(rows)), *sorted(lengths.items())]
     buttons = "".join(f'<button type="button" data-length="{n}" aria-pressed="{str(n == 0).lower()}">'
@@ -153,7 +175,7 @@ def products():
     options = "".join(f'<option value="{escape(k)}">{escape(k.capitalize())}</option>' for k in labels)
     body = (ROOT / "tools/open-problems-template.html").read_text()
     values = {"MAST": mast("Open problems"), "FOOT": foot(), "DATE": (ROOT / "data/coverage/edition-date.txt").read_text().strip(),
-              "BREAKDOWN": chart(counts), "SUMMARY": summary, "LABELS": options, "LENGTHS": buttons,
+              "BOUNDS": bounds, "BREAKDOWN": chart(counts), "SUMMARY": summary, "LABELS": options, "LENGTHS": buttons,
               "ROWS": "\n".join(map(row_html, rows)), "QUESTIONS": "\n".join(map(section, problems))}
     for key, value in values.items():
         marker = "<!-- " + key + " -->"

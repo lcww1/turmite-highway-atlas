@@ -73,3 +73,37 @@ document.addEventListener("click", event => {
 window.addEventListener("hashchange", followLink);
 render();
 followLink();
+
+const boundWord = byId("bound-word");
+const boundPeriod = byId("bound-period");
+function updateBound() {
+    const option = boundWord.selectedOptions[0];
+    const field = boundPeriod.value.trim();
+    const p = Number(field);
+    const format = n => n.toLocaleString("en-GB");
+    let answer;
+    if (!/^[0-9]+$/.test(field) || !Number.isSafeInteger(p) || p <= 0) {
+        answer = "Enter a positive whole number of moves.";
+    } else if (p % 2) {
+        answer = "An odd period is impossible. The move axis alternates at every step.";
+    } else if (p > Number(option.dataset.cap)) {
+        answer = "This period is outside the tested range. Try at most " + format(Number(option.dataset.cap)) + ".";
+    } else {
+        const limit = Number(option.dataset.limit);
+        const root = option.dataset.root;
+        const source = option.value === root ? "" : " via " + root;
+        answer = option.value + source + " could start no earlier than move " + format(limit - p + 1) +
+            " for this period. " + (limit > Number(option.dataset.cap) ? "Checkpoint continuation." : "Blank replay.");
+    }
+    byId("bound-answer").textContent = answer;
+}
+function selectBound(word) {
+    if (Array.from(boundWord.options).some(o => o.value === word)) boundWord.value = word;
+    updateBound();
+}
+boundWord.addEventListener("change", updateBound);
+boundPeriod.addEventListener("input", updateBound);
+for (const a of document.querySelectorAll("a[data-bound]"))
+    a.addEventListener("click", () => selectBound(a.dataset.bound));
+selectBound(new URLSearchParams(location.search).get("bound") || "LRR");
+byId("calculator").hidden = false;

@@ -1,5 +1,11 @@
 # Short-rule sweep and longer follow-ups
 
+## Finite period tests · 19 December
+
+The [calculator](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-bounds) covers 13 open words. For the four roots and their doubles the longest test starts at a retained checkpoint. Five slow phases use a shorter blank test. In the register CSV, `scan_root` identifies the walk supplying the evidence. Its `scan_clock` is T, and `onset_plus_period_gt` is the strict threshold T − 128 for periods through `period_cap`. The scan statement has its own `scan_claim_id`. No highway status changes. The original `claim_id` still refers to the classification.
+
+[Scan records](short-powers.csv) · [Full evidence](https://github.com/lcww1/turmite-field-atlas/tree/09baea6f83c2f6d53227904054b888265262aeba/data/short-sweep/short-powers) · [Lean proofs](https://github.com/lcww1/turmite-lean/tree/2f9e597075ba7234190c3e9b0aa0c8505f4b1632/studies/short-powers)
+
 [Five short exclusions · 19 December](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html#short-exclusions) include four Lean proofs from blank and the externally checked entrance for `LRLRRR`. The original sweep labels and clocks remain unchanged.
 
 [**Prediction, memory and five proofs · 17 December**](https://lcww1.github.io/turmite-highway-atlas/sweep-decisions.html) · [Last-turn comparisons](https://lcww1.github.io/turmite-highway-atlas/sweep-switches.html) · [Complete evidence](https://github.com/lcww1/turmite-field-atlas/tree/aba673f8d781bb1646cca7c53b756be6e2bac657/data/short-sweep/decisions) · [Lean](https://github.com/lcww1/turmite-lean/tree/b540e60e23b4f4d7cb036508c5cb5b643829d8e8/studies/short-sweep/decisions)

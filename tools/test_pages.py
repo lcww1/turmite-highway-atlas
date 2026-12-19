@@ -134,6 +134,28 @@ class AtlasPages(unittest.TestCase):
         self.page.locator("#LRLRLRRL th a").click()
         expect(self.page.locator("#record h3")).to_have_text("LRLRLRRL")
 
+    def test_bounds(self):
+        self.load("open-problems.html?bound=LRR#short-bounds")
+        answer = self.page.locator("#bound-answer")
+        expect(answer).to_contain_text("10,017,189,068,801")
+        word = self.page.locator("#bound-word")
+        period = self.page.locator("#bound-period")
+        word.select_option("LRRLRR")
+        expect(answer).to_contain_text("10,017,189,068,801")
+        period.fill("17179869184")
+        expect(answer).to_contain_text("10,000,009,265,153")
+        period.fill("23")
+        expect(answer).to_contain_text("odd period")
+        period.fill("17179869186")
+        expect(answer).to_contain_text("outside")
+        period.fill("0")
+        expect(answer).to_contain_text("positive")
+        period.fill("2")
+        word.select_option("LLLRR")
+        expect(answer).to_contain_text("17,179,869,183")
+        self.page.locator('a[data-bound="LRL"]').click()
+        expect(word).to_have_value("LRL")
+
     def test_mobile(self):
         for view in ("index.html#catalogue", "coverage.html#browse-rules", "open-problems.html"):
             self.load(view)

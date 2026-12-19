@@ -43,6 +43,8 @@ The highway total includes 3,994 illustrated rules, 309 external certificates, 4
 
 The 18 December 2026 cohort began with 157 unresolved literal starts through eight letters. [Five exclusions](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html#short-exclusions) leave **152 open spellings and 148 primitive roots**. Each spelling has a permanent ID and a link to its current coverage record. The register also tracks open questions about growth, reachability and least periods.
 
+The [onset calculator](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-bounds) tests proposed periods for the four shortest open roots, their doubles and the five phases of LLLRR. The [scan records](data/sweep/short-powers.csv) give the clocks and matching lengths.
+
 ## What does each proof cover?
 
 The [claims](data/claims.csv) and [evidence](data/evidence.csv) distinguish blank entry, indefinite propagation, least period, earliest onset and exclusion. A numerical approach to a certified entrance can coexist with a formal proof of the future. [Verification guide](VERIFICATION.md) · [Square and strip sources](data/coverage/proofs/)

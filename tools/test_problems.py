@@ -60,10 +60,28 @@ class RegisterTests(unittest.TestCase):
                 if path not in studies:
                     studies[path] = read(path)
                 f = studies[path][int(r["followup_line"]) - 2]
-                self.assertEqual((r["rule"], r["followup_outcome"], r["followup_moves"]),
-                                 (f["rule"], f["outcome"], f["moves"]))
+                if path == "data/sweep/short-powers.csv":
+                    self.assertEqual((r["rule"], r["followup_outcome"], r["followup_moves"], f["run"]),
+                                     (f["rule"], "finite scan", f["stop"], "deep"))
+                else:
+                    self.assertEqual((r["rule"], r["followup_outcome"], r["followup_moves"]),
+                                     (f["rule"], f["outcome"], f["moves"]))
         self.assertEqual(self.lookup["LRLRLRRL"]["followup_outcome"], "site limit")
         self.assertEqual(self.lookup["LRLRLRRL"]["followup_moves"], "7967981613824")
+
+    def test_scan_transfer(self):
+        rows = [r for r in self.words if r["scan_claim_id"]]
+        self.assertEqual(len(rows), 13)
+        claims = {r["claim_id"]: r for r in read("data/claims.csv")}
+        for r in rows:
+            root = self.lookup[r["scan_root"]]
+            self.assertEqual(r["scan_root"], r["primitive_root"])
+            self.assertEqual(r["scan_clock"], root["scan_clock"])
+            self.assertEqual(int(r["scan_clock"])-128, int(r["onset_plus_period_gt"]))
+            self.assertEqual(int(r["period_cap"]), 2**34)
+            self.assertEqual(claims[r["scan_claim_id"]]["value"], r["onset_plus_period_gt"])
+            if r != root:
+                self.assertFalse(r["followup_moves"] or r["field_moves"])
 
     def test_questions(self):
         problems = json.loads((DATA / "problems.json").read_text())

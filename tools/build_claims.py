@@ -12,6 +12,7 @@ from compact_periods import LONG, trace_link
 from coverage_summary import ROOT, read, block
 
 from build_coverage import SHORT_EXCLUSIONS
+from short_bounds import add_claims
 
 SHORT_LEAN = "daa78c05a96bcf2d696c5e1974a9f35bafd7d0d2"
 SHORT_FIELD = "248f9e86d25cbeaa4a79e2341a9abdb4e4a0240b"
@@ -367,6 +368,7 @@ def products():
                 path = ("data/shape-review/" if name.endswith(".gz") else "data/") + name
                 c.cite(cid, "archived-replay", "blank propagation", path, locator=line, access="included-record")
     pilots(c)
+    add_claims(c)
     c.validate()
     if len(cards) != len(atlas) or len(data) != len({r["rule"] for r in data}):
         raise ValueError("Duplicate rule or card")
