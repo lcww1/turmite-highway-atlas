@@ -119,7 +119,9 @@ class RegisterTests(unittest.TestCase):
     def test_cap_seven(self):
         claims = {r["claim_id"]:r for r in read("data/claims.csv")}
         fields = {"last_entry_sites":15,"columns":6,"rows":5,"window":832,"old_sites":10,
-                  "exact_radius_intervals":11,"period_factor":78}
+                  "exact_radius_intervals":11,"period_factor":82,"fresh_entries":20,
+                  "renewals_per_column_floor":7,"excess_prefix":13,"renewal_window":379,
+                  "renewals_in_gap":8,"pre_entry_links":27,"pre_entry_boundary_links":23}
         for word,row in self.lookup.items():
             for key,n in fields.items():
                 name = "cap7_"+key

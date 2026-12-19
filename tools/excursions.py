@@ -12,15 +12,17 @@ RADIUS_REV = "65f63b42cd2a2a8880ad1e19f5f827fa7ec637d3"
 CUT_REV = "147e2eec8321b9fa45142febbe35d222470864c1"
 PARITY_REV = "2779a226f0f28e9bf6b8808dbb653abec9602576"
 BASE = "studies/return-excursions/"
-SUPPLY_REV = "dffa023963f680c54703771746c6813aec3dae0e"
-SUPPLY_LEAN = "2857473da3ec147cc7ac5dfd15cba69a73f9355a"
+SUPPLY_REV = "7f6fd5ed75eaabcf2ef860d3873551f904a84032"
+SUPPLY_LEAN = "1a33ff211901aa6b1bfc1f7285fb1ea393d6cc51"
 SUPPLY = "data/sweep/cap-seven.csv"
-CAP_KEYS = ("last_entry_sites", "columns", "rows", "window", "old_sites", "exact_radius_intervals", "period_factor")
+CAP_KEYS = ("last_entry_sites", "columns", "rows", "window", "old_sites", "exact_radius_intervals",
+            "period_factor", "fresh_entries", "excess_prefix", "renewals_per_column_floor",
+            "renewal_window", "renewals_in_gap", "pre_entry_links", "pre_entry_boundary_links")
 EXPANDING = ("LLLLLRLL", "LLLLRLLL", "LRRRLLLR", "LLRRLRLL")
 
 
 def conditional():
-    if sha256((ROOT / SUPPLY).read_bytes()).hexdigest() != "52bf6fc2e0a7e86b8e19f9147040f0dae8e045087e2a73edc8e0420ea035e521":
+    if sha256((ROOT / SUPPLY).read_bytes()).hexdigest() != "4d6e1c68ae6cc6b67dc7a355b1ccd79e5f2551a2dc2fa2cb25194dcb6769a7e4":
         raise ValueError("Review the pinned cap-seven tests")
     data, = read(SUPPLY)
     return data
@@ -154,7 +156,14 @@ def add_supply(c,word,root):
         "window": ("late departure window for ten earlier writes", "clock", "totals.csv"),
         "old_sites": ("earlier writes used in each 832 late departures >=", "clock", "totals.csv"),
         "exact_radius_intervals": ("consecutive late crossing intervals forcing radius exactly seven", "columns", "masks.csv"),
-        "period_factor": ("period per maximum absolute drift component >=", "entries", "counts.csv"),
+        "period_factor": ("period per maximum absolute drift component >=", "renewal/slab/entries20", "counts.csv"),
+        "fresh_entries": ("completed excursions before a sufficiently distant final entrance >=", "renewal/slab/entries20", "counts.csv"),
+        "excess_prefix": ("within this many gaps, a prefix consumes more than seven active sites per gap on average", "renewal", "jobs.csv"),
+        "renewals_per_column_floor": ("required mean useful writes per column >= this base plus 1/13", "renewal", "summary.csv"),
+        "renewal_window": ("consecutive gaps forcing a supply of at least eight in one gap", "renewal", "jobs.csv"),
+        "renewals_in_gap": ("useful writes in some gap among every 379 consecutive gaps >=", "renewal", "jobs.csv"),
+        "pre_entry_links": ("nonzero first contacts supplied by earlier excursions before the final entrance >=", "renewal/slab/links", "counts.csv"),
+        "pre_entry_boundary_links": ("such earlier contacts in the first column alone >=", "renewal/slab/links", "counts.csv"),
     }
     for key in CAP_KEYS:
         label, part, audit = terms[key]
@@ -174,3 +183,16 @@ def add_supply(c,word,root):
             c.lean(cid,SUPPLY_LEAN,KERNEL+"Supply.lean","TurmiteLean.Highways.Radius.eleven",
                    "overlap implication with both numerical premises explicit",KERNEL+"supply-axioms.txt",
                    "python3 -B "+KERNEL+"check.py --quick")
+        if part == "renewal":
+            for module, name, description in (
+                    ("Renew", "balance", "active site accounting"),
+                    ("Prefix", "prefix_survives", "survival of a feasible prefix given the numerical hypotheses"),
+                    ("Budget", "period_replacement", "conversion of prefix costs to the conditional period rate")
+                    if key == "renewals_per_column_floor" else
+                    ("Budget", "frequent_replacement", "stock floor and prefix excess imply a finite replacement window")):
+                c.lean(cid,SUPPLY_LEAN,KERNEL+module+".lean","TurmiteLean.Highways.Radius."+name,
+                       description,KERNEL+"renewal-axioms.txt","python3 -B "+KERNEL+"check.py --quick")
+            if key in ("renewal_window", "renewals_in_gap"):
+                c.cite(cid,"derivation","geometric bound of 36 surviving writes after reaching offset six",
+                       folder+"pressure/README.md",repo="lcww1/turmite-field-atlas",rev=SUPPLY_REV,
+                       access="pinned-source",command="python3 -B "+folder+"pressure/verify.py --full")
