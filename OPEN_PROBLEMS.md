@@ -48,11 +48,11 @@ Give witnesses for every order at one common length and exclude at least one ord
 
 For every reference length n ≥ 5, does each admissible cyclic order of the 29-right construction arise from some finite primitive word on a blank grid? The witness length may differ from n.
 
-All 1,110 orders at references five through twelve have blank witnesses. At reference twelve all 396 orders occur at every length from 216. One common suffix also gives examples at twelve, thirteen and fourteen. No construction yet covers arbitrary n and split.
+All 1,650 orders at references five through thirteen have blank witnesses. At reference thirteen every order occurs at every length from 336. One suffix works at references twelve through fifteen. Some choices lock into a different period before any more letters can matter. No construction yet covers arbitrary n and split.
 
 Construct a compatible approach for arbitrary n and split, or rule out every possible blank approach to a particular admissible order. Missing a deadline only excludes that search window.
 
-[Period 892 and a shared suffix](period892.html#shared) · [Reachability criterion](realisation.html) · [Family construction](family24.html) · [Finite search theorem](https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/PERIOD812.md#a-constructive-search-for-any-reference) · [Prepared and blank entrances](sweep-mechanisms.html#entrance)
+[Period 972 and one suffix at four references](period972.html#shared) · [Period 892 and a shared suffix](period892.html#shared) · [Reachability criterion](realisation.html) · [Family construction](family24.html) · [Finite search theorem](https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/PERIOD812.md#a-constructive-search-for-any-reference) · [Prepared and blank entrances](sweep-mechanisms.html#entrance)
 
 ## OP-05 · Does LLRR reach new sites in polynomial time?
 

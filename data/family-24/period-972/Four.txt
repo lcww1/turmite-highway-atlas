@@ -1,0 +1,5 @@
+'Four.unchanged' depends on axioms: [propext, Quot.sound]
+'Four.at12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.at13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.at14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.at15' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -298,6 +298,24 @@ def pilots(c):
                        decl=mod + "." + decl, command="See PERIOD892.md#reproduction",
                        audit=folder + mod + ".txt")
 
+    folder = "data/family-24/period-972/"
+    for source in ("fixed13", "fourth", "branches"):
+        for r in read(folder + source + ".csv"):
+            w = r["rule"]
+            mod = ("Ref13x" + r["order"].zfill(3) if source == "fixed13" else
+                   "Shared15x265" if source == "fourth" else "Branch" + r["parent"])
+            scope = f"reference {r['n']}, order {r['order']}"
+            for key, field in zip(CLOCKS, ("path", "pose", "full")):
+                cid = c.add(w, key + "_onset", r[field])
+                c.cite(cid, "replay", scope, folder + mod + "/window.csv",
+                       locator=source + ".csv, " + scope, command="python3 tools/verify_period972.py --blank")
+            for key, field, decl in [("entrance", "certified_from", "transferred"),
+                                      ("least_period", "period", "least")]:
+                cid = c.add(w, key, r[field])
+                c.cite(cid, "lean", scope + " from blank", folder + mod + ".lean",
+                       decl=mod + "." + decl, command="See PERIOD972.md#reproduction",
+                       audit=folder + mod + ".txt")
+
     file = "data/fixtures/p14784-near-miss/fixture.json"
     fixture = json.loads((ROOT / file).read_text())
     for key in ("first_wrong_read", "first_different_turn", "first_different_position"):

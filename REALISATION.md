@@ -1,5 +1,7 @@
 # Choosing a traversal from blank
 
+[Period 972](PERIOD972.md) completes reference thirteen and extends the shared suffix to reference fifteen.
+
 [Period 892](PERIOD892.md) completes reference twelve and gives one shared suffix for three reference lengths.
 
 [Period 812 in v1.48.0](PERIOD812.md) adds all 280 orders at reference eleven, the second free-read clocks and a [restriction on northbound supply](PERIOD812.md#northbound-supply).

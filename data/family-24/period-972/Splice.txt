@@ -1,0 +1,6 @@
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Splice.criterion' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Splice.exact_fit' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Splice.primitive' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Splice.preserve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

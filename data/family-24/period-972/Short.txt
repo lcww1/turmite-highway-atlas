@@ -1,0 +1,5 @@
+'Short.unchanged' depends on axioms: [propext, Quot.sound]
+'Short.at12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short.at13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short.at14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short.at15' depends on axioms: [propext, Classical.choice, Quot.sound]

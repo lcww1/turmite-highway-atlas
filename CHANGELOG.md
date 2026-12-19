@@ -2,6 +2,14 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## v1.50.0
+
+[One suffix at four references](PERIOD972.md#four-references) extends the original 152 choices to reference fifteen. An exhaustive computation finds a shortest extension of 28 choices for the fixed prefix and exact entrance test. The [interactive study](https://lcww1.github.io/turmite-highway-atlas/period972.html#shared) shows how a competing highway can make later choices irrelevant. Lean proves when finite blank histories can share a suffix.
+
+All 540 orders at reference thirteen are now certified from blank at every primitive length from 336. This completes 1,650 orders across reference lengths five through thirteen.
+
+This release includes the earlier update to [short exclusions](OPEN_PROBLEMS.md) and the [reuse guide](REUSE.md).
+
 ## v1.49.0
 
 [All 396 period-892 orders](PERIOD892.md) are proved from blank, with both phases available at every rule length of 216 and above. This brings the complete range through reference twelve to 1,110 orders. [One common suffix](PERIOD892.md#one-suffix-for-three-references) gives three infinite families at references twelve, thirteen and fourteen. [Five free reads](PERIOD892.md#when-letters-become-relevant) give new bounds on possible approaches.

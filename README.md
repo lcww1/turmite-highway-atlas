@@ -1,6 +1,6 @@
 # Turmite Highway Atlas
 
-How many ways can an ant trace the same drawing? In [one family](FAMILY24.md) the drawing has 24 edges per spatial repeat, and [396 different turn orders](PERIOD892.md) have least period 892. Choose any of those orders and any length of at least 216 letters. A primitive rule of that length reaches it from a blank grid. The smallest common length is open.
+How many ways can an ant trace the same drawing? In [one family](FAMILY24.md) the drawing has 24 edges per spatial repeat, and [540 different turn orders](PERIOD972.md) have least period 972. Choose any of those orders and any length of at least 336 letters. A primitive rule of that length reaches it from a blank grid. The smallest common length is open.
 
 **[Open problems](OPEN_PROBLEMS.md) · [Check a rule](#check-a-rule) · [Download the ledger](data/coverage/rules.csv) · [Explore the drawings](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Browse studies](https://lcww1.github.io/turmite-highway-atlas/studies.html)**
 
@@ -49,7 +49,7 @@ The [claims](data/claims.csv) and [evidence](data/evidence.csv) distinguish blan
 
 ## Research beyond the ledger
 
-- [Which orders are reachable?](REALISATION.md) Departure counts constrain the possible opening letters. [Trace the construction through period 892](PERIOD892.md) or [try one suffix at three references](https://lcww1.github.io/turmite-highway-atlas/period892.html#shared).
+- [Which orders are reachable?](REALISATION.md) Departure counts constrain the possible opening letters. [Trace the construction through period 972](PERIOD972.md) or [try one suffix at four references](https://lcww1.github.io/turmite-highway-atlas/period972.html#shared).
 - [What changed at column 135,608?](https://lcww1.github.io/turmite-highway-atlas/sweep-mechanisms.html) Trace the first different turn, compare the [memory windows](https://lcww1.github.io/turmite-highway-atlas/sweep-mechanisms.html#memory), check the [LLRR growth test](https://lcww1.github.io/turmite-highway-atlas/sweep-mechanisms.html#discovery) and examine [56 prepared entrances](https://lcww1.github.io/turmite-highway-atlas/sweep-mechanisms.html#entrance). [Research data](https://github.com/lcww1/turmite-field-atlas/tree/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms) · [Formal results](https://github.com/lcww1/turmite-lean/tree/4b8b8e7e96eda1ac42ea5b54a083e0713ddb1173/studies/short-sweep/mechanisms) · [All sweep studies](https://lcww1.github.io/turmite-highway-atlas/sweep.html#mechanisms).
 - [How much memory does a highway need?](https://github.com/lcww1/turmite-lean/tree/b540e60e23b4f4d7cb036508c5cb5b643829d8e8/studies/short-sweep/decisions/memory) A finite lookback criterion for mixed words connects local colour reads to an infinite translating tail.
 - [What can finite experiments predict?](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/) Compare late escapes, expanding walks and failed forecasts. Longer words, prepared initial fields and changes made mid-walk are separate studies.

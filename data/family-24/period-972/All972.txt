@@ -1,0 +1,3 @@
+'All972.every499' depends on axioms: [propext, Classical.choice, Quot.sound]
+'All972.every_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'All972.any_payload' depends on axioms: [propext, Classical.choice, Quot.sound]

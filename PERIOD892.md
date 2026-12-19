@@ -1,5 +1,7 @@
 # All 396 period-892 orders from blank
 
+[Period 972](PERIOD972.md) completes reference thirteen and extends the shared suffix to reference fifteen.
+
 [Explore the orders](https://lcww1.github.io/turmite-highway-atlas/period892.html) · [Build a rule](https://lcww1.github.io/turmite-highway-atlas/realisation.html#target-12-2-6-1) · [Download the three related rules](https://lcww1.github.io/turmite-highway-atlas/period892.html#shared) · [Reproduce the results](#reproduction)
 
 **For every admissible order at reference twelve and every integer $M\ge216$, there is a primitive rule of length $M$ which reaches that highway from blank.** [The joint Lean proof](data/family-24/period-892/All892.lean) covers both starting phases. This brings complete coverage at references five through twelve to 1,110 cyclic orders.

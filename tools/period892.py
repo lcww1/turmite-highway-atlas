@@ -111,6 +111,7 @@ def study():
 </section>
 <section class="sr-console" id="shared">
 <h2>One suffix, three highways</h2>
+<p><a href="period972.html#shared">Extend these same 152 letters to a fourth reference</a>.</p>
 <p>Put the same 152 letters after each forced prefix. The first 64 free choices come from <a href="#pick-265">order 265</a>. Another 36 bring reference fourteen into its highway. The last 52 do the same for thirteen. Once a highway has reached its exact entrance, later letters cannot disturb it.</p>
 <code id="suffix892">{tail}</code>
 <p><label for="padding892">Extra right turns, from 0 to 1,000 <input type="number" min="0" max="1000" value="0" id="padding892"></label></p>

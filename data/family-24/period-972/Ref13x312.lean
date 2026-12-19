@@ -1,0 +1,73 @@
+import CheckPrefix
+
+open TurmiteLean TurmiteLean.Highways TurmiteLean.Highways.SingleRight
+open TurmiteLean.Highways.SingleRight.Second.Atlas
+open KernelMachine
+
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+
+#carrier_part runRef13x312 162 0xc00d00e00f01000000100200300400500600700800900a00b00c00000100200300400500600700800900a00b00c00000100200300400500600700800900a00b00c00000100200300400500600700800900a00b00c00000000100200000000000000100200300400000000100200000100000100000000100200000000000100000000100200300400500600700800900a00b00000100200300400500600700800900a00b00c00000100200300400500600700800900a00b00c00000100200300400500600700800900a00b00c00000100200300400500600700800900a00b00c00000100200300400500600700800900a00b 13 "" 16384 1781
+#last_grid gridRef13x312 runRef13x312
+
+namespace Ref13x312
+def rule := Lift.literal 161 [11, 24, 37, 50, 63, 75, 76, 78, 79, 80, 83, 84, 86, 88, 91, 92, 97, 98, 99, 100, 103, 104, 117, 130, 143, 156]
+def split : Second.Split 11 := ⟨6,3,11,2,6,0,rfl,rfl,rfl⟩
+def frame : Frame := ⟨(13,2),.north⟩
+def schedule := 0xc00d00e00f01000000100200300400500600700800900a00b00c00000100200300400500600700800900a00b00c00000100200300400500600700800900a00b00c00000100200300400500600700800900a00b00c00000000100200000000000000100200300400000000100200000100000100000000100200000000000100000000100200300400500600700800900a00b00000100200300400500600700800900a00b00c00000100200300400500600700800900a00b00c00000100200300400500600700800900a00b00c00000100200300400500600700800900a00b00c00000100200300400500600700800900a00b
+
+theorem valid : Carrier.Law rule 162 schedule :=
+  Lift.checked (k:=161) (rs:=[11, 24, 37, 50, 63, 75, 76, 78, 79, 80, 83, 84, 86, 88, 91, 92, 97, 98, 99, 100, 103, 104, 117, 130, 143, 156]) (by decide +kernel)
+
+theorem prefix_agrees : Lift.Compatible 11 rule :=
+  Lift.compatible (k:=161) (rs:=[11, 24, 37, 50, 63, 75, 76, 78, 79, 80, 83, 84, 86, 88, 91, 92, 97, 98, 99, 100, 103, 104, 117, 130, 143, 156]) (by decide +kernel)
+
+theorem blank_chain : Carrier.Chain 162 schedule 1781 (start 13) gridRef13x312 := runRef13x312
+
+theorem grid : Lift.gate 162 15 13 frame split 18153
+    (Carrier.stop 162 schedule gridRef13x312) = true := by decide +kernel
+
+theorem entered : Lift.Entry rule 18153 frame split :=
+  Lift.gate_entry valid blank_chain grid
+
+open Reachability Balance
+
+theorem mass : Balance.test ⟨-9,-18,25,24⟩ 161 13 18153
+    (Carrier.stop 162 schedule gridRef13x312) = true := by decide +kernel
+
+theorem bounded (p : Cell) : FreeTurn.count rule p 18153 ≤ 161 :=
+  Balance.measured valid blank_chain mass p
+
+theorem origin : RawEntry rule split 18153 frame :=
+  Balance.raw entered bounded (by decide) (by rw [rule,Lift.length];decide)
+
+def witness := Lift.literal 105 [11, 24, 37, 50, 63, 75, 76, 78, 79, 80, 83, 84, 86, 88, 91, 92, 97, 98, 99, 100, 103, 104]
+
+theorem transferred : RawEntry witness split 18153 frame ∧ Lift.Compatible 11 witness :=
+  Reachability.extend origin prefix_agrees (by decide) (Balance.covered bounded)
+    (CheckPrefix.sound (by decide +kernel))
+
+theorem primitive : Primitive witness := Completion.checked (by decide +kernel)
+
+theorem aligned : AlignedWalk witness split 18153 frame :=
+  Reachability.realised transferred.1.lift transferred.2
+
+theorem traversal : Lift.actions witness 18153 (Lift.period 11) = turns split :=
+  Lift.order (m:=11) (d:=split) (F:=frame) (w:=witness) (T:=18153) transferred.1.lift transferred.2
+
+theorem least : Highway (fun i => orbit witness (18153+i)) 972 (2,2) :=
+  Lift.carried (m:=11) (d:=split) (F:=frame) (w:=witness) (T:=18153) transferred.1.lift transferred.2
+
+theorem every (M : Nat) (h : 161 ≤ M) :
+    ∃ v : Word, v.turns.length = M ∧ Primitive v ∧
+      AlignedWalk v split 18153 frame ∧
+      Highway (fun i => orbit v (18153+i)) (Lift.period 11) (twice frame.unit) :=
+  Completion.every (B:=161) entered prefix_agrees bounded (by decide)
+    (by rw [rule,Lift.length];decide) (by decide) (by decide +kernel) M h
+
+#print axioms transferred
+#print axioms primitive
+#print axioms traversal
+#print axioms least
+#print axioms every
+end Ref13x312
