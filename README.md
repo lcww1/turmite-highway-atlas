@@ -2,7 +2,7 @@
 
 How many ways can an ant trace the same drawing? In [one family](FAMILY24.md) the drawing has 24 edges per spatial repeat, and [540 different turn orders](PERIOD972.md) have least period 972. Choose any of those orders and any length of at least 336 letters. A primitive rule of that length reaches it from a blank grid. The smallest common length is open.
 
-**[Open problems](OPEN_PROBLEMS.md) · [Check a rule](#check-a-rule) · [Download the ledger](data/coverage/rules.csv) · [Explore the drawings](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Browse studies](https://lcww1.github.io/turmite-highway-atlas/studies.html)**
+**[Browse the atlas](https://lcww1.github.io/turmite-highway-atlas/) · [Rule records by length](catalogue/README.md) · [Open problems](OPEN_PROBLEMS.md) · [Check a rule](#check-a-rule) · [Download the ledger](data/coverage/rules.csv) · [Explore the drawings](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Browse studies](https://lcww1.github.io/turmite-highway-atlas/studies.html)**
 
 ## Check a rule
 
@@ -62,6 +62,14 @@ This repository owns the blank-start ledger, illustrated records and comparison 
 
 [Study history](CHANGELOG.md) · [Offline releases and checksums](https://github.com/lcww1/turmite-highway-atlas/releases) · [Source attribution](SOURCES.md)
 
+## Maintaining the site
+
+The [drawing index](shapes.html) links to each drawing in the published HTML. The [catalogue](catalogue/README.md) links to the individual Markdown records by word length.
+
+After adding or removing public pages, run `python3 tools/build_sitemap.py` to refresh the [XML sitemap](https://lcww1.github.io/turmite-highway-atlas/sitemap.xml). It follows HTML links from the home page and omits query strings and fragments. Use `--check` to verify generated files without writing them.
+
 ## Licence and reuse
+
+[How to cite the atlas](CITATION.cff)
 
 Liam Welsh’s original code and Lean proofs use the [MIT licence](LICENSE). His original research text, figures and datasets use [CC BY 4.0](LICENSES/CC-BY-4.0.txt). [Scope, attribution and third-party material](REUSE.md)

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+type: dataset
+title: "Turmite Highway Atlas"
+message: >-
+  Cite the atlas and the revision you used. Include the literal rule, starting
+  phase and evidence source where relevant. See REUSE.md for attribution and
+  third-party material.
+authors:
+  - family-names: Welsh
+    given-names: Liam
+abstract: >-
+  Blank-start highways of generalised Langton's ants, with onset times, repeating drawings, certificates and exclusions.
+url: "https://lcww1.github.io/turmite-highway-atlas/"
+repository-code: "https://github.com/lcww1/turmite-highway-atlas"
+keywords:
+  - turmites
+  - Langton's ant
+  - cellular automata
