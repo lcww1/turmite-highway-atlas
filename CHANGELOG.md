@@ -2,6 +2,14 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## v1.51.0
+
+[Five references from one suffix](PERIOD1052.md) extends both earlier constructions through reference sixteen. Each needs 25 more choices before an exact unwrapped entrance. One alternative supplies seven left turns by wrapping. Three [competing highways](PERIOD1052.md#competing-highways) have Lean proofs that all later choices are irrelevant.
+
+[All 715 orders of period 1,052](https://lcww1.github.io/turmite-highway-atlas/period1052.html) are proved from blank, in either phase, at every rule length from 335. This completes all 2,365 cyclic orders across references five through fourteen.
+
+This release also includes the intervening [short-rule bounds and open questions](OPEN_PROBLEMS.md), sitemap and catalogue updates.
+
 ## v1.50.0
 
 [One suffix at four references](PERIOD972.md#four-references) extends the original 152 choices to reference fifteen. An exhaustive computation finds a shortest extension of 28 choices for the fixed prefix and exact entrance test. The [interactive study](https://lcww1.github.io/turmite-highway-atlas/period972.html#shared) shows how a competing highway can make later choices irrelevant. Lean proves when finite blank histories can share a suffix.

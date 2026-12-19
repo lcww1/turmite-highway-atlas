@@ -102,9 +102,13 @@
     "status": "Open",
     "reviewed": "2026-12-19",
     "scope": "For every reference length n ≥ 5, does each admissible cyclic order of the 29-right construction arise from some finite primitive word on a blank grid? The witness length may differ from n.",
-    "known": "All 1,650 orders at references five through thirteen have blank witnesses. At reference thirteen every order occurs at every length from 336. One suffix works at references twelve through fifteen. Some choices lock into a different period before any more letters can matter. No construction yet covers arbitrary n and split.",
+    "known": "All 2,365 orders at references five through fourteen have blank witnesses. At reference fourteen every order occurs at every length from 335. Both shared suffixes extend through reference sixteen. Lean proves that certain prefixes force a competing highway for every continuation. The question for arbitrary n and split remains open.",
     "resolve": "Construct a compatible approach for arbitrary n and split, or rule out every possible blank approach to a particular admissible order. Missing a deadline only excludes that search window.",
     "sources": [
+      {
+        "label": "Period 1,052 and five references",
+        "href": "period1052.html#shared"
+      },
       {
         "label": "Period 972 and one suffix at four references",
         "href": "period972.html#shared"

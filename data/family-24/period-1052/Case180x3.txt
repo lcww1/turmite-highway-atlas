@@ -1,0 +1,5 @@
+'Case180x3.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Case180x3.primitive' depends on axioms: [propext, Quot.sound]
+'Case180x3.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Case180x3.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Case180x3.every' depends on axioms: [propext, Classical.choice, Quot.sound]

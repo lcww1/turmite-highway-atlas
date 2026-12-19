@@ -17,18 +17,20 @@ def study():
     big = rows("../multiplicity/rules.csv")
     designs = rows("designs.csv")
     six = rows("six.csv")
-    ps = [r for r in rows("prefixes.csv") if r["n"]!="6"] + rows("../period-412/bounds.csv") + rows("../period-492/bounds.csv") + rows("../period-572/bounds.csv") + rows("../period-652/bounds.csv") + rows("../central-732/bounds.csv") + rows("../period-812/bounds.csv") + rows("../period-892/bounds.csv") + rows("../period-972/bounds.csv")
+    ps = [r for r in rows("prefixes.csv") if r["n"]!="6"] + rows("../period-412/bounds.csv") + rows("../period-492/bounds.csv") + rows("../period-572/bounds.csv") + rows("../period-652/bounds.csv") + rows("../central-732/bounds.csv") + rows("../period-812/bounds.csv") + rows("../period-892/bounds.csv") + rows("../period-972/bounds.csv") + rows("../period-1052/bounds.csv")
     fixed = rows("../period-412/fixed.csv")
     short = {n:rows(f"../period-492/fixed{n}.csv") for n in range(5,8)}
     prior=rows("../period-572/fixed8.csv")
     short[8]=rows("../period-652/fixed8.csv")
     short[9]=rows("../period-652/fixed9.csv")
     short[12]=rows("../period-892/fixed12.csv")
+    short[14]=rows("../period-1052/fixed14.csv")
     short[13]=rows("../period-972/fixed13.csv")
     short[11]=rows("../period-812/fixed11.csv")
     short[10]={int(q["order"]):q for q in rows("../central-732/fixed10.csv")}
     fresh={q["order"] for q in rows("../central-732/witnesses.csv")}
     sizes12=rows("../period-892/lengths.csv")
+    sizes14=rows("../period-1052/lengths.csv")
     sizes13=rows("../period-972/lengths.csv")
     sizes11=rows("../period-812/lengths.csv")
     sizes=rows("../central-732/lengths.csv")
@@ -40,12 +42,13 @@ def study():
             j=(a*(n-3)+b)*(n-1)+c
             idx=min(j,(n-4)*(n-3)*(n-1)-1-j)
             r["direct"]=[short[n][idx]["rule"],short[n][idx]["path"]]
-        if n in (10,11,12,13):
+        if n in (10,11,12,13,14):
             r["folder"]="central-732/" if r["order"] in fresh else "period-732/"
             if n==11:r["folder"]="period-812/"
             if n==12:r["folder"]="period-892/"
+            if n==14:r["folder"]="period-1052/"
             if n==13:r["folder"]="period-972/"
-            info=(sizes13 if n==13 else sizes12 if n==12 else sizes11 if n==11 else sizes)[idx]
+            info=(sizes14 if n==14 else sizes13 if n==13 else sizes12 if n==12 else sizes11 if n==11 else sizes)[idx]
             r["smaller"]=list(map(int,info["isolated"].split()))+list(range(int(info["earliest_contiguous"]),int(r["B"])))
             r["allFrom"]=info["earliest_contiguous"]
             r["isolated"]=info["isolated"].split()
@@ -106,7 +109,7 @@ def study():
 </section>
 <script id="make-data" type="application/json">{json.dumps(ps,separators=(',',':'))}</script>
 <script defer src="realisation.js"></script>
-<p>The builder covers {covered} orders. <a href="period972.html">All 540 orders at thirteen.</a> <a href="period892.html">All 396 orders at twelve.</a> <a href="period812.html">All 280 orders at eleven.</a> <a href="period732.html">All 189 orders at ten.</a> <a href="period652.html">Explore all 120 orders at nine.</a> <a href="period492.html">Compare the 36 orders at seven and the shorter rules at five and six.</a> <a href="period572.html">Inspect all 70 orders at eight and both approaches.</a> At reference lengths five through eight, Lean verifies the length bounds directly. At larger lengths, the bounds use recorded visit counts and the general extension theorem. Changing the block taken first only moves the starting phase. The construction keeps the required prefix and fills any extra positions with L. If this gives a repeated word, switching the final extra letter to R guarantees a primitive word. <a href="{BASE}/prefixes.csv">Earlier prefixes</a> · <a href="data/family-24/period-412/bounds.csv">Period-412 bounds</a> · <a href="data/family-24/period-492/bounds.csv">Period-492 bounds</a> · <a href="data/family-24/period-572/bounds.csv">Period-572 bounds</a> · <a href="{BASE}/target.py">Search and construction code</a></p>
+<p>The builder covers {covered} orders. <a href="period1052.html">All 715 orders at fourteen.</a> <a href="period972.html">All 540 orders at thirteen.</a> <a href="period892.html">All 396 orders at twelve.</a> <a href="period812.html">All 280 orders at eleven.</a> <a href="period732.html">All 189 orders at ten.</a> <a href="period652.html">Explore all 120 orders at nine.</a> <a href="period492.html">Compare the 36 orders at seven and the shorter rules at five and six.</a> <a href="period572.html">Inspect all 70 orders at eight and both approaches.</a> At reference lengths five through eight, Lean verifies the length bounds directly. At larger lengths, the bounds use recorded visit counts and the general extension theorem. Changing the block taken first only moves the starting phase. The construction keeps the required prefix and fills any extra positions with L. If this gives a repeated word, switching the final extra letter to R guarantees a primitive word. <a href="{BASE}/prefixes.csv">Earlier prefixes</a> · <a href="data/family-24/period-412/bounds.csv">Period-412 bounds</a> · <a href="data/family-24/period-492/bounds.csv">Period-492 bounds</a> · <a href="data/family-24/period-572/bounds.csv">Period-572 bounds</a> · <a href="{BASE}/target.py">Search and construction code</a></p>
 <h2 id="five-proofs">Five larger proofs from blank</h2>
 <p>Lean verifies the approach from blank, the ordered turns of both blocks and the least period. The single 389-letter example belongs to the length-65 construction, the next three to length 143 and the last to length 283. Each proved clock is a block boundary. Path onset is the earlier computational measurement.</p>
 {table(big)}

@@ -1,0 +1,4 @@
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Shield.protect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.Shield.excludes' depends on axioms: [propext, Quot.sound]

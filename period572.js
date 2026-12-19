@@ -1,6 +1,6 @@
 (() => {
     "use strict";
-    const ref=document.getElementById("lab972")?13:document.getElementById("lab892")?12:document.getElementById("lab812")?11:document.getElementById("lab732")?10:document.getElementById("lab652")?9:8;
+    const ref=document.getElementById("lab1052")?14:document.getElementById("lab972")?13:document.getElementById("lab892")?12:document.getElementById("lab812")?11:document.getElementById("lab732")?10:document.getElementById("lab652")?9:8;
     const period=80*ref-68;
     const get=id=>document.getElementById(id+period);
     const data=JSON.parse(get("data").textContent);
@@ -34,11 +34,11 @@
         get("word").textContent=r.rule;
         get("source").textContent="The proof enters at ("+[r.a,r.b,r.c].join(", ")+") with physical shift ("+r.dx+", "+r.dy+"). "+
             ([r.a,r.b,r.c].join(",")!==group.d.join(",")?"The displayed first block starts "+(period-group.first)+" moves later.":"The displayed first block begins at that clock.");
-        if(ref===10||ref===13)get("source").textContent+=(group.fresh?" New in v1.47.0.":"")+" This approach works at "+group.shortest+" letters and at every length from "+group.fromLength+".";
+        if(ref===10||ref>=13)get("source").textContent+=(group.fresh?" New in v1.47.0.":"")+" This approach works at "+group.shortest+" letters and at every length from "+group.fromLength+".";
         const link=(p,s)=>'<a href="'+p+'">'+s+'</a>';
         get("links").innerHTML=[link(path+"/plate.png","Plate"),link(path+".lean","Lean proof"),
             link(path+".txt","Axioms"),link(path+"/trace.csv","Trace"),link(path+"/window.csv","Onset window"),
-            ref===13?link(root+"All972.lean","All orders from 336"):ref===12?link(root+"All892.lean","All orders from 216"):ref===11?link(root+"All812.lean","All orders from 192"):ref===10&&index===75?link("data/family-24/central-732/Direct10.lean","All lengths from 173"):link((ref===10?r.folder+"/":root)+"Bound"+String(index).padStart(2,"0")+".lean","All lengths from "+group.lower)].join(" · ");
+            ref===14?link(root+"All1052.lean","All orders from 335"):ref===13?link(root+"All972.lean","All orders from 336"):ref===12?link(root+"All892.lean","All orders from 216"):ref===11?link(root+"All812.lean","All orders from 192"):ref===10&&index===75?link("data/family-24/central-732/Direct10.lean","All lengths from 173"):link((ref===10?r.folder+"/":root)+"Bound"+String(index).padStart(2,"0")+".lean","All lengths from "+group.lower)].join(" · ");
         get("facts").innerHTML=[["Path onset",r.path],["Pose onset",r.pose],["Full read",r.full],["Proved from",r.time]].map(([label,num])=>'<div>'+label+'<b>'+fmt(num)+'</b></div>').join("");
         if(url)URL.revokeObjectURL(url);
         url=URL.createObjectURL(new Blob([r.rule+"\n"],{type:"text/plain"}));
@@ -403,6 +403,71 @@
         for(const b of get("switch").children)b.addEventListener("click",()=>{b.textContent=b.textContent==="R"?"L":"R";clock892(false);});
     }
 
+    if(ref===14){
+        const el=id=>document.getElementById(id+"16");
+        const [options,trees]=JSON.parse(el("extensions").textContent);
+        const pad=get("padding"),choice=get("branch"),links=get("family");
+        function make(){
+            const item=options[+choice.value];
+            const {old,tail,t,path,full,mod,proof,order,shift,wrap}=item;
+            get("suffix").replaceChildren(tail.slice(0,old));
+            const addition=document.createElement("strong");
+            addition.textContent=tail.slice(old);
+            get("suffix").appendChild(addition);
+            el("explain").textContent="All five rules end in the same "+tail.length+" letters before padding. At sixteen the path starts repeating at move "+fmt(path)+", full readings at "+fmt(full)+" and the proof begins at "+fmt(t)+". The shift is ("+shift.join(", ")+"). "+
+                (wrap?"This version uses seven left turns from the beginning of the rule. Leave the padding at zero.":"Add any number of right turns to all five words.");
+            pad.disabled=wrap;
+            if(wrap)pad.value=0;
+            el("prior").textContent=old===180?"489":"476";
+            el("prior").href="data/family-24/period-972/"+(old===180?"Branch1":"Shared15x265")+"/plate.png";
+            document.getElementById("time15").textContent=old===180?"217,575":"231,227";
+            el("plate").textContent=order;
+            el("plate").href=root+mod+"/plate.png";
+            el("time").textContent=fmt(t);
+            get("joint").href=root+proof+".lean";
+            links.replaceChildren();
+            if(!pad.value||!pad.checkValidity())return;
+            for(let n=12;n<=16;n++){
+                const word=("L".repeat(n-2)+"RL").repeat(6).slice(0,-3)+tail+"R".repeat(+pad.value);
+                const a=document.createElement("a");
+                a.href="data:text/plain;charset=utf-8,"+encodeURIComponent(word+"\n");
+                a.download="period-"+(80*n-68)+"-shared-"+old+"-"+word.length+".txt";
+                a.textContent="Period "+fmt(80*n-68)+" · "+fmt(word.length)+" letters";
+                links.appendChild(a);
+            }
+        }
+        pad.addEventListener("input",make);
+        choice.addEventListener("change",make);
+        make();
+        let word="";
+        function branch(value){
+            word=value;
+            const [depth,ends,win,stop]=trees[el("parent").value];
+            const n=2**(depth-word.length);
+            let yes=0,no=0,p=0;
+            for(const [prefix,k] of ends){
+                if(word.startsWith(prefix))p=k;
+                const count=word.startsWith(prefix)?n:prefix.startsWith(word)?2**(depth-prefix.length):0;
+                if(k===1212)yes+=count;
+                else no+=count;
+            }
+            el("bits").textContent=(word||"No new letters yet")+" · "+word.length+"/"+depth;
+            el("outcomes").innerHTML=[["Ways to finish",n],["Period 1,212",yes],["Other highways",no],["Need more choices",n-yes-no]].map(([key,x])=>"<div>"+key+"<b>"+fmt(x)+"</b></div>").join("");
+            el("decision").textContent=p?"Period "+fmt(p)+" is fixed. No later choice is read.":word.length===depth?"The walker needs another letter. The search leaves longer continuations open.":"Add L or R to narrow the search.";
+            el("left").disabled=el("right").disabled=!!p||word.length===depth;
+            el("undo").disabled=!word;
+            el("win").disabled=!win;
+            el("stop").disabled=!stop;
+        }
+        el("parent").onchange=()=>branch("");
+        el("win").onclick=()=>branch(trees[el("parent").value][2]);
+        el("stop").onclick=()=>branch(trees[el("parent").value][3]);
+        el("left").onclick=()=>branch(word+"L");
+        el("right").onclick=()=>branch(word+"R");
+        el("undo").onclick=()=>branch(word.slice(0,-1));
+        el("clear").onclick=()=>branch("");
+        branch("");
+    }
     if(ref===12||ref===13){
         const links=get("family"),pad=get("padding");
         function makeFamily(){
@@ -463,7 +528,7 @@
         branch("");
         el("choices").hidden=false;
     }
-    choose(ref===13?11:ref===12?265:ref===11?206:ref===10?176:ref===9?84:66);
+    choose(ref===14?160:ref===13?11:ref===12?265:ref===11?206:ref===10?176:ref===9?84:66);
     get("lab").hidden=false;
     fromURL();
 })();

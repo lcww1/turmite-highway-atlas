@@ -1,0 +1,4 @@
+'Snap788.begin_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Snap788.half_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Snap788.end_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Snap788.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

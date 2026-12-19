@@ -1,0 +1,5 @@
+'Via479.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Via479.primitive' depends on axioms: [propext, Quot.sound]
+'Via479.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Via479.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Via479.every' depends on axioms: [propext, Classical.choice, Quot.sound]

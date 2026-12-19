@@ -1,0 +1,6 @@
+'Five181.unchanged' depends on axioms: [propext, Quot.sound]
+'Five181.at12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Five181.at13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Five181.at14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Five181.at15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Five181.at16' depends on axioms: [propext, Classical.choice, Quot.sound]

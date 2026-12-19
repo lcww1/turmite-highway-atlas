@@ -78,6 +78,7 @@ def study():
     blocked=sum(1<<(28-len(r['added'])) for r in lock)
     return f"""<p class="breadcrumb"><a href="studies.html#geometry">Studies</a> · <a href="family24.html">24 edges</a> · <a href="period892.html">Period 892</a></p>
 <h1>Period 972 · All 540 orders from blank</h1>
+<p><a href="period1052.html#shared">Both continuations now work through reference sixteen.</a></p>
 <p>One drawing has 1,080 starting phases at reference thirteen. Each pair gives a different cyclic walk. All 540 occur at <strong>every rule length from 336</strong>. Choose a cell to see its measured onset, rule and proof.</p>
 <p><a href="#shared">One suffix, four highways</a> · <a href="#supply">Inlet counts</a> · <a href="#boundary">Compare schedules</a> · <a href="#carry972">Add letters</a> · <a href="#table972">All orders</a> · <a href="#files972">Evidence</a></p>
 <section class="sr-console" id="lab{p}" hidden>

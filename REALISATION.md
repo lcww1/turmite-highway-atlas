@@ -1,5 +1,7 @@
 # Choosing a traversal from blank
 
+[Period 1,052](PERIOD1052.md) completes reference fourteen and compares both extensions to reference sixteen. The combined proof covers all 1,430 phases at every rule length from 335.
+
 [Period 972](PERIOD972.md) completes reference thirteen and extends the shared suffix to reference fifteen.
 
 [Period 892](PERIOD892.md) completes reference twelve and gives one shared suffix for three reference lengths.

@@ -2,6 +2,8 @@
 
 [Try the four rules](https://lcww1.github.io/turmite-highway-atlas/period972.html#shared) · [Explore 540 orders](https://lcww1.github.io/turmite-highway-atlas/period972.html) · [Test a continuation](https://lcww1.github.io/turmite-highway-atlas/period972.html#choices15) · [Reproduce the results](#reproduction)
 
+[Both continuations now extend through reference sixteen.](PERIOD1052.md)
+
 ## Four references
 
 Keep the [original 152 choices](PERIOD892.md#one-suffix-for-three-references) in their original order. At reference fifteen the forced prefix has 87 letters. From blank the walker first requests rank 239 at **move 92,253**, facing west at (3, −8). Two continuations give different orders of the same 24-edge highway.

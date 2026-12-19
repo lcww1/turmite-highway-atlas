@@ -1,0 +1,3 @@
+'Block788.rays' depends on axioms: [propext]
+'Block788.permanent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Block788.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
