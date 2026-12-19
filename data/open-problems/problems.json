@@ -78,9 +78,13 @@
     "status": "Open",
     "reviewed": "2026-12-19",
     "scope": "For every reference length n ≥ 5, does each admissible cyclic order of the 29-right construction arise from some finite primitive word on a blank grid? The witness length may differ from n.",
-    "known": "All 714 orders at references five through eleven have blank witnesses. Once an approach is known, a theorem extends it to all sufficiently large primitive lengths. A finite search can exhaust any chosen deadline.",
+    "known": "All 1,110 orders at references five through twelve have blank witnesses. At reference twelve all 396 orders occur at every length from 216. One common suffix also gives examples at twelve, thirteen and fourteen. No construction yet covers arbitrary n and split.",
     "resolve": "Construct a compatible approach for arbitrary n and split, or rule out every possible blank approach to a particular admissible order. Missing a deadline only excludes that search window.",
     "sources": [
+      {
+        "label": "Period 892 and a shared suffix",
+        "href": "period892.html#shared"
+      },
       {
         "label": "Reachability criterion",
         "href": "realisation.html"

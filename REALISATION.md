@@ -1,5 +1,7 @@
 # Choosing a traversal from blank
 
+[Period 892](PERIOD892.md) completes reference twelve and gives one shared suffix for three reference lengths.
+
 [Period 812 in v1.48.0](PERIOD812.md) adds all 280 orders at reference eleven, the second free-read clocks and a [restriction on northbound supply](PERIOD812.md#northbound-supply).
 
 **v1.47.0** · [All 189 period-732 orders are now proved from blank](CENTRAL732.md), with a common sufficient length of 173. [Complete index](data/family-24/central-732/orders.csv) · [Length table](data/family-24/central-732/lengths.csv)

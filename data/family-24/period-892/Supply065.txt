@@ -1,0 +1,5 @@
+'Supply065.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Supply065.primitive' depends on axioms: [propext, Quot.sound]
+'Supply065.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Supply065.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Supply065.every' depends on axioms: [propext, Classical.choice, Quot.sound]

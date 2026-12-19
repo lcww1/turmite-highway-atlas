@@ -60,7 +60,7 @@ def study():
 <td><a href="{path}/plate.png">{int(r['path']):,}</a></td><td><a href="{path}.lean">{int(r['time']):,}</a></td><td>{cap['B']}</td></tr>""")
         details.append(f'<details id="pick-{i}"><summary>Order {i} · {d} and {e} · '+ ' or '.join(u["length"]for u in group)+f' letters</summary>{evidence(group)}</details>')
         data.append(rec)
-    return f"""<p class="breadcrumb"><a href="studies.html#geometry">Studies</a> · <a href="family24.html">24 edges</a> · <a href="period732.html">Period 732</a></p>
+    return f"""<p class="breadcrumb"><a href="studies.html#geometry">Studies</a> · <a href="family24.html">24 edges</a> · <a href="period732.html">Period 732</a> · <a href="period892.html">Period 892</a></p>
 <h1>Period 812 · All 280 orders from blank</h1>
 <p>One drawing has 560 starting phases at reference eleven. Each pair gives a different cyclic walk. All 280 occur at <strong>every rule length from 192</strong>. Choose a cell to see its measured onset, rule and proof.</p>
 <p><a href="#supply">Northbound arrivals</a> · <a href="#clocks">The second free turn</a> · <a href="#table812">280 pairs</a> · <a href="#files812">Plates and proofs</a> · <a href="PERIOD812.md">Report and reproduction</a></p>

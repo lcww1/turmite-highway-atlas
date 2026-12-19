@@ -120,9 +120,9 @@
         const extra=length-B;
         const link=by("make-proof"), n=+current.n;
         const root="data/family-24/";
-        if(n===11){
-            link.href=root+(shorter?"central-732/Frontier.lean":"period-812/Order"+current.order.padStart(3,"0")+".lean");
-            link.nextElementSibling.href=root+"period-812/"+(shorter?"lengths":"fixed11")+".csv";
+        if(n===11||n===12){
+            link.href=root+(shorter?"central-732/Frontier.lean":current.folder+"Order"+current.order.padStart(3,"0")+".lean");
+            link.nextElementSibling.href=root+current.folder+(shorter?"lengths":"fixed"+n)+".csv";
             link.textContent=shorter?"Exact prefix theorem":direct?"Lean proof for this word":"All lengths from "+current.threshold;
         } else if(shorter){
             const bonus=+current.order===75&&length===173;

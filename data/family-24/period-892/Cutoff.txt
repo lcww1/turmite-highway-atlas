@@ -1,0 +1,12 @@
+'TurmiteLean.Highways.SingleRight.Second.Atlas.FreeRanks.no_more' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.FreeRanks.cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.FreeRanks.frozen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Second.Atlas.FreeRanks.necessary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,5 +1,7 @@
 # All 280 period-812 orders from blank
 
+[Period 892](PERIOD892.md) completes reference twelve and gives one shared suffix for three reference lengths.
+
 [Explore the grid](https://lcww1.github.io/turmite-highway-atlas/period812.html) · [Build a rule](https://lcww1.github.io/turmite-highway-atlas/realisation.html#target-11-2-4-6) · [All orders](data/family-24/period-812/orders.csv) · [Reproduce the results](#reproduction)
 
 **For each of the 280 cyclic orders and each integer $M\ge192$, there exists a primitive $M$-letter rule which reaches that highway from blank.** [Lean proves both starting phases](data/family-24/period-812/All812.lean). This completes 714 orders for reference lengths five through eleven. The drawing is the same set of 24 edges. The new results concern blank reachability and traversal order. We make no priority claim for the individual long words.

@@ -2,6 +2,12 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## v1.49.0
+
+[All 396 period-892 orders](PERIOD892.md) are proved from blank, with both phases available at every rule length of 216 and above. This brings the complete range through reference twelve to 1,110 orders. [One common suffix](PERIOD892.md#one-suffix-for-three-references) gives three infinite families at references twelve, thirteen and fourteen. [Five free reads](PERIOD892.md#when-letters-become-relevant) give new bounds on possible approaches.
+
+This edition also includes the [open-problem register](OPEN_PROBLEMS.md), [claim-level evidence](VERIFICATION.md), [near-miss fixture](data/fixtures/p14784-near-miss/) and [mechanism studies](sweep-mechanisms.html).
+
 ## Through v1.48.0
 
 A turmite follows a word of left and right turns on a square grid. A **highway** is a path that eventually repeats forever with a fixed nonzero shift. This atlas records which rules produce a highway from blank, the first move where it begins and the evidence that it persists.

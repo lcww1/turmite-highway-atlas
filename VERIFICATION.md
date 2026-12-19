@@ -15,6 +15,7 @@ The first check replays two blank starts on a sparse board, checks the [forward 
 python3 tools/evidence.py LLRLLR
 python3 tools/evidence.py LRRLRLLR
 python3 tools/evidence.py order206
+python3 tools/evidence.py 892/265
 python3 tools/evidence.py LRLLLRRLRLL
 ```
 
@@ -49,6 +50,7 @@ diff -u data/traces/LLRLLR.csv period.csv
 
 * For [LLRLLR](rules/06/LLRLLR.md), the universal prefix theorem fixes positions, incoming headings and old symbols. Writes depend on literal length. The path and read onsets have separate Lean proofs.
 * For [LRRLRLLR](https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep/exit), the simulation supplies the entrance from blank. The theorem assumes the pose and colours in the forward rays. Area claims also require prior visitation information.
+* The [period-892 study](PERIOD892.md) includes 397 blank rules at reference twelve and eight further witnesses at references thirteen and fourteen. Use `892/0` through `892/395` for primary rules or the literal spelling for any example. The onset records use independent replay. The per-word proofs establish entry, traversal and least period. The [shared suffix](data/family-24/period-892/Shared.lean) has separate theorems for the three reference lengths.
 * [Order 206](PERIOD812.md) has computational onsets of 61,360, 61,361 and 61,718. The [formal witness](data/family-24/period-812/Order206.lean) uses entrance 61,965. This example belongs to the longer-word study.
 
 ## Regenerate and check the release

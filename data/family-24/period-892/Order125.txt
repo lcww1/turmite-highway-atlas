@@ -1,0 +1,5 @@
+'Order125.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Order125.primitive' depends on axioms: [propext, Quot.sound]
+'Order125.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Order125.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Order125.every' depends on axioms: [propext, Classical.choice, Quot.sound]

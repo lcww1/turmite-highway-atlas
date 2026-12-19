@@ -1,0 +1,5 @@
+'Carry13x265.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Carry13x265.primitive' depends on axioms: [propext, Quot.sound]
+'Carry13x265.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Carry13x265.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Carry13x265.every' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'Carry14x207.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Carry14x207.primitive' depends on axioms: [propext, Quot.sound]
+'Carry14x207.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Carry14x207.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Carry14x207.every' depends on axioms: [propext, Classical.choice, Quot.sound]

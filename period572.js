@@ -1,6 +1,6 @@
 (() => {
     "use strict";
-    const ref=document.getElementById("lab812")?11:document.getElementById("lab732")?10:document.getElementById("lab652")?9:8;
+    const ref=document.getElementById("lab892")?12:document.getElementById("lab812")?11:document.getElementById("lab732")?10:document.getElementById("lab652")?9:8;
     const period=80*ref-68;
     const get=id=>document.getElementById(id+period);
     const data=JSON.parse(get("data").textContent);
@@ -38,15 +38,16 @@
         const link=(p,s)=>'<a href="'+p+'">'+s+'</a>';
         get("links").innerHTML=[link(path+"/plate.png","Plate"),link(path+".lean","Lean proof"),
             link(path+".txt","Axioms"),link(path+"/trace.csv","Trace"),link(path+"/window.csv","Onset window"),
-            ref===11?link(root+"All812.lean","All orders from 192"):ref===10&&index===75?link("data/family-24/central-732/Direct10.lean","All lengths from 173"):link((ref===10?r.folder+"/":root)+"Bound"+String(index).padStart(2,"0")+".lean","All lengths from "+group.lower)].join(" · ");
+            ref===12?link(root+"All892.lean","All orders from 216"):ref===11?link(root+"All812.lean","All orders from 192"):ref===10&&index===75?link("data/family-24/central-732/Direct10.lean","All lengths from 173"):link((ref===10?r.folder+"/":root)+"Bound"+String(index).padStart(2,"0")+".lean","All lengths from "+group.lower)].join(" · ");
         get("facts").innerHTML=[["Path onset",r.path],["Pose onset",r.pose],["Full read",r.full],["Proved from",r.time]].map(([label,num])=>'<div>'+label+'<b>'+fmt(num)+'</b></div>').join("");
         if(url)URL.revokeObjectURL(url);
         url=URL.createObjectURL(new Blob([r.rule+"\n"],{type:"text/plain"}));
         get("save").href=url;
-        if(ref===11){
+        if(ref===12)clock892(true);
+        if(ref>=11){
             const [f,j,v,s,g]=r.boundary;
             get("flow").innerHTML=[["F entries",f],["Visits at J",j],["J to V",v-s],["G entries",g]].map(([label,num])=>'<div>'+label+'<b>'+fmt(num)+'</b></div>').join("");
-            get("flow-note").textContent="Order "+index+" · "+r.rule.length+" letters. V receives "+s+" moves from the north and "+(v-s)+" from the south. "+(f===12?"F gains two entries. G stays at ten.":j===28?"J has 19 extra visits and still sends only nine moves north.":"Both inlet counts are ten.");
+            get("flow-note").textContent="Order "+index+" · "+r.rule.length+" letters. V receives "+s+" moves from the north and "+(v-s)+" from the south. "+(ref===12?(f===13?"F gains two entries. G stays at eleven.":"Both inlet counts are eleven."):f===12?"F gains two entries. G stays at ten.":j===28?"J has 19 extra visits and still sends only nine moves north.":"Both inlet counts are ten.");
             get("source").textContent+=" This rule gives all lengths from "+r.threshold+".";
         }
         loadTrips(r);
@@ -261,7 +262,7 @@
             field("trip-about").textContent="The target is ("+group.split.join(", ")+"). The selected plan uses "+trip.max+" trips and the comparison uses "+(real.length-1)+". The shorter plan stops when it finishes.";
             field("trip-verdict").textContent="Each route takes "+fmt(real.at(-1).total)+" protected moves. "+(r.rule?"The blank orbit enters F and G nine times each.":"Both sides use prescribed returns. A blank route is still unknown.");
         }
-        if(ref===11){
+        if(ref>=11){
             const [f,j,v,s,g]=r.boundary;
             field("trip-about").textContent="The target is ("+rs.split.join(", ")+"). The selected plan uses "+(prescribed.length-1)+" trips and the blank rule uses "+(real.length-1)+".";
             field("trip-verdict").textContent="Both routes take "+fmt(real.at(-1).total)+" protected moves. The blank walker enters F "+f+" times and G "+g+" times.";
@@ -288,7 +289,7 @@
     function tenTrips(){
         loadTrips(group.cases[0]||{path:"plan",visits:{observed:group.programs["00"],split:group.split,clocks:[]}});
     }
-    if(ref===11)field("alternatives").addEventListener("change",()=>loadTrips(group.cases[select.selectedIndex]));
+    if(ref>=11)field("alternatives").addEventListener("change",()=>loadTrips(group.cases[select.selectedIndex]));
     if(ref===10)field("alternatives").addEventListener("change",tenTrips);
     function choose(k){
         index=k;
@@ -299,7 +300,7 @@
         get("pair").textContent="("+group.d.join(", ")+") and ("+group.e.join(", ")+")";
         get("numbers").textContent=group.first+" + "+(period-group.first)+" moves · "+group.cases.length+(group.cases.length===1?" verified rule":" verified rules");
         get("build").href="realisation.html#target-"+ref+"-"+group.d.join("-");
-        select.replaceChildren(...group.cases.map(r=>new Option(r.rule.length+" letters · "+fmt(r.path)+" moves"+(ref===11&&r.module.startsWith("Supply")?" · extra":"")+(ref===9&&r.visits.observed.length===99?" · F × 10":""),r.path)));
+        select.replaceChildren(...group.cases.map(r=>new Option(r.rule.length+" letters · "+fmt(r.path)+" moves"+(ref>=11&&r.module.startsWith("Supply")?" · extra":"")+(ref===9&&r.visits.observed.length===99?" · F × 10":""),r.path)));
         select.selectedIndex=0;
         poses=[];
         let x=0,y=0,h=1;
@@ -325,7 +326,7 @@
         draw();
     }
     function fromURL(){
-        const m=/^#pick-([0-9]|[1-9][0-9]|[12][0-9][0-9])$/.exec(location.hash);
+        const m=/^#pick-([0-9]|[1-9][0-9]|[123][0-9][0-9])$/.exec(location.hash);
         if(m && +m[1]<data.length){
             choose(+m[1]);
             get("lab").scrollIntoView();
@@ -378,7 +379,48 @@
             history.replaceState(null,"","#pick-"+index);
         });
     }
-    choose(ref===11?206:ref===10?176:ref===9?84:66);
+    function clock892(reset){
+        const n=+get("size").value,btn=[...get("switch").children];
+        const all=JSON.parse(get("clock-data").textContent);
+        if(reset)btn.forEach((b,j)=>b.textContent=group.cases[0].rule[69+j]);
+        const bits=btn.map(b=>b.textContent).join("");
+        btn.forEach((b,j)=>b.setAttribute("aria-label","Choice "+(j+1)+" is "+b.textContent+". Toggle letter"));
+        get("value").value=n;
+        const lines=[0,1,2,3,4].map(i=>all.find(q=>q.bits===bits.slice(0,i)));
+        const ts=lines.map(q=>q.slope*n-q.subtract),last=lines[4];
+        const text=(x,y,label,end=false)=>'<text x="'+x+'" y="'+y+'" text-anchor="'+(end?'end':'start')+'">'+label+'</text>';
+        get("fork").innerHTML='<title>Moves to five free reads after '+bits+' at reference '+n+'</title><g font-size="16" font-family="system-ui,sans-serif" fill="#163739">'+text(5,19,"Prior")+text(78,19,"Moves")+text(418,19,"Gap",true)+ts.map((t,j)=>{
+           const y=53+44*j,fill=j===4?"#ad4616":"#156865",w=221*t/ts[4];
+           return text(5,y,lines[j].bits||"Start")+text(337,y,fmt(t),true)+text(418,y,j?"+"+fmt(t-ts[j-1]):"—",true)+'<rect x="70" y="'+(y+7)+'" width="'+w+'" height="7" rx="3" fill="'+fill+'"/>';
+        }).join("")+'</g>';
+        get("delay").textContent="After "+bits+", the fifth free read is at rank "+(6*n+1)+" on move "+fmt(ts[4])+" at ("+last.x+", "+last.y+") facing "+last.heading+". "+data.filter(x=>x.cases[0].rule.slice(69,73)===bits).length+" of the 396 selected rules at reference twelve start with these choices.";
+        get("left").textContent="On the all-left branch, the "+fmt(n)+"th free read occurs at "+fmt(540*n-303+4*(n-3))+" moves. After the second choice, each additional left turn adds one square circuit through this read.";
+        get("clock-proof").href=root+"Read"+bits+".lean";
+    }
+    if(ref===12){
+        get("size").addEventListener("input",()=>clock892(false));
+        get("reset").addEventListener("click",()=>{get("size").value=12;clock892(true);});
+        for(const b of get("switch").children)b.addEventListener("click",()=>{b.textContent=b.textContent==="R"?"L":"R";clock892(false);});
+    }
+
+    if(ref===12){
+        const links=get("family"),pad=get("padding");
+        function makeFamily(){
+            links.replaceChildren();
+            if(!pad.value||!pad.checkValidity())return;
+            for(const n of [12,13,14]){
+                const w=("L".repeat(n-2)+"RL").repeat(6).slice(0,-3)+get("suffix").textContent+"R".repeat(+pad.value);
+                const a=document.createElement("a");
+                a.href="data:text/plain;charset=utf-8,"+encodeURIComponent(w+"\n");
+                a.download="period-"+(80*n-68)+"-"+w.length+".txt";
+                a.textContent="Period "+fmt(80*n-68)+" · "+fmt(w.length)+" letters";
+                links.appendChild(a);
+            }
+        }
+        pad.addEventListener("input",makeFamily);
+        makeFamily();
+    }
+    choose(ref===12?265:ref===11?206:ref===10?176:ref===9?84:66);
     get("lab").hidden=false;
     fromURL();
 })();
