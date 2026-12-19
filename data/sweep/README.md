@@ -1,8 +1,14 @@
 # Short-rule sweep and longer follow-ups
 
+## Induction for LRL · 19 December
+
+[Kernel proof](https://github.com/lcww1/turmite-lean/tree/65f63b42cd2a2a8880ad1e19f5f827fa7ec637d3/studies/radius-induction) · [Full search and window estimates](https://github.com/lcww1/turmite-field-atlas/tree/75aff53b9795bb621ce105aba3042bdce81aaa0a/data/short-sweep/induction) · [Interactive examples](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/#LRL)
+
+Lean certifies returns from radius at least four at arbitrarily late times. The higher thresholds and time bounds come from external computations and a separate mathematical argument. Every 280 blank moves include a nonzero read after a trip of radius at least five. Every 105,850 include one of radius at least six. A read may refer to a departure before the window. LRLLRL inherits both statements. A fixed radius result leaves unbounded ages open.
+
 ## Returns and memory · 19 December
 
-[All-time bounds](excursions.csv) · [Inspect nine trips](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/) · [Proofs and finite search verifiers](https://github.com/lcww1/turmite-field-atlas/tree/17bd01e48275c685e12b9b602ab2f6009aae4ca9/data/short-sweep/excursions) · [Lean criteria and four unbounded examples](https://github.com/lcww1/turmite-lean/tree/ab58e739d766bbda5ca7f40041e936fc698af038/studies/return-excursions)
+[All-time bounds](excursions.csv) · [Inspect nine trips](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/) · [Proofs and finite search verifiers](https://github.com/lcww1/turmite-field-atlas/tree/75aff53b9795bb621ce105aba3042bdce81aaa0a/data/short-sweep/excursions) · [Lean criteria and four unbounded examples](https://github.com/lcww1/turmite-lean/tree/ab58e739d766bbda5ca7f40041e936fc698af038/studies/return-excursions)
 
 For the nine roots and their literal powers, the age and radius bounds hold infinitely often at distinct cells. A slice gives the number of new columns needed to force one such first return. The witnesses for age and radius may differ. The first K entries into a blank half-plane must return, if made. This forces a period factor 4K + 2 for any hypothetical highway. Span measures the difference between the extreme values, using x or y for the axis test and x + y or x − y for the diagonal test.
 

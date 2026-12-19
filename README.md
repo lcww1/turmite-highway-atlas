@@ -43,6 +43,8 @@ The highway total includes 3,994 illustrated rules, 309 external certificates, 4
 
 The 18 December 2026 cohort began with 157 unresolved literal starts through eight letters. [Five exclusions](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html#short-exclusions) leave **152 open spellings and 148 primitive roots**. Each spelling has a permanent ID and a link to its current coverage record. The register also tracks open questions about growth, reachability and least periods.
 
+[Induction for LRL](https://github.com/lcww1/turmite-field-atlas/tree/75aff53b9795bb621ce105aba3042bdce81aaa0a/data/short-sweep/induction) forces nonzero reads after trips of radius at least six in every 105,850 moves. [Lean checks the induction criterion](https://github.com/lcww1/turmite-lean/tree/65f63b42cd2a2a8880ad1e19f5f827fa7ec637d3/studies/radius-induction) and the radius-four conclusion. The new restrictions on diagonal drift apply at any period.
+
 [First returns and memory](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#OP-08) records unbounded ages proved in Lean for four expanding walks. Nine open roots have fixed lower bounds at arbitrarily late times. [Explore a trip](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/) or [check the proofs](https://github.com/lcww1/turmite-lean/tree/ab58e739d766bbda5ca7f40041e936fc698af038/studies/return-excursions).
 
 The [return and onset calculator](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-bounds) tests proposed periods for the four shortest open roots, their doubles and the five phases of LLLRR. The [scan records](data/sweep/short-powers.csv) give the clocks and matching lengths.

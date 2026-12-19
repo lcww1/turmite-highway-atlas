@@ -6,7 +6,7 @@
     "status": "Open",
     "reviewed": "2026-12-19",
     "scope": "Start each L-first word of one to eight letters on a blank grid, with the head at the origin facing north. A highway repeats the head path from some move onwards, with a positive period and a fixed nonzero displacement.",
-    "known": "Five of the original 157 starts now have exclusions. Lean proves the expansions of LLLLLRLL, LLLLRLLL, LRRRLLLR and LLRRLRLL from blank. For LRLRRR, independent blank replays supply the entrance to a Lean continuation proof. The 152 remaining spellings represent 148 primitive words. The four shortest roots and their doubles have new onset bounds. For these eight and the five phases of LLLRR, Lean proves that onset plus period must exceed 65,536. The larger bounds use external computations. For these 13 spellings, exhaustive searches also force infinitely many nonzero first returns after leaving a 7 × 7 square. Every possible highway has a period at least 58 times its largest absolute displacement component.",
+    "known": "Five of the original 157 starts now have exclusions. Lean proves the expansions of LLLLLRLL, LLLLRLLL, LRRRLLLR and LLRRLRLL from blank. For LRLRRR, independent blank replays supply the entrance to a Lean continuation proof. The 152 remaining spellings represent 148 primitive words. The four shortest roots and their doubles have new onset bounds. For these eight and the five phases of LLLRR, Lean proves that onset plus period must exceed 65,536. The larger bounds use external computations. For these 13 spellings, exhaustive searches also force infinitely many nonzero first returns after leaving a 7 × 7 square. Every possible highway has a period at least 58 times its largest absolute displacement component. Unit diagonal drift is impossible for LRL, LRLL and their powers. Combining this with the frontier bounds forces periods of at least 132 and 116 respectively.",
     "resolve": "For each start, supply a verified entrance and propagation argument from blank, or prove that every nonzero translating tail is impossible. A longer finite run can improve a record without settling it.",
     "sources": [
       {
@@ -16,6 +16,10 @@
       {
         "label": "Test a proposed period",
         "href": "#short-bounds"
+      },
+      {
+        "label": "Diagonal drift proof",
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/75aff53b9795bb621ce105aba3042bdce81aaa0a/data/short-sweep/induction/diagonal/UNIT.md"
       },
       {
         "label": "First returns and unbounded ages",
@@ -218,12 +222,28 @@
     "status": "Open",
     "reviewed": "2026-12-19",
     "scope": "Start from blank with LRL, LRR, LRLL, LRRR, their four doubles, or LLLRR, LLRRL, LLRRR, LRRLL and LRRRL. Age counts moves since the previous departure from the same cell. Radius is the largest absolute coordinate change during the trip. The site can vary from trip to trip.",
-    "known": "Lean proves that arbitrarily wide returns are equivalent to unbounded nonzero read ages for mixed rules on finite seeds. Four previously excluded walks, LLLLLRLL, LLLLRLLL, LRRRLLLR and LLRRLRLL, satisfy both conditions from blank. For the 13 open starts, separate exhaustive checks force infinitely many first returns of radius at least four with a nonzero read. They also force infinitely many nonzero reads aged at least 48 moves for LRL, 44 for LRR and LRLL, 40 for LRRR and 36 for the five longer roots. The four doubles inherit their root bounds. The age and radius witnesses may differ.",
-    "resolve": "For a particular start, prove that after every time cutoff some trip returns to its starting cell after travelling beyond any prescribed radius, or give a uniform eventual bound. Recurrence at one fixed site would suffice. Arbitrarily long delays obtained by changing the exterior seed leave the blank question open.",
+    "known": "Lean proves that unbounded nonzero read ages are equivalent to arbitrarily wide returns. Four expanding walks satisfy both conditions. For LRL, Lean also proves arbitrarily late first returns of radius at least four at distinct cells. Two external searches and a diameter argument force radius at least five in every 280 moves and at least six in every 105,850 moves from blank. LRLLRL inherits these bounds. Neither threshold proves unboundedness. The other seven roots have a radius-four guarantee. All 13 open starts retain the earlier age bounds.",
+    "resolve": "The next LRL step is to rule out a path whose late nonzero reads never exceed radius six. Such a path would need to attain six in every sufficiently late window of 105,850 moves. To prove unbounded ages by induction, exclude every larger exact radius cap as well. The last-entry test concerns all finite seeds. A failure on different paint does not settle the blank start.",
     "sources": [
       {
         "label": "Explore the trips",
         "href": "https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/"
+      },
+      {
+        "label": "Lean induction and checked base",
+        "href": "https://github.com/lcww1/turmite-lean/tree/65f63b42cd2a2a8880ad1e19f5f827fa7ec637d3/studies/radius-induction"
+      },
+      {
+        "label": "LRL time bounds",
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/75aff53b9795bb621ce105aba3042bdce81aaa0a/data/short-sweep/induction/ages/QUIET.md"
+      },
+      {
+        "label": "Exact quiet windows",
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/75aff53b9795bb621ce105aba3042bdce81aaa0a/data/short-sweep/induction/graph/QUIET.md"
+      },
+      {
+        "label": "What a larger case must satisfy",
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/75aff53b9795bb621ce105aba3042bdce81aaa0a/data/short-sweep/induction/graph"
       },
       {
         "label": "Lean equivalences and four applications",
@@ -231,7 +251,7 @@
       },
       {
         "label": "Exhaustive checks and their limits",
-        "href": "https://github.com/lcww1/turmite-field-atlas/tree/17bd01e48275c685e12b9b602ab2f6009aae4ca9/data/short-sweep/excursions"
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/75aff53b9795bb621ce105aba3042bdce81aaa0a/data/short-sweep/excursions"
       },
       {
         "label": "All-time bounds CSV",
@@ -239,7 +259,7 @@
       },
       {
         "label": "Measured trips and checkpoint assumptions",
-        "href": "https://github.com/lcww1/turmite-field-atlas/tree/17bd01e48275c685e12b9b602ab2f6009aae4ca9/data/short-sweep/excursions/trips"
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/75aff53b9795bb621ce105aba3042bdce81aaa0a/data/short-sweep/excursions/trips"
       },
       {
         "label": "Select a literal rule",

@@ -97,6 +97,24 @@ class RegisterTests(unittest.TestCase):
                 self.assertEqual(r[key+"_ge"],self.lookup[r["primitive_root"]][key+"_ge"])
             self.assertEqual(r["current_status"],"finite")
 
+    def test_induction(self):
+        claims = {r["claim_id"]:r for r in read("data/claims.csv")}
+        for word, row in self.lookup.items():
+            root = row["primitive_root"]
+            self.assertEqual(bool(row["window_radius5"]), root=="LRL")
+            self.assertEqual(bool(row["period_min_mod2"]), root in ("LRL","LRLL"))
+            if root=="LRL":
+                self.assertEqual(row["return_radius_limsup_ge"],"6")
+                self.assertEqual(claims[word+"/kernel_radius"]["value"],"4")
+                for r,wait in ((5,"280"),(6,"105850")):
+                    self.assertEqual(row["window_radius"+str(r)],wait)
+                    self.assertEqual(claims[word+"/return_window_"+str(r)]["value"],wait)
+            if root in ("LRL","LRLL"):
+                for residue,mult in ((0,2),(2,3)):
+                    expected = str(mult*(66 if root=="LRL" else 58))
+                    self.assertEqual(row["period_min_mod"+str(residue)],expected)
+                    self.assertEqual(claims[word+"/period_mod_"+str(residue)]["value"],expected)
+
     def test_questions(self):
         problems = json.loads((DATA / "problems.json").read_text())
         self.assertTrue(all(p["sources"] and p["known"] and p["scope"] and p["resolve"] for p in problems))

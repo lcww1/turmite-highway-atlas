@@ -104,6 +104,9 @@ function updateBound() {
     if (valid && p < Number(factor)) {
         speed = "A nonzero displacement needs at least " + factor + " moves. This period is impossible.";
         answer = "No onset can work for a period of " + format(p) + " moves.";
+    } else if (valid && parity && drift === 1 && option.dataset.min2) {
+        answer = "No onset can work for a period of " + format(p) + " moves.";
+        speed += " Both components would have to be ±1. That diagonal displacement is impossible for " + root + ".";
     } else if (valid) {
         if (drift === 0) {
             answer = "No onset can work for a period of " + format(p) + " moves.";
@@ -113,10 +116,16 @@ function updateBound() {
                 (parity ? "odd." : "even.");
         }
     }
+    if (option.dataset.min0)
+        speed += " The period must be at least " + option.dataset.min0 + " moves for a multiple of four and " +
+            option.dataset.min2 + " for an even period with remainder two.";
     byId("speed-limit").textContent = speed;
     byId("return-limit").textContent = option.value + " has infinitely many nonzero reads at least " + age +
         " moves old, with one forced before crossing each fresh band of " + band + " columns. " +
-        "Infinitely many trips also leave a 7 × 7 square and return. The two bounds may use different trips. " +
+        (root === "LRL" ? "Every 280 moves contain a nonzero read after a trip of radius at least five. " +
+            "Every 105,850 moves contain one of radius at least six. " :
+            "Infinitely many trips also leave a 7 × 7 square and return. ") +
+        "The age and radius bounds may use different trips. " +
         "A diagonal tail would need a transverse span of at least " + diagonal + " in x + y or x − y.";
     byId("trip-link").href = "https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/#" + root;
     byId("trip-link").textContent = "Explore a first return for " + root;

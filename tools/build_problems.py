@@ -22,7 +22,8 @@ FROZEN = {
 FIELDS = """id rule length primitive_root copies baseline_status current_status field_label
 field_moves field_stop field_line followup_outcome followup_moves followup_file followup_line
 coverage_url claim_id scan_root scan_clock period_cap onset_plus_period_gt scan_claim_id
-age_limsup_ge return_radius_limsup_ge period_factor_ge axis_span_ge diagonal_span_ge return_claim_id""".split()
+age_limsup_ge return_radius_limsup_ge period_factor_ge axis_span_ge diagonal_span_ge return_claim_id
+window_radius5 window_radius6 period_min_mod0 period_min_mod2""".split()
 
 
 def require(ok, detail):
@@ -86,6 +87,10 @@ def short_rules():
             age_limsup_ge=bound.get("age",""), return_radius_limsup_ge=bound.get("radius",""),
             period_factor_ge=bound.get("period_factor",""), axis_span_ge=bound.get("axis_span",""),
             diagonal_span_ge=bound.get("diagonal_span",""),
+            window_radius5=280 if root=="LRL" else "",
+            window_radius6=105850 if root=="LRL" else "",
+            period_min_mod0=2*int(bound["period_factor"]) if root in ("LRL","LRLL") else "",
+            period_min_mod2=3*int(bound["period_factor"]) if root in ("LRL","LRLL") else "",
             return_claim_id=f"{w}/deep_reads" if w in EXPANDING else (f"{w}/age_limsup" if bound else "")))
     return result, Counter(r["status"] for r in live.values())
 
@@ -177,6 +182,8 @@ def products():
     options_by_rule = {r["rule"]: r for r in rows if r["scan_claim_id"]}
     limits = excursion_bounds()
     bounds = "".join(f'<option value="{w}" data-limit="{options_by_rule[w]["onset_plus_period_gt"]}" '
+                     f'data-min0="{options_by_rule[w]["period_min_mod0"]}" data-min2="{options_by_rule[w]["period_min_mod2"]}" '
+                     f'data-radius="{options_by_rule[w]["return_radius_limsup_ge"]}" '
                      f'data-factor="{options_by_rule[w]["period_factor_ge"]}" data-age="{options_by_rule[w]["age_limsup_ge"]}" '
                      f'data-diagonal="{options_by_rule[w]["diagonal_span_ge"]}" data-band="{limits[options_by_rule[w]["primitive_root"]]["age_slice"]}" '
                      f'data-cap="{options_by_rule[w]["period_cap"]}" data-root="{options_by_rule[w]["primitive_root"]}">{w}</option>'

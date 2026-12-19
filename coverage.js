@@ -102,6 +102,9 @@ function renderRecord(r) {
         "LLLRR","LLRRL","LLRRR","LRRLL","LRRRL"].includes(r.rule))
         cite(link("open-problems.html?bound=" + r.rule + "#short-bounds", "Check returns, displacement and onset"),
             " · Lean checks onset plus period above 65,536. Larger bounds rely on finite scans.");
+    if (["LRL","LRLLRL"].includes(r.rule))
+        cite(link("https://github.com/lcww1/turmite-field-atlas/tree/75aff53b9795bb621ce105aba3042bdce81aaa0a/data/short-sweep/induction", "LRL first-return windows"),
+             " · ", link("https://github.com/lcww1/turmite-lean/tree/65f63b42cd2a2a8880ad1e19f5f827fa7ec637d3/studies/radius-induction", "Kernel proof of the radius-four bound"));
     if (["LLLLLRLL","LLLLRLLL","LRRRLLLR","LLRRLRLL"].includes(r.rule))
         cite(link("https://github.com/lcww1/turmite-lean/tree/ab58e739d766bbda5ca7f40041e936fc698af038/studies/return-excursions#four-blank-walks-with-unbounded-ages",
                   "Lean proof of unbounded first-return radii and memory ages"));
