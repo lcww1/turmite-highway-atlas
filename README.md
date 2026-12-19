@@ -19,13 +19,13 @@ python3 tools/verify_two.py .
 ## Which rules are settled?
 
 <!-- coverage-summary -->
-As of 2026-12-18, the ledger answers the highway question for **12,252 of 65,535** L-first words of lengths 1–16. Every literal starts at the origin facing north on a blank lattice.
+As of 2026-12-19, the ledger answers the highway question for **12,262 of 65,535** L-first words of lengths 1–16. Every literal starts at the origin facing north on a blank lattice.
 
 | Outcome | Words | What the evidence establishes |
 |---|---:|---|
 | Highway | 8,478 | The head path eventually repeats with a fixed nonzero displacement. |
-| Highway excluded | 3,774 | A translating path is impossible. Other questions about growth can remain open. |
-| Finite evidence only | 53,283 | The reviewed searches leave the long-term outcome open. |
+| Highway excluded | 3,784 | A translating path is impossible. Other questions about growth can remain open. |
+| Finite evidence only | 53,273 | The reviewed searches leave the long-term outcome open. |
 | Report awaiting proof | 0 | A report alone cannot establish propagation. |
 
 The highway total includes 3,994 illustrated rules, 309 external certificates, 4,148 archived replays and 27 paths inherited by literal repetition. Each spelling counts once. The illustrated rules trace **644 drawings in 834 turn orders**. Within this catalogue 86 proved openings cover 3,158 spellings.
@@ -41,7 +41,7 @@ The highway total includes 3,994 illustrated rules, 309 external certificates, 4
 
 [Explore unresolved rules](https://lcww1.github.io/turmite-highway-atlas/open-problems.html) · [Problem statements](OPEN_PROBLEMS.md) · [Download the short-rule register](data/open-problems/short-rules.csv)
 
-The 18 December 2026 cohort contains 157 unresolved literal starts through eight letters, representing 153 primitive roots. Each spelling has a permanent ID and a link to its current coverage record. The register also tracks open questions about growth, reachability and least periods.
+The 18 December 2026 cohort began with 157 unresolved literal starts through eight letters. [Five exclusions](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html#short-exclusions) leave **152 open spellings and 148 primitive roots**. Each spelling has a permanent ID and a link to its current coverage record. The register also tracks open questions about growth, reachability and least periods.
 
 ## What does each proof cover?
 

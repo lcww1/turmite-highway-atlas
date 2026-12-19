@@ -94,7 +94,9 @@ function renderRecord(r) {
         record.append(element("p", (r.status === "report" ? "Reported period " : "Period ")
             + fmt(r.period) + " moves" + drift + "."));
     }
-    if (r.status === "finite" && r.rule.length <= 8)
+    const shortProof = {LRLRRR: "sweeper", LLLLLRLL: "squares", LLLLRLLL: "squares",
+        LRRRLLLR: "squares", LLRRLRLL: "west"}[r.proof_basis];
+    if ((r.status === "finite" || shortProof) && r.rule.length <= 8)
         cite(link("open-problems.html#" + r.rule, "Find this spelling in the short-rule register"));
     if (r.status === "atlas") cite(link("index.html#" + r.rule, "Illustrated atlas record and exact onsets"));
     if (r.roster_line) cite(link("https://github.com/lcww1/turmite-highway-atlas/tree/main/data/coverage/proofs", "Source tables and verification scope"),
@@ -134,7 +136,15 @@ function renderRecord(r) {
     if (r.historical_report_line) cite(coverageRefs.history[r.historical_report_line] + ". ",
         link(evidencePath + "historical-reports.csv", "Retained detector log digest"));
     if (r.exclusion) {
-        if (r.exclusion === "four-cell square") cite("Every departure turns left. The head circles four cells forever.");
+        if (shortProof) {
+            const root = "https://github.com/lcww1/turmite-lean/tree/daa78c05a96bcf2d696c5e1974a9f35bafd7d0d2/studies/short-exclusions/";
+            if (shortProof === "sweeper")
+                cite(link("https://github.com/lcww1/turmite-field-atlas/tree/248f9e86d25cbeaa4a79e2341a9abdb4e4a0240b/data/short-sweep/exclusions",
+                    "Blank replay to move 12,676,478,447"), " · ",
+                    link(root + shortProof, "Lean continuation assuming that entrance"));
+            else cite(link(root + shortProof, "Lean proof from blank for " + r.proof_basis));
+            if (r.rule !== r.proof_basis) cite("Exact repetition preserves the path of ", link("#" + r.proof_basis, r.proof_basis), ".");
+        } else if (r.exclusion === "four-cell square") cite("Every departure turns left. The head circles four cells forever.");
         else if (r.exclusion === "even cyclic runs") cite("Even cyclic runs force arbitrarily late returns to the starting cell. ",
             link("https://arxiv.org/html/math/9501233", "Gale, Propp, Sutherland and Troubetzkoy, §§4–5"));
         else if (r.exclusion === "expanding triangle (Lean)" || r.exclusion === "expanding path (integer schedule)") {

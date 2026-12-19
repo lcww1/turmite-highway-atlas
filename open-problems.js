@@ -15,7 +15,9 @@ function render(index = 0) {
     const query = byId("query").value.trim().toUpperCase();
     const spelling = byId("spelling").value;
     const label = byId("label").value;
+    const state = byId("state").value;
     const matches = words.filter(row =>
+        (!state || row.dataset.state === state) &&
         (!lengthFilter || row.id.length === lengthFilter) &&
         row.id.includes(query) &&
         (!spelling || (row.dataset.copies === "1") === (spelling === "primitive")) &&
@@ -34,7 +36,7 @@ function render(index = 0) {
 
 function reset() {
     lengthFilter = 0;
-    for (const id of ["query", "spelling", "label"]) byId(id).value = "";
+    for (const id of ["query", "spelling", "label", "state"]) byId(id).value = "";
 }
 
 function followLink() {
@@ -56,7 +58,7 @@ for (const button of lengths) {
         render();
     });
 }
-for (const id of ["query", "spelling", "label"])
+for (const id of ["query", "spelling", "label", "state"])
     byId(id).addEventListener(id === "query" ? "input" : "change", () => render());
 byId("clear").addEventListener("click", () => {
     reset();

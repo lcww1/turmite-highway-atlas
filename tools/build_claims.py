@@ -11,6 +11,11 @@ from pathlib import Path
 from compact_periods import LONG, trace_link
 from coverage_summary import ROOT, read, block
 
+from build_coverage import SHORT_EXCLUSIONS
+
+SHORT_LEAN = "daa78c05a96bcf2d696c5e1974a9f35bafd7d0d2"
+SHORT_FIELD = "248f9e86d25cbeaa4a79e2341a9abdb4e4a0240b"
+SHORT_DIR = "studies/short-exclusions/"
 LEAN = "lcww1/turmite-lean"
 ATLAS = "lcww1/turmite-highway-atlas"
 PREFIX = "2dc0a68f4153b6b07f2fc59315c0f20cdb7b6393"
@@ -170,6 +175,28 @@ def exclusions(c, row, cid, roster, extras):
         if all(w[j] == w[j + 1] for j in range(0, len(w), 2)):
             c.lean(cid, PAIRED, HWY + "PairedReturns.lean", "TurmiteLean.Highways.PairAligned.no_translated_tail",
                    "pair-aligned from index zero", command="lake build TurmiteLean.Highways.PairedReturns")
+    elif w in SHORT_EXCLUSIONS:
+        assert family == SHORT_EXCLUSIONS[w]
+        if w == "LRLRRR":
+            folder = "data/short-sweep/exclusions/"
+            c.cite(cid, "blank-replay", "full entrance and exterior at move 12676478447",
+                   folder + "audit.cpp", repo="lcww1/turmite-field-atlas", rev=SHORT_FIELD,
+                   audit=folder + "audit.txt", command="python3 -B " + folder + "verify.py --full",
+                   access="pinned-source")
+            folder = SHORT_DIR + "sweeper/"
+            c.lean(cid, SHORT_LEAN, folder + "Exclusion.lean", "Sweeper.blank_if_entry",
+                   "conditional on the externally checked entrance", folder + "axioms.txt",
+                   "python3 -B " + folder + "check.py")
+        elif w == "LLRRLRLL":
+            folder = SHORT_DIR + "west/"
+            c.lean(cid, SHORT_LEAN, folder + "Conclusion.lean",
+                   "TurmiteLean.Highways.GrowingStrips.West.from_blank",
+                   "literal from blank", folder + "axioms.txt", "python3 -B " + folder + "check.py")
+        else:
+            module = {"LLLLLRLL": "A", "LLLLRLLL": "B", "LRRRLLLR": "C"}[w]
+            folder = SHORT_DIR + "squares/"
+            c.lean(cid, SHORT_LEAN, folder + module + ".lean", "StripMotion." + w + ".no_highway",
+                   "literal from blank", folder + "axioms.txt", "cd " + folder + " && lake build " + module)
     elif family.startswith("expanding square"):
         c.cite(cid, "strip-induction", "see individual induction and hypotheses", "data/sweep/README.md",
                locator=basis)
@@ -299,7 +326,8 @@ def products():
             cid = c.add(w, "inventory", status, "recorded", "reviewed searches only")
             c.cite(cid, "inventory", "finite observations", "data/coverage/rules.csv", locator=number)
         elif status == "excluded":
-            cid = c.add(w, "excluded", r["exclusion"], "no translated tail")
+            cid = c.add(w, "excluded", r["exclusion"], "no translated tail",
+                        "External blank entrance at move 12676478447" if r["proof_basis"] == "LRLRRR" else "")
             exclusions(c, r, cid, roster, extras)
         else:
             cid = c.add(w, "highway", " ".join(r[k] for k in ("period", "dx", "dy")), "period dx dy")

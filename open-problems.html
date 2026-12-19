@@ -15,18 +15,18 @@
 <nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="open-problems.html" aria-current="page">Open problems</a><a href="studies.html">Studies</a><a href="guide.html">Guide</a></nav></div></header>
 <main id="main" class="wrap register">
 <header class="introduction">
-<div><p class="kicker">Coverage as of 2026-12-18</p>
+<div><p class="kicker">Coverage as of 2026-12-19</p>
 <h1>Open problems</h1>
 <p>Which walks eventually repeat with a nonzero shift? Start with the shortest undecided words, or explore the questions behind the proofs.</p>
 <div class="jump-links"><a href="#short-rules">Short rules ↓</a><a href="#questions">Research questions ↓</a><a href="#evidence">Report progress ↓</a></div></div>
 <figure class="distribution"><figcaption>255 L-first words through eight letters</figcaption>
-<div class="bar" aria-hidden="true"><span style="flex:56"></span><span style="flex:42"></span><span style="flex:157"></span></div><ul><li><b>56</b> Highways</li><li><b>42</b> Excluded</li><li><b>157</b> Open</li></ul>
+<div class="bar" aria-hidden="true"><span style="flex:56"></span><span style="flex:47"></span><span style="flex:152"></span></div><ul><li><b>56</b> Highways</li><li><b>47</b> Excluded</li><li><b>152</b> Open</li></ul>
 <a href="coverage.html#by-length">All lengths and evidence types →</a></figure>
 </header>
 <section id="short-rules" aria-labelledby="short-title">
 <div class="section-title"><h2 id="short-title">Short rules</h2>
 <a class="download" href="data/open-problems/short-rules.csv" download>Download CSV ↓</a></div>
-<p class="summary">The 157 spellings in the original register represent 153 primitive roots. Each walk starts at the origin facing north on a blank grid. Select a word for its coverage record and search limits.</p>
+<p class="summary">The 157 spellings in the original register represent 153 primitive roots. The current ledger leaves 152 spellings open, representing 148 primitive roots. Each walk starts at the origin facing north on a blank grid. Select a word for its coverage record and search limits.</p>
 <details class="scope"><summary>What do the labels and clocks mean?</summary>
 <p>“Open” means the reviewed evidence gives neither a highway proof nor an exclusion. A finite stop does not bound the first possible highway. A <em>square</em> or <em>confined</em> observation describes a sampled walk and leaves its eventual behaviour open.</p>
 <p>The two time columns count completed physical moves in separate studies. The first uses the original <a href="data/open-problems/field-sweep.csv">Field Atlas sweep</a>. The second shows the furthest stop in the three linked short-rule follow-ups. The separate continuation of <a href="coverage.html#LRLRLRRL">LRLRLRRL</a> is outside its site-limited trial. A dash means no matching observation in that study.</p>
@@ -35,6 +35,7 @@
 <div id="filters" hidden>
 <div class="filter-row">
 <label>Find a word<input id="query" type="search" autocomplete="off" autocapitalize="characters" placeholder="All or part of a rule" spellcheck="false"></label>
+<label>Current status<select id="state"><option value="">All statuses</option><option value="open">Open</option><option value="settled">Settled</option></select></label>
 <label>Spelling<select id="spelling"><option value="">All spellings</option><option value="primitive">Primitive only</option><option value="repeat">Repetitions only</option></select></label>
 <label>Original observation<select id="label"><option value="">All observations</option><option value="compact">Compact</option><option value="confined">Confined</option><option value="large">Large</option><option value="sprawl">Sprawl</option><option value="square">Square</option><option value="none">No direct sample</option></select></label>
 <button id="clear" type="button">Clear filters</button></div>
@@ -150,8 +151,8 @@
 <th scope="row"><a href="coverage.html#LRLRRL">LRLRRL</a></th>
 <td data-title="Root">LRLRRL</td><td data-title="Original observation">Compact</td>
 <td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
-<tr id="LRLRRR" data-label="large" data-copies="1" data-state="open">
-<th scope="row"><a href="coverage.html#LRLRRR">LRLRRR</a></th>
+<tr id="LRLRRR" data-label="large" data-copies="1" data-state="settled">
+<th scope="row"><a href="coverage.html#LRLRRR">LRLRRR</a> · Excluded</th>
 <td data-title="Root">LRLRRR</td><td data-title="Original observation">Large</td>
 <td data-title="Original moves">20,647,503,732</td><td data-title="Follow-up moves">—</td></tr>
 <tr id="LRRLLR" data-label="compact" data-copies="1" data-state="open">
@@ -354,16 +355,16 @@
 <th scope="row"><a href="coverage.html#LRRRRRR">LRRRRRR</a></th>
 <td data-title="Root">LRRRRRR</td><td data-title="Original observation">Compact</td>
 <td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
-<tr id="LLLLLRLL" data-label="square" data-copies="1" data-state="open">
-<th scope="row"><a href="coverage.html#LLLLLRLL">LLLLLRLL</a></th>
+<tr id="LLLLLRLL" data-label="square" data-copies="1" data-state="settled">
+<th scope="row"><a href="coverage.html#LLLLLRLL">LLLLLRLL</a> · Excluded</th>
 <td data-title="Root">LLLLLRLL</td><td data-title="Original observation">Square</td>
 <td data-title="Original moves">1,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
 <tr id="LLLLLRLR" data-label="confined" data-copies="1" data-state="open">
 <th scope="row"><a href="coverage.html#LLLLLRLR">LLLLLRLR</a></th>
 <td data-title="Root">LLLLLRLR</td><td data-title="Original observation">Confined</td>
 <td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
-<tr id="LLLLRLLL" data-label="square" data-copies="1" data-state="open">
-<th scope="row"><a href="coverage.html#LLLLRLLL">LLLLRLLL</a></th>
+<tr id="LLLLRLLL" data-label="square" data-copies="1" data-state="settled">
+<th scope="row"><a href="coverage.html#LLLLRLLL">LLLLRLLL</a> · Excluded</th>
 <td data-title="Root">LLLLRLLL</td><td data-title="Original observation">Square</td>
 <td data-title="Original moves">1,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
 <tr id="LLLLRLLR" data-label="compact" data-copies="1" data-state="open">
@@ -458,8 +459,8 @@
 <th scope="row"><a href="coverage.html#LLRRLLRL">LLRRLLRL</a></th>
 <td data-title="Root">LLRRLLRL</td><td data-title="Original observation">Compact</td>
 <td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
-<tr id="LLRRLRLL" data-label="sprawl" data-copies="1" data-state="open">
-<th scope="row"><a href="coverage.html#LLRRLRLL">LLRRLRLL</a></th>
+<tr id="LLRRLRLL" data-label="sprawl" data-copies="1" data-state="settled">
+<th scope="row"><a href="coverage.html#LLRRLRLL">LLRRLRLL</a> · Excluded</th>
 <td data-title="Root">LLRRLRLL</td><td data-title="Original observation">Sprawl</td>
 <td data-title="Original moves">1,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
 <tr id="LLRRLRLR" data-label="compact" data-copies="1" data-state="open">
@@ -638,8 +639,8 @@
 <th scope="row"><a href="coverage.html#LRRRLLLL">LRRRLLLL</a></th>
 <td data-title="Root">LRRRLLLL</td><td data-title="Original observation">Square</td>
 <td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
-<tr id="LRRRLLLR" data-label="square" data-copies="1" data-state="open">
-<th scope="row"><a href="coverage.html#LRRRLLLR">LRRRLLLR</a></th>
+<tr id="LRRRLLLR" data-label="square" data-copies="1" data-state="settled">
+<th scope="row"><a href="coverage.html#LRRRLLLR">LRRRLLLR</a> · Excluded</th>
 <td data-title="Root">LRRRLLLR</td><td data-title="Original observation">Square</td>
 <td data-title="Original moves">1,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
 <tr id="LRRRLLRL" data-label="confined" data-copies="1" data-state="open">
@@ -698,8 +699,8 @@
 <details class="question" id="OP-01">
 <summary><span class="number">OP-01</span><span>Which short rules eventually translate?</span></summary>
 <div><p class="meta">Short rules · Open · Reviewed 2026-12-19 · <a href="#OP-01">Permalink</a></p>
-<p>Start each L-first word of one to eight letters on a blank grid, with the head at the origin facing north. A highway repeats the head path from some move onwards, with a positive period and a fixed nonzero displacement.</p><p><strong>What is known.</strong> The 18 December ledger leaves 157 literal starts open. Four repeat a shorter word. Repetition preserves the head path, but the colour counters can differ.</p>
-<p><strong>What would settle it.</strong> For each start, supply a verified entrance and propagation argument from blank, or prove that every nonzero translating tail is impossible. A longer finite run can improve a record without settling it.</p><p><a href="#short-rules">Browse the short rules</a> · <a href="coverage-notes.html#search-horizons">Evidence and detector limits</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/METHODS.md#checking-an-infinite-tail-from-finite-data">How to prove propagation</a></p></div></details>
+<p>Start each L-first word of one to eight letters on a blank grid, with the head at the origin facing north. A highway repeats the head path from some move onwards, with a positive period and a fixed nonzero displacement.</p><p><strong>What is known.</strong> Five of the original 157 starts now have exclusions. Lean proves the expansions of LLLLLRLL, LLLLRLLL, LRRRLLLR and LLRRLRLL from blank. For LRLRRR, independent blank replays supply the entrance to a Lean continuation proof. The 152 remaining spellings represent 148 primitive words.</p>
+<p><strong>What would settle it.</strong> For each start, supply a verified entrance and propagation argument from blank, or prove that every nonzero translating tail is impossible. A longer finite run can improve a record without settling it.</p><p><a href="#short-rules">Browse the short rules</a> · <a href="coverage-notes.html#short-exclusions">Five exclusions and proof scopes</a> · <a href="coverage-notes.html#search-horizons">Evidence and detector limits</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/METHODS.md#checking-an-infinite-tail-from-finite-data">How to prove propagation</a></p></div></details>
 <details class="question" id="OP-02">
 <summary><span class="number">OP-02</span><span>Is 65 the first exceptional length?</span></summary>
 <div><p class="meta">Single-right rules · Open · Reviewed 2026-12-19 · <a href="#OP-02">Permalink</a></p>

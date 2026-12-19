@@ -2,6 +2,10 @@
 
 [Browse the register](https://lcww1.github.io/turmite-highway-atlas/open-problems.html) · [Read it on GitHub](../../OPEN_PROBLEMS.md) · [Download the 157 entries](short-rules.csv) · [Research questions](problems.json)
 
+## Progress on 19 December
+
+Five new exclusions leave 152 open spellings and 148 primitive roots. The register retains all 157 IDs and updates each live claim. Select **Settled** on the website or filter the CSV on `current_status=excluded`. [Proof scopes](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html#short-exclusions)
+
 ## The fixed cohort
 
 The 18 December 2026 [coverage ledger](https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/data/coverage/rules.csv) contains 255 L-first words of length one through eight. Of these, 56 had proved highways and 42 had exclusions. The register starts with **all 157** whose status was `finite`. There were no pending reports at these lengths. “Open” describes the reviewed evidence. No claim of worldwide priority is intended.

@@ -23,7 +23,7 @@ OP-01/LRLLRL,LRLLRL,6,LRL,2,finite,finite,,,,,,,,,https://lcww1.github.io/turmit
 OP-01/LRLLRR,LRLLRR,6,LRLLRR,1,finite,finite,compact,100000000000,budget,44,compact,8000000000000,data/sweep/replication.csv,12,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRLLRR,LRLLRR/inventory
 OP-01/LRLRLL,LRLRLL,6,LRLRLL,1,finite,finite,compact,100000000000,budget,45,compact,8000000000000,data/sweep/follow-up.csv,10,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRLRLL,LRLRLL/inventory
 OP-01/LRLRRL,LRLRRL,6,LRLRRL,1,finite,finite,compact,100000000000,budget,46,compact,8000000000000,data/sweep/replication.csv,13,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRLRRL,LRLRRL/inventory
-OP-01/LRLRRR,LRLRRR,6,LRLRRR,1,finite,finite,large,20647503732,large,47,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRLRRR,LRLRRR/inventory
+OP-01/LRLRRR,LRLRRR,6,LRLRRR,1,finite,excluded,large,20647503732,large,47,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRLRRR,LRLRRR/excluded
 OP-01/LRRLLR,LRRLLR,6,LRRLLR,1,finite,finite,compact,100000000000,budget,49,compact,8000000000000,data/sweep/follow-up.csv,12,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRRLLR,LRRLLR/inventory
 OP-01/LRRLRL,LRRLRL,6,LRRLRL,1,finite,finite,compact,100000000000,budget,50,compact,8000000000000,data/sweep/replication.csv,9,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRRLRL,LRRLRL/inventory
 OP-01/LRRLRR,LRRLRR,6,LRR,2,finite,finite,,,,,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRRLRR,LRRLRR/inventory
@@ -74,9 +74,9 @@ OP-01/LRRRRLL,LRRRRLL,7,LRRRRLL,1,finite,finite,confined,100000000000,budget,114
 OP-01/LRRRRLR,LRRRRLR,7,LRRRRLR,1,finite,finite,confined,100000000000,budget,115,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRRRRLR,LRRRRLR/inventory
 OP-01/LRRRRRL,LRRRRRL,7,LRRRRRL,1,finite,finite,confined,100000000000,budget,116,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRRRRRL,LRRRRRL/inventory
 OP-01/LRRRRRR,LRRRRRR,7,LRRRRRR,1,finite,finite,compact,100000000000,budget,117,compact,8000000000000,data/sweep/replication.csv,15,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRRRRRR,LRRRRRR/inventory
-OP-01/LLLLLRLL,LLLLLRLL,8,LLLLLRLL,1,finite,finite,square,1000000000,budget,121,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLLLLRLL,LLLLLRLL/inventory
+OP-01/LLLLLRLL,LLLLLRLL,8,LLLLLRLL,1,finite,excluded,square,1000000000,budget,121,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLLLLRLL,LLLLLRLL/excluded
 OP-01/LLLLLRLR,LLLLLRLR,8,LLLLLRLR,1,finite,finite,confined,100000000000,budget,122,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLLLLRLR,LLLLLRLR/inventory
-OP-01/LLLLRLLL,LLLLRLLL,8,LLLLRLLL,1,finite,finite,square,1000000000,budget,125,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLLLRLLL,LLLLRLLL/inventory
+OP-01/LLLLRLLL,LLLLRLLL,8,LLLLRLLL,1,finite,excluded,square,1000000000,budget,125,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLLLRLLL,LLLLRLLL/excluded
 OP-01/LLLLRLLR,LLLLRLLR,8,LLLLRLLR,1,finite,finite,compact,100000000000,budget,126,compact,8000000000000,data/sweep/replication.csv,36,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLLLRLLR,LLLLRLLR/inventory
 OP-01/LLLLRLRL,LLLLRLRL,8,LLLLRLRL,1,finite,finite,confined,100000000000,budget,127,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLLLRLRL,LLLLRLRL/inventory
 OP-01/LLLRLLLL,LLLRLLLL,8,LLLRLLLL,1,finite,finite,compact,100000000000,budget,133,compact,8000000000000,data/sweep/replication.csv,33,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLLRLLLL,LLLRLLLL/inventory
@@ -100,7 +100,7 @@ OP-01/LLRLRRRL,LLRLRRRL,8,LLRLRRRL,1,finite,finite,square,100000000000,budget,16
 OP-01/LLRLRRRR,LLRLRRRR,8,LLRLRRRR,1,finite,finite,square,10000000000,budget,162,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLRLRRRR,LLRLRRRR/inventory
 OP-01/LLRRLLLR,LLRRLLLR,8,LLRRLLLR,1,finite,finite,compact,100000000000,budget,164,compact,8000000000000,data/sweep/follow-up.csv,36,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLRRLLLR,LLRRLLLR/inventory
 OP-01/LLRRLLRL,LLRRLLRL,8,LLRRLLRL,1,finite,finite,compact,100000000000,budget,165,compact,8000000000000,data/sweep/follow-up.csv,38,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLRRLLRL,LLRRLLRL/inventory
-OP-01/LLRRLRLL,LLRRLRLL,8,LLRRLRLL,1,finite,finite,sprawl,1000000000,budget,166,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLRRLRLL,LLRRLRLL/inventory
+OP-01/LLRRLRLL,LLRRLRLL,8,LLRRLRLL,1,finite,excluded,sprawl,1000000000,budget,166,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLRRLRLL,LLRRLRLL/excluded
 OP-01/LLRRLRLR,LLRRLRLR,8,LLRRLRLR,1,finite,finite,compact,100000000000,budget,167,compact,8000000000000,data/sweep/follow-up.csv,40,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLRRLRLR,LLRRLRLR/inventory
 OP-01/LLRRLRRL,LLRRLRRL,8,LLRRLRRL,1,finite,finite,confined,100000000000,budget,168,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLRRLRRL,LLRRLRRL/inventory
 OP-01/LLRRLRRR,LLRRLRRR,8,LLRRLRRR,1,finite,finite,compact,100000000000,budget,169,compact,8000000000000,data/sweep/replication.csv,55,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LLRRLRRR,LLRRLRRR/inventory
@@ -145,7 +145,7 @@ OP-01/LRRLRRLL,LRRLRRLL,8,LRRLRRLL,1,finite,finite,confined,100000000000,budget,
 OP-01/LRRLRRLR,LRRLRRLR,8,LRRLRRLR,1,finite,finite,compact,100000000000,budget,220,compact,8000000000000,data/sweep/replication.csv,61,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRRLRRLR,LRRLRRLR/inventory
 OP-01/LRRLRRRR,LRRLRRRR,8,LRRLRRRR,1,finite,finite,compact,100000000000,budget,222,compact,8000000000000,data/sweep/replication.csv,38,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRRLRRRR,LRRLRRRR/inventory
 OP-01/LRRRLLLL,LRRRLLLL,8,LRRRLLLL,1,finite,finite,square,100000000000,budget,223,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRRRLLLL,LRRRLLLL/inventory
-OP-01/LRRRLLLR,LRRRLLLR,8,LRRRLLLR,1,finite,finite,square,1000000000,budget,224,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRRRLLLR,LRRRLLLR/inventory
+OP-01/LRRRLLLR,LRRRLLLR,8,LRRRLLLR,1,finite,excluded,square,1000000000,budget,224,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRRRLLLR,LRRRLLLR/excluded
 OP-01/LRRRLLRL,LRRRLLRL,8,LRRRLLRL,1,finite,finite,confined,100000000000,budget,225,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRRRLLRL,LRRRLLRL/inventory
 OP-01/LRRRLLRR,LRRRLLRR,8,LRRRLLRR,1,finite,finite,square,100000000000,budget,226,,,,,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRRRLLRR,LRRRLLRR/inventory
 OP-01/LRRRLRLL,LRRRLRLL,8,LRRRLRLL,1,finite,finite,compact,100000000000,budget,227,compact,8000000000000,data/sweep/replication.csv,52,https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRRRLRLL,LRRRLRLL/inventory

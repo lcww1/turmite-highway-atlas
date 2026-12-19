@@ -112,7 +112,7 @@ LLLRRR/path_onset,LLLRRR,blank,path_onset,equals,98,
 LLLRRR/pose_onset,LLLRRR,blank,pose_onset,equals,99,
 LLLRRR/read_onset,LLLRRR,blank,read_onset,equals,99,
 LRRLLL/excluded,LRRLLL,blank,excluded,no translated tail,even cyclic runs,
-LRLRRR/inventory,LRLRRR,blank,inventory,recorded,finite,reviewed searches only
+LRLRRR/excluded,LRLRRR,blank,excluded,no translated tail,column sweeper (external entrance + Lean),External blank entrance at move 12676478447
 LLRLLL/inventory,LLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LLRRRR/excluded,LLRRRR,blank,excluded,no translated tail,even cyclic runs,
 LRLLLL/inventory,LRLLLL,blank,inventory,recorded,finite,reviewed searches only
@@ -264,7 +264,7 @@ LRLRLLLR/inventory,LRLRLLLR,blank,inventory,recorded,finite,reviewed searches on
 LLRLRRRL/inventory,LLRLRRRL,blank,inventory,recorded,finite,reviewed searches only
 LLRRLLLR/inventory,LLRRLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRRL/inventory,LRLLRRRL,blank,inventory,recorded,finite,reviewed searches only
-LRRRLLLR/inventory,LRRRLLLR,blank,inventory,recorded,finite,reviewed searches only
+LRRRLLLR/excluded,LRRRLLLR,blank,excluded,no translated tail,expanding square (Lean),
 LLLLRRRL/highway,LLLLRRRL,blank,highway,period dx dy,532 -2 2,
 LLLLRRRL/least_period,LLLLRRRL,blank,least_period,equals,532,
 LLLLRRRL/path_onset,LLLLRRRL,blank,path_onset,equals,55908,
@@ -393,7 +393,7 @@ LLLLRLRR/pose_onset,LLLLRLRR,blank,pose_onset,equals,607738417,
 LLLLRLRR/read_onset,LLLLRLRR,blank,read_onset,equals,607738676,
 LRRRLRLL/inventory,LRRRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRR/inventory,LRLLRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLRRLRLL/inventory,LLRRLRLL,blank,inventory,recorded,finite,reviewed searches only
+LLRRLRLL/excluded,LLRRLRLL,blank,excluded,no translated tail,widening west strip (Lean),
 LLRLRLRR/inventory,LLRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRLL/highway,LRLRLRLL,blank,highway,period dx dy,88 -2 -2,
 LRLRLRLL/least_period,LRLRLRLL,blank,least_period,equals,88,
@@ -421,7 +421,7 @@ LLRRRLRR/pose_onset,LLRRRLRR,blank,pose_onset,equals,1526265038884,
 LLRRRLRR/read_onset,LLRRRLRR,blank,read_onset,equals,1526265038884,
 LRLLLRLL/inventory,LRLLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRR/inventory,LRRRRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRLL/inventory,LLLLLRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRLL/excluded,LLLLLRLL,blank,excluded,no translated tail,expanding square (Lean),
 LLLLLRRR/highway,LLLLLRRR,blank,highway,period dx dy,108 2 2,
 LLLLLRRR/least_period,LLLLLRRR,blank,least_period,equals,108,
 LLLLLRRR/path_onset,LLLLLRRR,blank,path_onset,equals,130,
@@ -449,7 +449,7 @@ LLRLRLLL/inventory,LLRLRLLL,blank,inventory,recorded,finite,reviewed searches on
 LLRRLRRR/inventory,LLRRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLLL/inventory,LRLLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRRR/inventory,LRRRLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRLLL/inventory,LLLLRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRLLL/excluded,LLLLRLLL,blank,excluded,no translated tail,expanding square (Lean),
 LLLLRRRR/excluded,LLLLRRRR,blank,excluded,no translated tail,even cyclic runs,
 LRRRLLLL/inventory,LRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRRR/inventory,LRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -4904,7 +4904,7 @@ LRRLRRLRLRRR/inventory,LRRLRRLRLRRR,blank,inventory,recorded,finite,reviewed sea
 LLLRLLRLRLLL/inventory,LLLRLLRLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LLLRRRLRLRRR/inventory,LLLRRRLRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLLLRLRLLL/inventory,LRRLLLRLRLLL,blank,inventory,recorded,finite,reviewed searches only
-LRLRRRLRLRRR/inventory,LRLRRRLRLRRR,blank,inventory,recorded,finite,reviewed searches only
+LRLRRRLRLRRR/excluded,LRLRRRLRLRRR,blank,excluded,no translated tail,column sweeper (external entrance + Lean),External blank entrance at move 12676478447
 LLRLLLRLRLLL/inventory,LLRLLLRLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LLRRRRLRLRRR/inventory,LLRRRRLRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRLLL/excluded,LRLLLLRLRLLL,blank,excluded,no translated tail,clockwise square,
@@ -45732,7 +45732,7 @@ LRLRLLLRLRRRLLLR/inventory,LRLRLLLRLRRRLLLR,blank,inventory,recorded,finite,revi
 LLRLRRRLRLLLRRRL/inventory,LLRLRRRLRLLLRRRL,blank,inventory,recorded,finite,reviewed searches only
 LLRRLLLRLRRRLLLR/highway,LLRRLLLRLRRRLLLR,blank,highway,period dx dy,124 -2 0,
 LRLLRRRLRLLLRRRL/inventory,LRLLRRRLRLLLRRRL,blank,inventory,recorded,finite,reviewed searches only
-LRRRLLLRLRRRLLLR/inventory,LRRRLLLRLRRRLLLR,blank,inventory,recorded,finite,reviewed searches only
+LRRRLLLRLRRRLLLR/excluded,LRRRLLLRLRRRLLLR,blank,excluded,no translated tail,expanding square (Lean),
 LLLLRRRLRLLLRRRL/inventory,LLLLRRRLRLLLRRRL,blank,inventory,recorded,finite,reviewed searches only
 LLLLRLLRLRRRLLLR/inventory,LLLLRLLRLRRRLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRRLRLLLRRRL/inventory,LRRRLRRLRLLLRRRL,blank,inventory,recorded,finite,reviewed searches only
@@ -67537,7 +67537,7 @@ LLLLRRLLLLRRLRLL/inventory,LLLLRRLLLLRRLRLL,blank,inventory,recorded,finite,revi
 LLLLRLRRRRLLRLRR/inventory,LLLLRLRRRRLLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLRRLRLL/inventory,LRRRLRLLLLRRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRLLRLRR/inventory,LRLLRLRRRRLLRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLRRLRLLLLRRLRLL/inventory,LLRRLRLLLLRRLRLL,blank,inventory,recorded,finite,reviewed searches only
+LLRRLRLLLLRRLRLL/excluded,LLRRLRLLLLRRLRLL,blank,excluded,no translated tail,widening west strip (Lean),
 LLRLRLRRRRLLRLRR/inventory,LLRLRLRRRRLLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRLLLLRRLRLL/highway,LRLRLRLLLLRRLRLL,blank,highway,period dx dy,88 -2 -2,
 LRRLRLRRRRLLRLRR/inventory,LRRLRLRRRRLLRLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -71345,7 +71345,7 @@ LLRLLRLLLLLLLRLL/read_onset,LLRLLRLLLLLLLRLL,blank,read_onset,equals,55,
 LLRRRLRRRRRRRLRR/inventory,LLRRRLRRRRRRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLLLLLLLRLL/excluded,LRLLLRLLLLLLLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLRRRRRRRLRR/inventory,LRRRRLRRRRRRRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRLLLLLLLRLL/inventory,LLLLLRLLLLLLLRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRLLLLLLLRLL/excluded,LLLLLRLLLLLLLRLL,blank,excluded,no translated tail,expanding square (Lean),
 LLLLLRRRRRRRRLRR/inventory,LLLLLRRRRRRRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLLLLLLLLRLL/inventory,LRRRRLLLLLLLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRRRRRRRLRR/excluded,LRLLLRRRRRRRRLRR,blank,excluded,no translated tail,clockwise square,
@@ -76433,7 +76433,7 @@ LLRLRLLLLLLLRLLL/highway,LLRLRLLLLLLLRLLL,blank,highway,period dx dy,240 -2 2,
 LLRRLRRRRRRRLRRR/highway,LLRRLRRRRRRRLRRR,blank,highway,period dx dy,156 -2 0,
 LRLLRLLLLLLLRLLL/inventory,LRLLRLLLLLLLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRRRRRRRLRRR/inventory,LRRRLRRRRRRRLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRLLLLLLLRLLL/inventory,LLLLRLLLLLLLRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRLLLLLLLRLLL/excluded,LLLLRLLLLLLLRLLL,blank,excluded,no translated tail,expanding square (Lean),
 LLLLRRRRRRRRLRRR/inventory,LLLLRRRRRRRRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLLLLLLLRLLL/inventory,LRRRLLLLLLLLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRRRRRRRLRRR/inventory,LRLLRRRRRRRRLRRR,blank,inventory,recorded,finite,reviewed searches only

@@ -50,14 +50,14 @@ def check(tmp, blank, pilot, archive):
     assert (entries[-1]["rule"],entries[-1]["period"])==("LLRLRRLRRRLLLLLL",1769928)
     z = max(late,key=lambda r:(r["full"]-r["path"])/r["period"])
     assert (z["rule"],z["period"],z["path"],z["full"])==("LLRRLLRRRLLLRLLR",270,7052405,7054423)
-    items,rows = validate(entries,16,"sixteen",tmp,blank,pilot,archive,(8478,3774,53283))
+    items,rows = validate(entries,16,"sixteen",tmp,blank,pilot,archive,(8478,3784,53273))
     return page(items,rows,summary)
 
 
 def page(items,rows,summary):
     body = f"""<p class="breadcrumb"><a href="coverage.html">Rule coverage</a> · Length 16</p>
 <h1>2,219 highways from blank</h1>
-<p>These reports yield <strong>434 drawings</strong> and <strong>1,472 ordered traversals</strong>. Every highway report through length sixteen in the reviewed inventory has a propagation proof. Of 65,535 L-first words, 8,478 have proved highways, 3,774 have exclusions and 53,283 remain unresolved.</p>
+<p>These reports yield <strong>434 drawings</strong> and <strong>1,472 ordered traversals</strong>. Every highway report through length sixteen in the reviewed inventory has a propagation proof. Of 65,535 L-first words, 8,478 have proved highways, 3,784 have exclusions and 53,273 remain unresolved.</p>
 <p><a href="#pilot">The 36-case pilot</a> · <a href="#giant">A 1,769,928-move period</a> · <a href="#delay">A seven-period delay</a> · <a href="fifteen.html">Length 15</a></p>
 <section id="walk13" data-initial="LLRLRRLRRRLLLLLL" hidden><h2><a id="word13" href="coverage.html"></a></h2>
 <p id="details13"></p><canvas id="map13" role="img" aria-label="One full period, north up"></canvas>

@@ -49,14 +49,14 @@ def check(tmp, blank, pilot, archive):
     assert (entries[-1]["rule"],entries[-1]["period"])==("LLLLLRRRRRRRLL",28224)
     z, = [a for a in late if a["full"]-a["path"]>=2*a["period"]]
     assert (z["rule"],z["period"],z["path"],z["full"])==("LLRRRLLLLLRLLL",484,185965,187048)
-    items,rows = validate(entries,14,"fourteen",tmp,blank,pilot,archive,(2233,1079,13071))
+    items,rows = validate(entries,14,"fourteen",tmp,blank,pilot,archive,(2233,1085,13065))
     return page(items,rows,summary)
 
 
 def page(items,rows,summary):
     body = f"""<p class="breadcrumb"><a href="coverage.html">Rule coverage</a> · Length 14</p>
 <h1>619 highways from blank</h1>
-<p>These 619 reports yield <strong>177 drawings</strong> and <strong>492 ordered traversals</strong>. Every report through fourteen letters in the inventory now has a propagation proof. Across the 16,383 rules in that range, 2,233 have proved highways, 1,079 have exclusions and 13,071 remain unresolved.</p>
+<p>These 619 reports yield <strong>177 drawings</strong> and <strong>492 ordered traversals</strong>. Every report through fourteen letters in the inventory now has a propagation proof. Across the 16,383 rules in that range, 2,233 have proved highways, 1,085 have exclusions and 13,065 remain unresolved.</p>
 <p><a href="#pilot">See the 36-case pilot</a> · <a href="#delay">Why the readings can lag two periods</a> · <a href="thirteen.html">Length 13</a></p>
 <section id="walk13" hidden><h2><a id="word13" href="coverage.html"></a></h2>
 <p id="details13"></p><canvas id="map13" role="img" aria-label="One full period, north up"></canvas>

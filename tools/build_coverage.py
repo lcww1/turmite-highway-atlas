@@ -15,6 +15,13 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data/coverage"
 EVIDENCE = DATA / "evidence"
 MIRROR = str.maketrans("LR", "RL")
+SHORT_EXCLUSIONS = {
+    "LRLRRR": "column sweeper (external entrance + Lean)",
+    "LLLLLRLL": "expanding square (Lean)",
+    "LLLLRLLL": "expanding square (Lean)",
+    "LRRRLLLR": "expanding square (Lean)",
+    "LLRRLRLL": "widening west strip (Lean)",
+}
 LABELS = {
     "atlas": "Atlas plate and proof",
     "external": "External highway certificate",
@@ -192,6 +199,9 @@ def build():
         if word in squares:
             assert not family
             family = "expanding square (strip induction)"
+        if word in SHORT_EXCLUSIONS:
+            assert not family and not proofs
+            family = SHORT_EXCLUSIONS[word]
         if family:
             negative[word] = family
         root = primitive(word)

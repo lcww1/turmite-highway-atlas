@@ -36,7 +36,7 @@
 .summary, #evidence p, .register details p { max-width: 80ch; }
 .scope { background: #edf2ec; border-left: 3px solid var(--teal); padding: 12px 18px; margin: 20px 0; }
 .scope summary { color: var(--teal); font-weight: 600; cursor: pointer; }
-.filter-row { display: grid; grid-template-columns: 1.2fr 1fr 1fr auto; align-items: end; gap: 14px; }
+.filter-row { display: grid; grid-template-columns: 1.15fr 1fr 1fr 1.15fr auto; align-items: end; gap: 14px; }
 .filter-row label, .lengths>span { font-size: 14px; font-weight: 600; color: var(--teal); }
 .filter-row :is(input,select,button) { font-size: 16px; height: 43px; min-width: 0; padding: 7px 11px; font-weight: 400; }
 .filter-row input { font-family: ui-monospace, monospace; }

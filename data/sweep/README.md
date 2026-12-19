@@ -1,5 +1,7 @@
 # Short-rule sweep and longer follow-ups
 
+[Five short exclusions · 19 December](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html#short-exclusions) include four Lean proofs from blank and the externally checked entrance for `LRLRRR`. The original sweep labels and clocks remain unchanged.
+
 [**Prediction, memory and five proofs · 17 December**](https://lcww1.github.io/turmite-highway-atlas/sweep-decisions.html) · [Last-turn comparisons](https://lcww1.github.io/turmite-highway-atlas/sweep-switches.html) · [Complete evidence](https://github.com/lcww1/turmite-field-atlas/tree/aba673f8d781bb1646cca7c53b756be6e2bac657/data/short-sweep/decisions) · [Lean](https://github.com/lcww1/turmite-lean/tree/b540e60e23b4f4d7cb036508c5cb5b643829d8e8/studies/short-sweep/decisions)
 
 The [decisions folder](decisions/) contains the records behind the clock and switch explorers. The 304 blank starts and 265 edited contexts are distinct. Run `python3 -B tools/sweep_decisions.py` from the repository root to verify the published data. Pass `--field /path/to/turmite-field-atlas` to compare against the complete study.

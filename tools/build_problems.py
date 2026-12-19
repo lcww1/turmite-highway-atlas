@@ -126,7 +126,9 @@ def markdown(problems, rows, summary):
     for n in sorted({r["length"] for r in rows}):
         group = [r for r in rows if r["length"] == n]
         lines += [f"### {n} letters · {len(group)} original words", "",
-                  " · ".join(f'[{r["rule"]}]({r["coverage_url"]})' for r in group), ""]
+                  " · ".join(f'[{r["rule"]}]({r["coverage_url"]})' +
+                             ("" if r["current_status"] in ("finite", "report") else
+                              " (excluded)" if r["current_status"] == "excluded" else " (highway)") for r in group), ""]
     lines.extend(["[How to record progress](" + SITE + "open-problems.html#evidence)", ""])
     return "\n".join(lines)
 
@@ -141,7 +143,8 @@ def products():
     formed = len({r["primitive_root"] for r in rows})
     summary = f"The {len(rows)} spellings in the original register represent {formed} primitive roots."
     if len(active) != len(rows):
-        summary += f" Of these, {len(active)} remain open in the current ledger."
+        roots = len({r["primitive_root"] for r in active})
+        summary += f" The current ledger leaves {len(active)} spellings open, representing {roots} primitive roots."
     lengths = Counter(r["length"] for r in rows)
     choices = [(0, len(rows)), *sorted(lengths.items())]
     buttons = "".join(f'<button type="button" data-length="{n}" aria-pressed="{str(n == 0).lower()}">'

@@ -20,6 +20,19 @@ class EvidenceTest(unittest.TestCase):
             for r in csv.DictReader(stream):
                 cls.evidence[r["claim_id"]].append(r)
 
+    def test_short_exclusions(self):
+        for w in ("LRLRRR", "LLLLLRLL", "LLLLRLLL", "LRRRLLLR", "LLRRLRLL"):
+            root = w + "/excluded"
+            rows = self.evidence[root]
+            self.assertEqual({r["method"] for r in rows}, {"lean", "blank-replay"} if w == "LRLRRR" else {"lean"})
+            for row in rows:
+                self.assertRegex(row["commit"], r"^[a-f0-9]{40}$")
+                self.assertTrue(row["audit_path"] and row["command"])
+            child = self.evidence[w * 2 + "/excluded"]
+            self.assertEqual([(r["method"], r["basis_claim_id"]) for r in child], [("repetition", root)])
+            for cid in (root, w * 2 + "/excluded"):
+                self.assertEqual(bool(self.claims[cid]["assumptions"]), w == "LRLRRR")
+
     def test_overlap(self):
         self.assertEqual(self.claims.keys(), self.evidence.keys())
         methods = {r["method"] for r in self.evidence["LLLLRRLLR/highway"]}
