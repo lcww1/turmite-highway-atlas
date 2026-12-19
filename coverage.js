@@ -100,8 +100,11 @@ function renderRecord(r) {
         cite(link("open-problems.html#" + r.rule, "Find this spelling in the short-rule register"));
     if (["LRL","LRR","LRLL","LRRR","LRLLRL","LRRLRR","LRLLLRLL","LRRRLRRR",
         "LLLRR","LLRRL","LLRRR","LRRLL","LRRRL"].includes(r.rule))
-        cite(link("open-problems.html?bound=" + r.rule + "#short-bounds", "Calculate a lower bound on the onset"),
+        cite(link("open-problems.html?bound=" + r.rule + "#short-bounds", "Check returns, displacement and onset"),
             " · Lean checks onset plus period above 65,536. Larger bounds rely on finite scans.");
+    if (["LLLLLRLL","LLLLRLLL","LRRRLLLR","LLRRLRLL"].includes(r.rule))
+        cite(link("https://github.com/lcww1/turmite-lean/tree/ab58e739d766bbda5ca7f40041e936fc698af038/studies/return-excursions#four-blank-walks-with-unbounded-ages",
+                  "Lean proof of unbounded first-return radii and memory ages"));
     if (r.status === "atlas") cite(link("index.html#" + r.rule, "Illustrated atlas record and exact onsets"));
     if (r.roster_line) cite(link("https://github.com/lcww1/turmite-highway-atlas/tree/main/data/coverage/proofs", "Source tables and verification scope"),
         " · ", link("https://github.com/lcww1/turmite-lean/tree/e9352f3a74b5a93beb9fddc16df1a159bd3a9af3/studies/coverage", "Selected Lean proofs"));

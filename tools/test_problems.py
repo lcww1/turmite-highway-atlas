@@ -83,6 +83,20 @@ class RegisterTests(unittest.TestCase):
             if r != root:
                 self.assertFalse(r["followup_moves"] or r["field_moves"])
 
+    def test_first_returns(self):
+        claims = {r["claim_id"]:r for r in read("data/claims.csv")}
+        rows = [r for r in self.words if r["return_claim_id"]]
+        self.assertEqual(len(rows),17)
+        for r in rows:
+            self.assertIn(r["return_claim_id"],claims)
+            if r["current_status"] == "excluded":
+                self.assertEqual(claims[r["return_claim_id"]]["value"],"unbounded")
+                continue
+            for key in ("age_limsup","return_radius_limsup","period_factor","axis_span","diagonal_span"):
+                self.assertEqual(r[key+"_ge"],claims[r["rule"]+"/"+key]["value"])
+                self.assertEqual(r[key+"_ge"],self.lookup[r["primitive_root"]][key+"_ge"])
+            self.assertEqual(r["current_status"],"finite")
+
     def test_questions(self):
         problems = json.loads((DATA / "problems.json").read_text())
         self.assertTrue(all(p["sources"] and p["known"] and p["scope"] and p["resolve"] for p in problems))

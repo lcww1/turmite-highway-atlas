@@ -49,3 +49,9 @@ python3 -B tools/check_navigation.py
 ```
 
 The builder produces [short-rules.csv](short-rules.csv), [OPEN_PROBLEMS.md](../../OPEN_PROBLEMS.md) and [open-problems.html](../../open-problems.html). For a separate browser check, run `python3 tools/test_pages.py` with Playwright and Chrome installed. The tests use local files and a temporary browser profile.
+
+## Excursions
+
+The [register](short-rules.csv) includes lower bounds on the limsup of nonzero read ages and first-return radii, a lower bound on the ratio of period to maximum absolute drift component, and minimum axial and diagonal spans. They use the [nine-root table](../sweep/excursions.csv). A literal power inherits the root bounds by projection of colours. A finite lower bound may hold on a highway. A blank field means no numerical entry from this study.
+
+Join `return_claim_id` to [claims](../claims.csv) and [evidence](../evidence.csv). For the 13 open spellings the keys are `age_limsup`, `return_radius_limsup`, `period_factor`, `axis_span` and `diagonal_span` after the word and slash. For four earlier exclusions `deep_reads` records the stronger unbounded conclusion proved in Lean.

@@ -1,5 +1,11 @@
 # Short-rule sweep and longer follow-ups
 
+## Returns and memory · 19 December
+
+[All-time bounds](excursions.csv) · [Inspect nine trips](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/) · [Proofs and finite search verifiers](https://github.com/lcww1/turmite-field-atlas/tree/17bd01e48275c685e12b9b602ab2f6009aae4ca9/data/short-sweep/excursions) · [Lean criteria and four unbounded examples](https://github.com/lcww1/turmite-lean/tree/ab58e739d766bbda5ca7f40041e936fc698af038/studies/return-excursions)
+
+For the nine roots and their literal powers, the age and radius bounds hold infinitely often at distinct cells. A slice gives the number of new columns needed to force one such first return. The witnesses for age and radius may differ. The first K entries into a blank half-plane must return, if made. This forces a period factor 4K + 2 for any hypothetical highway. Span measures the difference between the extreme values, using x or y for the axis test and x + y or x − y for the diagonal test.
+
 ## Finite period tests · 19 December
 
 The [calculator](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-bounds) covers 13 open words. For the four roots and their doubles the longest test starts at a retained checkpoint. Five slow phases use a shorter blank test. In the register CSV, `scan_root` identifies the walk supplying the evidence. Its `scan_clock` is T, and `onset_plus_period_gt` is the strict threshold T − 128 for periods through `period_cap`. The scan statement has its own `scan_claim_id`. No highway status changes. The original `claim_id` still refers to the classification.

@@ -9,6 +9,7 @@ import re
 from atlas_navigation import ROOT, mast, foot
 from build_coverage import primitive, csv_text
 from coverage_summary import POSITIVE, read
+from excursions import EXPANDING, bounds as excursion_bounds
 from page_jump import insert_controls
 from short_bounds import observations, ROOTS, SLOW, WORDS, FILE
 
@@ -20,7 +21,8 @@ FROZEN = {
 }
 FIELDS = """id rule length primitive_root copies baseline_status current_status field_label
 field_moves field_stop field_line followup_outcome followup_moves followup_file followup_line
-coverage_url claim_id scan_root scan_clock period_cap onset_plus_period_gt scan_claim_id""".split()
+coverage_url claim_id scan_root scan_clock period_cap onset_plus_period_gt scan_claim_id
+age_limsup_ge return_radius_limsup_ge period_factor_ge axis_span_ge diagonal_span_ge return_claim_id""".split()
 
 
 def require(ok, detail):
@@ -54,6 +56,7 @@ def short_rules():
             if w in original and int(r["moves"]) > int(follow.get(w, {}).get("moves", 0)):
                 follow[w] = dict(r, file=path, line=i)
     tests = observations()
+    limits = excursion_bounds()
     for w in ROOTS:
         i, r = tests[w, "deep"]
         require(int(live[w]["historical_depth"]) == int(r["start"]), "Checkpoint depth mismatch")
@@ -65,6 +68,7 @@ def short_rules():
         field, later = sweep.get(w, {}), follow.get(w, {})
         kind = "deep" if root in ROOTS else "blank"
         scan = tests[root, kind][1] if w in WORDS else {}
+        bound = limits[root] if w in WORDS else {}
         status = live[w]["status"]
         obs = "highway" if status in POSITIVE else "excluded" if status == "excluded" else "inventory"
         result.append(dict(
@@ -78,7 +82,11 @@ def short_rules():
             scan_root=root if scan else "", scan_clock=scan.get("stop", ""),
             period_cap=scan.get("period_cap", ""),
             onset_plus_period_gt=int(scan["stop"]) - 128 if scan else "",
-            scan_claim_id=f"{w}/{kind}_bound" if scan else ""))
+            scan_claim_id=f"{w}/{kind}_bound" if scan else "",
+            age_limsup_ge=bound.get("age",""), return_radius_limsup_ge=bound.get("radius",""),
+            period_factor_ge=bound.get("period_factor",""), axis_span_ge=bound.get("axis_span",""),
+            diagonal_span_ge=bound.get("diagonal_span",""),
+            return_claim_id=f"{w}/deep_reads" if w in EXPANDING else (f"{w}/age_limsup" if bound else "")))
     return result, Counter(r["status"] for r in live.values())
 
 
@@ -102,7 +110,7 @@ def row_html(r):
         stop = " · site limit" if r["followup_outcome"] == "site limit" else ""
         further = f'<a href="{r["followup_file"]}">{int(r["followup_moves"]):,}</a>{stop}'
     if r["scan_claim_id"]:
-        ref = "Onset bound" if w == root else f"Bound via {root}"
+        ref = "Return and onset bounds" if w == root else f"Bound via {root}"
         link = f'<a href="#short-bounds" data-bound="{w}">{ref}</a>'
         further = link if further == "—" else further + "<br>" + link
     resolved = r["current_status"] not in ("finite", "report")
@@ -126,6 +134,9 @@ def chart(counts):
 
 
 def markdown(problems, rows, summary):
+    def source_url(href):
+        return SITE+"open-problems.html"+href if href.startswith("#") else href
+
     lines = ["# Open problems", "", f"[Interactive register]({SITE}open-problems.html) · "
              "[Short-rule CSV](data/open-problems/short-rules.csv) · "
              f"[Onset calculator]({SITE}open-problems.html#short-bounds) · "
@@ -137,7 +148,7 @@ def markdown(problems, rows, summary):
         lines.extend([f"## {p['id']} · {p['question']}", "",
                       f"**{p['status']}** · Reviewed {p['reviewed']} · [Permalink]({SITE}open-problems.html#{p['id']})", "",
                       p["scope"], "", p["known"], "", p["resolve"], "",
-                      " · ".join(f'[{s["label"]}]({s["href"]})' for s in p["sources"]), ""])
+                      " · ".join(f'[{s["label"]}]({source_url(s["href"])})' for s in p["sources"]), ""])
     lines.extend(["## Short rules", "", "Select a word to inspect the live coverage record. "
                   "The four exact repetitions retain their own initial phases and literal lengths. "
                   "The [CSV](data/open-problems/short-rules.csv) gives the primitive roots and observed clocks.", ""])
@@ -164,7 +175,10 @@ def products():
         roots = len({r["primitive_root"] for r in active})
         summary += f" The current ledger leaves {len(active)} spellings open, representing {roots} primitive roots."
     options_by_rule = {r["rule"]: r for r in rows if r["scan_claim_id"]}
+    limits = excursion_bounds()
     bounds = "".join(f'<option value="{w}" data-limit="{options_by_rule[w]["onset_plus_period_gt"]}" '
+                     f'data-factor="{options_by_rule[w]["period_factor_ge"]}" data-age="{options_by_rule[w]["age_limsup_ge"]}" '
+                     f'data-diagonal="{options_by_rule[w]["diagonal_span_ge"]}" data-band="{limits[options_by_rule[w]["primitive_root"]]["age_slice"]}" '
                      f'data-cap="{options_by_rule[w]["period_cap"]}" data-root="{options_by_rule[w]["primitive_root"]}">{w}</option>'
                      for w in WORDS)
     lengths = Counter(r["length"] for r in rows)

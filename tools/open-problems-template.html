@@ -15,7 +15,7 @@
 <div><p class="kicker">Coverage as of <!-- DATE --></p>
 <h1>Open problems</h1>
 <p>Which walks eventually repeat with a nonzero shift? Start with the shortest undecided words, or explore the questions behind the proofs.</p>
-<div class="jump-links"><a href="#short-rules">Short rules ↓</a><a href="#short-bounds">Onset bounds ↓</a><a href="#questions">Research questions ↓</a><a href="#evidence">Report progress ↓</a></div></div>
+<div class="jump-links"><a href="#short-rules">Short rules ↓</a><a href="#short-bounds">Return and onset bounds ↓</a><a href="#questions">Research questions ↓</a><a href="#evidence">Report progress ↓</a></div></div>
 <!-- BREAKDOWN -->
 </header>
 <section id="short-rules" aria-labelledby="short-title">
@@ -48,17 +48,24 @@
 <!-- pager-bottom --><!-- /pager-bottom -->
 </section>
 <section id="short-bounds" aria-labelledby="bound-title">
-<div class="section-title"><h2 id="bound-title">How late could a highway start?</h2>
+<div class="section-title"><h2 id="bound-title">What would a highway require?</h2>
 <a class="download" href="data/sweep/short-powers.csv" download>Scan results ↓</a></div>
 <p class="summary">All 13 spellings here remain open. Choose a period to see a lower bound on the onset from the last 128 moves of the tested path. Exact repetitions inherit the root’s head path.</p>
 <div id="calculator" hidden>
 <label>Literal rule<select id="bound-word"><!-- BOUNDS --></select></label>
 <label>Period in moves<input id="bound-period" inputmode="numeric" value="65536" maxlength="15" autocomplete="off"></label>
 <output id="bound-answer" for="bound-word bound-period" aria-live="polite"></output>
+<div class="limits">
+<strong>At any onset</strong>
+<output id="speed-limit" for="bound-word bound-period" aria-live="polite"></output>
+<p id="return-limit"></p>
+<a id="trip-link" href="https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/">Explore a recorded first return</a> · <a href="#OP-08">What remains open?</a> · <a href="data/sweep/excursions.csv">All nine bounds ↓</a>
+</div>
 </div>
 <noscript>For each scan with zero matches, subtract 128 and the candidate period from the stop clock and add one. Only use even periods up to the stated cap.</noscript>
 <p class="summary">A translating path would repeat the last block one period earlier if both blocks fell in the tail. The test covers periods up to 17,179,869,184. The late scans for LRL, LRR, LRLL and LRRR use retained checkpoints. The five-letter scans start from blank. Lean independently proves that onset plus period exceeds 65,536 from blank for all 13 spellings.</p>
 <p><a href="https://github.com/lcww1/turmite-field-atlas/tree/09baea6f83c2f6d53227904054b888265262aeba/data/short-sweep/short-powers">Replay evidence and limits</a> · <a href="https://github.com/lcww1/turmite-lean/tree/2f9e597075ba7234190c3e9b0aa0c8505f4b1632/studies/short-powers">Lean proofs</a></p>
+<p class="summary">The return and width bounds come from <a href="https://github.com/lcww1/turmite-field-atlas/tree/17bd01e48275c685e12b9b602ab2f6009aae4ca9/data/short-sweep/excursions">exhaustive searches</a>. For an even period P there are P/2 steps on each axis, so each displacement component has the parity of P/2. The finite scan limit applies only to the onset calculation.</p>
 </section>
 <section id="questions" aria-labelledby="questions-title">
 <div class="section-title"><h2 id="questions-title">Research questions</h2><a href="data/open-problems/problems.json" download>Download JSON ↓</a></div>

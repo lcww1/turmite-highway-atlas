@@ -95,6 +95,31 @@ function updateBound() {
         answer = option.value + source + " could start no earlier than move " + format(limit - p + 1) +
             " for this period. " + (limit > Number(option.dataset.cap) ? "Checkpoint continuation." : "Blank replay.");
     }
+    const {factor, age, band, diagonal, root} = option.dataset;
+    const valid = /^[0-9]+$/.test(field) && Number.isSafeInteger(p) && p > 0 && p % 2 === 0;
+    let speed = "Each unit of displacement along either axis needs at least " + factor + " moves per period.";
+    const limit = Math.floor(p / factor);
+    const parity = (p / 2) % 2;
+    const drift = limit % 2 === parity ? limit : limit - 1;
+    if (valid && p < Number(factor)) {
+        speed = "A nonzero displacement needs at least " + factor + " moves. This period is impossible.";
+        answer = "No onset can work for a period of " + format(p) + " moves.";
+    } else if (valid) {
+        if (drift === 0) {
+            answer = "No onset can work for a period of " + format(p) + " moves.";
+            speed += " Both components must be even, so the only possible displacement is zero.";
+        } else {
+            speed += " At this period neither component can exceed " + format(drift) + " in magnitude. Both must be " +
+                (parity ? "odd." : "even.");
+        }
+    }
+    byId("speed-limit").textContent = speed;
+    byId("return-limit").textContent = option.value + " has infinitely many nonzero reads at least " + age +
+        " moves old, with one forced before crossing each fresh band of " + band + " columns. " +
+        "Infinitely many trips also leave a 7 × 7 square and return. The two bounds may use different trips. " +
+        "A diagonal tail would need a transverse span of at least " + diagonal + " in x + y or x − y.";
+    byId("trip-link").href = "https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/#" + root;
+    byId("trip-link").textContent = "Explore a first return for " + root;
     byId("bound-answer").textContent = answer;
 }
 function selectBound(word) {

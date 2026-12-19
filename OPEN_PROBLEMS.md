@@ -12,11 +12,11 @@ These questions are open in the cited research at the dates shown. A finite obse
 
 Start each L-first word of one to eight letters on a blank grid, with the head at the origin facing north. A highway repeats the head path from some move onwards, with a positive period and a fixed nonzero displacement.
 
-Five of the original 157 starts now have exclusions. Lean proves the expansions of LLLLLRLL, LLLLRLLL, LRRRLLLR and LLRRLRLL from blank. For LRLRRR, independent blank replays supply the entrance to a Lean continuation proof. The 152 remaining spellings represent 148 primitive words. The four shortest roots and their doubles have new onset bounds. For these eight and the five phases of LLLRR, Lean proves that onset plus period must exceed 65,536. The larger bounds use external computations.
+Five of the original 157 starts now have exclusions. Lean proves the expansions of LLLLLRLL, LLLLRLLL, LRRRLLLR and LLRRLRLL from blank. For LRLRRR, independent blank replays supply the entrance to a Lean continuation proof. The 152 remaining spellings represent 148 primitive words. The four shortest roots and their doubles have new onset bounds. For these eight and the five phases of LLLRR, Lean proves that onset plus period must exceed 65,536. The larger bounds use external computations. For these 13 spellings, exhaustive searches also force infinitely many nonzero first returns after leaving a 7 × 7 square. Every possible highway has a period at least 58 times its largest absolute displacement component.
 
 For each start, supply a verified entrance and propagation argument from blank, or prove that every nonzero translating tail is impossible. A longer finite run can improve a record without settling it.
 
-[Browse the short rules](#short-rules) · [Test a proposed period](#short-bounds) · [Power transfer and finite bounds](https://github.com/lcww1/turmite-lean/tree/2f9e597075ba7234190c3e9b0aa0c8505f4b1632/studies/short-powers) · [Replay records](https://github.com/lcww1/turmite-field-atlas/tree/09baea6f83c2f6d53227904054b888265262aeba/data/short-sweep/short-powers) · [Five exclusions and proof scopes](coverage-notes.html#short-exclusions) · [Evidence and detector limits](coverage-notes.html#search-horizons) · [How to prove propagation](https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/METHODS.md#checking-an-infinite-tail-from-finite-data)
+[Browse the short rules](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-rules) · [Test a proposed period](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-bounds) · [First returns and unbounded ages](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#OP-08) · [Power transfer and finite bounds](https://github.com/lcww1/turmite-lean/tree/2f9e597075ba7234190c3e9b0aa0c8505f4b1632/studies/short-powers) · [Replay records](https://github.com/lcww1/turmite-field-atlas/tree/09baea6f83c2f6d53227904054b888265262aeba/data/short-sweep/short-powers) · [Five exclusions and proof scopes](coverage-notes.html#short-exclusions) · [Evidence and detector limits](coverage-notes.html#search-horizons) · [How to prove propagation](https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/METHODS.md#checking-an-infinite-tail-from-finite-data)
 
 ## OP-02 · Is 65 the first exceptional length?
 
@@ -89,6 +89,18 @@ The theorem permits 9, 12 or 14. All 1,179,071 distinct approach records in the 
 Give a blank witness satisfying the hypotheses and the larger count, or eliminate both larger counts for all such approaches. Preserve the frame, phase and stop condition.
 
 [Supply diagram](period812.html#supply) · [Exact hypotheses](https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/PERIOD812.md#northbound-supply) · [Lean alternatives](https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/data/family-24/period-812/NorthSupply.lean) · [Local inlet obstruction](sweep-mechanisms.html#entrance)
+
+## OP-08 · How far can the ant travel before its next visit to a cell?
+
+**Open** · Reviewed 2026-12-19 · [Permalink](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#OP-08)
+
+Start from blank with LRL, LRR, LRLL, LRRR, their four doubles, or LLLRR, LLRRL, LLRRR, LRRLL and LRRRL. Age counts moves since the previous departure from the same cell. Radius is the largest absolute coordinate change during the trip. The site can vary from trip to trip.
+
+Lean proves that arbitrarily wide returns are equivalent to unbounded nonzero read ages for mixed rules on finite seeds. Four previously excluded walks, LLLLLRLL, LLLLRLLL, LRRRLLLR and LLRRLRLL, satisfy both conditions from blank. For the 13 open starts, separate exhaustive checks force infinitely many first returns of radius at least four with a nonzero read. They also force infinitely many nonzero reads aged at least 48 moves for LRL, 44 for LRR and LRLL, 40 for LRRR and 36 for the five longer roots. The four doubles inherit their root bounds. The age and radius witnesses may differ.
+
+For a particular start, prove that after every time cutoff some trip returns to its starting cell after travelling beyond any prescribed radius, or give a uniform eventual bound. Recurrence at one fixed site would suffice. Arbitrarily long delays obtained by changing the exterior seed leave the blank question open.
+
+[Explore the trips](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/) · [Lean equivalences and four applications](https://github.com/lcww1/turmite-lean/tree/ab58e739d766bbda5ca7f40041e936fc698af038/studies/return-excursions) · [Exhaustive checks and their limits](https://github.com/lcww1/turmite-field-atlas/tree/17bd01e48275c685e12b9b602ab2f6009aae4ca9/data/short-sweep/excursions) · [All-time bounds CSV](data/sweep/excursions.csv) · [Measured trips and checkpoint assumptions](https://github.com/lcww1/turmite-field-atlas/tree/17bd01e48275c685e12b9b602ab2f6009aae4ca9/data/short-sweep/excursions/trips) · [Select a literal rule](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-bounds)
 
 ## Short rules
 
