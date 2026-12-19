@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open problems · Turmite Highway Atlas</title>
+<meta name="description" content="Look up unresolved short turmite rules. Compare the evidence for open questions about blank walks, growth and highway geometry.">
+<link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="open-problems.css"><link rel="stylesheet" href="page-jump.css">
+<script defer src="page-jump.js"></script><script defer src="open-problems.js"></script>
+</head>
+<body>
+<a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="open-problems.html" aria-current="page">Open problems</a><a href="studies.html">Studies</a><a href="guide.html">Guide</a></nav></div></header>
+<main id="main" class="wrap register">
+<header class="introduction">
+<div><p class="kicker">Coverage as of 2026-12-18</p>
+<h1>Open problems</h1>
+<p>Which walks eventually repeat with a nonzero shift? Start with the shortest undecided words, or explore the questions behind the proofs.</p>
+<div class="jump-links"><a href="#short-rules">Short rules ↓</a><a href="#questions">Research questions ↓</a><a href="#evidence">Report progress ↓</a></div></div>
+<figure class="distribution"><figcaption>255 L-first words through eight letters</figcaption>
+<div class="bar" aria-hidden="true"><span style="flex:56"></span><span style="flex:42"></span><span style="flex:157"></span></div><ul><li><b>56</b> Highways</li><li><b>42</b> Excluded</li><li><b>157</b> Open</li></ul>
+<a href="coverage.html#by-length">All lengths and evidence types →</a></figure>
+</header>
+<section id="short-rules" aria-labelledby="short-title">
+<div class="section-title"><h2 id="short-title">Short rules</h2>
+<a class="download" href="data/open-problems/short-rules.csv" download>Download CSV ↓</a></div>
+<p class="summary">The 157 spellings in the original register represent 153 primitive roots. Each walk starts at the origin facing north on a blank grid. Select a word for its coverage record and search limits.</p>
+<details class="scope"><summary>What do the labels and clocks mean?</summary>
+<p>“Open” means the reviewed evidence gives neither a highway proof nor an exclusion. A finite stop does not bound the first possible highway. A <em>square</em> or <em>confined</em> observation describes a sampled walk and leaves its eventual behaviour open.</p>
+<p>The two time columns count completed physical moves in separate studies. The first uses the original <a href="data/open-problems/field-sweep.csv">Field Atlas sweep</a>. The second shows the furthest stop in the three linked short-rule follow-ups. The separate continuation of <a href="coverage.html#LRLRLRRL">LRLRLRRL</a> is outside its site-limited trial. A dash means no matching observation in that study.</p>
+<p>The primitive root is the shortest word whose exact repetition gives the spelling. Those repetitions preserve the head path, although their read colours can differ. The original sweep omitted repeated spellings. No clock is copied from the shorter word. Rotations keep separate records.</p>
+<p><a href="coverage-notes.html#search-horizons">Detector windows</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/tree/main/data/open-problems">Methods and data</a></p></details>
+<div id="filters" hidden>
+<div class="filter-row">
+<label>Find a word<input id="query" type="search" autocomplete="off" autocapitalize="characters" placeholder="All or part of a rule" spellcheck="false"></label>
+<label>Spelling<select id="spelling"><option value="">All spellings</option><option value="primitive">Primitive only</option><option value="repeat">Repetitions only</option></select></label>
+<label>Original observation<select id="label"><option value="">All observations</option><option value="compact">Compact</option><option value="confined">Confined</option><option value="large">Large</option><option value="sprawl">Sprawl</option><option value="square">Square</option><option value="none">No direct sample</option></select></label>
+<button id="clear" type="button">Clear filters</button></div>
+<div class="lengths" role="group" aria-label="Filter by rule length"><span>Letters</span><button type="button" data-length="0" aria-pressed="true">All <span>(157)</span></button><button type="button" data-length="3" aria-pressed="false">3 <span>(2)</span></button><button type="button" data-length="4" aria-pressed="false">4 <span>(2)</span></button><button type="button" data-length="5" aria-pressed="false">5 <span>(10)</span></button><button type="button" data-length="6" aria-pressed="false">6 <span>(16)</span></button><button type="button" data-length="7" aria-pressed="false">7 <span>(45)</span></button><button type="button" data-length="8" aria-pressed="false">8 <span>(82)</span></button></div>
+</div>
+<noscript><p>The complete table appears below. Use the browser’s Find command to locate a word.</p></noscript>
+<p id="total" tabindex="-1" role="status"></p>
+<!-- pager-top -->
+<form class="page-jump" data-page-jump aria-label="Page controls above results" novalidate hidden>
+<button type="button" id="top-previous" data-step="-1">← Previous</button>
+<div class="jump-field"><label>Page <input type="number" min="1" step="1" inputmode="numeric" required autocomplete="off" aria-describedby="top-page-limit top-page-error"></label>
+<span id="top-page-limit">of <span data-pages></span></span><button type="submit">Go</button></div>
+<button type="button" id="top-next" data-step="1">Next →</button>
+<span id="top-page" role="status"></span><span id="top-page-error" role="alert"></span></form>
+<!-- /pager-top -->
+<table class="register-table">
+<caption>Literal starts in the 18 December 2026 register</caption>
+<thead><tr><th scope="col">Literal rule</th><th scope="col">Primitive root</th><th scope="col">Original observation</th><th scope="col">Original moves</th><th scope="col">Follow-up moves</th></tr></thead>
+<tbody>
+<tr id="LRL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRL">LRL</a></th>
+<td data-title="Root">LRL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRR">LRR</a></th>
+<td data-title="Root">LRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLL">LRLL</a></th>
+<td data-title="Root">LRLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRR">LRRR</a></th>
+<td data-title="Root">LRRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLLRR" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRR">LLLRR</a></th>
+<td data-title="Root">LLLRR</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLRLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRLR">LLRLR</a></th>
+<td data-title="Root">LLRLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLRRL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRRL">LLRRL</a></th>
+<td data-title="Root">LLRRL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLRRR" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRRR">LLRRR</a></th>
+<td data-title="Root">LLRRR</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRLLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLL">LRLLL</a></th>
+<td data-title="Root">LRLLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLR">LRLLR</a></th>
+<td data-title="Root">LRLLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRR">LRLRR</a></th>
+<td data-title="Root">LRLRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRRLL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLL">LRRLL</a></th>
+<td data-title="Root">LRRLL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRRL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRL">LRRRL</a></th>
+<td data-title="Root">LRRRL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRR">LRRRR</a></th>
+<td data-title="Root">LRRRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLLRLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRLL">LLLRLL</a></th>
+<td data-title="Root">LLLRLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLLRLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRLR">LLLRLR</a></th>
+<td data-title="Root">LLLRLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLRLLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRLLL">LLRLLL</a></th>
+<td data-title="Root">LLRLLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLRLRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRLRR">LLRLRR</a></th>
+<td data-title="Root">LLRLRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLRRLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRRLR">LLRRLR</a></th>
+<td data-title="Root">LLRRLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLLLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLLL">LRLLLL</a></th>
+<td data-title="Root">LRLLLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLLRL" data-label="none" data-copies="2" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLRL">LRLLRL</a></th>
+<td data-title="Root"><a href="#LRL">LRL</a> × 2</td><td data-title="Original observation">—</td>
+<td data-title="Original moves">—</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRLLRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLRR">LRLLRR</a></th>
+<td data-title="Root">LRLLRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRLL">LRLRLL</a></th>
+<td data-title="Root">LRLRLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRRL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRRL">LRLRRL</a></th>
+<td data-title="Root">LRLRRL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRRR" data-label="large" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRRR">LRLRRR</a></th>
+<td data-title="Root">LRLRRR</td><td data-title="Original observation">Large</td>
+<td data-title="Original moves">20,647,503,732</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRLLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLLR">LRRLLR</a></th>
+<td data-title="Root">LRRLLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRRLRL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLRL">LRRLRL</a></th>
+<td data-title="Root">LRRLRL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRRLRR" data-label="none" data-copies="2" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLRR">LRRLRR</a></th>
+<td data-title="Root"><a href="#LRR">LRR</a> × 2</td><td data-title="Original observation">—</td>
+<td data-title="Original moves">—</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRRLL" data-label="square" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRLL">LRRRLL</a></th>
+<td data-title="Root">LRRRLL</td><td data-title="Original observation">Square</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRRRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRRR">LRRRRR</a></th>
+<td data-title="Root">LRRRRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLLLLRR" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLLLRR">LLLLLRR</a></th>
+<td data-title="Root">LLLLLRR</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLLLRLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLLRLL">LLLLRLL</a></th>
+<td data-title="Root">LLLLRLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLLLRLR" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLLRLR">LLLLRLR</a></th>
+<td data-title="Root">LLLLRLR</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLLLRRL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLLRRL">LLLLRRL</a></th>
+<td data-title="Root">LLLLRRL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLLRLLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRLLL">LLLRLLL</a></th>
+<td data-title="Root">LLLRLLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLLRLLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRLLR">LLLRLLR</a></th>
+<td data-title="Root">LLLRLLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLLRLRL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRLRL">LLLRLRL</a></th>
+<td data-title="Root">LLLRLRL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLLRLRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRLRR">LLLRLRR</a></th>
+<td data-title="Root">LLLRLRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLLRRLL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRRLL">LLLRRLL</a></th>
+<td data-title="Root">LLLRRLL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLLRRLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRRLR">LLLRRLR</a></th>
+<td data-title="Root">LLLRRLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLLRRRR" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRRRR">LLLRRRR</a></th>
+<td data-title="Root">LLLRRRR</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLRLLLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRLLLR">LLRLLLR</a></th>
+<td data-title="Root">LLRLLLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLRLRRR" data-label="square" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRLRRR">LLRLRRR</a></th>
+<td data-title="Root">LLRLRRR</td><td data-title="Original observation">Square</td>
+<td data-title="Original moves">10,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLRRLLL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRRLLL">LLRRLLL</a></th>
+<td data-title="Root">LLRRLLL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLRRLRR" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRRLRR">LLRRLRR</a></th>
+<td data-title="Root">LLRRLRR</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLRRRRL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRRRRL">LLRRRRL</a></th>
+<td data-title="Root">LLRRRRL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLRRRRR" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRRRRR">LLRRRRR</a></th>
+<td data-title="Root">LLRRRRR</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRLLLLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLLLL">LRLLLLL</a></th>
+<td data-title="Root">LRLLLLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLLLRL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLLRL">LRLLLRL</a></th>
+<td data-title="Root">LRLLLRL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLLRLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLRLR">LRLLRLR</a></th>
+<td data-title="Root">LRLLRLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLLRRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLRRR">LRLLRRR</a></th>
+<td data-title="Root">LRLLRRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRLLL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRLLL">LRLRLLL</a></th>
+<td data-title="Root">LRLRLLL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRLRLLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRLLR">LRLRLLR</a></th>
+<td data-title="Root">LRLRLLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRLRL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRLRL">LRLRLRL</a></th>
+<td data-title="Root">LRLRLRL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRLRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRLRR">LRLRLRR</a></th>
+<td data-title="Root">LRLRLRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRRLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRRLL">LRLRRLL</a></th>
+<td data-title="Root">LRLRRLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRRLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRRLR">LRLRRLR</a></th>
+<td data-title="Root">LRLRRLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRRRL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRRRL">LRLRRRL</a></th>
+<td data-title="Root">LRLRRRL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRRRR" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRRRR">LRLRRRR</a></th>
+<td data-title="Root">LRLRRRR</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRLLLL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLLLL">LRRLLLL</a></th>
+<td data-title="Root">LRRLLLL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRLLLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLLLR">LRRLLLR</a></th>
+<td data-title="Root">LRRLLLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRRLLRL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLLRL">LRRLLRL</a></th>
+<td data-title="Root">LRRLLRL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRLLRR" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLLRR">LRRLLRR</a></th>
+<td data-title="Root">LRRLLRR</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRLRLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLRLL">LRRLRLL</a></th>
+<td data-title="Root">LRRLRLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRRLRLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLRLR">LRRLRLR</a></th>
+<td data-title="Root">LRRLRLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRRLRRL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLRRL">LRRLRRL</a></th>
+<td data-title="Root">LRRLRRL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRLRRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLRRR">LRRLRRR</a></th>
+<td data-title="Root">LRRLRRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRRRLLL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRLLL">LRRRLLL</a></th>
+<td data-title="Root">LRRRLLL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRRLLR" data-label="square" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRLLR">LRRRLLR</a></th>
+<td data-title="Root">LRRRLLR</td><td data-title="Original observation">Square</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRRLRL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRLRL">LRRRLRL</a></th>
+<td data-title="Root">LRRRLRL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRRRLRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRLRR">LRRRLRR</a></th>
+<td data-title="Root">LRRRLRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRRRRLL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRRLL">LRRRRLL</a></th>
+<td data-title="Root">LRRRRLL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRRRLR" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRRLR">LRRRRLR</a></th>
+<td data-title="Root">LRRRRLR</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRRRRL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRRRL">LRRRRRL</a></th>
+<td data-title="Root">LRRRRRL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRRRRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRRRR">LRRRRRR</a></th>
+<td data-title="Root">LRRRRRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLLLLRLL" data-label="square" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLLLRLL">LLLLLRLL</a></th>
+<td data-title="Root">LLLLLRLL</td><td data-title="Original observation">Square</td>
+<td data-title="Original moves">1,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLLLLRLR" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLLLRLR">LLLLLRLR</a></th>
+<td data-title="Root">LLLLLRLR</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLLLRLLL" data-label="square" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLLRLLL">LLLLRLLL</a></th>
+<td data-title="Root">LLLLRLLL</td><td data-title="Original observation">Square</td>
+<td data-title="Original moves">1,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLLLRLLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLLRLLR">LLLLRLLR</a></th>
+<td data-title="Root">LLLLRLLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLLLRLRL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLLRLRL">LLLLRLRL</a></th>
+<td data-title="Root">LLLLRLRL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLLRLLLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRLLLL">LLLRLLLL</a></th>
+<td data-title="Root">LLLRLLLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLLRLLRL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRLLRL">LLLRLLRL</a></th>
+<td data-title="Root">LLLRLLRL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLLRLLRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRLLRR">LLLRLLRR</a></th>
+<td data-title="Root">LLLRLLRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLLRLRLL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRLRLL">LLLRLRLL</a></th>
+<td data-title="Root">LLLRLRLL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLLRLRLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRLRLR">LLLRLRLR</a></th>
+<td data-title="Root">LLLRLRLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLLRLRRL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRLRRL">LLLRLRRL</a></th>
+<td data-title="Root">LLLRLRRL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLLRLRRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRLRRR">LLLRLRRR</a></th>
+<td data-title="Root">LLLRLRRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLLRRLRR" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRRLRR">LLLRRLRR</a></th>
+<td data-title="Root">LLLRRLRR</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLLRRRLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRRRLL">LLLRRRLL</a></th>
+<td data-title="Root">LLLRRRLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLLRRRLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRRRLR">LLLRRRLR</a></th>
+<td data-title="Root">LLLRRRLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLLRRRRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLLRRRRR">LLLRRRRR</a></th>
+<td data-title="Root">LLLRRRRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLRLLLLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRLLLLL">LLRLLLLL</a></th>
+<td data-title="Root">LLRLLLLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLRLLLLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRLLLLR">LLRLLLLR</a></th>
+<td data-title="Root">LLRLLLLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLRLRLLL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRLRLLL">LLRLRLLL</a></th>
+<td data-title="Root">LLRLRLLL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLRLRLLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRLRLLR">LLRLRLLR</a></th>
+<td data-title="Root">LLRLRLLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLRLRLRL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRLRLRL">LLRLRLRL</a></th>
+<td data-title="Root">LLRLRLRL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLRLRLRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRLRLRR">LLRLRLRR</a></th>
+<td data-title="Root">LLRLRLRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLRLRRRL" data-label="square" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRLRRRL">LLRLRRRL</a></th>
+<td data-title="Root">LLRLRRRL</td><td data-title="Original observation">Square</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLRLRRRR" data-label="square" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRLRRRR">LLRLRRRR</a></th>
+<td data-title="Root">LLRLRRRR</td><td data-title="Original observation">Square</td>
+<td data-title="Original moves">10,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLRRLLLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRRLLLR">LLRRLLLR</a></th>
+<td data-title="Root">LLRRLLLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLRRLLRL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRRLLRL">LLRRLLRL</a></th>
+<td data-title="Root">LLRRLLRL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLRRLRLL" data-label="sprawl" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRRLRLL">LLRRLRLL</a></th>
+<td data-title="Root">LLRRLRLL</td><td data-title="Original observation">Sprawl</td>
+<td data-title="Original moves">1,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLRRLRLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRRLRLR">LLRRLRLR</a></th>
+<td data-title="Root">LLRRLRLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLRRLRRL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRRLRRL">LLRRLRRL</a></th>
+<td data-title="Root">LLRRLRRL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLRRLRRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRRLRRR">LLRRLRRR</a></th>
+<td data-title="Root">LLRRLRRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLRRRLLR" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRRRLLR">LLRRRLLR</a></th>
+<td data-title="Root">LLRRRLLR</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LLRRRRLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRRRRLR">LLRRRRLR</a></th>
+<td data-title="Root">LLRRRRLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LLRRRRRL" data-label="square" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LLRRRRRL">LLRRRRRL</a></th>
+<td data-title="Root">LLRRRRRL</td><td data-title="Original observation">Square</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRLLLLLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLLLLL">LRLLLLLL</a></th>
+<td data-title="Root">LRLLLLLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLLLLRL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLLLRL">LRLLLLRL</a></th>
+<td data-title="Root">LRLLLLRL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLLLRLL" data-label="none" data-copies="2" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLLRLL">LRLLLRLL</a></th>
+<td data-title="Root"><a href="#LRLL">LRLL</a> × 2</td><td data-title="Original observation">—</td>
+<td data-title="Original moves">—</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRLLLRLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLLRLR">LRLLLRLR</a></th>
+<td data-title="Root">LRLLLRLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLLRLLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLRLLL">LRLLRLLL</a></th>
+<td data-title="Root">LRLLRLLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLLRLLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLRLLR">LRLLRLLR</a></th>
+<td data-title="Root">LRLLRLLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLLRLRL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLRLRL">LRLLRLRL</a></th>
+<td data-title="Root">LRLLRLRL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLLRLRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLRLRR">LRLLRLRR</a></th>
+<td data-title="Root">LRLLRLRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLLRRLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLRRLL">LRLLRRLL</a></th>
+<td data-title="Root">LRLLRRLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLLRRLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLRRLR">LRLLRRLR</a></th>
+<td data-title="Root">LRLLRRLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLLRRRL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLRRRL">LRLLRRRL</a></th>
+<td data-title="Root">LRLLRRRL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRLLRRRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLLRRRR">LRLLRRRR</a></th>
+<td data-title="Root">LRLLRRRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRLLLL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRLLLL">LRLRLLLL</a></th>
+<td data-title="Root">LRLRLLLL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRLRLLLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRLLLR">LRLRLLLR</a></th>
+<td data-title="Root">LRLRLLLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRLLRL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRLLRL">LRLRLLRL</a></th>
+<td data-title="Root">LRLRLLRL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRLLRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRLLRR">LRLRLLRR</a></th>
+<td data-title="Root">LRLRLLRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRLRRL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRLRRL">LRLRLRRL</a></th>
+<td data-title="Root">LRLRLRRL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">7,967,981,613,824</a> · site limit</td></tr>
+<tr id="LRLRLRRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRLRRR">LRLRLRRR</a></th>
+<td data-title="Root">LRLRLRRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRRLLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRRLLL">LRLRRLLL</a></th>
+<td data-title="Root">LRLRRLLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRRLLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRRLLR">LRLRRLLR</a></th>
+<td data-title="Root">LRLRRLLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRRLRL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRRLRL">LRLRRLRL</a></th>
+<td data-title="Root">LRLRRLRL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRRRLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRRRLL">LRLRRRLL</a></th>
+<td data-title="Root">LRLRRRLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRRRLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRRRLR">LRLRRRLR</a></th>
+<td data-title="Root">LRLRRRLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRRRRL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRRRRL">LRLRRRRL</a></th>
+<td data-title="Root">LRLRRRRL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/follow-up.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRLRRRRR" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRLRRRRR">LRLRRRRR</a></th>
+<td data-title="Root">LRLRRRRR</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRLLLLR" data-label="sprawl" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLLLLR">LRRLLLLR</a></th>
+<td data-title="Root">LRRLLLLR</td><td data-title="Original observation">Sprawl</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRLLLRL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLLLRL">LRRLLLRL</a></th>
+<td data-title="Root">LRRLLLRL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRRLLLRR" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLLLRR">LRRLLLRR</a></th>
+<td data-title="Root">LRRLLLRR</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRLLRLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLLRLL">LRRLLRLL</a></th>
+<td data-title="Root">LRRLLRLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRRLLRLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLLRLR">LRRLLRLR</a></th>
+<td data-title="Root">LRRLLRLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRRLLRRR" data-label="square" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLLRRR">LRRLLRRR</a></th>
+<td data-title="Root">LRRLLRRR</td><td data-title="Original observation">Square</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRLRLLL" data-label="sprawl" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLRLLL">LRRLRLLL</a></th>
+<td data-title="Root">LRRLRLLL</td><td data-title="Original observation">Sprawl</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRLRLRL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLRLRL">LRRLRLRL</a></th>
+<td data-title="Root">LRRLRLRL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRRLRLRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLRLRR">LRRLRLRR</a></th>
+<td data-title="Root">LRRLRLRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRRLRRLL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLRRLL">LRRLRRLL</a></th>
+<td data-title="Root">LRRLRRLL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRLRRLR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLRRLR">LRRLRRLR</a></th>
+<td data-title="Root">LRRLRRLR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRRLRRRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRLRRRR">LRRLRRRR</a></th>
+<td data-title="Root">LRRLRRRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRRRLLLL" data-label="square" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRLLLL">LRRRLLLL</a></th>
+<td data-title="Root">LRRRLLLL</td><td data-title="Original observation">Square</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRRLLLR" data-label="square" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRLLLR">LRRRLLLR</a></th>
+<td data-title="Root">LRRRLLLR</td><td data-title="Original observation">Square</td>
+<td data-title="Original moves">1,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRRLLRL" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRLLRL">LRRRLLRL</a></th>
+<td data-title="Root">LRRRLLRL</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRRLLRR" data-label="square" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRLLRR">LRRRLLRR</a></th>
+<td data-title="Root">LRRRLLRR</td><td data-title="Original observation">Square</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRRLRLL" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRLRLL">LRRRLRLL</a></th>
+<td data-title="Root">LRRRLRLL</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+<tr id="LRRRLRLR" data-label="square" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRLRLR">LRRRLRLR</a></th>
+<td data-title="Root">LRRRLRLR</td><td data-title="Original observation">Square</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRRLRRR" data-label="none" data-copies="2" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRLRRR">LRRRLRRR</a></th>
+<td data-title="Root"><a href="#LRRR">LRRR</a> × 2</td><td data-title="Original observation">—</td>
+<td data-title="Original moves">—</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRRRLRL" data-label="square" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRRLRL">LRRRRLRL</a></th>
+<td data-title="Root">LRRRRLRL</td><td data-title="Original observation">Square</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRRRLRR" data-label="square" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRRLRR">LRRRRLRR</a></th>
+<td data-title="Root">LRRRRLRR</td><td data-title="Original observation">Square</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRRRRLL" data-label="square" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRRRLL">LRRRRRLL</a></th>
+<td data-title="Root">LRRRRRLL</td><td data-title="Original observation">Square</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRRRRLR" data-label="confined" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRRRLR">LRRRRRLR</a></th>
+<td data-title="Root">LRRRRRLR</td><td data-title="Original observation">Confined</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves">—</td></tr>
+<tr id="LRRRRRRR" data-label="compact" data-copies="1" data-state="open">
+<th scope="row"><a href="coverage.html#LRRRRRRR">LRRRRRRR</a></th>
+<td data-title="Root">LRRRRRRR</td><td data-title="Original observation">Compact</td>
+<td data-title="Original moves">100,000,000,000</td><td data-title="Follow-up moves"><a href="data/sweep/replication.csv">8,000,000,000,000</a></td></tr>
+</tbody></table>
+<!-- pager-bottom -->
+<form class="page-jump" data-page-jump aria-label="Page controls below results" novalidate hidden>
+<button type="button" id="previous" data-step="-1">← Previous</button>
+<div class="jump-field"><label>Page <input type="number" min="1" step="1" inputmode="numeric" required autocomplete="off" aria-describedby="page-limit page-error"></label>
+<span id="page-limit">of <span data-pages></span></span><button type="submit">Go</button></div>
+<button type="button" id="next" data-step="1">Next →</button>
+<span id="page" role="status"></span><span id="page-error" role="alert"></span></form>
+<!-- /pager-bottom -->
+</section>
+<section id="questions" aria-labelledby="questions-title">
+<div class="section-title"><h2 id="questions-title">Research questions</h2><a href="data/open-problems/problems.json" download>Download JSON ↓</a></div>
+<p class="summary">Each entry states the scope, the strongest result cited here and what would settle the question. “Open” refers to the linked research record at the review date.</p>
+<details class="question" id="OP-01">
+<summary><span class="number">OP-01</span><span>Which short rules eventually translate?</span></summary>
+<div><p class="meta">Short rules · Open · Reviewed 2026-12-19 · <a href="#OP-01">Permalink</a></p>
+<p>Start each L-first word of one to eight letters on a blank grid, with the head at the origin facing north. A highway repeats the head path from some move onwards, with a positive period and a fixed nonzero displacement.</p><p><strong>What is known.</strong> The 18 December ledger leaves 157 literal starts open. Four repeat a shorter word. Repetition preserves the head path, but the colour counters can differ.</p>
+<p><strong>What would settle it.</strong> For each start, supply a verified entrance and propagation argument from blank, or prove that every nonzero translating tail is impossible. A longer finite run can improve a record without settling it.</p><p><a href="#short-rules">Browse the short rules</a> · <a href="coverage-notes.html#search-horizons">Evidence and detector limits</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/METHODS.md#checking-an-infinite-tail-from-finite-data">How to prove propagation</a></p></div></details>
+<details class="question" id="OP-02">
+<summary><span class="number">OP-02</span><span>Is 65 the first exceptional length?</span></summary>
+<div><p class="meta">Single-right rules · Open · Reviewed 2026-12-19 · <a href="#OP-02">Permalink</a></p>
+<p>Take n − 2 left turns, then R and L, for n ≥ 7. From blank, is the least eventual translation period 56n − 52 at every length below 65?</p><p><strong>What is known.</strong> At 65 the proved period is 80n − 68. The latest combined Lean reduction in this register leaves 26 lengths below 65 to discharge and 566 in the wider classification. Numerical matches already exist for the small cases.</p>
+<p><strong>What would settle it.</strong> Complete the blank-start proofs and least-period arguments for those 26 lengths, or give a verified smaller exception. An entrance proved only for a prepared field leaves the blank approach open.</p><p><a href="data/single-right/exceptions/pending-low.csv">26 remaining lengths</a> · <a href="sweep-decisions.html#single">Proof status</a> · <a href="https://github.com/lcww1/turmite-lean/tree/b540e60e23b4f4d7cb036508c5cb5b643829d8e8/studies/short-sweep/decisions/single">Formal reduction</a></p></div></details>
+<details class="question" id="OP-03">
+<summary><span class="number">OP-03</span><span>How short can the period-812 rules be?</span></summary>
+<div><p class="meta">Turn orders · Open · Reviewed 2026-12-19 · <a href="#OP-03">Permalink</a></p>
+<p>Find the smallest common length M such that every one of the 280 orders in the reference-eleven family can be reached from blank by a primitive M-letter rule. Each order may use a different rule.</p><p><strong>What is known.</strong> Counting gives M ≥ 72 for this construction. The selected approaches work at 192 and all greater lengths. The minimum of 192 applies to those particular approaches.</p>
+<p><strong>What would settle it.</strong> Give witnesses for every order at one common length and exclude at least one order at each smaller candidate length. Alternative entrances must be considered. Orders 186 and 216 set the current bound.</p><p><a href="period812.html">Compare the orders</a> · <a href="data/family-24/period-812/lengths.csv">Length table</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/PERIOD812.md#which-lengths-work">Bounds and hypotheses</a></p></div></details>
+<details class="question" id="OP-04">
+<summary><span class="number">OP-04</span><span>Can every order in the 24-edge family start from blank?</span></summary>
+<div><p class="meta">Reachability · Open · Reviewed 2026-12-19 · <a href="#OP-04">Permalink</a></p>
+<p>For every reference length n ≥ 5, does each admissible cyclic order of the 29-right construction arise from some finite primitive word on a blank grid? The witness length may differ from n.</p><p><strong>What is known.</strong> All 714 orders at references five through eleven have blank witnesses. Once an approach is known, a theorem extends it to all sufficiently large primitive lengths. A finite search can exhaust any chosen deadline.</p>
+<p><strong>What would settle it.</strong> Construct a compatible approach for arbitrary n and split, or rule out every possible blank approach to a particular admissible order. Missing a deadline only excludes that search window.</p><p><a href="realisation.html">Reachability criterion</a> · <a href="family24.html">Family construction</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/PERIOD812.md#a-constructive-search-for-any-reference">Finite search theorem</a></p></div></details>
+<details class="question" id="OP-05">
+<summary><span class="number">OP-05</span><span>Does LLRR reach new sites in polynomial time?</span></summary>
+<div><p class="meta">Recurrent growth · Open · Reviewed 2026-12-19 · <a href="#OP-05">Permalink</a></p>
+<p>Let T(m) be the first move by which the blank LLRR walk has visited m distinct sites, counting the starting site. Do constants C and q exist with T(m) ≤ C m^q for all m ≥ 1?</p><p><strong>What is known.</strong> Arbitrarily late returns already exclude a highway. An exponential upper bound is proved. The sharper quadratic target is one possible route to the polynomial question.</p>
+<p><strong>What would settle it.</strong> Prove a polynomial upper bound for every m, or show that every fixed polynomial bound fails. A failure of one quadratic estimate would leave larger powers open.</p><p><a href="coverage.html#LLRR">LLRR coverage</a> · <a href="sweep-decisions.html#discovery">Discovery gaps</a> · <a href="https://github.com/lcww1/turmite-lean/blob/e9352f3a74b5a93beb9fddc16df1a159bd3a9af3/RESULTS.md#growth-of-the-visited-region">Growth proofs</a></p></div></details>
+<details class="question" id="OP-06">
+<summary><span class="number">OP-06</span><span>What happens to the two remaining 21-letter starts?</span></summary>
+<div><p class="meta">Longer words · Open · Reviewed 2026-12-19 · <a href="#OP-06">Permalink</a></p>
+<p>Classify the blank walks of LLRLRRLLLRLLLLLLLLLRL and LLRLRRLLLRLLLLRRLLLRR. These two words lie outside the short-rule ledger.</p><p><strong>What is known.</strong> Of 304 selected starts, 265 have highway certificates and 37 have verified expanding schedules. All 16,751 issued passage-time predictions for the two remaining walks matched through seven billion moves. Another 6,930 intervals had no prediction.</p>
+<p><strong>What would settle it.</strong> For each literal word, prove a translating tail or rule one out. A useful intermediate target is a rule for the missing journey on each circuit, checked on new data.</p><p><a href="data/sweep/decisions/timings.csv">Timing observations</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/aba673f8d781bb1646cca7c53b756be6e2bac657/data/short-sweep/decisions/edges">Edge forecasts</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/aba673f8d781bb1646cca7c53b756be6e2bac657/data/short-sweep/decisions/guards">Follow-up classifications</a></p></div></details>
+<details class="question" id="OP-07">
+<summary><span class="number">OP-07</span><span>Can more than nine arrivals come from the south?</span></summary>
+<div><p class="meta">Entrance geometry · Open · Reviewed 2026-12-19 · <a href="#OP-07">Permalink</a></p>
+<p>At reference eleven, use the short phase and the hypotheses of the northbound supply theorem. Count north-facing arrivals at V = (1, −4) up to the prescribed stop at H. Can a compatible blank approach give 12 or 14?</p><p><strong>What is known.</strong> The theorem permits 9, 12 or 14. All 1,179,071 distinct approach records in the reported search gave nine. Many visits just below V need not change this count.</p>
+<p><strong>What would settle it.</strong> Give a blank witness satisfying the hypotheses and the larger count, or eliminate both larger counts for all such approaches. Preserve the frame, phase and stop condition.</p><p><a href="period812.html#supply">Supply diagram</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/PERIOD812.md#northbound-supply">Exact hypotheses</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/data/family-24/period-812/NorthSupply.lean">Lean alternatives</a></p></div></details>
+</section>
+<section id="evidence">
+<h2>How to record progress</h2>
+<p>Use the problem ID or the exact word in a <a href="https://github.com/lcww1/turmite-highway-atlas/issues/new?template=research-evidence.md">GitHub issue</a>. Include the starting phase and field, coordinates, headings, physical move count and enough code or data to reproduce the result. For a finite search, specify the detector, period limits, windows and stopping reason.</p>
+<p>To settle a highway case, supply a blank-start entrance, a period and signed drift, and a proof of <a href="guide.html#methods">indefinite propagation</a>. For an exclusion, give an argument covering every eventual translating tail. Identify any computational assumptions and link the exact revision or certificate. The original cohort stays fixed when a case is resolved.</p>
+</section>
+</main>
+<footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer>
+</body></html>

@@ -3,11 +3,13 @@
 <title>Rule coverage · Turmite Highway Atlas</title>
 <meta name="description" content="Highway proofs, reports, exclusions and search horizons for every L-first blank-start rule of lengths one through sixteen.">
 <link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="coverage.css">
-<script defer src="data/coverage/fields.js"></script><script defer src="data/coverage/references.js?v=replication"></script><script defer src="coverage.js?v=proofs1"></script><link rel="stylesheet" href="navigation.css"></head>
+<link rel="stylesheet" href="page-jump.css">
+<script defer src="page-jump.js"></script><script defer src="data/coverage/fields.js"></script><script defer src="data/coverage/references.js?v=replication"></script><script defer src="coverage.js?v=pages2"></script><link rel="stylesheet" href="navigation.css"></head>
 <body><!-- MAST -->
 <main id="main" class="wrap coverage"><h1>Rule coverage</h1>
 <p>Every word of 1–16 letters beginning with L has a record here. These {{rules}} words start with one ant facing north on a blank grid. Each spelling counts once. A proof of a highway establishes that the path eventually repeats forever with a fixed nonzero shift.</p>
 <p><strong>{{highways}} proved highways</strong> include {{atlas}} illustrated rules. Another <strong>{{excluded}} words</strong> have proofs ruling out a highway. Reports awaiting proof account for {{report}} entries. Finite searches leave {{finite}} words open.</p>
+<p><a href="open-problems.html#short-rules">Explore the unresolved rules through eight letters</a> · <a href="open-problems.html#questions">Research questions</a></p>
 <p id="jump" hidden><a href="#lookup">Look up a word</a> · <a href="#browse-rules">Filter by length or evidence</a> · <a href="coverage-notes.html">Read the evidence guide</a></p>
 <details class="updates"><summary>Proof sheets and recent changes</summary>
 <p>The <a href="sweep-results.html#prefix">prefix study</a> settled 32 previously open starts. One reaches a highway of period 232 and 31 grow without translating. The <a href="#LLRLRRLLL">nine-letter triangle</a> has a proof in Lean.</p>
@@ -27,7 +29,10 @@
 <form id="rule-form"><label>Exact L-first word <input id="word" type="search" autocomplete="off" spellcheck="false" maxlength="32" placeholder="e.g. LLRLRL"></label><button>Look up</button></form>
 <p id="feedback" role="status"></p><article id="record" hidden aria-live="polite"></article>
 <h2 id="browse-rules">Browse rules</h2><div class="filters"><label>Length <select id="length"></select></label><label>Evidence <select id="status"></select></label></div>
-<p id="results-count" role="status"></p><ul id="results"></ul>
-<div class="page-controls"><button id="back" type="button">Previous</button><button id="next" type="button">Next</button></div></section>
+<p id="results-count" role="status" tabindex="-1"></p>
+<!-- pager-top --><!-- /pager-top -->
+<ul id="results"></ul>
+<!-- pager-bottom --><!-- /pager-bottom -->
+</section>
 <noscript><p>The full rule table is available above as a CSV. Open it to look up individual words.</p></noscript>
 </main><!-- FOOT --></body></html>

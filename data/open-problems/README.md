@@ -1,0 +1,41 @@
+# Open-problem register
+
+[Browse the register](https://lcww1.github.io/turmite-highway-atlas/open-problems.html) · [Read it on GitHub](../../OPEN_PROBLEMS.md) · [Download the 157 entries](short-rules.csv) · [Research questions](problems.json)
+
+## The fixed cohort
+
+The 18 December 2026 [coverage ledger](https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/data/coverage/rules.csv) contains 255 L-first words of length one through eight. Of these, 56 had proved highways and 42 had exclusions. The register starts with **all 157** whose status was `finite`. There were no pending reports at these lengths. “Open” describes the reviewed evidence. No claim of worldwide priority is intended.
+
+| Length | Open at the baseline | Primitive | Repeated |
+|---:|---:|---:|---:|
+| 1–2 | 0 | 0 | 0 |
+| 3 | 2 | 2 | 0 |
+| 4 | 2 | 2 | 0 |
+| 5 | 10 | 10 | 0 |
+| 6 | 16 | 14 | 2 |
+| 7 | 45 | 45 | 0 |
+| 8 | 82 | 80 | 2 |
+| Total | 157 | 153 | 4 |
+
+The shortest exact period of the spelling gives the primitive root. For example, `LRLLRL` is `LRL` twice. At each cell both words give the same turn on each successive departure, so the head paths agree from blank. Colour labels can differ. Changing the starting phase can change the path. No word is rotated, complemented or removed to form a shorter list.
+
+## Read one row
+
+* `id` is a permanent identifier such as `OP-01/LRL`. The literal `rule`, `length`, `primitive_root` and `copies` specify the word exactly. Every short start has one north-facing head at the origin of a blank, unbounded square lattice.
+* `baseline_status` comes from [baseline.csv](baseline.csv), the rule and status columns of the pinned ledger through length eight in their original order. `current_status`, `claim_id` and `coverage_url` lead to the present [ledger](../coverage/rules.csv) and [claims](../claims.csv). A subsequently settled entry stays in this list. An exclusion answers only the translating-highway question.
+* `field_label`, `field_moves` and `field_stop` are the literal row’s **final**, **moves** and **stop** fields from the [original short sweep](https://github.com/lcww1/turmite-field-atlas/blob/aea991f3d66e16c445067059428533c0f7121cac/data/short-sweep/rules.csv). [field-sweep.csv](field-sweep.csv) is a byte-for-byte copy. Its empirical labels describe a finite observation. Four repeated spellings have no original sweep row.
+* `followup_outcome` and `followup_moves` select the largest physical stop recorded for that exact word among [observations](../sweep/observations.csv), [follow-ups](../sweep/follow-up.csv) and [replication](../sweep/replication.csv). `followup_file` is relative to the repository root. `field_line` and `followup_line` count the header as line 1. A blank means no applicable row.
+* The site-limited stop of `LRLRLRRL` remains distinct from its [separate continuation](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/replication/#limit). For historical replays, extended-period windows, different detector limits and other stops, follow the coverage link. Never add clocks from independent runs or infer a universal onset bound from a stop.
+
+## Update and verify
+
+Use Python 3.12 or newer in the repository root. The two frozen inputs are hash-checked. No network or simulation is needed. After a coverage change, regenerate the coverage and claims first. Edit [problems.json](problems.json) to update a mathematical question with its review date, scope, evidence and resolution condition. Keep IDs stable and add links to resolutions.
+
+```sh
+python3 -B tools/build_problems.py
+python3 -B tools/build_problems.py --check
+python3 -B tools/test_problems.py
+python3 -B tools/check_navigation.py
+```
+
+The builder produces [short-rules.csv](short-rules.csv), [OPEN_PROBLEMS.md](../../OPEN_PROBLEMS.md) and [open-problems.html](../../open-problems.html). For a separate browser check, run `python3 tools/test_pages.py` with Playwright and Chrome installed. The tests use local files and a temporary browser profile.

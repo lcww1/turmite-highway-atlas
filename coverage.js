@@ -11,6 +11,10 @@ let page = 0;
 let browseVersion = 0;
 let lookupVersion = 0;
 const pageSize = 24;
+const updatePager = pageJump(index => {
+    page = index;
+    browse(true);
+});
 
 function coverageChunk(length, rows) {
     groups.set(length, rows);
@@ -50,14 +54,16 @@ function option(value, label) {
     return o;
 }
 
-async function browse() {
+async function browse(jumped = false) {
     const version = ++browseVersion;
     const length = Number(get("length").value);
     const status = get("status").value;
+    if (!groups.has(length)) updatePager(0, 0);
     try {
         const rows = await loadLength(length);
         if (version !== browseVersion) return;
         const matches = status ? rows.filter(row => row[statusColumn] === status) : rows;
+        page = updatePager(page, Math.ceil(matches.length / pageSize));
         const start = page * pageSize;
         const shown = matches.slice(start, start + pageSize);
         get("results-count").textContent = matches.length
@@ -65,13 +71,15 @@ async function browse() {
             : "No rules at this length have the selected evidence.";
         get("results").replaceChildren(...shown.map(row => element("li",
             link("#" + row[0], row[0]), element("small", coverageLabels[row[statusColumn]]))));
-        get("back").disabled = page === 0;
-        get("next").disabled = start + shown.length >= matches.length;
+        if (jumped) {
+            get("results-count").focus({preventScroll: true});
+            get("results-count").scrollIntoView({behavior: "instant", block: "start"});
+        }
     } catch (error) {
         if (version !== browseVersion) return;
         get("results").replaceChildren();
         get("results-count").textContent = error.message + " The full CSV is available above.";
-        get("back").disabled = get("next").disabled = true;
+        updatePager(0, 0);
     }
 }
 
@@ -86,6 +94,8 @@ function renderRecord(r) {
         record.append(element("p", (r.status === "report" ? "Reported period " : "Period ")
             + fmt(r.period) + " moves" + drift + "."));
     }
+    if (r.status === "finite" && r.rule.length <= 8)
+        cite(link("open-problems.html#" + r.rule, "Find this spelling in the short-rule register"));
     if (r.status === "atlas") cite(link("index.html#" + r.rule, "Illustrated atlas record and exact onsets"));
     if (r.roster_line) cite(link("https://github.com/lcww1/turmite-highway-atlas/tree/main/data/coverage/proofs", "Source tables and verification scope"),
         " · ", link("https://github.com/lcww1/turmite-lean/tree/e9352f3a74b5a93beb9fddc16df1a159bd3a9af3/studies/coverage", "Selected Lean proofs"));
@@ -237,8 +247,6 @@ get("length").value = 8;
 get("status").append(option("", "All evidence"));
 for (const [key, label] of Object.entries(coverageLabels)) get("status").append(option(key, label));
 for (const id of ["length", "status"]) get(id).addEventListener("change", () => { page = 0; browse(); });
-get("back").addEventListener("click", () => { --page; browse(); });
-get("next").addEventListener("click", () => { ++page; browse(); });
 get("rule-form").addEventListener("submit", event => {
     event.preventDefault();
     const word = get("word").value.trim().toUpperCase();

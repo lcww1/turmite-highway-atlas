@@ -1,0 +1,174 @@
+"""Regenerate the open-problem register without changing the frozen cohort."""
+import argparse
+from collections import Counter
+from hashlib import sha256
+from html import escape
+import json
+import re
+
+from atlas_navigation import ROOT, mast, foot
+from build_coverage import primitive, csv_text
+from coverage_summary import POSITIVE, read
+from page_jump import insert_controls
+
+DATA = ROOT / "data/open-problems"
+SITE = "https://lcww1.github.io/turmite-highway-atlas/"
+FROZEN = {
+    "baseline.csv": "10723e70068810fc7b42bc36e4896146d5b7796a92efc10d6f46faa4e46dcc4d",
+    "field-sweep.csv": "ba46910385d62b174cdbd592ec1db65ba674ea59b567a06f0404e38b7023793a",
+}
+FIELDS = """id rule length primitive_root copies baseline_status current_status field_label
+field_moves field_stop field_line followup_outcome followup_moves followup_file followup_line
+coverage_url claim_id""".split()
+
+
+def require(ok, detail):
+    if not ok:
+        raise ValueError(detail)
+
+
+def index(rows):
+    by_word = {r["rule"]: r for r in rows}
+    require(len(rows) == len(by_word), "Repeated rule")
+    return by_word
+
+
+def short_rules():
+    for name, digest in FROZEN.items():
+        require(sha256((DATA / name).read_bytes()).hexdigest() == digest, f"Frozen input changed: {name}")
+    baseline = index(read(DATA / "baseline.csv"))
+    live = index([r for r in read("data/coverage/rules.csv") if int(r["length"]) <= 8])
+    require(baseline.keys() == live.keys() and len(live) == 255, "Missing short literal")
+    original = {w for w in baseline if baseline[w]["status"] == "finite"}
+    require(len(original) == 157 and len({primitive(w) for w in original}) == 153, "Cohort mismatch")
+    require(all(r["status"] not in {"report", "finite"} or w in original for w, r in live.items()),
+            "A newly open word is outside the frozen cohort. Review the changed classification.")
+    sweep = index([dict(r, line=i) for i, r in enumerate(read(DATA / "field-sweep.csv"), 2)])
+    require(set(sweep) == {primitive(w) for w in baseline}, "Field sweep must cover the primitive words")
+    follow = {}
+    for file in ("observations", "follow-up", "replication"):
+        path = f"data/sweep/{file}.csv"
+        for i, r in enumerate(read(path), 2):
+            w = r["rule"]
+            if w in original and int(r["moves"]) > int(follow.get(w, {}).get("moves", 0)):
+                follow[w] = dict(r, file=path, line=i)
+    result = []
+    for w in sorted(original, key=lambda word: (len(word), word)):
+        root = primitive(w)
+        field, later = sweep.get(w, {}), follow.get(w, {})
+        status = live[w]["status"]
+        obs = "highway" if status in POSITIVE else "excluded" if status == "excluded" else "inventory"
+        result.append(dict(
+            id="OP-01/" + w, rule=w, length=len(w), primitive_root=root, copies=len(w) // len(root),
+            baseline_status=baseline[w]["status"], current_status=status,
+            field_label=field.get("final", ""), field_moves=field.get("moves", ""),
+            field_stop=field.get("stop", ""), field_line=field.get("line", ""),
+            followup_outcome=later.get("outcome", ""), followup_moves=later.get("moves", ""),
+            followup_file=later.get("file", ""), followup_line=later.get("line", ""),
+            coverage_url=SITE + "coverage.html#" + w, claim_id=f"{w}/{obs}"))
+    return result, Counter(r["status"] for r in live.values())
+
+
+def section(p):
+    sources = " · ".join(f'<a href="{escape(s["href"])}">{escape(s["label"])}</a>' for s in p["sources"])
+    return f'''<details class="question" id="{p['id']}">
+<summary><span class="number">{p['id']}</span><span>{escape(p['question'])}</span></summary>
+<div><p class="meta">{escape(p['topic'])} · {escape(p['status'])} · Reviewed {p['reviewed']} · <a href="#{p['id']}">Permalink</a></p>
+<p>{escape(p['scope'])}</p><p><strong>What is known.</strong> {escape(p['known'])}</p>
+<p><strong>What would settle it.</strong> {escape(p['resolve'])}</p><p>{sources}</p></div></details>'''
+
+
+def row_html(r):
+    w, root = r["rule"], r["primitive_root"]
+    root_link = f'<a href="#{root}">{root}</a> × {r["copies"]}' if root != w else root
+    obs = r["field_label"] or "none"
+    label = r["field_label"].capitalize() or "—"
+    moves = f'{int(r["field_moves"]):,}' if r["field_moves"] else "—"
+    further = "—"
+    if r["followup_moves"]:
+        stop = " · site limit" if r["followup_outcome"] == "site limit" else ""
+        further = f'<a href="{r["followup_file"]}">{int(r["followup_moves"]):,}</a>{stop}'
+    resolved = r["current_status"] not in ("finite", "report")
+    state = "" if not resolved else ("Excluded" if r["current_status"] == "excluded" else "Highway")
+    return f'''<tr id="{w}" data-label="{escape(obs)}" data-copies="{r['copies']}" data-state="{'settled' if resolved else 'open'}">
+<th scope="row"><a href="coverage.html#{w}">{w}</a>{' · ' + state if state else ''}</th>
+<td data-title="Root">{root_link}</td><td data-title="Original observation">{escape(label)}</td>
+<td data-title="Original moves">{moves}</td><td data-title="Follow-up moves">{further}</td></tr>'''
+
+
+def chart(counts):
+    groups = [("Highways", sum(counts[k] for k in POSITIVE)), ("Excluded", counts["excluded"]),
+              ("Open", counts["finite"] + counts["report"])]
+    total = sum(counts.values())
+    require(sum(v for _, v in groups) == total, "Unknown ledger status")
+    bars = "".join(f'<span style="flex:{v}"></span>' for _, v in groups)
+    legend = "".join(f"<li><b>{v}</b> {key}</li>" for key, v in groups)
+    return f'''<figure class="distribution"><figcaption>{total} L-first words through eight letters</figcaption>
+<div class="bar" aria-hidden="true">{bars}</div><ul>{legend}</ul>
+<a href="coverage.html#by-length">All lengths and evidence types →</a></figure>'''
+
+
+def markdown(problems, rows, summary):
+    lines = ["# Open problems", "", f"[Interactive register]({SITE}open-problems.html) · "
+             "[Short-rule CSV](data/open-problems/short-rules.csv) · "
+             "[Questions and references](data/open-problems/problems.json) · "
+             "[Data and update policy](data/open-problems/)", "",
+             summary, "", "These questions are open in the cited research at the dates shown. "
+             "A finite observation describes a particular run.", ""]
+    for p in problems:
+        lines.extend([f"## {p['id']} · {p['question']}", "",
+                      f"**{p['status']}** · Reviewed {p['reviewed']} · [Permalink]({SITE}open-problems.html#{p['id']})", "",
+                      p["scope"], "", p["known"], "", p["resolve"], "",
+                      " · ".join(f'[{s["label"]}]({s["href"]})' for s in p["sources"]), ""])
+    lines.extend(["## Short rules", "", "Select a word to inspect the live coverage record. "
+                  "The four exact repetitions retain their own initial phases and literal lengths. "
+                  "The [CSV](data/open-problems/short-rules.csv) gives the primitive roots and observed clocks.", ""])
+    for n in sorted({r["length"] for r in rows}):
+        group = [r for r in rows if r["length"] == n]
+        lines += [f"### {n} letters · {len(group)} original words", "",
+                  " · ".join(f'[{r["rule"]}]({r["coverage_url"]})' for r in group), ""]
+    lines.extend(["[How to record progress](" + SITE + "open-problems.html#evidence)", ""])
+    return "\n".join(lines)
+
+
+def products():
+    rows, counts = short_rules()
+    problems = json.loads((DATA / "problems.json").read_text())
+    ids = {p["id"] for p in problems}
+    require(len(ids) == len(problems) and "OP-01" in ids and all(re.fullmatch(r"OP-\d+", x) for x in ids),
+            "Expected unique, stable problem identifiers")
+    active = [r for r in rows if r["current_status"] in ("finite", "report")]
+    formed = len({r["primitive_root"] for r in rows})
+    summary = f"The {len(rows)} spellings in the original register represent {formed} primitive roots."
+    if len(active) != len(rows):
+        summary += f" Of these, {len(active)} remain open in the current ledger."
+    lengths = Counter(r["length"] for r in rows)
+    choices = [(0, len(rows)), *sorted(lengths.items())]
+    buttons = "".join(f'<button type="button" data-length="{n}" aria-pressed="{str(n == 0).lower()}">'
+                      f'{n or "All"} <span>({v})</span></button>' for n, v in choices)
+    labels = sorted({r["field_label"] for r in rows if r["field_label"]})
+    options = "".join(f'<option value="{escape(k)}">{escape(k.capitalize())}</option>' for k in labels)
+    body = (ROOT / "tools/open-problems-template.html").read_text()
+    values = {"MAST": mast("Open problems"), "FOOT": foot(), "DATE": (ROOT / "data/coverage/edition-date.txt").read_text().strip(),
+              "BREAKDOWN": chart(counts), "SUMMARY": summary, "LABELS": options, "LENGTHS": buttons,
+              "ROWS": "\n".join(map(row_html, rows)), "QUESTIONS": "\n".join(map(section, problems))}
+    for key, value in values.items():
+        marker = "<!-- " + key + " -->"
+        require(body.count(marker) == 1, key)
+        body = body.replace(marker, value)
+    return {"data/open-problems/short-rules.csv": csv_text(FIELDS, rows),
+            "open-problems.html": insert_controls(body),
+            "OPEN_PROBLEMS.md": markdown(problems, rows, summary)}
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true")
+    args = parser.parse_args()
+    for name, content in products().items():
+        target = ROOT / name
+        if args.check:
+            require(target.read_bytes() == content.encode(), "Stale register file " + name)
+        else:
+            target.write_bytes(content.encode())
+    print("Verified open questions and the 157-word cohort.")

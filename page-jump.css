@@ -1,0 +1,62 @@
+/* Shared by the rule catalogue, coverage explorer and open-problem register. */
+.page-jump:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    margin: 16px 0;
+    font: 15px/1.4 "Helvetica Neue", Arial, sans-serif;
+    font-variant-numeric: tabular-nums;
+    color: #214a49;
+}
+.page-jump [role=status] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+.page-jump .jump-field, .page-jump .jump-field label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-direction: row;
+    font-size: inherit;
+}
+.page-jump .jump-field { margin-inline: 6px; }
+.page-jump .jump-field input, .page-jump button {
+    height: 40px;
+    border: 1px solid #8ea79f;
+    border-radius: 5px;
+    padding: 6px 13px;
+    font: inherit;
+    background: #fffef9;
+    margin: 0;
+}
+.page-jump .jump-field input {
+    width: 5em;
+    padding: 4px;
+    text-align: center;
+    font-size: 16px;
+    background: white;
+    color: #163d3e;
+    font-weight: 600;
+}
+.page-jump button[type=submit] { background: #14555a; color: white; border-color: #14555a; }
+.page-jump button:not(:disabled):hover { background: #093b3c; color: white; }
+.page-jump [aria-invalid=true] { border-color: #a33e17; }
+.page-jump [role=alert]:not(:empty) { flex: 0 0 100%; text-align: end; color: #963416; }
+.page-jump [role=alert]:empty { display: none; }
+@media (max-width: 535px) {
+    .page-jump:not([hidden]) { display: grid; grid-template-columns: 1fr 1fr; }
+    .page-jump .jump-field { grid-area: 1 / 1 / 2 / 3; margin: 0; justify-content: center; }
+    .page-jump button, .page-jump .jump-field input { height: 44px; }
+    .page-jump [role=alert] { grid-column: 1 / -1; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.sort-row label { white-space: nowrap; }
+.sort-row label select { width: auto; }
+#count, #total, #results-count { scroll-margin-top: 12px; }
+:where(#count, #total, #results-count):focus { outline-offset: 4px; }

@@ -53,11 +53,13 @@ diff -u data/traces/LLRLLR.csv period.csv
 
 ## Regenerate and check the release
 
-Use Python 3.12 or later. Update `data/coverage/edition-date.txt` when the inventory changes. Run the two builders without `--check` to regenerate. The coverage builder updates the landing pages and [summary](data/coverage/summary.json). The claims builder owns the marked evidence section in every rule card. The following checks leave the checkout unchanged.
+Use Python 3.12 or later. Update `data/coverage/edition-date.txt` when the inventory changes. Run the three builders without `--check` to regenerate. The coverage builder updates the landing pages and [summary](data/coverage/summary.json). The claims builder owns the marked evidence section in every rule card. The [open-problem register](data/open-problems/) pairs its fixed cohort with current classifications and source clocks. The following checks leave the checkout unchanged.
 
 ```sh
 python3 -B tools/build_coverage.py --check
 python3 -B tools/build_claims.py --check
+python3 -B tools/build_problems.py --check
+python3 -B tools/test_problems.py
 python3 -B tools/verify_exclusions.py
 python3 -B tools/verify.py
 python3 -B tools/check_navigation.py

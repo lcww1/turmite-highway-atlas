@@ -5,13 +5,14 @@
 <title>Turmite Highway Atlas</title>
 <meta name="description" content="Which turning rules lead to a path that repeats forever? Explore proved turmite highways, their geometry, and the evidence for every L-first rule through 16 letters.">
 <link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="navigation.css"><link rel="stylesheet" href="discovery.css">
-<script defer src="example.js"></script><script defer src="data/atlas.js?v=35"></script><script defer src="data/shape-map.js?v=34"></script><script defer src="atlas.js?v=37"></script>
+<link rel="stylesheet" href="page-jump.css">
+<script defer src="page-jump.js"></script><script defer src="example.js"></script><script defer src="data/atlas.js?v=35"></script><script defer src="data/shape-map.js?v=34"></script><script defer src="atlas.js?v=38"></script>
 </head>
 <body>
 <!-- mast --><a class="skip-atlas" href="#main">Skip to content</a>
 <header class="atlas-head"><div class="mast-inner">
 <a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
-<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="studies.html">Studies</a><a href="guide.html">Guide</a></nav></div></header><!-- /mast -->
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="open-problems.html">Open problems</a><a href="studies.html">Studies</a><a href="guide.html">Guide</a></nav></div></header><!-- /mast -->
 <main id="main" class="wrap home">
 <section class="welcome" aria-labelledby="opening">
 <div class="mission">
@@ -20,7 +21,7 @@
 <p>A turmite turns, changes the colour beneath it and takes one step. On a highway its path repeats forever with a fixed nonzero shift.</p>
 <p>How many walks can draw the same stripe? <a href="period812.html">Explore 280 turn orders</a> with a period of 812 moves on one 24-edge drawing. Each occurs from blank at every rule length from 192 onwards.</p>
 <div class="actions"><a class="primary" href="#catalogue">Browse rules ↓</a><a href="guide.html">Read a record →</a></div>
-<p><a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/VERIFICATION.md">Verify a result</a> · <a href="data/coverage/rules.csv" download>Download the ledger</a> · <a href="coverage.html#browse-rules">Find open cases</a></p></div>
+<p><a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/VERIFICATION.md">Verify a result</a> · <a href="data/coverage/rules.csv" download>Download the ledger</a> · <a href="open-problems.html">Open problems</a></p></div>
 </div>
 <figure class="demo">
 <div class="plot">
@@ -105,11 +106,26 @@
 <p class="results-note">All <a href="?view=determinations#catalogue">29 apparently novel rule determinations</a> have an earlier drawing. <a href="?view=traversals#catalogue">Twelve of their ordered traversals</a> still appear new in the reviewed sources.</p>
 <p class="filter-note">A drawing records which lattice edges the highway covers. A traversal also records the order of moves. <a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SHAPES.md">See the shape comparisons</a>.</p>
 <div class="controls"><label>Rule determination<select id="priority"><option value="">All determinations</option><option>Apparently novel</option><option>Previously reported</option><option>Previously reported family</option><option>Repetition of a reported rule</option><option>Earlier escape flag</option></select></label><label>Drawing<select id="shape-filter"><option value="">All drawings</option><option>Earlier footprint</option><option>In v1.21.0 · priority open</option><option>In v1.24.0 · priority open</option><option>Apparently new footprint</option><option>Earlier rule report</option><option>Unassessed</option></select></label><label>Traversal<select id="traversal-filter"><option value="">All traversals</option><option>Earlier traversal</option><option>Archived in v1.21.0</option><option>Archived in v1.24.0</option><option>First archived here in reviewed sources</option><option>Apparently new traversal</option><option>Earlier rule report</option><option>Unassessed</option></select></label></div></details>
-<div class="sort-row"><label>Sort by<select id="order"><option value="late">Latest onset first</option><option value="early">Earliest onset first</option><option value="period">Longest period first</option><option value="word">Word length, then A–Z</option></select></label><p id="count" class="count" aria-live="polite"></p></div>
+<div class="sort-row"><label>Sort by<select id="order"><option value="late">Latest onset first</option><option value="early">Earliest onset first</option><option value="period">Longest period first</option><option value="word">Word length, then A–Z</option></select></label><p id="count" tabindex="-1" class="count" aria-live="polite"></p></div>
 <p id="later-record" hidden></p>
 
+<!-- pager-top -->
+<form class="page-jump" data-page-jump aria-label="Page controls above results" novalidate hidden>
+<button type="button" id="top-previous" data-step="-1">← Previous</button>
+<div class="jump-field"><label>Page <input type="number" min="1" step="1" inputmode="numeric" required autocomplete="off" aria-describedby="top-page-limit top-page-error"></label>
+<span id="top-page-limit">of <span data-pages></span></span><button type="submit">Go</button></div>
+<button type="button" id="top-next" data-step="1">Next →</button>
+<span id="top-page" role="status"></span><span id="top-page-error" role="alert"></span></form>
+<!-- /pager-top -->
 <div class="scroller" tabindex="0" role="region" aria-label="Illustrated rules"><table><thead><tr><th>Rule</th><th>Path onset</th><th>Period</th><th>Drift (E, N)</th><th>Rule determination</th><th>Drawing</th><th>Traversal</th></tr></thead><tbody id="list"></tbody></table></div>
-<div class="pager"><button id="previous" type="button">← Previous</button><span id="page"></span><button id="next" type="button">Next →</button></div>
+<!-- pager-bottom -->
+<form class="page-jump" data-page-jump aria-label="Page controls below results" novalidate hidden>
+<button type="button" id="previous" data-step="-1">← Previous</button>
+<div class="jump-field"><label>Page <input type="number" min="1" step="1" inputmode="numeric" required autocomplete="off" aria-describedby="page-limit page-error"></label>
+<span id="page-limit">of <span data-pages></span></span><button type="submit">Go</button></div>
+<button type="button" id="next" data-step="1">Next →</button>
+<span id="page" role="status"></span><span id="page-error" role="alert"></span></form>
+<!-- /pager-bottom -->
 </section>
 
 </main><!-- foot --><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>

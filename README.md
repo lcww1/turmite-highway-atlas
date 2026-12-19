@@ -2,7 +2,7 @@
 
 How many ways can an ant trace the same drawing? In [one family](FAMILY24.md) the drawing has 24 edges per spatial repeat, and [280 different turn orders](PERIOD812.md) have least period 812. Choose any of those orders and any length of at least 192 letters. A primitive rule of that length reaches it from a blank grid. The smallest common length is open.
 
-**[Check a rule](#check-a-rule) · [Download the ledger](data/coverage/rules.csv) · [Explore the drawings](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Browse studies](https://lcww1.github.io/turmite-highway-atlas/studies.html)**
+**[Open problems](OPEN_PROBLEMS.md) · [Check a rule](#check-a-rule) · [Download the ledger](data/coverage/rules.csv) · [Explore the drawings](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Browse studies](https://lcww1.github.io/turmite-highway-atlas/studies.html)**
 
 ## Check a rule
 
@@ -36,6 +36,12 @@ The highway total includes 3,994 illustrated rules, 309 external certificates, 4
 <!-- /coverage-summary -->
 
 [Look up a word](https://lcww1.github.io/turmite-highway-atlas/coverage.html) · [Counts by length](data/coverage/by-length.csv) · [Summary JSON](data/coverage/summary.json) · [Search limits](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html)
+
+## Open problems
+
+[Explore unresolved rules](https://lcww1.github.io/turmite-highway-atlas/open-problems.html) · [Problem statements](OPEN_PROBLEMS.md) · [Download the short-rule register](data/open-problems/short-rules.csv)
+
+The 18 December 2026 cohort contains 157 unresolved literal starts through eight letters, representing 153 primitive roots. Each spelling has a permanent ID and a link to its current coverage record. The register also tracks open questions about growth, reachability and least periods.
 
 ## What does each proof cover?
 

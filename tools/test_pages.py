@@ -1,0 +1,152 @@
+"""Browser regression tests. Requires Playwright and Chrome. No server or network needed."""
+from pathlib import Path
+import unittest
+
+from playwright.sync_api import expect, sync_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class AtlasPages(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.pw = sync_playwright().start()
+        cls.browser = cls.pw.chromium.launch(channel="chrome", headless=True)
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.browser.close()
+        cls.pw.stop()
+
+    def setUp(self):
+        self.page = self.browser.new_page(reduced_motion="reduce")
+        self.errors = []
+        self.page.on("pageerror", lambda e: self.errors.append(str(e)))
+        self.page.set_default_timeout(10000)
+
+    def tearDown(self):
+        self.page.close()
+        self.assertFalse(self.errors)
+
+    def load(self, view):
+        self.page.goto(ROOT.as_uri() + "/" + view)
+        self.forms = self.page.locator("[data-page-jump]")
+        expect(self.forms).to_have_count(2)
+        expect(self.forms.first).to_be_visible()
+
+    def jump(self, number, bottom=False):
+        form = self.forms.last if bottom else self.forms.first
+        field = form.locator("input")
+        field.fill(str(number))
+        if bottom:
+            form.locator("button[type=submit]").click()
+        else:
+            field.press("Enter")
+
+    def check_page(self, n, last):
+        for form in (self.forms.first, self.forms.last):
+            expect(form.locator("input")).to_have_value(str(n))
+            expect(form.locator("input")).to_have_attribute("max", str(last))
+            expect(form.locator("[role=status]")).to_have_text(f"Page {n} of {last}")
+            self.assertEqual(form.locator("[data-step='-1']").is_disabled(), n == 1)
+            self.assertEqual(form.locator("[data-step='1']").is_disabled(), n == last)
+
+    def test_catalogue(self):
+        self.load("index.html#catalogue")
+        self.check_page(1, 167)
+        self.jump(167)
+        self.check_page(167, 167)
+        expect(self.page.locator("#list tr")).to_have_count(10)
+        self.jump(54, bottom=True)
+        self.check_page(54, 167)
+        self.page.locator("#previous").click()
+        self.check_page(53, 167)
+        self.page.locator("#top-next").click()
+        self.check_page(54, 167)
+        self.page.locator("#order").select_option("word")
+        self.check_page(1, 167)
+        self.page.locator("#search").fill("X")
+        expect(self.forms.first).to_be_hidden()
+        self.page.locator("#search").fill("LLRLLR")
+        self.assertEqual(self.forms.first.locator("input").input_value(), "1")
+        self.page.locator("#search").press("Enter")
+        expect(self.page.locator("#rule-name")).to_have_text("LLRLLR")
+
+    def test_limits(self):
+        self.load("coverage.html#browse-rules")
+        self.check_page(1, 6)
+        self.page.locator("#length").select_option("16")
+        self.check_page(1, 1366)
+        self.jump(1366, bottom=True)
+        self.check_page(1366, 1366)
+        expect(self.page.locator("#results-count")).to_contain_text("32,761–32,768")
+        for bad in ("", "0", "-1", "1.5", "1367"):
+            self.jump(bad)
+            expect(self.forms.first.locator("[role=alert]")).to_contain_text("1366")
+            expect(self.page.locator("#results-count")).to_contain_text("32,761–32,768")
+        self.jump(28)
+        self.check_page(28, 1366)
+        self.page.locator("#status").select_option("finite")
+        self.check_page(1, 1116)
+        self.jump(1116)
+        expect(self.page.locator("#results li")).to_have_count(6)
+        self.page.locator("#status").select_option("report")
+        expect(self.forms.first).to_be_hidden()
+        self.page.locator("#status").select_option("")
+        self.page.locator("#length").select_option("1")
+        self.check_page(1, 1)
+        expect(self.forms.first.locator("input")).to_be_disabled()
+
+    def test_register(self):
+        self.load("open-problems.html")
+        self.check_page(1, 7)
+        self.jump(7, bottom=True)
+        self.check_page(7, 7)
+        expect(self.page.locator("tbody tr:visible")).to_have_count(13)
+        self.page.locator("[data-length='8']").click()
+        self.check_page(1, 4)
+        self.jump(4)
+        expect(self.page.locator("tbody tr:visible")).to_have_count(10)
+        self.page.locator("#clear").click()
+        self.page.locator("#spelling").select_option("repeat")
+        self.check_page(1, 1)
+        expect(self.page.locator("tbody tr:visible")).to_have_count(4)
+        self.page.locator("#LRLLRL a[href='#LRL']").click()
+        expect(self.page.locator("#LRL")).to_be_visible()
+        self.check_page(1, 7)
+        self.page.locator("#query").fill("lrllrlrlxxxx")
+        expect(self.forms.first).to_be_hidden()
+        self.page.locator("#clear").click()
+        self.page.locator("#label").select_option("square")
+        expect(self.page.locator("tbody tr:visible")).to_have_count(16)
+        self.load("open-problems.html#OP-05")
+        expect(self.page.locator("#OP-05")).to_have_attribute("open", "")
+        self.load("coverage.html#LRLRLRRL")
+        self.page.locator("a[href='open-problems.html#LRLRLRRL']").click()
+        expect(self.page.locator("#LRLRLRRL")).to_be_visible()
+        self.page.locator("#LRLRLRRL th a").click()
+        expect(self.page.locator("#record h3")).to_have_text("LRLRLRRL")
+
+    def test_mobile(self):
+        for view in ("index.html#catalogue", "coverage.html#browse-rules", "open-problems.html"):
+            self.load(view)
+            for width in (320, 375, 480, 768, 960):
+                self.page.set_viewport_size({"width": width, "height": 840})
+                self.assertTrue(self.page.evaluate("document.body.scrollWidth <= innerWidth"), (view, width))
+            self.page.set_viewport_size({"width": 375, "height": 840})
+            self.jump(3, bottom=True)
+            expect(self.forms.first.locator("input")).to_have_value("3")
+            expect(self.forms.first).to_be_in_viewport()
+
+    def test_static(self):
+        page = self.browser.new_page(java_script_enabled=False)
+        try:
+            page.goto((ROOT / "open-problems.html").as_uri())
+            expect(page.locator("tbody tr:visible")).to_have_count(157)
+            expect(page.locator("[data-page-jump]").first).to_be_hidden()
+        finally:
+            page.close()
+
+
+if __name__ == "__main__":
+    unittest.main()

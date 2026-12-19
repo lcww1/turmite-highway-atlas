@@ -5,7 +5,8 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/lcww1/turmite-highway-atlas"
 NAV = (("Rules", "index.html#catalogue"), ("Drawings", "shapes.html"),
-       ("Coverage", "coverage.html"), ("Studies", "studies.html"), ("Guide", "guide.html"))
+       ("Coverage", "coverage.html"), ("Open problems", "open-problems.html"),
+       ("Studies", "studies.html"), ("Guide", "guide.html"))
 
 
 def mast(section, depth=""):

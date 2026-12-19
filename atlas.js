@@ -8,6 +8,12 @@ const sourceRepo = "https://github.com/lcww1/turmite-highway-atlas/blob/main/";
 const featured = "LLRLLLLRLLRLLRRR";
 const perPage = 24;
 let page = 0;
+const updatePager = pageJump(index => {
+    page = index;
+    renderList();
+    el("count").focus({preventScroll: true});
+    el("count").scrollIntoView({behavior: "instant", block: "start"});
+});
 let selected = "";
 function link(url,label) {
     const a=document.createElement("a");
@@ -132,7 +138,7 @@ function renderList() {
         return diff || a.rule.length-b.rule.length || a.rule.localeCompare(b.rule);
     });
     const pages=Math.ceil(filtered.length/perPage);
-    page=Math.min(page,Math.max(0,pages-1));
+    page=updatePager(page,pages);
     const visible=filtered.slice(page*perPage,(page+1)*perPage);
     el("count").textContent=!filtered.length && !later.hidden ? "No exact plate in this catalogue." : filtered.length ? fmt(filtered.length)+(filtered.length===1?" matching rule":" matching rules") : "No matching rules. Try a shorter word or another assessment.";
     el("list").replaceChildren(...visible.map(r=>{
@@ -146,9 +152,6 @@ function renderList() {
             tr.insertCell().textContent=value;
         return tr;
     }));
-    el("page").textContent=pages ? "Page "+(page+1)+" of "+pages : "";
-    el("previous").disabled=page===0;
-    el("next").disabled=page+1>=pages;
 }
 function route(scroll) {
     const word=location.hash.slice(1).toUpperCase();
@@ -190,8 +193,6 @@ el("catalogue-search").addEventListener("reset", event => {
 el("search").addEventListener("input", () => {el("search-feedback").textContent="";});
 for(const id of ["search","order","priority","shape-filter","traversal-filter"])
     el(id).addEventListener(id==="search"?"input":"change",()=>{page=0;renderList();});
-el("previous").addEventListener("click",()=>{page--;renderList();el("catalogue").scrollIntoView();});
-el("next").addEventListener("click",()=>{page++;renderList();el("catalogue").scrollIntoView();});
 window.addEventListener("hashchange",()=>route(true));
 const initialView=new URLSearchParams(location.search).get("view");
 if (["determinations","traversals","footprints"].includes(initialView)) {

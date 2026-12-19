@@ -21,9 +21,22 @@ jobs:
       - name: Check published counts, evidence, claims and links
         run: |
           python3 tools/build_coverage.py --check
+          python3 tools/build_problems.py --check
+          python3 tools/test_problems.py
           python3 tools/build_claims.py --check
           python3 tools/verify_exclusions.py
           python3 tools/test_evidence.py
           python3 tools/verify.py
           python3 tools/check_navigation.py
           git diff --exit-code
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Check page jumps, filters and direct links in Chrome
+        run: |
+          python3 -m pip install playwright==1.66.1
+          python3 -B tools/test_pages.py

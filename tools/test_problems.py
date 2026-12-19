@@ -1,0 +1,80 @@
+"""Check the historical register against the live evidence without any network access."""
+import csv
+import json
+import unittest
+from collections import Counter
+from itertools import product
+
+from build_problems import DATA, ROOT, read
+
+
+class RegisterTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.words = read(DATA / "short-rules.csv")
+        cls.lookup = {r["rule"]: r for r in cls.words}
+
+    def test_exact_cohort(self):
+        universe = {"L" + "".join(s) for n in range(8) for s in product("LR", repeat=n)}
+        base = read(DATA / "baseline.csv")
+        self.assertEqual(len(base), len(universe))
+        self.assertEqual({r["rule"] for r in base}, universe)
+        self.assertEqual(len(self.lookup), len(self.words))
+        self.assertEqual(set(self.lookup), {r["rule"] for r in base if r["status"] == "finite"})
+        self.assertEqual(Counter(map(len, self.lookup)), {3: 2, 4: 2, 5: 10, 6: 16, 7: 45, 8: 82})
+        self.assertEqual({r["rule"] for r in self.words if int(r["copies"]) > 1},
+                         {"LRLLRL", "LRRLRR", "LRLLLRLL", "LRRRLRRR"})
+        self.assertEqual(len({r["primitive_root"] for r in self.words}), 153)
+        for r in self.words:
+            root = r["primitive_root"]
+            self.assertEqual(root * int(r["copies"]), r["rule"])
+            self.assertIn(root, self.lookup)
+            self.assertTrue(all(root != root[:n] * (len(root) // n) for n in range(1, len(root))))
+            self.assertEqual(r["id"], "OP-01/" + r["rule"])
+
+    def test_live_classifications(self):
+        statuses = {r["rule"]: r["status"] for r in read("data/coverage/rules.csv") if int(r["length"]) <= 8}
+        with (ROOT / "data/claims.csv").open() as f:
+            claims = {r["claim_id"]: r["subject"] for r in csv.DictReader(f) if len(r["subject"]) <= 8}
+        for r in self.words:
+            self.assertEqual(claims[r["claim_id"]], r["rule"])
+            self.assertEqual(r["current_status"], statuses[r["rule"]])
+        self.assertEqual({r["rule"] for r in self.words if r["current_status"] == "finite"},
+                         {w for w, status in statuses.items() if status == "finite"})
+        for w in ["LLRR", "LLLLRRRR", "LRRLRLLR"]:
+            self.assertNotIn(w, self.lookup)
+
+    def test_clocks_have_literal_sources(self):
+        original = read(DATA / "field-sweep.csv")
+        studies = {}
+        for r in self.words:
+            if r["field_line"]:
+                f = original[int(r["field_line"]) - 2]
+                self.assertEqual((r["rule"], r["field_label"], r["field_moves"], r["field_stop"]),
+                                 (f["rule"], f["final"], f["moves"], f["stop"]))
+            else:
+                self.assertGreater(int(r["copies"]), 1)
+                self.assertFalse(r["field_moves"] or r["field_label"] or r["field_stop"])
+            if r["followup_file"]:
+                path = r["followup_file"]
+                if path not in studies:
+                    studies[path] = read(path)
+                f = studies[path][int(r["followup_line"]) - 2]
+                self.assertEqual((r["rule"], r["followup_outcome"], r["followup_moves"]),
+                                 (f["rule"], f["outcome"], f["moves"]))
+        self.assertEqual(self.lookup["LRLRLRRL"]["followup_outcome"], "site limit")
+        self.assertEqual(self.lookup["LRLRLRRL"]["followup_moves"], "7967981613824")
+
+    def test_questions(self):
+        problems = json.loads((DATA / "problems.json").read_text())
+        self.assertTrue(all(p["sources"] and p["known"] and p["scope"] and p["resolve"] for p in problems))
+        questions = {p["id"]: p for p in problems}
+        self.assertEqual(len(questions), len(problems))
+        self.assertEqual(len(read("data/single-right/exceptions/pending-low.csv")), 26)
+        self.assertEqual(len(read("data/single-right/exceptions/pending.csv")), 566)
+        for word in {r["word"] for r in read("data/sweep/decisions/timings.csv")}:
+            self.assertIn(word, questions["OP-06"]["scope"])
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open problems · Turmite Highway Atlas</title>
+<meta name="description" content="Look up unresolved short turmite rules. Compare the evidence for open questions about blank walks, growth and highway geometry.">
+<link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="open-problems.css"><link rel="stylesheet" href="page-jump.css">
+<script defer src="page-jump.js"></script><script defer src="open-problems.js"></script>
+</head>
+<body>
+<!-- MAST -->
+<main id="main" class="wrap register">
+<header class="introduction">
+<div><p class="kicker">Coverage as of <!-- DATE --></p>
+<h1>Open problems</h1>
+<p>Which walks eventually repeat with a nonzero shift? Start with the shortest undecided words, or explore the questions behind the proofs.</p>
+<div class="jump-links"><a href="#short-rules">Short rules ↓</a><a href="#questions">Research questions ↓</a><a href="#evidence">Report progress ↓</a></div></div>
+<!-- BREAKDOWN -->
+</header>
+<section id="short-rules" aria-labelledby="short-title">
+<div class="section-title"><h2 id="short-title">Short rules</h2>
+<a class="download" href="data/open-problems/short-rules.csv" download>Download CSV ↓</a></div>
+<p class="summary"><!-- SUMMARY --> Each walk starts at the origin facing north on a blank grid. Select a word for its coverage record and search limits.</p>
+<details class="scope"><summary>What do the labels and clocks mean?</summary>
+<p>“Open” means the reviewed evidence gives neither a highway proof nor an exclusion. A finite stop does not bound the first possible highway. A <em>square</em> or <em>confined</em> observation describes a sampled walk and leaves its eventual behaviour open.</p>
+<p>The two time columns count completed physical moves in separate studies. The first uses the original <a href="data/open-problems/field-sweep.csv">Field Atlas sweep</a>. The second shows the furthest stop in the three linked short-rule follow-ups. The separate continuation of <a href="coverage.html#LRLRLRRL">LRLRLRRL</a> is outside its site-limited trial. A dash means no matching observation in that study.</p>
+<p>The primitive root is the shortest word whose exact repetition gives the spelling. Those repetitions preserve the head path, although their read colours can differ. The original sweep omitted repeated spellings. No clock is copied from the shorter word. Rotations keep separate records.</p>
+<p><a href="coverage-notes.html#search-horizons">Detector windows</a> · <a href="https://github.com/lcww1/turmite-highway-atlas/tree/main/data/open-problems">Methods and data</a></p></details>
+<div id="filters" hidden>
+<div class="filter-row">
+<label>Find a word<input id="query" type="search" autocomplete="off" autocapitalize="characters" placeholder="All or part of a rule" spellcheck="false"></label>
+<label>Spelling<select id="spelling"><option value="">All spellings</option><option value="primitive">Primitive only</option><option value="repeat">Repetitions only</option></select></label>
+<label>Original observation<select id="label"><option value="">All observations</option><!-- LABELS --><option value="none">No direct sample</option></select></label>
+<button id="clear" type="button">Clear filters</button></div>
+<div class="lengths" role="group" aria-label="Filter by rule length"><span>Letters</span><!-- LENGTHS --></div>
+</div>
+<noscript><p>The complete table appears below. Use the browser’s Find command to locate a word.</p></noscript>
+<p id="total" tabindex="-1" role="status"></p>
+<!-- pager-top --><!-- /pager-top -->
+<table class="register-table">
+<caption>Literal starts in the 18 December 2026 register</caption>
+<thead><tr><th scope="col">Literal rule</th><th scope="col">Primitive root</th><th scope="col">Original observation</th><th scope="col">Original moves</th><th scope="col">Follow-up moves</th></tr></thead>
+<tbody>
+<!-- ROWS -->
+</tbody></table>
+<!-- pager-bottom --><!-- /pager-bottom -->
+</section>
+<section id="questions" aria-labelledby="questions-title">
+<div class="section-title"><h2 id="questions-title">Research questions</h2><a href="data/open-problems/problems.json" download>Download JSON ↓</a></div>
+<p class="summary">Each entry states the scope, the strongest result cited here and what would settle the question. “Open” refers to the linked research record at the review date.</p>
+<!-- QUESTIONS -->
+</section>
+<section id="evidence">
+<h2>How to record progress</h2>
+<p>Use the problem ID or the exact word in a <a href="https://github.com/lcww1/turmite-highway-atlas/issues/new?template=research-evidence.md">GitHub issue</a>. Include the starting phase and field, coordinates, headings, physical move count and enough code or data to reproduce the result. For a finite search, specify the detector, period limits, windows and stopping reason.</p>
+<p>To settle a highway case, supply a blank-start entrance, a period and signed drift, and a proof of <a href="guide.html#methods">indefinite propagation</a>. For an exclusion, give an argument covering every eventual translating tail. Identify any computational assumptions and link the exact revision or certificate. The original cohort stays fixed when a case is resolved.</p>
+</section>
+</main>
+<!-- FOOT -->
+</body></html>

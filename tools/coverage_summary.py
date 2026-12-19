@@ -7,6 +7,8 @@ from pathlib import Path
 import re
 from html import escape
 
+from page_jump import insert_controls
+
 ROOT = Path(__file__).resolve().parents[1]
 POSITIVE = ("atlas", "external", "replay", "repetition")
 
@@ -66,7 +68,7 @@ def render(template, values):
 def pages(rows, counts, template):
     stats, values = aggregate(rows, counts)
     result = {"data/coverage/summary.json": json.dumps(stats, indent=2, sort_keys=True) + "\n",
-              "coverage.html": render(template, values)}
+              "coverage.html": insert_controls(render(template, values), "back")}
     prior = stats["prior"]
     n = prior["Apparently novel"]
     headline = f"""
@@ -97,5 +99,7 @@ The highway total includes {stats['atlas']:,} illustrated rules, {stats['externa
         page = (ROOT / name).read_text()
         def replace(m):
             return f'<!-- count {m[1]} -->{values[m[1]]:,}<!-- /count -->'
+        if name == "index.html":
+            page = insert_controls(page)
         result[name] = re.sub(r"<!-- count (\w+) -->.*?<!-- /count -->", replace, page)
     return result

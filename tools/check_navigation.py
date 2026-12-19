@@ -4,7 +4,7 @@ from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
-from atlas_navigation import ROOT, foot, mast, static_pages
+from atlas_navigation import NAV, ROOT, foot, mast, static_pages
 
 
 class Links(HTMLParser):
@@ -68,7 +68,7 @@ def check():
         source = path.read_text()
         assert page.names["h1"] == page.names["main"] == 1, path.name
         assert "main" in page.ids and foot(depth) in source, path.name
-        assert any(mast(section, depth) in source for section in ("", "Drawings", "Coverage", "Studies", "Guide")), path
+        assert any(mast(section, depth) in source for section in ("", *(label for label, _ in NAV))), path
         for raw in page.refs:
             url = urlsplit(raw)
             if url.scheme or url.netloc:
