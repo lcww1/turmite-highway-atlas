@@ -33,7 +33,10 @@ def rows(name):
 def check():
     static_pages(check=True)
     paths = list(ROOT.glob("*.html")) + list((ROOT / "shapes").glob("*.html"))
-    html = {p: Links(p) for p in paths}
+    # Search Console requires this plain-text file at the site root.
+    verification = ROOT / "google7f9b74e475f9af51.html"
+    assert verification.read_bytes() == f"google-site-verification: {verification.name}".encode("ascii")
+    html = {p: Links(p) for p in paths if p != verification}
     rules = rows("highways.csv")
     drawings = rows("shapes.csv")
     totals = rows("coverage/by-length.csv")[-1]
@@ -79,7 +82,7 @@ def check():
                 target /= "index.html"
             if not target.is_file() or (url.fragment and target in html and unquote(url.fragment) not in html[target].ids):
                 broken.add((str(path.relative_to(ROOT)), raw))
-    print(f"Checked {len(paths)} pages and {count:,} local links and assets.")
+    print(f"Checked {len(html)} pages and {count:,} local links and assets.")
     if broken:
         for problem in sorted(broken)[:15]:
             print(*problem)
