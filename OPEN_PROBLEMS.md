@@ -52,7 +52,7 @@ All 714 orders at references five through eleven have blank witnesses. Once an a
 
 Construct a compatible approach for arbitrary n and split, or rule out every possible blank approach to a particular admissible order. Missing a deadline only excludes that search window.
 
-[Reachability criterion](realisation.html) · [Family construction](family24.html) · [Finite search theorem](https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/PERIOD812.md#a-constructive-search-for-any-reference)
+[Reachability criterion](realisation.html) · [Family construction](family24.html) · [Finite search theorem](https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/PERIOD812.md#a-constructive-search-for-any-reference) · [Prepared and blank entrances](sweep-mechanisms.html#entrance)
 
 ## OP-05 · Does LLRR reach new sites in polynomial time?
 
@@ -60,11 +60,11 @@ Construct a compatible approach for arbitrary n and split, or rule out every pos
 
 Let T(m) be the first move by which the blank LLRR walk has visited m distinct sites, counting the starting site. Do constants C and q exist with T(m) ≤ C m^q for all m ≥ 1?
 
-Arbitrarily late returns already exclude a highway. An exponential upper bound is proved. The sharper quadratic target is one possible route to the polynomial question.
+Arbitrarily late returns exclude a highway. An exponential upper bound is proved. All 17 measured doubling intervals through 16,777,215 completed gaps meet two sufficient conditions for a quadratic clock. Their universal validity is open.
 
 Prove a polynomial upper bound for every m, or show that every fixed polynomial bound fails. A failure of one quadratic estimate would leave larger powers open.
 
-[LLRR coverage](coverage.html#LLRR) · [Discovery gaps](sweep-decisions.html#discovery) · [Growth proofs](https://github.com/lcww1/turmite-lean/blob/e9352f3a74b5a93beb9fddc16df1a159bd3a9af3/RESULTS.md#growth-of-the-visited-region)
+[LLRR coverage](coverage.html#LLRR) · [Discovery gaps](sweep-decisions.html#discovery) · [Growth proofs](https://github.com/lcww1/turmite-lean/blob/e9352f3a74b5a93beb9fddc16df1a159bd3a9af3/RESULTS.md#growth-of-the-visited-region) · [Full doubling test](sweep-mechanisms.html#discovery)
 
 ## OP-06 · What happens to the two remaining 21-letter starts?
 
@@ -72,11 +72,11 @@ Prove a polynomial upper bound for every m, or show that every fixed polynomial 
 
 Classify the blank walks of LLRLRRLLLRLLLLLLLLLRL and LLRLRRLLLRLLLLRRLLLRR. These two words lie outside the short-rule ledger.
 
-Of 304 selected starts, 265 have highway certificates and 37 have verified expanding schedules. All 16,751 issued passage-time predictions for the two remaining walks matched through seven billion moves. Another 6,930 intervals had no prediction.
+Of 304 selected starts, 265 have highway certificates and 37 have verified expanding schedules. Between seven and eight billion moves, all 7,510 issued passage times matched. The other 3,109 passages matched their final 1,024 predicted reads. Predicting those reads does not give the full duration.
 
 For each literal word, prove a translating tail or rule one out. A useful intermediate target is a rule for the missing journey on each circuit, checked on new data.
 
-[Timing observations](data/sweep/decisions/timings.csv) · [Edge forecasts](https://github.com/lcww1/turmite-field-atlas/tree/aba673f8d781bb1646cca7c53b756be6e2bac657/data/short-sweep/decisions/edges) · [Follow-up classifications](https://github.com/lcww1/turmite-field-atlas/tree/aba673f8d781bb1646cca7c53b756be6e2bac657/data/short-sweep/decisions/guards)
+[Timing observations](data/sweep/decisions/timings.csv) · [Edge forecasts](https://github.com/lcww1/turmite-field-atlas/tree/aba673f8d781bb1646cca7c53b756be6e2bac657/data/short-sweep/decisions/edges) · [Follow-up classifications](https://github.com/lcww1/turmite-field-atlas/tree/aba673f8d781bb1646cca7c53b756be6e2bac657/data/short-sweep/decisions/guards) · [Eight-billion-step test](sweep-mechanisms.html#edges)
 
 ## OP-07 · Can more than nine arrivals come from the south?
 
@@ -84,11 +84,11 @@ For each literal word, prove a translating tail or rule one out. A useful interm
 
 At reference eleven, use the short phase and the hypotheses of the northbound supply theorem. Count north-facing arrivals at V = (1, −4) up to the prescribed stop at H. Can a compatible blank approach give 12 or 14?
 
-The theorem permits 9, 12 or 14. All 1,179,071 distinct approach records in the reported search gave nine. Many visits just below V need not change this count.
+The theorem permits 9, 12 or 14. All 1,179,071 distinct approach records in the reported search gave nine. Many visits just below V need not change this count. A later local test accepts all 282 selected reference-eleven histories. New high-G constructions still use 36 painted sites farther away.
 
 Give a blank witness satisfying the hypotheses and the larger count, or eliminate both larger counts for all such approaches. Preserve the frame, phase and stop condition.
 
-[Supply diagram](period812.html#supply) · [Exact hypotheses](https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/PERIOD812.md#northbound-supply) · [Lean alternatives](https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/data/family-24/period-812/NorthSupply.lean)
+[Supply diagram](period812.html#supply) · [Exact hypotheses](https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/PERIOD812.md#northbound-supply) · [Lean alternatives](https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/data/family-24/period-812/NorthSupply.lean) · [Local inlet obstruction](sweep-mechanisms.html#entrance)
 
 ## Short rules
 

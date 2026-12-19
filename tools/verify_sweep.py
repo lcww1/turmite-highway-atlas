@@ -245,7 +245,7 @@ def build():
     )
     body = f'''<p class="breadcrumb"><a href="short-proof-index.html">Short highways</a> · <a href="{LIVE}">Field Atlas sweep</a></p>
 <h1>The short-rule sweep</h1>
-<p><a href="#decisions">New results</a> · <a href="#advance">Two nine-letter rules</a> · <a href="#seven">Eight later highways</a> · <a href="#multiplicity">Exponentially many orders</a> · <a href="#squares">Expanding squares</a> · <a href="#entry">384 entry trials</a> · <a href="#long-period">197,076 moves</a> · <a href="#family">A family of least periods</a></p>
+<p><a href="#mechanisms">New results</a> · <a href="#decisions">First predictions</a> · <a href="#advance">Two nine-letter rules</a> · <a href="#seven">Eight later highways</a> · <a href="#multiplicity">Exponentially many orders</a> · <a href="#squares">Expanding squares</a> · <a href="#entry">384 entry trials</a> · <a href="#long-period">197,076 moves</a> · <a href="#family">A family of least periods</a></p>
 {advance.intro()}
 <h2 id="seven">The 50th short highway</h2>
 <p>The position of <a href="#LRRLRLLR">LRRLRLLR</a> starts translating at <strong>3,623,949,267,462</strong> moves. Heading and colour join one move later. Every 1,580 moves the walk shifts eight east and eight south, adding 196 sites. Detection came 3,556,602 moves after the first repeating position.</p>

@@ -92,6 +92,10 @@
       {
         "label": "Finite search theorem",
         "href": "https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/PERIOD812.md#a-constructive-search-for-any-reference"
+      },
+      {
+        "label": "Prepared and blank entrances",
+        "href": "sweep-mechanisms.html#entrance"
       }
     ]
   },
@@ -102,7 +106,7 @@
     "status": "Open",
     "reviewed": "2026-12-19",
     "scope": "Let T(m) be the first move by which the blank LLRR walk has visited m distinct sites, counting the starting site. Do constants C and q exist with T(m) ≤ C m^q for all m ≥ 1?",
-    "known": "Arbitrarily late returns already exclude a highway. An exponential upper bound is proved. The sharper quadratic target is one possible route to the polynomial question.",
+    "known": "Arbitrarily late returns exclude a highway. An exponential upper bound is proved. All 17 measured doubling intervals through 16,777,215 completed gaps meet two sufficient conditions for a quadratic clock. Their universal validity is open.",
     "resolve": "Prove a polynomial upper bound for every m, or show that every fixed polynomial bound fails. A failure of one quadratic estimate would leave larger powers open.",
     "sources": [
       {
@@ -116,6 +120,10 @@
       {
         "label": "Growth proofs",
         "href": "https://github.com/lcww1/turmite-lean/blob/e9352f3a74b5a93beb9fddc16df1a159bd3a9af3/RESULTS.md#growth-of-the-visited-region"
+      },
+      {
+        "label": "Full doubling test",
+        "href": "sweep-mechanisms.html#discovery"
       }
     ]
   },
@@ -126,7 +134,7 @@
     "status": "Open",
     "reviewed": "2026-12-19",
     "scope": "Classify the blank walks of LLRLRRLLLRLLLLLLLLLRL and LLRLRRLLLRLLLLRRLLLRR. These two words lie outside the short-rule ledger.",
-    "known": "Of 304 selected starts, 265 have highway certificates and 37 have verified expanding schedules. All 16,751 issued passage-time predictions for the two remaining walks matched through seven billion moves. Another 6,930 intervals had no prediction.",
+    "known": "Of 304 selected starts, 265 have highway certificates and 37 have verified expanding schedules. Between seven and eight billion moves, all 7,510 issued passage times matched. The other 3,109 passages matched their final 1,024 predicted reads. Predicting those reads does not give the full duration.",
     "resolve": "For each literal word, prove a translating tail or rule one out. A useful intermediate target is a rule for the missing journey on each circuit, checked on new data.",
     "sources": [
       {
@@ -140,6 +148,10 @@
       {
         "label": "Follow-up classifications",
         "href": "https://github.com/lcww1/turmite-field-atlas/tree/aba673f8d781bb1646cca7c53b756be6e2bac657/data/short-sweep/decisions/guards"
+      },
+      {
+        "label": "Eight-billion-step test",
+        "href": "sweep-mechanisms.html#edges"
       }
     ]
   },
@@ -150,7 +162,7 @@
     "status": "Open",
     "reviewed": "2026-12-19",
     "scope": "At reference eleven, use the short phase and the hypotheses of the northbound supply theorem. Count north-facing arrivals at V = (1, −4) up to the prescribed stop at H. Can a compatible blank approach give 12 or 14?",
-    "known": "The theorem permits 9, 12 or 14. All 1,179,071 distinct approach records in the reported search gave nine. Many visits just below V need not change this count.",
+    "known": "The theorem permits 9, 12 or 14. All 1,179,071 distinct approach records in the reported search gave nine. Many visits just below V need not change this count. A later local test accepts all 282 selected reference-eleven histories. New high-G constructions still use 36 painted sites farther away.",
     "resolve": "Give a blank witness satisfying the hypotheses and the larger count, or eliminate both larger counts for all such approaches. Preserve the frame, phase and stop condition.",
     "sources": [
       {
@@ -164,6 +176,10 @@
       {
         "label": "Lean alternatives",
         "href": "https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/data/family-24/period-812/NorthSupply.lean"
+      },
+      {
+        "label": "Local inlet obstruction",
+        "href": "sweep-mechanisms.html#entrance"
       }
     ]
   }

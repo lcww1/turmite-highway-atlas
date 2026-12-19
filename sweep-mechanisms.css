@@ -1,0 +1,58 @@
+[hidden]{display:none!important}
+html{scroll-padding-top:1.25rem}
+main{max-width:1040px}
+main header p{max-width:72ch}
+main section>p,main li{max-width:76ch}
+main section>h3{margin-top:30px}
+main p,main a{overflow-wrap:anywhere}
+main a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ba591c;outline-offset:4px}
+.links{display:flex;gap:8px 22px;flex-wrap:wrap;margin:15px 0;font-size:15px}
+.equation{padding:18px 22px;border-left:4px solid var(--rust);background:#f9eade;margin-bottom:18px;font:clamp(19px,3vw,32px) Georgia,serif;font-variant-numeric:lining-nums tabular-nums}
+.equation strong{color:#903c15}
+figure{margin:22px 0}
+figure p, .meter, .read{font-size:16px}
+figcaption{margin-top:13px}
+.paired,.counts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+.read{display:grid;justify-items:center;align-content:start;background:#edf7f4;color:#005749;padding:17px 8px;gap:2px;text-align:center;font-variant-numeric:tabular-nums}
+.contrast{background:#fff1e7;color:#903911}
+.overline{font-size:14px;font-weight:680}
+.colour{display:grid;place-items:center;background:#00675c;color:#fff;margin:10px auto 6px;font:bold 29px Georgia,serif;width:50px;height:50px;border-radius:50%}
+.contrast .colour{background:#a44115}
+.clock{font-size:14px;margin-top:5px}
+#record summary{cursor:pointer;color:var(--green);text-decoration:underline;text-underline-offset:4px}
+#record table,.seeds{margin:12px 0}
+.seeds th:first-child{width:46%}
+.seeds td,.seeds th{text-align:left}
+.counts{grid-template-columns:1.3fr 1fr 1fr;gap:2px}
+.counts>div{padding:18px;background:#e0efe9;color:var(--green);font-size:15px}
+.counts b{display:block;font:clamp(22px,3vw,33px) Georgia,serif;font-variant-numeric:lining-nums tabular-nums}
+.meter{display:grid;grid-template-columns:10em 1fr 5em;gap:15px;align-items:center;line-height:1.25;padding:10px 0}
+.meter b{text-align:right;font-variant-numeric:tabular-nums}
+.track{background:#e4edeb;display:block;height:15px}
+.track i{background:#00675c;display:block;height:100%}
+#bars>.meter:nth-child(2) i{background:#a44115}
+#bars>.meter:nth-child(3) i{background:#47599a}
+#interpret{margin-top:15px}
+main .card{background:white;padding:19px 22px;border-top:3px solid var(--green)}
+.card p{margin:0}
+@media(max-width:700px){
+  .counts{grid-template-columns:1fr}
+  .counts>div{padding:9px 14px}
+  .read{font-size:14px}
+  .overline,.clock{font-size:12px}
+  .meter{grid-template-columns:7.3em 1fr 4.1em;gap:7px;font-size:14px}
+  .paired{gap:6px}
+  .paired>*{min-width:0;overflow-wrap:anywhere}
+  .trip button{padding:7px 9px}
+  .seeds td,.seeds th{font-size:13px;padding:10px 4px}
+  #record th,#record td{font-size:12px;overflow-wrap:anywhere}
+  .equation{padding:13px}
+}
+@media(max-width:395px){
+  .paired{grid-template-columns:1fr}
+  .read{grid-template-columns:48px minmax(0,1fr);padding:9px;align-items:center;justify-items:start;text-align:left}
+  .read>*{grid-column:2}
+  .read .colour{grid-column:1;grid-row:1/6;width:40px;height:40px;font-size:23px;margin:0}
+  .clock{margin:0}
+}
+button[aria-pressed=true]:hover{background:#00483f;color:white;border-color:#00483f}

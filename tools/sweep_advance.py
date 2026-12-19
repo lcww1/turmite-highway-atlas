@@ -57,12 +57,23 @@ def files(study):
 
 
 def intro():
-    return """<section id="decisions" aria-labelledby="decisions-title" style="margin:1.6rem 0;padding:1rem 1.3rem;background:#eff5ef;border-left:4px solid #176561">
+    return """<section id="mechanisms" aria-labelledby="mechanisms-title" style="margin:1.6rem 0;padding:1.1rem 1.3rem;background:#edf5f1;border-left:4px solid #176561">
+<p style="margin:0;font-size:.9rem">18 December 2026 · Follow-up to the short-rule sweep</p>
+<h2 id="mechanisms-title" style="margin-top:.45rem"><a href="sweep-mechanisms.html">Why did the walker take 34,188 extra steps?</a></h2>
+<p>At column 135,608 a walker turned north where the earlier path turned south. <a href="sweep-mechanisms.html#crossing">Step through the three reads</a> that explain the first failed forecast. Two open 21-letter walks also have <a href="sweep-mechanisms.html#edges">new results through eight billion moves</a>.</p>
+<ul>
+<li><a href="sweep-mechanisms.html#memory">How much history is enough?</a> Compare six starting boards and try different memory windows.</li>
+<li><a href="sweep-mechanisms.html#discovery">How long can a discovery take?</a> Follow blank <code>LLRR</code> through 16,777,215 complete gaps.</li>
+<li><a href="sweep-mechanisms.html#entrance">What makes a highway entrance possible?</a> See which cells can stay blank in 56 new preparations.</li>
+</ul>
+<p><a href="sweep-mechanisms.html#evidence">Data, formal proofs and download</a> · <a href="open-problems.html#questions">Open problems</a></p>
+</section>
+<section id="decisions" aria-labelledby="decisions-title" style="margin:1.6rem 0;padding:1rem 1.3rem;background:#eff5ef;border-left:4px solid #176561">
 <p style="margin:0;font-size:.9rem">17 December 2026 · Beyond the 236 short words</p>
 <h2 id="decisions-title" style="margin-top:.45rem"><a href="sweep-decisions.html">How much of a turmite’s future can we predict?</a></h2>
 <p>A formula got 17,710 consecutive crossing times exactly right. It was right only once in the next 21,895. <a href="sweep-decisions.html#timing">Explore the point where the forecast fails</a>.</p>
 <p>Among 304 longer words, 265 reached highways and 37 have verified expanding paths. Two remain open. <a href="sweep-switches.html">Try the 265 last-turn switches</a> or see <a href="sweep-decisions.html#memory">why finite memory characterises a highway</a>.</p>
-<p><a href="sweep-decisions.html#discovery">LLRR after 250 billion moves</a> · <a href="sweep-decisions.html#single">Five new blank-start proofs</a> · <a href="sweep-decisions.html#evidence">Evidence and download</a></p>
+<p><a href="sweep-decisions.html#discovery">Earlier LLRR audit at 250 billion moves</a> · <a href="sweep-decisions.html#single">Five new blank-start proofs</a> · <a href="sweep-decisions.html#evidence">Evidence and download</a></p>
 </section>
 <section id="advance" aria-labelledby="advance-title" style="border-block:1px solid #a9bfba;margin:1.6rem 0;padding:.4rem 0">
 <h2 id="advance-title" style="margin-top:.6rem"><a href="sweep-results.html">When does a walk keep growing instead of repeating?</a></h2>

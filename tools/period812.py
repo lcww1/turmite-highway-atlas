@@ -118,6 +118,7 @@ def study():
 <p id="flow-note812"></p>
 <div class="sr-lengths" id="samples812"><button data-trial="179">Order 179 · F changes</button><button data-trial="208">Order 208 · 28 visits at J</button><button data-trial="base">Primary rule</button></div>
 <p>Under the approach conditions, the northbound count can only be 9, 12 or 14. All 1,179,071 recorded approaches gave nine. <a href="{FINAL}/supply.csv">Exterior counts</a> · <a href="{FINAL}/NorthSupply.lean">Lean classification</a> · <a href="PERIOD812.md#northbound-supply">Conditions and evidence</a></p>
+<p>The <a href="sweep-mechanisms.html#entrance">new entrance study</a> keeps four exterior sites blank in 56 prepared examples. Other sites still carry paint. <a href="open-problems.html#OP-07">The corresponding question from blank</a> remains open.</p>
 </section>
 
 <section class="sr-console boundary-study" id="boundary" hidden>

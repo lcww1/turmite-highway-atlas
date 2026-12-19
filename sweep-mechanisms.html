@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The turn at column 135,608 · Turmite Highway Atlas</title>
+<meta name="description" content="Follow the three reads that broke a crossing forecast. Compare memory on six starting boards, the LLRR discovery clock and 56 highway entrances.">
+<link rel="stylesheet" href="sweep-decisions.css">
+<link rel="stylesheet" href="sweep-mechanisms.css">
+<link rel="stylesheet" href="navigation.css">
+<script defer src="data/sweep/mechanisms/events.js"></script>
+<script defer src="sweep-mechanisms.js"></script>
+</head>
+<body>
+<a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="open-problems.html">Open problems</a><a href="studies.html" aria-current="page">Studies</a><a href="guide.html">Guide</a></nav></div></header>
+<main id="main">
+<header>
+<div class="top"><a href="sweep.html#mechanisms">← Short-rule sweep</a><span class="eyebrow">Four studies · 18 December 2026</span></div>
+<h1>Why did the walker take 34,188 extra steps?</h1>
+<p>A turmite changes the colour of each cell it leaves. When it comes back, that colour tells it which way to turn. In one walk, two visits that once landed on the same cell ended up 49,152 rows apart. The next crossing broke a forecast that had held for 37,213 crossings.</p>
+<nav aria-label="In this study"><a href="#crossing">01 The turn</a><a href="#memory">02 Memory</a><a href="#discovery">03 LLRR</a><a href="#entrance">04 Entrances</a><a href="#evidence">Evidence</a></nav>
+</header>
+
+<section id="crossing">
+<span class="label">01 · A blank start with 19 letters</span>
+<h2>Three reads explain the first unexpected turn</h2>
+<p>The rule <code>LLRLRRLLLRLLLLLLLLL</code> lists the turn for each colour, starting at zero. L turns left and R turns right. The <a href="sweep-decisions.html#timing">original forecast</a> used earlier crossings to predict the time between first arrivals at consecutive columns. At column 135,608 both predicted times failed. Compare it with column 86,456 and watch what happens one crossing earlier.</p>
+<figure class="trip" aria-labelledby="reads-title">
+<h3 id="reads-title">Follow the same decision on two paths</h3>
+<div class="buttons actions" hidden role="group" aria-label="Choose a departure">
+<button type="button" data-step="0" aria-pressed="false">1 · First visit</button>
+<button type="button" data-step="1" aria-pressed="false">2 · Next visit</button>
+<button type="button" data-step="2" aria-pressed="true">3 · Changed turn</button>
+</div>
+<div class="observation" hidden>
+<div class="paired">
+<div class="read" id="earlier"></div><div class="read contrast" id="later"></div>
+</div>
+<p id="outcome" aria-live="polite"></p>
+</div>
+<details id="record" open><summary>All six departures</summary>
+<table><thead><tr><th scope="col">Visit</th><th scope="col">Reference</th><th scope="col">Later path</th></tr></thead><tbody>
+<tr><th scope="row">1</th><td>86,455<br>(66,804, 11,939)<br>W · <b>4</b> → N</td><td>135,607<br>(115,956, 61,091)<br>W · <b>4</b> → N</td></tr>
+<tr><th scope="row">2</th><td>86,455<br>(66,804, 11,939)<br>E · <b>5</b> → S</td><td>135,607<br>(115,956, 11,939)<br>E · <b>4</b> → S</td></tr>
+<tr><th scope="row">3</th><td>86,456<br>(66,804, 11,939)<br>W · <b>6</b> → S</td><td>135,608<br>(115,956, 61,091)<br>W · <b>5</b> → N</td></tr>
+</tbody></table>
+<p class="muted">Each entry gives the column, site (x, y), incoming heading, old colour and outgoing heading. The rows use the same half-turned frame as the prediction study.</p>
+</details>
+<figcaption><a href="data/sweep/mechanisms/events.csv">Six observations with absolute clocks</a> · <a href="https://github.com/lcww1/turmite-lean/blob/4b8b8e7e96eda1ac42ea5b54a083e0713ddb1173/studies/short-sweep/mechanisms/columns/Conflict.lean">Lean proof from the recorded events</a></figcaption>
+</figure>
+<p>The second read differs, but colours 4 and 5 both turn right. On the next crossing the head approaches from the east. Colour 6 sends it south. Colour 5 sends it north, beginning an excursion of <strong>132,493 moves</strong> in place of one. The shorter forecast already allowed 98,304 extra moves for the descent.</p>
+<div class="equation" aria-label="132,493 minus one minus 98,304 equals 34,188">132,493 − 1 − 98,304 = <strong>34,188</strong></div>
+<p>The new path turns right 16,778 more times than predicted and reaches 2,814 columns farther west. After it rejoins the earlier path, the last 85,532 reads of the upper passage agree exactly.</p>
+<figure><a href="data/sweep/mechanisms/break.png"><img src="data/sweep/mechanisms/break.png" width="2080" height="960" alt="Three departures explain the difference between turning south and north. The later path descends 49,153 rows before rejoining the earlier one."></a>
+<figcaption>Open the figure for the full profile. The entire 2,710,090-step crossing was reconstructed byte for byte. An independent run from blank checked 135,611 crossings.</figcaption></figure>
+<p><strong>What still needs a proof?</strong> Eight cells near the exit retain four recurring colour patterns. Lean checks how specified visits to these cells force the exit and pass colours to the next crossing. We still need to show that the rest of the walk always supplies suitable visits.</p>
+<div class="links"><a href="https://github.com/lcww1/turmite-field-atlas/tree/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms/columns">Exact reconstruction</a><a href="https://github.com/lcww1/turmite-field-atlas/blob/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms/columns/replay/PORTS.md">Eight-cell calculation</a><a href="https://github.com/lcww1/turmite-lean/blob/4b8b8e7e96eda1ac42ea5b54a083e0713ddb1173/studies/short-sweep/mechanisms/columns/Consequence.lean">Conditional exit theorem</a></div>
+
+<h3 id="edges">Two longer rules share a predictable finish</h3>
+<p>Of <a href="sweep-decisions.html#memory">304 selected 21-letter starts</a>, 265 reach highways and 37 have verified expanding schedules. We followed the other two to eight billion moves. All 10,619 new edge positions, headings and areas matched the forecasts. All 7,510 issued times matched too.</p>
+<p>What about the 3,109 passages without a time forecast? For each rule, the same two sequences account for the last 1,024 reads on every one of those passages. Which sequence occurs depends on whether the departing edge is an odd or even distance from the origin. We found that simplification after scoring. The duration of the whole passage remains open.</p>
+<div class="links"><a href="https://github.com/lcww1/turmite-field-atlas/tree/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms/columns/transfer">Both words and the four sequences</a><a href="data/sweep/mechanisms/test.csv">3,109 tests</a><a href="open-problems.html#OP-06">Open problem 06</a></div>
+</section>
+
+<section id="memory">
+<span class="label">02 · Finite starting boards</span>
+<h2>How much history does the walker need?</h2>
+<p>Suppose we keep only the last few moves. For each cell we use the last colour written within that window and assume zero if we find none. A read is missed when the actual colour is nonzero and the preceding visit is too old.</p>
+<p>Change the starting colours while keeping the rule and the initial heading fixed. Both words below give <strong>three different rates of growth</strong> for the longest lookback required through time <var>T</var>. Each link opens the exact starting board.</p>
+<table class="seeds"><thead><tr><th scope="col">Longest lookback</th><th scope="col">16 letters</th><th scope="col">18 letters</th></tr></thead><tbody>
+<tr><th scope="row">Eventually bounded at 300</th><td><a href="https://github.com/lcww1/turmite-field-atlas/blob/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms/memory/starts/16-bounded.json">51 cells</a></td><td><a href="https://github.com/lcww1/turmite-field-atlas/blob/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms/memory/starts/18-bounded.json">51 cells</a></td></tr>
+<tr><th scope="row">Grows like √<var>T</var></th><td><a href="https://github.com/lcww1/turmite-field-atlas/blob/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms/memory/starts/16-sqrt.json">1,825 cells</a></td><td><a href="https://github.com/lcww1/turmite-field-atlas/blob/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms/memory/starts/18-sqrt.json">8,801 cells</a></td></tr>
+<tr><th scope="row">Grows like <var>T</var></th><td><a href="https://github.com/lcww1/turmite-field-atlas/blob/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms/memory/starts/16-linear.json">49 cells</a></td><td><a href="https://github.com/lcww1/turmite-field-atlas/blob/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms/memory/starts/18-linear.json">49 cells</a></td></tr>
+</tbody></table>
+<p class="muted">The words are <code>LLRLRRLLLRLLLLRR</code> and <code>LLRLRRLLLRLRRRRRRR</code>. The 51-cell and 49-cell boards are each shared across the two rules.</p>
+<p>For the square-root examples, rare visits near the corners require the longest memory. The maximum lookback divided by √<var>T</var> tends to 56√3 (about 97) for the first rule and 96 for the second. Lean proves the growth order under explicit path and seed assumptions. Exact enumeration of the side and corner visits gives the limiting constants.</p>
+<figure class="windows" hidden aria-labelledby="windows-title">
+<h3 id="windows-title">How many reads would this window miss?</h3>
+<p>Choose the window at move <var>t</var>. Each bar shows the limiting fraction of all moves with a missed read.</p>
+<div class="buttons" role="group" aria-label="Lookback window">
+<button data-cut="2" aria-pressed="true">2√t</button><button data-cut="4" aria-pressed="false">4√t</button><button data-cut="6" aria-pressed="false">6√t</button><button data-cut="peak" aria-pressed="false">4√3 √t</button><button data-cut="8" aria-pressed="false">8√t</button>
+</div>
+<div id="bars"></div>
+<p id="interpret" aria-live="polite"></p>
+<figcaption>The window is rounded down to whole moves. A return exactly as old as the window still counts as covered. The finite timing terms matter at the exact thresholds.</figcaption>
+</figure>
+<p>Victor Lutfalla’s <a href="https://arxiv.org/pdf/2505.05426">increasing rectangle</a> and the 18-letter example both discover one new cell per four moves in the limit. Their mean normalised read age is also the same. For this comparison, divide each read age by the square root of its departure time before averaging. Yet their maximum constants are 48 and 96.</p>
+<figure><a href="data/sweep/mechanisms/comparison.png"><img loading="lazy" src="data/sweep/mechanisms/comparison.png" alt="The two walks miss different fractions at a window of twice the square root of time. The normalised number of live sites oscillates between two and four for the rectangle and approaches three for the 18-letter start."></a>
+<figcaption>A live site is a nonzero cell the walker will read again. The two paths agree on the long-run average cost of retaining these sites but differ during each circuit. Golly 5.0 independently matched the rectangle at four checkpoints through one million steps.</figcaption></figure>
+<div class="links"><a href="https://github.com/lcww1/turmite-field-atlas/tree/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms/memory">Shell calculations</a><a href="https://github.com/lcww1/turmite-field-atlas/tree/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms/memory/rectangle">Rectangle comparison</a><a href="https://github.com/lcww1/turmite-lean/blob/4b8b8e7e96eda1ac42ea5b54a083e0713ddb1173/studies/short-sweep/mechanisms/memory/Results.lean">Formal bounds</a><a href="sweep-decisions.html#memory">The finite-memory criterion</a></div>
+</section>
+
+<section id="discovery">
+<span class="label">03 · LLRR from blank</span>
+<h2>How long can it take to find a new cell?</h2>
+<p>Every discovery opens a gap that ends at the next new cell. We call a gap long if it contains more moves on familiar sites than the number of sites already known when it opened. The earlier run stopped mid-gap at 250 billion moves. Restarting just before it opened let us check the whole interval.</p>
+<div class="counts">
+<div><b>629,908,770,019</b>moves from blank</div>
+<div><b>16,777,215</b>complete discovery gaps</div>
+<div><b>5,182</b>additional long gaps</div>
+</div>
+<p>To test a possible bound, group discoveries by doublings of the area already visited. For each group, measure the width of the occupied region and count traffic across selected rows and columns during the long gaps. Lean proves that if the proposed limits hold for every group, with the initial allowance, the discovery clock grows at most quadratically.</p>
+<figure>
+<h3>How much of the allowance was used?</h3>
+<p>The last group spans opening areas 8,388,608 to 16,777,215. It includes 6,342 long gaps. Each bar shows the measured value as a share of the proposed ceiling.</p>
+<div class="meter"><span>Width squared</span><span class="track"><i style="width:72.846%"></i></span><b>72.8%</b></div>
+<div class="meter"><span>Traffic</span><span class="track"><i style="width:20.683%"></i></span><b>20.7%</b></div>
+<div class="meter"><span>Combined cost</span><span class="track"><i style="width:15.351%"></i></span><b>15.4%</b></div>
+<figcaption>All 17 complete groups starting at 128 met these bounds. The first 16 informed the choice of limits. The last group had already begun when the limits were fixed. <a href="data/sweep/mechanisms/bands.csv">Measured values, including the new portion</a></figcaption>
+</figure>
+<p>A second test counts returns to the origin. Thousands of individual gaps exceeded one of the proposed traffic allowances. Across each of the 13 measured groups starting at 2,048, lower costs elsewhere compensated for them. Finding a reason why that balance must persist is the next proof problem.</p>
+<div class="links"><a href="https://github.com/lcww1/turmite-field-atlas/tree/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms/gaps">Results and restart state</a><a href="https://github.com/lcww1/turmite-field-atlas/tree/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms/gaps/returns">Return argument</a><a href="https://github.com/lcww1/turmite-lean/blob/4b8b8e7e96eda1ac42ea5b54a083e0713ddb1173/studies/short-sweep/mechanisms/gaps/Traffic.lean">Conditional clock theorem</a><a href="open-problems.html#OP-05">Open problem 05</a></div>
+</section>
+<section id="entrance">
+<span class="label">04 · The 24-edge highway family</span>
+<h2>Can the walker reach the same entrance from blank?</h2>
+<p>Highways can follow the same 24 edges in different orders. To study how a walk joins one of them, the <a href="period812.html#supply">entrance diagram</a> labels eight ways into the region that will carry the highway. One is called G. Can a completely blank start send the walker through G two more times than usual?</p>
+<p>A three-cell check explains why two earlier plans with extra G visits fail when those exterior cells start blank under the stated arrival conditions. After a run of entries at G, the next turn forces a return to F. The plans require a different entrance. The check accepted all <strong>476 recorded blank entrances</strong> tested, including the 282 later reference-eleven cases.</p>
+<div class="group">
+<div class="card"><h3>What works with paint</h3>
+<p>Moving two visits in the schedule led to <strong>56 prepared starts</strong> across reference lengths 5 through 32. Each keeps four nearby exterior cells blank. Each still uses 36 painted sites elsewhere. At reference eleven the two examples make 12 entries at G.</p></div>
+<div class="card"><h3>What remains open</h3>
+<p>We tested 63,236 primitive words at references nine and ten before a deadline of 120,000 moves. The 887 qualifying entrances showed no increase at G. None supplied a missing <a href="period732.html">length-88 order</a>. A different approach or a longer wait could change the result.</p></div>
+</div>
+<p>At reference eleven, all 280 orders themselves already have <a href="period812.html">blank-start proofs</a>. The unresolved question here concerns the route into the highway.</p>
+<div class="links"><a href="https://github.com/lcww1/turmite-field-atlas/tree/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms/entrance">Search and constructions</a><a href="data/sweep/mechanisms/checked.csv">56 checks</a><a href="https://github.com/lcww1/turmite-lean/blob/4b8b8e7e96eda1ac42ea5b54a083e0713ddb1173/studies/short-sweep/mechanisms/entrance/Volley.lean">Local inlet theorem</a><a href="open-problems.html#OP-07">Open problem 07</a></div>
+</section>
+<section id="evidence">
+<span class="label">Evidence and limits</span>
+<h2>Follow the calculation</h2>
+<p>The original <a href="sweep.html">236-word sweep</a> counts 50 highways. The longer words and painted starts on this page are separate experiments. The numerical records tell us what happened up to the measured stops. Each formal statement lists the assumptions needed to extend the conclusion.</p>
+<ul>
+<li><a href="https://github.com/lcww1/turmite-field-atlas/tree/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms">Field Atlas research package</a> · Scripts, compact starting boards, figures, exact counts and independent checks.</li>
+<li><a href="https://github.com/lcww1/turmite-highway-atlas/tree/main/data/sweep/mechanisms">Atlas exhibits</a> · Downloadable tables and checks for this page.</li>
+<li><a href="https://github.com/lcww1/turmite-lean/tree/4b8b8e7e96eda1ac42ea5b54a083e0713ddb1173/studies/short-sweep/mechanisms">TurmiteLean proof guide</a> · Theorem statements, external inputs and kernel replay.</li>
+<li><a href="https://github.com/lcww1/turmite-field-atlas/releases/tag/sweep-mechanisms-20261218">Download the study and checksum</a> · 12.4 MB ZIP with a 217-file manifest.</li>
+<li><a href="https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/#mechanisms">Field Atlas sweep</a> · Background, earlier measurements and rule lookup.</li>
+</ul>
+<p><a href="sweep-decisions.html">Earlier predictions</a> · <a href="sweep.html#mechanisms">Back to the sweep</a> · <a href="#main">Top of page ↑</a></p>
+</section>
+</main>
+<footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer>
+</body></html>
