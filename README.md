@@ -59,3 +59,7 @@ The [claims](data/claims.csv) and [evidence](data/evidence.csv) distinguish blan
 This repository owns the blank-start ledger, illustrated records and comparison data. [TurmiteLean](https://github.com/lcww1/turmite-lean) indexes formal results by source revision. The [Field Atlas](https://github.com/lcww1/turmite-field-atlas) publishes the experimental records and replays. [Shared fixtures](https://github.com/timClicks/turmite-autoresearch/pull/49) connect the atlas with Tim McNamara’s project.
 
 [Study history](CHANGELOG.md) · [Offline releases and checksums](https://github.com/lcww1/turmite-highway-atlas/releases) · [Source attribution](SOURCES.md)
+
+## Licence and reuse
+
+Liam Welsh’s original code and Lean proofs use the [MIT licence](LICENSE). His original research text, figures and datasets use [CC BY 4.0](LICENSES/CC-BY-4.0.txt). [Scope, attribution and third-party material](REUSE.md)
