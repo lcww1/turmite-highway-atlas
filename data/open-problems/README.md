@@ -13,7 +13,10 @@ The `cap7_` fields apply only to LRL and LRLLRL **if all sufficiently late nonze
 Count only new writes used in a nonzero first read after a later crossing. The required mean per column is the base `renewals_per_column_floor` plus 1/`excess_prefix`, giving 92/13. A gap runs between successive last entrances. The `renewal_window` of 366 uses the new minimum of 16 active sites. The `pre_entry_links` include the `pre_entry_boundary_links` in the first column. Both count earlier excursions before the last entrance. These necessary conditions do not settle either rule.
 
 * `long_lifetime_min` and `long_per_column_max` bound writes crossing five or more entrances by six per column. `short_per_13_min` is the complementary minimum per 13 columns averaged over a period. An individual block of 13 need not meet it.
-* `at_min_period_max` caps the mean number of useful writes at 44 per column only if P = 82D. In general 12U + 374D ≤ 11P.
+* `at_min_period_max` caps the mean number of useful writes at 42 per column only if P = 82D. In general 12U + 398D ≤ 11P.
+* `two_gap_min`, `three_gap_min` and `four_gap_min` count initial active sites used across each block. `two_gap_stock16_min` assumes only that the starting stock is 16.
+* `peak6_read_offset_min` bounds the depth of an incoming read in a gap reaching six. `pair_max_lifetime` guarantees a read of that lifetime or shorter in each adjacent pair of gaps. `exact2_per_column_max` bounds the period mean of writes surviving exactly two crossings.
+* `stock16_one_per_2_min` and `stock16_short2_per_13_min` require **constant stock 16**. The first counts one-entrance writes per two columns. The second counts one- and two-entrance writes together per 13. Only if 13U = 92D as well does `stock16_at_floor_exact2_per_13_min` force 31 exact twos per 13 columns. These rates are period averages.
 * `prior_pairs` counts earlier vertical pairs in the entrance column. `next_cut_exits` and `second_cut_exits` count earlier westward exits one and two columns farther east.
 
 * `last_entry_sites`, `columns` and `rows` are lower bounds on nonzero first reads and their coordinate projections after a sufficiently distant last entrance.

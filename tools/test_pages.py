@@ -181,6 +181,9 @@ class AtlasPages(unittest.TestCase):
         expect(cap).to_contain_text("16 active sites")
         expect(cap).to_contain_text("14 per 13 columns")
         expect(cap).to_contain_text("Every 366 gaps")
+        expect(cap).to_contain_text("at most 3 crossings")
+        expect(cap).to_contain_text("If stock stays at 16, at least 59 per 13")
+        expect(cap).to_contain_text("31 per 13 must last exactly two")
         for period_text in ("156", "160", "234", "242"):
             period.fill(period_text)
             expect(cap).to_contain_text("radius at least eight")

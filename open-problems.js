@@ -138,7 +138,10 @@ function updateBound() {
             "At most " + option.dataset.long + " writes per column can last five or more crossings. " +
             "On average, at least " + option.dataset.short + " per " + option.dataset.prefix +
             " columns must be used within four crossings. Every " + option.dataset.window +
-            " gaps include one supplying eight or more.";
+            " gaps include one supplying eight or more. Every pair of gaps must use a write lasting at most " +
+            option.dataset.pairLife + " crossings. If stock stays at 16, at least " + option.dataset.both +
+            " per 13 columns must last one or two crossings on average. If the total rate is also exactly 92 per 13, " +
+            "at least " + option.dataset.exactTwo + " per 13 must last exactly two.";
         if (valid && drift >= (parity ? 3 : 2)) {
             const max = Math.floor(p / capFactor);
             const allowed = max % 2 === parity ? max : max - 1;

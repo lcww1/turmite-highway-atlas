@@ -12,19 +12,22 @@ RADIUS_REV = "65f63b42cd2a2a8880ad1e19f5f827fa7ec637d3"
 CUT_REV = "147e2eec8321b9fa45142febbe35d222470864c1"
 PARITY_REV = "2779a226f0f28e9bf6b8808dbb653abec9602576"
 BASE = "studies/return-excursions/"
-SUPPLY_REV = "c33d2bcdf652fb64d4e8585062cad5b99e95a3ee"
-SUPPLY_LEAN = "964bc27b2e70287212ce7acc43303e9db2afc887"
+SUPPLY_REV = "8f52a3d47daa7a2f5b98e7f2b5131508c748b820"
+SUPPLY_LEAN = "7b2d756185a95b2b72863dd92c2e37f815b11ba5"
 SUPPLY = "data/sweep/cap-seven.csv"
 CAP_KEYS = ("last_entry_sites", "columns", "rows", "window", "old_sites", "exact_radius_intervals",
             "period_factor", "fresh_entries", "excess_prefix", "renewals_per_column_floor",
             "renewal_window", "renewals_in_gap", "pre_entry_links", "pre_entry_boundary_links",
             "long_lifetime_min", "long_per_column_max", "short_per_13_min", "at_min_period_max",
-            "prior_pairs", "next_cut_exits", "second_cut_exits")
+            "prior_pairs", "next_cut_exits", "second_cut_exits",
+            "two_gap_min", "two_gap_stock16_min", "three_gap_min", "four_gap_min",
+            "peak6_read_offset_min", "pair_max_lifetime", "stock16_one_per_2_min",
+            "stock16_short2_per_13_min", "stock16_at_floor_exact2_per_13_min", "exact2_per_column_max")
 EXPANDING = ("LLLLLRLL", "LLLLRLLL", "LRRRLLLR", "LLRRLRLL")
 
 
 def conditional():
-    if sha256((ROOT / SUPPLY).read_bytes()).hexdigest() != "748842e7cb400e51935971d84b822d1db4ea32ce42e403bde8f4789807f9cda4":
+    if sha256((ROOT / SUPPLY).read_bytes()).hexdigest() != "5caf3bdbc3c3be7c473bd5c43db79deffdf258cfe6269c3686fbb03e35db8bea":
         raise ValueError("Review the pinned cap-seven tests")
     data, = read(SUPPLY)
     return data
@@ -157,11 +160,24 @@ def cut(c,cid):
 
 def add_supply(c,word,root):
     record = conditional()
+    short = "renewal/upper/short"
+    blocks = short + "/blocks"
+    geometry = short + "/geometry"
     terms = {
+        "two_gap_min": ("nonzero first contacts in every two-gap block >=", blocks, "counts.csv"),
+        "two_gap_stock16_min": ("nonzero first contacts in two gaps starting with 16 active sites >=", blocks, "counts.csv"),
+        "three_gap_min": ("nonzero first contacts in every three-gap block >=", blocks, "counts.csv"),
+        "four_gap_min": ("nonzero first contacts in every four-gap block >=", blocks, "counts.csv"),
+        "peak6_read_offset_min": ("maximum incoming read offset in a gap reaching offset six >=", geometry, "jobs.csv"),
+        "pair_max_lifetime": ("minimum lifetime among incoming reads in each pair of gaps <=", geometry, "jobs.csv"),
+        "stock16_one_per_2_min": ("writes lasting one entrance per two columns on average >=", short, "counts.csv"),
+        "stock16_short2_per_13_min": ("writes lasting one or two entrances per 13 columns on average >=", short, "counts.csv"),
+        "stock16_at_floor_exact2_per_13_min": ("writes lasting exactly two entrances per 13 columns on average >=", short, "counts.csv"),
+        "exact2_per_column_max": ("useful writes lasting exactly two entrances per column on average <=", short+"/charges", "bounds.csv"),
         "long_lifetime_min": ("number of last entrances defining long-lived useful writes >=", "renewal/upper", ""),
         "long_per_column_max": ("writes active across at least five entrances per column <=", "renewal/upper", ""),
         "short_per_13_min": ("useful writes crossing one to four entrances per 13 columns on average >=", "renewal/upper", ""),
-        "at_min_period_max": ("mean useful replacements per column if P = 82D <=", "renewal/upper/charges", "bounds.csv"),
+        "at_min_period_max": ("mean useful replacements per column if P = 82D <=", short+"/charges", "bounds.csv"),
         "prior_pairs": ("vertical pairs of visits in the entrance column before final entry >=", "renewal/upper/charges", "bounds.csv"),
         "next_cut_exits": ("westward exits at the next cut before this final entrance >=", "renewal/upper/early", "one.csv"),
         "second_cut_exits": ("westward exits two cuts ahead before this final entrance >=", "renewal/upper/early", "two.csv"),
@@ -182,8 +198,14 @@ def add_supply(c,word,root):
     }
     for key in CAP_KEYS:
         label, part, audit = terms[key]
-        cid = c.add(word,"cap7_"+key,record[key],label,
-                    "if all sufficiently late nonzero first returns have radius at most seven, projected modulo three")
+        scope = "if all sufficiently late nonzero first returns have radius at most seven, projected modulo three"
+        if key.startswith("stock16_"):
+            scope += " and every late entrance has exactly 16 active sites"
+        if key == "stock16_at_floor_exact2_per_13_min":
+            scope += " and 13U = 92D"
+        if key == "two_gap_stock16_min":
+            scope += " and the starting entrance has exactly 16 active sites"
+        cid = c.add(word,"cap7_"+key,record[key],label,scope)
         if word != root:
             c.cite(cid,"repetition","positions and projected colours agree",SUPPLY,
                    basis=root+"/cap7_"+key,locator=2)
@@ -203,8 +225,28 @@ def add_supply(c,word,root):
                        "conditional lifetime theorem with explicit hypotheses",KERNEL+"lifetime-axioms.txt",
                        "python3 -B "+KERNEL+"check.py --quick")
             continue
+        implications = {
+            "at_min_period_max": ("charge_limit",),
+            "stock16_one_per_2_min": ("block_split", "consecutive_one", "sum_pairs"),
+            "stock16_short2_per_13_min": ("waiting_room", "two_credit", "sum_credit", "short_rates"),
+            "stock16_at_floor_exact2_per_13_min": ("block_split", "short_rates"),
+            "pair_max_lifetime": ("third_source", "peak_pairs"),
+        }
+        for name in implications.get(key, ()):
+            c.lean(cid,SUPPLY_LEAN,KERNEL+"ShortLife.lean","TurmiteLean.Highways.Radius."+name,
+                   "conditional counting implication with external numerical premises",
+                   KERNEL+"shortlife-axioms.txt","python3 -B "+KERNEL+"check.py --quick")
+        if key.startswith("stock16_"):
+            for premise in ("last_entry_sites","two_gap_stock16_min","renewals_per_column_floor"):
+                c.cite(cid,"derivation","stock and consumption constraints",SUPPLY,locator=2,
+                       basis=root+"/cap7_"+premise)
+        if key=="exact2_per_column_max":
+            c.cite(cid,"derivation","each lifetime-two write occupies one odd offset",
+                   folder+"README.md",repo="lcww1/turmite-field-atlas",rev=SUPPLY_REV,
+                   access="pinned-source",command="python3 -B "+folder+"verify.py")
+            continue
         if key=="at_min_period_max":
-            for name in ("column_zeros","rate_ceiling","rate_at_limit"):
+            for name in ("column_zeros",):
                 c.lean(cid,SUPPLY_LEAN,KERNEL+"Ceiling.lean","TurmiteLean.Highways.Radius."+name,
                        "pair counts and period arithmetic with external costs",KERNEL+"ceiling-axioms.txt",
                        "python3 -B "+KERNEL+"check.py --quick")

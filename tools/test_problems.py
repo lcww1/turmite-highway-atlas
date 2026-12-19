@@ -124,7 +124,11 @@ class RegisterTests(unittest.TestCase):
                   "renewals_per_column_floor":7,"excess_prefix":13,"renewal_window":366,
                   "renewals_in_gap":8,"pre_entry_links":27,"pre_entry_boundary_links":23,
                   "long_lifetime_min":5,"long_per_column_max":6,"short_per_13_min":14,
-                  "at_min_period_max":44,"prior_pairs":29,"next_cut_exits":16,"second_cut_exits":9}
+                  "at_min_period_max":42,"prior_pairs":29,"next_cut_exits":16,"second_cut_exits":9,
+                  "two_gap_min":9,"two_gap_stock16_min":12,"three_gap_min":12,"four_gap_min":13,
+                  "peak6_read_offset_min":4,"pair_max_lifetime":3,"stock16_one_per_2_min":1,
+                  "stock16_short2_per_13_min":59,"stock16_at_floor_exact2_per_13_min":31,
+                  "exact2_per_column_max":24}
         for word,row in self.lookup.items():
             for key,n in fields.items():
                 name = "cap7_"+key
@@ -135,6 +139,10 @@ class RegisterTests(unittest.TestCase):
                 claim = claims[word+"/"+name]
                 self.assertEqual(claim["value"],str(n))
                 self.assertIn("if all sufficiently late",claim["assumptions"])
+                if key.startswith("stock16_"):
+                    self.assertIn("every late entrance has exactly 16", claim["assumptions"])
+                if key=="stock16_at_floor_exact2_per_13_min":
+                    self.assertIn("13U = 92D", claim["assumptions"])
                 self.assertEqual(row["period_factor_ge"],"66")
 
     def test_questions(self):
