@@ -44,7 +44,7 @@ def plan():
         if path.parts[0] in {"LICENSE", "LICENSES", "CITATION.cff", "robots.txt"}:
             selected.add(path)
     return {p for p in selected if p.parts[:2] != ("data", "family-24") or
-            not re.fullmatch(r"period-\d+", p.parts[2]) or int(p.parts[2][7:]) < 1292}
+            not re.fullmatch(r"period-\d+", p.parts[2]) or int(p.parts[2][7:]) < 1212}
 
 
 def archive_base():
@@ -61,11 +61,11 @@ def web_html(src, base):
     html = src.read_text()
     def asset(m):
         kind, path, period = m.groups()
-        if int(period) < 1292:
+        if int(period) < 1212:
             return m.group(0)
         return kind + base + path
     html = re.sub(r'((?:href|src)=")(?:[.][.]/)?(data/family-24/period-(\d+)/)', asset, html)
-    if src.name in {"realisation.html","period1292.html"}:
+    if src.name in {"realisation.html","period1212.html","period1292.html"}:
         html = html.replace("</head>", f'<meta name="atlas-archive" content="{base}"></head>', 1)
     return html.encode()
 

@@ -50,7 +50,7 @@ def check(tmp, blank, pilot, archive):
     assert (entries[-1]["rule"],entries[-1]["period"])==("LLRLRRLRRRLLLLLL",1769928)
     z = max(late,key=lambda r:(r["full"]-r["path"])/r["period"])
     assert (z["rule"],z["period"],z["path"],z["full"])==("LLRRLLRRRLLLRLLR",270,7052405,7054423)
-    items,rows = validate(entries,16,"sixteen",tmp,blank,pilot,archive,(8478,3784,53273))
+    items,rows = validate(entries,16,"sixteen",tmp,blank,pilot,archive,(8932,3784,52819))
     return page(items,rows,summary)
 
 

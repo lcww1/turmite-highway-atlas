@@ -30,6 +30,7 @@ jobs:
           python3 tools/verify_exclusions.py
           python3 tools/test_evidence.py
           python3 tools/verify.py
+          python3 tools/verify_frontier.py
           python3 tools/check_navigation.py
           git diff --exit-code
   browser:

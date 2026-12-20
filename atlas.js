@@ -68,6 +68,11 @@ function showRule(word) {
     el("proof-note").textContent=row.proof.includes("Prefix theorem")
         ? "The opening "+row.trace_rule+" fixes the head path and every read for any finite suffix. The matching rules share this plate."
         : row.proof+". The recorded period starts at the first repeating full event. Each trace row gives the physical position, incoming heading and symbol read.";
+    if (row.prior_status==="Priority unassessed") {
+        el("proof-note").append(" Two numerical walks check the blank entrance and all three clocks. ",
+            link("data/frontier/lean/Cases/"+word+".lean","Lean proves continuation given that entrance."),
+            " ",link("frontier.html#"+word,"View the frontier record."));
+    }
     if (compact) {
         el("proof-note").textContent=row.proof+". The last period of reads.bin and the full-onset pose in meta.txt reconstruct each departure. ";
         el("proof-note").append(link("data/"+sheet+"/"+word+"-detail.png", "Full-resolution period map"),
@@ -195,6 +200,10 @@ for(const id of ["search","order","priority","shape-filter","traversal-filter"])
     el(id).addEventListener(id==="search"?"input":"change",()=>{page=0;renderList();});
 window.addEventListener("hashchange",()=>route(true));
 const initialView=new URLSearchParams(location.search).get("view");
+if (initialView==="frontier") {
+    el("assessments").open=true;
+    el("priority").value="Priority unassessed";
+}
 if (["determinations","traversals","footprints"].includes(initialView)) {
     el("assessments").open=true;
     el("priority").value="Apparently novel";

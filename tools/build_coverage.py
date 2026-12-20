@@ -286,6 +286,12 @@ def products(rows):
     field = {r["rule"]: [line, int(r["path"]), int(r["pose"]), int(r["full"])]
              for line, r in enumerate(records(EVIDENCE / "field-highways.csv"), 2)}
     detail_data = {"field": field, "source": sources, "mc": mc, "windows": windows, "history": history}
+    # Preserve the older detector clocks and their original meanings.
+    detail_data["gpu"] = {a["rule"]:[int(a["steps"]), "pilot"] for a in records(ROOT/"data/frontier/pilot.csv")}
+    detail_data["gpu"].update({a["rule"]:[int(a["physical_steps"]), "endpoints"]
+                               for a in records(ROOT/"data/frontier/endpoints.csv")})
+    detail_data["frontier"] = {a["rule"]:[int(a[k]) for k in ("path_onset","pose_onset","full_onset")]
+                               for a in records(ROOT/"data/frontier/records.csv")}
     detail_data["sweep"] = {a["rule"]: [int(a["moves"]), a["study"], a["outcome"]]
                             for a in records(ROOT / "data/sweep/observations.csv")}
     assert len(detail_data["sweep"]) == 271

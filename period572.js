@@ -7,7 +7,7 @@
     const select=get("carrier"),slider=get("phase"),svg=get("walk");
     const buttons=[...document.querySelectorAll("[data-order]")];
     const fmt=n=>Number(n).toLocaleString("en-GB");
-    const archive=ref>=17?(document.querySelector('meta[name="atlas-archive"]')?.content||""):"";
+    const archive=ref>=16?(document.querySelector('meta[name="atlas-archive"]')?.content||""):"";
     const root=archive+"data/family-24/period-"+period+"/";
     const dx=[0,1,0,-1],dy=[1,0,-1,0],compass=["N","E","S","W"];
     let index,group,poses,url;

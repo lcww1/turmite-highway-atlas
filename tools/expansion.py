@@ -18,14 +18,17 @@ def expansion(n):
 
 
 def comparison(group, matches):
-    n = max(len(r["rule"]) for r in group["rules"])
+    # Keep this edition-specific comparison tied to the original volunteer walks.
+    original = [r for r in group["rules"] if r["prior_status"] != "Priority unassessed"]
+    n = max(len(r["rule"]) for r in original)
+    turns = {tid for tid, rows in group["traversals"].items() if any(r in original for r in rows)}
     name,other,edition,count = {
         13: ("thirteen","fourteen","v1.21.0",72),
         14: ("fourteen","fifteen","v1.24.0",111),
         15: ("fifteen","sixteen","v1.27.0",154),
         16: ("sixteen",None,"v1.30.0",224),
     }[n]
-    rules = sorted((r for r in group["rules"] if len(r["rule"])==n), key=lambda r:(int(r["least_period"]), r["rule"]))
+    rules = sorted((r for r in original if len(r["rule"])==n), key=lambda r:(int(r["least_period"]), r["rule"]))
     lines = []
     for r in rules:
         w = r["rule"]
@@ -42,7 +45,7 @@ def comparison(group, matches):
         rows = []
         for r in matches:
             w = r["rule"]
-            label = "Same order" if r["traversal_id"] in group["traversals"] else "Different order"
+            label = "Same order" if r["traversal_id"] in turns else "Different order"
             rows.append(f'<tr><td><a href="../{other}.html#{w}">{w}</a></td>'
                         f'<td>{int(r["period"]):,}</td><td>({r["dx"]}, {r["dy"]})</td>'
                         f'<td>{int(r["path"]):,}</td><td>{label}</td></tr>')

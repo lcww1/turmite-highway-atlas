@@ -1,8 +1,8 @@
 {
-  "atlas": 3994,
-  "date": "2026-12-19",
-  "decided": 12262,
-  "drawings": 644,
+  "atlas": 4448,
+  "date": "2026-12-20",
+  "decided": 12716,
+  "drawings": 777,
   "earlier_drawings": 29,
   "excluded": 3784,
   "exclusions": {
@@ -19,10 +19,10 @@
     "widening west strip (Lean)": 2
   },
   "external": 309,
-  "finite": 53273,
-  "highways": 8478,
+  "finite": 52819,
+  "highways": 8932,
   "new_orders": 12,
-  "orders": 834,
+  "orders": 1221,
   "outside": 4484,
   "prefix_literals": 3158,
   "prefixes": 86,
@@ -31,6 +31,7 @@
     "Earlier escape flag": 1,
     "Previously reported": 3954,
     "Previously reported family": 2,
+    "Priority unassessed": 454,
     "Repetition of a reported rule": 8
   },
   "repetition": 27,

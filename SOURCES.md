@@ -6,6 +6,7 @@ The original 3,254 rule determinations were reviewed on **9 December 2026**. The
 
 | Assessment | Rules | Basis |
 |---|---:|---|
+| Priority unassessed | 454 | [Frontier additions](FRONTIER.md) compare against the 19 December illustrated index. Historical priority has not been assessed. |
 | Previously reported | 3,954 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
 | Previously reported family | 2 | The literal rule extends a publicly described opening whose later letters never affect the walk. |
 | Repetition of a reported rule | 8 | Repeating a reported five-, seven- or eight-letter turn word gives the same head path. Each literal colour trace has a separate atlas proof. |

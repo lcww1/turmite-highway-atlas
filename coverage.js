@@ -25,7 +25,7 @@ function loadLength(length) {
     if (!loading.has(length)) {
         const pending = new Promise((resolve, reject) => {
             const script = document.createElement("script");
-            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=advance16";
+            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=frontier454";
             script.onload = () => groups.has(length) ? resolve(groups.get(length)) : reject(Error("Missing rule table"));
             script.onerror = () => reject(Error("The rule table could not be loaded."));
             document.head.append(script);
@@ -223,6 +223,17 @@ function renderRecord(r) {
         }
         details.append(windows);
         clocks.append(element("li", details));
+    }
+    if (coverageRefs.gpu[r.rule]) {
+        const [moves, file] = coverageRefs.gpu[r.rule];
+        clocks.append(element("li", link("data/frontier/"+file+".csv","GPU search · "+(file==="pilot"?"pilot":"follow-up")),
+            " · reached " + fmt(moves) + " physical moves."));
+    }
+    if (coverageRefs.frontier[r.rule]) {
+        const [path, pose, full] = coverageRefs.frontier[r.rule];
+        cite(link("frontier.html#"+r.rule,"Frontier highway")," · position " + fmt(path) +
+            ", pose " + fmt(pose) + ", full event " + fmt(full) + ". ",
+            link("data/frontier/lean/Cases/"+r.rule+".lean","Lean propagation given the measured entrance"));
     }
     if (r.frontier_depth) clocks.append(element("li", link(fieldSource + "late-highways/survey.csv", "East-frontier search"),
         " · " + fmt(r.frontier_depth) + "."));

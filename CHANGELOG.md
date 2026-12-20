@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 20 December 2026 · GPU frontier
+
+[454 additional length-16 highways](FRONTIER.md) bring coverage to 8,932 proved highways. The illustrated index adds 133 drawings and 387 traversal orders. Each case has a forward check, three numerical onset clocks and Lean propagation from a measured entrance.
+
 ## v1.51.0
 
 [Five references from one suffix](PERIOD1052.md) extends both earlier constructions through reference sixteen. Each needs 25 more choices before an exact unwrapped entrance. One alternative supplies seven left turns by wrapping. Three [competing highways](PERIOD1052.md#competing-highways) have Lean proofs that all later choices are irrelevant.

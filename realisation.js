@@ -119,7 +119,7 @@
         by("make-word").value=s;
         const extra=length-B;
         const link=by("make-proof"), n=+current.n;
-        const root=(n>=17?(document.querySelector('meta[name="atlas-archive"]')?.content||""):"")+"data/family-24/";
+        const root=(n>=16?(document.querySelector('meta[name="atlas-archive"]')?.content||""):"")+"data/family-24/";
         if(n===11||n===12||n===13||n===14||n===15||n===16||n===17){
             link.href=root+(shorter?"central-732/Frontier.lean":current.folder+(n===17?"Ref17x":n===16?"Ref16x":n===15?"Ref15x":n===14?"Ref14x":n===13?"Ref13x":"Order")+current.order.padStart(3,"0")+".lean");
             link.nextElementSibling.href=root+current.folder+(shorter?"lengths":"fixed"+n)+".csv";

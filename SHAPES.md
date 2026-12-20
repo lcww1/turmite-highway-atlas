@@ -1,5 +1,7 @@
 # Which highway shapes appear to be new?
 
+The [20 December frontier results](FRONTIER.md) add 133 drawings and 387 orders to the illustrated index. The source review below retains its original scope.
+
 Of the twelve rules in the original table below, **4** have an earlier example of the same ordered traversal. The other **8** draw an earlier footprint with a different traversal. Across the original review of 25 literal blank starts, the corresponding counts are **17** and **8**. The [four additions in v1.8.0](#one-right-turn-in-the-rule) bring the totals to 29 apparently novel determinations, 17 earlier traversals and 12 apparently new traversals. All 29 have earlier drawings.
 
 A **drawing** (or footprint) is the set of unit lattice edges covered by the repeating highway, ignoring how often the ant uses an edge. An **ordered traversal** records every turn in time order. We allow translation, square-grid rotations and reflections, and any starting step within the repeating cycle. Reversing time is a different traversal unless its forward turn sequence independently matches. The drawing excludes the transient path and the background colours.

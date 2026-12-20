@@ -2,102 +2,133 @@
 
 [All lengths](README.md)
 
-| Rule | Path onset | Full onset | Period | Drift (E, N) | Rule determination | Drawing | Traversal |
-|---|---:|---:|---:|---:|---|---|---|
-| [LRLRLRLRLLRRLRLL](../rules/16/LRLRLRLRLLRRLRLL.md) | 891 | 896 | 108 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLLRRRLLL](../rules/16/LRLRLRLRLLRRRLLL.md) | 871 | 873 | 108 | (+2, -2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLLRRRRLL](../rules/16/LRLRLRLRLLRRRRLL.md) | 875 | 880 | 108 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRLLLLLL](../rules/16/LRLRLRLRLRLLLLLL.md) | 569 | 570 | 104 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRLLLLLR](../rules/16/LRLRLRLRLRLLLLLR.md) | 569 | 570 | 104 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRLLLLRL](../rules/16/LRLRLRLRLRLLLLRL.md) | 569 | 570 | 104 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRLLLLRR](../rules/16/LRLRLRLRLRLLLLRR.md) | 569 | 570 | 104 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRLLLRLL](../rules/16/LRLRLRLRLRLLLRLL.md) | 569 | 570 | 104 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRLLLRLR](../rules/16/LRLRLRLRLRLLLRLR.md) | 569 | 570 | 104 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRLLLRRL](../rules/16/LRLRLRLRLRLLLRRL.md) | 569 | 570 | 104 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRLLLRRR](../rules/16/LRLRLRLRLRLLLRRR.md) | 569 | 570 | 104 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRLLRLLL](../rules/16/LRLRLRLRLRLLRLLL.md) | 770 | 872 | 104 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRLLRLLR](../rules/16/LRLRLRLRLRLLRLLR.md) | 770 | 872 | 104 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRLLRLRL](../rules/16/LRLRLRLRLRLLRLRL.md) | 770 | 872 | 104 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRLLRLRR](../rules/16/LRLRLRLRLRLLRLRR.md) | 770 | 872 | 104 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRLLRRLL](../rules/16/LRLRLRLRLRLLRRLL.md) | 585 | 586 | 104 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRLLRRLR](../rules/16/LRLRLRLRLRLLRRLR.md) | 585 | 586 | 104 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRLLRRRL](../rules/16/LRLRLRLRLRLLRRRL.md) | 585 | 586 | 104 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRLLRRRR](../rules/16/LRLRLRLRLRLLRRRR.md) | 585 | 586 | 104 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRLRRLLR](../rules/16/LRLRLRLRLRLRRLLR.md) | 1,382 | 1,383 | 104 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRLRRRLR](../rules/16/LRLRLRLRLRLRRRLR.md) | 669 | 670 | 104 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRRRLLLL](../rules/16/LRLRLRLRLRRRLLLL.md) | 996 | 1,097 | 104 | (-2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRRRLLLR](../rules/16/LRLRLRLRLRRRLLLR.md) | 996 | 1,097 | 104 | (-2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRRRLLRL](../rules/16/LRLRLRLRLRRRLLRL.md) | 996 | 1,097 | 104 | (-2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRRRLLRR](../rules/16/LRLRLRLRLRRRLLRR.md) | 996 | 1,097 | 104 | (-2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRRRRRRL](../rules/16/LRLRLRLRLRRRRRRL.md) | 1,488 | 1,489 | 192 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRLRRRRRRR](../rules/16/LRLRLRLRLRRRRRRR.md) | 1,488 | 1,489 | 192 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRLRRLLRRLRL](../rules/16/LRLRLRLRRLLRRLRL.md) | 45,590,233 | 45,590,235 | 1,038 | (-5, -7) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRLRLRRLLRRRLL](../rules/16/LRLRLRLRRLLRRRLL.md) | 367,575 | 367,576 | 976 | (+6, +6) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRLRLRRLRLRRLR](../rules/16/LRLRLRLRRLRLRRLR.md) | 51,027,155 | 51,027,157 | 184 | (-2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRLRLRRRRRRLLR](../rules/16/LRLRLRLRRRRRRLLR.md) | 645,516 | 645,519 | 19,680 | (-24, -78) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRLRLRRRRRRRLR](../rules/16/LRLRLRLRRRRRRRLR.md) | 1,098,998 | 1,099,006 | 27,528 | (+24, +78) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRLRRLLLRLRRLL](../rules/16/LRLRLRRLLLRLRRLL.md) | 167,092 | 167,093 | 560 | (-8, +0) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRLRRLLLRLRRRR](../rules/16/LRLRLRRLLLRLRRRR.md) | 4,393,986 | 4,394,004 | 912 | (-8, +0) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRLRRLLLRRLRRL](../rules/16/LRLRLRRLLLRRLRRL.md) | 681 | 684 | 468 | (+0, +8) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRRLLLRRLRRR](../rules/16/LRLRLRRLLLRRLRRR.md) | 681 | 684 | 468 | (+0, +8) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRRLLRLLLRRR](../rules/16/LRLRLRRLLRLLLRRR.md) | 5,674,586 | 5,674,587 | 780 | (-8, +0) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRLRRLLRLLRLLR](../rules/16/LRLRLRRLLRLLRLLR.md) | 2,416,143 | 2,417,343 | 1,234 | (+7, +5) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRLRRLLRLLRRRR](../rules/16/LRLRLRRLLRLLRRRR.md) | 24,459,064 | 24,459,065 | 3,100 | (-4, +16) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRLRRLLRRLRRLL](../rules/16/LRLRLRRLLRRLRRLL.md) | 367,489 | 367,490 | 708 | (+0, +8) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRLRRLLRRRRLRL](../rules/16/LRLRLRRLLRRRRLRL.md) | 1,718 | 1,720 | 1,482 | (-3, +13) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRLRRLRLLRLRLL](../rules/16/LRLRLRRLRLLRLRLL.md) | 1,294 | 1,426 | 138 | (+3, -1) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRRLRLLRLRLR](../rules/16/LRLRLRRLRLLRLRLR.md) | 1,294 | 1,426 | 138 | (+3, -1) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRRLRLLRLRRR](../rules/16/LRLRLRRLRLLRLRRR.md) | 1,298 | 1,430 | 138 | (+3, -1) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRRLRRLLLRLL](../rules/16/LRLRLRRLRRLLLRLL.md) | 35,483,156 | 35,483,157 | 256 | (+2, -2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRLRRLRRLRLLRL](../rules/16/LRLRLRRLRRLRLLRL.md) | 3,324 | 3,326 | 320 | (-4, -4) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRLRRRLLRLRLRR](../rules/16/LRLRLRRRLLRLRLRR.md) | 900,559 | 900,561 | 594 | (+3, +5) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRLRRRLRRLRRRR](../rules/16/LRLRLRRRLRRLRRRR.md) | 1,181,958 | 1,182,055 | 830 | (+3, -11) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRRLLLRLLLLRRR](../rules/16/LRLRRLLLRLLLLRRR.md) | 1,209 | 1,406 | 196 | (-2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRRLLLRLLLRRRR](../rules/16/LRLRRLLLRLLLRRRR.md) | 8,478,657 | 8,478,658 | 296 | (+2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRRLLLRLLRRRRL](../rules/16/LRLRRLLLRLLRRRRL.md) | 48,288,087 | 48,288,088 | 312 | (-2, -2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRRLRLLLRLRLRL](../rules/16/LRLRRLRLLLRLRLRL.md) | 15,925 | 15,926 | 4,696 | (+22, +18) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRRLRLLRLRRRRL](../rules/16/LRLRRLRLLRLRRRRL.md) | 7,668,328 | 7,668,330 | 1,404 | (+6, +6) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRRLRLRLRRLLLL](../rules/16/LRLRRLRLRLRRLLLL.md) | 23,961 | 23,964 | 272 | (-2, -2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRRLRRLLLLRLLR](../rules/16/LRLRRLRRLLLLRLLR.md) | 783 | 784 | 100 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRRLRRLLLLRLRL](../rules/16/LRLRRLRRLLLLRLRL.md) | 779 | 780 | 100 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRRLRRLLLLRLRR](../rules/16/LRLRRLRRLLLLRLRR.md) | 779 | 780 | 100 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRRLRRLLLLRRLL](../rules/16/LRLRRLRRLLLLRRLL.md) | 775 | 776 | 100 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRRLRRLLLLRRLR](../rules/16/LRLRRLRRLLLLRRLR.md) | 775 | 776 | 100 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRRLRRLLLLRRRL](../rules/16/LRLRRLRRLLLLRRRL.md) | 775 | 776 | 100 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRRLRRLLLLRRRR](../rules/16/LRLRRLRRLLLLRRRR.md) | 775 | 776 | 100 | (-2, -2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRRLRRLRRLLLLL](../rules/16/LRLRRLRRLRRLLLLL.md) | 18,683 | 18,739 | 1,362 | (+9, -11) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRRLRRLRRLLRRL](../rules/16/LRLRRLRRLRRLLRRL.md) | 384 | 408 | 556 | (+6, +4) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRRLRRLRRRRLLL](../rules/16/LRLRRLRRLRRRRLLL.md) | 61,634,826 | 61,634,827 | 262 | (-3, +1) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRRLRRRLLLLLLR](../rules/16/LRLRRLRRRLLLLLLR.md) | 43,751,521 | 43,752,109 | 594 | (+1, +3) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRRLRRRLLLRLLR](../rules/16/LRLRRLRRRLLLRLLR.md) | 24,116,581 | 24,116,591 | 294 | (+1, +3) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRRLRRRLLRRLRR](../rules/16/LRLRRLRRRLLRRLRR.md) | 17,050,022 | 17,050,023 | 2,328 | (-6, +18) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRRLRRRLRLLRLR](../rules/16/LRLRRLRRRLRLLRLR.md) | 35,553,759 | 35,553,760 | 680 | (+2, +6) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRRLRRRLRRLRLL](../rules/16/LRLRRLRRRLRRLRLL.md) | 1,568 | 1,677 | 210 | (+1, +3) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRRLRRRLRRLRLR](../rules/16/LRLRRLRRRLRRLRLR.md) | 1,568 | 1,677 | 210 | (+1, +3) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRRLRRRLRRLRRL](../rules/16/LRLRRLRRRLRRLRRL.md) | 1,572 | 1,681 | 210 | (+1, +3) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRLRRRLLLRRRLRLR](../rules/16/LRLRRRLLLRRRLRLR.md) | 60,260,164 | 60,260,197 | 1,672 | (-4, -12) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRRRLRLLRLRLLL](../rules/16/LRLRRRLRLLRLRLLL.md) | 19,456,707 | 19,457,055 | 398 | (+1, +3) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRRRLRRLRRRRRL](../rules/16/LRLRRRLRRLRRRRRL.md) | 15,880 | 16,038 | 172 | (+2, +2) | Previously reported | Earlier footprint | Archived in v1.30.0 |
-| [LRLRRRRLLLRRRLRL](../rules/16/LRLRRRRLLLRRRLRL.md) | 1,147,151 | 1,147,165 | 316 | (-2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRRRRLRLLRRLRL](../rules/16/LRLRRRRLRLLRRLRL.md) | 4,418,341 | 4,418,343 | 230 | (-1, -3) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRRRRRLRLLRRLL](../rules/16/LRLRRRRRLRLLRRLL.md) | 94,655,837 | 94,656,130 | 288 | (+2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRLRRRRRRRRRLLRL](../rules/16/LRLRRRRRRRRRLLRL.md) | 71,195,570 | 71,195,577 | 908 | (-2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRRLLLRLLLRLLRLL](../rules/16/LRRLLLRLLLRLLRLL.md) | 1,596,568 | 1,596,570 | 330 | (+3, -3) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRRLLLRLRRLRRRLL](../rules/16/LRRLLLRLRRLRRRLL.md) | 15,641,877 | 15,641,884 | 270 | (+3, -3) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRRLLRLRLLLLLLRL](../rules/16/LRRLLRLRLLLLLLRL.md) | 2,849,786 | 2,849,790 | 372 | (-2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRRLLRLRLRLLLRRR](../rules/16/LRRLLRLRLRLLLRRR.md) | 166,214 | 166,215 | 1,726 | (-9, -3) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRRLRLLLLRRRRRLR](../rules/16/LRRLRLLLLRRRRRLR.md) | 620,781 | 620,783 | 4,676 | (+10, -10) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRRLRLLLRRRLLLRR](../rules/16/LRRLRLLLRRRLLLRR.md) | 2,670,568 | 2,670,569 | 910 | (+7, -1) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRRLRLLRRRLLRLRR](../rules/16/LRRLRLLRRRLLRLRR.md) | 64,662,596 | 64,662,597 | 458 | (+3, +3) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRRLRLRRLRLLRLLR](../rules/16/LRRLRLRRLRLLRLLR.md) | 275,616 | 275,621 | 152 | (+2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRRLRLRRLRLLRRRL](../rules/16/LRRLRLRRLRLLRRRL.md) | 94,886,069 | 94,886,070 | 164 | (-2, -2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRRRLLRLRLLLLLLL](../rules/16/LRRRLLRLRLLLLLLL.md) | 200 | 201 | 80 | (+2, +2) | Previously reported | Earlier rule report | Earlier rule report |
-| [LRRRLLRLRLLLRRRR](../rules/16/LRRRLLRLRLLLRRRR.md) | 1,652 | 1,655 | 112 | (-2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRRRLRLRLLRLLRRR](../rules/16/LRRRLRLRLLRLLRRR.md) | 8,850,058 | 8,850,059 | 294 | (-3, -3) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRRRLRLRLLRRLRRL](../rules/16/LRRRLRLRLLRRLRRL.md) | 27,346 | 27,559 | 254 | (-3, -3) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRRRLRRLLLRLRLLL](../rules/16/LRRRLRRLLLRLRLLL.md) | 785,450 | 785,451 | 1,730 | (+9, +9) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRRRLRRLLRRRLRRL](../rules/16/LRRRLRRLLRRRLRRL.md) | 9,528,886,230 | 9,528,886,481 | 564 | (-4, +4) | Repetition of a reported rule | Earlier footprint | Earlier traversal |
-| [LRRRRLRRRLLRLRRL](../rules/16/LRRRRLRRRLLRLRRL.md) | 19,360,750 | 19,360,751 | 1,160 | (+6, +6) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRRRRLRRRLLRRLRL](../rules/16/LRRRRLRRRLLRRLRL.md) | 6,669,598 | 6,669,834 | 288 | (-2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRRRRLRRRLLRRRLR](../rules/16/LRRRRLRRRLLRRRLR.md) | 320,388 | 320,393 | 432 | (+2, -2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
-| [LRRRRLRRRLLRRRRL](../rules/16/LRRRRLRRRLLRRRRL.md) | 10,734,596 | 10,734,630 | 288 | (-2, -2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| Rule | Path onset | Pose onset | Full onset | Period | Drift (E, N) | Rule determination | Drawing | Traversal |
+|---|---:|---:|---:|---:|---:|---|---|---|
+| [LLRLRLLRLLLLRRLR](../rules/16/LLRLRLLRLLLLRRLR.md) | 42,765,170 | 42,765,171 | 42,765,175 | 212 | (+2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRLLRLLLLRRRR](../rules/16/LLRLRLLRLLLLRRRR.md) | 94,854,033 | 94,854,034 | 94,854,034 | 220 | (+2, -2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRLLRLLLRRLLL](../rules/16/LLRLRLLRLLLRRLLL.md) | 25,399,691 | 25,399,692 | 25,399,834 | 308 | (-2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRLLRLRLLLLLR](../rules/16/LLRLRLLRLRLLLLLR.md) | 132,374,321 | 132,374,322 | 132,374,372 | 196 | (-2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRLLRLRLLLLRL](../rules/16/LLRLRLLRLRLLLLRL.md) | 201,307,242 | 201,307,243 | 201,307,243 | 416 | (-2, +2) | Priority unassessed | Frontier addition | Frontier addition |
+| [LLRLRLLRLRLLLLRR](../rules/16/LLRLRLLRLRLLLLRR.md) | 330,608,976 | 330,608,977 | 330,608,977 | 212 | (-2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRLLRLRLRLLRL](../rules/16/LLRLRLLRLRLRLLRL.md) | 826,762,744 | 826,762,745 | 826,762,754 | 260 | (-2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRLLRLRRLLRRL](../rules/16/LLRLRLLRLRRLLRRL.md) | 766,032,141 | 766,032,142 | 766,032,142 | 188 | (+2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRLLRLRRLRLLR](../rules/16/LLRLRLLRLRRLRLLR.md) | 954,102,803 | 954,102,804 | 954,102,808 | 220 | (-2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRLLRLRRRLLLL](../rules/16/LLRLRLLRLRRRLLLL.md) | 449,776,566 | 449,776,567 | 449,776,583 | 244 | (-2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRLLRRLLLLLLL](../rules/16/LLRLRLLRRLLLLLLL.md) | 46,905,361 | 46,905,362 | 46,905,430 | 392 | (-2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRLLRRLLLLRLL](../rules/16/LLRLRLLRRLLLLRLL.md) | 2,587,488 | 2,587,489 | 2,587,498 | 392 | (-2, -2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRLLRRLLLLRRL](../rules/16/LLRLRLLRRLLLLRRL.md) | 11,687 | 11,688 | 11,690 | 480 | (-2, -2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRLLRRLLLLRRR](../rules/16/LLRLRLLRRLLLLRRR.md) | 57,476 | 57,477 | 57,713 | 440 | (-2, -2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRLLRRLLLRLRL](../rules/16/LLRLRLLRRLLLRLRL.md) | 601,205,677 | 601,205,678 | 601,205,678 | 376 | (+2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRLLRRLLLRRLR](../rules/16/LLRLRLLRRLLLRRLR.md) | 164,939,170 | 164,939,171 | 164,939,171 | 304 | (-2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRLLRRLLLRRRR](../rules/16/LLRLRLLRRLLLRRRR.md) | 3,264,379 | 3,264,380 | 3,264,381 | 260 | (-2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRLLRRLLRLLRR](../rules/16/LLRLRLLRRLLRLLRR.md) | 380,655,262 | 380,655,263 | 380,655,263 | 336 | (-2, -2) | Priority unassessed | Frontier addition | Frontier addition |
+| [LLRLRLLRRLLRRLLL](../rules/16/LLRLRLLRRLLRRLLL.md) | 94,721,845 | 94,721,846 | 94,721,856 | 620 | (+2, -2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRLLRRRLLLRLR](../rules/16/LLRLRLLRRRLLLRLR.md) | 400,281,472 | 400,281,473 | 400,281,476 | 1,352 | (-8, -8) | Priority unassessed | Frontier addition | Frontier addition |
+| [LLRLRLLRRRLLLRRL](../rules/16/LLRLRLLRRRLLLRRL.md) | 826,254,961 | 826,254,962 | 826,255,181 | 252 | (-2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRLLRRRLRRLRL](../rules/16/LLRLRLLRRRLRRLRL.md) | 241,175,842 | 241,175,843 | 241,175,843 | 348 | (-2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRLLRRRRLLLLL](../rules/16/LLRLRLLRRRRLLLLL.md) | 216,399,000 | 216,399,001 | 216,399,003 | 1,620 | (+6, +6) | Priority unassessed | Frontier addition | Frontier addition |
+| [LLRLRLRLLLRLRLLL](../rules/16/LLRLRLRLLLRLRLLL.md) | 223,697,048 | 223,697,049 | 223,697,397 | 740 | (+2, -6) | Priority unassessed | Frontier addition | Frontier addition |
+| [LLRLRLRLLLRRLLRL](../rules/16/LLRLRLRLLLRRLLRL.md) | 618,207,635 | 618,207,636 | 618,207,636 | 232 | (+2, -2) | Priority unassessed | In earlier index | In earlier index |
+| [LLRLRLRLLLRRLRLR](../rules/16/LLRLRLRLLLRRLRLR.md) | 17,219,595 | 17,219,596 | 17,219,596 | 180 | (-2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRLRLLRLLRLRR](../rules/16/LLRLRLRLLRLLRLRR.md) | 80,439,956 | 80,439,957 | 80,439,961 | 168 | (-2, -2) | Previously reported | Earlier footprint | Archived in v1.30.0 |
+| [LLRLRLRLLRRLLRRR](../rules/16/LLRLRLRLLRRLLRRR.md) | 43,766,330 | 43,766,331 | 43,766,331 | 236 | (+2, -2) | Previously reported | Earlier footprint | Archived in v1.30.0 |
+| [LLRLRLRLRLLLLLLR](../rules/16/LLRLRLRLRLLLLLLR.md) | 160,894,534 | 160,894,535 | 160,894,535 | 184 | (+2, -2) | Priority unassessed | In earlier index | In earlier index |
+| [LLRLRLRLRLLLLLRR](../rules/16/LLRLRLRLRLLLLLRR.md) | 171,914,090 | 171,914,091 | 171,914,095 | 184 | (-2, +2) | Priority unassessed | In earlier index | In earlier index |
+| [LLRLRLRLRLLRLRRL](../rules/16/LLRLRLRLRLLRLRRL.md) | 43,314,592 | 43,314,593 | 43,314,596 | 310 | (+3, -3) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRLRLRRLLLRLR](../rules/16/LLRLRLRLRRLLLRLR.md) | 6,960,569 | 6,960,570 | 6,960,586 | 156 | (+2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRLRRLLLLLRLL](../rules/16/LLRLRLRRLLLLLRLL.md) | 1,462,770 | 1,462,771 | 1,462,771 | 308 | (+2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRLRRLLLLLRRR](../rules/16/LLRLRLRRLLLLLRRR.md) | 148,035,881 | 148,035,882 | 148,035,884 | 260 | (-2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRLRRLLLLRRLL](../rules/16/LLRLRLRRLLLLRRLL.md) | 90,500,983 | 90,500,984 | 90,500,984 | 284 | (+2, -2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRLRRLLLRLLRL](../rules/16/LLRLRLRRLLLRLLRL.md) | 347,377,824 | 347,377,825 | 347,377,825 | 260 | (-2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRLRRLLLRRLRR](../rules/16/LLRLRLRRLLLRRLRR.md) | 744,008,486 | 744,008,487 | 744,008,595 | 260 | (+2, +2) | Priority unassessed | In earlier index | In earlier index |
+| [LLRLRLRRLLLRRRLR](../rules/16/LLRLRLRRLLLRRRLR.md) | 201,276,861 | 201,276,862 | 201,276,913 | 260 | (+2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRLRRLLRRLLLL](../rules/16/LLRLRLRRLLRRLLLL.md) | 38,330 | 38,331 | 38,333 | 264 | (-2, -2) | Previously reported | Earlier footprint | Archived in v1.30.0 |
+| [LLRLRLRRLRLLRLLL](../rules/16/LLRLRLRRLRLLRLLL.md) | 347,042,897 | 347,042,898 | 347,042,903 | 200 | (-2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRLRRLRRLLRLR](../rules/16/LLRLRLRRLRRLLRLR.md) | 209,324,122 | 209,324,123 | 209,324,125 | 1,068 | (-8, +8) | Priority unassessed | Frontier addition | Frontier addition |
+| [LLRLRLRRLRRLRLLR](../rules/16/LLRLRLRRLRRLRLLR.md) | 414,767,884 | 414,767,885 | 414,767,887 | 200 | (-2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRLRRLRRLRLRL](../rules/16/LLRLRLRRLRRLRLRL.md) | 445,946,113 | 445,946,114 | 445,946,114 | 176 | (-2, +2) | Priority unassessed | In earlier index | In earlier index |
+| [LLRLRLRRLRRLRLRR](../rules/16/LLRLRLRRLRRLRLRR.md) | 339,323,036 | 339,323,037 | 339,323,039 | 200 | (-2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRLRRRLLRLLRL](../rules/16/LLRLRLRRRLLRLLRL.md) | 153,703,898 | 153,703,899 | 153,703,899 | 1,454 | (+9, +3) | Priority unassessed | In earlier index | In earlier index |
+| [LLRLRLRRRLLRLLRR](../rules/16/LLRLRLRRRLLRLLRR.md) | 709,848 | 709,849 | 709,849 | 2,968 | (-18, -6) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRLRRRLLRLRRR](../rules/16/LLRLRLRRRLLRLRRR.md) | 13,390,785 | 13,390,786 | 13,390,786 | 1,418 | (+3, -9) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRLRRRLLRRLRR](../rules/16/LLRLRLRRRLLRRLRR.md) | 108,718 | 108,719 | 109,034 | 8,852 | (+36, +12) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLLLLLLLLRR](../rules/16/LLRLRRLLLLLLLLRR.md) | 221,765 | 221,766 | 222,102 | 648 | (-2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLLLLLLLRRL](../rules/16/LLRLRRLLLLLLLRRL.md) | 255,864 | 255,865 | 256,343 | 808 | (+2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLLLLLRLLRR](../rules/16/LLRLRRLLLLLRLLRR.md) | 185,581 | 185,582 | 185,849 | 712 | (+2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLLLLLRRRRR](../rules/16/LLRLRRLLLLLRRRRR.md) | 343,422 | 343,423 | 343,752 | 616 | (-2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLLLLRRRRRR](../rules/16/LLRLRRLLLLRRRRRR.md) | 70,793 | 70,794 | 70,798 | 644 | (-2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLLLRLLLLRR](../rules/16/LLRLRRLLLRLLLLRR.md) | 1,227,280 | 1,227,281 | 1,227,484 | 488 | (+2, -2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLLRLRLLRLR](../rules/16/LLRLRRLLRLRLLRLR.md) | 568,612,502 | 568,612,503 | 568,612,604 | 232 | (-2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRRLLRRLLLLLR](../rules/16/LLRLRRLLRRLLLLLR.md) | 327,375,589 | 327,375,590 | 327,375,590 | 704 | (+4, +4) | Priority unassessed | Frontier addition | Frontier addition |
+| [LLRLRRLLRRLLLLRR](../rules/16/LLRLRRLLRRLLLLRR.md) | 599,360,812 | 599,360,813 | 599,361,315 | 1,416 | (-6, -6) | Priority unassessed | Frontier addition | Frontier addition |
+| [LLRLRRLLRRLRLLRL](../rules/16/LLRLRRLLRRLRLLRL.md) | 172,521,333 | 172,521,334 | 172,521,334 | 152 | (+2, -2) | Priority unassessed | In earlier index | In earlier index |
+| [LLRLRRLLRRLRLRRR](../rules/16/LLRLRRLLRRLRLRRR.md) | 469,629,967 | 469,629,968 | 469,629,968 | 152 | (+2, -2) | Priority unassessed | In earlier index | In earlier index |
+| [LLRLRRLLRRLRRLLR](../rules/16/LLRLRRLLRRLRRLLR.md) | 105,326,092 | 105,326,093 | 105,326,174 | 164 | (-2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRRLLRRLRRLRL](../rules/16/LLRLRRLLRRLRRLRL.md) | 177,394,248 | 177,394,249 | 177,394,404 | 164 | (-2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRRLLRRLRRRLL](../rules/16/LLRLRRLLRRLRRRLL.md) | 446,428,174 | 446,428,175 | 446,428,179 | 208 | (+2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRRLRLLLLLLRR](../rules/16/LLRLRRLRLLLLLLRR.md) | 371,685 | 371,686 | 371,818 | 272 | (+2, -2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLRLLLLLRRR](../rules/16/LLRLRRLRLLLLLRRR.md) | 1,081,962 | 1,081,963 | 1,082,043 | 1,888 | (-6, -6) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLRLLLLRLLL](../rules/16/LLRLRRLRLLLLRLLL.md) | 629,809 | 629,810 | 629,810 | 272 | (-2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLRLLLRLLRL](../rules/16/LLRLRRLRLLLRLLRL.md) | 742,126,842 | 742,126,843 | 742,126,847 | 3,048 | (-12, -12) | Priority unassessed | Frontier addition | Frontier addition |
+| [LLRLRRLRLLLRLRLL](../rules/16/LLRLRRLRLLLRLRLL.md) | 24,052,552 | 24,052,553 | 24,052,553 | 272 | (+2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLRLLLRRLRL](../rules/16/LLRLRRLRLLLRRLRL.md) | 13,172,830 | 13,172,831 | 13,172,831 | 1,704 | (-6, -6) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLRLLLRRRLL](../rules/16/LLRLRRLRLLLRRRLL.md) | 331,885,889 | 331,885,890 | 331,885,895 | 1,128 | (-4, -4) | Priority unassessed | Frontier addition | Frontier addition |
+| [LLRLRRLRLLRLLLLL](../rules/16/LLRLRRLRLLRLLLLL.md) | 174,818,906 | 174,818,907 | 174,818,923 | 224 | (+2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRRLRLLRLLLLR](../rules/16/LLRLRRLRLLRLLLLR.md) | 144,106,661 | 144,106,662 | 144,106,662 | 936 | (+6, -6) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRRLRLLRLLLRL](../rules/16/LLRLRRLRLLRLLLRL.md) | 196,782,342 | 196,782,343 | 196,782,343 | 336 | (-2, -2) | Priority unassessed | Frontier addition | Frontier addition |
+| [LLRLRRLRLLRLLLRR](../rules/16/LLRLRRLRLLRLLLRR.md) | 659,149,301 | 659,149,302 | 659,149,302 | 272 | (+2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRRLRLLRLRLLR](../rules/16/LLRLRRLRLLRLRLLR.md) | 558,107,905 | 558,107,906 | 558,107,907 | 720 | (+4, +4) | Priority unassessed | Frontier addition | Frontier addition |
+| [LLRLRRLRLLRLRLRR](../rules/16/LLRLRRLRLLRLRLRR.md) | 344,267,003 | 344,267,004 | 344,267,005 | 152 | (-2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRRLRLLRLRRLL](../rules/16/LLRLRRLRLLRLRRLL.md) | 843,788,654 | 843,788,655 | 843,788,655 | 464 | (+2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRRLRLLRRLLRR](../rules/16/LLRLRRLRLLRRLLRR.md) | 189,745,032 | 189,745,033 | 189,745,033 | 720 | (+4, +4) | Priority unassessed | Frontier addition | Frontier addition |
+| [LLRLRRLRLLRRLRLL](../rules/16/LLRLRRLRLLRRLRLL.md) | 3,271,273 | 3,271,274 | 3,271,274 | 1,968 | (+6, -6) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLRLLRRLRLR](../rules/16/LLRLRRLRLLRRLRLR.md) | 107,645,219 | 107,645,220 | 107,645,222 | 236 | (-2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRRLRLLRRLRRL](../rules/16/LLRLRRLRLLRRLRRL.md) | 6,313,639 | 6,313,640 | 6,313,640 | 464 | (+2, -2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLRLLRRRLLL](../rules/16/LLRLRRLRLLRRRLLL.md) | 203,028,067 | 203,028,068 | 203,028,068 | 272 | (+2, -2) | Priority unassessed | In earlier index | In earlier index |
+| [LLRLRRLRLLRRRLRL](../rules/16/LLRLRRLRLLRRRLRL.md) | 266,851,952 | 266,851,953 | 266,851,953 | 224 | (-2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRRLRLRLLRLRR](../rules/16/LLRLRRLRLRLLRLRR.md) | 114,286,789 | 114,286,790 | 114,286,979 | 232 | (-2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRRLRLRLRLLLR](../rules/16/LLRLRRLRLRLRLLLR.md) | 506,504,579 | 506,504,580 | 506,504,592 | 400 | (+2, +2) | Priority unassessed | Frontier addition | Frontier addition |
+| [LLRLRRLRLRLRRLLL](../rules/16/LLRLRRLRLRLRRLLL.md) | 379,013,488 | 379,013,489 | 379,013,489 | 336 | (+2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRRLRLRRLLRLR](../rules/16/LLRLRRLRLRRLLRLR.md) | 30,534,641 | 30,534,642 | 30,534,643 | 464 | (-2, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLRLRRLRRRR](../rules/16/LLRLRRLRLRRLRRRR.md) | 291,328,166 | 291,328,167 | 291,328,181 | 192 | (+2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRRLRLRRRLLLL](../rules/16/LLRLRRLRLRRRLLLL.md) | 721,737,254 | 721,737,255 | 721,737,255 | 236 | (+2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRRLRLRRRLLLR](../rules/16/LLRLRRLRLRRRLLLR.md) | 46,427,733 | 46,427,734 | 46,427,734 | 264 | (-2, -2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLRLRRRLLRL](../rules/16/LLRLRRLRLRRRLLRL.md) | 359,884,119 | 359,884,120 | 359,884,120 | 264 | (+2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRRLRLRRRLRLL](../rules/16/LLRLRRLRLRRRLRLL.md) | 17,465,848 | 17,465,849 | 17,465,849 | 896 | (+6, +6) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLRLRRRRLRL](../rules/16/LLRLRRLRLRRRRLRL.md) | 56,191,776 | 56,191,777 | 56,191,777 | 296 | (-2, -2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLRRLLLRRRL](../rules/16/LLRLRRLRRLLLRRRL.md) | 801,311,463 | 801,311,464 | 801,311,465 | 208 | (+2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRRLRRLLLRRRR](../rules/16/LLRLRRLRRLLLRRRR.md) | 219,536,897 | 219,536,898 | 219,536,907 | 208 | (+2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRRLRRLLRRRLR](../rules/16/LLRLRRLRRLLRRRLR.md) | 28,366,583 | 28,366,584 | 28,366,694 | 282 | (-3, +3) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLRRLRLRLRL](../rules/16/LLRLRRLRRLRLRLRL.md) | 33,269,800 | 33,269,801 | 33,269,801 | 192 | (+2, -2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRLRRRLLLLLL](../rules/16/LLRLRRLRRRLLLLLL.md) | 65,141,344 | 65,141,345 | 65,141,349 | 1,769,928 | (-336, +336) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRLRRRLRLLLRRLL](../rules/16/LLRLRRRLRLLLRRLL.md) | 648,026,364 | 648,026,365 | 648,026,412 | 168 | (-2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRLRRRLRRLLLLLR](../rules/16/LLRLRRRLRRLLLLLR.md) | 180,437,351 | 180,437,352 | 180,437,358 | 784 | (-4, +4) | Priority unassessed | Frontier addition | Frontier addition |
+| [LLRRLLLLLLLLLRLL](../rules/16/LLRRLLLLLLLLLRLL.md) | 347,264,019 | 347,264,020 | 347,264,023 | 1,736 | (-4, +4) | Priority unassessed | Frontier addition | Frontier addition |
+| [LLRRLLLLLLLRLLLL](../rules/16/LLRRLLLLLLLRLLLL.md) | 186,925,689 | 186,925,690 | 186,926,152 | 2,060 | (+6, -6) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLLLLLLRRRLL](../rules/16/LLRRLLLLLLLRRRLL.md) | 682,167,817 | 682,167,818 | 682,167,829 | 292 | (+2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLLLLLRLLLLL](../rules/16/LLRRLLLLLLRLLLLL.md) | 112,965,410 | 112,965,411 | 112,965,503 | 524 | (-2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLLLLRLLLLRR](../rules/16/LLRRLLLLLRLLLLRR.md) | 124,205,364 | 124,205,365 | 124,205,371 | 1,916 | (-8, -8) | Priority unassessed | Frontier addition | Frontier addition |
+| [LLRRLLLLLRLRRLRR](../rules/16/LLRRLLLLLRLRRLRR.md) | 128,706,469 | 128,706,470 | 128,706,596 | 130 | (+1, +1) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLLLLRRRLLLL](../rules/16/LLRRLLLLLRRRLLLL.md) | 261,061,886 | 261,061,887 | 261,062,083 | 312 | (+2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLLLRLLLLLLR](../rules/16/LLRRLLLLRLLLLLLR.md) | 836,587,931 | 836,587,932 | 836,588,158 | 228 | (+2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLLLRLRRRLRL](../rules/16/LLRRLLLLRLRRRLRL.md) | 240,350,054 | 240,350,055 | 240,350,055 | 228 | (+0, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLLLRRRLLLLL](../rules/16/LLRRLLLLRRRLLLLL.md) | 755,030,123 | 755,030,124 | 755,030,127 | 264 | (-2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLLRLLLLRRLL](../rules/16/LLRRLLLRLLLLRRLL.md) | 626,273,294 | 626,273,295 | 626,273,296 | 320 | (-2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLLRLLRRLLRR](../rules/16/LLRRLLLRLLRRLLRR.md) | 21,780,495 | 21,780,496 | 21,780,516 | 548 | (-4, +2) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRRLLLRRRLLLRLR](../rules/16/LLRRLLLRRRLLLRLR.md) | 230,472,994 | 230,472,995 | 230,473,003 | 296 | (+2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLRLLLLLLLRL](../rules/16/LLRRLLRLLLLLLLRL.md) | 813,129,207 | 813,129,208 | 813,129,220 | 140 | (+2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLRLLLLLRLLR](../rules/16/LLRRLLRLLLLLRLLR.md) | 144,267,371 | 144,267,372 | 144,267,524 | 156 | (-2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLRLLLRRLLLR](../rules/16/LLRRLLRLLLRRLLLR.md) | 778,403,351 | 778,403,352 | 778,403,386 | 82 | (-1, -1) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLRLLLRRLRRL](../rules/16/LLRRLLRLLLRRLRRL.md) | 211,356,379 | 211,356,380 | 211,356,380 | 184 | (+2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLRLLLRRRRRR](../rules/16/LLRRLLRLLLRRRRRR.md) | 2,888,787 | 2,888,788 | 2,888,788 | 536 | (+4, -4) | Apparently novel | Earlier footprint | Earlier traversal |
+| [LLRRLLRLLRRLLRLR](../rules/16/LLRRLLRLLRRLLRLR.md) | 124,197,946 | 124,197,947 | 124,197,975 | 244 | (-2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLRLRRLRLRRL](../rules/16/LLRRLLRLRRLRLRRL.md) | 701,465,795 | 701,465,796 | 701,465,852 | 118 | (+1, -1) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLRRLLRLLLLR](../rules/16/LLRRLLRRLLRLLLLR.md) | 187,776,708 | 187,776,709 | 187,776,709 | 90 | (-1, +1) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLRRLRLLLRLR](../rules/16/LLRRLLRRLRLLLRLR.md) | 124,354,403 | 124,354,404 | 124,354,404 | 224 | (-2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLRRLRLRRLLL](../rules/16/LLRRLLRRLRLRRLLL.md) | 308,297,276 | 308,297,277 | 308,297,533 | 264 | (-2, -2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLRRRLLLRLRR](../rules/16/LLRRLLRRRLLLRLRR.md) | 720,738,272 | 720,738,273 | 720,738,273 | 70 | (+1, -1) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLRRRLRLRLLL](../rules/16/LLRRLLRRRLRLRLLL.md) | 567,015,808 | 567,015,809 | 567,016,029 | 224 | (-2, +2) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLLRRRLRRRLLL](../rules/16/LLRRLLRRRLRRRLLL.md) | 800,026,909 | 800,026,910 | 800,026,912 | 1,606 | (-7, -7) | Priority unassessed | Frontier addition | Frontier addition |
+| [LLRRLLRRRRLRLLRL](../rules/16/LLRRLLRRRRLRLLRL.md) | 178,993,125 | 178,993,126 | 178,993,131 | 66 | (-1, -1) | Priority unassessed | In earlier index | Frontier addition |
+| [LLRRLRLLLLLRRRLL](../rules/16/LLRRLRLLLLLRRRLL.md) | 1,011,990 | 1,011,991 | 1,011,999 | 340 | (+2, +0) | Previously reported | In v1.30.0 · priority open | Archived in v1.30.0 |
+| [LLRRLRLLLLRRLLRR](../rules/16/LLRRLRLLLLRRLLRR.md) | 9,408,717 | 9,408,718 | 9,408,719 | 108 | (-2, +2) | Previously reported | Earlier rule report | Earlier rule report |

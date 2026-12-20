@@ -72,11 +72,11 @@ def main():
     if not __debug__:raise RuntimeError("run without Python -O")
     rows=records(ROOT/"data/highways.csv")
     by_word={r["rule"]:r for r in rows}
-    assert len(by_word)==len(rows)==3994
+    assert len(by_word)==len(rows)==4448
     sources = (ROOT/"SOURCES.md").read_text()
     readme = (ROOT/"README.md").read_text()
     categories = Counter(r["prior_status"] for r in rows)
-    assert len(categories) == 5
+    assert len(categories) == 6 and categories["Priority unassessed"] == 454
     for label, n in categories.items():
         assert f"| {label} | {n:,} |" in sources, (label, n)
     assert f'**{categories["Previously reported"]:,}** rules have an earlier rule-level report' in readme

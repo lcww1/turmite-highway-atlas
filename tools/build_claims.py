@@ -98,6 +98,19 @@ def plate(c, r, cid, proofs):
     for claim in [cid, least, *onsets]:
         c.cite(claim, "replay", "blank and future rays" if word not in LONG else "long-period sheet",
                trace, command=command, locator=base)
+    if r["prior_status"] == "Priority unassessed":
+        for claim in [cid, least, *onsets]:
+            c.cite(claim, "independent-replay", "forward walk from blank and translated tape",
+                   "data/frontier/independent.json", locator=word,
+                   command=f"python3 tools/replay_frontier.py ./replay ./check_window {word}")
+        c.cite(cid, "independent-replay", "numerical entrance at full onset",
+               "data/frontier/entries.csv", locator=word,
+               command=f"python3 tools/replay_frontier.py ./replay ./check_window {word}")
+        c.cite(cid, "lean", "propagation conditional on measured blank entrance",
+               f"data/frontier/lean/Cases/{word}.lean",
+               decl=f"TurmiteLean.Highways.Frontier.{word}.blank_if_entry",
+               command=f"cd data/frontier/lean && lake build Cases.{word}",
+               audit="data/frontier/lean/axioms.txt")
     for key in dict.fromkeys([base, word]):
         for number, entry in proofs[key]:
             if word != key and entry["kind"] != "Prefix theorem":

@@ -9,6 +9,10 @@ python3 data/fixtures/p14784-near-miss/verify.py --trace
 
 The first check replays two blank starts on a sparse board, checks the [forward rays](METHODS.md#checking-an-infinite-tail-from-finite-data), tests both trace digests and compares the actual CSV bytes. The path, pose and read clocks are 38, 39, 39 for `LLR` and 38, 39, 55 for `LLRLLR`. The latter fails at 54 despite closing in pose. The second check compares two supplied finite boards. Its first different read, turn and landing are at offsets 0, 12 and 13. This is a failed entry. It leaves later escape open.
 
+## GPU frontier
+
+[Rebuild the 454 cases](FRONTIER.md) to check the physical clocks using C++ and C, reconstruct the measured entrances and run Lean. Only propagation from the stated entrance is a Lean claim about the blank orbit.
+
 ## Look up a claim
 
 ```sh
@@ -85,6 +89,6 @@ The catalogue checker validates trace consistency, plates and prefix families. I
 
 The [website](https://lcww1.github.io/turmite-highway-atlas/) includes the static pages, their local link targets and the files used by the interactive viewers. The repository and [release ZIP](https://github.com/lcww1/turmite-highway-atlas/releases/latest) include the full research archive. Use either of those for reproduction, including search inputs, deferred branches, source code and individual Markdown rule cards.
 
-For the period-1,292 study and subsequent large studies the deployed site links to evidence files in the same Git revision using GitHub raw URLs. The ZIP keeps relative links to the local copies. A deployment can be reproduced from a tagged checkout with `GITHUB_SHA=$(git rev-parse HEAD) python3 -B tools/build_pages.py /path/to/new-directory`.
+For the period-1,212 study, the period-1,292 study and subsequent large studies the deployed site links to evidence files in the same Git revision using GitHub raw URLs. The ZIP keeps relative links to the local copies. A deployment can be reproduced from a tagged checkout with `GITHUB_SHA=$(git rev-parse HEAD) python3 -B tools/build_pages.py /path/to/new-directory`.
 
 The [Pages workflow](.github/workflows/pages.yml) stages a web edition below the [GitHub Pages size limit](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits). Run `python3 -B tools/build_pages.py /path/to/new-directory` from a checkout to inspect it. The builder follows links from published HTML. When adding a download built dynamically in JavaScript, include its path in [the web build](tools/build_pages.py) and check the staged site.

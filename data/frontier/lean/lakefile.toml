@@ -1,0 +1,20 @@
+name = "Frontier"
+version = "0.1.0"
+defaultTargets = ["AllCases"]
+
+[[lean_lib]]
+name = "TurmiteLean"
+globs = ["TurmiteLean.**"]
+
+[[lean_lib]]
+name = "Physical"
+
+[[lean_lib]]
+name = "Propagation"
+
+[[lean_lib]]
+name = "Cases"
+globs = ["Cases.**"]
+
+[[lean_lib]]
+name = "AllCases"

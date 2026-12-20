@@ -57,7 +57,8 @@ def collect():
     catalogue = sorted(read_rows(DATA / "highways.csv"), key=lambda r: word_order(r["rule"]))
     representatives = {}
     groups = {}
-    for row in catalogue:
+    # Retain the published lead plate and source when an earlier-sorting word joins a group.
+    for row in sorted(catalogue, key=lambda r: r["prior_status"] == "Priority unassessed"):
         name = row["trace_rule"]
         if name not in representatives:
             if name in COMPACT:
@@ -146,7 +147,7 @@ def group_page(group, additions=None):
                          '<p>Adding one L at the end changes the drawing. The fifteen-letter rule advances 312 spatial repeats over 34,911,892 moves, with 20,189 edges per repeat. The sixteen-letter one advances 24 repeats over 1,769,928 moves, with 13,749 edges per repeat.</p>'
                          +link(other["shape_id"][:20]+".html", "Compare "+other["rule"])+'</section>')
     if rep in ("LLRLRLRRL","LLRRRLRR"):
-        longer, = [r for r in rules if len(r["rule"])==16]
+        longer, = [r for r in rules if len(r["rule"])==16 and r["prior_status"]!="Priority unassessed"]
         parts.append('<section id="shorter"><h2>Two lengths on one drawing</h2>'
                      +f'<p>The shorter rule takes {int(rules[0]["least_period"]):,} moves. '
                      +link("../index.html#"+longer["rule"],longer["rule"])
@@ -306,7 +307,7 @@ def build():
         assert url not in sections
         matches = added.get(sid, [])
         sections[url] = group_page(g, added.get(sid))
-        category = "existing"
+        category = "frontier" if rules[0]["shape_status"] == "Frontier addition" else "existing"
         if sid in old_set:
             category = "shared" if matches else "added"
         elif sid in new_set:
@@ -351,7 +352,7 @@ def build():
     parts = ['<h1>Highway drawings</h1><p>'+intro+'</p>',
              '<p>A drawing groups the repeating unit edges up to translation, rotation and reflection. A traversal keeps the order of turns. '
              +link(long_url,'Compare the 35,592- and 35,156-move highways')+'.</p>',
-             '<p class="index-links">'+link("studies.html#geometry","Guided comparisons")+' · '+link("guide.html#drawings","How drawings are grouped")+' · '+link("data/shapes.csv","Drawing table (CSV)")+' · '+link("data/shape-members.csv","Rule and traversal mapping (CSV)")+'</p>',
+             '<p class="index-links"><a href="frontier.html">454 frontier highways</a> · '+link("studies.html#geometry","Guided comparisons")+' · '+link("guide.html#drawings","How drawings are grouped")+' · '+link("data/shapes.csv","Drawing table (CSV)")+' · '+link("data/shape-members.csv","Rule and traversal mapping (CSV)")+'</p>',
              '<details class="updates"><summary>Drawing studies and additions by release</summary>',
              '<p>New study · '+link("period1292.html","All 1,456 period-1,292 orders from blank")+'</p>',
              '<p>'+link("period1212.html","All 1,170 period-1,212 orders from blank")+'</p>',
@@ -388,8 +389,8 @@ def build():
              '<p>Added in v1.5.0 · '+link("shapes/"+repmap["LLLRL"][0][:20]+".html","A fifth traversal of the 24-edge drawing")+'</p>',
              '<p>First added in v1.3.0 · '+link(new_url,"The 216- and 168-move traversals of one drawing")+'</p>',
              '</details>',
-             '<div class="shape-search" id="browse" hidden><label>Show<select id="shape-set"><option value="all">All drawings</option><option value="short">Eight shorter additions</option><option value="16">224 additions from length 16</option><option value="sheet16">All 434 on the length-16 sheet</option><option value="15">154 additions from length 15</option><option value="shared16">61 with length-16 matches</option><option value="14">111 additions from length 14</option><option value="shared15">44 with length-15 matches</option><option value="13">72 additions from length 13</option><option value="shared">32 with length-14 matches</option></select></label><label>Find an exact rule or period<input type="search" id="shape-search" autocomplete="off" placeholder="e.g. LLR or 268"></label><p id="shape-count" aria-live="polite"></p></div>',
-             '<div class="drawing-grid">'+"\n".join(cards)+'</div><script defer src="shape-search.js?v=34"></script>']
+             '<div class="shape-search" id="browse" hidden><label>Show<select id="shape-set"><option value="all">All drawings</option><option value="frontier">133 frontier additions</option><option value="short">Eight shorter additions</option><option value="16">224 additions from length 16</option><option value="sheet16">All 434 on the length-16 sheet</option><option value="15">154 additions from length 15</option><option value="shared16">61 with length-16 matches</option><option value="14">111 additions from length 14</option><option value="shared15">44 with length-15 matches</option><option value="13">72 additions from length 13</option><option value="shared">32 with length-14 matches</option></select></label><label>Find an exact rule or period<input type="search" id="shape-search" autocomplete="off" placeholder="e.g. LLR or 268"></label><p id="shape-count" aria-live="polite"></p></div>',
+             '<div class="drawing-grid">'+"\n".join(cards)+'</div><script defer src="shape-search.js?v=35"></script>']
     from single_right import extension_body
     sections["single-right.html"] = document("Lengths 17 through 28",
         "Studies", extension_body())
