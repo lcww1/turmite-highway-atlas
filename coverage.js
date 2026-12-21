@@ -25,7 +25,7 @@ function loadLength(length) {
     if (!loading.has(length)) {
         const pending = new Promise((resolve, reject) => {
             const script = document.createElement("script");
-            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=frontier454";
+            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=frontier838";
             script.onload = () => groups.has(length) ? resolve(groups.get(length)) : reject(Error("Missing rule table"));
             script.onerror = () => reject(Error("The rule table could not be loaded."));
             document.head.append(script);
@@ -228,6 +228,12 @@ function renderRecord(r) {
         const [moves, file] = coverageRefs.gpu[r.rule];
         clocks.append(element("li", link("data/frontier/"+file+".csv","GPU search · "+(file==="pilot"?"pilot":"follow-up")),
             " · reached " + fmt(moves) + " physical moves."));
+    }
+    if (coverageRefs.tenBillion[r.rule]) {
+        const [moves, source] = coverageRefs.tenBillion[r.rule];
+        const method = {gpu:"GPU", wide:"wide CPU replay", sparse:"sparse CPU replay"}[source];
+        clocks.append(element("li", link("data/frontier/ten-billion.csv", "Ten-billion-move search"),
+            " · " + fmt(moves) + " physical moves (" + method + ")."));
     }
     if (coverageRefs.frontier[r.rule]) {
         const [path, pose, full] = coverageRefs.frontier[r.rule];

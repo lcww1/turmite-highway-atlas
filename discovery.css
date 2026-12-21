@@ -58,7 +58,7 @@ a.primary:hover{background:#093b3c}
 .exact button:hover{background:#193e3f;color:white}
 #search-feedback{color:var(--clay);margin:6px 0}
 .home .updates{max-width:none;margin:17px 0}
-#catalogue .controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#catalogue .controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .sort-row{flex-wrap:wrap;gap:6px 20px;margin-bottom:14px}
 .sort-row label{display:flex;gap:10px;align-items:center}
 .sort-row .count{margin:0}
@@ -87,6 +87,7 @@ a.primary:hover{background:#093b3c}
 .editorial .group h3 a:first-child{font-weight:400}
 .editorial .group .article-label{display:block;margin-bottom:10px}
 @media(max-width:980px){
+ #catalogue .controls{grid-template-columns:repeat(2,minmax(0,1fr))}
  .welcome{gap:3%}.demo figcaption{padding:12px 14px 8px}.mission h1{font-size:5.8vw}.mission p:not(.rubric){font-size:16px}
  .routes a{padding:0 17px}.routes strong{font-size:25px}.routes a:after{right:12px}
  .questions a{font-size:21px;padding:17px}.actions{font-size:14px;gap:14px}

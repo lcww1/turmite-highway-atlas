@@ -132,7 +132,9 @@ function renderList() {
         later.replaceChildren(link((extra ? "sweep.html#" : "coverage.html#") + query,
             query + (extra ? " · view the later highway proof and trace" : " · check evidence in rule coverage")));
     }
-    const filtered=rows.filter(r=>(!status || r.prior_status===status) &&
+    const campaign=el("campaign").value;
+    const filtered=rows.filter(r=>(!campaign || (campaign==="ten-billion" ? tenBillionRules.has(r.rule) : r.prior_status==="Priority unassessed")) &&
+        (!status || r.prior_status===status) &&
         (!shape || r.shape_status===shape) && (!traversal || r.traversal_status===traversal) &&
         r.rule.includes(query));
     const order=el("order").value;
@@ -188,7 +190,7 @@ el("catalogue-search").addEventListener("submit", event => {
 });
 el("catalogue-search").addEventListener("reset", event => {
     event.preventDefault();
-    for (const id of ["search","priority","shape-filter","traversal-filter"]) el(id).value="";
+    for (const id of ["search","campaign","priority","shape-filter","traversal-filter"]) el(id).value="";
     el("order").value="late";
     el("search-feedback").textContent="";
     page=0;
@@ -196,13 +198,13 @@ el("catalogue-search").addEventListener("reset", event => {
     el("search").focus();
 });
 el("search").addEventListener("input", () => {el("search-feedback").textContent="";});
-for(const id of ["search","order","priority","shape-filter","traversal-filter"])
+for(const id of ["search","order","campaign","priority","shape-filter","traversal-filter"])
     el(id).addEventListener(id==="search"?"input":"change",()=>{page=0;renderList();});
 window.addEventListener("hashchange",()=>route(true));
 const initialView=new URLSearchParams(location.search).get("view");
-if (initialView==="frontier") {
+if (["frontier","ten-billion"].includes(initialView)) {
     el("assessments").open=true;
-    el("priority").value="Priority unassessed";
+    el("campaign").value=initialView;
 }
 if (["determinations","traversals","footprints"].includes(initialView)) {
     el("assessments").open=true;

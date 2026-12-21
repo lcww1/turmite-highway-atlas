@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 21 December 2026 · Ten billion moves
+
+[384 additional length-16 highways](FRONTIER.md) bring the illustrated catalogue to 4,832 rules and the full ledger to 9,316 highways. Their traces add 124 drawings and 329 orders to the Shape Index. The [search records](data/frontier/ten-billion.csv) retain each measured stop. Each new case has three onset clocks, independent blank replay and Lean propagation conditional on the measured entrance.
+
 ## 20 December 2026 · GPU frontier
 
 [454 additional length-16 highways](FRONTIER.md) bring coverage to 8,932 proved highways. The illustrated index adds 133 drawings and 387 traversal orders. Each case has a forward check, three numerical onset clocks and Lean propagation from a measured entrance.

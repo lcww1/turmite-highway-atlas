@@ -4,6 +4,8 @@ How many ways can an ant trace the same drawing? In [one family](FAMILY24.md) th
 
 **[Browse the atlas](https://lcww1.github.io/turmite-highway-atlas/) · [Rule records by length](catalogue/README.md) · [Open problems](OPEN_PROBLEMS.md) · [Check a rule](#check-a-rule) · [Download the ledger](data/coverage/rules.csv) · [Explore the drawings](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Browse studies](https://lcww1.github.io/turmite-highway-atlas/studies.html)**
 
+**21 December 2026** · [384 more highways from the ten-billion-move search](FRONTIER.md) · [Browse the new plates](https://lcww1.github.io/turmite-highway-atlas/index.html?view=ten-billion#catalogue) · [124 added drawings](https://lcww1.github.io/turmite-highway-atlas/shapes.html?set=ten-billion#browse)
+
 ## Check a rule
 
 From this checkout, use Python 3 with its standard library.
@@ -19,20 +21,20 @@ python3 tools/verify_two.py .
 ## Which rules are settled?
 
 <!-- coverage-summary -->
-As of 2026-12-20, the ledger answers the highway question for **12,716 of 65,535** L-first words of lengths 1–16. Every literal starts at the origin facing north on a blank lattice.
+As of 2026-12-21, the ledger answers the highway question for **13,100 of 65,535** L-first words of lengths 1–16. Every literal starts at the origin facing north on a blank lattice.
 
 | Outcome | Words | What the evidence establishes |
 |---|---:|---|
-| Highway | 8,932 | The head path eventually repeats with a fixed nonzero displacement. |
+| Highway | 9,316 | The head path eventually repeats with a fixed nonzero displacement. |
 | Highway excluded | 3,784 | A translating path is impossible. Other questions about growth can remain open. |
-| Finite evidence only | 52,819 | The reviewed searches leave the long-term outcome open. |
+| Finite evidence only | 52,435 | The reviewed searches leave the long-term outcome open. |
 | Report awaiting proof | 0 | A report alone cannot establish propagation. |
 
-The highway total includes 4,448 illustrated rules, 309 external certificates, 4,148 archived replays and 27 paths inherited by literal repetition. Each spelling counts once. The illustrated rules trace **777 drawings in 1,221 turn orders**. Within this catalogue 86 proved openings cover 3,158 spellings.
+The highway total includes 4,832 illustrated rules, 309 external certificates, 4,148 archived replays and 27 paths inherited by literal repetition. Each spelling counts once. The illustrated rules trace **901 drawings in 1,550 turn orders**. Within this catalogue 86 proved openings cover 3,158 spellings.
 
 ## Prior reports
 
-[The 454 frontier additions](FRONTIER.md) have no historical priority assessment. The earlier review below covers the other illustrated rules.
+[The 838 frontier additions](FRONTIER.md) have no historical priority assessment. The earlier review below covers the other illustrated rules.
 
 **3,954** rules have an earlier rule-level report and 2 have a published family description. **8** repetitions inherit prior reports and 1 had an earlier escape flag. Of the [29 blank starts with no earlier determination in the sources reviewed](catalogue/apparently-novel.md), 29 have an earlier drawing and 12 have no earlier matching traversal in those sources. [Review scope](SOURCES.md) · [Drawing comparisons](SHAPES.md)
 <!-- /coverage-summary -->

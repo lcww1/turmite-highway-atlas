@@ -1,0 +1,37 @@
+import Propagation
+
+namespace TurmiteLean.Highways.Frontier.LRLLRRLRLRRLRLRL
+set_option maxRecDepth 32768
+set_option maxHeartbeats 32000000
+
+def band : Zone := ⟨⟨-1581,-682,12,10⟩,0x1ff1ff1ff7ff7ff7ff7fffffdff199,⟨[.left,.right,.left,.left,.right,.right,.left,.right,.left,.right,.right,.left,.right,.left,.right,.left],by decide⟩,(-4,0)⟩
+def clock : Nat := 5582832803
+def period : Nat := 264
+
+def a0 : Packed := ⟨(-1570,-681),.west,0x2010101000000000000000005020203010000000000000007030403010000000000090706070501000000000000090809080300000000000000090c0a0402000000000000000809040101000000000000020304020000000000000000010000010000000000000000000000000000000000000000⟩
+def a64 : Packed := ⟨(-1572,-679),.east,0x20101010000000000000000050202030100000000000000070304030100000000000a09070705010000000000000a0a0b0904010000000000000b100d0605030100000000000b0d070405030100000000040504030202010000000000030100010000000000000000000000000000000000000000⟩
+def a128 : Packed := ⟨(-1576,-675),.east,0x20101020201000000000000050202050401000000000000070304040300000000000a09070705010102010000000a0a0b0a05020303010000000b110e0808070501000000000b0e080508080300000000040504030203040200000000030100010000010100000000000000000000000000000000⟩
+def a192 : Packed := ⟨(-1576,-675),.east,0x20101020201000000000000050303050401000000000000070406070602020100000a09070707060606040100000a0a0b0a07060707030000000b110e0809090704020000000b0e080508080301010000040504030203040200000000030100010000010100000000000000000000000000000000⟩
+def a256 : Packed := ⟨(-1572,-679),.east,0x30303030201010100000000070606070502020301000000080607090703040301000a09070809070607050100000a0a0b0b09080908030000000b110f09090c0a04020000000b0e090508090401010000040504030203040200000000030100010000010100000000000000000000000000000000⟩
+def a264 : Packed := ⟨(-1574,-681),.west,0x30303030201010100000000070606070502020301000000080607090703040301000a09070809070607050100000a0a0b0b09080908030000000b110f09090c0a04020000000b0f090508090401010000040505040203040200000000030100030100010100000000000000010100000000000000⟩
+theorem part0 : band.Leg a0 a64 64 := Zone.leg (by decide +kernel)
+theorem part64 : band.Leg a64 a128 64 := Zone.leg (by decide +kernel)
+theorem part128 : band.Leg a128 a192 64 := Zone.leg (by decide +kernel)
+theorem part192 : band.Leg a192 a256 64 := Zone.leg (by decide +kernel)
+theorem part256 : band.Leg a256 a264 8 := Zone.leg (by decide +kernel)
+
+theorem onePeriod : band.Leg a0 a264 period :=
+  (Zone.Leg.append (Zone.Leg.append part0 part64) (Zone.Leg.append part128 (Zone.Leg.append part192 part256)))
+theorem closes : band.checked a0 a264 = true := by decide +kernel
+theorem continuation (s : State) (hit : band.Entry a0 s) : band.Tail period s :=
+  Zone.certify onePeriod closes (by decide +kernel) (by decide +kernel)
+    (by decide +kernel) (by decide +kernel) hit
+theorem prepared : band.Tail period (band.expand a0) :=
+  continuation _ (Zone.prepared band a0)
+theorem blank_if_entry (hit : band.Entry a0 (orbit band.word clock)) :
+    ∀ k j, j<period → (orbit band.word (clock+period*k+j)).observe =
+      translate band.drift k (orbit band.word (clock+j)).observe :=
+  Zone.fromBlank continuation hit
+end TurmiteLean.Highways.Frontier.LRLLRRLRLRRLRLRL
+#print axioms TurmiteLean.Highways.Frontier.LRLLRRLRLRRLRLRL.prepared
+#print axioms TurmiteLean.Highways.Frontier.LRLLRRLRLRRLRLRL.blank_if_entry

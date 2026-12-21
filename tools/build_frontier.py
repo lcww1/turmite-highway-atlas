@@ -24,7 +24,9 @@ def read(path):
 def build():
     batch = read(BATCH / "records.csv")
     words = {r["rule"] for r in batch}
-    assert len(words) == len(batch) == 454
+    assert len(words) == len(batch) == 838
+    latest = {r["rule"] for r in batch if r["cohort"] == "Ten billion"}
+    assert len(latest) == 384
     atlas = [r for r in read(DATA / "highways.csv") if r["rule"] not in words]
     members = [r for r in read(DATA / "shape-members.csv") if r["rule"] not in words]
     assert len(members) == len(atlas) == 3994
@@ -32,13 +34,21 @@ def build():
     old_turns = {r["traversal_id"] for r in members}
     proof = DATA / "proof-records.json"
     proofs = [r for r in json.loads(proof.read_text()) if r["rule"] not in words]
-    for row in batch:
+    # Preserve proof-record item numbers from the first publication.
+    for row in sorted(batch, key=lambda r: (r["rule"] in latest, r["rule"])):
         w = row["rule"]
         a, b, c, p, x, y = (int(row[k]) for k in KEYS)
         sid, tid = row["shape_id"], row["traversal_id"]
         case = f"data/frontier/lean/Cases/{w}.lean"
         page = f"rules/16/{w}.md"
         shape = f"shapes/{sid[:20]}.html#t-{tid[:20]}"
+        campaign_note = ""
+        if w in latest:
+            campaign_note = (
+                "[Ten-billion-move search](../../data/frontier/ten-billion.csv) · "
+                "[One-billion-move endpoint](../../data/frontier/endpoints.csv) · "
+                f"[Rule coverage]({WEB}coverage.html#{w})\n\n"
+            )
         shape_status = "In earlier index" if sid in old_drawings else "Frontier addition"
         traversal_status = "In earlier index" if tid in old_turns else "Frontier addition"
         atlas.append(
@@ -73,7 +83,7 @@ def build():
                 dy=y,
                 certified_from=c,
                 trace_sha256=row["trace_sha256"],
-                edition="2026-12-20",
+                edition="2026-12-21" if w in latest else "2026-12-20",
                 source=case,
                 source_sha256=hashlib.sha256((ROOT / case).read_bytes()).hexdigest(),
                 declaration=f"TurmiteLean.Highways.Frontier.{w}.blank_if_entry",
@@ -96,7 +106,7 @@ The blank lattice starts with the head at the origin facing north. Pose includes
 
 **Drawing** · {shape_status} · **Traversal** · {traversal_status}. The comparison uses the 19 December 2026 illustrated index. Historical priority remains open.
 
-## Propagation from the measured entrance
+{campaign_note}## Propagation from the measured entrance
 
 The [Lean case](../../{case}) proves continuation given the entrance at move {c:,}. A [separate forward walk](../../tools/replay_frontier.py) checks that entrance on the blank orbit. The two numerical walks check the clocks and least period.
 
@@ -119,7 +129,9 @@ The [Lean case](../../{case}) proves continuation given the entrance at move {c:
         header
         + "\nconst atlasRows = "
         + json.dumps(data, ensure_ascii=False, separators=(",", ":"))
-        + ";\n"
+        + ";\nconst tenBillionRules = new Set("
+        + json.dumps(sorted(latest), separators=(",", ":"))
+        + ");\n"
     )
     catalogue([r for r in atlas if len(r["rule"]) == 16])
     study(batch)
@@ -155,24 +167,25 @@ def catalogue(rows):
 
 def study(batch):
     lines = [
-        """<p class="breadcrumb"><a href="index.html?view=frontier#catalogue">Illustrated catalogue</a> · 20 December 2026</p>
-<h1>454 highways from the GPU search</h1>
-<p>The pilot found 63 highways. The billion-move follow-up found 338 among 17,342 untouched words and 53 among 3,926 Radeon survivors. The remaining 20,877 follow-up words have finite evidence only.</p>
-<p>The 454 rules share 231 drawings and 418 turn orders. Compared with the illustrated index on 19 December, they add <strong>133 drawings and 387 orders</strong>. Historical priority remains open.</p>
-<p><a href="index.html?view=frontier#catalogue">Browse the plates</a> · <a href="shapes.html?set=frontier#browse">133 added drawings</a> · <a href="data/frontier/records.csv">All clocks and identifiers</a> · <a href="data/frontier/endpoints.csv">Billion-move endpoints</a></p>
+        """<p class="breadcrumb"><a href="index.html?view=frontier#catalogue">Illustrated catalogue</a> · 21 December 2026</p>
+<h1>838 highways from the GPU search</h1>
+<p>The ten-billion-move search found <strong>384 more highways</strong> among 20,877 words that were still open after one billion moves. Their paths give 235 drawings and 357 traversal orders. Compared with the 20 December index, <strong>124 drawings and 329 orders</strong> are additions. The other 20,493 words reached ten billion moves and remain open.</p>
+<p class="index-links"><a href="index.html?view=ten-billion#catalogue">Browse the 384 plates</a> · <a href="shapes.html?set=ten-billion#browse">124 added drawings</a> · <a href="data/frontier/ten-billion.csv">Ten-billion-move results</a></p>
+<p>The pilot found 63 highways. Its billion-move follow-up found 338 among 17,342 untouched words and 53 among 3,926 Radeon survivors. Together the three searches give 399 drawings and 752 turn orders. Since 19 December the illustrated index has gained 257 drawings and 716 orders. Historical priority remains open.</p>
+<p><a href="index.html?view=frontier#catalogue">All 838 plates</a> · <a href="shapes.html?set=frontier#browse">257 added drawings</a> · <a href="data/frontier/records.csv">Clocks and identifiers</a> · <a href="data/frontier/endpoints.csv">Billion-move endpoints</a></p>
 <h2>What each check establishes</h2>
-<p>The first clock tracks position, the second includes incoming heading and the third includes the colour read. For <a href="index.html#LLRRLRLRRLRLLLLL">LLRRLRLRRLRLLLLL</a>, the colour takes another 4,721 moves to settle after pose. This exceeds four periods.</p>
+<p>The first clock tracks position, the second includes incoming heading and the third includes the colour read. For <a href="index.html#LLRRLRLRRLRLLLLL">LLRRLRLRRLRLLLLL</a>, the colour takes another 4,721 moves to settle after pose. This exceeds four periods. In the new batch, <a href="index.html#LLRLRLLLLLRRRLLR">LLRLRLLLLLRRRLLR</a> takes another 13,203 moves, more than five periods of 2,428.</p>
 <p>Two independent numerical walks check the blank start, clocks, least period and translated tape. Lean proves propagation given the measured entrance at the third clock. The transient and earliest clocks are numerical results.</p>
 <p><a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/FRONTIER.md">Methods and reproduction</a> · <a href="data/frontier/entries.csv">Entrance checks</a> · <a href="data/frontier/lean/axioms.txt">Lean axioms</a> · <a href="data/frontier/independent.json">Forward checks</a></p>
 <h2>Rules by latest full onset</h2>
-<p>Choose a rule to inspect its plate. Each trace starts at the first full event of its repeating cycle. Displacements give east and north components.</p>
+<p>The first 384 rows are the ten-billion-move results. Choose a rule to inspect its plate. Each trace starts at the first full event of its repeating cycle. Displacements give east and north components.</p>
 <div style="overflow-x:auto" role="region" tabindex="0" aria-label="Three clocks and certificates"><table><thead><tr><th>Rule</th><th>Position</th><th>Pose</th><th>Full</th><th>Period</th><th>Shift</th><th>Evidence</th></tr></thead><tbody>"""
     ]
     for r in sorted(batch, key=lambda r: -int(r["full_onset"])):
         w = r["rule"]
         a, b, c, p, x, y = (int(r[k]) for k in KEYS)
         lines.append(
-            f'<tr id="{w}"><th scope="row"><a href="index.html#{w}">{w}</a></th>'
+            f'<tr id="{w}" data-cohort="{r["cohort"]}"><th scope="row"><a href="index.html#{w}">{w}</a></th>'
             f"<td>{a:,}</td><td>{b:,}</td><td>{c:,}</td><td>{p:,}</td><td>({x:+d}, {y:+d})</td>"
             f'<td><a href="shapes/{r["shape_id"][:20]}.html#t-{r["traversal_id"][:20]}">Order</a> · '
             f'<a href="data/traces/{w}.csv">Trace</a> · <a href="data/frontier/lean/Cases/{w}.lean">Lean</a></td></tr>'

@@ -1,4 +1,4 @@
-"""Rebuild both numerical witnesses for the 454 rules from blank. See FRONTIER.md."""
+"""Rebuild both numerical witnesses for the 838 rules from blank. See FRONTIER.md."""
 
 import concurrent.futures
 import csv
@@ -163,6 +163,6 @@ def verify_entry(w, record, p, t, dx, dy, bounds, raw, tail):
 
 
 jobs = table("replays.csv")
-assert len(jobs) == 454 and jobs.keys() == records.keys() == proofs.keys() == entries.keys()
+assert len(jobs) == 838 and jobs.keys() == records.keys() == proofs.keys() == entries.keys()
 with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
     list(pool.map(check, [jobs[w] for w in sys.argv[3:]] if sys.argv[3:] else jobs.values()))

@@ -290,6 +290,10 @@ def products(rows):
     detail_data["gpu"] = {a["rule"]:[int(a["steps"]), "pilot"] for a in records(ROOT/"data/frontier/pilot.csv")}
     detail_data["gpu"].update({a["rule"]:[int(a["physical_steps"]), "endpoints"]
                                for a in records(ROOT/"data/frontier/endpoints.csv")})
+    detail_data["tenBillion"] = {
+        a["rule"]: [int(a["physical_steps"]), a["endpoint_source"]]
+        for a in records(ROOT / "data/frontier/ten-billion.csv")
+    }
     detail_data["frontier"] = {a["rule"]:[int(a[k]) for k in ("path_onset","pose_onset","full_onset")]
                                for a in records(ROOT/"data/frontier/records.csv")}
     detail_data["sweep"] = {a["rule"]: [int(a["moves"]), a["study"], a["outcome"]]

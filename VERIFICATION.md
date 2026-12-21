@@ -11,7 +11,7 @@ The first check replays two blank starts on a sparse board, checks the [forward 
 
 ## GPU frontier
 
-[Rebuild the 454 cases](FRONTIER.md) to check the physical clocks using C++ and C, reconstruct the measured entrances and run Lean. Only propagation from the stated entrance is a Lean claim about the blank orbit.
+[Rebuild the 838 cases](FRONTIER.md) to check the physical clocks using C++ and C, reconstruct the measured entrances and run Lean. Only propagation from the stated entrance is a Lean claim about the blank orbit.
 
 ## Look up a claim
 

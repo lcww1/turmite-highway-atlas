@@ -1,23 +1,23 @@
 shape_id,representative,spatial_repeat_major,spatial_repeat_minor,edges_per_repeat,atlas_traversals,atlas_rules,periods,drawing_assessment,page
 081f1d8c864697fcc3515cf40f74d1bc9694bcbe9de5e6f64544ce15a2ac3115,LR,2,2,38,2,51,104|108,Previously reported drawing,shapes/081f1d8c864697fcc351.html
 8b987403172506a001088fdc79e1205b1975a5975e13e01a3a5667fcda51106f,LLR,1,1,8,8,2732,18|52|68|84|100|116|164|180,Previously reported drawing,shapes/8b987403172506a00108.html
-91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0,LLRL,1,1,20,55,58,70|78|86|90|94|106|110|114|118|122|130|138|142|166|180|184|188|202|208|220|224|228|236|244|252|264|268|280|304|312|340|344|356|372|384|388|396|412|424|452|460|508|564|620|676|732|788|844,Previously reported drawing,shapes/91bc7006e78512e53b53.html
-a4f247deee76e60d0f997f63f8905374304ac8f6b383148226f248231e0aa473,LLLRL,1,1,24,36,38,98|106|118|122|150|170|204|208|224|228|244|252|260|268|296|312|314|332|356|364|380|396|456|484|520|524|766|816|836,Previously reported drawing,shapes/a4f247deee76e60d0f99.html
+91bc7006e78512e53b5327797f6630ea3dfe913437d5296026e3f10ea1cc3ec0,LLRL,1,1,20,81,84,70|78|86|90|94|98|106|110|114|118|122|126|130|134|138|142|158|166|180|184|188|198|202|208|220|224|228|232|236|240|244|252|264|268|276|280|284|304|312|324|336|340|344|348|356|372|384|388|396|412|424|450|452|460|508|520|536|564|620|676|732|788|844|872,Previously reported drawing,shapes/91bc7006e78512e53b53.html
+a4f247deee76e60d0f997f63f8905374304ac8f6b383148226f248231e0aa473,LLLRL,1,1,24,51,53,98|106|118|122|138|142|150|158|170|178|204|208|224|228|236|244|252|256|260|268|280|284|296|300|312|314|332|356|364|380|396|456|484|520|524|588|766|816|836,Previously reported drawing,shapes/a4f247deee76e60d0f99.html
 035ae847d92c0cd71753827e7b716e911688a286fc6c0e3d3f909434c08d9508,LLLLRL,4,4,105,1,1,988,Previously reported drawing,shapes/035ae847d92c0cd71753.html
-3f5a5219d86d703e2752e9c46d7e4374e274c223afc0faab642833dfc5427513,LLLRRR,1,1,12,28,235,38|42|46|50|58|70|78|92|98|108|112|124|132|136|140|144|152|156|228|236|252,Previously reported drawing,shapes/3f5a5219d86d703e2752.html
+3f5a5219d86d703e2752e9c46d7e4374e274c223afc0faab642833dfc5427513,LLLRRR,1,1,12,30,237,38|42|46|50|58|70|78|92|98|106|108|112|124|132|136|140|144|152|156|228|236|252,Previously reported drawing,shapes/3f5a5219d86d703e2752.html
 9dd964f2fc73d04541acd557480d49e5b8c1c4322fe153446116b14bb7f707bd,LLRLRL,2,2,60,2,2,220|264,Previously reported drawing,shapes/9dd964f2fc73d04541ac.html
 82fd4a140ba5d1c1453680a6a71c347c83ed309713ca41c4c83285b2db9d247e,LLRRRL,4,4,155,1,1,896,Previously reported drawing,shapes/82fd4a140ba5d1c14536.html
 994738c87b383fce94caab1474ecffd6ee6701f96b6c6fdacfd6456d17f4977f,LLRLRLR,2,2,40,3,4,196|380|880,Previously reported drawing,shapes/994738c87b383fce94ca.html
-b26f1cb3fefee1e362d7546138f8e186ba64e2a99a304ddf23540231681b8e9d,LLRLRRL,2,2,84,1,1,296,Previously reported drawing,shapes/b26f1cb3fefee1e362d7.html
-fb972318316063426480cd3ca0d9cb42710a2f9a98c705c129b2c8b072f2ff6f,LLRRLRL,1,1,16,41,110,42|46|58|62|66|74|78|82|98|100|104|110|120|124|130|132|138|140|144|146|148|172|180|196|204|228|268|284|300,Previously reported drawing,shapes/fb972318316063426480.html
+b26f1cb3fefee1e362d7546138f8e186ba64e2a99a304ddf23540231681b8e9d,LLRLRRL,2,2,84,2,2,296|516,Previously reported drawing,shapes/b26f1cb3fefee1e362d7.html
+fb972318316063426480cd3ca0d9cb42710a2f9a98c705c129b2c8b072f2ff6f,LLRRLRL,1,1,16,48,117,42|46|58|62|66|74|78|82|98|100|102|104|110|120|124|130|132|138|140|144|146|148|166|172|180|196|204|212|220|228|268|284|300,Previously reported drawing,shapes/fb972318316063426480.html
 5df22034cbf25b109203fc169e0cbe2e927227e5ae07e2d168ad6b180fe4b213,LLRRRLL,2,2,30,2,3,120|148,Previously reported drawing,shapes/5df22034cbf25b109203.html
 5a5ae8cfc23fe1129dd96f9c51c6cdd75ee65953a3841a9fec535663fe9f31c6,LRLLRRL,2,2,50,5,6,168|216|224|240|320,Previously reported drawing,shapes/5a5ae8cfc23fe1129dd9.html
 9ac987b02f0ff845bce55c7e35e1d66100023a298f278f169d4861cfba36c82c,LLLLRLRR,4,4,148,1,2,996,Previously reported drawing,shapes/9ac987b02f0ff845bce5.html
 4a56aecca7370c94036bcf8b2ed9eeca1d94f4ff8087e087821da3a5834ad59b,LLLLRRLR,5,1,128,1,2,922,Previously reported drawing,shapes/4a56aecca7370c94036b.html
-2de2218d1c17b214f3949d3349fe165de50f4ace77ec74b3cc8d024b22880944,LLLLRRRL,1,1,40,1,1,532,Previously reported drawing,shapes/2de2218d1c17b214f394.html
+2de2218d1c17b214f3949d3349fe165de50f4ace77ec74b3cc8d024b22880944,LLLLRRRL,1,1,40,2,2,532|548,Previously reported drawing,shapes/2de2218d1c17b214f394.html
 8b960f0dc296c62073f384c262f0a06003f542a997cb2d383e0ac9772ad106c9,LLRLRRLL,2,2,124,1,1,436,Previously reported drawing,shapes/8b960f0dc296c62073f3.html
 53a9750202efc040306c60961c85255195285f3c0154629f3b10497be9a4ade0,LLRLRRLR,6,6,278,1,1,1000,Previously reported drawing,shapes/53a9750202efc040306c.html
-0975ab8efe31505b398653025f4cc287e1325e7c2aa3e44541193235401ce404,LLRRRLLL,2,2,46,3,3,228|248|280,Previously reported drawing,shapes/0975ab8efe31505b3986.html
+0975ab8efe31505b398653025f4cc287e1325e7c2aa3e44541193235401ce404,LLRRRLLL,2,2,46,4,4,180|228|248|280,Previously reported drawing,shapes/0975ab8efe31505b3986.html
 37e7f3c79caeb3787bdb3f77de7e51e5bf45dadcb0ab8691bd5ac1237cdce556,LLRRRLRR,5,5,116,2,2,1940|3172,Previously reported drawing,shapes/37e7f3c79caeb3787bdb.html
 fc238bd8c688ea6636d29d8bc82063bdf31ac8d0b52e011dddb66e39f32d5941,LRLRLRLL,2,2,35,2,39,88|100,Previously reported drawing,shapes/fc238bd8c688ea6636d2.html
 0628946dc113f8a0f90a4826e3b669a00c3e1163c7bccbc6d14cc98565bacbae,LRLRRLRR,2,2,39,1,1,120,Previously reported drawing,shapes/0628946dc113f8a0f90a.html
@@ -25,82 +25,82 @@ fc238bd8c688ea6636d29d8bc82063bdf31ac8d0b52e011dddb66e39f32d5941,LRLRLRLL,2,2,35
 f2295eb2e11e87a1b22b52219b5c505f4729361fdd6c27a88ed16fefff8d23ec,LRRRLRRL,2,2,80,1,2,564,Previously reported drawing,shapes/f2295eb2e11e87a1b22b.html
 594e72f60b9b268ae85a42ce87b1fcec0a8b4892f257a09f3986ef0527627c4a,LLLLLRLRR,2,2,29,3,3,152|168|216,Previously reported drawing,shapes/594e72f60b9b268ae85a.html
 64646b02f4ecc12a4a253be864be6d11d5d79a1fc4d520dc87e919e07b86af11,LLLLRLRRL,1,1,36,6,6,336|384|412|484|488|1772,Previously reported drawing,shapes/64646b02f4ecc12a4a25.html
-c1bedf9c8742b7c49d57badd71fb89aeaa171f5673f6f56caf0a076814a51284,LLRLLLRRL,2,2,66,1,1,324,"Recorded in v1.13.0, historical priority open",shapes/c1bedf9c8742b7c49d57.html
-acf250d4077a893a23579288fb0722ba32f9b375583f226d1dde72158db99cf8,LLRLRLRRL,2,2,78,3,5,260|264,Previously reported drawing,shapes/acf250d4077a893a2357.html
-6ca95678eb8ebcc436397d0bd0f9e737c0b261d11fbbff083aa22d108aff1618,LLRRLRLRL,1,1,32,13,14,178|244|260|268|288|300|312|388|452|524|620|800,Previously reported drawing,shapes/6ca95678eb8ebcc43639.html
+c1bedf9c8742b7c49d57badd71fb89aeaa171f5673f6f56caf0a076814a51284,LLRLLLRRL,2,2,66,3,3,292|324|376,"Recorded in v1.13.0, historical priority open",shapes/c1bedf9c8742b7c49d57.html
+acf250d4077a893a23579288fb0722ba32f9b375583f226d1dde72158db99cf8,LLRLRLRRL,2,2,78,3,7,260|264,Previously reported drawing,shapes/acf250d4077a893a2357.html
+6ca95678eb8ebcc436397d0bd0f9e737c0b261d11fbbff083aa22d108aff1618,LLRRLRLRL,1,1,32,16,17,178|244|260|268|288|300|312|388|452|484|524|612|620|800,Previously reported drawing,shapes/6ca95678eb8ebcc43639.html
 b6a3dffda92b20a9e278b5a4b36126a0a5dfdbc32867ea5957bfb240fad355f5,LLRRRLRLR,42,42,2356,1,1,17552,Previously reported drawing,shapes/b6a3dffda92b20a9e278.html
 ab7898829dd7e09927229df1329fed636a260e83c29ef9a5b1063a44137c15ef,LRLLRRRLR,4,4,132,1,1,520,Previously reported drawing,shapes/ab7898829dd7e0992722.html
 703c1e9ae7fac7aa7294fffb3a1d5280896d9160fd9232947428e42cb0149074,LRLRLRRLR,6,2,153,1,3,512,Previously reported drawing,shapes/703c1e9ae7fac7aa7294.html
 5a743bc2e926195c3acd5268bf3f1b6a2d1cde8599d4c4ac8798c803c7b57102,LRRRLRRRR,4,4,237,1,1,832,Previously reported drawing,shapes/5a743bc2e926195c3acd.html
 c11cd5e0e0dcadf61942c257a7d057c77a577a73bf7024b6ddd7a31289e4cbfa,LLLLLLRLRR,2,2,58,3,3,200|544,Previously reported drawing,shapes/c11cd5e0e0dcadf61942.html
 34b6e6a2328df04ea196ce0e5c84c9ca3b61b69ec3ebbe57610b1221cf825959,LLLLRLLRRR,4,4,150,1,1,940,Previously reported drawing,shapes/34b6e6a2328df04ea196.html
-069140b77b7ae6e939f679f361ad3b2372157fea5d22332b298b061ec39fb6cc,LLLRLLRLLR,2,2,66,2,2,288|304,Previously reported drawing,shapes/069140b77b7ae6e939f6.html
+069140b77b7ae6e939f679f361ad3b2372157fea5d22332b298b061ec39fb6cc,LLLRLLRLLR,2,2,66,3,3,260|288|304,Previously reported drawing,shapes/069140b77b7ae6e939f6.html
 a70e81b8faf020cfd591a266d48993ac48de0dc88d1348c9f805995a060539f7,LLRLRLRRLL,2,2,102,1,1,332,Previously reported drawing,shapes/a70e81b8faf020cfd591.html
 4c3cbb33a1ffd4015fd400b7f2c6babe9e630346fb88d916b318987ac589f106,LRLLLRLRLL,2,2,65,1,1,248,"Recorded in v1.16.0, historical priority open",shapes/4c3cbb33a1ffd4015fd4.html
 3b075c35f9dc67b7a267a0ae514fa7bfa25dbea41da644fa0bfdfa9a2b65985a,LRLLRLRLLL,4,4,149,1,1,592,Previously reported drawing,shapes/3b075c35f9dc67b7a267.html
-77e625af7b2ebe8dcb56d55a4a87624b6ef90a46781be1dcb806064ea8ca9c93,LRLRLRLRRL,4,4,139,1,3,392,Previously reported drawing,shapes/77e625af7b2ebe8dcb56.html
+77e625af7b2ebe8dcb56d55a4a87624b6ef90a46781be1dcb806064ea8ca9c93,LRLRLRLRRL,4,4,139,1,5,392,Previously reported drawing,shapes/77e625af7b2ebe8dcb56.html
 5c1b1b3999dab1a860fd935c3329b4b9a72e8d64f2822d382e331b10f80aa4da,LRLRRRLRRR,3,1,99,1,1,362,Previously reported drawing,shapes/5c1b1b3999dab1a860fd.html
 61107a3cfb1bda7d8a9021a188a54a55ed61611be637a449c2e592bf05f5a2fe,LLLLRLRRLLR,2,2,28,6,8,116|120|124|128|148,Previously reported drawing,shapes/61107a3cfb1bda7d8a90.html
 0184ab421d525d19b492cf5cb1e86b3d4c17b5195769d971f1bb3ac3fa282789,LLLRLLLLRLL,4,4,135,1,1,1152,"Recorded in v1.21.0, historical priority open",shapes/0184ab421d525d19b492.html
-d91e02a319aaf5c751fe700d3c36a7629f14bfaff96aa2e92d5a0da733f610b8,LLLRLLRRLRL,2,2,65,3,4,224|236|1068,Previously reported drawing,shapes/d91e02a319aaf5c751fe.html
+d91e02a319aaf5c751fe700d3c36a7629f14bfaff96aa2e92d5a0da733f610b8,LLLRLLRRLRL,2,2,65,4,6,224|232|236|1068,Previously reported drawing,shapes/d91e02a319aaf5c751fe.html
 d0a959ea968e6001e0d8f424b7a4f94ed74a852b4b76db1832841560142172e2,LLRLLLLRLRL,2,2,74,3,3,332|396|440,Previously reported drawing,shapes/d0a959ea968e6001e0d8.html
 f321a5dbff7a5d31b528b0401d66958014be8cea804ebc14a22218a15ed88301,LLRRLRRLRLR,2,0,21,2,2,108|116,Previously reported drawing,shapes/f321a5dbff7a5d31b528.html
-605b2f913e2e161a7eda4121d03895113fcd8048116459d999043cbc1a32629e,LLLLRLLRRLLL,2,2,53,1,1,404,Previously reported drawing,shapes/605b2f913e2e161a7eda.html
-312dcebe0ae24fffd9aea113eb3ed1f7128a72d92d44efd23bb43d9c2e50b106,LLRLRRLLRRLR,2,2,44,14,17,152|164|184|196|232|244|264|292|320|340|408|476|516,Previously reported drawing,shapes/312dcebe0ae24fffd9ae.html
+605b2f913e2e161a7eda4121d03895113fcd8048116459d999043cbc1a32629e,LLLLRLLRRLLL,2,2,53,5,5,248|280|320|400|404,Previously reported drawing,shapes/605b2f913e2e161a7eda.html
+312dcebe0ae24fffd9aea113eb3ed1f7128a72d92d44efd23bb43d9c2e50b106,LLRLRRLLRRLR,2,2,44,15,20,152|164|184|196|232|244|264|292|320|340|408|476|516,Previously reported drawing,shapes/312dcebe0ae24fffd9ae.html
 4e61cc32c6e7bdbdbae79cc9436d4f45b0c71c8074f53817058a8718af49b48d,LLRLRRLRLLRL,2,2,89,2,2,936,Drawing priority unassessed,shapes/4e61cc32c6e7bdbdbae7.html
 de4224c4be986605680a12543e16f927d115dcbf549c953ff15ad6a004a094b2,LRLRRLRRRLLL,3,1,79,1,1,314,Previously reported drawing,shapes/de4224c4be986605680a.html
-54a7d8592ee3fdb5d157fd1bd4235eb2a2808bbd9a0e8f3155aa794288fa03da,LRRLRLRRLRLL,2,2,86,2,2,308|460,Previously reported drawing,shapes/54a7d8592ee3fdb5d157.html
+54a7d8592ee3fdb5d157fd1bd4235eb2a2808bbd9a0e8f3155aa794288fa03da,LRRLRLRRLRLL,2,2,86,3,3,308|460|496,Previously reported drawing,shapes/54a7d8592ee3fdb5d157.html
 adde39270902c70ad7ff9a134c67d9540ff0899791af81cc943793427b90050a,LLLLLLLLLRLRR,2,2,61,6,6,236|244|356|588|688,Previously reported drawing,shapes/adde39270902c70ad7ff.html
-e508ef3d79ac5617da84f0810c0de3ab386e49b6a92dd8416464479cf2176f7f,LLLLLLLRLRLLR,2,2,36,13,13,148|152|156|164|168|216|232|240|244|300|348|372|436,Previously reported drawing,shapes/e508ef3d79ac5617da84.html
-6be1ca37a720584433812bd26a5e580c2f495272bb2a871db4924256afca93e0,LLLLLLRLRRRRL,2,2,52,7,11,168|208|216|452|540|600,Previously reported drawing,shapes/6be1ca37a72058443381.html
+e508ef3d79ac5617da84f0810c0de3ab386e49b6a92dd8416464479cf2176f7f,LLLLLLLRLRLLR,2,2,36,17,17,148|152|156|164|168|216|232|240|244|260|280|300|348|372|420|436,Previously reported drawing,shapes/e508ef3d79ac5617da84.html
+6be1ca37a720584433812bd26a5e580c2f495272bb2a871db4924256afca93e0,LLLLLLRLRRRRL,2,2,52,9,13,168|208|216|240|304|452|540|600,Previously reported drawing,shapes/6be1ca37a72058443381.html
 bfb140ec722e00add6c466badf9169b4ab0384ab56a32bf4c40c59f7bd8f40b8,LLLLLLRRRLRRL,6,6,168,1,1,1644,"Recorded in v1.21.0, historical priority open",shapes/bfb140ec722e00add6c4.html
 9adeca99dbc92b95488b2102a87759e6159d0c6b52c6e003530d7f6f6a229b91,LLLLLRLRRLLRR,2,2,40,4,4,184|256|296|324,Previously reported drawing,shapes/9adeca99dbc92b95488b.html
 98069adeb4bf9c1cf41118d8b52595d9ef9ef08aa009427a9a5a33c18fb734e9,LLLLLRRRLLLLL,4,2,96,1,1,840,"Recorded in v1.21.0, historical priority open",shapes/98069adeb4bf9c1cf411.html
-56802f680bc938a380f7b8cf405c202d607abad977e1c3f6772670f03b3e7f6a,LLLLLRRRLLLRR,2,2,32,1,1,200,Previously reported drawing,shapes/56802f680bc938a380f7.html
-ea8722f0ede9ff9664c5d9311ba571751fd7e5970503b1042b96201bbc2925cc,LLLLLRRRRRLLL,1,1,44,2,2,1420|2796,Previously reported drawing,shapes/ea8722f0ede9ff9664c5.html
-cbd39bb38ce35e3e7c9f7af4631bee0535038e20eb42f96c6dfab60e237803f4,LLLLRLLLRLLLL,2,2,62,3,3,236|304|448,Previously reported drawing,shapes/cbd39bb38ce35e3e7c9f.html
+56802f680bc938a380f7b8cf405c202d607abad977e1c3f6772670f03b3e7f6a,LLLLLRRRLLLRR,2,2,32,3,3,200|216|220,Previously reported drawing,shapes/56802f680bc938a380f7.html
+ea8722f0ede9ff9664c5d9311ba571751fd7e5970503b1042b96201bbc2925cc,LLLLLRRRRRLLL,1,1,44,4,4,218|392|1420|2796,Previously reported drawing,shapes/ea8722f0ede9ff9664c5.html
+cbd39bb38ce35e3e7c9f7af4631bee0535038e20eb42f96c6dfab60e237803f4,LLLLRLLLRLLLL,2,2,62,4,4,220|236|304|448,Previously reported drawing,shapes/cbd39bb38ce35e3e7c9f.html
 1cf8bbc16feab5493ddaf80284258e84e741d01e9642e1e74ac4b0648be6ef84,LLLLRLLLRLRLR,2,2,42,1,1,220,"Recorded in v1.21.0, historical priority open",shapes/1cf8bbc16feab5493dda.html
 3fa9d3a6c91554a82bfbe4b232d9356b1b2b1e89c47e8a43f1d2cfdd71087386,LLLLRLLLRLRRL,3,3,125,1,1,1412,"Recorded in v1.21.0, historical priority open",shapes/3fa9d3a6c91554a82bfb.html
-363103d3fc79d7a3126d2e934d5e4881cfa3d11ea692ab1384fdfc5c20d64b05,LLLLRLLRRLLRR,2,2,37,1,1,176,Previously reported drawing,shapes/363103d3fc79d7a3126d.html
+363103d3fc79d7a3126d2e934d5e4881cfa3d11ea692ab1384fdfc5c20d64b05,LLLLRLLRRLLRR,2,2,37,2,2,176|332,Previously reported drawing,shapes/363103d3fc79d7a3126d.html
 0766bbab8ce7f45c4feded81b27c2032bd9046cff12220b62da7cd0787c1a0ae,LLLLRLLRRLRLL,2,2,55,1,1,296,Previously reported drawing,shapes/0766bbab8ce7f45c4fed.html
 a2150e8be61640df3cd34d65b26e567cbdbfb697883881d220478b852f0d3399,LLLLRLRLLLRRR,2,0,16,1,1,116,"Recorded in v1.21.0, historical priority open",shapes/a2150e8be61640df3cd3.html
 fc767a11510f8f85703ec1f43f63b776a498f4b329af3c93883977bccfcf4d2f,LLLLRRLRLLLLL,6,6,172,1,1,1348,"Recorded in v1.21.0, historical priority open",shapes/fc767a11510f8f85703e.html
-c67bde5dc58c17c3e3fa9ada02ed91ee7726494a84a8a5fd330a7b371685a67c,LLLLRRRRRLLLL,1,1,28,17,17,158|244|248|252|276|284|300|332|344|352|392|420|480|616|644|872|1580,Previously reported drawing,shapes/c67bde5dc58c17c3e3fa.html
-b61b731e90723e6bbbc15e60a68d356dd9433e1cbc20847b591f2193bbaac819,LLLRLLLLRRRLL,2,2,69,1,1,336,Previously reported drawing,shapes/b61b731e90723e6bbbc1.html
-1ef8888087cea4b6faf1198b511460c58fe9fad5a336baa6cf0300a7e134b23d,LLLRLLRLLRLLL,2,2,41,1,1,212,Previously reported drawing,shapes/1ef8888087cea4b6faf1.html
+c67bde5dc58c17c3e3fa9ada02ed91ee7726494a84a8a5fd330a7b371685a67c,LLLLRRRRRLLLL,1,1,28,30,31,138|158|228|232|244|248|252|276|284|296|300|332|336|344|352|380|392|420|480|604|616|644|716|868|872|1580,Previously reported drawing,shapes/c67bde5dc58c17c3e3fa.html
+b61b731e90723e6bbbc15e60a68d356dd9433e1cbc20847b591f2193bbaac819,LLLRLLLLRRRLL,2,2,69,2,2,336|380,Previously reported drawing,shapes/b61b731e90723e6bbbc1.html
+1ef8888087cea4b6faf1198b511460c58fe9fad5a336baa6cf0300a7e134b23d,LLLRLLRLLRLLL,2,2,41,2,2,196|212,Previously reported drawing,shapes/1ef8888087cea4b6faf1.html
 efb7e878fcfca8e64385739846d3f8db6178fb68322516670c687724bca86b02,LLLRLLRLLRLRL,2,2,60,1,1,292,Previously reported drawing,shapes/efb7e878fcfca8e64385.html
 85f244273a86a564b2f4c026bcdae2ade2092bbed1d35621053db6c76f550558,LLLRLLRRRLRRL,2,2,42,3,4,156|196|244,Previously reported drawing,shapes/85f244273a86a564b2f4.html
-b83c3b82ac50864d000fa3f988c77df8442452c653ceb147cbed0065edeec03b,LLLRLRLLLLRRR,2,2,32,1,1,148,Previously reported drawing,shapes/b83c3b82ac50864d000f.html
+b83c3b82ac50864d000fa3f988c77df8442452c653ceb147cbed0065edeec03b,LLLRLRLLLLRRR,2,2,32,2,2,148|196,Previously reported drawing,shapes/b83c3b82ac50864d000f.html
 6b428ae6f2f5f15261af1f21e90799b958f99e461813f7b7454b3a8253c1005d,LLLRRLRLLRRLR,6,6,124,1,1,920,"Recorded in v1.21.0, historical priority open",shapes/6b428ae6f2f5f15261af.html
 6a5a699001234cefe1a3766ae683fb40595e51d8cafe8ea797a412bd513a3d32,LLLRRLRLLRRRL,11,11,408,1,1,2158,"Recorded in v1.21.0, historical priority open",shapes/6a5a699001234cefe1a3.html
 3c95a55480a86ed983eb548c21d9413cb8e16b9be2cd1c0a7ee7eb2a509de86f,LLLRRRLLRLRRR,5,5,112,1,1,466,"Recorded in v1.21.0, historical priority open",shapes/3c95a55480a86ed983eb.html
 78ebe56e222e9bd57e924ceec3610b442c9854a6d30e9f4b82629061c4dfc1cc,LLLRRRLLRRRLL,3,3,80,2,2,386|422,"Recorded in v1.21.0, historical priority open",shapes/78ebe56e222e9bd57e92.html
 8de53228b4823c8015bee6bf0e9d2b0a0f5baabb53c86bb3c27fe505305498de,LLRLLLRLLRLRR,7,3,187,1,2,726,"Recorded in v1.21.0, historical priority open",shapes/8de53228b4823c8015be.html
-160163c089b98aa689ac34a15077793c0ebed58b5dc2f5221b7d7bf7a1649d85,LLRLRLLLRLLLL,2,2,66,1,1,356,"Recorded in v1.21.0, historical priority open",shapes/160163c089b98aa689ac.html
-5240ebe0b9db1485e85eca6e77a0d7bfa586128e5eb6e60dcd8c13d10c0cae9a,LLRLRLLLRLLRR,2,2,38,6,6,168|192|212|220|224|292,Previously reported drawing,shapes/5240ebe0b9db1485e85e.html
-021a2e77966d6fe51c9675302e6c26685e5832afb2b1cc6129a9828f9cb531d2,LLRLRLLLRLRRR,2,2,44,2,2,152|200,Previously reported drawing,shapes/021a2e77966d6fe51c96.html
+160163c089b98aa689ac34a15077793c0ebed58b5dc2f5221b7d7bf7a1649d85,LLRLRLLLRLLLL,2,2,66,2,2,304|356,"Recorded in v1.21.0, historical priority open",shapes/160163c089b98aa689ac.html
+5240ebe0b9db1485e85eca6e77a0d7bfa586128e5eb6e60dcd8c13d10c0cae9a,LLRLRLLLRLLRR,2,2,38,8,8,168|192|212|220|224|244|292,Previously reported drawing,shapes/5240ebe0b9db1485e85e.html
+021a2e77966d6fe51c9675302e6c26685e5832afb2b1cc6129a9828f9cb531d2,LLRLRLLLRLRRR,2,2,44,3,3,152|200|248,Previously reported drawing,shapes/021a2e77966d6fe51c96.html
 b6025ad0e43cae51ee288e21ea39fe309490ab73a936718660b0730a3ebc0bb1,LLRLRLLLRRLLR,6,6,230,1,1,860,"Recorded in v1.21.0, historical priority open",shapes/b6025ad0e43cae51ee28.html
 e92cc815909c3d9a3fafbad973c0a5e8e9001b975a27ff0a255f04b0cb0fdcbe,LLRLRLLRLRLLL,2,2,49,4,4,152|188|192|196,Previously reported drawing,shapes/e92cc815909c3d9a3faf.html
 4a5df1c9bc33d259eaef5617027a22f21735c8b1a477955b51c073993811e1f3,LLRLRLRLRLLLL,2,2,49,2,4,184|192,Previously reported drawing,shapes/4a5df1c9bc33d259eaef.html
-37ae8cc772cc1cf2084657518555ac68264e66263b9ddfb2921c48ffc9e21e55,LLRLRLRRLLLRR,2,2,86,1,1,284,"Recorded in v1.21.0, historical priority open",shapes/37ae8cc772cc1cf20846.html
+37ae8cc772cc1cf2084657518555ac68264e66263b9ddfb2921c48ffc9e21e55,LLRLRLRRLLLRR,2,2,86,1,3,284,"Recorded in v1.21.0, historical priority open",shapes/37ae8cc772cc1cf20846.html
 e66eb32ce94ad90f4ceeeb34802a7d8eacc28160a9f74086edf138cccd96a310,LLRLRLRRRLLRR,9,3,181,1,1,754,"Recorded in v1.21.0, historical priority open",shapes/e66eb32ce94ad90f4cee.html
-6320b83f125f509464579015fdd60a73bf04f469db1571e26d28c1278518ef36,LLRLRRLLLLRLR,2,2,68,6,6,232|256|424,Previously reported drawing,shapes/6320b83f125f50946457.html
+6320b83f125f509464579015fdd60a73bf04f469db1571e26d28c1278518ef36,LLRLRRLLLLRLR,2,2,68,8,8,232|256|276|424|440,Previously reported drawing,shapes/6320b83f125f50946457.html
 6a3f6d53639352e0daad35c3049392f76a0a1c8ee7165f6429c08257674a00da,LLRLRRLLLRRLL,2,2,100,1,1,360,Previously reported drawing,shapes/6a3f6d53639352e0daad.html
 39595be7a916709529a72c83db8efd981fa960b8c87303cb6d83949a459b626f,LLRLRRLLLRRLR,2,2,116,1,1,424,"Recorded in v1.21.0, historical priority open",shapes/39595be7a916709529a7.html
-f5e05a5cca86295f3f8ed4c6e1dbb6a4e96196ad82858cd1677c59bfb66704c3,LLRLRRLLLRRRR,2,2,60,6,6,196|224|232|276|524|724,Previously reported drawing,shapes/f5e05a5cca86295f3f8e.html
-eb732bb7a1745aa891c7ef84a37392fd7c502bd284736287a528333d49aba153,LLRLRRLRLLLRR,2,2,65,1,1,224,"Recorded in v1.21.0, historical priority open",shapes/eb732bb7a1745aa891c7.html
-63d438dc045d2cb8467419110fd3b614982bf854ed24557e6393aff152dfd9b5,LLRLRRLRLRRRR,2,2,145,1,1,552,"Recorded in v1.21.0, historical priority open",shapes/63d438dc045d2cb84674.html
+f5e05a5cca86295f3f8ed4c6e1dbb6a4e96196ad82858cd1677c59bfb66704c3,LLRLRRLLLRRRR,2,2,60,10,10,196|224|232|276|296|304|380|388|524|724,Previously reported drawing,shapes/f5e05a5cca86295f3f8e.html
+eb732bb7a1745aa891c7ef84a37392fd7c502bd284736287a528333d49aba153,LLRLRRLRLLLRR,2,2,65,2,5,224|232,"Recorded in v1.21.0, historical priority open",shapes/eb732bb7a1745aa891c7.html
+63d438dc045d2cb8467419110fd3b614982bf854ed24557e6393aff152dfd9b5,LLRLRRLRLRRRR,2,2,145,2,2,512|552,"Recorded in v1.21.0, historical priority open",shapes/63d438dc045d2cb84674.html
 385b8bd9123041dd9d367917854dc93f2c52d1c5f651be7d1f40bb389953bbcd,LLRLRRRLRRLLL,28,28,4413,1,1,63500,"Recorded in v1.21.0, historical priority open",shapes/385b8bd9123041dd9d36.html
 2a6c363c378c9c93e9cce4758d069444c7402bd2006bbaee887de85c412af131,LLRRLRRRLRLLL,12,0,444,1,1,2632,Previously reported drawing,shapes/2a6c363c378c9c93e9cc.html
-fd60688cf58e0363daf9a524e8fac9830b50ba560b6785352be02a6de3b22de7,LLRRRLLLLLLRL,2,2,54,4,4,264|292|348|360,Previously reported drawing,shapes/fd60688cf58e0363daf9.html
-0191c603a84b091da885c0541ab584c0d3be30c7b175b84884594f2d66fdc82d,LLRRRLLLLLRRL,2,2,70,5,5,244|280|328|364|368,Previously reported drawing,shapes/0191c603a84b091da885.html
-22ee4fc7782500ca773ce93d5b2225f217ce8bc48f8711de49c148328cc72c0b,LLRRRLLLRLLLL,2,0,44,1,3,196,Previously reported drawing,shapes/22ee4fc7782500ca773c.html
+fd60688cf58e0363daf9a524e8fac9830b50ba560b6785352be02a6de3b22de7,LLRRRLLLLLLRL,2,2,54,11,11,204|212|220|256|264|292|332|348|360|392|588,Previously reported drawing,shapes/fd60688cf58e0363daf9.html
+0191c603a84b091da885c0541ab584c0d3be30c7b175b84884594f2d66fdc82d,LLRRRLLLLLRRL,2,2,70,6,6,244|280|328|364|368,Previously reported drawing,shapes/0191c603a84b091da885.html
+22ee4fc7782500ca773ce93d5b2225f217ce8bc48f8711de49c148328cc72c0b,LLRRRLLLRLLLL,2,0,44,3,6,196|212|512,Previously reported drawing,shapes/22ee4fc7782500ca773c.html
 d942a54e23fd153913b2da136241bb96dbdc2edca6eafe79f7f711e8fa4b7de9,LLRRRLLRLLLLR,5,5,152,1,1,714,"Recorded in v1.21.0, historical priority open",shapes/d942a54e23fd153913b2.html
 45f401a31d4f474f5809fa4ef454e42998c5c5f53879d2c5ff1a940a283a8deb,LLRRRLLRLLLRL,3,3,87,1,1,358,"Recorded in v1.21.0, historical priority open",shapes/45f401a31d4f474f5809.html
 793494f8e2775db372ccfc23cb0cd1ff0cd27e705f4b53c17484332fc641bfc3,LLRRRLLRLRLLL,5,5,200,1,1,982,"Recorded in v1.21.0, historical priority open",shapes/793494f8e2775db372cc.html
 11f0cadd1d58f625cb4047003d2b958e1a2a17cc92561fcff9d7c24dd531faa3,LLRRRLRLLRLRL,5,5,72,1,26,206,Previously reported drawing,shapes/11f0cadd1d58f625cb40.html
 bc63f60b3d9da020cc3be12eb8368e5578e6a62fbda701647391eb831fbc3d28,LLRRRLRRLLLRL,6,6,113,1,1,660,"Recorded in v1.21.0, historical priority open",shapes/bc63f60b3d9da020cc3b.html
-64f52fbf39627c25958ddb68f18a745512785b96356c846689e86b552358d7c0,LLRRRRLRLLLLR,2,0,32,7,9,148|156|172|180|188|228,Previously reported drawing,shapes/64f52fbf39627c25958d.html
+64f52fbf39627c25958ddb68f18a745512785b96356c846689e86b552358d7c0,LLRRRRLRLLLLR,2,0,32,9,11,148|156|172|180|188|220|228,Previously reported drawing,shapes/64f52fbf39627c25958d.html
 e91edde2eb020cdedf22a12ab33ad0d2d5573b26bbd695ab09ad4d53742ff389,LRLLLLRLLRLRR,2,2,41,1,1,172,"Recorded in v1.21.0, historical priority open",shapes/e91edde2eb020cdedf22.html
 b228f0a587eb51916d111d8ad799caca946abb949dfa982ecf725f3710d01c2f,LRLLRLRLRLLLL,11,3,318,1,1,1070,Previously reported drawing,shapes/b228f0a587eb51916d11.html
 9309dd79f2574aa8b1d7371a432126ab1d110e22a8af81679df95e52f9a6c094,LRLLRLRRLLRRL,2,2,51,2,2,152,Previously reported drawing,shapes/9309dd79f2574aa8b1d7.html
@@ -111,9 +111,9 @@ c6346ddc290ab5b90deb3292af9a9242b47584a1675fdd8467ce66b0fc2ad277,LRLLRRLLLRLRL,2
 a6a1b4986bbffafcb184e3007f42a30112f84f94f757e89c73b5faa2e79b835e,LRLRLRLRLLLLL,5,3,140,1,1,442,"Recorded in v1.21.0, historical priority open",shapes/a6a1b4986bbffafcb184.html
 ab5671f020a9be988e7c85cce6c21ce6c1c33ff9b9b5a9857310d142b7b9218d,LRLRLRLRLRLRL,11,7,316,1,1,894,"Recorded in v1.21.0, historical priority open",shapes/ab5671f020a9be988e7c.html
 0fb1c44fb4232190af82188bd60fe4c643348df360726ea0fde56e7a1f07db19,LRLRLRLRRRRRL,24,0,1010,1,1,3400,"Recorded in v1.21.0, historical priority open",shapes/0fb1c44fb4232190af82.html
-b4298e28c1588adfd6b6a6ca07840384ffe0b546c9dc7a47c76dbd4b05689bd9,LRLRLRLRRRRRR,24,0,1008,1,1,3260,"Recorded in v1.21.0, historical priority open",shapes/b4298e28c1588adfd6b6.html
+b4298e28c1588adfd6b6a6ca07840384ffe0b546c9dc7a47c76dbd4b05689bd9,LRLRLRLRRRRRR,24,0,1008,2,2,3212|3260,"Recorded in v1.21.0, historical priority open",shapes/b4298e28c1588adfd6b6.html
 3c75a14f276a6dac85cd2878b4206cf1319b63a7000b30d62cfe2f7edb7d03fd,LRLRLRRLLLRRR,8,0,160,1,1,544,"Recorded in v1.21.0, historical priority open",shapes/3c75a14f276a6dac85cd.html
-fc05739f38e86e1187fead2b4804de8a8166b170070e476a11a6f293bfe1d05d,LRLRLRRLLRRRL,2,2,51,9,10,176|180|184|188|192,Previously reported drawing,shapes/fc05739f38e86e1187fe.html
+fc05739f38e86e1187fead2b4804de8a8166b170070e476a11a6f293bfe1d05d,LRLRLRRLLRRRL,2,2,51,11,12,176|180|184|188|192|264,Previously reported drawing,shapes/fc05739f38e86e1187fe.html
 af5959cc2eadcae64aecab373cb6f71cf1c0b91a3e0e785dfcdf7eb9786bb99a,LRLRLRRLRLRLL,3,1,48,1,1,146,Previously reported drawing,shapes/af5959cc2eadcae64aec.html
 941e9e00b51b3b271dccfba2469872645775d32e64758c6c268038096254d3b8,LRLRLRRRLLRLR,5,3,143,1,1,486,Previously reported drawing,shapes/941e9e00b51b3b271dcc.html
 99d7e690ade6ddd6432452ee9802466af0ca6701b309f470add64d6ac0c43b36,LRLRRLLRLRRRL,2,2,47,4,4,172|192|224|260,"Recorded in v1.21.0, historical priority open",shapes/99d7e690ade6ddd64324.html
@@ -129,17 +129,17 @@ de7311697a1301c4fb9a35b56a83733a59603ef807bf40b6dd55ed658a7cd49a,LRRRRLRRRLLRR,2
 40dc15f391bb136464dedfc83f4dec8186d6ef97ebacdd02ee67b136580b3f2f,LLLLLLLLRRRRRL,6,6,304,1,1,3636,"Recorded in v1.24.0, historical priority open",shapes/40dc15f391bb136464de.html
 a47b63448bbfed4cf5e32ee43a6e51e1ef5cfe5f0f6a301aea22a1798cd5e53c,LLLLLLRLLLLLRL,3,3,66,2,2,554|1276,"Recorded in v1.24.0, historical priority open",shapes/a47b63448bbfed4cf5e3.html
 1fe20eb112dc6cbdeb79a47df3d27926935c6eea28be92410734a83aa20883a1,LLLLLLRLLLRRLR,5,5,112,1,1,878,"Recorded in v1.24.0, historical priority open",shapes/1fe20eb112dc6cbdeb79.html
-7e02f819b4088c09764f5481e2959f405b48d6f186ad60a7c714f7ccfe33f89e,LLLLLLRLLLRRRR,2,2,41,3,3,232|276|284,Previously reported drawing,shapes/7e02f819b4088c09764f.html
+7e02f819b4088c09764f5481e2959f405b48d6f186ad60a7c714f7ccfe33f89e,LLLLLLRLLLRRRR,2,2,41,6,6,192|232|276|284|336|452,Previously reported drawing,shapes/7e02f819b4088c09764f.html
 831916edc6732246e17fd7d13f8bd3480542a170357b5fb6344a9a97f57179b3,LLLLLRLLLLRRLR,2,2,220,1,1,4440,"Recorded in v1.24.0, historical priority open",shapes/831916edc6732246e17f.html
 a6f21fb1c6972b57bc5912f426c5f03a93e741b15b732aa042d3d0020956759e,LLLLLRLLLRRRRL,2,2,64,1,1,432,"Recorded in v1.24.0, historical priority open",shapes/a6f21fb1c6972b57bc59.html
 697652721ca30b1e9438ee87a5c9dea5014f138e13ba2e000b0034ba074e64d0,LLLLLRRLLLLRLL,10,10,408,1,1,5164,"Recorded in v1.24.0, historical priority open",shapes/697652721ca30b1e9438.html
 d562d08f76ab5d1a65b18bb8c58aa9a8c5f8272e720efacf9251064324d8dd2c,LLLLLRRRRRRRLL,20,20,796,1,1,28224,"Recorded in v1.24.0, historical priority open",shapes/d562d08f76ab5d1a65b1.html
 392c7f83ea1b42a22e0efdab93e4055dd4edbf7d97fcaa80824c3ef37176b7fa,LLLLRLLLLLRLLR,6,4,161,1,1,1060,"Recorded in v1.24.0, historical priority open",shapes/392c7f83ea1b42a22e0e.html
 4e04eb0d5dfbd4b3d9d9b5b55812e49d004b3b516407335523009fc8aef691fc,LLLLRLLLLLRRLR,2,2,68,1,1,324,"Recorded in v1.24.0, historical priority open",shapes/4e04eb0d5dfbd4b3d9d9.html
-c7e94e5193bf52c87f98d91f1f6b592d7775c9d0b7b04ba972f9ac0f93975107,LLLLRLLLLLRRRL,2,2,77,1,1,444,"Recorded in v1.24.0, historical priority open",shapes/c7e94e5193bf52c87f98.html
+c7e94e5193bf52c87f98d91f1f6b592d7775c9d0b7b04ba972f9ac0f93975107,LLLLRLLLLLRRRL,2,2,77,2,2,340|444,"Recorded in v1.24.0, historical priority open",shapes/c7e94e5193bf52c87f98.html
 578a24ec882cff1edf1f4274c5c665177eaaa96a14eb351bb3d608195787c8a1,LLLRLLLLLRLLLR,4,2,86,1,1,496,"Recorded in v1.24.0, historical priority open",shapes/578a24ec882cff1edf1f.html
 978af276b451a8c0a61a83767de2ca60de6ae0e3362c040fb846922e03ab3905,LLLRLLLLRLRLRL,7,7,233,1,1,1234,"Recorded in v1.24.0, historical priority open",shapes/978af276b451a8c0a61a.html
-7553a4829ba7988f4dea66876dba43b37f202e39e6f8310e118f01f867101160,LLLRLLRLLLRLRL,2,2,48,1,2,288,"Recorded in v1.24.0, historical priority open",shapes/7553a4829ba7988f4dea.html
+7553a4829ba7988f4dea66876dba43b37f202e39e6f8310e118f01f867101160,LLLRLLRLLLRLRL,2,2,48,2,3,288,"Recorded in v1.24.0, historical priority open",shapes/7553a4829ba7988f4dea.html
 b81b5cbf417c3e411656170d6cc7d6fd4d07f09f98435990d65beb080ade241b,LLLRLLRLLRLRLL,2,2,48,1,1,224,"Recorded in v1.24.0, historical priority open",shapes/b81b5cbf417c3e411656.html
 9efb51435b687f0f52b0392b1c914f39ac937a498060179e9a3fea241b9bf42e,LLLRLLRLRLRRRL,10,2,202,1,1,972,"Recorded in v1.24.0, historical priority open",shapes/9efb51435b687f0f52b0.html
 54dbec0c8ba452c2dc6403fe55e8e391ff782226ccdefc3e18c602bb07b7e060,LLLRLLRLRRLLLR,2,2,47,1,1,240,"Recorded in v1.24.0, historical priority open",shapes/54dbec0c8ba452c2dc64.html
@@ -156,35 +156,35 @@ dcb6f650b9b8168c44a62fc517526ea2f5b927effa60c956813256e2535d39bd,LLLRLRRRRLRLLL,
 ad8cf45dd39b287b7315e57e830cbbbbfbd7cae24ad9c0a72f3ed28c99726d70,LLLRRLRLLLRLRL,3,3,48,1,1,202,"Recorded in v1.24.0, historical priority open",shapes/ad8cf45dd39b287b7315.html
 af145d8867f3830ea4c1d37c21a3433fae12caf6fc30312fcfa10bf85e63bb9a,LLLRRRLLLLRRLR,6,6,196,1,1,1228,"Recorded in v1.24.0, historical priority open",shapes/af145d8867f3830ea4c1.html
 368878ebfd49076f02b439ac34882b2489b48759769cee7ba773edb594686b41,LLLRRRLLRRRLLL,6,6,219,1,1,1172,"Recorded in v1.24.0, historical priority open",shapes/368878ebfd49076f02b4.html
-6c9bb8dab2db9afa56663831c1b7f218e4a1993e345765b6a115618e72e29985,LLLRRRLRRRLLLL,2,2,93,1,1,500,"Recorded in v1.24.0, historical priority open",shapes/6c9bb8dab2db9afa5666.html
+6c9bb8dab2db9afa56663831c1b7f218e4a1993e345765b6a115618e72e29985,LLLRRRLRRRLLLL,2,2,93,2,2,284|500,"Recorded in v1.24.0, historical priority open",shapes/6c9bb8dab2db9afa5666.html
 62c4b2c055c840646225c8f32a610b8537362f18a5cd5398aeae2c159f2c9694,LLRLLLLRLLRLRR,10,10,417,1,1,1888,Previously reported drawing,shapes/62c4b2c055c840646225.html
 7a5d3e9c25e71260e4f8172a4b11e7f5b06729de1960576df1518bd3cb438ee0,LLRLLLLRLLRRRL,2,2,107,1,1,500,Previously reported drawing,shapes/7a5d3e9c25e71260e4f8.html
 0b2a3b373e8a5c12c145d5ff60d6cdcc0b6471e8cefee5df232c25e9d64ea11c,LLRLLLLRLLRRRR,12,12,1224,1,1,6244,Previously reported drawing,shapes/0b2a3b373e8a5c12c145.html
 a7fb432e62e11a4fcc1b03a151ad4005e9fac66480542d71f1a3035696373cd1,LLRLLLRLLRLLLL,5,5,134,1,1,742,"Recorded in v1.24.0, historical priority open",shapes/a7fb432e62e11a4fcc1b.html
-fa6e533174ef93895e041e6012a81c4c74c524c445b3cfc7058f15592debddaf,LLRLLLRLLRLRLL,9,9,250,1,1,1234,"Recorded in v1.24.0, historical priority open",shapes/fa6e533174ef93895e04.html
+fa6e533174ef93895e041e6012a81c4c74c524c445b3cfc7058f15592debddaf,LLRLLLRLLRLRLL,9,9,250,2,2,1234|3460,"Recorded in v1.24.0, historical priority open",shapes/fa6e533174ef93895e04.html
 06ecc51b216cd9fda790b1af0889b5753bdc5d17748b7c3da403376a068b1933,LLRLLLRLRRRLRL,6,2,141,1,1,660,"Recorded in v1.24.0, historical priority open",shapes/06ecc51b216cd9fda790.html
-eaf84c418174dda3c9f97f922d80ea46e74f0c754c6d07119255ca35c8c50271,LLRLLLRRRLRRLR,2,2,68,3,9,212,"Recorded in v1.24.0, historical priority open",shapes/eaf84c418174dda3c9f9.html
-a616a0585601235caedffe24fd414771635ddba1ddb6e5a600f904b5e2488d03,LLRLRLLLLRLRLR,2,2,52,1,1,220,"Recorded in v1.24.0, historical priority open",shapes/a616a0585601235caedf.html
+eaf84c418174dda3c9f97f922d80ea46e74f0c754c6d07119255ca35c8c50271,LLRLLLRRRLRRLR,2,2,68,3,18,212,"Recorded in v1.24.0, historical priority open",shapes/eaf84c418174dda3c9f9.html
+a616a0585601235caedffe24fd414771635ddba1ddb6e5a600f904b5e2488d03,LLRLRLLLLRLRLR,2,2,52,4,4,192|220,"Recorded in v1.24.0, historical priority open",shapes/a616a0585601235caedf.html
 201a6021e051a7af7e724d44408600a6f7dfd469ebfe4ca9b08156378aa663b8,LLRLRLLLLRLRRR,2,2,68,1,1,264,Previously reported drawing,shapes/201a6021e051a7af7e72.html
 c9d07315218f972e18997c6bf67d908e4207ff6e2cf2937a53fa00bd4bd331c0,LLRLRLLLRLLLLL,2,2,585,1,1,1812,Drawing priority unassessed,shapes/c9d07315218f972e1899.html
 cce7e009ce23ba64fe34c09e8d6b1b90103c3dc90eddf763cd03afbefd0f04fa,LLRLRLLLRLRLLL,6,6,644,1,1,3164,"Recorded in v1.24.0, historical priority open",shapes/cce7e009ce23ba64fe34.html
-5eb039bd7070ecfc6b8f457bb5e67adce202594b4fd9c1f663e0a0f7193a9eeb,LLRLRLLLRLRLRL,2,2,76,1,1,292,"Recorded in v1.24.0, historical priority open",shapes/5eb039bd7070ecfc6b8f.html
+5eb039bd7070ecfc6b8f457bb5e67adce202594b4fd9c1f663e0a0f7193a9eeb,LLRLRLLLRLRLRL,2,2,76,2,2,292|296,"Recorded in v1.24.0, historical priority open",shapes/5eb039bd7070ecfc6b8f.html
 73c093cd0e451e6989c9950b03d967cf2b676e0af21e8ddebcb1cc02a7568326,LLRLRLLLRLRLRR,2,2,102,1,1,356,"Recorded in v1.24.0, historical priority open",shapes/73c093cd0e451e6989c9.html
 7277f8805388ed251ea0f276535a396d1d76ae59c602d9ae8a5fc63519da51a4,LLRLRLLLRRLLRL,6,6,158,1,1,644,"Recorded in v1.24.0, historical priority open",shapes/7277f8805388ed251ea0.html
 d684e1e829014643216a4f3b010d648d1c37151d7c230a6bb11cb83705099aff,LLRLRLLRRLLLLL,2,2,72,4,5,284|308|312|348,Previously reported drawing,shapes/d684e1e829014643216a.html
 54dd62729a3de47557061ebdbc136fd05ba88e647febf131df7f1ab234f0d1cd,LLRLRLLRRLLLRR,2,2,144,1,1,712,"Recorded in v1.24.0, historical priority open",shapes/54dd62729a3de4755706.html
 bd976816bc54c94f018f9c4062f39fc46bede3acb191064a10f700c41e7a723a,LLRLRLRRLLLRRL,2,2,110,1,1,356,"Recorded in v1.24.0, historical priority open",shapes/bd976816bc54c94f018f.html
-81e5c7b66cd950182c392df71add2a45607243ae46943f571865d2b95b71b744,LLRLRLRRLLLRRR,2,2,78,2,2,260,"Recorded in v1.24.0, historical priority open",shapes/81e5c7b66cd950182c39.html
-2d7945247bc540c6714543905301e8b88e26558d360a292d0185e78a00cc666c,LLRLRLRRLRRLRL,2,2,50,2,3,176|200,Previously reported drawing,shapes/2d7945247bc540c67145.html
+81e5c7b66cd950182c392df71add2a45607243ae46943f571865d2b95b71b744,LLRLRLRRLLLRRR,2,2,78,3,5,260|432,"Recorded in v1.24.0, historical priority open",shapes/81e5c7b66cd950182c39.html
+2d7945247bc540c6714543905301e8b88e26558d360a292d0185e78a00cc666c,LLRLRLRRLRRLRL,2,2,50,2,5,176|200,Previously reported drawing,shapes/2d7945247bc540c67145.html
 706a8c2603b2178624ecf5257641c0455348fa74c7affcb17b5a7500ef5a632f,LLRLRLRRRLLRLR,9,3,185,1,1,806,"Recorded in v1.24.0, historical priority open",shapes/706a8c2603b2178624ec.html
 b2c80fb023a5b2607951bfb675e9471d62fc5b9cc03f5356048c3869373020c7,LLRLRLRRRLLRRL,9,3,182,1,1,814,"Recorded in v1.24.0, historical priority open",shapes/b2c80fb023a5b2607951.html
-504c147b42e021eb22887e2b3d002557d8a1d9c8d506346295e62bff43129149,LLRLRRLLLLLLRL,2,2,76,6,6,260|264|320|444|532,Previously reported drawing,shapes/504c147b42e021eb2288.html
+504c147b42e021eb22887e2b3d002557d8a1d9c8d506346295e62bff43129149,LLRLRRLLLLLLRL,2,2,76,8,8,260|264|320|444|472|532|672,Previously reported drawing,shapes/504c147b42e021eb2288.html
 54f973cf2293d48bfa47e43679c7fb309b1b9a994855269c1fc2bf6f6623aa50,LLRLRRLLLLLLRR,2,2,148,2,2,552,"Recorded in v1.24.0, historical priority open",shapes/54f973cf2293d48bfa47.html
 0421f68e69d893c18dbc516063e9e158d10eedcdff790d85e7f86be54f36c29e,LLRLRRLLLLLRLL,2,2,108,1,1,388,"Recorded in v1.24.0, historical priority open",shapes/0421f68e69d893c18dbc.html
-c538872ead0e1168a9dac26aa1cee3e5026f5cbc2b471f1193f89f116cb4210a,LLRLRRLLLLLRRR,2,2,92,3,3,312|328|528,Previously reported drawing,shapes/c538872ead0e1168a9da.html
+c538872ead0e1168a9dac26aa1cee3e5026f5cbc2b471f1193f89f116cb4210a,LLRLRRLLLLLRRR,2,2,92,5,5,312|328|484|492|528,Previously reported drawing,shapes/c538872ead0e1168a9da.html
 05075a599656ed74c9217646091f26a1c73c48f072e9ed00dfa5944b16f85fb1,LLRLRRLLRRLLLL,2,2,73,3,3,264|296|792,"Recorded in v1.24.0, historical priority open",shapes/05075a599656ed74c921.html
 1ced0579acc0c89c49fc769806b10a1271aea2af6b1a8e398b4f828415d1d37d,LLRLRRLRLLLRRL,2,2,113,1,1,1300,Previously reported drawing,shapes/1ced0579acc0c89c49fc.html
-9ee0a2aaef07f19c476add053f09cf014b2c333dc838448adea7b7c349c99bc7,LLRLRRLRLRRRLR,2,2,42,1,1,196,"Recorded in v1.24.0, historical priority open",shapes/9ee0a2aaef07f19c476a.html
+9ee0a2aaef07f19c476add053f09cf014b2c333dc838448adea7b7c349c99bc7,LLRLRRLRLRRRLR,2,2,42,1,2,196,"Recorded in v1.24.0, historical priority open",shapes/9ee0a2aaef07f19c476a.html
 1a2e61266f75a18a1a31fa4b88e9e402679218532d3e720b31d968ecd7822c1b,LLRRLLLLLLRLLL,6,6,188,2,2,1832|2060,Previously reported drawing,shapes/1a2e61266f75a18a1a31.html
 a09bb263d5f6c9bdab9c1a385895a3a50c3990a33774dbcc49f6e29ff773e38f,LLRRLLLRRLRLLR,2,0,24,2,2,116,"Recorded in v1.24.0, historical priority open",shapes/a09bb263d5f6c9bdab9c.html
 ba83cef0b5f2881d8f5fd9d8acb6f7431c96682364131d182939e80a19d75b10,LLRRLRLRLLLRRL,15,15,614,1,1,2942,"Recorded in v1.24.0, historical priority open",shapes/ba83cef0b5f2881d8f5f.html
@@ -192,7 +192,7 @@ c046f0300f397d3af89213802f223583c7bfae0e3e434fbe5092ca8bca035df0,LLRRLRRRLLLRRL,
 ad720a8bd7a6d6cbb013502d99a5f2730fabad64c5aa3a192b5b72090e3d96a9,LLRRLRRRLRLLLL,12,0,357,2,2,1872|1896,"Recorded in v1.24.0, historical priority open",shapes/ad720a8bd7a6d6cbb013.html
 333f1a12edbfce03d6ca8754568b27f69d693a0a83e1c2121a4d023861add0c1,LLRRRLLLLLRLRR,2,2,134,1,1,756,"Recorded in v1.24.0, historical priority open",shapes/333f1a12edbfce03d6ca.html
 1ae01b9bee5a1a769e665d19fd0750d50f22308a69f32ea33dbef03dfd75310b,LLRRRLLLRLLLLR,2,0,52,1,1,244,Previously reported drawing,shapes/1ae01b9bee5a1a769e66.html
-c79eaf3dc2445facdaf7ca88c8363639424b9e7514c2edf044ec17a926326a6c,LLRRRLLRLLRLRL,2,0,29,4,4,140|272|288|292,"Recorded in v1.24.0, historical priority open",shapes/c79eaf3dc2445facdaf7.html
+c79eaf3dc2445facdaf7ca88c8363639424b9e7514c2edf044ec17a926326a6c,LLRRRLLRLLRLRL,2,0,29,5,5,140|180|272|288|292,"Recorded in v1.24.0, historical priority open",shapes/c79eaf3dc2445facdaf7.html
 19a387af616f802de52fb61d4512948459f9c37e41afce8d30fe573a6a190a00,LLRRRLRLLRLLLR,14,14,1014,1,1,6828,"Recorded in v1.24.0, historical priority open",shapes/19a387af616f802de52f.html
 84293f048336fded1038312ed1d81e1546731a85a06106bbc76997c8beb66488,LLRRRLRLLRLLRR,7,7,128,1,1,466,"Recorded in v1.24.0, historical priority open",shapes/84293f048336fded1038.html
 0db0778e4a579a1cd89e4190a869825faedbdd17a8fa647df411dd89c4b306d8,LLRRRLRLLRRLLR,7,7,107,1,1,386,"Recorded in v1.24.0, historical priority open",shapes/0db0778e4a579a1cd89e.html
@@ -206,20 +206,20 @@ c0cb6439ab126e643e140e69088488d34acceb2fcd10d4c0a2dfa32f9a9d13f6,LLRRRLRLRRLRLR,
 9ff9e5b13a73a8cd3c5966de9f2013ec94b92a6aa252622bd30dba64696b95ab,LRLLRLRRLRLLRR,2,2,65,6,7,212|232|512,"Recorded in v1.24.0, historical priority open",shapes/9ff9e5b13a73a8cd3c59.html
 eb8f4619d3a3edced23e2121d1b7703914d8b5bccd50acaa29ed46c21e2e2816,LRLLRLRRLRRLLL,2,2,65,1,1,260,"Recorded in v1.24.0, historical priority open",shapes/eb8f4619d3a3edced23e.html
 61c0c3e6650af6b59fdde01d36cf846aaa6d179a2ee84f50bb58694a2be82a50,LRLLRRLRLRRLRR,2,2,48,1,7,148,Previously reported drawing,shapes/61c0c3e6650af6b59fdd.html
-82fe3b7963e03c0e078e9068893f3abc88ad1a9b146a0bafa32de81240e5ac8a,LRLLRRLRRRRRRL,6,2,201,2,12,732|780,Previously reported drawing,shapes/82fe3b7963e03c0e078e.html
-e04f2cc3d259d85b552b63e47133c8c66c5203bc018bc3611a5ff8c42d6c68e5,LRLLRRLRRRRRRR,6,2,233,1,1,860,"Recorded in v1.24.0, historical priority open",shapes/e04f2cc3d259d85b552b.html
+82fe3b7963e03c0e078e9068893f3abc88ad1a9b146a0bafa32de81240e5ac8a,LRLLRRLRRRRRRL,6,2,201,2,13,732|780,Previously reported drawing,shapes/82fe3b7963e03c0e078e.html
+e04f2cc3d259d85b552b63e47133c8c66c5203bc018bc3611a5ff8c42d6c68e5,LRLLRRLRRRRRRR,6,2,233,1,2,860,"Recorded in v1.24.0, historical priority open",shapes/e04f2cc3d259d85b552b.html
 cdafe53f2433594e438f67907de6bd54e5e3ffb186fd151350bcbcb5e5250abb,LRLLRRRLLLLLLR,6,6,359,1,1,2064,"Recorded in v1.24.0, historical priority open",shapes/cdafe53f2433594e438f.html
 7148cd0a1d042571a0bcc6fdd9ee38eacb3124c28c55f82a8a1ebe630e6241cb,LRLRLLLLRLLRRR,2,2,44,1,1,200,"Recorded in v1.24.0, historical priority open",shapes/7148cd0a1d042571a0bc.html
-d92f571f41a22cd0823e4f7141a63655f174d234b36976fb0d461f6f39cc23eb,LRLRLRLLRRRLLL,2,2,62,2,3,208,"Recorded in v1.24.0, historical priority open",shapes/d92f571f41a22cd0823e.html
+d92f571f41a22cd0823e4f7141a63655f174d234b36976fb0d461f6f39cc23eb,LRLRLRLLRRRLLL,2,2,62,2,6,208,"Recorded in v1.24.0, historical priority open",shapes/d92f571f41a22cd0823e.html
 3f2f9098001ffe91e21635a5f0dc49f9b48d0b53211a06f4021328dc087f4300,LRLRLRLRLLLRLL,6,6,189,1,1,732,"Recorded in v1.24.0, historical priority open",shapes/3f2f9098001ffe91e216.html
 b619be2c499221a2406e4bd59d1a6fe4a66a90b2748f666ef1d717f557740cd6,LRLRLRLRRLLRLL,9,3,207,1,1,666,"Recorded in v1.24.0, historical priority open",shapes/b619be2c499221a2406e.html
-2384711591cbaffc10c2133a2b454db60c504c904fd7f52af7adc0475e58966a,LRLRLRLRRLRLLL,12,8,455,3,14,1128|1132|1144,Previously reported drawing,shapes/2384711591cbaffc10c2.html
+2384711591cbaffc10c2133a2b454db60c504c904fd7f52af7adc0475e58966a,LRLRLRLRRLRLLL,12,8,455,3,19,1128|1132|1144,Previously reported drawing,shapes/2384711591cbaffc10c2.html
 b4692e55a49f16582e1226106943630dbbf8e0f44d56030639e2baafb8290561,LRLRLRLRRRLRRR,5,3,129,1,1,478,"Recorded in v1.24.0, historical priority open",shapes/b4692e55a49f16582e12.html
 975959ba91bf0e246ede6d1e6eecab2fe615dd522b7a106cbe2325c915230118,LRLRLRRLLLRLRL,16,0,354,1,1,1260,"Recorded in v1.24.0, historical priority open",shapes/975959ba91bf0e246ede.html
 c81e134b0fc32f68614ff47c38aa9bc92d97050f85179e82454ede1a7531b888,LRLRLRRLLLRLRR,8,0,145,1,1,472,"Recorded in v1.24.0, historical priority open",shapes/c81e134b0fc32f68614f.html
 ca6787d5d0184fd8d81e88efc41425f99d985f2b09760985af63b4fd5cc46f12,LRLRLRRLLLRRLL,8,0,161,1,2,524,"Recorded in v1.24.0, historical priority open",shapes/ca6787d5d0184fd8d81e.html
 2762c4859124f324c9b7eb706239d6db40230d586debd45c91c11b9252127213,LRLRLRRLLLRRLR,8,0,150,1,1,484,Previously reported drawing,shapes/2762c4859124f324c9b7.html
-fb760d04742e703cf339bfe5c4b5f6c4348bfd51e27a20762432c753a98b3953,LRLRLRRLLLRRRL,3,1,68,2,3,218,"Recorded in v1.24.0, historical priority open",shapes/fb760d04742e703cf339.html
+fb760d04742e703cf339bfe5c4b5f6c4348bfd51e27a20762432c753a98b3953,LRLRLRRLLLRRRL,3,1,68,2,4,218,"Recorded in v1.24.0, historical priority open",shapes/fb760d04742e703cf339.html
 e558395f15d6dbb51167e1b5d133ed258fa447bc44e763b9432997535a7de2f9,LRLRLRRLRLLLRL,9,3,299,1,1,1206,"Recorded in v1.24.0, historical priority open",shapes/e558395f15d6dbb51167.html
 5974342cb3f8847124322674697b1ff515c4c22e1c79b779610147c4c3609f4e,LRLRRLRLLRRRRL,5,3,135,2,2,546|590,"Recorded in v1.24.0, historical priority open",shapes/5974342cb3f884712432.html
 ea01f41180aa71e59364c2d4d4ee13d99a97983166742a53203b020d753b5c8c,LRLRRLRLRLLLRR,10,10,375,1,1,1232,"Recorded in v1.24.0, historical priority open",shapes/ea01f41180aa71e59364.html
@@ -229,10 +229,10 @@ ea01f41180aa71e59364c2d4d4ee13d99a97983166742a53203b020d753b5c8c,LRLRRLRLRLLLRR,
 6053ad5277c77709bb7c5bbeaf3621a6bcad27d5777b6be22e0e9a77b298a02e,LRLRRRRLLLRRRL,2,2,42,1,1,180,"Recorded in v1.24.0, historical priority open",shapes/6053ad5277c77709bb7c.html
 c8ddc09494e85ca7d8467093d383ee324ca918df3e84df5430ea76fedbb70c9d,LRLRRRRLRRRLLL,2,2,61,1,1,284,"Recorded in v1.24.0, historical priority open",shapes/c8ddc09494e85ca7d846.html
 0a028d9177265f06911d933b9c107dae2d35820674e2bff24b85bb687d98550a,LRLRRRRLRRRLRR,6,6,172,1,1,776,"Recorded in v1.24.0, historical priority open",shapes/0a028d9177265f06911d.html
-46fd515ecb6ac86f6179b84e3affcca8eb9bd3c635cee2861024cfc33b16beb3,LRLRRRRLRRRRLR,2,2,55,2,2,236|292,"Recorded in v1.24.0, historical priority open",shapes/46fd515ecb6ac86f6179.html
+46fd515ecb6ac86f6179b84e3affcca8eb9bd3c635cee2861024cfc33b16beb3,LRLRRRRLRRRRLR,2,2,55,3,3,236|292|584,"Recorded in v1.24.0, historical priority open",shapes/46fd515ecb6ac86f6179.html
 4ed7abdfc7d23d64a8fae80a1aa9b67784e45fff1f0a123ec7bec02d8c8496ad,LRRLLRLRRLLRLR,6,6,154,1,1,636,"Recorded in v1.24.0, historical priority open",shapes/4ed7abdfc7d23d64a8fa.html
 77cd7ff43710146b55a98d545924ab3fe3e77ecf36f35f3f2514f3d6d431dd60,LRRLRLLLRLRRLL,5,5,180,1,1,574,Previously reported drawing,shapes/77cd7ff43710146b55a9.html
-ea8d9adb97642131f96c200077cf33c4cdc1a4063199b770bcd6471666237dea,LRRLRLLRRRLLLL,2,2,64,3,5,236|240|288,Previously reported drawing,shapes/ea8d9adb97642131f96c.html
+ea8d9adb97642131f96c200077cf33c4cdc1a4063199b770bcd6471666237dea,LRRLRLLRRRLLLL,2,2,64,3,7,236|240|288,Previously reported drawing,shapes/ea8d9adb97642131f96c.html
 39f77ce6b388c703647c27985ef13de8b3896e435c6f2f5431d55c53c241217b,LRRLRLRLLLRRRR,2,2,44,1,1,196,"Recorded in v1.24.0, historical priority open",shapes/39f77ce6b388c703647c.html
 58841eb0ef55001d66dea680857d3f0a6eb227b4f84a64b1db2c7ab0ab962d7a,LRRLRLRRRLLLRR,6,6,243,1,1,1072,"Recorded in v1.24.0, historical priority open",shapes/58841eb0ef55001d66de.html
 06df54992e352fbd8fa6b0c7492f80011bf55c81867345f1256c5c67bf0afa3b,LRRRLRLRLLLLLR,2,2,33,1,1,144,"Recorded in v1.24.0, historical priority open",shapes/06df54992e352fbd8fa6.html
@@ -240,14 +240,14 @@ b99387b23fbe68e0bbde3dd2a1b85a046bf03dc15c890d810b9fa7111fc3d037,LRRRLRLRLLLLRR,
 6a6e9862565a3ac6074bcee942882572be5f9030fc2af9c47f5b2835255e5b7e,LRRRLRRLLLRLRR,3,3,78,1,1,298,Previously reported drawing,shapes/6a6e9862565a3ac6074b.html
 dc90b734d7c94399d22078f1411f764955c6967d96516b45c3c03cfd5dd9d27a,LRRRLRRLLLRRRR,3,3,81,1,1,326,"Recorded in v1.24.0, historical priority open",shapes/dc90b734d7c94399d220.html
 985830486f57b4a2fd144c068f3afd56f6d5a26dd47d69cbbb3d0dc04c80841a,LRRRRLRRRLLRRL,2,2,112,1,1,576,"Recorded in v1.24.0, historical priority open",shapes/985830486f57b4a2fd14.html
-f164ac7e302652f385289f180bf070f52f5df4586dff4c1c7d8f04a8f34719b6,LRRRRLRRRLLRRR,2,2,56,1,1,240,Previously reported drawing,shapes/f164ac7e302652f38528.html
+f164ac7e302652f385289f180bf070f52f5df4586dff4c1c7d8f04a8f34719b6,LRRRRLRRRLLRRR,2,2,56,3,3,212|240|276,Previously reported drawing,shapes/f164ac7e302652f38528.html
 6019888951be57ebbd254a5458970ee133c9ea4d5ec00c26f87a62042aea82fe,LRRRRRLRRLLRLR,2,2,27,1,1,148,"Recorded in v1.24.0, historical priority open",shapes/6019888951be57ebbd25.html
 0d04b6e3942a6cd5068576a7b10cc5087c66dd789fdc73767e10af00a7a1225f,LRRRRRLRRRRLLL,15,15,1378,1,1,7006,"Recorded in v1.24.0, historical priority open",shapes/0d04b6e3942a6cd50685.html
 67af554120e79af8ae53a0c6d208e2df9d706ade3b53e5ea10a87b8ad70bc52f,LLLLLLLRLLLLLRL,3,3,64,2,2,590|1516,Previously reported drawing,shapes/67af554120e79af8ae53.html
 978cb3150a44ec5232a4a6ed8b2d92ec38a62b91ec6ae79920256623d8e52fee,LLLLLLLRLRRLLRR,2,2,34,2,2,272|300,Previously reported drawing,shapes/978cb3150a44ec5232a4.html
 bfea802e21a67f7e05547fb1922cffbdcff06a9aae36d34de2fedbbc89e1dcf0,LLLLLLLRRLLRLLL,32,32,2533,1,1,54280,"Recorded in v1.27.0, historical priority open",shapes/bfea802e21a67f7e0554.html
 e74a70c79e3fc558945f8d39fe7f5b0d12ce3f126c670a1afec084d05a93bab6,LLLLLLLRRLLRLRR,10,10,196,1,1,2096,"Recorded in v1.27.0, historical priority open",shapes/e74a70c79e3fc558945f.html
-25f0698c14ff8f96fd9a3f432db0c27c2f6debe421a4ab50fde9cfafc5762b7e,LLLLLLLRRLLRRRL,3,3,100,1,1,2404,"Recorded in v1.27.0, historical priority open",shapes/25f0698c14ff8f96fd9a.html
+25f0698c14ff8f96fd9a3f432db0c27c2f6debe421a4ab50fde9cfafc5762b7e,LLLLLLLRRLLRRRL,3,3,100,2,2,1556|2404,"Recorded in v1.27.0, historical priority open",shapes/25f0698c14ff8f96fd9a.html
 3eb07ca0ac1db07444090b45e98cd778d7e4629fbb383c53fd383e393457b5c3,LLLLLLLRRRRRRRL,10,10,340,1,1,12144,"Recorded in v1.27.0, historical priority open",shapes/3eb07ca0ac1db0744409.html
 f3c62f5dcb0e97b56575fac8f0e7917bbbe33a4f5889bf416b1cba3ce61687ef,LLLLLLRLLLLRRRR,2,2,48,2,2,248|352,Previously reported drawing,shapes/f3c62f5dcb0e97b56575.html
 fd02bd9fb322e8a5f3b1213e5ce208fba81d4f1fb91e137323b26f7db79ba68b,LLLLLRLLLLRLRRR,5,3,92,1,1,586,"Recorded in v1.27.0, historical priority open",shapes/fd02bd9fb322e8a5f3b1.html
@@ -258,7 +258,7 @@ b614a67f273b88154ac938407df549d488ac08db9fad79ff0ae9ae418f036a68,LLLLLRLRRLLRLLR
 45b076b8751942247e8256f605466a30a2a451634693c83ced5b570502f78321,LLLLLRRLLLLRLLL,30,30,2224,1,1,30584,"Recorded in v1.27.0, historical priority open",shapes/45b076b8751942247e82.html
 efa6ff46b8ed294583fac99757542a0b46f48ea29ece48f5f9c3415fa753c8b8,LLLLLRRLLRRLRLL,3,3,40,1,1,326,"Recorded in v1.27.0, historical priority open",shapes/efa6ff46b8ed294583fa.html
 a8d5e5185f28efba0207849e02bbbb0257f9d685c87e1ffd8cfb8ea042c1f8bf,LLLLRLLLLLRLLRL,8,4,202,1,1,1280,"Recorded in v1.27.0, historical priority open",shapes/a8d5e5185f28efba0207.html
-81ed83fb2c1d6e5fe416ed9a99e1be4b818064899ba3c44a5082cac55adf6bf2,LLLLRLLLRLRLRLL,2,2,51,2,2,288|340,"Recorded in v1.27.0, historical priority open",shapes/81ed83fb2c1d6e5fe416.html
+81ed83fb2c1d6e5fe416ed9a99e1be4b818064899ba3c44a5082cac55adf6bf2,LLLLRLLLRLRLRLL,2,2,51,4,4,288|340|392,"Recorded in v1.27.0, historical priority open",shapes/81ed83fb2c1d6e5fe416.html
 317cd08eaa067a09b5464b03a819ea50c378cb1c577bd14203eb3a11261ee39c,LLLLRLLRRLRLRLL,10,10,393,1,1,2544,"Recorded in v1.27.0, historical priority open",shapes/317cd08eaa067a09b546.html
 0d4b271ca34d2a8ae7a245a7af2f2a376c1844d6121062c8d3b3130fd4fbd1a0,LLLLRLRLRLLRLRR,7,1,116,1,1,702,"Recorded in v1.27.0, historical priority open",shapes/0d4b271ca34d2a8ae7a2.html
 83576b41203100eb806e2e97b3396a048b60cf17c56095df9f7098baf66dc0c4,LLLLRLRRLLLLRRR,6,6,258,1,1,1948,"Recorded in v1.27.0, historical priority open",shapes/83576b41203100eb806e.html
@@ -267,7 +267,7 @@ f21e2f13f80afe7b69cb6b6dd173ef922fc079c4fe4ce65b58d24e3f31e35851,LLLLRLRRLLLRRLR
 c09387ab31cb43555fa87eb4e912cf7bee2e87f9c35865c18bbcf896884843d1,LLLLRRRRRLLLLLR,3,3,72,1,1,474,"Recorded in v1.27.0, historical priority open",shapes/c09387ab31cb43555fa8.html
 02abd08b712e5b794a06ba55abc16a86a24c0941be2f98098313d2215d262bcd,LLLRLLLLRLRLRLL,12,0,419,1,1,2356,"Recorded in v1.27.0, historical priority open",shapes/02abd08b712e5b794a06.html
 0bc51169bb65e9c93466b98b2e36cb94ac7733a6ba8e99ef5420348171da4737,LLLRLLRLLLRRRLL,2,2,80,2,2,376|420,"Recorded in v1.27.0, historical priority open",shapes/0bc51169bb65e9c93466.html
-da7a1d908891ee3e4d30dcf2aac6487f31fc81bf303eab3ce8322560f51c6352,LLLRLLRLLLRRRRL,2,2,66,1,1,412,"Recorded in v1.27.0, historical priority open",shapes/da7a1d908891ee3e4d30.html
+da7a1d908891ee3e4d30dcf2aac6487f31fc81bf303eab3ce8322560f51c6352,LLLRLLRLLLRRRRL,2,2,66,2,2,272|412,"Recorded in v1.27.0, historical priority open",shapes/da7a1d908891ee3e4d30.html
 b616d60ebf7f086ddb11308c504ee61c6040dd42513ce685430751125501cad8,LLLRLLRLLRLLLLL,2,2,57,3,3,268|308|324,"Recorded in v1.27.0, historical priority open",shapes/b616d60ebf7f086ddb11.html
 46b04b6b9e7c446818060299f06586b8087b04339822a8e0387255fefffc7a73,LLLRLLRLRLRRRLL,10,2,204,1,1,1012,"Recorded in v1.27.0, historical priority open",shapes/46b04b6b9e7c44681806.html
 3de995cc0e6e2d49c10e545033f916d8839954154eaae23c65c752d86d1a6fa8,LLLRLLRLRRRLLLL,24,12,895,1,1,4604,"Recorded in v1.27.0, historical priority open",shapes/3de995cc0e6e2d49c10e.html
@@ -276,24 +276,24 @@ e9ec80688a6ad055ff32237a6075bf087adaa8b0a74a404e53d4e9ab692005a2,LLLRLLRLRRRRRLL
 a50d66c32dd71631e7689a4f35aeccc3e2f6b234f86a3d706e40d785674779e1,LLLRLLRLRRRRRRL,2,2,34,1,1,168,"Recorded in v1.27.0, historical priority open",shapes/a50d66c32dd71631e768.html
 d159842658e0f9671fcc44957d1336d1e12e6ac09da10057cde5c21a8b067b37,LLLRLLRRLLRLRLR,2,2,26,1,1,116,"Recorded in v1.27.0, historical priority open",shapes/d159842658e0f9671fcc.html
 05ae0483e78f05e68af96de4f9495d0e899c250146d5cb12df5a2cd2f0389cab,LLLRLLRRLLRRLRR,2,2,30,1,4,128,Previously reported drawing,shapes/05ae0483e78f05e68af9.html
-b3a6b516c89742abc096afcbb32ec033899d9bdc30233c378df910474c8639e2,LLLRLLRRLRLLLLR,2,2,48,1,1,220,Previously reported drawing,shapes/b3a6b516c89742abc096.html
+b3a6b516c89742abc096afcbb32ec033899d9bdc30233c378df910474c8639e2,LLLRLLRRLRLLLLR,2,2,48,2,2,220|320,Previously reported drawing,shapes/b3a6b516c89742abc096.html
 deef53a82dbe1edc7cf1fe0514d0858b591582ba6eb3f5ab018b4ee0bd2e4d20,LLLRLLRRLRLLLRL,2,2,90,2,2,400,"Recorded in v1.27.0, historical priority open",shapes/deef53a82dbe1edc7cf1.html
 217d830c1b68379d70b15450840d2d2c652fed429cbaee1995c53ae46585eb35,LLLRLLRRLRLLLRR,2,2,770,1,1,11424,"Recorded in v1.27.0, historical priority open",shapes/217d830c1b68379d70b1.html
-c1594fa5b66af806764f059454b434504d8918fbe5a30757ac77f861d1bbcb3f,LLLRLLRRLRLLRRR,2,2,82,2,2,360,Previously reported drawing,shapes/c1594fa5b66af806764f.html
-3d531b6866fc58e6287f632dfc9334f28bbde3c13c196457e090d5c7d3bd418e,LLLRLLRRLRLRRLL,2,2,74,2,2,320,"Recorded in v1.27.0, historical priority open",shapes/3d531b6866fc58e6287f.html
+c1594fa5b66af806764f059454b434504d8918fbe5a30757ac77f861d1bbcb3f,LLLRLLRRLRLLRRR,2,2,82,4,4,348|360,Previously reported drawing,shapes/c1594fa5b66af806764f.html
+3d531b6866fc58e6287f632dfc9334f28bbde3c13c196457e090d5c7d3bd418e,LLLRLLRRLRLRRLL,2,2,74,3,3,288|320,"Recorded in v1.27.0, historical priority open",shapes/3d531b6866fc58e6287f.html
 9c16f877e18b3e76d221460c79d4e1cb8b03d3a5e0f60aa4fbd7660a6ddee5ec,LLLRLLRRLRRRRRL,2,2,36,2,2,120|168,"Recorded in v1.27.0, historical priority open",shapes/9c16f877e18b3e76d221.html
 9d1d80cc30abb2289ee0e6680fb8e8b0d6f94451e448b9b0237854432163a5b1,LLLRLRRLLLRLLLR,2,2,71,1,1,340,"Recorded in v1.27.0, historical priority open",shapes/9d1d80cc30abb2289ee0.html
 7bac87a7796b43d1fb9b70bb54461a4e7b084b368f28ed86d77021447d35dd46,LLLRLRRLLRRLRRL,2,2,47,1,1,216,Previously reported drawing,shapes/7bac87a7796b43d1fb9b.html
 789ee1c48c40354f0cf5649800a2ee6bf9e496fac7bd20694b0b02d55b43f480,LLLRLRRLRLLRRLR,6,6,197,1,1,1320,"Recorded in v1.27.0, historical priority open",shapes/789ee1c48c40354f0cf5.html
 474eaf7ab91f0d7d60901c8249641576b7d679bdde3e79dd420a3fc7bb6030d9,LLLRLRRLRLRRLLL,28,4,1852,1,1,11288,"Recorded in v1.27.0, historical priority open",shapes/474eaf7ab91f0d7d6090.html
-6980cf55074b92cd562c286c37c2fd7283040731e4087533f4acdee522fd6b83,LLLRLRRRLRLRRLR,2,2,46,1,1,228,Previously reported drawing,shapes/6980cf55074b92cd562c.html
+6980cf55074b92cd562c286c37c2fd7283040731e4087533f4acdee522fd6b83,LLLRLRRRLRLRRLR,2,2,46,3,3,224|228|348,Previously reported drawing,shapes/6980cf55074b92cd562c.html
 8eb1639692e6c096a02979c57ab4e2c2d12e8b6b80c6cd7ec48130cc7312ef45,LLLRLRRRRLRLLLL,6,6,231,1,1,1268,"Recorded in v1.27.0, historical priority open",shapes/8eb1639692e6c096a029.html
 6b44b887fac64cff3c1f621d72d9d6326a12bf1732a26202fcb27517450502d5,LLLRRLRLLLRRLLR,6,6,121,1,1,644,"Recorded in v1.27.0, historical priority open",shapes/6b44b887fac64cff3c1f.html
-e4064a6a8e2b08aad552a84eb7a98036b3da76f740c76e9ece4d33d70d7069b9,LLLRRLRRRLRLRRL,2,0,28,6,6,132|164|172|188|196|212,Previously reported drawing,shapes/e4064a6a8e2b08aad552.html
+e4064a6a8e2b08aad552a84eb7a98036b3da76f740c76e9ece4d33d70d7069b9,LLLRRLRRRLRLRRL,2,0,28,8,8,132|156|164|172|188|196|212,Previously reported drawing,shapes/e4064a6a8e2b08aad552.html
 b0befdae2f7c9a8cfdd54d551b5681d6da5bf89962aff1141eb2447c4aa5fa9f,LLLRRRLLRRRLLLL,6,6,248,1,1,1440,"Recorded in v1.27.0, historical priority open",shapes/b0befdae2f7c9a8cfdd5.html
 f69f96bcfdca59935c71002353ca44f2a1a1c458903ad07b77738e3d1449e60d,LLLRRRLLRRRLRRR,14,14,1050,1,1,7216,"Recorded in v1.27.0, historical priority open",shapes/f69f96bcfdca59935c71.html
 72669cda69e87f25f400ba6e9efbb4ecbbd21dcf9045c1dbb9044fed56d38b5e,LLLRRRRRLLRLLRR,7,7,197,1,1,1670,"Recorded in v1.27.0, historical priority open",shapes/72669cda69e87f25f400.html
-40107388d55dd3fa0dd399e18ee59256819297c7b644948176cc56ad78460579,LLRLLLLLLRRRLLL,2,2,45,5,5,208|228|648,Previously reported drawing,shapes/40107388d55dd3fa0dd3.html
+40107388d55dd3fa0dd399e18ee59256819297c7b644948176cc56ad78460579,LLRLLLLLLRRRLLL,2,2,45,6,6,208|228|256|648,Previously reported drawing,shapes/40107388d55dd3fa0dd3.html
 744f277021ee07306dcf6477cc52e69ffe8bae66c4a9fd4b6d89ebe23040c7c7,LLRLLLLRLLRLLRR,3,3,87,1,1,796,Previously reported drawing,shapes/744f277021ee07306dcf.html
 76a302b2baadde63ab2e050a50b2e850bf29c2a13dc50b6bfed754aa3c96cdd5,LLRLLLLRLLRRRRL,2,2,91,2,2,396,Previously reported drawing,shapes/76a302b2baadde63ab2e.html
 8bf1094568efdf151518c06e69983cae2f6ba0c8ccc770c39c3463442e990494,LLRLLLRLRLRLLRR,4,0,70,1,2,296,"Recorded in v1.27.0, historical priority open",shapes/8bf1094568efdf151518.html
@@ -302,12 +302,12 @@ f69f96bcfdca59935c71002353ca44f2a1a1c458903ad07b77738e3d1449e60d,LLLRRRLLRRRLRRR
 3e4884471daf0155ba0770267bd408c0dba37e2af281d60c398409715b7f9d18,LLRLRLLLRLLLLLL,2,2,106,1,1,428,Previously reported drawing,shapes/3e4884471daf0155ba07.html
 e307b43a70eb87800c98d8a8c5ce1d70c932f480a199ecf55085b86473166f29,LLRLRLLLRLRLLRR,14,14,496,1,1,2100,"Recorded in v1.27.0, historical priority open",shapes/e307b43a70eb87800c98.html
 576260fad54073221a4eef060c076c76da00d95f169ca37a0f75536316dc7cbf,LLRLRLLLRRRRLRL,6,6,308,1,1,1252,"Recorded in v1.27.0, historical priority open",shapes/576260fad54073221a4e.html
-44cd629aa795c2f342d8342d3bc1b40475645bdafc4e89085737ca2bd6f63459,LLRLRLLRLRRLLRR,2,2,50,3,4,160|188|196,"Recorded in v1.27.0, historical priority open",shapes/44cd629aa795c2f342d8.html
+44cd629aa795c2f342d8342d3bc1b40475645bdafc4e89085737ca2bd6f63459,LLRLRLLRLRRLLRR,2,2,50,4,6,160|188|196|208,"Recorded in v1.27.0, historical priority open",shapes/44cd629aa795c2f342d8.html
 362edab1ca0d9f52a1faebe0f7f08857459f1bf1c7dcc92a19a876f90b53de6f,LLRLRLLRRLLLLLL,2,2,140,1,1,676,"Recorded in v1.27.0, historical priority open",shapes/362edab1ca0d9f52a1fa.html
 021559c209b2381184e47fb38e2d5d1e50ef3b6ae11e5010351ca2e87a8a05c8,LLRLRLLRRLLLLLR,2,2,104,1,1,448,"Recorded in v1.27.0, historical priority open",shapes/021559c209b2381184e4.html
 70d36476d7aa357844c187b143414bcd0f48cab35a13c0b3b983b95e09fc29a1,LLRLRLLRRLLLLRL,2,2,128,1,1,592,"Recorded in v1.27.0, historical priority open",shapes/70d36476d7aa357844c1.html
 412b0d5bbadb2444652dfc22a84dd912453c435c363815fff418f78cb158ac2b,LLRLRLLRRLLLRRL,2,2,120,1,1,500,"Recorded in v1.27.0, historical priority open",shapes/412b0d5bbadb2444652d.html
-8da8a6bc361b6a7dddbc2e56a71f4904d2f5c9a4a86d14e7edecd7fe53c89900,LLRLRLLRRLLLRRR,2,2,58,2,2,220|260,Previously reported drawing,shapes/8da8a6bc361b6a7dddbc.html
+8da8a6bc361b6a7dddbc2e56a71f4904d2f5c9a4a86d14e7edecd7fe53c89900,LLRLRLLRRLLLRRR,2,2,58,3,3,220|260|340,Previously reported drawing,shapes/8da8a6bc361b6a7dddbc.html
 73375a1ee3bc1551b1ef1bcb0fc1339a427ce02807d9ebc4f27c413621ada4c7,LLRLRLRLLLRRLLR,2,2,54,1,2,232,"Recorded in v1.27.0, historical priority open",shapes/73375a1ee3bc1551b1ef.html
 0d384c6e74adc29f309865313c195b10f0bd9beeb631bf797f57c70c25545615,LLRLRLRLLLRRLRR,2,2,39,1,1,160,"Recorded in v1.27.0, historical priority open",shapes/0d384c6e74adc29f3098.html
 94a3513bd32c1dbec3e1911f915cec4e9a7d2031970e14210e49a46a8635cfa8,LLRLRLRRLRRRRLL,3,1,37,1,1,218,"Recorded in v1.27.0, historical priority open",shapes/94a3513bd32c1dbec3e1.html
@@ -322,20 +322,20 @@ d5c3a810706b03b4e890dad700cebb360d9f0d8a5a2797f93e21aa2b9db6ca74,LLRLRRLLRLLLLLL
 89336f56992c49783f31e4d389b3b2fa2b077cc44c1b5fc6429bb63272b03d72,LLRLRRLRLLLLLLL,2,2,96,1,1,360,"Recorded in v1.27.0, historical priority open",shapes/89336f56992c49783f31.html
 c432cfcd0212b6aa79243acdce02fc91c0016b0b24f96ca2ac0fa3c88472b121,LLRLRRLRLLLLLLR,2,2,129,2,2,464|1392,"Recorded in v1.27.0, historical priority open",shapes/c432cfcd0212b6aa7924.html
 7dea26dbcfa60db366f89fb9de0f01cf52285bc602f432bfa663448bcbd5e65e,LLRLRRLRLLLLLRL,2,2,209,1,1,2424,"Recorded in v1.27.0, historical priority open",shapes/7dea26dbcfa60db366f8.html
-fefcd60995448b7a1d2a8332cc37599c91853d3f35990d671b7752c552eb42c6,LLRLRRLRLLLLRLL,2,2,81,1,2,272,Previously reported drawing,shapes/fefcd60995448b7a1d2a.html
+fefcd60995448b7a1d2a8332cc37599c91853d3f35990d671b7752c552eb42c6,LLRLRRLRLLLLRLL,2,2,81,3,5,272,Previously reported drawing,shapes/fefcd60995448b7a1d2a.html
 cd0ddfeb2380f6565869e0ad27a33e6776503e942f2413af8a00b5136f6df96b,LLRLRRLRLLLLRLR,2,2,97,2,2,336,"Recorded in v1.27.0, historical priority open",shapes/cd0ddfeb2380f6565869.html
 4b33ba5c88379c297c3d607ca8d230dd51219c18794a363b4fd45a9f6ebb683c,LLRLRRLRLLLRLRR,2,2,137,1,1,488,"Recorded in v1.27.0, historical priority open",shapes/4b33ba5c88379c297c3d.html
-5c9a9981abf081b27fd8faeed7fc10a0b4e3ff4ce888842ef0af018c6e2a4a49,LLRLRRLRLLLRRLL,2,2,105,1,1,1224,Previously reported drawing,shapes/5c9a9981abf081b27fd8.html
-9f5501da40a1c92bc356c9d5c2a4bbe67dd9a367fb439136670026356c032536,LLRLRRLRLLRRRLR,2,2,89,1,1,936,Previously reported drawing,shapes/9f5501da40a1c92bc356.html
+5c9a9981abf081b27fd8faeed7fc10a0b4e3ff4ce888842ef0af018c6e2a4a49,LLRLRRLRLLLRRLL,2,2,105,2,2,1128|1224,Previously reported drawing,shapes/5c9a9981abf081b27fd8.html
+9f5501da40a1c92bc356c9d5c2a4bbe67dd9a367fb439136670026356c032536,LLRLRRLRLLRRRLR,2,2,89,2,2,336|936,Previously reported drawing,shapes/9f5501da40a1c92bc356.html
 f5f97c1243070c87553cb727e637fcde64f273de94d473e997ee20897911bbd2,LLRLRRLRLRRRLLL,5,5,111,1,1,490,"Recorded in v1.27.0, historical priority open",shapes/f5f97c1243070c87553c.html
 22803b6b4b16d47c4a88681a4ac30bbe70304019f397b7003e16415a668e0687,LLRLRRLRRRLLLLL,14,14,20189,1,1,34911892,"Recorded in v1.27.0, historical priority open",shapes/22803b6b4b16d47c4a88.html
-279a3c41110d3ad31078373c1dbd042099177fee55eb411e324048370ff8ffc0,LLRRLLRRLLRLLLL,2,0,40,1,1,212,"Recorded in v1.27.0, historical priority open",shapes/279a3c41110d3ad31078.html
-13e9d99d981742f775191327cc87872f1d6c6baced223ffbe919cb21579ea327,LLRRLLRRRLLLLRL,3,3,68,2,2,334|890,"Recorded in v1.27.0, historical priority open",shapes/13e9d99d981742f77519.html
+279a3c41110d3ad31078373c1dbd042099177fee55eb411e324048370ff8ffc0,LLRRLLRRLLRLLLL,2,0,40,3,3,188|212,"Recorded in v1.27.0, historical priority open",shapes/279a3c41110d3ad31078.html
+13e9d99d981742f775191327cc87872f1d6c6baced223ffbe919cb21579ea327,LLRRLLRRRLLLLRL,3,3,68,3,3,334|366|890,"Recorded in v1.27.0, historical priority open",shapes/13e9d99d981742f77519.html
 e52427fd4f26ad41605c08f4529c485334e66e600ce1127873a85833a1a827f2,LLRRLLRRRRLRLLL,2,0,48,1,1,552,"Recorded in v1.27.0, historical priority open",shapes/e52427fd4f26ad41605c.html
 1b47894a6694072d804e4ff65274a5b2588532a75924f0c9acdd70a4e29879a0,LLRRLRLLLLLRLLR,3,3,52,1,1,580,Previously reported drawing,shapes/1b47894a6694072d804e.html
 0095712bfc8b335f48c6f53bd9080ee74addb2e5c6a2c65e7f95b49f92db0599,LLRRLRLLRLRLLLL,3,3,64,1,1,716,Previously reported drawing,shapes/0095712bfc8b335f48c6.html
 b4555ec4ea4b917080544e94864c098e731ff0864da0b3d401a44a3bf99b6267,LLRRLRLRLLLRRLL,15,15,734,1,1,4058,"Recorded in v1.27.0, historical priority open",shapes/b4555ec4ea4b91708054.html
-f2defdd95cd384251597d69411d3d62e5ed708b9670ef02e439b782b70411392,LLRRRLLLLRLLRRL,1,1,52,1,1,532,Previously reported drawing,shapes/f2defdd95cd384251597.html
+f2defdd95cd384251597d69411d3d62e5ed708b9670ef02e439b782b70411392,LLRRRLLLLRLLRRL,1,1,52,2,2,492|532,Previously reported drawing,shapes/f2defdd95cd384251597.html
 efe1150496d99838b9657f16c3949b3e29cca9d4e518968df9f843c51a589450,LLRRRLLLRLLLLRR,2,0,60,1,1,292,"Recorded in v1.27.0, historical priority open",shapes/efe1150496d99838b965.html
 f0d649661cec69f47794758d281bdd152cd94fe60151948ef77c9937a6307d9c,LLRRRLLRLLRLRRR,1,0,15,1,2,288,"Recorded in v1.27.0, historical priority open",shapes/f0d649661cec69f47794.html
 85d7df0a8eeaa03293486a58fc2d83292f9480c52778be15753eb6a1c4c07418,LLRRRLLRRLRLRLL,5,5,117,1,1,550,"Recorded in v1.27.0, historical priority open",shapes/85d7df0a8eeaa0329348.html
@@ -366,7 +366,7 @@ a3cf496f65f9692d216593dc670085c85b8594e76a6b71d6edb626a9c778adb1,LRLRLRLRLLLRRRR
 d6ed75ec605dfdcd0b8b11e4e1b0cb544338833059bd606333590a3725e76e8b,LRLRLRLRLRRRRRR,2,2,54,2,4,192|272,Previously reported drawing,shapes/d6ed75ec605dfdcd0b8b.html
 1394d47e5bf0afe6bc65928a8a4ff91f9868b14e7c02dcbc412cf3259be5ca44,LRLRLRLRRLLRLLL,9,3,291,1,1,934,"Recorded in v1.27.0, historical priority open",shapes/1394d47e5bf0afe6bc65.html
 3e47ccae8b17269f1a392e77eb29b5405bafd8092da7f36d3a0cdba6c4bb548a,LRLRLRLRRLRLRRL,7,1,242,1,2,834,"Recorded in v1.27.0, historical priority open",shapes/3e47ccae8b17269f1a39.html
-99ef7ea5fb46461677f1c00740a4dd633096fbb2984202c433023d61bed74ea7,LRLRLRLRRRLRRRR,7,1,212,1,2,690,"Recorded in v1.27.0, historical priority open",shapes/99ef7ea5fb46461677f1.html
+99ef7ea5fb46461677f1c00740a4dd633096fbb2984202c433023d61bed74ea7,LRLRLRLRRRLRRRR,7,1,212,2,4,690|694,"Recorded in v1.27.0, historical priority open",shapes/99ef7ea5fb46461677f1.html
 dae385b011e7538ba70154d1921e07d6b6ca68c3f74390c7dc2bd515d1b87b9b,LRLRLRLRRRRRLLL,99,49,16926,1,1,66742,"Recorded in v1.27.0, historical priority open",shapes/dae385b011e7538ba701.html
 9049056195a888f7dc891e5fa0064b5311f938a4c574dd079322c2b414e90a6c,LRLRLRRLLLRLRRL,8,0,175,1,1,660,"Recorded in v1.27.0, historical priority open",shapes/9049056195a888f7dc89.html
 7b4156f3079c65eb19d1874e7aac4aa512cec6218294f7395c879bc99df692ce,LRLRLRRLLLRRLLR,8,0,185,1,1,656,"Recorded in v1.27.0, historical priority open",shapes/7b4156f3079c65eb19d1.html
@@ -414,14 +414,14 @@ e1c04d19d438527190531e7ff39e2e4a28f11c004a478cf49009764b683798f3,LRRRLRRLLLLRRRL
 e7ced1e70f656e78091d372a66910b32dfb67a8a71d95f52e61861a732572097,LLLLLLLLRLLLRLLR,2,2,38,1,1,380,Previously reported drawing,shapes/e7ced1e70f656e78091d.html
 6166eb7a120ef619d21f4714269b0188a943c6c9f460db7f3bde7dea93ffac30,LLLLLLLLRRRRLRLL,6,6,184,1,1,2344,"Recorded in v1.30.0, historical priority open",shapes/6166eb7a120ef619d21f.html
 70b8a8bc031d1d0a7ff834716fcb8522c154cf3c48f036c7e393f13b43e00959,LLLLLLLRRRLLLRLR,6,6,120,1,1,1164,"Recorded in v1.30.0, historical priority open",shapes/70b8a8bc031d1d0a7ff8.html
-c6c7fab73296632e5484ba20bf63608e94dbe7edb88586df11ea3dfbbb87adc8,LLLLLLRLLLLRRLRL,2,2,56,2,2,264|408,Previously reported drawing,shapes/c6c7fab73296632e5484.html
+c6c7fab73296632e5484ba20bf63608e94dbe7edb88586df11ea3dfbbb87adc8,LLLLLLRLLLLRRLRL,2,2,56,3,3,264|272|408,Previously reported drawing,shapes/c6c7fab73296632e5484.html
 ef08fdcc5f594f276808bb63d58a8036cec33117464642929a25a9d8dd8a4f87,LLLLLLRLLRRLLLLR,6,6,155,1,1,1320,"Recorded in v1.30.0, historical priority open",shapes/ef08fdcc5f594f276808.html
-08be7819ff361ee04b69b47c435a4cfaebca5de02b10d87f26abcb5be3131c1e,LLLLLLRLRRLLRRLL,2,2,38,4,4,176|192|216|320,"Recorded in v1.30.0, historical priority open",shapes/08be7819ff361ee04b69.html
+08be7819ff361ee04b69b47c435a4cfaebca5de02b10d87f26abcb5be3131c1e,LLLLLLRLRRLLRRLL,2,2,38,5,5,176|192|196|216|320,"Recorded in v1.30.0, historical priority open",shapes/08be7819ff361ee04b69.html
 a7974519364adde00f0419f4dc747f4f5d210508c0b0681377309658ce6d4d89,LLLLLLRRLLLRLLRR,6,6,212,1,1,2508,"Recorded in v1.30.0, historical priority open",shapes/a7974519364adde00f04.html
 96758aaedcf652220085754806d9253ec8c6303c9f74e310492468e267ff38bf,LLLLLLRRLLRRLRLL,33,23,1689,1,1,27626,"Recorded in v1.30.0, historical priority open",shapes/96758aaedcf652220085.html
 6e4eec7574a4e11cd0fdd9a9a458eea2eea11297e93a902e45cea7c23081f277,LLLLLLRRLRRRRRLL,42,42,1740,1,1,18996,"Recorded in v1.30.0, historical priority open",shapes/6e4eec7574a4e11cd0fd.html
 8f594b3d51effbc0a985ff14868ceaddc09ad209d5afa0a9401e9fad9d93b1e6,LLLLLRLLLLLLRRLR,2,2,76,1,1,432,"Recorded in v1.30.0, historical priority open",shapes/8f594b3d51effbc0a985.html
-c8c0c33c91d017a790f7795da8d30c525e846a91d06548df1400850deedb9904,LLLLLRLLLLLLRRRL,2,2,85,2,2,488|568,"Recorded in v1.30.0, historical priority open",shapes/c8c0c33c91d017a790f7.html
+c8c0c33c91d017a790f7795da8d30c525e846a91d06548df1400850deedb9904,LLLLLRLLLLLLRRRL,2,2,85,4,4,268|488|568|1296,"Recorded in v1.30.0, historical priority open",shapes/c8c0c33c91d017a790f7.html
 34c6596706c471d80c2e25b126e27cecd06b0a299e69e42c7081bbdecb156855,LLLLLRLLLLRLLLLL,6,6,228,1,1,2320,"Recorded in v1.30.0, historical priority open",shapes/34c6596706c471d80c2e.html
 f3c87ccce238a7b021392b4435502e5611425813b8a48509bf8c091a670e49ba,LLLLLRLLLLRLRLRR,7,3,97,1,1,594,"Recorded in v1.30.0, historical priority open",shapes/f3c87ccce238a7b02139.html
 d43d80ebd9e4476e98617302620e1e8cdb1f5bf4138057ed56d33df7ce203eda,LLLLLRLLLRRLLRRL,2,2,49,2,2,324|356,"Recorded in v1.30.0, historical priority open",shapes/d43d80ebd9e4476e9861.html
@@ -444,12 +444,12 @@ c872525b558d579dcaca917d144c35b42c70d37f33538f86606596c0b1a9f1b9,LLLLRRLRLLLLRLR
 f03152d72a5e6473b63eaaa01aceea02417d6b8302a60bce61bb2bd269be747a,LLLLRRRLLLRRRRRR,3,3,55,1,1,492,"Recorded in v1.30.0, historical priority open",shapes/f03152d72a5e6473b63e.html
 6404e33cc8700fcf9eedea6028cfee26f871bddf7a16f2b76fd2cb037ba84e5f,LLLLRRRLRRLRLLRL,5,5,110,1,1,782,"Recorded in v1.30.0, historical priority open",shapes/6404e33cc8700fcf9eed.html
 c80cf583588ae001a2ea60c7f854db9c1bd73823c7374a020787cbd8b8c4caa4,LLLLRRRRLRLLRRLL,6,6,92,1,1,676,"Recorded in v1.30.0, historical priority open",shapes/c80cf583588ae001a2ea.html
-5e8bcc88cd2432ed337c685e894e93eb4739f5a83df4a42a5cb3e587a0510ed2,LLLLRRRRRLLLRRLL,3,3,136,1,1,2876,"Recorded in v1.30.0, historical priority open",shapes/5e8bcc88cd2432ed337c.html
+5e8bcc88cd2432ed337c685e894e93eb4739f5a83df4a42a5cb3e587a0510ed2,LLLLRRRRRLLLRRLL,3,3,136,2,2,2876|2932,"Recorded in v1.30.0, historical priority open",shapes/5e8bcc88cd2432ed337c.html
 ddb3a411f501ab3f9a2469263bb7084531350ddc6c2c4a2255cdc4de4b957d89,LLLRLLLLLRLRRRLL,6,2,123,1,1,720,"Recorded in v1.30.0, historical priority open",shapes/ddb3a411f501ab3f9a24.html
 6ce59b6717c6a1d832ea4f84ca9cea3d346c3b0472e40308339c4fb141dbc71d,LLLRLLLLRLLLRRRL,5,5,127,1,1,1868,"Recorded in v1.30.0, historical priority open",shapes/6ce59b6717c6a1d832ea.html
 411457b96d11ef23b2f5cc3b74dcb3d1a28ef0768d915b198bb5e18d6ed1c730,LLLRLLLLRRLRRLRL,6,6,297,1,1,1680,"Recorded in v1.30.0, historical priority open",shapes/411457b96d11ef23b2f5.html
-eaffd91fe1c895ed96f802243dcff7a3f864e2ca93b6a6236a91920cb522a701,LLLRLLLLRRRLRRLL,2,2,76,1,2,304,"Recorded in v1.30.0, historical priority open",shapes/eaffd91fe1c895ed96f8.html
-461c317cf1fb956acc546ff74364278637f6b8a68acf9d8bf2c599b60d95225c,LLLRLLRLLRLRLLLL,2,2,50,3,3,188|208|236,Previously reported drawing,shapes/461c317cf1fb956acc54.html
+eaffd91fe1c895ed96f802243dcff7a3f864e2ca93b6a6236a91920cb522a701,LLLRLLLLRRRLRRLL,2,2,76,2,4,304,"Recorded in v1.30.0, historical priority open",shapes/eaffd91fe1c895ed96f8.html
+461c317cf1fb956acc546ff74364278637f6b8a68acf9d8bf2c599b60d95225c,LLLRLLRLLRLRLLLL,2,2,50,4,4,188|208|232|236,Previously reported drawing,shapes/461c317cf1fb956acc54.html
 3a6fedaa64d9ce5cb03d65a35958491c36a68450d73246aefdf65a6e5e26d093,LLLRLLRLRLRLLRLL,5,1,87,1,1,434,"Recorded in v1.30.0, historical priority open",shapes/3a6fedaa64d9ce5cb03d.html
 a6642fa6ec1ccc0da49952da76b565dd4ee1a6a46860a7514846a0a3ed0baadc,LLLRLLRLRLRRRLRR,5,1,62,1,1,266,"Recorded in v1.30.0, historical priority open",shapes/a6642fa6ec1ccc0da499.html
 b12b6be8ff0a1312b3ec12bcd03795ae4a25eb5181eb4d016a06eaa6b6a01176,LLLRLLRLRLRRRRLR,2,2,47,2,2,252|264,"Recorded in v1.30.0, historical priority open",shapes/b12b6be8ff0a1312b3ec.html
@@ -458,9 +458,9 @@ ae8cc85c0660b8cb836566bc4daa976bed3dd86378c2830d43fdfac4f80f960a,LLLRLLRLRRLRLRL
 a935842ba49b4cce2515a4eae97efd2550466d34c94a23fe2483e6bc3133245f,LLLRLLRLRRRLRLLR,4,2,102,1,1,448,"Recorded in v1.30.0, historical priority open",shapes/a935842ba49b4cce2515.html
 35a2c8db104c537701febfea4f7384f9c89906027589ee27485b300ab1fa79fd,LLLRLLRLRRRLRRLL,4,2,102,1,1,668,"Recorded in v1.30.0, historical priority open",shapes/35a2c8db104c537701fe.html
 9bed2b0008ed95c79816968179e2c38e2ff674f3e7039167a81dbc113e8d1f23,LLLRLLRRLRLLLLLL,2,2,128,1,1,624,"Recorded in v1.30.0, historical priority open",shapes/9bed2b0008ed95c79816.html
-5850dc440562696d3062f82ef44c9de1d59109b19ea7010cc9a180082ab12712,LLLRLLRRLRLLLLRL,2,2,114,1,1,512,"Recorded in v1.30.0, historical priority open",shapes/5850dc440562696d3062.html
-a724cfb73c42c1992975bb3790405448d06fe9e6be25c4ed010951cfb15b4e0f,LLLRLLRRLRLLLRLR,2,2,105,1,1,1440,Previously reported drawing,shapes/a724cfb73c42c1992975.html
-81f69c3a6c8053a35e92b74204a24a8a9bfd324892bd6634779256b8c2c6caad,LLLRLLRRLRLLLRRL,2,2,90,2,2,400|444,"Recorded in v1.30.0, historical priority open",shapes/81f69c3a6c8053a35e92.html
+5850dc440562696d3062f82ef44c9de1d59109b19ea7010cc9a180082ab12712,LLLRLLRRLRLLLLRL,2,2,114,2,2,512|664,"Recorded in v1.30.0, historical priority open",shapes/5850dc440562696d3062.html
+a724cfb73c42c1992975bb3790405448d06fe9e6be25c4ed010951cfb15b4e0f,LLLRLLRRLRLLLRLR,2,2,105,2,2,360|1440,Previously reported drawing,shapes/a724cfb73c42c1992975.html
+81f69c3a6c8053a35e92b74204a24a8a9bfd324892bd6634779256b8c2c6caad,LLLRLLRRLRLLLRRL,2,2,90,4,4,400|444,"Recorded in v1.30.0, historical priority open",shapes/81f69c3a6c8053a35e92.html
 e128c37841200bfeb0d4dd254c4194fb385a5cf65fbb6e222786b6efe54851d9,LLLRLLRRLRLLRRLL,2,2,201,1,1,2928,"Recorded in v1.30.0, historical priority open",shapes/e128c37841200bfeb0d4.html
 521f5f468b3abb2d80a4d1d62cc36c2d1f447583e670d62e977b9cf9dd4cad98,LLLRLLRRLRLLRRRL,2,2,186,1,1,2664,"Recorded in v1.30.0, historical priority open",shapes/521f5f468b3abb2d80a4.html
 74b135d207408814b7a555d3be3c0c4ee97bd3a8cf7cd09d7b7c7dda1981ba0f,LLLRLLRRLRLLRRRR,2,2,98,1,1,1344,"Recorded in v1.30.0, historical priority open",shapes/74b135d207408814b7a5.html
@@ -498,7 +498,7 @@ bfcdcf800e7ae881fc23e424f9bc89559f6906e0ef217832b45a3d96e5975661,LLRLLLRLLLRLLLL
 56b0d958b0cf8fee2c370eee3383c6bb3abc185ac3329d218ea4e85d2666e3ea,LLRLLLRLLRLLRLRL,21,15,918,1,1,5706,"Recorded in v1.30.0, historical priority open",shapes/56b0d958b0cf8fee2c37.html
 8ef6aefb9aaeb50ca2e8e9944d2fd554745996ecef1880031c270705e19fdbb3,LLRLLLRLRLLRLLLL,6,6,251,1,1,1172,"Recorded in v1.30.0, historical priority open",shapes/8ef6aefb9aaeb50ca2e8.html
 a7f294dc11b74e63fe297306891871907d65c6277d68d014fc3ae91c6c5a07af,LLRLLLRLRRRLRLRL,6,2,145,1,1,768,"Recorded in v1.30.0, historical priority open",shapes/a7f294dc11b74e63fe29.html
-95fb1d09e6508bac03f1b11548c8e7c18a5741dce656a6e4a92dc0e9d24aba70,LLRLLLRRLLLRLRRL,2,2,58,3,3,236|292,Previously reported drawing,shapes/95fb1d09e6508bac03f1.html
+95fb1d09e6508bac03f1b11548c8e7c18a5741dce656a6e4a92dc0e9d24aba70,LLRLLLRRLLLRLRRL,2,2,58,4,4,236|288|292,Previously reported drawing,shapes/95fb1d09e6508bac03f1.html
 1e8c618b9ea15185d80314c468a6274b3dd7da23ccd7176822de3110ac142cb1,LLRLLLRRLRLLLLRL,9,5,289,1,1,1554,"Recorded in v1.30.0, historical priority open",shapes/1e8c618b9ea15185d803.html
 ee7909096ee7a3ba4ea523669e922d98698b81aa99d4ef10d38dc251022ab330,LLRLLLRRLRLRLRRR,4,0,63,1,1,356,"Recorded in v1.30.0, historical priority open",shapes/ee7909096ee7a3ba4ea5.html
 8ce4be93f7a584662758d3ac7986a719265a852cbd4fb9acf87101711bfef67a,LLRLRLLLLRLLLRLL,2,2,94,1,1,404,Previously reported drawing,shapes/8ce4be93f7a584662758.html
@@ -508,7 +508,7 @@ ee7909096ee7a3ba4ea523669e922d98698b81aa99d4ef10d38dc251022ab330,LLRLLLRRLRLRLRR
 e4e7caa45eb92f27064363e25235edaf143e1fed452d03a2355654aa61478cb6,LLRLRLLLRLLRRLRL,2,2,44,1,1,248,"Recorded in v1.30.0, historical priority open",shapes/e4e7caa45eb92f270643.html
 c6222a56744697816dd16080f18ae0ccf8f8290a149931e34a3283e75d049afb,LLRLRLLLRLRLLLRR,18,18,578,1,1,2684,"Recorded in v1.30.0, historical priority open",shapes/c6222a56744697816dd1.html
 ca97b5ebba1ea412fa3cf4df845010196215f7cef373ee4a29778ddfcf722d3a,LLRLRLLLRLRLLRRL,14,14,620,1,1,2572,"Recorded in v1.30.0, historical priority open",shapes/ca97b5ebba1ea412fa3c.html
-6ec9066d8d5dff1fd257964cd39c99f45470a8794faa2e90089a86a3a6706b9f,LLRLRLLLRLRLRRLL,2,2,60,2,3,228|260,"Recorded in v1.30.0, historical priority open",shapes/6ec9066d8d5dff1fd257.html
+6ec9066d8d5dff1fd257964cd39c99f45470a8794faa2e90089a86a3a6706b9f,LLRLRLLLRLRLRRLL,2,2,60,3,4,228|236|260,"Recorded in v1.30.0, historical priority open",shapes/6ec9066d8d5dff1fd257.html
 2a87f52df38b7a11a9fd67868bec6b32e5970fe539e679b51489f8b060951641,LLRLRLLLRRLLRLLL,6,6,182,2,2,716|732,"Recorded in v1.30.0, historical priority open",shapes/2a87f52df38b7a11a9fd.html
 f0c3d7aacfb284cc8794c7b468c4266b0fcaf1c97df07300b8f3b0a88b425431,LLRLRLLLRRLRLRLL,26,26,1184,1,1,5268,"Recorded in v1.30.0, historical priority open",shapes/f0c3d7aacfb284cc8794.html
 34610506127cf4641fe797f516dc5ef5044cdd039c50eec29a13adc420c989e5,LLRLRLLLRRLRLRRR,6,6,266,1,1,980,"Recorded in v1.30.0, historical priority open",shapes/34610506127cf4641fe7.html
@@ -517,16 +517,16 @@ dccf19b9a3addaf9ab36492c84ca8e357b829e3bee6c45bb12c9c6e8111d2599,LLRLRLLLRRRLRLL
 b60210bf9ed43662f43bd926f5a5bf9cfd98e55ff37cbeabd5072de7fe28aace,LLRLRLLRLLLRRLLL,2,2,81,1,1,308,"Recorded in v1.30.0, historical priority open",shapes/b60210bf9ed43662f43b.html
 40bd23e31389b9c43baddf14a8f2c1a301f8f6e1a832c95ad99d0a56dabc44ac,LLRLRLLRRLLLLLLL,2,2,88,3,3,392|432,"Recorded in v1.30.0, historical priority open",shapes/40bd23e31389b9c43bad.html
 4a8d17dea0d410431004ac6c6cefdaa1ed54e997ec80290d688952f585f1afc8,LLRLRLLRRLLLLRRL,2,2,104,1,1,480,"Recorded in v1.30.0, historical priority open",shapes/4a8d17dea0d410431004.html
-488fb6504ee0b4274af3921e9eebbee5abfea93eb34877bc1a97621401f210b9,LLRLRLLRRLLLLRRR,2,2,96,1,1,440,"Recorded in v1.30.0, historical priority open",shapes/488fb6504ee0b4274af3.html
-c11e27360610fda174f1d90b6526cfa2a9676c89bb44172c4a6daace7e5a27c1,LLRLRLLRRLLLRRRR,2,2,58,2,2,252|260,"Recorded in v1.30.0, historical priority open",shapes/c11e27360610fda174f1.html
+488fb6504ee0b4274af3921e9eebbee5abfea93eb34877bc1a97621401f210b9,LLRLRLLRRLLLLRRR,2,2,96,2,2,440|724,"Recorded in v1.30.0, historical priority open",shapes/488fb6504ee0b4274af3.html
+c11e27360610fda174f1d90b6526cfa2a9676c89bb44172c4a6daace7e5a27c1,LLRLRLLRRLLLRRRR,2,2,58,3,3,252|260|356,"Recorded in v1.30.0, historical priority open",shapes/c11e27360610fda174f1.html
 af9b0c5555f885ad73020dff1aa345e86019b9f443d95a196c7610df86b04790,LLRLRLLRRLLRRLLL,2,2,116,1,1,620,"Recorded in v1.30.0, historical priority open",shapes/af9b0c5555f885ad7302.html
 3dc998eea5902d5cd02575fba4f4b37e9e72f4a296b4f30510ecc35e4fea9fe9,LLRLRLRLLLRRLRLR,2,2,46,1,1,180,"Recorded in v1.30.0, historical priority open",shapes/3dc998eea5902d5cd025.html
 6c5649ed7083f8e330aa30008108eda54e88caaf8e071aa0751f7960a479c9a7,LLRLRLRLLRLLRLRR,2,2,34,2,2,152|168,Previously reported drawing,shapes/6c5649ed7083f8e330aa.html
-c374fc02d002684c55c118525e1ac5d06b827e81520a0545fad48720962a7510,LLRLRLRLLRRLLRRR,2,2,46,2,2,228|236,Previously reported drawing,shapes/c374fc02d002684c55c1.html
+c374fc02d002684c55c118525e1ac5d06b827e81520a0545fad48720962a7510,LLRLRLRLLRRLLRRR,2,2,46,3,3,228|236|264,Previously reported drawing,shapes/c374fc02d002684c55c1.html
 a684239320105307f22d1ae6f3a51c3feb2dbf452ce593a7daf25e70ae01bf2a,LLRLRLRLRLLRLRRL,3,3,76,1,1,310,"Recorded in v1.30.0, historical priority open",shapes/a684239320105307f22d.html
 d7a67a4590b83738efa320c8a032de7de9c2d4b78120eac4ac5e0959fe5506b7,LLRLRLRLRRLLLRLR,2,2,32,1,1,156,"Recorded in v1.30.0, historical priority open",shapes/d7a67a4590b83738efa3.html
 e20b6025e75dc9cc5dc3a78735135818d27e7f174e0542bfecb207ce4b394d46,LLRLRLRRLLLLLRLL,2,2,94,1,1,308,"Recorded in v1.30.0, historical priority open",shapes/e20b6025e75dc9cc5dc3.html
-61d340207c9f2f6cf553f20c5b8ff863de49e66f66e5df28964ff59eac01c359,LLRLRLRRLLLLRRLL,2,2,86,1,1,284,"Recorded in v1.30.0, historical priority open",shapes/61d340207c9f2f6cf553.html
+61d340207c9f2f6cf553f20c5b8ff863de49e66f66e5df28964ff59eac01c359,LLRLRLRRLLLLRRLL,2,2,86,3,4,284|288,"Recorded in v1.30.0, historical priority open",shapes/61d340207c9f2f6cf553.html
 a8bb99a18aba1800d244a43ad0cd8cfae4688f91b820cc5b4bc54efcc1c8a016,LLRLRLRRRLLRLLRR,18,6,693,1,1,2968,"Recorded in v1.30.0, historical priority open",shapes/a8bb99a18aba1800d244.html
 84c71072c986c7a1e3c7e9d8e37cdb8bcef1d9b904ac980292a0011d8480e89c,LLRLRLRRRLLRLRRR,9,3,345,1,1,1418,"Recorded in v1.30.0, historical priority open",shapes/84c71072c986c7a1e3c7.html
 e8ed993b45635758b86b6d33693369254bd886574547b29e1b34026a559ab01b,LLRLRLRRRLLRRLRR,36,12,1330,1,1,8852,"Recorded in v1.30.0, historical priority open",shapes/e8ed993b45635758b86b.html
@@ -537,7 +537,7 @@ e23b6ed73c7eb5939552c42f3d707e6cc32cdb7de0d9c023da52102c7bead78d,LLRLRRLLLLLRRRR
 8d6b78d53b1856afcc35aebcdb759e69077787e3cc1e8f7c9ef971305aee787c,LLRLRRLLLRLLLLRR,2,2,132,1,1,488,"Recorded in v1.30.0, historical priority open",shapes/8d6b78d53b1856afcc35.html
 e7ea8fd4052b48ed6d40922033b22367db99453c2071a455fe77cebc833931f6,LLRLRRLRLLLLLLRR,2,2,72,1,1,272,"Recorded in v1.30.0, historical priority open",shapes/e7ea8fd4052b48ed6d40.html
 df45794a0e305045e1427534edf1104bc63ea1be8d97b86a928bff0cc424156c,LLRLRRLRLLLLLRRR,2,2,160,1,1,1888,"Recorded in v1.30.0, historical priority open",shapes/df45794a0e305045e142.html
-0d4d01858e0c63023767725fc0cc0e74856817f0370b2ec2dc01abf1dbf841ae,LLRLRRLRLLLLRLLL,2,2,81,4,4,272|296,"Recorded in v1.30.0, historical priority open",shapes/0d4d01858e0c63023767.html
+0d4d01858e0c63023767725fc0cc0e74856817f0370b2ec2dc01abf1dbf841ae,LLRLRRLRLLLLRLLL,2,2,81,6,6,272|292|296,"Recorded in v1.30.0, historical priority open",shapes/0d4d01858e0c63023767.html
 0d7cf82d649bb1cbc8637c6bff7f524262a614864ae51edf8e11fa5b033f1b25,LLRLRRLRLLLRRLRL,2,2,153,1,1,1704,"Recorded in v1.30.0, historical priority open",shapes/0d7cf82d649bb1cbc863.html
 4e69473b3509a43d2723a7cb36d6d5a6a12b2b8ae264eefef5cdf08fe46764c2,LLRLRRLRLLRRLRLL,2,2,177,1,1,1968,"Recorded in v1.30.0, historical priority open",shapes/4e69473b3509a43d2723.html
 0df9b843780f4cd4211a858828ba80eb769a981fe2588133d1f4af52c4e049c8,LLRLRRLRLLRRLRRL,2,2,129,2,2,464,"Recorded in v1.30.0, historical priority open",shapes/0df9b843780f4cd4211a.html
@@ -547,7 +547,7 @@ ec8a3ba3c03db6181877b33720f79b64b68a4184fc42bd912e44c662fb451f7d,LLRLRRLRLRRRLLL
 28c5d3d4669e100d41ad249d4256f7f6b8cacb0aeb39a94a7e4a1474c3d5a206,LLRLRRLRRRLLLLLL,14,14,13749,1,1,1769928,"Recorded in v1.30.0, historical priority open",shapes/28c5d3d4669e100d41ad.html
 6a114d92c06c34ad59454cd87ce2b215c2c9d5bb65d8335d5730dad76067002b,LLRRLLLRLLRRLLRR,4,2,92,1,1,548,"Recorded in v1.30.0, historical priority open",shapes/6a114d92c06c34ad5945.html
 03c90cf44aabbe6ec8f8d9d9f620969267bfeaae6d57e6fb563132fc34e59332,LLRRLLRLLLRRRRRR,4,4,84,1,1,536,Previously reported drawing,shapes/03c90cf44aabbe6ec8f8.html
-f617ea03261a85fb27147f0d5ef825371621c4d33623261ba02f49e5b233e5f6,LLRRLRLLLLLRRRLL,2,0,56,1,1,340,"Recorded in v1.30.0, historical priority open",shapes/f617ea03261a85fb2714.html
+f617ea03261a85fb27147f0d5ef825371621c4d33623261ba02f49e5b233e5f6,LLRRLRLLLLLRRRLL,2,0,56,2,2,340|1000,"Recorded in v1.30.0, historical priority open",shapes/f617ea03261a85fb2714.html
 b77f37f3cf8308751d88c5503526b10b1d6384bff141dcad0dd834f47bf21e51,LLRRLRLLRLRLLRLR,6,6,138,1,1,692,"Recorded in v1.30.0, historical priority open",shapes/b77f37f3cf8308751d88.html
 2a83df64e576389fdf0d1b2b0b6d38222d165d8ec0ef58e9c7dbaeaba0345432,LLRRLRLLRRLLRLLL,6,6,207,1,1,1128,"Recorded in v1.30.0, historical priority open",shapes/2a83df64e576389fdf0d.html
 fa491d85c613ec5028db81e1806b541952205359e20c464a125c00f540653d14,LLRRLRLRLLLRRLLL,15,15,854,1,1,4954,"Recorded in v1.30.0, historical priority open",shapes/fa491d85c613ec5028db.html
@@ -577,7 +577,7 @@ b08db9a7bcbd5918804c04ba5c2bf9a5a92fe14210a31759d38dcdfea3d384bb,LLRRRLRLRLRRLRL
 42fa27f25e6ef7cdf96275a2e9d005fe2c8654678a7eda3cadafcb6abc5c9997,LLRRRLRLRLRRLRRL,7,7,139,1,1,550,"Recorded in v1.30.0, historical priority open",shapes/42fa27f25e6ef7cdf962.html
 7ea35e351a3f958721457a4c492b0005b099b3ea05f4a1cf08089e641feec10e,LLRRRLRLRLRRRLRR,32,24,1830,1,1,10656,"Recorded in v1.30.0, historical priority open",shapes/7ea35e351a3f95872145.html
 ac0866384c11832d486b1c0ca226a736a94a3a245352b09840c28fc70de1b6e5,LLRRRLRLRRLLLLLR,5,5,167,1,1,710,"Recorded in v1.30.0, historical priority open",shapes/ac0866384c11832d486b.html
-731c87708124e69acfab87bf7715d0947c83f90968a1b84a9b2ffa03b81bd385,LLRRRLRRLLRRLRRL,2,0,41,1,1,204,"Recorded in v1.30.0, historical priority open",shapes/731c87708124e69acfab.html
+731c87708124e69acfab87bf7715d0947c83f90968a1b84a9b2ffa03b81bd385,LLRRRLRRLLRRLRRL,2,0,41,2,2,196|204,"Recorded in v1.30.0, historical priority open",shapes/731c87708124e69acfab.html
 a35726ff62433b77394c8d153f62b99b42259e6fbd46707bb186f5fe0e8d715c,LLRRRLRRRRLRRRLR,10,10,348,1,1,1816,"Recorded in v1.30.0, historical priority open",shapes/a35726ff62433b77394c.html
 b50456950b43201ad8c3c454bcc47fb241b1e1a3cbd3eae66433e7717a7dbcf9,LLRRRRLRLLLRRLRR,2,0,25,1,1,140,"Recorded in v1.30.0, historical priority open",shapes/b50456950b43201ad8c3.html
 3423d2a4520de1ab1d3a04dfeafc711a08655de8a853a26fce24f489163bba61,LRLLLRLLRRRRRLLR,2,2,89,1,1,308,"Recorded in v1.30.0, historical priority open",shapes/3423d2a4520de1ab1d3a.html
@@ -618,13 +618,13 @@ ba3d8003649f269ff4f0aaf9a55d644f47e0b88fc2c06a0e471dd34899445bd0,LRLRRLLLRLLLLRR
 d16568abbfa0c7016c7f015d31acdfbff5dd552709255c7f28539194e95d1487,LRLRRLRRLRRLLRRL,6,4,156,1,1,556,Previously reported drawing,shapes/d16568abbfa0c7016c7f.html
 c5747583a2c497385bc0371785e28ee0895fae97f0a4b2115011884903e7d5c8,LRLRRLRRLRRRRLLL,3,1,51,1,1,262,"Recorded in v1.30.0, historical priority open",shapes/c5747583a2c497385bc0.html
 9bd250ec8b104b26defc8cd5623693d3be9ad9b1a0155b509fc4ac9ae799bd68,LRLRRLRRRLLLLLLR,3,1,127,1,1,594,"Recorded in v1.30.0, historical priority open",shapes/9bd250ec8b104b26defc.html
-98a5843bb5dccddd931079b029aa953b18c07514406b9d0e3e76fcf1189e01a5,LRLRRLRRRLLLRLLR,3,1,74,1,1,294,"Recorded in v1.30.0, historical priority open",shapes/98a5843bb5dccddd9310.html
+98a5843bb5dccddd931079b029aa953b18c07514406b9d0e3e76fcf1189e01a5,LRLRRLRRRLLLRLLR,3,1,74,2,2,290|294,"Recorded in v1.30.0, historical priority open",shapes/98a5843bb5dccddd9310.html
 c16c867ed8ae8d4627f75da2ad23775d15696160d8d47355ccad255d898e96fc,LRLRRLRRRLLRRLRR,18,6,542,1,1,2328,"Recorded in v1.30.0, historical priority open",shapes/c16c867ed8ae8d4627f7.html
 92ca7bc8520926d814f2908c9fc069e609baa1333e2c4a0f44b44c1f508ac318,LRLRRLRRRLRLLRLR,6,2,129,1,1,680,"Recorded in v1.30.0, historical priority open",shapes/92ca7bc8520926d814f2.html
 8ad4873b7fa0c4a11cd5e5738a0c9af98c72ea19e389105860d1649e92ba8f8d,LRLRRRLLLRRRLRLR,12,4,352,1,1,1672,"Recorded in v1.30.0, historical priority open",shapes/8ad4873b7fa0c4a11cd5.html
 d5c27b7d6da4892eabebbe7dfd228d1383826177b46d9776f93e550a14c44fa4,LRLRRRLRLLRLRLLL,3,1,76,1,1,398,"Recorded in v1.30.0, historical priority open",shapes/d5c27b7d6da4892eabeb.html
 38793ea0e396e38782ba84f705aaa72dcbd7cd36aa681d139fc2fcf2d4e67ce3,LRLRRRLRRLRRRRRL,2,2,45,1,1,172,Previously reported drawing,shapes/38793ea0e396e38782ba.html
-1e0c38e15a7305802f3bee8ca6b927ac54cc02f167522f547229b8e0cf8034d9,LRLRRRRLLLRRRLRL,2,2,59,1,1,316,"Recorded in v1.30.0, historical priority open",shapes/1e0c38e15a7305802f3b.html
+1e0c38e15a7305802f3bee8ca6b927ac54cc02f167522f547229b8e0cf8034d9,LRLRRRRLLLRRRLRL,2,2,59,2,2,260|316,"Recorded in v1.30.0, historical priority open",shapes/1e0c38e15a7305802f3b.html
 85b1773afd9c19d1df89a11254d1000ed9abd9da2d9982906af7111440b8464b,LRLRRRRLRLLRRLRL,3,1,55,1,1,230,"Recorded in v1.30.0, historical priority open",shapes/85b1773afd9c19d1df89.html
 8bbd19572e9702532f214a3858ce29e398107c6d3c3d1b107529bcd08805012f,LRLRRRRRLRLLRRLL,2,2,59,1,1,288,"Recorded in v1.30.0, historical priority open",shapes/8bbd19572e9702532f21.html
 fc7ba167d7607570feb3014b30644315071e3ba888c8da9fdb356b05e03eede1,LRLRRRRRRRRRLLRL,2,2,68,1,1,908,"Recorded in v1.30.0, historical priority open",shapes/fc7ba167d7607570feb3.html
@@ -676,7 +676,7 @@ c12dd44e4acb498951196cbf2aa3b8856eac0c65859a5da6daf56671021a5d73,LLLRLLRLRRLLLRL
 d05564536a3efd8512f65e0880ee1ba407aaa0002bfa0587917b293ef6f21919,LLLRLRRLRLLLLLRR,10,10,437,1,1,2232,Drawing priority unassessed,shapes/d05564536a3efd8512f6.html
 88b5fd47988d3b1103db079a5d209cb16315cb1ebf3bb368c9d5ecc6b942802f,LLLRRLRLLRRRRRLL,4,4,164,1,1,1060,Drawing priority unassessed,shapes/88b5fd47988d3b1103db.html
 4b435b5482d79f2d61e5893829f1119a5ec5034cfac0bede0d8aac3a577fd465,LLLRRRLLLLRRRLRL,5,5,210,1,1,1662,Drawing priority unassessed,shapes/4b435b5482d79f2d61e5.html
-1d851dbffa944d32df0e2279452f0cbc42bdca5f52ef67cec6c8e658c1b5a84e,LLLRRRLLRLLLLRRL,4,4,128,1,1,632,Drawing priority unassessed,shapes/1d851dbffa944d32df0e.html
+1d851dbffa944d32df0e2279452f0cbc42bdca5f52ef67cec6c8e658c1b5a84e,LLLRRRLLRLLLLRRL,4,4,128,3,3,612|632,Drawing priority unassessed,shapes/1d851dbffa944d32df0e.html
 197dab0c128432e0f5b5414bdcfaf460d9e9e5b0e5613956801b56c4db594470,LLRLLLRLRLRRLRLR,4,2,110,1,1,512,Drawing priority unassessed,shapes/197dab0c128432e0f5b5.html
 3eb800c398c020027924b50f363a31b67020862a1b352dee382d1c3cfd808d2c,LLRLLLRRLLLRLLRL,4,4,159,1,1,836,Drawing priority unassessed,shapes/3eb800c398c020027924.html
 542522cee4c46f7210952de87ec967e09709146ee76714978f6cc818a57b06fd,LLRLLLRRLRLRRRRL,6,6,218,1,1,1068,Drawing priority unassessed,shapes/542522cee4c46f721095.html
@@ -688,8 +688,8 @@ effff2bc50a01f23f383cd3546aed9b5e7cfee4fb25fbf6a27e2f27c583b6cd4,LLRLRLLLLRLRRLL
 d2b9326991b2042908e1340d2b8462f0fee40b0e239970c44c22ed6d1672828a,LLRLRLLLRRRRLRRL,6,6,194,1,1,820,Drawing priority unassessed,shapes/d2b9326991b2042908e1.html
 ef600cbbdde3c9ba6bb27344cf247e9548b977757d83a1147c00a80ebe24184c,LLRLRLLLRRRRLRRR,6,6,218,1,1,876,Drawing priority unassessed,shapes/ef600cbbdde3c9ba6bb2.html
 97c218800e96b101512b4d987e45971a638cf16d6830f05bf9164b68c91b73e7,LLRLRLLRLLLLLRRR,2,2,89,1,1,308,Drawing priority unassessed,shapes/97c218800e96b101512b.html
-b450397e3ba599794696febd9b9c61b089075b7007275a47157280e327eee0ed,LLRLRLLRLRLLLLRL,2,2,98,1,1,416,Drawing priority unassessed,shapes/b450397e3ba599794696.html
-2a52e0c9798b2248eb49bf9c24d5a26ee5a16fe1a14e00a81b7b4522b21cc32a,LLRLRLLRRLLRLLRR,2,2,70,1,1,336,Drawing priority unassessed,shapes/2a52e0c9798b2248eb49.html
+b450397e3ba599794696febd9b9c61b089075b7007275a47157280e327eee0ed,LLRLRLLRLRLLLLRL,2,2,98,2,2,416|432,Drawing priority unassessed,shapes/b450397e3ba599794696.html
+2a52e0c9798b2248eb49bf9c24d5a26ee5a16fe1a14e00a81b7b4522b21cc32a,LLRLRLLRRLLRLLRR,2,2,70,2,2,336,Drawing priority unassessed,shapes/2a52e0c9798b2248eb49.html
 8acf1d4423485ed4517cd2739f9c7795bdc924d1c12be5f17bab9b530bd553e2,LLRLRLLRRRLLLRLR,8,8,266,1,1,1352,Drawing priority unassessed,shapes/8acf1d4423485ed4517c.html
 34391728d3e7d33f192e42607b4a3e6339e3d4f69476c7a0d6f6e278581cadb6,LLRLRLLRRRRLLLLL,6,6,430,1,1,1620,Drawing priority unassessed,shapes/34391728d3e7d33f192e.html
 2e5bc622e65fb02237068f2b5e77126dcca3c8c3ac1c5f03e16e2d9412bdee73,LLRLRLRLLLRLRLLL,3,1,54,1,1,740,Drawing priority unassessed,shapes/2e5bc622e65fb0223706.html
@@ -701,7 +701,7 @@ fa1caac5e2863f0ed9c46541160a4ee08bf1f1fe5fb65009b0f9a1ef9478ce37,LLRLRRLRLLLRRRL
 9779b23abcbe8d064e4fae0f33a852b7fc5cf53a5deb752e574d974cd29f2af5,LLRLRRLRLLRLLLRL,2,2,97,1,1,336,Drawing priority unassessed,shapes/9779b23abcbe8d064e4f.html
 4fa78238763335b20887a176e3b03ddae8a080e12a630e670ed2b744eb4c4dfe,LLRLRRLRLLRLRLLR,4,4,180,1,1,720,Drawing priority unassessed,shapes/4fa78238763335b20887.html
 bb290785906b4373e06179463d1214185c1aabbfdd628b8f2f508ad4dd51d5da,LLRLRRLRLLRRLLRR,4,4,187,1,1,720,Drawing priority unassessed,shapes/bb290785906b4373e061.html
-a49f2bd7223965200e48bc8c4b18f8b6bbe44043b42ce7bde16aeba0511e4865,LLRLRRLRLRLRLLLR,2,2,113,1,1,400,Drawing priority unassessed,shapes/a49f2bd7223965200e48.html
+a49f2bd7223965200e48bc8c4b18f8b6bbe44043b42ce7bde16aeba0511e4865,LLRLRRLRLRLRLLLR,2,2,113,2,2,400,Drawing priority unassessed,shapes/a49f2bd7223965200e48.html
 eaa88c0ef8676de7463e0b43a9f6e0e0b6c9f2e91b1c4bd944a32b4dad268427,LLRLRRRLRRLLLLLR,4,4,183,1,1,784,Drawing priority unassessed,shapes/eaa88c0ef8676de7463e.html
 f48a2ae92e6862d7638796a027cf96614b358c6edc41ffbefc646158c479f4a5,LLRRLLLLLLLLLRLL,4,4,156,1,1,1736,Drawing priority unassessed,shapes/f48a2ae92e6862d76387.html
 29ce24347cbae801be491e7e58a2705a0bb668cc30daff6aee8ef101560e5ecb,LLRRLLLLLRLLLLRR,8,8,225,1,1,1916,Drawing priority unassessed,shapes/29ce24347cbae801be49.html
@@ -722,7 +722,7 @@ d320c62d2dbf7cb2e34f815a7e042f40b78a03c7dd27efdb7231cb352d8cebd8,LLRRRLRLLRLLLRL
 f2034c608a3bf7b7bc8538934aa4d80566a0fa5325e1f38340f1988f843d2789,LLRRRLRRRLRLRRLL,4,4,116,1,1,608,Drawing priority unassessed,shapes/f2034c608a3bf7b7bc85.html
 e845938ef05482a23f8bf73c6a2426af5a0e7ac3fa30e5ef4b9fab63cb9439bf,LRLLLRLRLRRLLRRR,2,2,49,1,1,212,Drawing priority unassessed,shapes/e845938ef05482a23f8b.html
 9241d6197e52305e17d1cf3fccce3ae11af6d0a408a4f8af0576dfa8b2189e91,LRLLRLLLLLLRLLLL,10,10,474,1,1,4680,Drawing priority unassessed,shapes/9241d6197e52305e17d1.html
-74288bd4b835e26126d10c0b5946c1f553b0c55c1221ac00c6b9842825da2f02,LRLLRLLLLRLLLLRL,3,1,66,1,1,346,Drawing priority unassessed,shapes/74288bd4b835e26126d1.html
+74288bd4b835e26126d10c0b5946c1f553b0c55c1221ac00c6b9842825da2f02,LRLLRLLLLRLLLLRL,3,1,66,2,3,274|346,Drawing priority unassessed,shapes/74288bd4b835e26126d1.html
 924c3d1097a11e7848462fd03cd760329a5249d60e693e3be3addc5d030d7b1f,LRLLRLLLLRLLLRLR,10,2,324,1,1,1852,Drawing priority unassessed,shapes/924c3d1097a11e784846.html
 fbc764e4e9078d53a7885ccef22ea16eebefc7f61c3c3af145208d44547144df,LRLLRLRLLRRRLLLL,11,5,408,1,1,1610,Drawing priority unassessed,shapes/fbc764e4e9078d53a788.html
 7651dbdf829a113adb661743512ce59e1a65c3e3b6b570d33e3c4e2c9161fc9a,LRLLRLRLRRLRRLLR,20,12,765,1,1,3736,Drawing priority unassessed,shapes/7651dbdf829a113adb66.html
@@ -732,20 +732,20 @@ de9aff79195650be6d31684dc2aec9053afd8ffdee38f8c306409b40d4eeb7b3,LRLLRRLRLRLLRLL
 f20ee111c33c1edce3874c951124450ff5174907f592973b70f03940afd96c56,LRLLRRRLLLLLRLLL,8,8,304,1,1,1756,Drawing priority unassessed,shapes/f20ee111c33c1edce387.html
 263d031ea3f83f8c5bc96f0306b1400cffb382ace2b14cde3457ca9dbe82834c,LRLLRRRLLLRLRRRL,4,4,143,1,1,628,Drawing priority unassessed,shapes/263d031ea3f83f8c5bc9.html
 ed14d90aca132f0c62fb3c2ca3b7abb12287005b6b760c5afb919119ab10ce97,LRLLRRRLRLLRLRRL,4,4,129,1,1,664,Drawing priority unassessed,shapes/ed14d90aca132f0c62fb.html
-602d6f9644d39fb09fd4653a04cadf193bb23e009760c44d2e3df1ac0af2f133,LRLLRRRLRRLLLLLR,6,6,323,1,1,1308,Drawing priority unassessed,shapes/602d6f9644d39fb09fd4.html
+602d6f9644d39fb09fd4653a04cadf193bb23e009760c44d2e3df1ac0af2f133,LRLLRRRLRRLLLLLR,6,6,323,2,2,1308,Drawing priority unassessed,shapes/602d6f9644d39fb09fd4.html
 7945782a26172fdfa3bd4ef381381e14f94f33f489884637ca39aad579391a31,LRLRLLLRLLRRRLRR,2,2,55,1,1,236,Drawing priority unassessed,shapes/7945782a26172fdfa3bd.html
 0001bda392c4a9364b3a743ebc5ec54137c34a889a1cd7844d0f148d5d0b8095,LRLRLLRLLRLRRLRR,3,3,100,1,1,430,Drawing priority unassessed,shapes/0001bda392c4a9364b3a.html
 4acd72a80340f98e53e47eaa7ba7855c2e1429a8422caef6ff8d92997ad1bdad,LRLRLLRRRRLRRRRR,1,1,64,1,1,536,Drawing priority unassessed,shapes/4acd72a80340f98e53e4.html
-005dc268d6ae10278a4eaa340fd3908d1455db20a6ede22e66362018af60cf4a,LRLRLRLLRLLRLLLR,2,2,66,1,1,228,Drawing priority unassessed,shapes/005dc268d6ae10278a4e.html
+005dc268d6ae10278a4eaa340fd3908d1455db20a6ede22e66362018af60cf4a,LRLRLRLLRLLRLLLR,2,2,66,1,2,228,Drawing priority unassessed,shapes/005dc268d6ae10278a4e.html
 dec814172b666d6be8f70d0fdec2928a8d5ebd91bcaf0f8d2f4bbb818e606fad,LRLRLRLLRLLRLRRR,4,4,125,1,1,524,Drawing priority unassessed,shapes/dec814172b666d6be8f7.html
 be91dd1e810bf92b890fd1da742caeae962bd206894dd00ab1008ec043b747c3,LRLRLRLLRLRRRLRR,4,4,125,1,1,420,Drawing priority unassessed,shapes/be91dd1e810bf92b890f.html
 95888edb6fd850d3843138d68d3b6ed52004627a99f72115e061b1029bb906e8,LRLRLRLLRLRRRRRR,12,8,497,1,1,1888,Drawing priority unassessed,shapes/95888edb6fd850d38431.html
 6e22b332db926fa2cb21a26f69793017ad4fbabda2ec3f2142efc6085dc6ba51,LRLRLRLRRLLLRRLL,28,20,2187,1,1,9412,Drawing priority unassessed,shapes/6e22b332db926fa2cb21.html
 c9ac6d3d72bc16c2ca308c75539829a223192b3fa25e2bd80ab1c818daefe8af,LRLRLRLRRRLLRLRL,5,3,140,1,1,626,Drawing priority unassessed,shapes/c9ac6d3d72bc16c2ca30.html
 c42e9cc46a3c4eb28db85c9d0e23942bd56812329074c57add18c4b0f353905e,LRLRLRLRRRLLRRRL,10,10,537,1,1,1732,Drawing priority unassessed,shapes/c42e9cc46a3c4eb28db8.html
-3973a75348d52af72526db1dbd7f1a96e3f4515ff4ea5ad63612e574afc018bd,LRLRLRLRRRRLRLLL,2,2,75,1,1,228,Drawing priority unassessed,shapes/3973a75348d52af72526.html
+3973a75348d52af72526db1dbd7f1a96e3f4515ff4ea5ad63612e574afc018bd,LRLRLRLRRRRLRLLL,2,2,75,1,5,228,Drawing priority unassessed,shapes/3973a75348d52af72526.html
 668f1fbc2d83c81042ee4ba5be1742ca91013708d9ee940010d1cee96005e9d6,LRLRLRRLLRLRLLLR,3,1,72,1,1,278,Drawing priority unassessed,shapes/668f1fbc2d83c81042ee.html
-8823b23959204e026f9284f8141e6bbd87bc786b8da2533d80909b7193fffd29,LRLRLRRLRLRLRRLL,3,1,84,1,1,350,Drawing priority unassessed,shapes/8823b23959204e026f92.html
+8823b23959204e026f9284f8141e6bbd87bc786b8da2533d80909b7193fffd29,LRLRLRRLRLRLRRLL,3,1,84,3,3,326|330|350,Drawing priority unassessed,shapes/8823b23959204e026f92.html
 d8aa02bd14ce06ef2d519a9be0b05837f90e9b6543d0a56c89765bf349808903,LRLRLRRLRLRRRRLR,21,3,707,1,1,2590,Drawing priority unassessed,shapes/d8aa02bd14ce06ef2d51.html
 12440830f4fbc06d86d7d9bcb01071ce1bc37488811eebd8c548f29f6b839917,LRLRLRRLRRLLLRRR,2,2,61,1,1,252,Drawing priority unassessed,shapes/12440830f4fbc06d86d7.html
 8977a2ffda29e3bcbe6c3ac4a07c3946318c74275b8cdd6cb0f3791aca55cd82,LRLRLRRRLRLRRRRL,8,0,252,1,1,1352,Drawing priority unassessed,shapes/8977a2ffda29e3bcbe6c.html
@@ -767,12 +767,136 @@ f94b4b8148d8dc9510caf762df9c5e08178e9bb8eefd742e761cd3bc5ffba905,LRLRRRLLLRRRLRR
 c22ec1736295c7ab99ec13b85436851652a14c41747501220bb119ec33a39477,LRLRRRLRLLRLLLLR,6,2,128,1,1,612,Drawing priority unassessed,shapes/c22ec1736295c7ab99ec.html
 59de636427b437fc165e90fb266701685b94acdf468972ab977e93e577e1f0a7,LRLRRRLRLLRRLRRR,2,2,51,1,1,236,Drawing priority unassessed,shapes/59de636427b437fc165e.html
 29fe5519fce691e3b28895b3d1273b359722e0ce795783157585592c8e507b84,LRLRRRLRRLRLRRRL,6,2,148,1,1,576,Drawing priority unassessed,shapes/29fe5519fce691e3b288.html
-48104f950bd79f82ad15152f955eaba1b3c927599cf18cd3c21965478e7fa011,LRLRRRLRRRLRLLRR,3,1,88,1,2,338,Drawing priority unassessed,shapes/48104f950bd79f82ad15.html
+48104f950bd79f82ad15152f955eaba1b3c927599cf18cd3c21965478e7fa011,LRLRRRLRRRLRLLRR,3,1,88,2,4,338|370,Drawing priority unassessed,shapes/48104f950bd79f82ad15.html
 6b4ff5c767b8a6f1888e7ec3550d6bfb23580e36fe0cfffb9623b99f3d32ea92,LRLRRRRLRRRLLRLL,2,2,51,1,1,292,Drawing priority unassessed,shapes/6b4ff5c767b8a6f1888e.html
 8f938b2a9f05011856971099359e9dcb934b9d3d2698c3f8798243d8d5fd9742,LRLRRRRLRRRLRLLL,6,2,174,1,1,776,Drawing priority unassessed,shapes/8f938b2a9f0501185697.html
 c443f9b65a47c307ea013145b2c6841c86ad6fdee69c01c5a3480fdadc8f05cf,LRLRRRRRRRRLRLRL,2,2,54,1,1,472,Drawing priority unassessed,shapes/c443f9b65a47c307ea01.html
 9415d79132114748eb4a4aa2bf5a9c0f22597a50ab38a09689db791cb7b9e79b,LRRLRLLLRRLLRRRR,4,4,157,1,1,620,Drawing priority unassessed,shapes/9415d79132114748eb4a.html
 08a470d28a16b7a6f236c9c10e4dc4e31d926b8b339e9d363c08e0e09419b112,LRRLRLLRRLRRRRRR,2,2,75,1,1,288,Drawing priority unassessed,shapes/08a470d28a16b7a6f236.html
 ae5d4d11719f749bdd27a5fec123c04592a67f732fe9a8dbb1124f987199f755,LRRLRLRRLLRRRLRR,4,4,124,1,1,496,Drawing priority unassessed,shapes/ae5d4d11719f749bdd27.html
-9310127531c7dbdea3cac1eace3971a70333d178d3ba41e08a6400e64e2fbce6,LRRLRLRRLLRRRRLR,2,2,51,1,2,168,Drawing priority unassessed,shapes/9310127531c7dbdea3ca.html
+9310127531c7dbdea3cac1eace3971a70333d178d3ba41e08a6400e64e2fbce6,LRRLRLRRLLRRRRLR,2,2,51,1,3,168,Drawing priority unassessed,shapes/9310127531c7dbdea3ca.html
 0a4719ebaa7f966d909122934f4f03bad757a73ca6a6eec8e2a1e7d2f62c969d,LRRRRLRRLRRLRLLR,6,6,145,1,1,828,Drawing priority unassessed,shapes/0a4719ebaa7f966d9091.html
+594f7f134a84fe25eba2c1b2367c4d6d5818d680e1961e8c63357a7593a76519,LLLLLLLRRRLLRRLL,8,8,444,1,1,5908,Drawing priority unassessed,shapes/594f7f134a84fe25eba2.html
+0342492f84f4c350fb54d27fb134c4207b4a160d721f34accb250d7f780de8ea,LLLLLLLRRRRLLRRR,6,6,156,1,1,1916,Drawing priority unassessed,shapes/0342492f84f4c350fb54.html
+81adfe32ea2c754bf141283b010ff9c4c58f9ad7c63cf4753b2a5b71c26a85f9,LLLLLRLLLLLLRLLL,16,16,824,1,1,9324,Drawing priority unassessed,shapes/81adfe32ea2c754bf141.html
+50c60abd669dd23af777f4d34d6f17e57f18c7697e76d87a6425c4368d682331,LLLLLRRRLLLRRLRL,2,2,57,1,1,404,Drawing priority unassessed,shapes/50c60abd669dd23af777.html
+38a711aadf0beb14856d281ecee67a0a27424584e8c5936a2ee7b8e4acbd458d,LLLLLRRRRRLLLRLL,10,10,260,1,1,3164,Drawing priority unassessed,shapes/38a711aadf0beb14856d.html
+c48d02a36191f7dd5a595e1aec71daded76b55bb0800bdc3492522c3ba51b5f4,LLLLRLLLRLLLLRRL,2,2,214,1,1,1204,Drawing priority unassessed,shapes/c48d02a36191f7dd5a59.html
+2f24712ac0c62d14fb11139aa168e30f4fafc071bce4cd1f9b47efe59b6c3bd6,LLLLRLLLRLRLRRRL,4,4,121,1,1,716,Drawing priority unassessed,shapes/2f24712ac0c62d14fb11.html
+604a9074d2d280eda3fd827046aa20b5c001ea9ff76bd83490605fde29a93921,LLLLRLLLRRLRRRRL,2,2,74,1,1,480,Drawing priority unassessed,shapes/604a9074d2d280eda3fd.html
+2e9cde052610f1f0ddf0000c9be553ec90c6402523aa21a409c2014142af388c,LLLLRLLRLRLLLLRR,4,4,177,1,1,1196,Drawing priority unassessed,shapes/2e9cde052610f1f0ddf0.html
+e962f447c9988000db61ade8775e7765598d855e17de23265333bf39f446a661,LLLLRLLRRLLLRLRL,4,4,120,1,1,732,Drawing priority unassessed,shapes/e962f447c9988000db61.html
+3fdcfa8bd364ceb2de01b9f3ce0bf1153a7597b0a669dc29089d93322857f2fc,LLLLRLLRRLLRLRLR,4,4,128,1,1,784,Drawing priority unassessed,shapes/3fdcfa8bd364ceb2de01.html
+fb1c9ecc07bee83746191773a682f7f448c3914bf7def64d7d7d3b986f8e5a3d,LLLLRLLRRRLLRRLL,4,4,220,1,1,1328,Drawing priority unassessed,shapes/fb1c9ecc07bee8374619.html
+420c81c1f249e26aa326e4d271d34ed8846d4371f2a1348188be81e452060eb0,LLLLRLLRRRRLLLLL,4,4,156,1,1,944,Drawing priority unassessed,shapes/420c81c1f249e26aa326.html
+bb9f03663f66fe1cce611f774b9009fee1a356ac23723cebaae2a484587c3b13,LLLLRRLLLLRLRLLR,6,6,188,1,1,1856,Drawing priority unassessed,shapes/bb9f03663f66fe1cce61.html
+afe7408f1b7ac2eb143968e2d64f0169e10664da205e917b298626daedcbfc2d,LLLLRRLLRLLLLLRL,4,4,164,1,1,1460,Drawing priority unassessed,shapes/afe7408f1b7ac2eb1439.html
+fa8e8361f250cd8211bf032f11bb50963f592fb33783e8db04273ea6a030c3e9,LLLLRRRLLRRLRLLR,4,4,100,3,3,552|712|828,Drawing priority unassessed,shapes/fa8e8361f250cd8211bf.html
+d517ae9c590b58dc757af6cd8af2c4976c0b620bfc58a0e11409baadc6da1469,LLLLRRRLRRLLRLLL,3,3,104,1,1,1252,Drawing priority unassessed,shapes/d517ae9c590b58dc757a.html
+abef33f497b1d87950c0ad0738885f8231a872c6b482b8401ae831bfc9a7a908,LLLLRRRLRRLRRLRR,6,6,160,1,1,1200,Drawing priority unassessed,shapes/abef33f497b1d87950c0.html
+b18195391f75740b443a4b2704c287dc0e2e5f8f07b1dd4c60a1d8d3bb67d771,LLLRLLRLLLLLLRRR,6,6,228,1,1,1500,Drawing priority unassessed,shapes/b18195391f75740b443a.html
+fd492aa7f51fe4710d9992c7220012b0a9c7bcf440cd40b3748ccaf98be96d59,LLLRLLRLLRLRLRLL,2,2,50,1,1,292,Drawing priority unassessed,shapes/fd492aa7f51fe4710d99.html
+88dce79481aea73c72d6be2dcbaea6a8889b605eb76a1a006a94a567904a52b2,LLLRLLRLRLLLLLLR,4,4,97,1,1,676,Drawing priority unassessed,shapes/88dce79481aea73c72d6.html
+329dd723830f285f349ddc15a7df290cb36b36f21c60c8f02fd1de530a5c0f68,LLLRLLRLRLRRLLRL,5,1,123,1,1,594,Drawing priority unassessed,shapes/329dd723830f285f349d.html
+5a05b870b3bf3e8c772addd8400c74b3a236c3ff62c71e332ba5c405d8a15d08,LLLRLLRRLRLLRLLL,2,2,130,1,1,1776,Drawing priority unassessed,shapes/5a05b870b3bf3e8c772a.html
+c9b456f019f768053a4deee4656a7181bc90dfe4810059f6b06caa29a0dd508d,LLLRLRRLLLLRRLRL,2,2,52,1,1,564,Drawing priority unassessed,shapes/c9b456f019f768053a4d.html
+ab7e45b800b65f5f4ffa042313a4303a3262d9fb6363f1593b6bfa2fdcdaf309,LLLRLRRLLLRLLLRR,2,2,63,1,1,300,Drawing priority unassessed,shapes/ab7e45b800b65f5f4ffa.html
+243ad1701e0c0ea947075ef5fe62a0823a0bf6d58cf2241a373565c514758119,LLLRLRRLRLLLLRRL,6,6,208,1,1,1192,Drawing priority unassessed,shapes/243ad1701e0c0ea94707.html
+b8c007fd3b021555cdbcd941b27c7ee73b76ecd6f8612d36829766454c017acb,LLLRLRRLRLRLLLLR,4,4,136,1,1,776,Drawing priority unassessed,shapes/b8c007fd3b021555cdbc.html
+b04a02359c19e64bd25e954958cece16d7cca2dfe43b057146dc7812351b8c08,LLLRLRRRRRLLLLRR,2,2,64,1,1,304,Drawing priority unassessed,shapes/b04a02359c19e64bd25e.html
+98919a2818d708d9559a7df1f8ba37e3e7b3fae27c42723ae8f7bcc95a911817,LLLRRLRLLRRRRLLL,6,6,195,1,1,1400,Drawing priority unassessed,shapes/98919a2818d708d9559a.html
+fb143fc3a7083f86ae9421a572c37e1e35b798a92bef368c3c6079f87df7167d,LLLRRRLLRLLLLRRR,4,4,112,1,1,576,Drawing priority unassessed,shapes/fb143fc3a7083f86ae94.html
+b410f869dc5edd5efd4fdf9d23a1071e4eb118a314b3c283dab8687b7a720585,LLLRRRLLRLRLRLLL,4,4,163,1,1,872,Drawing priority unassessed,shapes/b410f869dc5edd5efd4f.html
+241418c5032cab28632ed4cfcc1ce65b4d4735d5dd22273a4ffd689c1921d117,LLLRRRLLRRRLLLRR,30,30,1918,1,1,22096,Drawing priority unassessed,shapes/241418c5032cab28632e.html
+88624032bbb464accef3854eafe54d74fa94c440f0c676a8bec6948989536ef2,LLLRRRLLRRRRLRRR,4,4,92,1,1,740,Drawing priority unassessed,shapes/88624032bbb464accef3.html
+8bead428b1fa621db170ac28fdfa610a2df59960422f7e65d2b660a4592e1c99,LLRLLLRLRLRLLLRR,19,13,1591,1,1,8218,Drawing priority unassessed,shapes/8bead428b1fa621db170.html
+14763305e92477e11def4a8031667a52e5350660c0ceeb69fbffe8dc15779c6a,LLRLRLLLLLRRRLLR,2,2,614,1,1,2428,Drawing priority unassessed,shapes/14763305e92477e11def.html
+a19c75a68a24dd065113eb10bcbce198294a3973f7034f65b71300a57c36b0c0,LLRLRLLLLRLRLRRR,22,22,1456,1,1,6668,Drawing priority unassessed,shapes/a19c75a68a24dd065113.html
+45134d7f80dc6eaa601bdee56f8d599b01119f1d798388ea8ed8e0261697f6e2,LLRLRLLLLRLRRLRL,4,4,160,1,1,820,Drawing priority unassessed,shapes/45134d7f80dc6eaa601b.html
+8a7e7d218000982353e285c8475773ae6782f561b83d9c6723d1b16ded39dd6c,LLRLRLLLLRLRRLRR,26,26,1734,1,1,8148,Drawing priority unassessed,shapes/8a7e7d218000982353e2.html
+832600f82961e7dcb9d648610a840865522326685b0c98d751d232087a7cd349,LLRLRLLLLRRLRLLL,4,4,416,1,1,1516,Drawing priority unassessed,shapes/832600f82961e7dcb9d6.html
+bb0091fbceb65936877f4fb2ea700ca6e5c62bd962137671523a7a63e832581d,LLRLRLLLRLLLLRRR,2,2,76,1,1,344,Drawing priority unassessed,shapes/bb0091fbceb65936877f.html
+61ef92a37160f7c5544c70c6f8e92d89d100c0ce6bb0bb7e9906a31a1b15edae,LLRLRLLLRLLLRRLL,12,12,510,1,1,3264,Drawing priority unassessed,shapes/61ef92a37160f7c5544c.html
+9ce4d0cee1f92a3d620e528172219e45e8b3d2d71348f62df33524caf34e780d,LLRLRLLRLLRLLLLL,78,26,5040,1,1,35252,Drawing priority unassessed,shapes/9ce4d0cee1f92a3d620e.html
+2856ad5253c6efe18097d6fba9440d35fe8dc2394c9d4ecbe21398ce9c71e914,LLRLRLLRRLLRRLRR,2,2,82,1,1,376,Drawing priority unassessed,shapes/2856ad5253c6efe18097.html
+a5227db6899a9e6f6bffc9a97cd0eac63785076a7d5a6079c442f1ccc37f5df4,LLRLRLLRRLRRRLRR,2,2,88,1,1,308,Drawing priority unassessed,shapes/a5227db6899a9e6f6bff.html
+82af31d27db0fce1982542055ace7eb6078f48985a015d869b5b14f4c50a3468,LLRLRLLRRRLRLLRR,2,2,70,1,1,400,Drawing priority unassessed,shapes/82af31d27db0fce19825.html
+622474ae4473b11abdd602dd46b5ffb373e87a357c48d2544cb344c75b37b838,LLRLRLRLLRRLLRLR,2,2,59,1,1,236,Drawing priority unassessed,shapes/622474ae4473b11abdd6.html
+d9efec1121b0a7009c16dbc6c2e430b99a03688d19990bd80bcdecfe41be4a13,LLRLRLRLRLRRLLLL,3,3,90,1,1,390,Drawing priority unassessed,shapes/d9efec1121b0a7009c16.html
+b969b07b0b73b88bb0f346e256d858f052b89938b542cb874518d5c88d708fbc,LLRLRLRLRRRLLLLL,3,3,107,1,1,550,Drawing priority unassessed,shapes/b969b07b0b73b88bb0f3.html
+2f5c18b3ddbc2fd579ea13dbfa8b4a99f9297d62b10ea9646d26659c940dd1eb,LLRLRLRRLLLLRRLR,2,2,54,1,1,252,Drawing priority unassessed,shapes/2f5c18b3ddbc2fd579ea.html
+0d284381692fbe070907daf2c174b6be29773a896545ffbcde3a69d8ebc786f2,LLRLRLRRLLLRRLRL,2,2,110,1,1,356,Drawing priority unassessed,shapes/0d284381692fbe070907.html
+0b3db5f8537a8dbc9e7e7c8ab1459d194bafed6f36dcf51de678738df3e6d4e0,LLRLRRLLRLLLRRLL,4,4,171,1,1,800,Drawing priority unassessed,shapes/0b3db5f8537a8dbc9e7e.html
+af416f9adda8b5a664de5d777ff1faa79783b1d32fda0f75a823154bf9fb5612,LLRLRRLRLLRLRLLL,4,4,147,1,1,576,Drawing priority unassessed,shapes/af416f9adda8b5a664de.html
+91664dfa1341adf0ac48ec283105811543c34050bd984fab19069f5951ed31e9,LLRLRRLRLLRRRRLR,4,4,176,1,1,620,Drawing priority unassessed,shapes/91664dfa1341adf0ac48.html
+bbb62387cafbed14a2aef7380fa67fa7623be061c35c25ae5de44df866619da6,LLRLRRLRLRLRLLLL,2,2,104,1,1,360,Drawing priority unassessed,shapes/bbb62387cafbed14a2ae.html
+c78803804e978ecbaad6471e9cf119268f8962ecd3e188b2ccec70e7d3f7d5e9,LLRLRRLRLRRRRLLR,8,8,247,1,1,1064,Drawing priority unassessed,shapes/c78803804e978ecbaad6.html
+ffb9cc6e117ad9fff05ad42beeb15d3d787368d626b185bdace31c7d721c8814,LLRLRRRLRRLLRLRR,4,4,247,2,2,3220|3268,Drawing priority unassessed,shapes/ffb9cc6e117ad9fff05a.html
+4b409a53cac1c4950406a8c023083a5540a28fa33458d0ffaa38989a6e862c63,LLRRLLLRLLLLLRRL,4,4,100,1,1,608,Drawing priority unassessed,shapes/4b409a53cac1c4950406.html
+c97ac43d066c67d34cdd775d8ff7f689ce36f89669d15f67fc3e84a19284ecb1,LLRRRLLLLRLRLLRR,6,6,200,1,1,2968,Drawing priority unassessed,shapes/c97ac43d066c67d34cdd.html
+1ce7d014599d1e833a26e66000592e7cddc7a27ccbfdda409a2706acf68cc040,LLRRRLLLRLRLRRRL,4,4,177,1,1,1028,Drawing priority unassessed,shapes/1ce7d014599d1e833a26.html
+ee477910bc493bffd8064df4843abc0e70b8b4259cf3bb903ddb3b44dbbfa418,LLRRRLLLRRRLLRLL,4,4,183,1,1,1084,Drawing priority unassessed,shapes/ee477910bc493bffd806.html
+f66024952709c7b1e34e879ce34ec482faea3d33610ad6ee2c36f88f03b43c7e,LLRRRLLRLLRLLLLL,4,4,150,1,1,848,Drawing priority unassessed,shapes/f66024952709c7b1e34e.html
+d2c39d679704dd688c3629d7d891853ac4a14b44b37d744ce833d679cf4e80f4,LLRRRLLRLLRRLLLL,8,8,383,1,1,1836,Drawing priority unassessed,shapes/d2c39d679704dd688c36.html
+121f6b4810ea95c9d46cf58022d3b0322940838ae80d863326ecc60f29af9060,LLRRRLLRLRRRRRRL,5,5,152,1,1,1174,Drawing priority unassessed,shapes/121f6b4810ea95c9d46c.html
+a17432c2000ab4d7487197d40ca8c801dc57782e3888682b6a7725a6d3c865e4,LLRRRLRLLLRLLLRL,9,5,198,1,1,1454,Drawing priority unassessed,shapes/a17432c2000ab4d74871.html
+777e9e86cd6dfb5d8786799642ce999ca6ccc2f9a74284eaf41dc255dd09850a,LLRRRLRRLRRRRRRL,3,3,82,1,1,446,Drawing priority unassessed,shapes/777e9e86cd6dfb5d8786.html
+f9c0fa226c390b133f12b3a97aab55f028ca9efbe3232516517d27d97d9d87a9,LLRRRRRLRRLLRRLL,1,0,17,1,1,268,Drawing priority unassessed,shapes/f9c0fa226c390b133f12.html
+badd61b063ed2cbb3d22512765021b5e8f60360f3ac8fe85fc8bc54fa771ed1e,LRLLLLRLLRRRLRLL,4,4,169,1,1,832,Drawing priority unassessed,shapes/badd61b063ed2cbb3d22.html
+e6cf9471ce172a23439c260ca505b2861065d5136cb622a278667d39c6d8130d,LRLLLRLLRRRRRRLL,12,12,1202,1,1,4208,Drawing priority unassessed,shapes/e6cf9471ce172a23439c.html
+2aa4af36ce886dbd82a86795a0af3f7b2f365fc13302490ee04e1a1945c3adb9,LRLLLRLRLRLLLRRL,2,2,66,3,3,316|348|700,Drawing priority unassessed,shapes/2aa4af36ce886dbd82a8.html
+abd6872b96101949c0d1e5e6a453587849a0b5cb04cfefe613e3268c4d6e7cce,LRLLRLLLLLLLLLRL,3,3,93,1,1,1476,Drawing priority unassessed,shapes/abd6872b96101949c0d1.html
+1b770f2c5f6e0d4fb0a1fb3e6bc05f214ab3285d9ff0ce7334135a6aff9185aa,LRLLRLLRRLRRLLLL,18,18,720,1,1,2652,Drawing priority unassessed,shapes/1b770f2c5f6e0d4fb0a1.html
+87c04363b3d993ebae2265f138bd5f2b5a83388f10d0b8f696aaa5f988b2d8ac,LRLLRLRLLLLRLLRR,4,4,138,1,1,540,Drawing priority unassessed,shapes/87c04363b3d993ebae22.html
+a511c91007fefa569a479be2c910d1c68105b343f60a16c637e44178f31c5f1c,LRLLRLRRLLLLLRLL,66,66,7002,1,1,33136,Drawing priority unassessed,shapes/a511c91007fefa569a47.html
+f3cdbc9f913ce782348770c5b82c093bf16e715bc2db82c0b299271f6d76f854,LRLLRLRRLLLRLLLL,6,6,288,1,1,1152,Drawing priority unassessed,shapes/f3cdbc9f913ce7823487.html
+1c7a26eba4181f779ec869be4394c30da8560dc2a129cb86f088b95869b40cfa,LRLLRLRRLLLRRLLL,6,6,538,1,1,2388,Drawing priority unassessed,shapes/1c7a26eba4181f779ec8.html
+20a76562b669bda0c07241a6883b8d48d8ab2ef1e7de36f546e6b7cb38697517,LRLLRLRRLRLRRLLR,4,2,104,1,1,420,Drawing priority unassessed,shapes/20a76562b669bda0c072.html
+f388b636058185bd54c9dd2fb830d69bc978bf47d4065c5e6c4d16c015f75c3f,LRLLRLRRLRLRRRRL,4,2,84,1,1,336,Drawing priority unassessed,shapes/f388b636058185bd54c9.html
+f4427b3d5a387e76744edab9300a0eedce84c8c0145908d61910da0ab5b8a440,LRLLRLRRRLRRLRRL,12,0,390,1,1,1908,Drawing priority unassessed,shapes/f4427b3d5a387e76744e.html
+e5185db2d1fca9eac39bd53471ef30c1f9a65c1c1b39d7f1c47edaa4622242f6,LRLLRRLLLLRLRLLL,8,8,433,1,1,2464,Drawing priority unassessed,shapes/e5185db2d1fca9eac39b.html
+66982ef3d9819fcbbc79f57b53509e699b79758d36cbc4d7d2ac6c62537b66d9,LRLLRRLLLRLLRRRR,2,2,88,1,1,408,Drawing priority unassessed,shapes/66982ef3d9819fcbbc79.html
+a21fa39f3709ecbce564f10a865fd89ff198e917e872320258f05ed4c5885626,LRLLRRLLLRRLLRRL,4,4,142,1,1,556,Drawing priority unassessed,shapes/a21fa39f3709ecbce564.html
+b8e71f6ccc73711fb538e8e9f757170482ad76abcbc92e2b0c8b4aa334f3469a,LRLLRRLRLRLRLLRR,4,4,153,1,1,552,Drawing priority unassessed,shapes/b8e71f6ccc73711fb538.html
+26083c76b34b2a53c1f5a5934a54ff3d01582e4b16c0a2f41b1239ba5ffa957c,LRLLRRLRLRRLRLRL,4,0,70,1,1,264,Drawing priority unassessed,shapes/26083c76b34b2a53c1f5.html
+991a0b4412abea4670e110276006e2bc2605b329e08ac997c531abde0b7f9db6,LRLLRRLRRRRLLLRL,6,2,232,1,1,940,Drawing priority unassessed,shapes/991a0b4412abea4670e1.html
+b4a2b80cb04a6f785ac45568984176a1f14a9bf53886b5ff322ca023975475e4,LRLLRRLRRRRRLLLR,6,2,304,1,1,1180,Drawing priority unassessed,shapes/b4a2b80cb04a6f785ac4.html
+af93cf43af8763a108997f1a7b454d8db2d2f142c9cab51e52c85e1e3e8fbfe4,LRLLRRRLLLRRLRLL,10,10,363,1,1,1684,Drawing priority unassessed,shapes/af93cf43af8763a10899.html
+32285b499f3e4382d1fe2dc2297cc12930c276d3f2b89c1b4573018b1b59c70a,LRLRLLLRLLRLLRRL,4,4,130,1,1,580,Drawing priority unassessed,shapes/32285b499f3e4382d1fe.html
+e898fa4ce6ada4aa1a2a1058c48bbd3a789d9afb4068b30ff2c29c732a3077f0,LRLRLLLRRRLLLLRR,6,2,209,1,1,856,Drawing priority unassessed,shapes/e898fa4ce6ada4aa1a2a.html
+0a086f350f8c38b04a726a960a93c7a0f74e24dd8d7d9c37ab5b3142e044f77c,LRLRLLRLLLRRRRLR,2,2,60,1,1,308,Drawing priority unassessed,shapes/0a086f350f8c38b04a72.html
+a9fe232b2452dc880245b41ca2bf758bd39b57491f0e314768ae59960bed2ad1,LRLRLRLLRLLLLLRL,4,4,145,1,1,512,Drawing priority unassessed,shapes/a9fe232b2452dc880245.html
+a386d46333ccd0fd900cf8a608c192dad62b9c8c387478650d375cea53afe104,LRLRLRLRLLLLLRRR,12,8,453,2,2,1116|1124,Drawing priority unassessed,shapes/a386d46333ccd0fd900c.html
+3eb385f1068d75dc4703fa0bdf1cbe473664a3436f2b7b698ba7d05d79405314,LRLRLRLRRLLLRLRR,4,4,123,1,1,384,Drawing priority unassessed,shapes/3eb385f1068d75dc4703.html
+4d8d35792b9d8df3a37d52299ff481eb64a5c4e66113d3955903a897741d85d6,LRLRLRLRRLLLRRLR,6,4,192,1,1,656,Drawing priority unassessed,shapes/4d8d35792b9d8df3a37d.html
+011731d7bebaffeb97d3c1b104eb124d0dee1899996a87237a56e47be5142ac9,LRLRLRLRRRRLLLRL,4,4,151,1,1,584,Drawing priority unassessed,shapes/011731d7bebaffeb97d3.html
+1c6f9ed1031e22f3ed7ae69cdac836c3163719baa397210c4d6fc1d23dc29dfe,LRLRLRLRRRRLRLLR,4,4,150,1,1,560,Drawing priority unassessed,shapes/1c6f9ed1031e22f3ed7a.html
+7561d7849411a87903e14d4ec9eeab89144859aa6eda0b4ac360f5938d20c808,LRLRLRLRRRRLRLRL,4,4,117,1,1,436,Drawing priority unassessed,shapes/7561d7849411a87903e1.html
+2e02111e6840cc5938191060328488b3c295a525d992c6252196e30297c409f9,LRLRLRRLLRRLRLLR,8,0,251,1,1,1068,Drawing priority unassessed,shapes/2e02111e6840cc593819.html
+cd08e026aeb315e5a0dd06f24c049b3a51e405d1f2f498fd8d63c40c4d1888cf,LRLRLRRLRLLLRRRR,6,2,144,1,1,576,Drawing priority unassessed,shapes/cd08e026aeb315e5a0dd.html
+35836be99a1e55b9d52f45803f9ec9bd89739877df71eaae30b2ddfa4c7fe204,LRLRLRRLRRLLRLRR,4,4,156,1,1,648,Drawing priority unassessed,shapes/35836be99a1e55b9d52f.html
+2457321bfa52c42453b964c0834c3d6e79b240b8c20e70f71fef077d264cfd38,LRLRRLLLRRLRLLRL,2,2,70,1,1,328,Drawing priority unassessed,shapes/2457321bfa52c42453b9.html
+ea53e7ef315f15d559053e8d0290a0ce724a2cca5db23a0bea76903858f085dd,LRLRRLRLRRRLLLRR,6,6,224,1,1,1132,Drawing priority unassessed,shapes/ea53e7ef315f15d55905.html
+4615c315adcd325a6d67740fa4f891ce6163eb998d1d18c7eb05cce6826533b9,LRLRRLRRLRRRRLRL,15,5,723,1,1,3678,Drawing priority unassessed,shapes/4615c315adcd325a6d67.html
+6d1374c4b178fe1c33056a92ed41985b3bc0cf59c1d08bce36fbbab5d5b7b68f,LRLRRLRRRLLLRRRL,3,1,71,1,2,278,Drawing priority unassessed,shapes/6d1374c4b178fe1c3305.html
+74a8fd3977636f4c86ca61b6fe6d7e16813531841beec5448b3f345d5778bb51,LRLRRLRRRLLRLRLL,6,2,228,1,1,1048,Drawing priority unassessed,shapes/74a8fd3977636f4c86ca.html
+3778020c8b691f10c518b2268b922c0fcefe0988a2da96a1a38fe6ff73929412,LRLRRRLLLRRLRLLL,8,8,486,1,1,3496,Drawing priority unassessed,shapes/3778020c8b691f10c518.html
+bbcf29b6d7256317e6f9b1755be283e8bafd896c3d70565653962f126c1883ee,LRLRRRLLLRRRLLRL,6,2,157,1,1,852,Drawing priority unassessed,shapes/bbcf29b6d7256317e6f9.html
+aa7751538dd9233341530323fa639e8437827f97eaad1815494bb196d9b7dea0,LRLRRRLRLLRLRLRR,6,2,159,1,1,696,Drawing priority unassessed,shapes/aa7751538dd923334153.html
+f68b34862613589adbaab02db2ae06e799316cc31723f6444b5b0d51a55f351e,LRLRRRLRLRRRRLRR,6,2,189,1,1,980,Drawing priority unassessed,shapes/f68b34862613589adbaa.html
+effc4b4ccc2ebdfecc2dfbf26478719e9dbeb968c17ab8a9a3471118541468e1,LRLRRRLRRLLLLLRL,6,2,169,1,1,964,Drawing priority unassessed,shapes/effc4b4ccc2ebdfecc2d.html
+6e06f887444eaeac47cc5bf81bf46140499a2331ff204faa7d8d538d4361a73a,LRLRRRLRRLLLRLRR,8,8,429,1,1,2012,Drawing priority unassessed,shapes/6e06f887444eaeac47cc.html
+8c4b3e32916b848c13d37cca0b1001cf36e489200c8a1ef86bdd39913ac15b50,LRLRRRLRRLLRLLRL,6,2,152,1,1,696,Drawing priority unassessed,shapes/8c4b3e32916b848c13d3.html
+0ad8aa2c22214cb2d811be582ada32328afe97167725c9be8a0ded9f4523fb05,LRLRRRLRRLRLRRRR,4,4,147,1,1,592,Drawing priority unassessed,shapes/0ad8aa2c22214cb2d811.html
+3d4917ef797f056afade7c773a2a965d5c700041df72324d96fcf67035ecfbe0,LRLRRRLRRRLRLLRL,3,1,79,1,1,338,Drawing priority unassessed,shapes/3d4917ef797f056afade.html
+8ff13468dbf612ca0a5c02ab68b60ee4fef7b0e52dbc0d58b1cefdd36e03addb,LRLRRRLRRRLRRRRR,3,1,74,1,1,342,Drawing priority unassessed,shapes/8ff13468dbf612ca0a5c.html
+6bd33817f34a98825345c3b180171eb975a87cde90ab13a85297f222b960665b,LRRLRLLLRRLRLLRR,8,8,330,1,1,1492,Drawing priority unassessed,shapes/6bd33817f34a98825345.html
+3c8b7d9b202a3bc9602d6f8f9ee149ba37b6c00578d20b4e7de2fe41c60492b2,LRRLRLRLRRRLLLRL,10,4,331,1,1,1596,Drawing priority unassessed,shapes/3c8b7d9b202a3bc9602d.html
+f5ba9dd46b1edfb86b7a5120ba8f348cfc961acda170aa30a9f4cd0076abc062,LRRLRLRRLLRLLRRR,6,6,188,1,1,668,Drawing priority unassessed,shapes/f5ba9dd46b1edfb86b7a.html
+4a047003eeeb88678484617d05a2ec8a98f5a6bf4b27ded2d62aee8a9aa78559,LRRLRLRRLRLLLLRR,2,2,150,1,1,432,Drawing priority unassessed,shapes/4a047003eeeb88678484.html
+f19def23bc36e8b747d07666a194943029ee94bad0e058938e6ff81c39d00ee3,LRRRLRLRLLLLRLLR,4,4,178,1,1,636,Drawing priority unassessed,shapes/f19def23bc36e8b747d0.html
+0e8fab54d7187d7c899791fc2262ab2f53f01002c50c757d02b4ac7123b740c4,LRRRLRRLRLLLRRRR,10,6,400,1,1,1884,Drawing priority unassessed,shapes/0e8fab54d7187d7c8997.html
+e74515d26e7fdde9bee56c263ce2bf73e692e2a4a74161134d2c84454b640e6e,LRRRLRRRLLLRRLLL,6,6,462,1,1,2240,Drawing priority unassessed,shapes/e74515d26e7fdde9bee5.html
+c96cedd142e625132c1ffa127c809fd56ca0f9bb6281c2e4c2ae949380747350,LRRRLRRRRLRRRLRR,4,4,157,1,1,592,Drawing priority unassessed,shapes/c96cedd142e625132c1f.html
+5c33eb9328c8244bae42ea495cdaf06745fba364968d15b49e9f93b5c1c8d8e2,LRRRRLRRRRLLLLLR,2,2,60,1,1,308,Drawing priority unassessed,shapes/5c33eb9328c8244bae42.html
+18073cf3c6e47ae58a7f29bbf166708301d6ad7939309c0bb932eb69b7858eef,LRRRRLRRRRLLLRLR,2,2,58,1,1,292,Drawing priority unassessed,shapes/18073cf3c6e47ae58a7f.html
