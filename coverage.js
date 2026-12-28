@@ -155,7 +155,7 @@ function renderRecord(r) {
                  link("coverage-notes.html#paired-crossings", "Scope and credits"));
             cite(link("https://github.com/lcww1/turmite-lean/tree/" + delayedRevision + "/studies/delayed",
                       "Every valid finite seed and starting pose"),
-                 " · The same growth and return bounds hold for every length in this family and its reflection. ",
+                 " · The same growth order and return conclusions hold at every length in this family and its reflection. The upper bound allows a seed-dependent constant. ",
                  link("coverage-notes.html#delayed-clocks", "Family and phase"));
         }
         if (shortProof) {

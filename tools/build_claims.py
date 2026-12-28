@@ -212,7 +212,7 @@ def log_claims(c, w):
         ("radius_order", "Theta(log T)", "maximum coordinate distance through T", "logarithmic"),
         ("recurring_site", "exists", "some fixed site is visited arbitrarily late", "recurs"),
         ("deep_reads", "unbounded", "ages and radii of nonzero first returns", "returns"),
-        ("excluded", LOG_FAMILY, "no translated tail", "exclusion"),
+        ("excluded", "logarithmic radius for finite seeds (Lean)", "no translated tail", "exclusion"),
     ):
         if w == "LLLRR" and key in ("radius_order", "recurring_site"):
             cid = w + "/" + key
