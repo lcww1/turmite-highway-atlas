@@ -1,0 +1,191 @@
+[
+  {
+    "rule": "LLLLRRRRLRLL",
+    "onsets": [
+      141071002,
+      141071003,
+      141071014
+    ],
+    "least_period": 268,
+    "dx": 2,
+    "dy": -2,
+    "entry": [
+      277,
+      -153,
+      2,
+      2
+    ],
+    "bounds": [
+      -306,
+      -268,
+      338,
+      345
+    ],
+    "forward_comparisons": 532,
+    "tape_sha256": "609faf4bdfacdb72674be03741762a93e3b3fb788b80524abcff33f97f970aae",
+    "window_sha256": "200d766fed2f48eeb7226f92cf2ee18f9852fbffb01711002004cb12a83090f5",
+    "trace_sha256": "3286b4a06814100e3810141a16f3891056b35d5d0abfe090db85a87bfa9e1bf6"
+  },
+  {
+    "rule": "LLLRLLRRRLRR",
+    "onsets": [
+      107097549,
+      107097550,
+      107097551
+    ],
+    "least_period": 196,
+    "dx": -2,
+    "dy": 2,
+    "entry": [
+      -266,
+      359,
+      3,
+      10
+    ],
+    "bounds": [
+      -404,
+      -403,
+      429,
+      417
+    ],
+    "forward_comparisons": 706,
+    "tape_sha256": "c16e1415de171743ce952bf0e6f3e1935bf6f726bf4c62248e1d5790ee009879",
+    "window_sha256": "5d655a56370bd654d10b27e3fb43cd1ae40b820542898d9954bafd02e02e72d6",
+    "trace_sha256": "5f9d707377ca32edbe50edf6eb9d20f48fc9f8e76f8220b79adcabf7a7fcb074"
+  },
+  {
+    "rule": "LLLRRLRLLRRL",
+    "onsets": [
+      171849457,
+      171849458,
+      171849458
+    ],
+    "least_period": 482,
+    "dx": -3,
+    "dy": 3,
+    "entry": [
+      -263,
+      329,
+      0,
+      2
+    ],
+    "bounds": [
+      -370,
+      -331,
+      330,
+      411
+    ],
+    "forward_comparisons": 1225,
+    "tape_sha256": "e216d2e51710632eba21f8f4bdf0055ed89ef5c30b47c6eb03c94ec54f9f6bbb",
+    "window_sha256": "a9097cac51397a0149c853625ecf50e29139ccf302545af6507caa59fb060271",
+    "trace_sha256": "abb0229c00a1b8ab7e3e62f12ccbfe158021ef689912a2f713dd85380240d474"
+  },
+  {
+    "rule": "LLRLLLRRRLRL",
+    "onsets": [
+      181176226,
+      181176227,
+      181176238
+    ],
+    "least_period": 212,
+    "dx": 2,
+    "dy": -2,
+    "entry": [
+      439,
+      -167,
+      2,
+      4
+    ],
+    "bounds": [
+      -474,
+      -591,
+      476,
+      546
+    ],
+    "forward_comparisons": 711,
+    "tape_sha256": "0edda60b7089d2b7ad7bd92e3773a86d77dbb18532bb5694d31fde60be621002",
+    "window_sha256": "4ae1c6d885f9f1e6078b7a877a8cf46bc8c8b83cfd85cc3755f8abd628bd5404",
+    "trace_sha256": "6b1a24c7ad34a96edf9d886de3659c8b4b93989b6ea87530944dd1f6bf5dfe61"
+  },
+  {
+    "rule": "LRLLRRLRRRRL",
+    "onsets": [
+      122602471,
+      122602472,
+      122602512
+    ],
+    "least_period": 800,
+    "dx": 2,
+    "dy": -6,
+    "entry": [
+      122,
+      -570,
+      2,
+      3
+    ],
+    "bounds": [
+      -519,
+      -580,
+      435,
+      485
+    ],
+    "forward_comparisons": 271,
+    "tape_sha256": "15cfff5adc1adb4237b102636fab21515b3cd9b8bebe43a07095b623693f408b",
+    "window_sha256": "b0c6e62ca12ccab9fdb354a63362269d186f6affffc8eed0aacb2b9f86a41f98",
+    "trace_sha256": "01bf2069d7c4347b35c082950fea38a8c742c23d018f189a0d7d1569f1013649"
+  },
+  {
+    "rule": "LRLRRLRLRLLL",
+    "onsets": [
+      123245413,
+      123245414,
+      123245623
+    ],
+    "least_period": 500,
+    "dx": -4,
+    "dy": -4,
+    "entry": [
+      -328,
+      -383,
+      3,
+      10
+    ],
+    "bounds": [
+      -453,
+      -488,
+      600,
+      468
+    ],
+    "forward_comparisons": 1785,
+    "tape_sha256": "99e569b33d601de85b398aa5977cdf20478015ec0ef3f5fcce6e638bab8996bc",
+    "window_sha256": "e859c1136803a7592f4fb73b31d876bea0fbfb11876a0514878a93e5d0d11668",
+    "trace_sha256": "cc4433f80dd0c77c922d26b4e582c16349540b78cd521805888f61168c4ec9d0"
+  },
+  {
+    "rule": "LRRRLRLRLLLL",
+    "onsets": [
+      109658512,
+      109658513,
+      109658514
+    ],
+    "least_period": 176,
+    "dx": -2,
+    "dy": 2,
+    "entry": [
+      -65,
+      365,
+      0,
+      10
+    ],
+    "bounds": [
+      -381,
+      -368,
+      367,
+      407
+    ],
+    "forward_comparisons": 413,
+    "tape_sha256": "69a8fd94e6cfdd44f4b1a64a9160b3d26c675ae09a4c915cb118c1079169b11f",
+    "window_sha256": "62fe5fb10f48a38d8187b250c0c2bb8d012c8fb63337fd0e9ec04acf006cd8e0",
+    "trace_sha256": "f39596c68245bfe0a9387750cd9b25b8a0e596fab47b98fd62e29fdb0b579847"
+  }
+]

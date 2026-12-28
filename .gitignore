@@ -4,3 +4,4 @@ __pycache__/
 /period.csv
 .DS_Store
 /shape_replay
+/data/frontier/lean/.lake/

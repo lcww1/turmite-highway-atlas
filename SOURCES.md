@@ -1,5 +1,7 @@
 # Sources and prior reports
 
+On 28 December 2026, [seven twelve-letter rules](data/late-twelve/README.md) were matched to [rayhandestian/slow-ants](https://github.com/rayhandestian/slow-ants/tree/61343926361fb79d435f2beccc10117af84f2507). Each match preserves the phase of the blank start. The illustrated comparisons for those seven use the 4,832 plates immediately preceding this addition.
+
 The original 3,254 rule determinations were reviewed on **9 December 2026**. The separate shape review was completed on **10 December 2026**. The attribution question is whether somebody had reported a highway for the same blank-start rule. A whole-word L/R complement is a reflection with the same physical clock. Rotating a rule changes which turn is taken on an untouched cell. Finite seeds, cyclic rule rotations and different rules with similar-looking paths need separate evidence.
 
 ## LLLRR · 28 December 2026
@@ -11,7 +13,7 @@ The original 3,254 rule determinations were reviewed on **9 December 2026**. The
 | Assessment | Rules | Basis |
 |---|---:|---|
 | Priority unassessed | 838 | [Frontier additions](FRONTIER.md) compare against the 19 December illustrated index. Historical priority has not been assessed. |
-| Previously reported | 3,954 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
+| Previously reported | 3,961 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
 | Previously reported family | 2 | The literal rule extends a publicly described opening whose later letters never affect the walk. |
 | Repetition of a reported rule | 8 | Repeating a reported five-, seven- or eight-letter turn word gives the same head path. Each literal colour trace has a separate atlas proof. |
 | Earlier escape flag | 1 | The volunteer database recorded an unclassified escape. The present result determines its period and proves propagation. |

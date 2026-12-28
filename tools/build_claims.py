@@ -101,19 +101,22 @@ def plate(c, r, cid, proofs):
     for claim in [cid, least, *onsets]:
         c.cite(claim, "replay", "blank and future rays" if word not in LONG else "long-period sheet",
                trace, command=command, locator=base)
-    if r["prior_status"] == "Priority unassessed":
+    twelve = r["proof"].startswith("Late twelve ·")
+    if twelve or r["prior_status"] == "Priority unassessed":
+        folder = "late-twelve" if twelve else "frontier"
+        options = "--late-twelve " if twelve else ""
         for claim in [cid, least, *onsets]:
             c.cite(claim, "independent-replay", "forward walk from blank and translated tape",
-                   "data/frontier/independent.json", locator=word,
-                   command=f"python3 tools/replay_frontier.py ./replay ./check_window {word}")
+                   f"data/{folder}/independent.json", locator=word,
+                   command=f"python3 tools/replay_frontier.py ./replay ./check_window {options}{word}")
         c.cite(cid, "independent-replay", "numerical entrance at full onset",
-               "data/frontier/entries.csv", locator=word,
-               command=f"python3 tools/replay_frontier.py ./replay ./check_window {word}")
+               f"data/{folder}/entries.csv", locator=word,
+               command=f"python3 tools/replay_frontier.py ./replay ./check_window {options}{word}")
         c.cite(cid, "lean", "propagation conditional on measured blank entrance",
                f"data/frontier/lean/Cases/{word}.lean",
                decl=f"TurmiteLean.Highways.Frontier.{word}.blank_if_entry",
                command=f"cd data/frontier/lean && lake build Cases.{word}",
-               audit="data/frontier/lean/axioms.txt")
+               audit="data/late-twelve/axioms.txt" if twelve else "data/frontier/lean/axioms.txt")
     for key in dict.fromkeys([base, word]):
         for number, entry in proofs[key]:
             if word != key and entry["kind"] != "Prefix theorem":

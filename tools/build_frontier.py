@@ -29,7 +29,9 @@ def build():
     assert len(latest) == 384
     atlas = [r for r in read(DATA / "highways.csv") if r["rule"] not in words]
     members = [r for r in read(DATA / "shape-members.csv") if r["rule"] not in words]
-    assert len(members) == len(atlas) == 3994
+    later = {r["rule"] for r in read(DATA / "late-twelve/records.csv")}
+    members = [r for r in members if r["rule"] not in later]
+    assert len(members) == len(atlas) - len(later) == 3994
     old_drawings = {r["shape_id"] for r in members}
     old_turns = {r["traversal_id"] for r in members}
     proof = DATA / "proof-records.json"
@@ -120,6 +122,7 @@ The [Lean case](../../{case}) proves continuation given the entrance at move {c:
         writer = csv.DictWriter(f, fieldnames=atlas[0], lineterminator="\n")
         writer.writeheader()
         writer.writerows(atlas)
+    proofs.sort(key=lambda r: r["rule"] in later)
     proof.write_text(json.dumps(proofs, indent=2, ensure_ascii=False) + "\n")
     js = DATA / "atlas.js"
     header = js.read_text().splitlines()[0]

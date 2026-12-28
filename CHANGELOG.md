@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 28 December 2026 · Seven late twelve-letter highways
+
+[Seven blank starts](data/late-twelve/README.md) reported by rayhandestian/slow-ants now have illustrated records, two numerical replays and Lean proofs of propagation conditional on the measured entrances. They add two drawings and five turn orders. The earlier 16-letter search tables retain their original membership.
+
 ## 28 December 2026 · Four-sided expansion
 
 [The computer-assisted proof for LRRRRRRLLLLLRRLR](https://github.com/lcww1/turmite-lean/tree/5d1dc1056e7c6d98a103063cb20bda9dca50b14c/studies/four-edges) combines a compiled Lean replay from blank with a kernel-checked continuation. One previous finite entry becomes an exclusion. The historical frontier still contains 20,493 ten-billion endpoints, of which 18 now have later exclusions.

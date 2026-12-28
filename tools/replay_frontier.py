@@ -1,4 +1,4 @@
-"""Rebuild both numerical witnesses for the 838 rules from blank. See FRONTIER.md."""
+"""Rebuild both numerical witnesses from blank. Pass --late-twelve after the executables for the seven controls."""
 
 import concurrent.futures
 import csv
@@ -13,7 +13,12 @@ import tempfile
 if not __debug__:
     raise RuntimeError("Run with assertions enabled")
 cpp, exe = (Path(x).resolve() for x in sys.argv[1:3])
-root = Path(__file__).resolve().parents[1] / "data/frontier"
+data_dir = Path(__file__).resolve().parents[1] / "data"
+args = sys.argv[3:]
+late = args[:1] == ["--late-twelve"]
+if late:
+    args = args[1:]
+root = data_dir / ("late-twelve" if late else "frontier")
 folder = root.parent / "traces"
 
 
@@ -107,7 +112,7 @@ def check(r):
 
 
 def verify_entry(w, record, p, t, dx, dy, bounds, raw, tail):
-    rows = (root / "lean/Cases" / (w + ".lean")).read_text().splitlines()
+    rows = (data_dir / "frontier/lean/Cases" / (w + ".lean")).read_text().splitlines()
     assert "def clock : Nat := " + str(t) in rows and "def period : Nat := " + str(p) in rows
     zone = next(x for x in rows if x.startswith("def band "))
     face = next(x for x in rows if x.startswith("def a0 "))
@@ -135,7 +140,10 @@ def verify_entry(w, record, p, t, dx, dy, bounds, raw, tail):
         )
 
     def packed(u, v):
-        return (code >> (8 * ((v - b) * W + u - a))) % len(w) if a <= u < a + W and b <= v < b + H else 0
+        if not (a <= u < a + W and b <= v < b + H):
+            return 0
+        # Zone.raw uses a byte per cell. Higher bytes can affect residues modulo 12.
+        return ((code >> (8 * ((v - b) * W + u - a))) & 255) % len(w)
 
     seen = set()
     for j in range(W * H):
@@ -163,6 +171,6 @@ def verify_entry(w, record, p, t, dx, dy, bounds, raw, tail):
 
 
 jobs = table("replays.csv")
-assert len(jobs) == 838 and jobs.keys() == records.keys() == proofs.keys() == entries.keys()
+assert len(jobs) == (7 if late else 838) and jobs.keys() == records.keys() == proofs.keys() == entries.keys()
 with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
-    list(pool.map(check, [jobs[w] for w in sys.argv[3:]] if sys.argv[3:] else jobs.values()))
+    list(pool.map(check, [jobs[w] for w in args] if args else jobs.values()))

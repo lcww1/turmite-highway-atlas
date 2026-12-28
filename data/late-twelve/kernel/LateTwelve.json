@@ -1,0 +1,13 @@
+{
+  "command": [
+    "leanchecker",
+    "LateTwelve"
+  ],
+  "source_sha256": {
+    "LateTwelve": "549c49025ab2761226056817983fd905aa60398403cd541cb8f8b959bf0559ba"
+  },
+  "returncode": 0,
+  "elapsed": 1.4588553328067064,
+  "stdout": "",
+  "stderr": ""
+}

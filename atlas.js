@@ -73,6 +73,10 @@ function showRule(word) {
             link("data/frontier/lean/Cases/"+word+".lean","Lean proves continuation given that entrance."),
             " ",link("frontier.html#"+word,"View the frontier record."));
     }
+    if (row.proof.startsWith("Late twelve ·")) {
+        el("proof-note").append(" Two walks from blank establish the entrance numerically. Lean proves propagation given that entrance. ",
+            link("data/late-twelve/records.csv", "Compare all seven records."));
+    }
     if (compact) {
         el("proof-note").textContent=row.proof+". The last period of reads.bin and the full-onset pose in meta.txt reconstruct each departure. ";
         el("proof-note").append(link("data/"+sheet+"/"+word+"-detail.png", "Full-resolution period map"),

@@ -71,7 +71,7 @@ class AtlasPages(unittest.TestCase):
         self.check_page(1, 202)
         self.jump(202)
         self.check_page(202, 202)
-        expect(self.page.locator("#list tr")).to_have_count(8)
+        expect(self.page.locator("#list tr")).to_have_count(15)
         self.jump(54, bottom=True)
         self.check_page(54, 202)
         self.page.locator("#previous").click()
@@ -86,6 +86,21 @@ class AtlasPages(unittest.TestCase):
         self.assertEqual(self.forms.first.locator("input").input_value(), "1")
         self.page.locator("#search").press("Enter")
         expect(self.page.locator("#rule-name")).to_have_text("LLRLLR")
+
+    def test_seven_late_starts(self):
+        import csv
+        with (ROOT / "data/late-twelve/records.csv").open() as stream:
+            for row in csv.DictReader(stream):
+                word = row["rule"]
+                with self.subTest(word=word):
+                    self.load("index.html#" + word)
+                    expect(self.page.locator("#rule-name")).to_have_text(word)
+                    expect(self.page.locator("#prior-title")).to_have_text("Previously reported")
+                    expect(self.page.locator("#prior-links")).to_contain_text(row["external_word"])
+                    expect(self.page.locator("#metrics")).to_contain_text(f"{int(row['full_onset']):,}")
+                    expect(self.page.locator("#proof-note")).to_contain_text("numerically")
+                    expect(self.page.locator("#shape-page")).to_have_attribute(
+                        "href", "shapes/" + row["shape_id"][:20] + ".html")
 
     def test_frontier(self):
         self.load("index.html?view=frontier#catalogue")
