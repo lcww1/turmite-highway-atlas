@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 28 December 2026 · Arbitrary lengths, reflection and finite seeds
+
+[The general theorem](https://github.com/lcww1/turmite-lean/tree/a6182cffaedc56688d76156540d62d51bbbc6fb7/studies/delayed) gives logarithmic maximum displacement, recurrence of some site, unbounded first-return ages and radii, and highway exclusion for every valid finite seed and pose. The 167 L-first spellings receive 668 evidence records, retaining two existing claim IDs for LLLRR. No blank verdict changes.
+
 ## 28 December 2026 · Logarithmic growth for 167 literal words
 
 [The Lean study](https://github.com/lcww1/turmite-lean/tree/a2ec3f22dec2ddf660233f50b3d5594142f13136/studies/logarithmic) extends Josh Miller’s blank RRRLL proof. It proves logarithmic radius, exclusion of translating highways and unbounded first-return ages and radii for each of [167 blank starts](data/coverage/logarithmic.csv). The ledger gains 102 exclusions across 99 primitive roots. The other 65 retain their earlier proofs for even cyclic runs (62), LLLRR and its powers (3). There are now 9,316 highways, 3,889 exclusions and 52,330 finite-only records. In OP-01 the three new exclusions leave 148 open spellings across 144 primitive roots. [Proof scope](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html#paired-crossings)

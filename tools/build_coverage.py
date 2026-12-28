@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data/coverage"
 EVIDENCE = DATA / "evidence"
 MIRROR = str.maketrans("LR", "RL")
+DELAYED_REV = "a6182cffaedc56688d76156540d62d51bbbc6fb7"
 LOG_REV = "a2ec3f22dec2ddf660233f50b3d5594142f13136"
 LOG_FAMILY = "logarithmic radius (Lean)"
 SHORT_EXCLUSIONS = {
@@ -353,6 +354,7 @@ def products(rows):
     files["data/coverage/fields.js"] = "const coverageFields = " + json.dumps(FIELDS) + ";\nconst coverageLabels = " + json.dumps(LABELS) + ";\n"
     files["data/coverage/fields.js"] += (
         "const logarithmicWords = new Set(" + json.dumps(list(LOG_WORDS)) + ");\n"
+        "const delayedRevision = " + json.dumps(DELAYED_REV) + ";\n"
         "const logarithmicRevision = " + json.dumps(LOG_REV) + ";\n")
     def render_row(r):
         return "<tr><th scope=\"row\">" + str(r["length"]) + "</th>" + "".join(f"<td>{v:,}</td>" for k, v in r.items() if k != "length") + "</tr>"

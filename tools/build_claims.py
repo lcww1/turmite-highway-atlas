@@ -11,7 +11,7 @@ from pathlib import Path
 from compact_periods import LONG, trace_link
 from coverage_summary import ROOT, read, block
 
-from build_coverage import SHORT_EXCLUSIONS, LOG_WORDS, LOG_REV, LOG_FAMILY
+from build_coverage import SHORT_EXCLUSIONS, LOG_WORDS, LOG_REV, DELAYED_REV, LOG_FAMILY
 from short_bounds import add_claims, WORDS
 from excursions import add_excursions
 
@@ -203,6 +203,25 @@ def log_claims(c, w):
         w, "deep_reads", "unbounded", "ages and radii of nonzero first returns")
     log_proof(c, growth, w)
     log_proof(c, deep, w, returns=True)
+
+    # The word begins at index zero. No rotation or primitive reduction.
+    *runs, suffix = w.split("RR")
+    extras = [len(run) - 3 for run in runs]
+    args = f"b=true k={extras[0]} ks={extras[1:]} t={len(suffix)}"
+    for key, value, assertion, field in (
+        ("radius_order", "Theta(log T)", "maximum coordinate distance through T", "logarithmic"),
+        ("recurring_site", "exists", "some fixed site is visited arbitrarily late", "recurs"),
+        ("deep_reads", "unbounded", "ages and radii of nonzero first returns", "returns"),
+        ("excluded", LOG_FAMILY, "no translated tail", "exclusion"),
+    ):
+        if w == "LLLRR" and key in ("radius_order", "recurring_site"):
+            cid = w + "/" + key
+        else:
+            cid = c.add(w, "seeded_" + key, value, assertion, start="any valid finite seed, any pose")
+        c.lean(cid, DELAYED_REV, "studies/delayed/Family.lean",
+               "TurmiteLean.Highways.Delayed.finite_start", "any valid finite seed and pose",
+               "studies/delayed/axioms.txt", "python3 -B studies/delayed/check.py",
+               locator=args + " Growth." + field)
 
 
 def exclusions(c, row, cid, roster, extras):

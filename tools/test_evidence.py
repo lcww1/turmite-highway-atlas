@@ -6,7 +6,7 @@ from collections import defaultdict
 from pathlib import Path
 from unittest.mock import patch
 
-from build_coverage import products, LOG_WORDS, LOG_REV, LOG_FAMILY, primitive
+from build_coverage import products, LOG_WORDS, LOG_REV, DELAYED_REV, LOG_FAMILY, primitive
 from build_claims import Catalogue
 from coverage_summary import ROOT, read
 from verify_two import blank_walk, forward_ray_check
@@ -40,7 +40,7 @@ class EvidenceTest(unittest.TestCase):
                              ("radius_order", "logarithmic"), ("recurring_site", "recurring_site")]:
             cid = "LLLRR/" + key
             self.assertFalse(self.claims[cid]["assumptions"])
-            proof = {row["repo"]: row for row in self.evidence[cid] if row["commit"] != LOG_REV}
+            proof = {row["repo"]: row for row in self.evidence[cid] if row["commit"] not in (LOG_REV, DELAYED_REV)}
             self.assertEqual(set(proof), {"lcww1/turmite-lean", "josh150/rrrll-finite-starts"})
             self.assertEqual(proof["lcww1/turmite-lean"]["declaration"],
                              "TurmiteLean.Highways.MillerMirror." + theorem)
@@ -79,6 +79,32 @@ class EvidenceTest(unittest.TestCase):
                 self.assertEqual(proof["path"], "studies/logarithmic/" +
                                  ("Ledger.lean" if column == "growth" else "ReturnLedger.lean"))
         self.assertEqual(self.claims["LLLRR/radius_order"]["start"], "any valid finite seed, any pose")
+
+    def test_finite_seeds(self):
+        import ast
+        import re
+        rows = [r for group in self.evidence.values() for r in group if r["commit"] == DELAYED_REV]
+        self.assertEqual(len(rows), 4 * 167)
+        fields = {"radius_order": "logarithmic", "recurring_site": "recurs",
+                  "deep_reads": "returns", "excluded": "exclusion"}
+        pairs = set()
+        for row in rows:
+            claim = self.claims[row["claim_id"]]
+            self.assertEqual(claim["start"], "any valid finite seed, any pose")
+            self.assertFalse(claim["assumptions"])
+            self.assertEqual(row["declaration"], "TurmiteLean.Highways.Delayed.finite_start")
+            self.assertEqual(row["path"], "studies/delayed/Family.lean")
+            self.assertEqual(row["repo"], "lcww1/turmite-lean")
+            match = re.fullmatch(r"b=true k=([0-9]+) ks=(\[[0-9, ]*\]) t=([0-9]+) Growth\.([a-z]+)",
+                                 row["locator"])
+            self.assertIsNotNone(match)
+            k, ks, t, field = match.groups()
+            runs = [int(k)] + ast.literal_eval(ks)
+            word = "".join("L" * (3+n) + "RR" for n in runs) + "L" * int(t)
+            self.assertEqual(word, claim["subject"])
+            self.assertEqual(field, fields[claim["observable"].removeprefix("seeded_")])
+            pairs.add((word, field))
+        self.assertEqual(pairs, {(w, f) for w in LOG_WORDS for f in fields.values()})
 
     def test_evidence_hashes(self):
         hashes = {}

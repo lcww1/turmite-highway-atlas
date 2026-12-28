@@ -1,5 +1,7 @@
 # Open-problem register
 
+The [arbitrary-length theorem](https://github.com/lcww1/turmite-lean/tree/a6182cffaedc56688d76156540d62d51bbbc6fb7/studies/delayed) extends the 167 logarithmic blank walks to all valid finite seeds and poses and includes their reflections. The register counts literal L-first blank starts. It keeps rotations separate.
+
 [Browse the register](https://lcww1.github.io/turmite-highway-atlas/open-problems.html) · [Read it on GitHub](../../OPEN_PROBLEMS.md) · [Download the 157 entries](short-rules.csv) · [Research questions](problems.json)
 
 ## Progress on 28 December

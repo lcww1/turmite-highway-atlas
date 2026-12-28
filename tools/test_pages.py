@@ -171,12 +171,15 @@ class AtlasPages(unittest.TestCase):
             expect(record).to_contain_text("Proved non-highway")
             expect(record).to_contain_text("Θ(log T)")
             expect(record).to_contain_text("first returns")
+            expect(record.locator('a[href$="/studies/delayed"]')).to_have_text(
+                "Every valid finite seed and starting pose")
             if w == "LLLRRL":
                 expect(record).to_contain_text("Even cyclic runs")
             else:
                 expect(record.locator(f'a[href="open-problems.html#{w}"]')).to_have_count(1)
         self.load("coverage.html#LLRRL")
         expect(self.page.locator("#record")).not_to_contain_text("167 blank starts")
+        expect(self.page.locator('#record a[href$="/studies/delayed"]')).to_have_count(0)
 
     def test_mirror(self):
         for k in (1, 2, 3):

@@ -153,6 +153,10 @@ function renderRecord(r) {
             cite(link(study, "Lean proofs for 167 blank starts"),
                  " · Θ(log T) maximum distance and arbitrarily long and wide first returns. ",
                  link("coverage-notes.html#paired-crossings", "Scope and credits"));
+            cite(link("https://github.com/lcww1/turmite-lean/tree/" + delayedRevision + "/studies/delayed",
+                      "Every valid finite seed and starting pose"),
+                 " · The same growth and return bounds hold for every length in this family and its reflection. ",
+                 link("coverage-notes.html#delayed-clocks", "Family and phase"));
         }
         if (shortProof) {
             const root = "https://github.com/lcww1/turmite-lean/tree/daa78c05a96bcf2d696c5e1974a9f35bafd7d0d2/studies/short-exclusions/";
