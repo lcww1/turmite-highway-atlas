@@ -18,6 +18,9 @@ MIRROR = str.maketrans("LR", "RL")
 DELAYED_REV = "a6182cffaedc56688d76156540d62d51bbbc6fb7"
 LOG_REV = "a2ec3f22dec2ddf660233f50b3d5594142f13136"
 LOG_FAMILY = "logarithmic radius (Lean)"
+EDGE_WORD = "LRRRRRRLLLLLRRLR"
+EDGE_REV = "0a5f6f795126b46e32961fe35587aa498e0d1307"
+EDGE_FAMILY = "four-sided expansion (compiled entrance + Lean)"
 SHORT_EXCLUSIONS = {
     "LLLRR": "logarithmic growth (Miller, reflected in Lean)",
     "LRLRRR": "column sweeper (external entrance + Lean)",
@@ -221,6 +224,9 @@ def build():
         if word in squares:
             assert not family
             family = "expanding square (strip induction)"
+        if word == EDGE_WORD:
+            assert not family and not proofs
+            family = EDGE_FAMILY
         if word in SHORT_EXCLUSIONS:
             assert not family and not proofs
             family = SHORT_EXCLUSIONS[word]
@@ -354,6 +360,7 @@ def products(rows):
     files["data/coverage/fields.js"] = "const coverageFields = " + json.dumps(FIELDS) + ";\nconst coverageLabels = " + json.dumps(LABELS) + ";\n"
     files["data/coverage/fields.js"] += (
         "const logarithmicWords = new Set(" + json.dumps(list(LOG_WORDS)) + ");\n"
+        "const edgeRevision = " + json.dumps(EDGE_REV) + ";\n"
         "const delayedRevision = " + json.dumps(DELAYED_REV) + ";\n"
         "const logarithmicRevision = " + json.dumps(LOG_REV) + ";\n")
     def render_row(r):

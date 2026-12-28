@@ -106,6 +106,22 @@ class EvidenceTest(unittest.TestCase):
             pairs.add((word, field))
         self.assertEqual(pairs, {(w, f) for w in LOG_WORDS for f in fields.values()})
 
+    def test_four_edges(self):
+        from build_coverage import EDGE_REV, EDGE_FAMILY, EDGE_WORD
+        cid = EDGE_WORD + "/excluded"
+        self.assertNotIn(EDGE_WORD + "/inventory", self.claims)
+        self.assertEqual(self.claims[cid]["value"], EDGE_FAMILY)
+        self.assertIn("Compiled Lean", self.claims[cid]["assumptions"])
+        evidence = self.evidence[cid]
+        self.assertEqual(len(evidence), 2)
+        self.assertTrue(all(r["commit"] == EDGE_REV and r["repo"] == "lcww1/turmite-lean" for r in evidence))
+        replay, = [r for r in evidence if r["method"] == "blank-replay"]
+        proof, = [r for r in evidence if r["method"] == "lean"]
+        self.assertTrue(replay["command"].endswith("--full"))
+        self.assertIn("99999040109", replay["scope"])
+        self.assertIn("Direct.test 4886402482 = true", proof["scope"])
+        self.assertEqual(proof["declaration"], "TurmiteLean.Highways.Islands.Edge.Direct.no_highway")
+
     def test_evidence_hashes(self):
         hashes = {}
         for group in self.evidence.values():

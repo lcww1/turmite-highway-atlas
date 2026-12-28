@@ -45180,7 +45180,7 @@ LRLRRRRLLLLLRRLR,16,replay,LRLRRRRLLLLLRRLR,244,-2,-2,45178,693,,sixteen/certifi
 LLRLLLLRRRRRLLRL,16,excluded,LLRLLLLRRRRRLLRL,,,,45179,0,,,,,,east square,661,100000,100000000,completed,,0,,,,,,0
 LLRRRRRLLLLLRRLR,16,finite,,,,,45180,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRRRRLLRL,16,excluded,LRLLLLLRRRRRLLRL,,,,45181,0,,,,,,clockwise square,1660,100000,10000000,completed,100000000,0,,,,,,0
-LRRRRRRLLLLLRRLR,16,finite,,,,,45182,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LRRRRRRLLLLLRRLR,16,excluded,LRRRRRRLLLLLRRLR,,,,45182,0,,,,,,four-sided expansion (compiled entrance + Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRRRRRLLRL,16,finite,,,,,45183,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLLLLRRLR,16,finite,,,,,45184,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLRRRRLLRL,16,finite,,,,,45185,0,,,,,,,,100000,10000000,completed,,0,,,,,,0

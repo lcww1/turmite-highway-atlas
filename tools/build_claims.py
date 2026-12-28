@@ -12,6 +12,7 @@ from compact_periods import LONG, trace_link
 from coverage_summary import ROOT, read, block
 
 from build_coverage import SHORT_EXCLUSIONS, LOG_WORDS, LOG_REV, DELAYED_REV, LOG_FAMILY
+from build_coverage import EDGE_WORD, EDGE_REV, EDGE_FAMILY
 from short_bounds import add_claims, WORDS
 from excursions import add_excursions
 
@@ -232,6 +233,17 @@ def exclusions(c, row, cid, roster, extras):
         return
     if family == LOG_FAMILY:
         log_proof(c, cid, w)
+    elif w == EDGE_WORD:
+        assert family == EDGE_FAMILY
+        folder = "studies/four-edges/"
+        c.cite(cid, "blank-replay", "compiled Lean from blank through move 99999040109",
+               folder + "Blank.lean", repo=LEAN, rev=EDGE_REV,
+               audit=folder + "run-verified/computed.txt",
+               command="cd studies/four-edges && python3 -B check.py --full", access="pinned-source")
+        c.lean(cid, EDGE_REV, folder + "Conclusions.lean",
+               "TurmiteLean.Highways.Islands.Edge.Direct.no_highway",
+               "conditional on Direct.test 4886402482 = true",
+               folder + "axioms.txt", "cd studies/four-edges && python3 -B check.py")
     elif family == "four-cell square":
         c.cite(cid, "elementary", "all turns left", "coverage-notes.html")
     elif family == "even cyclic runs":
@@ -539,6 +551,8 @@ def products():
             c.cite(cid, "inventory", "finite observations", "data/coverage/rules.csv", locator=number)
         elif status == "excluded":
             cid = c.add(w, "excluded", r["exclusion"], "no translated tail",
+                        "Compiled Lean evaluation of Direct.test 4886402482 through move 99999040109"
+                        if r["proof_basis"] == EDGE_WORD else
                         "External blank entrance at move 12676478447" if r["proof_basis"] == "LRLRRR" else "")
             exclusions(c, r, cid, roster, extras)
             if w in LOG_WORDS:

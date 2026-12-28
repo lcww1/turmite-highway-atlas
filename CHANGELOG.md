@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 28 December 2026 · Four-sided expansion
+
+[The computer-assisted proof for LRRRRRRLLLLLRRLR](https://github.com/lcww1/turmite-lean/tree/0a5f6f795126b46e32961fe35587aa498e0d1307/studies/four-edges) combines a compiled Lean replay from blank with a kernel-checked continuation. One previous finite entry becomes an exclusion. The historical frontier still contains 20,493 ten-billion endpoints, of which 18 now have later exclusions.
+
 ## 28 December 2026 · Arbitrary lengths, reflection and finite seeds
 
 [The general theorem](https://github.com/lcww1/turmite-lean/tree/a6182cffaedc56688d76156540d62d51bbbc6fb7/studies/delayed) gives logarithmic maximum displacement, recurrence of some site, unbounded first-return ages and radii, and highway exclusion for every valid finite seed and pose. The 167 L-first spellings receive 668 evidence records, retaining two existing claim IDs for LLLRR. No blank verdict changes.

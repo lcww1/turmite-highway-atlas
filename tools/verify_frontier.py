@@ -3,7 +3,7 @@
 from collections import Counter
 from hashlib import sha256
 import json
-from build_coverage import LOG_WORDS, LOG_FAMILY
+from build_coverage import LOG_WORDS, LOG_FAMILY, EDGE_WORD, EDGE_FAMILY
 from build_frontier import ROOT, DATA, BATCH, STATUS, METHOD, KEYS, read
 from build_shape_index import draw_id, digest
 from shape_geometry import edge_pattern, shape_word
@@ -85,9 +85,11 @@ def main():
     # The endpoint table is historical. Compare later proofs by exact spelling.
     survivors = endpoints.keys() - words
     settled = survivors & LOG_WORDS.keys()
-    assert len(settled) == 17 and len(survivors - settled) == 20476
+    assert len(settled) == 17 and EDGE_WORD in survivors - settled
+    assert ledger[EDGE_WORD]["exclusion"] == EDGE_FAMILY and ledger[EDGE_WORD]["status"] == "excluded"
     assert all(ledger[w]["status"] == "excluded" and ledger[w]["exclusion"] == LOG_FAMILY for w in settled)
-    assert all(ledger[w]["status"] == "finite" for w in survivors - settled)
+    remaining = survivors - settled - {EDGE_WORD}
+    assert len(remaining) == 20475 and all(ledger[w]["status"] == "finite" for w in remaining)
     atlas = indexed(read(DATA / "highways.csv"))
     members = indexed(read(DATA / "shape-members.csv"))
     proofs = indexed(
@@ -149,7 +151,7 @@ def main():
                 int(trace[i]["incoming_heading"]),
             )
     print(
-        "838 records and conditional Lean certificates, 775 endpoint predictions and 20,493 historical survivors checked (17 later exclusions)."
+        "838 records and conditional Lean certificates, 775 endpoint predictions and 20,493 historical survivors checked (18 later exclusions)."
     )
 
 

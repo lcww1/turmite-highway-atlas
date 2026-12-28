@@ -58502,7 +58502,7 @@ LRLRRRRLLLLLRRLR/highway,LRLRRRRLLLLLRRLR,blank,highway,period dx dy,244 -2 -2,
 LLRLLLLRRRRRLLRL/excluded,LLRLLLLRRRRRLLRL,blank,excluded,no translated tail,east square,
 LLRRRRRLLLLLRRLR/inventory,LLRRRRRLLLLLRRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRRRRLLRL/excluded,LRLLLLLRRRRRLLRL,blank,excluded,no translated tail,clockwise square,
-LRRRRRRLLLLLRRLR/inventory,LRRRRRRLLLLLRRLR,blank,inventory,recorded,finite,reviewed searches only
+LRRRRRRLLLLLRRLR/excluded,LRRRRRRLLLLLRRLR,blank,excluded,no translated tail,four-sided expansion (compiled entrance + Lean),Compiled Lean evaluation of Direct.test 4886402482 through move 99999040109
 LLLLLLLRRRRRLLRL/inventory,LLLLLLLRRRRRLLRL,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRLLLLRRLR/inventory,LLLLLLLRLLLLRRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRRRRLLRL/inventory,LRRRRRRLRRRRLLRL,blank,inventory,recorded,finite,reviewed searches only

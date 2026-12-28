@@ -181,6 +181,14 @@ class AtlasPages(unittest.TestCase):
         expect(self.page.locator("#record")).not_to_contain_text("167 blank starts")
         expect(self.page.locator('#record a[href$="/studies/delayed"]')).to_have_count(0)
 
+    def test_four_edges(self):
+        self.load("coverage.html#LRRRRRRLLLLLRRLR")
+        record = self.page.locator("#record")
+        expect(record).to_contain_text("Proved non-highway")
+        expect(record).to_contain_text("Compiled Lean checked 99,999,040,109 moves")
+        expect(record).to_contain_text("assuming that result")
+        expect(record.locator('a[href$="/studies/four-edges"]')).to_have_count(1)
+
     def test_mirror(self):
         for k in (1, 2, 3):
             self.load("coverage.html#" + "LLLRR" * k)

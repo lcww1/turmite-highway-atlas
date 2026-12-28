@@ -25,7 +25,7 @@ function loadLength(length) {
     if (!loading.has(length)) {
         const pending = new Promise((resolve, reject) => {
             const script = document.createElement("script");
-            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=log167";
+            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=four-edges";
             script.onload = () => groups.has(length) ? resolve(groups.get(length)) : reject(Error("Missing rule table"));
             script.onerror = () => reject(Error("The rule table could not be loaded."));
             document.head.append(script);
@@ -174,6 +174,12 @@ function renderRecord(r) {
             else cite(link(root + shortProof, "Lean proof from blank for " + r.proof_basis));
             if (r.rule !== r.proof_basis) cite("Exact repetition preserves the path of ", link("#" + r.proof_basis, r.proof_basis), ".");
         } else if (logExclusion) cite("Logarithmic growth rules out every nonzero translating tail.");
+        else if (r.rule === "LRRRRRRLLLLLRRLR") {
+            const study = "https://github.com/lcww1/turmite-lean/tree/" + edgeRevision + "/studies/four-edges";
+            cite(link(study, "Four-sided expansion from blank"),
+                 " · Compiled Lean checked 99,999,040,109 moves. The kernel proves the continuation assuming that result. ",
+                 link("coverage-notes.html#four-edges", "Evidence and scope"));
+        }
         else if (r.exclusion === "four-cell square") cite("Every departure turns left. The head circles four cells forever.");
         else if (r.exclusion === "even cyclic runs") cite("Even cyclic runs force arbitrarily late returns to the starting cell. ",
             link("https://arxiv.org/html/math/9501233", "Gale, Propp, Sutherland and Troubetzkoy, §§4–5"));
