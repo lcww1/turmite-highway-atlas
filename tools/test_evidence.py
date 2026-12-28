@@ -1,11 +1,12 @@
 """Regression tests for claim boundaries and generated publication counts."""
 import csv
+from hashlib import sha256
 import unittest
 from collections import defaultdict
 from pathlib import Path
 from unittest.mock import patch
 
-from build_coverage import products
+from build_coverage import products, LOG_WORDS, LOG_REV, LOG_FAMILY, primitive
 from build_claims import Catalogue
 from coverage_summary import ROOT, read
 from verify_two import blank_walk, forward_ray_check
@@ -39,7 +40,7 @@ class EvidenceTest(unittest.TestCase):
                              ("radius_order", "logarithmic"), ("recurring_site", "recurring_site")]:
             cid = "LLLRR/" + key
             self.assertFalse(self.claims[cid]["assumptions"])
-            proof = {row["repo"]: row for row in self.evidence[cid]}
+            proof = {row["repo"]: row for row in self.evidence[cid] if row["commit"] != LOG_REV}
             self.assertEqual(set(proof), {"lcww1/turmite-lean", "josh150/rrrll-finite-starts"})
             self.assertEqual(proof["lcww1/turmite-lean"]["declaration"],
                              "TurmiteLean.Highways.MillerMirror." + theorem)
@@ -49,6 +50,46 @@ class EvidenceTest(unittest.TestCase):
         for k in (2, 3):
             child = self.evidence["LLLRR" * k + "/excluded"]
             self.assertEqual([(r["method"], r["basis_claim_id"]) for r in child], [("repetition", root)])
+
+    def test_logarithmic(self):
+        rules = {r["rule"]: r for r in read("data/coverage/rules.csv")}
+        direct = {w for w, r in rules.items() if r["exclusion"] == LOG_FAMILY}
+        self.assertEqual(len(direct), 102)
+        self.assertEqual(len({primitive(w) for w in direct}), 99)
+        self.assertTrue(direct <= LOG_WORDS.keys())
+        self.assertEqual(len(LOG_WORDS), 167)
+        self.assertNotIn("LLRRL", LOG_WORDS)
+        for w, declarations in LOG_WORDS.items():
+            self.assertEqual(rules[w]["status"], "excluded")
+            if w not in direct and primitive(w) != "LLLRR":
+                self.assertEqual(rules[w]["exclusion"], "even cyclic runs")
+            checks = {"blank_radius_order" if w == "LLLRR" else "radius_order": "growth",
+                      "deep_reads": "first_returns"}
+            if w in direct:
+                checks["excluded"] = "growth"
+            for key, column in checks.items():
+                cid = w + "/" + key
+                self.assertEqual(self.claims[cid]["start"], "blank")
+                self.assertFalse(self.claims[cid]["assumptions"])
+                proof, = [r for r in self.evidence[cid] if r["commit"] == LOG_REV]
+                self.assertEqual(proof["declaration"], declarations[column])
+                self.assertEqual(proof["method"], "lean")
+                self.assertEqual(proof["repo"], "lcww1/turmite-lean")
+                self.assertEqual(proof["command"], "python3 -B studies/logarithmic/check.py")
+                self.assertEqual(proof["path"], "studies/logarithmic/" +
+                                 ("Ledger.lean" if column == "growth" else "ReturnLedger.lean"))
+        self.assertEqual(self.claims["LLLRR/radius_order"]["start"], "any valid finite seed, any pose")
+
+    def test_evidence_hashes(self):
+        hashes = {}
+        for group in self.evidence.values():
+            for row in group:
+                if row["commit"]:
+                    continue
+                path = ROOT / row["path"]
+                if path not in hashes:
+                    hashes[path] = sha256(path.read_bytes()).hexdigest()
+                self.assertEqual(row["sha256"], hashes[path], row["claim_id"])
 
     def test_overlap(self):
         self.assertEqual(self.claims.keys(), self.evidence.keys())

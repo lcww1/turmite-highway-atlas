@@ -15,6 +15,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data/coverage"
 EVIDENCE = DATA / "evidence"
 MIRROR = str.maketrans("LR", "RL")
+LOG_REV = "a2ec3f22dec2ddf660233f50b3d5594142f13136"
+LOG_FAMILY = "logarithmic radius (Lean)"
 SHORT_EXCLUSIONS = {
     "LLLRR": "logarithmic growth (Miller, reflected in Lean)",
     "LRLRRR": "column sweeper (external entrance + Lean)",
@@ -38,10 +40,27 @@ primary_phase2 primary_status primary_phase3 historical_depth frontier_depth mc_
 wide_windows""".split()
 
 
+def logarithmic():
+    """Exact copy of studies/logarithmic/theorems.csv at LOG_REV."""
+    path = DATA / "logarithmic.csv"
+    assert sha256(path.read_bytes()).hexdigest() == "b026d6ed886c511c168fd76d763a783c9f573b0d8305ce47f0936e28be510eef"
+    rows = {}
+    for row in records(path):
+        word = row["word"]
+        assert word not in rows and row["growth"] == "Audit.word_" + word
+        assert row["first_returns"] == "TurmiteLean.Highways.PairedCrossings.returns_" + word
+        rows[word] = row
+    assert len(rows) == 167
+    return rows
+
+
 def records(path):
     opener = gzip.open if path.suffix == ".gz" else open
     with opener(path, "rt", newline="") as stream:
         yield from csv.DictReader(stream)
+
+
+LOG_WORDS = logarithmic()
 
 
 def number(word):
@@ -81,6 +100,7 @@ def csv_text(fields, rows):
 
 def build():
     words = [literal(n) for n in range(1, 65536)]
+    assert LOG_WORDS.keys() == {w for w in words if re.fullmatch(r"(?:L{3,}RR)+L*", w)}
     assert len(set(words)) == 65535 and all(number(w) == n for n, w in enumerate(words, 1))
     atlas = {a["rule"]: a for a in records(ROOT / "data/highways.csv")}
     clocks = {a["rule"]: a for a in records(EVIDENCE / "search-clocks.csv")}
@@ -203,6 +223,12 @@ def build():
         if word in SHORT_EXCLUSIONS:
             assert not family and not proofs
             family = SHORT_EXCLUSIONS[word]
+        if word in LOG_WORDS:
+            assert not proofs and word not in rosters
+            # Keep the earlier even-run proof and the reflected LLLRR proof,
+            # including its two transfers by literal repetition.
+            if not family and primitive(word) != "LLLRR":
+                family = LOG_FAMILY
         if family:
             negative[word] = family
         root = primitive(word)
@@ -325,6 +351,9 @@ def products(rows):
     files["data/coverage/rules.csv"] = csv_text(FIELDS, rows)
     files["data/coverage/by-length.csv"] = csv_text(counts[0].keys(), counts)
     files["data/coverage/fields.js"] = "const coverageFields = " + json.dumps(FIELDS) + ";\nconst coverageLabels = " + json.dumps(LABELS) + ";\n"
+    files["data/coverage/fields.js"] += (
+        "const logarithmicWords = new Set(" + json.dumps(list(LOG_WORDS)) + ");\n"
+        "const logarithmicRevision = " + json.dumps(LOG_REV) + ";\n")
     def render_row(r):
         return "<tr><th scope=\"row\">" + str(r["length"]) + "</th>" + "".join(f"<td>{v:,}</td>" for k, v in r.items() if k != "length") + "</tr>"
     template = (ROOT / "tools/coverage-template.html").read_text()

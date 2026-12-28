@@ -4,7 +4,7 @@
 
 ## Progress on 28 December
 
-Six exclusions leave 151 open spellings and 147 primitive roots. The register retains all 157 IDs and updates each live claim. Select **Settled** on the website or filter the CSV on `current_status=excluded`. [Proof scopes](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html#short-exclusions)
+Nine exclusions leave 148 open spellings and 144 primitive roots. The register retains all 157 IDs and updates each live claim. Select **Settled** on the website or filter the CSV on `current_status=excluded`. [Proof scopes](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html#short-exclusions)
 
 ## Testing a cap of seven
 
@@ -71,6 +71,6 @@ The builder produces [short-rules.csv](short-rules.csv), [OPEN_PROBLEMS.md](../.
 
 The [register](short-rules.csv) includes lower bounds on the limsup of nonzero read ages and first-return radii, a lower bound on the ratio of period to maximum absolute drift component, and minimum axial and diagonal spans. They use the [nine-root table](../sweep/excursions.csv). A literal power inherits the root bounds by projection of colours. A finite lower bound may hold on a highway. A blank field means no numerical entry from this study.
 
-Join `return_claim_id` to [claims](../claims.csv) and [evidence](../evidence.csv). For the 12 open spellings in the calculator the keys are `age_limsup`, `return_radius_limsup`, `period_factor`, `axis_span` and `diagonal_span` after the word and slash. For [LLLRR](https://github.com/lcww1/turmite-lean/tree/9b4d631c229ab18913abc1131300162fc13b6da5/studies/lllrr) and four earlier exclusions `deep_reads` records the stronger unbounded conclusion proved in Lean.
+Join `return_claim_id` to [claims](../claims.csv) and [evidence](../evidence.csv). For the 12 open spellings in the calculator the keys are `age_limsup`, `return_radius_limsup`, `period_factor`, `axis_span` and `diagonal_span` after the word and slash. For [LLLRR](https://github.com/lcww1/turmite-lean/tree/9b4d631c229ab18913abc1131300162fc13b6da5/studies/lllrr) and seven other exclusions `deep_reads` records the stronger unbounded conclusion proved in Lean.
 
 The fields `window_radius5`, `window_radius6` and `window_radius7` give lengths of consecutive departure windows guaranteed to contain a nonzero first return meeting that radius threshold. They correspond to the claims `return_window_5`, `return_window_6` and `return_window_7`. The `kernel_radius` claim is the separate, smaller bound verified in Lean. The fields `period_min_mod0` and `period_min_mod2` record necessary minimum periods for the two even residue classes modulo four. See claims `period_mod_0`, `period_mod_2` and `unit_diagonal`. An empty field indicates no entry from this calculation.

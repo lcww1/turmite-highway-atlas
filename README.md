@@ -21,13 +21,13 @@ python3 tools/verify_two.py .
 ## Which rules are settled?
 
 <!-- coverage-summary -->
-As of 2026-12-28, the ledger answers the highway question for **13,103 of 65,535** L-first words of lengths 1–16. Every literal starts at the origin facing north on a blank lattice.
+As of 2026-12-28, the ledger answers the highway question for **13,205 of 65,535** L-first words of lengths 1–16. Every literal starts at the origin facing north on a blank lattice.
 
 | Outcome | Words | What the evidence establishes |
 |---|---:|---|
 | Highway | 9,316 | The head path eventually repeats with a fixed nonzero displacement. |
-| Highway excluded | 3,787 | A translating path is impossible. Other questions about growth can remain open. |
-| Finite evidence only | 52,432 | The reviewed searches leave the long-term outcome open. |
+| Highway excluded | 3,889 | A translating path is impossible. Other questions about growth can remain open. |
+| Finite evidence only | 52,330 | The reviewed searches leave the long-term outcome open. |
 | Report awaiting proof | 0 | A report alone cannot establish propagation. |
 
 The highway total includes 4,832 illustrated rules, 309 external certificates, 4,148 archived replays and 27 paths inherited by literal repetition. Each spelling counts once. The illustrated rules trace **901 drawings in 1,550 turn orders**. Within this catalogue 86 proved openings cover 3,158 spellings.
@@ -45,9 +45,11 @@ The highway total includes 4,832 illustrated rules, 309 external certificates, 4
 
 [Explore unresolved rules](https://lcww1.github.io/turmite-highway-atlas/open-problems.html) · [Problem statements](OPEN_PROBLEMS.md) · [Download the short-rule register](data/open-problems/short-rules.csv)
 
-The 18 December 2026 cohort began with 157 unresolved literal starts through eight letters. [Six exclusions](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html#short-exclusions) leave **151 open spellings and 147 primitive roots**. Each spelling has a permanent ID and a link to its current coverage record. The register also tracks open questions about growth, reachability and least periods.
+The 18 December 2026 cohort began with 157 unresolved literal starts through eight letters. [Nine exclusions](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html#short-exclusions) leave **148 open spellings and 144 primitive roots**. Each spelling has a permanent ID and a link to its current coverage record. The register also tracks open questions about growth, reachability and least periods.
 
 [Induction for LRL](https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven) forces a nonzero return of radius at least seven in every 3,636,021 moves. If seven were an eventual upper bound, the path would need at least 82 moves per column of net drift. At least 16 active sites are required at each distant last entrance. [At most six useful writes per column can last five or more crossings](https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven/renewal/upper). Every adjacent pair of gaps must use a write lasting one or two crossings. If the stock stays at 16, [at least 59 replacements per 13 columns must last only one or two crossings](https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven/renewal/upper/short) on average. [Check a candidate period](https://lcww1.github.io/turmite-highway-atlas/open-problems.html?bound=LRL#short-bounds) or see the [Lean supply argument](https://github.com/lcww1/turmite-lean/tree/c04afa13fc5f8e907878cbaa4b2f49c402aeba80/studies/radius-induction).
+
+[Logarithmic growth and first returns](https://github.com/lcww1/turmite-lean/tree/a2ec3f22dec2ddf660233f50b3d5594142f13136/studies/logarithmic) covers [167 exact spellings](data/coverage/logarithmic.csv) from blank. The new short decisions are **LLLLLRR**, **LLLLRRL** and **LLLRRLL** in OP-01. These leave the four named five-letter phases in OP-08 open. The earlier finite-seed theorem for LLLRR retains its wider scope.
 
 [First returns and memory](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#OP-08) records unbounded ages for four expanding walks and now for [LLLRR](https://github.com/lcww1/turmite-lean/tree/9b4d631c229ab18913abc1131300162fc13b6da5/studies/lllrr). Josh Miller’s [RRRLL proof](https://github.com/josh150/rrrll-finite-starts/tree/281f753996d91165139c4d9750fe4defdf0fe660) gives logarithmic growth after reflection. The new Lean bridge settles both the highway and first-return questions for LLLRR. Eight open roots have fixed lower bounds at arbitrarily late times. [Explore a trip](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/) or [check the proofs](https://github.com/lcww1/turmite-lean/tree/ab58e739d766bbda5ca7f40041e936fc698af038/studies/return-excursions).
 

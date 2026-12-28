@@ -116,9 +116,9 @@ class AtlasPages(unittest.TestCase):
         self.jump(28)
         self.check_page(28, 1366)
         self.page.locator("#status").select_option("finite")
-        self.check_page(1, 1081)
-        self.jump(1081)
-        expect(self.page.locator("#results li")).to_have_count(4)
+        self.check_page(1, 1080)
+        self.jump(1080)
+        expect(self.page.locator("#results li")).to_have_count(8)
         self.page.locator("#status").select_option("report")
         expect(self.forms.first).to_be_hidden()
         self.page.locator("#status").select_option("")
@@ -138,12 +138,12 @@ class AtlasPages(unittest.TestCase):
         expect(self.page.locator("tbody tr:visible")).to_have_count(10)
         self.page.locator("#clear").click()
         self.page.locator("#state").select_option("settled")
-        expect(self.page.locator("tbody tr:visible")).to_have_count(6)
+        expect(self.page.locator("tbody tr:visible")).to_have_count(9)
         expect(self.page.locator("#LLLRR")).to_contain_text("Excluded")
         expect(self.page.locator("#LRLRRR")).to_contain_text("Excluded")
         self.page.locator("#state").select_option("open")
         self.jump(7)
-        expect(self.page.locator("tbody tr:visible")).to_have_count(7)
+        expect(self.page.locator("tbody tr:visible")).to_have_count(4)
         self.page.locator("#clear").click()
         self.page.locator("#spelling").select_option("repeat")
         self.check_page(1, 1)
@@ -163,6 +163,20 @@ class AtlasPages(unittest.TestCase):
         expect(self.page.locator("#LRLRLRRL")).to_be_visible()
         self.page.locator("#LRLRLRRL th a").click()
         expect(self.page.locator("#record h3")).to_have_text("LRLRLRRL")
+
+    def test_logarithmic(self):
+        for w in ("LLLLLRR", "LLLLRRL", "LLLRRLL", "LLLRRL"):
+            self.load("coverage.html#" + w)
+            record = self.page.locator("#record")
+            expect(record).to_contain_text("Proved non-highway")
+            expect(record).to_contain_text("Θ(log T)")
+            expect(record).to_contain_text("first returns")
+            if w == "LLLRRL":
+                expect(record).to_contain_text("Even cyclic runs")
+            else:
+                expect(record.locator(f'a[href="open-problems.html#{w}"]')).to_have_count(1)
+        self.load("coverage.html#LLRRL")
+        expect(self.page.locator("#record")).not_to_contain_text("167 blank starts")
 
     def test_mirror(self):
         for k in (1, 2, 3):

@@ -25,7 +25,7 @@ function loadLength(length) {
     if (!loading.has(length)) {
         const pending = new Promise((resolve, reject) => {
             const script = document.createElement("script");
-            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=frontier838";
+            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=log167";
             script.onload = () => groups.has(length) ? resolve(groups.get(length)) : reject(Error("Missing rule table"));
             script.onerror = () => reject(Error("The rule table could not be loaded."));
             document.head.append(script);
@@ -96,7 +96,9 @@ function renderRecord(r) {
     }
     const shortProof = {LLLRR: "mirror", LRLRRR: "sweeper", LLLLLRLL: "squares", LLLLRLLL: "squares",
         LRRRLLLR: "squares", LLRRLRLL: "west"}[r.proof_basis];
-    if ((r.status === "finite" || shortProof) && r.rule.length <= 8)
+    const logProof = logarithmicWords.has(r.rule);
+    const logExclusion = r.exclusion === "logarithmic radius (Lean)";
+    if ((r.status === "finite" || shortProof || logExclusion) && r.rule.length <= 8)
         cite(link("open-problems.html#" + r.rule, "Find this spelling in the short-rule register"));
     if (["LRL","LRR","LRLL","LRRR","LRLLRL","LRRLRR","LRLLLRLL","LRRRLRRR",
         "LLRRL","LLRRR","LRRLL","LRRRL"].includes(r.rule))
@@ -146,6 +148,12 @@ function renderRecord(r) {
     if (r.historical_report_line) cite(coverageRefs.history[r.historical_report_line] + ". ",
         link(evidencePath + "historical-reports.csv", "Retained detector log digest"));
     if (r.exclusion) {
+        if (logProof) {
+            const study = "https://github.com/lcww1/turmite-lean/tree/" + logarithmicRevision + "/studies/logarithmic";
+            cite(link(study, "Lean proofs for 167 blank starts"),
+                 " · Θ(log T) maximum distance and arbitrarily long and wide first returns. ",
+                 link("coverage-notes.html#paired-crossings", "Scope and credits"));
+        }
         if (shortProof) {
             const root = "https://github.com/lcww1/turmite-lean/tree/daa78c05a96bcf2d696c5e1974a9f35bafd7d0d2/studies/short-exclusions/";
             if (shortProof === "mirror") {
@@ -161,7 +169,8 @@ function renderRecord(r) {
                     link(root + shortProof, "Lean continuation assuming that entrance"));
             else cite(link(root + shortProof, "Lean proof from blank for " + r.proof_basis));
             if (r.rule !== r.proof_basis) cite("Exact repetition preserves the path of ", link("#" + r.proof_basis, r.proof_basis), ".");
-        } else if (r.exclusion === "four-cell square") cite("Every departure turns left. The head circles four cells forever.");
+        } else if (logExclusion) cite("Logarithmic growth rules out every nonzero translating tail.");
+        else if (r.exclusion === "four-cell square") cite("Every departure turns left. The head circles four cells forever.");
         else if (r.exclusion === "even cyclic runs") cite("Even cyclic runs force arbitrarily late returns to the starting cell. ",
             link("https://arxiv.org/html/math/9501233", "Gale, Propp, Sutherland and Troubetzkoy, §§4–5"));
         else if (r.exclusion === "expanding triangle (Lean)" || r.exclusion === "expanding path (integer schedule)") {

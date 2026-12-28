@@ -7,7 +7,7 @@ import json
 import re
 
 from atlas_navigation import ROOT, mast, foot
-from build_coverage import primitive, csv_text
+from build_coverage import primitive, csv_text, LOG_WORDS
 from coverage_summary import POSITIVE, read
 from excursions import CAP_KEYS, conditional, EXPANDING, bounds as excursion_bounds
 from page_jump import insert_controls
@@ -94,7 +94,7 @@ def short_rules():
             window_radius7=3636021 if root=="LRL" else "",
             period_min_mod0=2*int(bound["period_factor"]) if root in ("LRL","LRLL") else "",
             period_min_mod2=3*int(bound["period_factor"]) if root in ("LRL","LRLL") else "",
-            return_claim_id=f"{w}/deep_reads" if w in (*EXPANDING, "LLLRR") else (f"{w}/age_limsup" if bound else "")))
+            return_claim_id=f"{w}/deep_reads" if w in EXPANDING or w in LOG_WORDS else (f"{w}/age_limsup" if bound else "")))
     return result, Counter(r["status"] for r in live.values())
 
 
@@ -122,6 +122,9 @@ def row_html(r):
         if w == "LLLRR":
             ref = "Unbounded first returns"
         link = f'<a href="#short-bounds" data-bound="{w}">{ref}</a>'
+        further = link if further == "—" else further + "<br>" + link
+    elif w in LOG_WORDS:
+        link = '<a href="coverage-notes.html#paired-crossings">Unbounded first returns</a>'
         further = link if further == "—" else further + "<br>" + link
     resolved = r["current_status"] not in ("finite", "report")
     state = "" if not resolved else ("Excluded" if r["current_status"] == "excluded" else "Highway")

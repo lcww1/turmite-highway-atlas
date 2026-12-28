@@ -11,7 +11,7 @@ from pathlib import Path
 from compact_periods import LONG, trace_link
 from coverage_summary import ROOT, read, block
 
-from build_coverage import SHORT_EXCLUSIONS
+from build_coverage import SHORT_EXCLUSIONS, LOG_WORDS, LOG_REV, LOG_FAMILY
 from short_bounds import add_claims, WORDS
 from excursions import add_excursions
 
@@ -186,13 +186,34 @@ def mirror_evidence(c, cid, theorem, scope, upstream):
            scope, "studies/lllrr/axioms.txt", "python3 -B studies/lllrr/check.py")
 
 
+def log_proof(c, cid, w, returns=False):
+    folder = "studies/logarithmic/"
+    c.lean(cid, LOG_REV, folder + ("ReturnLedger.lean" if returns else "Ledger.lean"),
+           LOG_WORDS[w]["first_returns" if returns else "growth"],
+           "arbitrarily late, outside every finite set" if returns else "literal from blank, north",
+           folder + ("return-axioms.txt" if returns else "axioms.txt"), "python3 -B " + folder + "check.py")
+
+
+def log_claims(c, w):
+    # The reflection result for LLLRR already states a stronger finite-seed
+    # radius bound and the same blank return claim. Keep both original IDs.
+    key = "blank_radius_order" if w == "LLLRR" else "radius_order"
+    growth = c.add(w, key, "Theta(log T)", "maximum coordinate distance through T")
+    deep = w + "/deep_reads" if w == "LLLRR" else c.add(
+        w, "deep_reads", "unbounded", "ages and radii of nonzero first returns")
+    log_proof(c, growth, w)
+    log_proof(c, deep, w, returns=True)
+
+
 def exclusions(c, row, cid, roster, extras):
     w, basis = row["rule"], row["proof_basis"]
     family = row["exclusion"]
     if w != basis:
         c.cite(cid, "repetition", "same path", "coverage-notes.html", basis=basis + "/excluded")
         return
-    if family == "four-cell square":
+    if family == LOG_FAMILY:
+        log_proof(c, cid, w)
+    elif family == "four-cell square":
         c.cite(cid, "elementary", "all turns left", "coverage-notes.html")
     elif family == "even cyclic runs":
         c.cite(cid, "paired-returns", "cyclic even runs", "coverage-notes.html",
@@ -501,6 +522,8 @@ def products():
             cid = c.add(w, "excluded", r["exclusion"], "no translated tail",
                         "External blank entrance at move 12676478447" if r["proof_basis"] == "LRLRRR" else "")
             exclusions(c, r, cid, roster, extras)
+            if w in LOG_WORDS:
+                log_claims(c, w)
         else:
             cid = c.add(w, "highway", " ".join(r[k] for k in ("period", "dx", "dy")), "period dx dy")
             if status == "atlas":

@@ -69,6 +69,15 @@ class RegisterTests(unittest.TestCase):
         self.assertEqual(self.lookup["LRLRLRRL"]["followup_outcome"], "site limit")
         self.assertEqual(self.lookup["LRLRLRRL"]["followup_moves"], "7967981613824")
 
+    def test_logarithmic(self):
+        remaining = [r for r in self.words if r["current_status"] in ("finite", "report")]
+        self.assertEqual(len(remaining), 148)
+        self.assertEqual(len({r["primitive_root"] for r in remaining}), 144)
+        for w in ("LLLLLRR", "LLLLRRL", "LLLRRLL"):
+            row = self.lookup[w]
+            self.assertEqual((row["baseline_status"], row["current_status"]), ("finite", "excluded"))
+            self.assertEqual(row["return_claim_id"], w + "/deep_reads")
+
     def test_lllrr_only(self):
         row = self.lookup["LLLRR"]
         self.assertEqual(row["current_status"], "excluded")
@@ -94,7 +103,7 @@ class RegisterTests(unittest.TestCase):
     def test_first_returns(self):
         claims = {r["claim_id"]:r for r in read("data/claims.csv")}
         rows = [r for r in self.words if r["return_claim_id"]]
-        self.assertEqual(len(rows),17)
+        self.assertEqual(len(rows),20)
         for r in rows:
             self.assertIn(r["return_claim_id"],claims)
             if r["current_status"] == "excluded":

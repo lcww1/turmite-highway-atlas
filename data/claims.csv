@@ -54,6 +54,7 @@ LLLRR/excluded,LLLRR,blank,excluded,no translated tail,"logarithmic growth (Mill
 LLLRR/deep_reads,LLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRR/radius_order,LLLRR,"any valid finite seed, any pose",radius_order,maximum coordinate distance through T,Theta(log T),
 LLLRR/recurring_site,LLLRR,"any valid finite seed, any pose",recurring_site,some fixed site is visited arbitrarily late,exists,
+LLLRR/blank_radius_order,LLLRR,blank,blank_radius_order,maximum coordinate distance through T,Theta(log T),
 LRRLL/inventory,LRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRR/inventory,LRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRLL/excluded,LLRLL,blank,excluded,no translated tail,east square,
@@ -81,6 +82,8 @@ LLRLLR/read_onset,LLRLLR,blank,read_onset,equals,55,
 LRLRRL/inventory,LRLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLR/inventory,LRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LLLRRL/excluded,LLLRRL,blank,excluded,no translated tail,even cyclic runs,
+LLLRRL/radius_order,LLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRL/deep_reads,LLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLR/inventory,LLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRL/inventory,LRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLR/highway,LRLRLR,blank,highway,period dx dy,104 2 -2,
@@ -102,6 +105,8 @@ LLLLRL/path_onset,LLLLRL,blank,path_onset,equals,178739152,
 LLLLRL/pose_onset,LLLLRL,blank,pose_onset,equals,178739153,
 LLLLRL/read_onset,LLLLRL,blank,read_onset,equals,178739556,
 LLLLRR/excluded,LLLLRR,blank,excluded,no translated tail,even cyclic runs,
+LLLLRR/radius_order,LLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRR/deep_reads,LLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRLL/inventory,LRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRR/inventory,LRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLL/excluded,LLRRLL,blank,excluded,no translated tail,even cyclic runs,
@@ -156,7 +161,9 @@ LRLLRRL/path_onset,LRLLRRL,blank,path_onset,equals,192626,
 LRLLRRL/pose_onset,LRLLRRL,blank,pose_onset,equals,192627,
 LRLLRRL/read_onset,LRLLRRL,blank,read_onset,equals,192632,
 LRRRLLR/inventory,LRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRL/inventory,LLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRL/excluded,LLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRL/radius_order,LLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRL/deep_reads,LLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLR/inventory,LLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRL/inventory,LRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLR/inventory,LRLLRLR,blank,inventory,recorded,finite,reviewed searches only
@@ -193,7 +200,9 @@ LLLLLRL/least_period,LLLLLRL,blank,least_period,equals,340,
 LLLLLRL/path_onset,LLLLLRL,blank,path_onset,equals,2380778934,
 LLLLLRL/pose_onset,LLLLLRL,blank,pose_onset,equals,2380778935,
 LLLLLRL/read_onset,LLLLLRL,blank,read_onset,equals,2380779256,
-LLLLLRR/inventory,LLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRR/excluded,LLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLRR/radius_order,LLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRR/deep_reads,LLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRLL/inventory,LRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRR/excluded,LRLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRLL/highway,LLRRRLL,blank,highway,period dx dy,120 -2 -2,
@@ -208,7 +217,9 @@ LLRLLRR/pose_onset,LLRLLRR,blank,pose_onset,equals,39,
 LLRLLRR/read_onset,LLRLLRR,blank,read_onset,equals,55,
 LRLRRLL/inventory,LRLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRR/inventory,LRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLL/inventory,LLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLL/excluded,LLLRRLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLL/radius_order,LLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLL/deep_reads,LLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRR/inventory,LLLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLL/inventory,LRRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRR/inventory,LRLRLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -301,6 +312,8 @@ LLRRRLLR/inventory,LLRRRLLR,blank,inventory,recorded,finite,reviewed searches on
 LRLLLRRL/excluded,LRLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLR/excluded,LRRRRLLR,blank,excluded,no translated tail,expanding square (strip induction),
 LLLLLRRL/excluded,LLLLLRRL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLRRL/radius_order,LLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRL/deep_reads,LLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLRLR/inventory,LLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRL/inventory,LRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLR/inventory,LRLLLRLR,blank,inventory,recorded,finite,reviewed searches only
@@ -366,6 +379,8 @@ LLLLLLRL/path_onset,LLLLLLRL,blank,path_onset,equals,5731780243,
 LLLLLLRL/pose_onset,LLLLLLRL,blank,pose_onset,equals,5731780244,
 LLLLLLRL/read_onset,LLLLLLRL,blank,read_onset,equals,5731780413,
 LLLLLLRR/excluded,LLLLLLRR,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLRR/radius_order,LLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLRR/deep_reads,LLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRRLL/inventory,LRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRR/excluded,LRLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLL/excluded,LLRRRRLL,blank,excluded,no translated tail,even cyclic runs,
@@ -389,6 +404,8 @@ LLRRLLRR/excluded,LLRRLLRR,blank,excluded,no translated tail,even cyclic runs,
 LRLLRRLL/inventory,LRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRR/inventory,LRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRRLL/excluded,LLLLRRLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLRRLL/radius_order,LLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLL/deep_reads,LLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRR/highway,LLLLRLRR,blank,highway,period dx dy,996 -4 4,
 LLLLRLRR/least_period,LLLLRLRR,blank,least_period,equals,996,
 LLLLRLRR/path_onset,LLLLRLRR,blank,path_onset,equals,607738416,
@@ -445,6 +462,8 @@ LLRLLRRR/read_onset,LLRLLRRR,blank,read_onset,equals,55,
 LRLRRLLL/inventory,LRLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRR/inventory,LRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRRLLL/excluded,LLLRRLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLRRLLL/radius_order,LLLRRLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLL/deep_reads,LLLRRLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRR/inventory,LLLRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLL/inventory,LRRLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRR/inventory,LRLRLRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -552,7 +571,9 @@ LLRLLLRRL/read_onset,LLRLLLRRL,blank,read_onset,equals,1535478708,
 LLRRRRLLR/inventory,LLRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRL/excluded,LRLLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLR/inventory,LRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRL/inventory,LLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRL/excluded,LLLLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLRRL/radius_order,LLLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLRRL/deep_reads,LLLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLRLR/inventory,LLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRL/inventory,LRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLR/excluded,LRLLLLRLR,blank,excluded,no translated tail,clockwise square,
@@ -649,7 +670,9 @@ LLLLLLLRL/least_period,LLLLLLLRL,blank,least_period,equals,452,
 LLLLLLLRL/path_onset,LLLLLLLRL,blank,path_onset,equals,756289068,
 LLLLLLLRL/pose_onset,LLLLLLLRL,blank,pose_onset,equals,756289069,
 LLLLLLLRL/read_onset,LLLLLLLRL,blank,read_onset,equals,756289256,
-LLLLLLLRR/inventory,LLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRR/excluded,LLLLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLRR/radius_order,LLLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLRR/deep_reads,LLLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRRRLL/inventory,LRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRR/excluded,LRLLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLL/inventory,LLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -688,7 +711,9 @@ LLRLLRRLL/read_onset,LLRLLRRLL,blank,read_onset,equals,55,
 LLRRRLLRR/inventory,LLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLL/excluded,LRLLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRR/inventory,LRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLL/inventory,LLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLL/excluded,LLLLLRRLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLRRLL/radius_order,LLLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLL/deep_reads,LLLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLRLRR/highway,LLLLLRLRR,blank,highway,period dx dy,216 -2 2,
 LLLLLRLRR/least_period,LLLLLRLRR,blank,least_period,equals,216,
 LLLLLRLRR/path_onset,LLLLLRLRR,blank,path_onset,equals,348668,
@@ -748,7 +773,9 @@ LLRLRRLLL/excluded,LLRLRRLLL,blank,excluded,no translated tail,expanding triangl
 LLRRLLRRR/inventory,LLRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLL/inventory,LRLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRR/inventory,LRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLL/inventory,LLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLL/excluded,LLLLRRLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLL/radius_order,LLLLRRLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLL/deep_reads,LLLLRRLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRR/inventory,LLLLRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLL/inventory,LRRRLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRR/inventory,LRLLRLRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -780,7 +807,9 @@ LLRLLRRRR/pose_onset,LLRLLRRRR,blank,pose_onset,equals,39,
 LLRLLRRRR/read_onset,LLRLLRRRR,blank,read_onset,equals,55,
 LRLRRLLLL/inventory,LRLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRR/inventory,LRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLL/inventory,LLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLL/excluded,LLLRRLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLL/radius_order,LLLRRLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLL/deep_reads,LLLRRLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRR/inventory,LLLRLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLL/inventory,LRRLRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRR/inventory,LRLRLRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -981,6 +1010,8 @@ LLRRRRRLLR/inventory,LLRRRRRLLR,blank,inventory,recorded,finite,reviewed searche
 LRLLLLLRRL/excluded,LRLLLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLR/inventory,LRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRRL/excluded,LLLLLLLRRL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLRRL/radius_order,LLLLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLRRL/deep_reads,LLLLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLRLR/inventory,LLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRL/inventory,LRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLR/excluded,LRLLLLLRLR,blank,excluded,no translated tail,clockwise square,
@@ -1142,6 +1173,8 @@ LLLLLLLLRL/path_onset,LLLLLLLLRL,blank,path_onset,equals,2129849669,
 LLLLLLLLRL/pose_onset,LLLLLLLLRL,blank,pose_onset,equals,2129849670,
 LLLLLLLLRL/read_onset,LLLLLLLLRL,blank,read_onset,equals,2129849732,
 LLLLLLLLRR/excluded,LLLLLLLLRR,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLLRR/radius_order,LLLLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLRR/deep_reads,LLLLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRRRRLL/inventory,LRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRR/excluded,LRLLLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRLL/excluded,LLRRRRRRLL,blank,excluded,no translated tail,even cyclic runs,
@@ -1166,6 +1199,8 @@ LRLRLRRRLL/inventory,LRLRLRRRLL,blank,inventory,recorded,finite,reviewed searche
 LRRLRLLLRR/inventory,LRRLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRLL/inventory,LLLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LLLRRLLLRR/excluded,LLLRRLLLRR,blank,excluded,no translated tail,"logarithmic growth (Miller, reflected in Lean)",
+LLLRRLLLRR/radius_order,LLLRRLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLRR/deep_reads,LLLRRLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRLLRRRLL/inventory,LRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLRR/highway,LRLRRLLLRR,blank,highway,period dx dy,288 4 4,
 LLRLLRRRLL/highway,LLRLLRRRLL,blank,highway,period dx dy,18 -1 -1,
@@ -1217,6 +1252,8 @@ LLRRRRLLRR/excluded,LLRRRRLLRR,blank,excluded,no translated tail,even cyclic run
 LRLLLLRRLL/excluded,LRLLLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRR/inventory,LRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRRLL/excluded,LLLLLLRRLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLRRLL/radius_order,LLLLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLRRLL/deep_reads,LLLLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLRLRR/highway,LLLLLLRLRR,blank,highway,period dx dy,544 2 -2,
 LLLLLLRLRR/least_period,LLLLLLRLRR,blank,least_period,equals,544,
 LLLLLLRLRR/path_onset,LLLLLLRLRR,blank,path_onset,equals,333086651,
@@ -1345,6 +1382,8 @@ LLRRRLLRRR/inventory,LLRRRLLRRR,blank,inventory,recorded,finite,reviewed searche
 LRLLLRRLLL/excluded,LRLLLRRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRR/inventory,LRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRRLLL/excluded,LLLLLRRLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLRRLLL/radius_order,LLLLLRRLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLL/deep_reads,LLLLLRRLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLRLRRR/inventory,LLLLLRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLL/inventory,LRRRRLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRR/inventory,LRLLLRLRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -1405,6 +1444,8 @@ LLRRLLRRRR/excluded,LLRRLLRRRR,blank,excluded,no translated tail,even cyclic run
 LRLLRRLLLL/inventory,LRLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRR/inventory,LRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRRLLLL/excluded,LLLLRRLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLRRLLLL/radius_order,LLLLRRLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLL/deep_reads,LLLLRRLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRR/inventory,LLLLRLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLL/inventory,LRRRLRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRR/inventory,LRLLRLRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -1441,6 +1482,8 @@ LLRLLRRRRR/read_onset,LLRLLRRRRR,blank,read_onset,equals,55,
 LRLRRLLLLL/inventory,LRLRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRR/inventory,LRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRRLLLLL/excluded,LLLRRLLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLRRLLLLL/radius_order,LLLRRLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLL/deep_reads,LLLRRLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRR/highway,LLLRLRRRRR,blank,highway,period dx dy,416 -2 2,
 LRRLRLLLLL/inventory,LRRLRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRR/inventory,LRLRLRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -1756,7 +1799,9 @@ LLRLLRRRLLR/pose_onset,LLRLLRRRLLR,blank,pose_onset,equals,39,
 LLRLLRRRLLR/read_onset,LLRLLRRRLLR,blank,read_onset,equals,55,
 LRLRRLLLRRL/highway,LRLRRLLLRRL,blank,highway,period dx dy,116 -2 2,
 LRRLLRRRLLR/inventory,LRRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLRRL/inventory,LLLRRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLRRL/excluded,LLLRRLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLRRL/radius_order,LLLRRLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLRRL/deep_reads,LLLRRLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRLLR/inventory,LLLRLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLRRL/inventory,LRRLRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRLLR/highway,LRLRLRRRLLR,blank,highway,period dx dy,490 3 5,
@@ -1780,7 +1825,9 @@ LLRLLLLLRRL/excluded,LLRLLLLLRRL,blank,excluded,no translated tail,east square,
 LLRRRRRRLLR/inventory,LLRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRL/excluded,LRLLLLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLR/inventory,LRRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRL/inventory,LLLLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRL/excluded,LLLLLLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLLRRL/radius_order,LLLLLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLRRL/deep_reads,LLLLLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLRLR/inventory,LLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRLRL/inventory,LRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLR/excluded,LRLLLLLLRLR,blank,excluded,no translated tail,clockwise square,
@@ -2129,7 +2176,9 @@ LLLLLLLLLRL/least_period,LLLLLLLLLRL,blank,least_period,equals,564,
 LLLLLLLLLRL/path_onset,LLLLLLLLLRL,blank,path_onset,equals,51904606,
 LLLLLLLLLRL/pose_onset,LLLLLLLLLRL,blank,pose_onset,equals,51904607,
 LLLLLLLLLRL/read_onset,LLLLLLLLLRL,blank,read_onset,equals,51904897,
-LLLLLLLLLRR/inventory,LLLLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRR/excluded,LLLLLLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLLLRR/radius_order,LLLLLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLRR/deep_reads,LLLLLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRRRRRLL/inventory,LRRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRR/excluded,LRLLLLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRLL/inventory,LLRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -2157,7 +2206,9 @@ LLRLRLLLLRR/inventory,LLRLRLLLLRR,blank,inventory,recorded,finite,reviewed searc
 LRLRLRRRRLL/inventory,LRLRLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLRR/inventory,LRRLRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRRLL/inventory,LLLRLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLRR/inventory,LLLRRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLRR/excluded,LLLRRLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLLRR/radius_order,LLLRRLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLRR/deep_reads,LLLRRLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRLLRRRRLL/inventory,LRRLLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLLRR/highway,LRLRRLLLLRR,blank,highway,period dx dy,172 2 -2,
 LLRLLRRRRLL/highway,LLRLLRRRRLL,blank,highway,period dx dy,18 -1 -1,
@@ -2189,7 +2240,9 @@ LLRRLRLLLRR/highway,LLRRLRLLLRR,blank,highway,period dx dy,42 -1 -1,
 LRLLRLRRRLL/inventory,LRLLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLRR/inventory,LRRRLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRLRRRLL/inventory,LLLLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLRR/inventory,LLLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLRR/excluded,LLLLRRLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLLRR/radius_order,LLLLRRLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLRR/deep_reads,LLLLRRLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRLLRRRLL/inventory,LRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLRR/inventory,LRLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLLRRRLL/inventory,LLRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -2292,7 +2345,9 @@ LLRLLLLRRLL/excluded,LLRLLLLRRLL,blank,excluded,no translated tail,east square,
 LLRRRRRLLRR/inventory,LLRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLL/excluded,LRLLLLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRR/inventory,LRRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLL/inventory,LLLLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLL/excluded,LLLLLLLRRLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLRRLL/radius_order,LLLLLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLRRLL/deep_reads,LLLLLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLRLRR/inventory,LLLLLLLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRLL/inventory,LRRRRRRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRR/excluded,LRLLLLLRLRR,blank,excluded,no translated tail,clockwise square,
@@ -2536,7 +2591,9 @@ LLRLLLRRLLL/inventory,LLRLLLRRLLL,blank,inventory,recorded,finite,reviewed searc
 LLRRRRLLRRR/inventory,LLRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLL/excluded,LRLLLLRRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRRR/inventory,LRRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLL/inventory,LLLLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLL/excluded,LLLLLLRRLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLRRLLL/radius_order,LLLLLLRRLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLRRLLL/deep_reads,LLLLLLRRLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLRLRRR/inventory,LLLLLLRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLL/inventory,LRRRRRLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRRR/inventory,LRLLLLRLRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -2656,7 +2713,9 @@ LLRLLRRLLLL/read_onset,LLRLLRRLLLL,blank,read_onset,equals,55,
 LLRRRLLRRRR/inventory,LLRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLL/excluded,LRLLLRRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRR/inventory,LRRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLL/inventory,LLLLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLL/excluded,LLLLLRRLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLRRLLLL/radius_order,LLLLLRRLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLL/deep_reads,LLLLLRRLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLRLRRRR/inventory,LLLLLRLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLL/inventory,LRRRRLRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRR/inventory,LRLLLRLRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -2712,7 +2771,9 @@ LLRLRRLLLLL/excluded,LLRLRRLLLLL,blank,excluded,no translated tail,expanding pat
 LLRRLLRRRRR/inventory,LLRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLL/inventory,LRLLRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRR/inventory,LRRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLL/inventory,LLLLRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLL/excluded,LLLLRRLLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLLLL/radius_order,LLLLRRLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLL/deep_reads,LLLLRRLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRRR/inventory,LLLLRLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLL/inventory,LRRRLRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRR/inventory,LRLLRLRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -2744,7 +2805,9 @@ LLRLLRRRRRR/pose_onset,LLRLLRRRRRR,blank,pose_onset,equals,39,
 LLRLLRRRRRR/read_onset,LLRLLRRRRRR,blank,read_onset,equals,55,
 LRLRRLLLLLL/inventory,LRLRRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRR/inventory,LRRLLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLL/inventory,LLLRRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLL/excluded,LLLRRLLLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLLLL/radius_order,LLLRRLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLL/deep_reads,LLLRRLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRRR/inventory,LLLRLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLL/inventory,LRRLRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRR/inventory,LRLRLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -3344,7 +3407,9 @@ LLRLRRLLLRRL/highway,LLRLRRLLLRRL,blank,highway,period dx dy,196 2 2,
 LLRRLLRRRLLR/inventory,LLRRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLRRL/inventory,LRLLRRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRLLR/inventory,LRRRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLRRL/inventory,LLLLRRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLRRL/excluded,LLLLRRLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLLRRL/radius_order,LLLLRRLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLRRL/deep_reads,LLLLRRLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRLLR/inventory,LLLLRLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLRRL/inventory,LRRRLRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRLLR/inventory,LRLLRLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -3377,6 +3442,8 @@ LLRLLRRRRLLR/read_onset,LLRLLRRRRLLR,blank,read_onset,equals,55,
 LRLRRLLLLRRL/inventory,LRLRRLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRLLR/inventory,LRRLLRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LLLRRLLLLRRL/excluded,LLLRRLLLLRRL,blank,excluded,no translated tail,even cyclic runs,
+LLLRRLLLLRRL/radius_order,LLLRRLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLRRL/deep_reads,LLLRRLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRLLR/inventory,LLLRLRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLRRL/inventory,LRRLRLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRLLR/inventory,LRLRLRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -3405,6 +3472,8 @@ LLRRRRRRRLLR/inventory,LLRRRRRRRLLR,blank,inventory,recorded,finite,reviewed sea
 LRLLLLLLLRRL/excluded,LRLLLLLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLLR/inventory,LRRRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLRRL/excluded,LLLLLLLLLRRL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLLLRRL/radius_order,LLLLLLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLRRL/deep_reads,LLLLLLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLRLR/inventory,LLLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRLRL/inventory,LRRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLR/excluded,LRLLLLLLLRLR,blank,excluded,no translated tail,clockwise square,
@@ -4050,6 +4119,8 @@ LLLLLLLLLLRL/path_onset,LLLLLLLLLLRL,blank,path_onset,equals,820662500,
 LLLLLLLLLLRL/pose_onset,LLLLLLLLLLRL,blank,pose_onset,equals,820662501,
 LLLLLLLLLLRL/read_onset,LLLLLLLLLLRL,blank,read_onset,equals,820662518,
 LLLLLLLLLLRR/excluded,LLLLLLLLLLRR,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLLLLRR/radius_order,LLLLLLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLLRR/deep_reads,LLLLLLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRRRRRRLL/inventory,LRRRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRR/excluded,LRLLLLLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRLL/excluded,LLRRRRRRRRLL,blank,excluded,no translated tail,even cyclic runs,
@@ -4073,7 +4144,9 @@ LLRLRLLLLLRR/inventory,LLRLRLLLLLRR,blank,inventory,recorded,finite,reviewed sea
 LRLRLRRRRRLL/inventory,LRLRLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLRR/inventory,LRRLRLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRRRLL/inventory,LLLRLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLRR/inventory,LLLRRLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLRR/excluded,LLLRRLLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLLLRR/radius_order,LLLRRLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLRR/deep_reads,LLLRRLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRLLRRRRRLL/inventory,LRRLLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLLLRR/inventory,LRLRRLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRLLRRRRRLL/highway,LLRLLRRRRRLL,blank,highway,period dx dy,18 -1 -1,
@@ -4110,6 +4183,8 @@ LRLLRLRRRRLL/inventory,LRLLRLRRRRLL,blank,inventory,recorded,finite,reviewed sea
 LRRRLRLLLLRR/inventory,LRRRLRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRLRRRRLL/inventory,LLLLRLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LLLLRRLLLLRR/excluded,LLLLRRLLLLRR,blank,excluded,no translated tail,even cyclic runs,
+LLLLRRLLLLRR/radius_order,LLLLRRLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLRR/deep_reads,LLLLRRLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRLLRRRRLL/inventory,LRRRLLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLRR/inventory,LRLLRRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLLRRRRLL/excluded,LLRRLLRRRRLL,blank,excluded,no translated tail,even cyclic runs,
@@ -4161,7 +4236,9 @@ LLRRRLRLLLRR/inventory,LLRRRLRLLLRR,blank,inventory,recorded,finite,reviewed sea
 LRLLLRLRRRLL/excluded,LRLLLRLRRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLRLLLRR/inventory,LRRRRLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRRRLL/inventory,LLLLLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLRR/inventory,LLLLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLRR/excluded,LLLLLRRLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLRRLLLRR/radius_order,LLLLLRRLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLRR/deep_reads,LLLLLRRLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRLLRRRLL/inventory,LRRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLRR/excluded,LRLLLRRLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRLLRRRLL/inventory,LLRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -4324,7 +4401,9 @@ LLRLLRRRLLRR/pose_onset,LLRLLRRRLLRR,blank,pose_onset,equals,39,
 LLRLLRRRLLRR/read_onset,LLRLLRRRLLRR,blank,read_onset,equals,55,
 LRLRRLLLRRLL/highway,LRLRRLLLRRLL,blank,highway,period dx dy,116 2 2,
 LRRLLRRRLLRR/inventory,LRRLLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLRRLL/inventory,LLLRRLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLRRLL/excluded,LLLRRLLLRRLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLRRLL/radius_order,LLLRRLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLRRLL/deep_reads,LLLRRLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRLLRR/inventory,LLLRLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLRRLL/inventory,LRRLRLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRLLRR/inventory,LRLRLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -4349,6 +4428,8 @@ LLRRRRRRLLRR/excluded,LLRRRRRRLLRR,blank,excluded,no translated tail,even cyclic
 LRLLLLLLRRLL/excluded,LRLLLLLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLRR/inventory,LRRRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLRRLL/excluded,LLLLLLLLRRLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLLRRLL/radius_order,LLLLLLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLRRLL/deep_reads,LLLLLLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLRLRR/highway,LLLLLLLLRLRR,blank,highway,period dx dy,1544 -4 4,
 LRRRRRRRLRLL/inventory,LRRRRRRRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRR/excluded,LRLLLLLLRLRR,blank,excluded,no translated tail,clockwise square,
@@ -4837,6 +4918,8 @@ LLRRRRRLLRRR/inventory,LLRRRRRLLRRR,blank,inventory,recorded,finite,reviewed sea
 LRLLLLLRRLLL/excluded,LRLLLLLRRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRRR/inventory,LRRRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRRLLL/excluded,LLLLLLLRRLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLRRLLL/radius_order,LLLLLLLRRLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLRRLLL/deep_reads,LLLLLLLRRLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLRLRRR/inventory,LLLLLLLRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRLLL/inventory,LRRRRRRLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRRR/excluded,LRLLLLLRLRRR,blank,excluded,no translated tail,clockwise square,
@@ -5065,6 +5148,8 @@ LLRRRRLLRRRR/excluded,LLRRRRLLRRRR,blank,excluded,no translated tail,even cyclic
 LRLLLLRRLLLL/excluded,LRLLLLRRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRRRR/inventory,LRRRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRRLLLL/excluded,LLLLLLRRLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLRRLLLL/radius_order,LLLLLLRRLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLRRLLLL/deep_reads,LLLLLLRRLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLRLRRRR/inventory,LLLLLLRLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLLL/inventory,LRRRRRLRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRRRR/excluded,LRLLLLRLRRRR,blank,excluded,no translated tail,clockwise square,
@@ -5181,6 +5266,8 @@ LLRRRLLRRRRR/inventory,LLRRRLLRRRRR,blank,inventory,recorded,finite,reviewed sea
 LRLLLRRLLLLL/excluded,LRLLLRRLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRRR/inventory,LRRRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRRLLLLL/excluded,LLLLLRRLLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLRRLLLLL/radius_order,LLLLLRRLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLLL/deep_reads,LLLLLRRLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLRLRRRRR/inventory,LLLLLRLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLL/inventory,LRRRRLRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRRR/inventory,LRLLLRLRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -5233,6 +5320,8 @@ LLRRLLRRRRRR/excluded,LLRRLLRRRRRR,blank,excluded,no translated tail,even cyclic
 LRLLRRLLLLLL/inventory,LRLLRRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRRR/inventory,LRRRLLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRRLLLLLL/excluded,LLLLRRLLLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLRRLLLLLL/radius_order,LLLLRRLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLLL/deep_reads,LLLLRRLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRRRR/inventory,LLLLRLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLL/inventory,LRRRLRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRRR/inventory,LRLLRLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -5265,6 +5354,8 @@ LLRLLRRRRRRR/read_onset,LLRLLRRRRRRR,blank,read_onset,equals,55,
 LRLRRLLLLLLL/inventory,LRLRRLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRRR/inventory,LRRLLRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRRLLLLLLL/excluded,LLLRRLLLLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLRRLLLLLLL/radius_order,LLLRRLLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLLL/deep_reads,LLLRRLLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRRRR/inventory,LLLRLRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLL/inventory,LRRLRLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRRR/inventory,LRLRLRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -6492,7 +6583,9 @@ LLRLLRRLLLRRL/read_onset,LLRLLRRLLLRRL,blank,read_onset,equals,55,
 LLRRRLLRRRLLR/inventory,LLRRRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLRRL/excluded,LRLLLRRLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRLLR/inventory,LRRRRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLRRL/inventory,LLLLLRRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLRRL/excluded,LLLLLRRLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLRRLLLRRL/radius_order,LLLLLRRLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLRRL/deep_reads,LLLLLRRLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLRLRRRLLR/inventory,LLLLLRLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLRRL/inventory,LRRRRLRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRLLR/inventory,LRLLLRLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -6548,7 +6641,9 @@ LLRLRRLLLLRRL/excluded,LLRLRRLLLLRRL,blank,excluded,no translated tail,expanding
 LLRRLLRRRRLLR/inventory,LLRRLLRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLRRL/inventory,LRLLRRLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRLLR/inventory,LRRRLLRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLRRL/inventory,LLLLRRLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLRRL/excluded,LLLLRRLLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLLLRRL/radius_order,LLLLRRLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLRRL/deep_reads,LLLLRRLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRRLLR/inventory,LLLLRLRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLRRL/inventory,LRRRLRLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRLLR/inventory,LRLLRLRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -6584,7 +6679,9 @@ LLRLLRRRRRLLR/pose_onset,LLRLLRRRRRLLR,blank,pose_onset,equals,39,
 LLRLLRRRRRLLR/read_onset,LLRLLRRRRRLLR,blank,read_onset,equals,55,
 LRLRRLLLLLRRL/inventory,LRLRRLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRLLR/inventory,LRRLLRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLRRL/inventory,LLLRRLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLRRL/excluded,LLLRRLLLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLLLRRL/radius_order,LLLRRLLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLRRL/deep_reads,LLLRRLLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRRLLR/inventory,LLLRLRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLRRL/inventory,LRRLRLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRLLR/inventory,LRLRLRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -6608,7 +6705,9 @@ LLRLLLLLLLRRL/excluded,LLRLLLLLLLRRL,blank,excluded,no translated tail,east squa
 LLRRRRRRRRLLR/inventory,LLRRRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRRL/excluded,LRLLLLLLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRLLR/inventory,LRRRRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLRRL/inventory,LLLLLLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLRRL/excluded,LLLLLLLLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLLLLRRL/radius_order,LLLLLLLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLLRRL/deep_reads,LLLLLLLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLLRLR/inventory,LLLLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRRLRL/inventory,LRRRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRLR/excluded,LRLLLLLLLLRLR,blank,excluded,no translated tail,clockwise square,
@@ -7917,7 +8016,9 @@ LLLLLLLLLLLRL/least_period,LLLLLLLLLLLRL,blank,least_period,equals,676,
 LLLLLLLLLLLRL/path_onset,LLLLLLLLLLLRL,blank,path_onset,equals,245094,
 LLLLLLLLLLLRL/pose_onset,LLLLLLLLLLLRL,blank,pose_onset,equals,245095,
 LLLLLLLLLLLRL/read_onset,LLLLLLLLLLLRL,blank,read_onset,equals,245516,
-LLLLLLLLLLLRR/inventory,LLLLLLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLLRR/excluded,LLLLLLLLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLLLLLRR/radius_order,LLLLLLLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLLLRR/deep_reads,LLLLLLLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRRRRRRRLL/inventory,LRRRRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLRR/excluded,LRLLLLLLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRRLL/inventory,LLRRRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -7941,7 +8042,9 @@ LLRLRLLLLLLRR/inventory,LLRLRLLLLLLRR,blank,inventory,recorded,finite,reviewed s
 LRLRLRRRRRRLL/inventory,LRLRLRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLRR/inventory,LRRLRLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRRRRLL/inventory,LLLRLRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLLRR/inventory,LLLRRLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLLRR/excluded,LLLRRLLLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLLLLRR/radius_order,LLLRRLLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLLRR/deep_reads,LLLRRLLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRLLRRRRRRLL/inventory,LRRLLRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLLLLRR/inventory,LRLRRLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRLLRRRRRRLL/highway,LLRLLRRRRRRLL,blank,highway,period dx dy,18 -1 -1,
@@ -7977,7 +8080,9 @@ LLRRLRLLLLLRR/inventory,LLRRLRLLLLLRR,blank,inventory,recorded,finite,reviewed s
 LRLLRLRRRRRLL/inventory,LRLLRLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLRR/inventory,LRRRLRLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRLRRRRRLL/inventory,LLLLRLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLLRR/inventory,LLLLRRLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLLRR/excluded,LLLLRRLLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLLLLRR/radius_order,LLLLRRLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLLRR/deep_reads,LLLLRRLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRLLRRRRRLL/inventory,LRRRLLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLRR/inventory,LRLLRRLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLLRRRRRLL/inventory,LLRRLLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -8041,7 +8146,9 @@ LLRRRLRLLLLRR/inventory,LLRRRLRLLLLRR,blank,inventory,recorded,finite,reviewed s
 LRLLLRLRRRRLL/inventory,LRLLLRLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLRR/inventory,LRRRRLRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRRRRLL/inventory,LLLLLRLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLLRR/inventory,LLLLLRRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLLRR/excluded,LLLLLRRLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLRRLLLLRR/radius_order,LLLLLRRLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLLRR/deep_reads,LLLLLRRLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRLLRRRRLL/inventory,LRRRRLLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLLRR/excluded,LRLLLRRLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRLLRRRRLL/inventory,LLRRRLLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -8173,7 +8280,9 @@ LLRRRRLRLLLRR/inventory,LLRRRRLRLLLRR,blank,inventory,recorded,finite,reviewed s
 LRLLLLRLRRRLL/excluded,LRLLLLRLRRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLRLLLRR/inventory,LRRRRRLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRLRRRLL/inventory,LLLLLLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLLRR/inventory,LLLLLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLLRR/excluded,LLLLLLRRLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLRRLLLRR/radius_order,LLLLLLRRLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLRRLLLRR/deep_reads,LLLLLLRRLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRRLLRRRLL/inventory,LRRRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLRR/excluded,LRLLLLRRLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLLRRRLL/inventory,LLRRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -8536,7 +8645,9 @@ LLRLRRLLLRRLL/read_onset,LLRLRRLLLRRLL,blank,read_onset,equals,13427,
 LLRRLLRRRLLRR/inventory,LLRRLLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLRRLL/inventory,LRLLRRLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRLLRR/inventory,LRRRLLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLRRLL/inventory,LLLLRRLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLRRLL/excluded,LLLLRRLLLRRLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLLRRLL/radius_order,LLLLRRLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLRRLL/deep_reads,LLLLRRLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRLLRR/inventory,LLLLRLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLRRLL/inventory,LRRRLRLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRLLRR/inventory,LRLLRLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -8580,7 +8691,9 @@ LLRLLRRRRLLRR/pose_onset,LLRLLRRRRLLRR,blank,pose_onset,equals,39,
 LLRLLRRRRLLRR/read_onset,LLRLLRRRRLLRR,blank,read_onset,equals,55,
 LRLRRLLLLRRLL/inventory,LRLRRLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRLLRR/inventory,LRRLLRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLRRLL/inventory,LLLRRLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLRRLL/excluded,LLLRRLLLLRRLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLLRRLL/radius_order,LLLRRLLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLRRLL/deep_reads,LLLRRLLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRLLRR/inventory,LLLRLRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLRRLL/inventory,LRRLRLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRLLRR/inventory,LRLRLRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -8608,7 +8721,9 @@ LLRLLLLLLRRLL/excluded,LLRLLLLLLRRLL,blank,excluded,no translated tail,east squa
 LLRRRRRRRLLRR/inventory,LLRRRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRLL/excluded,LRLLLLLLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLLRR/inventory,LRRRRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRRLL/inventory,LLLLLLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRRLL/excluded,LLLLLLLLLRRLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLLLRRLL/radius_order,LLLLLLLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLRRLL/deep_reads,LLLLLLLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLRLRR/highway,LLLLLLLLLRLRR,blank,highway,period dx dy,688 2 2,
 LLLLLLLLLRLRR/least_period,LLLLLLLLLRLRR,blank,least_period,equals,688,
 LLLLLLLLLRLRR/path_onset,LLLLLLLLLRLRR,blank,path_onset,equals,38911993,
@@ -9544,7 +9659,9 @@ LLRLLRRRLLRRR/pose_onset,LLRLLRRRLLRRR,blank,pose_onset,equals,39,
 LLRLLRRRLLRRR/read_onset,LLRLLRRRLLRRR,blank,read_onset,equals,55,
 LRLRRLLLRRLLL/highway,LRLRRLLLRRLLL,blank,highway,period dx dy,116 2 -2,
 LRRLLRRRLLRRR/inventory,LRRLLRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLRRLLL/inventory,LLLRRLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLRRLLL/excluded,LLLRRLLLRRLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLRRLLL/radius_order,LLLRRLLLRRLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLRRLLL/deep_reads,LLLRRLLLRRLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRLLRRR/inventory,LLLRLRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLRRLLL/inventory,LRRLRLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRLLRRR/inventory,LRLRLRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -9568,7 +9685,9 @@ LLRLLLLLRRLLL/excluded,LLRLLLLLRRLLL,blank,excluded,no translated tail,east squa
 LLRRRRRRLLRRR/inventory,LLRRRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLLL/excluded,LRLLLLLLRRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLRRR/inventory,LRRRRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRLLL/inventory,LLLLLLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRLLL/excluded,LLLLLLLLRRLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLLRRLLL/radius_order,LLLLLLLLRRLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLRRLLL/deep_reads,LLLLLLLLRRLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLRLRRR/inventory,LLLLLLLLRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRLRLLL/inventory,LRRRRRRRLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRRR/excluded,LRLLLLLLRLRRR,blank,excluded,no translated tail,clockwise square,
@@ -10104,7 +10223,9 @@ LLRLLLLRRLLLL/excluded,LLRLLLLRRLLLL,blank,excluded,no translated tail,east squa
 LLRRRRRLLRRRR/inventory,LLRRRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLLLL/excluded,LRLLLLLRRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRRRR/inventory,LRRRRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLLLL/inventory,LLLLLLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLLLL/excluded,LLLLLLLRRLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLRRLLLL/radius_order,LLLLLLLRRLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLRRLLLL/deep_reads,LLLLLLLRRLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLRLRRRR/inventory,LLLLLLLRLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRLLLL/inventory,LRRRRRRLRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRRRR/excluded,LRLLLLLRLRRRR,blank,excluded,no translated tail,clockwise square,
@@ -10356,7 +10477,9 @@ LLRLLLRRLLLLL/inventory,LLRLLLRRLLLLL,blank,inventory,recorded,finite,reviewed s
 LLRRRRLLRRRRR/inventory,LLRRRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLLL/excluded,LRLLLLRRLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRRRRR/inventory,LRRRRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLLLL/inventory,LLLLLLRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLLLL/excluded,LLLLLLRRLLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLRRLLLLL/radius_order,LLLLLLRRLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLRRLLLLL/deep_reads,LLLLLLRRLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLRLRRRRR/inventory,LLLLLLRLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLLLL/inventory,LRRRRRLRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRRRRR/inventory,LRLLLLRLRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -10492,7 +10615,9 @@ LLRLLRRLLLLLL/read_onset,LLRLLRRLLLLLL,blank,read_onset,equals,55,
 LLRRRLLRRRRRR/inventory,LLRRRLLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLLLL/excluded,LRLLLRRLLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRRRR/inventory,LRRRRLLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLLLL/inventory,LLLLLRRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLLLL/excluded,LLLLLRRLLLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLRRLLLLLL/radius_order,LLLLLRRLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLLLL/deep_reads,LLLLLRRLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLRLRRRRRR/inventory,LLLLLRLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLLL/inventory,LRRRRLRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRRRR/inventory,LRLLLRLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -10548,7 +10673,9 @@ LLRLRRLLLLLLL/excluded,LLRLRRLLLLLLL,blank,excluded,no translated tail,expanding
 LLRRLLRRRRRRR/inventory,LLRRLLRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLLL/inventory,LRLLRRLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRRRR/inventory,LRRRLLRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLLLL/inventory,LLLLRRLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLLLL/excluded,LLLLRRLLLLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLLLLLL/radius_order,LLLLRRLLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLLLL/deep_reads,LLLLRRLLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRRRRR/inventory,LLLLRLRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLLL/inventory,LRRRLRLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRRRR/inventory,LRLLRLRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -10584,7 +10711,9 @@ LLRLLRRRRRRRR/pose_onset,LLRLLRRRRRRRR,blank,pose_onset,equals,39,
 LLRLLRRRRRRRR/read_onset,LLRLLRRRRRRRR,blank,read_onset,equals,55,
 LRLRRLLLLLLLL/inventory,LRLRRLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRRRR/inventory,LRRLLRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLLLL/inventory,LLLRRLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLLLL/excluded,LLLRRLLLLLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLLLLLL/radius_order,LLLRRLLLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLLLL/deep_reads,LLLRRLLLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRRRRR/inventory,LLLRLRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLLL/inventory,LRRLRLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRRRR/inventory,LRLRLRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -12940,7 +13069,9 @@ LLRLLLRRLLLRRL/inventory,LLRLLLRRLLLRRL,blank,inventory,recorded,finite,reviewed
 LLRRRRLLRRRLLR/inventory,LLRRRRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLRRL/excluded,LRLLLLRRLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRRRLLR/inventory,LRRRRRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLLRRL/inventory,LLLLLLRRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLLRRL/excluded,LLLLLLRRLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLRRLLLRRL/radius_order,LLLLLLRRLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLRRLLLRRL/deep_reads,LLLLLLRRLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLRLRRRLLR/highway,LLLLLLRLRRRLLR,blank,highway,period dx dy,220 -2 -2,
 LRRRRRLRLLLRRL/inventory,LRRRRRLRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRRRLLR/inventory,LRLLLLRLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -13073,6 +13204,8 @@ LLRRRLLRRRRLLR/inventory,LLRRRLLRRRRLLR,blank,inventory,recorded,finite,reviewed
 LRLLLRRLLLLRRL/excluded,LRLLLRRLLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRRLLR/inventory,LRRRRLLRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRRLLLLRRL/excluded,LLLLLRRLLLLRRL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLRRLLLLRRL/radius_order,LLLLLRRLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLLRRL/deep_reads,LLLLLRRLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLRLRRRRLLR/inventory,LLLLLRLRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLRRL/inventory,LRRRRLRLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRRLLR/inventory,LRLLLRLRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -13128,7 +13261,9 @@ LLRLRRLLLLLRRL/highway,LLRLRRLLLLLRRL,blank,highway,period dx dy,168 -2 2,
 LLRRLLRRRRRLLR/inventory,LLRRLLRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLRRL/inventory,LRLLRRLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRRLLR/inventory,LRRRLLRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLLRRL/inventory,LLLLRRLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLLRRL/excluded,LLLLRRLLLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLLLLRRL/radius_order,LLLLRRLLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLLRRL/deep_reads,LLLLRRLLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRRRLLR/inventory,LLLLRLRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLRRL/inventory,LRRRLRLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRRLLR/inventory,LRLLRLRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -13165,6 +13300,8 @@ LLRLLRRRRRRLLR/read_onset,LLRLLRRRRRRLLR,blank,read_onset,equals,55,
 LRLRRLLLLLLRRL/inventory,LRLRRLLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRRLLR/inventory,LRRLLRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LLLRRLLLLLLRRL/excluded,LLLRRLLLLLLRRL,blank,excluded,no translated tail,even cyclic runs,
+LLLRRLLLLLLRRL/radius_order,LLLRRLLLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLLRRL/deep_reads,LLLRRLLLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRRRLLR/inventory,LLLRLRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLRRL/inventory,LRRLRLLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRRLLR/inventory,LRLRLRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -13189,6 +13326,8 @@ LLRRRRRRRRRLLR/inventory,LLRRRRRRRRRLLR,blank,inventory,recorded,finite,reviewed
 LRLLLLLLLLLRRL/excluded,LRLLLLLLLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRRLLR/inventory,LRRRRRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLLLRRL/excluded,LLLLLLLLLLLRRL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLLLLLRRL/radius_order,LLLLLLLLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLLLRRL/deep_reads,LLLLLLLLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLLLRLR/inventory,LLLLLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRRRLRL/inventory,LRRRRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLRLR/excluded,LRLLLLLLLLLRLR,blank,excluded,no translated tail,clockwise square,
@@ -15750,6 +15889,8 @@ LLLLLLLLLLLLRL/path_onset,LLLLLLLLLLLLRL,blank,path_onset,equals,149068085,
 LLLLLLLLLLLLRL/pose_onset,LLLLLLLLLLLLRL,blank,pose_onset,equals,149068086,
 LLLLLLLLLLLLRL/read_onset,LLLLLLLLLLLLRL,blank,read_onset,equals,149068554,
 LLLLLLLLLLLLRR/excluded,LLLLLLLLLLLLRR,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLLLLLLRR/radius_order,LLLLLLLLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLLLLRR/deep_reads,LLLLLLLLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRRRRRRRRLL/inventory,LRRRRRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLLRR/excluded,LRLLLLLLLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRRRLL/excluded,LLRRRRRRRRRRLL,blank,excluded,no translated tail,even cyclic runs,
@@ -15773,7 +15914,9 @@ LLRLRLLLLLLLRR/inventory,LLRLRLLLLLLLRR,blank,inventory,recorded,finite,reviewed
 LRLRLRRRRRRRLL/inventory,LRLRLRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLLRR/inventory,LRRLRLLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRRRRRLL/inventory,LLLRLRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLLLRR/inventory,LLLRRLLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLLLRR/excluded,LLLRRLLLLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLLLLLRR/radius_order,LLLRRLLLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLLLRR/deep_reads,LLLRRLLLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRLLRRRRRRRLL/inventory,LRRLLRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLLLLLRR/inventory,LRLRRLLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRLLRRRRRRRLL/highway,LLRLLRRRRRRRLL,blank,highway,period dx dy,18 -1 -1,
@@ -15810,6 +15953,8 @@ LRLLRLRRRRRRLL/inventory,LRLLRLRRRRRRLL,blank,inventory,recorded,finite,reviewed
 LRRRLRLLLLLLRR/inventory,LRRRLRLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRLRRRRRRLL/inventory,LLLLRLRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LLLLRRLLLLLLRR/excluded,LLLLRRLLLLLLRR,blank,excluded,no translated tail,even cyclic runs,
+LLLLRRLLLLLLRR/radius_order,LLLLRRLLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLLLRR/deep_reads,LLLLRRLLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRLLRRRRRRLL/inventory,LRRRLLRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLLRR/inventory,LRLLRRLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLLRRRRRRLL/excluded,LLRRLLRRRRRRLL,blank,excluded,no translated tail,even cyclic runs,
@@ -15865,7 +16010,9 @@ LLRRRLRLLLLLRR/inventory,LLRRRLRLLLLLRR,blank,inventory,recorded,finite,reviewed
 LRLLLRLRRRRRLL/inventory,LRLLLRLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLLRR/inventory,LRRRRLRLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRRRRRLL/inventory,LLLLLRLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLLLRR/inventory,LLLLLRRLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLLLRR/excluded,LLLLLRRLLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLRRLLLLLRR/radius_order,LLLLLRRLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLLLRR/deep_reads,LLLLLRRLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRLLRRRRRLL/inventory,LRRRRLLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLLLRR/excluded,LRLLLRRLLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRLLRRRRRLL/inventory,LLRRRLLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -15990,6 +16137,8 @@ LRLLLLRLRRRRLL/inventory,LRLLLLRLRRRRLL,blank,inventory,recorded,finite,reviewed
 LRRRRRLRLLLLRR/inventory,LRRRRRLRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRLRRRRLL/inventory,LLLLLLRLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRRLLLLRR/excluded,LLLLLLRRLLLLRR,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLRRLLLLRR/radius_order,LLLLLLRRLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLRRLLLLRR/deep_reads,LLLLLLRRLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRRLLRRRRLL/inventory,LRRRRRLLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLLRR/excluded,LRLLLLRRLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLLRRRRLL/excluded,LLRRRRLLRRRRLL,blank,excluded,no translated tail,even cyclic runs,
@@ -16221,7 +16370,9 @@ LLRRRRRLRLLLRR/inventory,LLRRRRRLRLLLRR,blank,inventory,recorded,finite,reviewed
 LRLLLLLRLRRRLL/excluded,LRLLLLLRLRRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLLLRR/inventory,LRRRRRRLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRLRRRLL/inventory,LLLLLLLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLLLRR/inventory,LLLLLLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLLLRR/excluded,LLLLLLLRRLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLRRLLLRR/radius_order,LLLLLLLRRLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLRRLLLRR/deep_reads,LLLLLLLRRLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRRRLLRRRLL/inventory,LRRRRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLLLRR/excluded,LRLLLLLRRLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLLRRRLL/inventory,LLRRRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -16912,7 +17063,9 @@ LLRLLRRLLLRRLL/read_onset,LLRLLRRLLLRRLL,blank,read_onset,equals,55,
 LLRRRLLRRRLLRR/inventory,LLRRRLLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLRRLL/excluded,LRLLLRRLLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRLLRR/inventory,LRRRRLLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLRRLL/inventory,LLLLLRRLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLRRLL/excluded,LLLLLRRLLLRRLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLRRLLLRRLL/radius_order,LLLLLRRLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLRRLL/deep_reads,LLLLLRRLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLRLRRRLLRR/inventory,LLLLLRLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLRRLL/inventory,LRRRRLRLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRLLRR/inventory,LRLLLRLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -16965,6 +17118,8 @@ LLRRLLRRRRLLRR/excluded,LLRRLLRRRRLLRR,blank,excluded,no translated tail,even cy
 LRLLRRLLLLRRLL/inventory,LRLLRRLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRLLRR/inventory,LRRRLLRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRRLLLLRRLL/excluded,LLLLRRLLLLRRLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLRRLLLLRRLL/radius_order,LLLLRRLLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLRRLL/deep_reads,LLLLRRLLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRRLLRR/inventory,LLLLRLRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLRRLL/inventory,LRRRLRLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRLLRR/inventory,LRLLRLRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -16996,7 +17151,9 @@ LLRLLRRRRRLLRR/pose_onset,LLRLLRRRRRLLRR,blank,pose_onset,equals,39,
 LLRLLRRRRRLLRR/read_onset,LLRLLRRRRRLLRR,blank,read_onset,equals,55,
 LRLRRLLLLLRRLL/inventory,LRLRRLLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRLLRR/inventory,LRRLLRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLRRLL/inventory,LLLRRLLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLRRLL/excluded,LLLRRLLLLLRRLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLLLRRLL/radius_order,LLLRRLLLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLRRLL/deep_reads,LLLRRLLLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRRLLRR/inventory,LLLRLRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLRRLL/inventory,LRRLRLLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRLLRR/inventory,LRLRLRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -17021,6 +17178,8 @@ LLRRRRRRRRLLRR/excluded,LLRRRRRRRRLLRR,blank,excluded,no translated tail,even cy
 LRLLLLLLLLRRLL/excluded,LRLLLLLLLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRLLRR/inventory,LRRRRRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLLRRLL/excluded,LLLLLLLLLLRRLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLLLLRRLL/radius_order,LLLLLLLLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLLRRLL/deep_reads,LLLLLLLLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLLRLRR/highway,LLLLLLLLLLRLRR,blank,highway,period dx dy,1800 -4 4,
 LRRRRRRRRRLRLL/inventory,LRRRRRRRRRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRLRR/excluded,LRLLLLLLLLRLRR,blank,excluded,no translated tail,clockwise square,
@@ -18912,7 +19071,9 @@ LLRLRRLLLRRLLL/read_onset,LLRLRRLLLRRLLL,blank,read_onset,equals,3885,
 LLRRLLRRRLLRRR/inventory,LLRRLLRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLRRLLL/inventory,LRLLRRLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRLLRRR/inventory,LRRRLLRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLRRLLL/inventory,LLLLRRLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLRRLLL/excluded,LLLLRRLLLRRLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLLRRLLL/radius_order,LLLLRRLLLRRLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLRRLLL/deep_reads,LLLLRRLLLRRLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRLLRRR/inventory,LLLLRLRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLRRLLL/inventory,LRRRLRLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRLLRRR/inventory,LRLLRLRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -18953,6 +19114,8 @@ LLRLLRRRRLLRRR/read_onset,LLRLLRRRRLLRRR,blank,read_onset,equals,55,
 LRLRRLLLLRRLLL/inventory,LRLRRLLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRLLRRR/inventory,LRRLLRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRRLLLLRRLLL/excluded,LLLRRLLLLRRLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLRRLLLLRRLLL/radius_order,LLLRRLLLLRRLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLRRLLL/deep_reads,LLLRRLLLLRRLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRLLRRR/inventory,LLLRLRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLRRLLL/inventory,LRRLRLLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRLLRRR/inventory,LRLRLRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -18981,6 +19144,8 @@ LLRRRRRRRLLRRR/inventory,LLRRRRRRRLLRRR,blank,inventory,recorded,finite,reviewed
 LRLLLLLLLRRLLL/excluded,LRLLLLLLLRRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLLRRR/inventory,LRRRRRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLRRLLL/excluded,LLLLLLLLLRRLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLLLRRLLL/radius_order,LLLLLLLLLRRLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLRRLLL/deep_reads,LLLLLLLLLRRLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLRLRRR/inventory,LLLLLLLLLRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRLRLLL/inventory,LRRRRRRRRLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLRRR/excluded,LRLLLLLLLRLRRR,blank,excluded,no translated tail,clockwise square,
@@ -19924,7 +20089,9 @@ LLRLLRRRLLRRRR/pose_onset,LLRLLRRRLLRRRR,blank,pose_onset,equals,39,
 LLRLLRRRLLRRRR/read_onset,LLRLLRRRLLRRRR,blank,read_onset,equals,55,
 LRLRRLLLRRLLLL/highway,LRLRRLLLRRLLLL,blank,highway,period dx dy,116 2 -2,
 LRRLLRRRLLRRRR/inventory,LRRLLRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLRRLLLL/inventory,LLLRRLLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLRRLLLL/excluded,LLLRRLLLRRLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLRRLLLL/radius_order,LLLRRLLLRRLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLRRLLLL/deep_reads,LLLRRLLLRRLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRLLRRRR/inventory,LLLRLRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLRRLLLL/inventory,LRRLRLLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRLLRRRR/inventory,LRLRLRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -19949,6 +20116,8 @@ LLRRRRRRLLRRRR/excluded,LLRRRRRRLLRRRR,blank,excluded,no translated tail,even cy
 LRLLLLLLRRLLLL/excluded,LRLLLLLLRRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLRRRR/inventory,LRRRRRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLRRLLLL/excluded,LLLLLLLLRRLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLLRRLLLL/radius_order,LLLLLLLLRRLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLRRLLLL/deep_reads,LLLLLLLLRRLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLRLRRRR/inventory,LLLLLLLLRLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRLRLLLL/inventory,LRRRRRRRLRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRRRR/excluded,LRLLLLLLRLRRRR,blank,excluded,no translated tail,clockwise square,
@@ -20445,6 +20614,8 @@ LLRRRRRLLRRRRR/inventory,LLRRRRRLLRRRRR,blank,inventory,recorded,finite,reviewed
 LRLLLLLRRLLLLL/excluded,LRLLLLLRRLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRRRRR/inventory,LRRRRRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRRLLLLL/excluded,LLLLLLLRRLLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLRRLLLLL/radius_order,LLLLLLLRRLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLRRLLLLL/deep_reads,LLLLLLLRRLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLRLRRRRR/inventory,LLLLLLLRLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRLLLLL/inventory,LRRRRRRLRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRRRRR/excluded,LRLLLLLRLRRRRR,blank,excluded,no translated tail,clockwise square,
@@ -20673,6 +20844,8 @@ LLRRRRLLRRRRRR/excluded,LLRRRRLLRRRRRR,blank,excluded,no translated tail,even cy
 LRLLLLRRLLLLLL/excluded,LRLLLLRRLLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRRRRRR/inventory,LRRRRRLLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRRLLLLLL/excluded,LLLLLLRRLLLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLRRLLLLLL/radius_order,LLLLLLRRLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLRRLLLLLL/deep_reads,LLLLLLRRLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLRLRRRRRR/inventory,LLLLLLRLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLLLLL/inventory,LRRRRRLRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRRRRRR/inventory,LRLLLLRLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -20793,6 +20966,8 @@ LLRRRLLRRRRRRR/inventory,LLRRRLLRRRRRRR,blank,inventory,recorded,finite,reviewed
 LRLLLRRLLLLLLL/excluded,LRLLLRRLLLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRRRRR/inventory,LRRRRLLRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRRLLLLLLL/excluded,LLLLLRRLLLLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLRRLLLLLLL/radius_order,LLLLLRRLLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLLLLL/deep_reads,LLLLLRRLLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLRLRRRRRRR/inventory,LLLLLRLRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLLLL/inventory,LRRRRLRLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRRRRR/inventory,LRLLLRLRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -20849,6 +21024,8 @@ LLRRLLRRRRRRRR/excluded,LLRRLLRRRRRRRR,blank,excluded,no translated tail,even cy
 LRLLRRLLLLLLLL/inventory,LRLLRRLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRRRRR/inventory,LRRRLLRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRRLLLLLLLL/excluded,LLLLRRLLLLLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLRRLLLLLLLL/radius_order,LLLLRRLLLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLLLLL/deep_reads,LLLLRRLLLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRRRRRR/inventory,LLLLRLRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLLLL/inventory,LRRRLRLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRRRRR/inventory,LRLLRLRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -20881,6 +21058,8 @@ LLRLLRRRRRRRRR/read_onset,LLRLLRRRRRRRRR,blank,read_onset,equals,55,
 LRLRRLLLLLLLLL/inventory,LRLRRLLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRRRRR/inventory,LRRLLRRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRRLLLLLLLLL/excluded,LLLRRLLLLLLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLRRLLLLLLLLL/radius_order,LLLRRLLLLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLLLLL/deep_reads,LLLRRLLLLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRRRRRR/inventory,LLLRLRRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLLLL/inventory,LRRLRLLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRRRRR/inventory,LRLRLRRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -25480,7 +25659,9 @@ LLRLLLLRRLLLRRL/excluded,LLRLLLLRRLLLRRL,blank,excluded,no translated tail,east 
 LLRRRRRLLRRRLLR/inventory,LLRRRRRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLLLRRL/excluded,LRLLLLLRRLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRRRLLR/inventory,LRRRRRRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLLLRRL/inventory,LLLLLLLRRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLLLRRL/excluded,LLLLLLLRRLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLRRLLLRRL/radius_order,LLLLLLLRRLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLRRLLLRRL/deep_reads,LLLLLLLRRLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLRLRRRLLR/highway,LLLLLLLRLRRRLLR,blank,highway,period dx dy,240 2 2,
 LRRRRRRLRLLLRRL/inventory,LRRRRRRLRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRRRLLR/excluded,LRLLLLLRLRRRLLR,blank,excluded,no translated tail,clockwise square,
@@ -25712,7 +25893,9 @@ LLRLLLRRLLLLRRL/inventory,LLRLLLRRLLLLRRL,blank,inventory,recorded,finite,review
 LLRRRRLLRRRRLLR/inventory,LLRRRRLLRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLLRRL/excluded,LRLLLLRRLLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRRRRLLR/inventory,LRRRRRLLRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLLLRRL/inventory,LLLLLLRRLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLLLRRL/excluded,LLLLLLRRLLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLRRLLLLRRL/radius_order,LLLLLLRRLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLRRLLLLRRL/deep_reads,LLLLLLRRLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLRLRRRRLLR/inventory,LLLLLLRLRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLLLRRL/inventory,LRRRRRLRLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRRRRLLR/excluded,LRLLLLRLRRRRLLR,blank,excluded,no translated tail,clockwise square,
@@ -25832,7 +26015,9 @@ LLRLLRRLLLLLRRL/read_onset,LLRLLRRLLLLLRRL,blank,read_onset,equals,55,
 LLRRRLLRRRRRLLR/inventory,LLRRRLLRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLLLRRL/excluded,LRLLLRRLLLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRRRLLR/inventory,LRRRRLLRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLLLRRL/inventory,LLLLLRRLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLLLRRL/excluded,LLLLLRRLLLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLRRLLLLLRRL/radius_order,LLLLLRRLLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLLLRRL/deep_reads,LLLLLRRLLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLRLRRRRRLLR/inventory,LLLLLRLRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLLRRL/inventory,LRRRRLRLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRRRLLR/inventory,LRLLLRLRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -25884,7 +26069,9 @@ LLRLRRLLLLLLRRL/highway,LLRLRRLLLLLLRRL,blank,highway,period dx dy,196 -2 -2,
 LLRRLLRRRRRRLLR/inventory,LLRRLLRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLLRRL/inventory,LRLLRRLLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRRRLLR/inventory,LRRRLLRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLLLRRL/inventory,LLLLRRLLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLLLRRL/excluded,LLLLRRLLLLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLLLLLRRL/radius_order,LLLLRRLLLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLLLRRL/deep_reads,LLLLRRLLLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRRRRLLR/inventory,LLLLRLRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLLRRL/inventory,LRRRLRLLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRRRLLR/inventory,LRLLRLRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -25916,7 +26103,9 @@ LLRLLRRRRRRRLLR/pose_onset,LLRLLRRRRRRRLLR,blank,pose_onset,equals,39,
 LLRLLRRRRRRRLLR/read_onset,LLRLLRRRRRRRLLR,blank,read_onset,equals,55,
 LRLRRLLLLLLLRRL/inventory,LRLRRLLLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRRRLLR/inventory,LRRLLRRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLLLRRL/inventory,LLLRRLLLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLLLRRL/excluded,LLLRRLLLLLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLLLLLRRL/radius_order,LLLRRLLLLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLLLRRL/deep_reads,LLLRRLLLLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRRRRLLR/inventory,LLLRLRRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLLRRL/inventory,LRRLRLLLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRRRLLR/inventory,LRLRLRRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -25940,7 +26129,9 @@ LLRLLLLLLLLLRRL/excluded,LLRLLLLLLLLLRRL,blank,excluded,no translated tail,east 
 LLRRRRRRRRRRLLR/inventory,LLRRRRRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLLRRL/excluded,LRLLLLLLLLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRRRLLR/inventory,LRRRRRRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLLLRRL/inventory,LLLLLLLLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLLLRRL/excluded,LLLLLLLLLLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLLLLLLRRL/radius_order,LLLLLLLLLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLLLLRRL/deep_reads,LLLLLLLLLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLLLLRLR/inventory,LLLLLLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRRRRLRL/inventory,LRRRRRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLLRLR/excluded,LRLLLLLLLLLLRLR,blank,excluded,no translated tail,clockwise square,
@@ -31001,7 +31192,9 @@ LLLLLLLLLLLLLRL/least_period,LLLLLLLLLLLLLRL,blank,least_period,equals,788,
 LLLLLLLLLLLLLRL/path_onset,LLLLLLLLLLLLLRL,blank,path_onset,equals,841401084,
 LLLLLLLLLLLLLRL/pose_onset,LLLLLLLLLLLLLRL,blank,pose_onset,equals,841401085,
 LLLLLLLLLLLLLRL/read_onset,LLLLLLLLLLLLLRL,blank,read_onset,equals,841401379,
-LLLLLLLLLLLLLRR/inventory,LLLLLLLLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLLLLRR/excluded,LLLLLLLLLLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLLLLLLLRR/radius_order,LLLLLLLLLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLLLLLRR/deep_reads,LLLLLLLLLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRRRRRRRRRLL/inventory,LRRRRRRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLLLRR/excluded,LRLLLLLLLLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRRRRLL/inventory,LLRRRRRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -31025,7 +31218,9 @@ LLRLRLLLLLLLLRR/inventory,LLRLRLLLLLLLLRR,blank,inventory,recorded,finite,review
 LRLRLRRRRRRRRLL/inventory,LRLRLRRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLLLRR/inventory,LRRLRLLLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRRRRRRLL/inventory,LLLRLRRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLLLLRR/inventory,LLLRRLLLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLLLLRR/excluded,LLLRRLLLLLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLLLLLLRR/radius_order,LLLRRLLLLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLLLLRR/deep_reads,LLLRRLLLLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRLLRRRRRRRRLL/inventory,LRRLLRRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLLLLLLRR/inventory,LRLRRLLLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRLLRRRRRRRRLL/highway,LLRLLRRRRRRRRLL,blank,highway,period dx dy,18 -1 -1,
@@ -31057,7 +31252,9 @@ LLRRLRLLLLLLLRR/inventory,LLRRLRLLLLLLLRR,blank,inventory,recorded,finite,review
 LRLLRLRRRRRRRLL/inventory,LRLLRLRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLLLRR/inventory,LRRRLRLLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRLRRRRRRRLL/inventory,LLLLRLRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLLLLRR/inventory,LLLLRRLLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLLLLRR/excluded,LLLLRRLLLLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLLLLLLRR/radius_order,LLLLRRLLLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLLLLRR/deep_reads,LLLLRRLLLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRLLRRRRRRRLL/inventory,LRRRLLRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLLLRR/inventory,LRLLRRLLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLLRRRRRRRLL/inventory,LLRRLLRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -31113,7 +31310,9 @@ LLRRRLRLLLLLLRR/inventory,LLRRRLRLLLLLLRR,blank,inventory,recorded,finite,review
 LRLLLRLRRRRRRLL/inventory,LRLLLRLRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLLLRR/inventory,LRRRRLRLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRRRRRRLL/inventory,LLLLLRLRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLLLLRR/inventory,LLLLLRRLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLLLLRR/excluded,LLLLLRRLLLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLRRLLLLLLRR/radius_order,LLLLLRRLLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLLLLRR/deep_reads,LLLLLRRLLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRLLRRRRRRLL/inventory,LRRRRLLRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLLLLRR/excluded,LRLLLRRLLLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRLLRRRRRRLL/inventory,LLRRRLLRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -31237,7 +31436,9 @@ LLRRRRLRLLLLLRR/inventory,LLRRRRLRLLLLLRR,blank,inventory,recorded,finite,review
 LRLLLLRLRRRRRLL/inventory,LRLLLLRLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLLLLRR/inventory,LRRRRRLRLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRLRRRRRLL/inventory,LLLLLLRLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLLLLRR/inventory,LLLLLLRRLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLLLLRR/excluded,LLLLLLRRLLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLRRLLLLLRR/radius_order,LLLLLLRRLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLRRLLLLLRR/deep_reads,LLLLLLRRLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRRLLRRRRRLL/inventory,LRRRRRLLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLLLRR/excluded,LRLLLLRRLLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLLRRRRRLL/inventory,LLRRRRLLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -31469,7 +31670,9 @@ LLRRRRRLRLLLLRR/inventory,LLRRRRRLRLLLLRR,blank,inventory,recorded,finite,review
 LRLLLLLRLRRRRLL/excluded,LRLLLLLRLRRRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLLLLRR/inventory,LRRRRRRLRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRLRRRRLL/inventory,LLLLLLLRLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLLLLRR/inventory,LLLLLLLRRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLLLLRR/excluded,LLLLLLLRRLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLRRLLLLRR/radius_order,LLLLLLLRRLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLRRLLLLRR/deep_reads,LLLLLLLRRLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRRRLLRRRRLL/inventory,LRRRRRRLLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLLLLRR/excluded,LRLLLLLRRLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLLRRRRLL/inventory,LLRRRRRLLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -31969,7 +32172,9 @@ LLRRRRRRLRLLLRR/inventory,LLRRRRRRLRLLLRR,blank,inventory,recorded,finite,review
 LRLLLLLLRLRRRLL/excluded,LRLLLLLLRLRRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLRLLLRR/inventory,LRRRRRRRLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLRLRRRLL/inventory,LLLLLLLLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRLLLRR/inventory,LLLLLLLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRLLLRR/excluded,LLLLLLLLRRLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLLRRLLLRR/radius_order,LLLLLLLLRRLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLRRLLLRR/deep_reads,LLLLLLLLRRLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRRRRLLRRRLL/inventory,LRRRRRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLLLRR/excluded,LRLLLLLLRRLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRLLRRRLL/inventory,LLRRRRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -31994,6 +32199,8 @@ LRLRLRRRLLRRRLL/inventory,LRLRLRRRLLRRRLL,blank,inventory,recorded,finite,review
 LRRLRLLLRRLLLRR/inventory,LRRLRLLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRLLRRRLL/inventory,LLLRLRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LLLRRLLLRRLLLRR/excluded,LLLRRLLLRRLLLRR,blank,excluded,no translated tail,"logarithmic growth (Miller, reflected in Lean)",
+LLLRRLLLRRLLLRR/radius_order,LLLRRLLLRRLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLRRLLLRR/deep_reads,LLLRRLLLRRLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRLLRRRLLRRRLL/inventory,LRRLLRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLRRLLLRR/highway,LRLRRLLLRRLLLRR,blank,highway,period dx dy,116 -2 2,
 LLRLLRRRLLRRRLL/highway,LLRLLRRRLLRRRLL,blank,highway,period dx dy,18 -1 -1,
@@ -33312,7 +33519,9 @@ LLRLLLRRLLLRRLL/inventory,LLRLLLRRLLLRRLL,blank,inventory,recorded,finite,review
 LLRRRRLLRRRLLRR/inventory,LLRRRRLLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLRRLL/excluded,LRLLLLRRLLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRRRLLRR/inventory,LRRRRRLLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLLRRLL/inventory,LLLLLLRRLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLLRRLL/excluded,LLLLLLRRLLLRRLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLRRLLLRRLL/radius_order,LLLLLLRRLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLRRLLLRRLL/deep_reads,LLLLLLRRLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLRLRRRLLRR/inventory,LLLLLLRLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLLRRLL/inventory,LRRRRRLRLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRRRLLRR/inventory,LRLLLLRLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -33440,7 +33649,9 @@ LLRLLRRLLLLRRLL/read_onset,LLRLLRRLLLLRRLL,blank,read_onset,equals,55,
 LLRRRLLRRRRLLRR/inventory,LLRRRLLRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLLRRLL/excluded,LRLLLRRLLLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRRLLRR/inventory,LRRRRLLRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLLRRLL/inventory,LLLLLRRLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLLRRLL/excluded,LLLLLRRLLLLRRLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLRRLLLLRRLL/radius_order,LLLLLRRLLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLLRRLL/deep_reads,LLLLLRRLLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLRLRRRRLLRR/inventory,LLLLLRLRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLRRLL/inventory,LRRRRLRLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRRLLRR/inventory,LRLLLRLRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -33496,7 +33707,9 @@ LLRLRRLLLLLRRLL/highway,LLRLRRLLLLLRRLL,blank,highway,period dx dy,836 -2 2,
 LLRRLLRRRRRLLRR/inventory,LLRRLLRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLRRLL/inventory,LRLLRRLLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRRLLRR/inventory,LRRRLLRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLLRRLL/inventory,LLLLRRLLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLLRRLL/excluded,LLLLRRLLLLLRRLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLLLLRRLL/radius_order,LLLLRRLLLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLLRRLL/deep_reads,LLLLRRLLLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRRRLLRR/inventory,LLLLRLRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLRRLL/inventory,LRRRLRLLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRRLLRR/inventory,LRLLRLRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -33532,7 +33745,9 @@ LLRLLRRRRRRLLRR/pose_onset,LLRLLRRRRRRLLRR,blank,pose_onset,equals,39,
 LLRLLRRRRRRLLRR/read_onset,LLRLLRRRRRRLLRR,blank,read_onset,equals,55,
 LRLRRLLLLLLRRLL/inventory,LRLRRLLLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRRLLRR/inventory,LRRLLRRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLLRRLL/inventory,LLLRRLLLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLLRRLL/excluded,LLLRRLLLLLLRRLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLLLLRRLL/radius_order,LLLRRLLLLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLLRRLL/deep_reads,LLLRRLLLLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRRRLLRR/inventory,LLLRLRRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLRRLL/inventory,LRRLRLLLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRRLLRR/inventory,LRLRLRRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -33556,7 +33771,9 @@ LLRLLLLLLLLRRLL/excluded,LLRLLLLLLLLRRLL,blank,excluded,no translated tail,east 
 LLRRRRRRRRRLLRR/inventory,LLRRRRRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLRRLL/excluded,LRLLLLLLLLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRRLLRR/inventory,LRRRRRRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLLRRLL/inventory,LLLLLLLLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLLRRLL/excluded,LLLLLLLLLLLRRLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLLLLLRRLL/radius_order,LLLLLLLLLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLLLRRLL/deep_reads,LLLLLLLLLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLLLRLRR/highway,LLLLLLLLLLLRLRR,blank,highway,period dx dy,816 -2 -2,
 LRRRRRRRRRRLRLL/inventory,LRRRRRRRRRRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLRLRR/excluded,LRLLLLLLLLLRLRR,blank,excluded,no translated tail,clockwise square,
@@ -37244,7 +37461,9 @@ LLRLLRRLLLRRLLL/read_onset,LLRLLRRLLLRRLLL,blank,read_onset,equals,55,
 LLRRRLLRRRLLRRR/inventory,LLRRRLLRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLRRLLL/excluded,LRLLLRRLLLRRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRLLRRR/inventory,LRRRRLLRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLRRLLL/inventory,LLLLLRRLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLRRLLL/excluded,LLLLLRRLLLRRLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLRRLLLRRLLL/radius_order,LLLLLRRLLLRRLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLRRLLL/deep_reads,LLLLLRRLLLRRLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLRLRRRLLRRR/inventory,LLLLLRLRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLRRLLL/inventory,LRRRRLRLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRLLRRR/inventory,LRLLLRLRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -37300,7 +37519,9 @@ LLRLRRLLLLRRLLL/read_onset,LLRLRRLLLLRRLLL,blank,read_onset,equals,296031,
 LLRRLLRRRRLLRRR/inventory,LLRRLLRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLRRLLL/inventory,LRLLRRLLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRLLRRR/inventory,LRRRLLRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLRRLLL/inventory,LLLLRRLLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLRRLLL/excluded,LLLLRRLLLLRRLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLLLRRLLL/radius_order,LLLLRRLLLLRRLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLRRLLL/deep_reads,LLLLRRLLLLRRLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRRLLRRR/inventory,LLLLRLRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLRRLLL/inventory,LRRRLRLLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRLLRRR/inventory,LRLLRLRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -37332,7 +37553,9 @@ LLRLLRRRRRLLRRR/pose_onset,LLRLLRRRRRLLRRR,blank,pose_onset,equals,39,
 LLRLLRRRRRLLRRR/read_onset,LLRLLRRRRRLLRRR,blank,read_onset,equals,55,
 LRLRRLLLLLRRLLL/inventory,LRLRRLLLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRLLRRR/inventory,LRRLLRRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLRRLLL/inventory,LLLRRLLLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLRRLLL/excluded,LLLRRLLLLLRRLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLLLRRLLL/radius_order,LLLRRLLLLLRRLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLRRLLL/deep_reads,LLLRRLLLLLRRLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRRLLRRR/inventory,LLLRLRRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLRRLLL/inventory,LRRLRLLLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRLLRRR/inventory,LRLRLRRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -37356,7 +37579,9 @@ LLRLLLLLLLRRLLL/excluded,LLRLLLLLLLRRLLL,blank,excluded,no translated tail,east 
 LLRRRRRRRRLLRRR/inventory,LLRRRRRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRRLLL/excluded,LRLLLLLLLLRRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRLLRRR/inventory,LRRRRRRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLRRLLL/inventory,LLLLLLLLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLRRLLL/excluded,LLLLLLLLLLRRLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLLLLRRLLL/radius_order,LLLLLLLLLLRRLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLLRRLLL/deep_reads,LLLLLLLLLLRRLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLLRLRRR/inventory,LLLLLLLLLLRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRRLRLLL/inventory,LRRRRRRRRRLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRLRRR/excluded,LRLLLLLLLLRLRRR,blank,excluded,no translated tail,clockwise square,
@@ -39236,7 +39461,9 @@ LLRLRRLLLRRLLLL/highway,LLRLRRLLLRRLLLL,blank,highway,period dx dy,196 2 -2,
 LLRRLLRRRLLRRRR/inventory,LLRRLLRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLRRLLLL/inventory,LRLLRRLLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRLLRRRR/inventory,LRRRLLRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLRRLLLL/inventory,LLLLRRLLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLRRLLLL/excluded,LLLLRRLLLRRLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLLRRLLLL/radius_order,LLLLRRLLLRRLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLRRLLLL/deep_reads,LLLLRRLLLRRLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRLLRRRR/inventory,LLLLRLRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLRRLLLL/inventory,LRRRLRLLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRLLRRRR/inventory,LRLLRLRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -39272,7 +39499,9 @@ LLRLLRRRRLLRRRR/pose_onset,LLRLLRRRRLLRRRR,blank,pose_onset,equals,39,
 LLRLLRRRRLLRRRR/read_onset,LLRLLRRRRLLRRRR,blank,read_onset,equals,55,
 LRLRRLLLLRRLLLL/inventory,LRLRRLLLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRLLRRRR/inventory,LRRLLRRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLRRLLLL/inventory,LLLRRLLLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLRRLLLL/excluded,LLLRRLLLLRRLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLLRRLLLL/radius_order,LLLRRLLLLRRLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLRRLLLL/deep_reads,LLLRRLLLLRRLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRLLRRRR/inventory,LLLRLRRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLRRLLLL/inventory,LRRLRLLLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRLLRRRR/inventory,LRLRLRRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -39300,7 +39529,9 @@ LLRLLLLLLRRLLLL/excluded,LLRLLLLLLRRLLLL,blank,excluded,no translated tail,east 
 LLRRRRRRRLLRRRR/inventory,LLRRRRRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRLLLL/excluded,LRLLLLLLLRRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLLRRRR/inventory,LRRRRRRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRRLLLL/inventory,LLLLLLLLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRRLLLL/excluded,LLLLLLLLLRRLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLLLRRLLLL/radius_order,LLLLLLLLLRRLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLRRLLLL/deep_reads,LLLLLLLLLRRLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLRLRRRR/highway,LLLLLLLLLRLRRRR,blank,highway,period dx dy,7776 8 8,
 LRRRRRRRRLRLLLL/inventory,LRRRRRRRRLRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLRRRR/excluded,LRLLLLLLLRLRRRR,blank,excluded,no translated tail,clockwise square,
@@ -40216,7 +40447,9 @@ LLRLLRRRLLRRRRR/pose_onset,LLRLLRRRLLRRRRR,blank,pose_onset,equals,39,
 LLRLLRRRLLRRRRR/read_onset,LLRLLRRRLLRRRRR,blank,read_onset,equals,55,
 LRLRRLLLRRLLLLL/highway,LRLRRLLLRRLLLLL,blank,highway,period dx dy,116 2 -2,
 LRRLLRRRLLRRRRR/inventory,LRRLLRRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLRRLLLLL/inventory,LLLRRLLLRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLRRLLLLL/excluded,LLLRRLLLRRLLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLRRLLLLL/radius_order,LLLRRLLLRRLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLRRLLLLL/deep_reads,LLLRRLLLRRLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRLLRRRRR/inventory,LLLRLRRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLRRLLLLL/inventory,LRRLRLLLRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRLLRRRRR/inventory,LRLRLRRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -40240,7 +40473,9 @@ LLRLLLLLRRLLLLL/excluded,LLRLLLLLRRLLLLL,blank,excluded,no translated tail,east 
 LLRRRRRRLLRRRRR/inventory,LLRRRRRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLLLLL/excluded,LRLLLLLLRRLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLRRRRR/inventory,LRRRRRRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRLLLLL/inventory,LLLLLLLLRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRLLLLL/excluded,LLLLLLLLRRLLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLLRRLLLLL/radius_order,LLLLLLLLRRLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLRRLLLLL/deep_reads,LLLLLLLLRRLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLRLRRRRR/inventory,LLLLLLLLRLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRLRLLLLL/inventory,LRRRRRRRLRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRRRRR/excluded,LRLLLLLLRLRRRRR,blank,excluded,no translated tail,clockwise square,
@@ -40728,7 +40963,9 @@ LLRLLLLRRLLLLLL/excluded,LLRLLLLRRLLLLLL,blank,excluded,no translated tail,east 
 LLRRRRRLLRRRRRR/inventory,LLRRRRRLLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLLLLLL/excluded,LRLLLLLRRLLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRRRRRR/inventory,LRRRRRRLLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLLLLLL/inventory,LLLLLLLRRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLLLLLL/excluded,LLLLLLLRRLLLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLRRLLLLLL/radius_order,LLLLLLLRRLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLRRLLLLLL/deep_reads,LLLLLLLRRLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLRLRRRRRR/inventory,LLLLLLLRLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRLLLLLL/inventory,LRRRRRRLRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRRRRRR/excluded,LRLLLLLRLRRRRRR,blank,excluded,no translated tail,clockwise square,
@@ -40960,7 +41197,9 @@ LLRLLLRRLLLLLLL/inventory,LLRLLLRRLLLLLLL,blank,inventory,recorded,finite,review
 LLRRRRLLRRRRRRR/inventory,LLRRRRLLRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLLLLL/excluded,LRLLLLRRLLLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRRRRRRR/inventory,LRRRRRLLRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLLLLLL/inventory,LLLLLLRRLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLLLLLL/excluded,LLLLLLRRLLLLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLRRLLLLLLL/radius_order,LLLLLLRRLLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLRRLLLLLLL/deep_reads,LLLLLLRRLLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLRLRRRRRRR/inventory,LLLLLLRLRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLLLLLL/inventory,LRRRRRLRLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRRRRRRR/inventory,LRLLLLRLRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -41080,7 +41319,9 @@ LLRLLRRLLLLLLLL/read_onset,LLRLLRRLLLLLLLL,blank,read_onset,equals,55,
 LLRRRLLRRRRRRRR/inventory,LLRRRLLRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLLLLLL/excluded,LRLLLRRLLLLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRRRRRR/inventory,LRRRRLLRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLLLLLL/inventory,LLLLLRRLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLLLLLL/excluded,LLLLLRRLLLLLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLRRLLLLLLLL/radius_order,LLLLLRRLLLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLLLLLL/deep_reads,LLLLLRRLLLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLRLRRRRRRRR/inventory,LLLLLRLRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLLLLL/inventory,LRRRRLRLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRRRRRR/inventory,LRLLLRLRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -41132,7 +41373,9 @@ LLRLRRLLLLLLLLL/excluded,LLRLRRLLLLLLLLL,blank,excluded,no translated tail,expan
 LLRRLLRRRRRRRRR/inventory,LLRRLLRRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLLLLL/inventory,LRLLRRLLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRRRRRR/inventory,LRRRLLRRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLLLLLL/inventory,LLLLRRLLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLLLLLL/excluded,LLLLRRLLLLLLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLLLLLLLL/radius_order,LLLLRRLLLLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLLLLLL/deep_reads,LLLLRRLLLLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRRRRRRR/inventory,LLLLRLRRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLLLLL/inventory,LRRRLRLLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRRRRRR/inventory,LRLLRLRRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -41164,7 +41407,9 @@ LLRLLRRRRRRRRRR/pose_onset,LLRLLRRRRRRRRRR,blank,pose_onset,equals,39,
 LLRLLRRRRRRRRRR/read_onset,LLRLLRRRRRRRRRR,blank,read_onset,equals,55,
 LRLRRLLLLLLLLLL/inventory,LRLRRLLLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRRRRRR/inventory,LRRLLRRRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLLLLLL/inventory,LLLRRLLLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLLLLLL/excluded,LLLRRLLLLLLLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLLLLLLLL/radius_order,LLLRRLLLLLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLLLLLL/deep_reads,LLLRRLLLLLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRRRRRRR/inventory,LLLRLRRRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLLLLL/inventory,LRRLRLLLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRRRRRR/inventory,LRLRLRRRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -51052,7 +51297,9 @@ LLRLLRRRLLRRRLLR/pose_onset,LLRLLRRRLLRRRLLR,blank,pose_onset,equals,39,
 LLRLLRRRLLRRRLLR/read_onset,LLRLLRRRLLRRRLLR,blank,read_onset,equals,55,
 LRLRRLLLRRLLLRRL/highway,LRLRRLLLRRLLLRRL,blank,highway,period dx dy,116 -2 2,
 LRRLLRRRLLRRRLLR/inventory,LRRLLRRRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLRRLLLRRL/inventory,LLLRRLLLRRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLRRLLLRRL/excluded,LLLRRLLLRRLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLRRLLLRRL/radius_order,LLLRRLLLRRLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLRRLLLRRL/deep_reads,LLLRRLLLRRLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRLLRRRLLR/inventory,LLLRLRRRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLRRLLLRRL/inventory,LRRLRLLLRRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRLLRRRLLR/inventory,LRLRLRRRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -51076,7 +51323,9 @@ LLRLLLLLRRLLLRRL/excluded,LLRLLLLLRRLLLRRL,blank,excluded,no translated tail,eas
 LLRRRRRRLLRRRLLR/inventory,LLRRRRRRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLLLRRL/excluded,LRLLLLLLRRLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLRRRLLR/inventory,LRRRRRRRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRLLLRRL/inventory,LLLLLLLLRRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRLLLRRL/excluded,LLLLLLLLRRLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLLRRLLLRRL/radius_order,LLLLLLLLRRLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLRRLLLRRL/deep_reads,LLLLLLLLRRLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLRLRRRLLR/highway,LLLLLLLLRLRRRLLR,blank,highway,period dx dy,220 -2 2,
 LRRRRRRRLRLLLRRL/inventory,LRRRRRRRLRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRRRLLR/excluded,LRLLLLLLRLRRRLLR,blank,excluded,no translated tail,clockwise square,
@@ -51593,6 +51842,8 @@ LLRRRRRLLRRRRLLR/inventory,LLRRRRRLLRRRRLLR,blank,inventory,recorded,finite,revi
 LRLLLLLRRLLLLRRL/excluded,LRLLLLLRRLLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRRRRLLR/inventory,LRRRRRRLLRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRRLLLLRRL/excluded,LLLLLLLRRLLLLRRL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLRRLLLLRRL/radius_order,LLLLLLLRRLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLRRLLLLRRL/deep_reads,LLLLLLLRRLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLRLRRRRLLR/inventory,LLLLLLLRLRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRLLLLRRL/inventory,LRRRRRRLRLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRRRRLLR/excluded,LRLLLLLRLRRRRLLR,blank,excluded,no translated tail,clockwise square,
@@ -51852,7 +52103,9 @@ LLRLLLRRLLLLLRRL/inventory,LLRLLLRRLLLLLRRL,blank,inventory,recorded,finite,revi
 LLRRRRLLRRRRRLLR/inventory,LLRRRRLLRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLLLRRL/excluded,LRLLLLRRLLLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRRRRRLLR/inventory,LRRRRRLLRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLLLLRRL/inventory,LLLLLLRRLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLLLLRRL/excluded,LLLLLLRRLLLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLRRLLLLLRRL/radius_order,LLLLLLRRLLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLRRLLLLLRRL/deep_reads,LLLLLLRRLLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLRLRRRRRLLR/inventory,LLLLLLRLRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLLLLRRL/inventory,LRRRRRLRLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRRRRRLLR/excluded,LRLLLLRLRRRRRLLR,blank,excluded,no translated tail,clockwise square,
@@ -51985,6 +52238,8 @@ LLRRRLLRRRRRRLLR/inventory,LLRRRLLRRRRRRLLR,blank,inventory,recorded,finite,revi
 LRLLLRRLLLLLLRRL/excluded,LRLLLRRLLLLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRRRRLLR/inventory,LRRRRLLRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRRLLLLLLRRL/excluded,LLLLLRRLLLLLLRRL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLRRLLLLLLRRL/radius_order,LLLLLRRLLLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLLLLRRL/deep_reads,LLLLLRRLLLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLRLRRRRRRLLR/inventory,LLLLLRLRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLLLRRL/inventory,LRRRRLRLLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRRRRLLR/inventory,LRLLLRLRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -52052,7 +52307,9 @@ LLRLRRLLLLLLLRRL/read_onset,LLRLRRLLLLLLLRRL,blank,read_onset,equals,256343,
 LLRRLLRRRRRRRLLR/inventory,LLRRLLRRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLLLRRL/inventory,LRLLRRLLLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRRRRLLR/inventory,LRRRLLRRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLLLLRRL/inventory,LLLLRRLLLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLLLLRRL/excluded,LLLLRRLLLLLLLRRL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLLLLLLRRL/radius_order,LLLLRRLLLLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLLLLRRL/deep_reads,LLLLRRLLLLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRRRRRLLR/inventory,LLLLRLRRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLLLRRL/inventory,LRRRLRLLLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRRRRLLR/inventory,LRLLRLRRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -52085,6 +52342,8 @@ LLRLLRRRRRRRRLLR/read_onset,LLRLLRRRRRRRRLLR,blank,read_onset,equals,55,
 LRLRRLLLLLLLLRRL/inventory,LRLRRLLLLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRRRRLLR/inventory,LRRLLRRRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LLLRRLLLLLLLLRRL/excluded,LLLRRLLLLLLLLRRL,blank,excluded,no translated tail,even cyclic runs,
+LLLRRLLLLLLLLRRL/radius_order,LLLRRLLLLLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLLLLRRL/deep_reads,LLLRRLLLLLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRRRRRLLR/inventory,LLLRLRRRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLLLRRL/inventory,LRRLRLLLLLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRRRRLLR/inventory,LRLRLRRRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -52109,6 +52368,8 @@ LLRRRRRRRRRRRLLR/inventory,LLRRRRRRRRRRRLLR,blank,inventory,recorded,finite,revi
 LRLLLLLLLLLLLRRL/excluded,LRLLLLLLLLLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRRRRLLR/inventory,LRRRRRRRRRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLLLLLRRL/excluded,LLLLLLLLLLLLLRRL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLLLLLLLRRL/radius_order,LLLLLLLLLLLLLRRL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLLLLLRRL/deep_reads,LLLLLLLLLLLLLRRL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLLLLLRLR/inventory,LLLLLLLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRRRRRLRL/inventory,LRRRRRRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLLLRLR/excluded,LRLLLLLLLLLLLRLR,blank,excluded,no translated tail,clockwise square,
@@ -62958,6 +63219,8 @@ LLLLLLLLLLLLLLRL/path_onset,LLLLLLLLLLLLLLRL,blank,path_onset,equals,10187948616
 LLLLLLLLLLLLLLRL/pose_onset,LLLLLLLLLLLLLLRL,blank,pose_onset,equals,10187948617,
 LLLLLLLLLLLLLLRL/read_onset,LLLLLLLLLLLLLLRL,blank,read_onset,equals,10187948653,
 LLLLLLLLLLLLLLRR/excluded,LLLLLLLLLLLLLLRR,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLLLLLLLLRR/radius_order,LLLLLLLLLLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLLLLLLRR/deep_reads,LLLLLLLLLLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRRRRRRRRRRLL/inventory,LRRRRRRRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLLLLRR/excluded,LRLLLLLLLLLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRRRRRLL/excluded,LLRRRRRRRRRRRRLL,blank,excluded,no translated tail,even cyclic runs,
@@ -62981,7 +63244,9 @@ LLRLRLLLLLLLLLRR/inventory,LLRLRLLLLLLLLLRR,blank,inventory,recorded,finite,revi
 LRLRLRRRRRRRRRLL/inventory,LRLRLRRRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLLLLRR/inventory,LRRLRLLLLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRRRRRRRLL/inventory,LLLRLRRRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLLLLLRR/inventory,LLLRRLLLLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLLLLLRR/excluded,LLLRRLLLLLLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLLLLLLLRR/radius_order,LLLRRLLLLLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLLLLLRR/deep_reads,LLLRRLLLLLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRLLRRRRRRRRRLL/inventory,LRRLLRRRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLLLLLLLRR/inventory,LRLRRLLLLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRLLRRRRRRRRRLL/highway,LLRLLRRRRRRRRRLL,blank,highway,period dx dy,18 -1 -1,
@@ -63014,6 +63279,8 @@ LRLLRLRRRRRRRRLL/inventory,LRLLRLRRRRRRRRLL,blank,inventory,recorded,finite,revi
 LRRRLRLLLLLLLLRR/inventory,LRRRLRLLLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRLRRRRRRRRLL/inventory,LLLLRLRRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LLLLRRLLLLLLLLRR/excluded,LLLLRRLLLLLLLLRR,blank,excluded,no translated tail,even cyclic runs,
+LLLLRRLLLLLLLLRR/radius_order,LLLLRRLLLLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLLLLLRR/deep_reads,LLLLRRLLLLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRLLRRRRRRRRLL/inventory,LRRRLLRRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLLLLRR/inventory,LRLLRRLLLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLLRRRRRRRRLL/excluded,LLRRLLRRRRRRRRLL,blank,excluded,no translated tail,even cyclic runs,
@@ -63073,7 +63340,9 @@ LLRRRLRLLLLLLLRR/inventory,LLRRRLRLLLLLLLRR,blank,inventory,recorded,finite,revi
 LRLLLRLRRRRRRRLL/inventory,LRLLLRLRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLLLLRR/inventory,LRRRRLRLLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRRRRRRRLL/inventory,LLLLLRLRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLLLLLRR/inventory,LLLLLRRLLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLLLLLRR/excluded,LLLLLRRLLLLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLRRLLLLLLLRR/radius_order,LLLLLRRLLLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLLLLLRR/deep_reads,LLLLLRRLLLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRLLRRRRRRRLL/inventory,LRRRRLLRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLLLLLRR/excluded,LRLLLRRLLLLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRLLRRRRRRRLL/inventory,LLRRRLLRRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -63194,6 +63463,8 @@ LRLLLLRLRRRRRRLL/inventory,LRLLLLRLRRRRRRLL,blank,inventory,recorded,finite,revi
 LRRRRRLRLLLLLLRR/inventory,LRRRRRLRLLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRLRRRRRRLL/inventory,LLLLLLRLRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRRLLLLLLRR/excluded,LLLLLLRRLLLLLLRR,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLRRLLLLLLRR/radius_order,LLLLLLRRLLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLRRLLLLLLRR/deep_reads,LLLLLLRRLLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRRLLRRRRRRLL/inventory,LRRRRRLLRRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLLLLRR/excluded,LRLLLLRRLLLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLLRRRRRRLL/excluded,LLRRRRLLRRRRRRLL,blank,excluded,no translated tail,even cyclic runs,
@@ -63457,7 +63728,9 @@ LLRRRRRLRLLLLLRR/inventory,LLRRRRRLRLLLLLRR,blank,inventory,recorded,finite,revi
 LRLLLLLRLRRRRRLL/excluded,LRLLLLLRLRRRRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLLLLLRR/inventory,LRRRRRRLRLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRLRRRRRLL/inventory,LLLLLLLRLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLLLLLRR/inventory,LLLLLLLRRLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLLLLLRR/excluded,LLLLLLLRRLLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLRRLLLLLRR/radius_order,LLLLLLLRRLLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLRRLLLLLRR/deep_reads,LLLLLLLRRLLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRRRLLRRRRRLL/inventory,LRRRRRRLLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLLLLLRR/excluded,LRLLLLLRRLLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLLRRRRRLL/inventory,LLRRRRRLLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -63986,6 +64259,8 @@ LRLLLLLLRLRRRRLL/excluded,LRLLLLLLRLRRRRLL,blank,excluded,no translated tail,clo
 LRRRRRRRLRLLLLRR/inventory,LRRRRRRRLRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLRLRRRRLL/inventory,LLLLLLLLRLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLRRLLLLRR/excluded,LLLLLLLLRRLLLLRR,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLLRRLLLLRR/radius_order,LLLLLLLLRRLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLRRLLLLRR/deep_reads,LLLLLLLLRRLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRRRRLLRRRRLL/inventory,LRRRRRRRLLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLLLLRR/excluded,LRLLLLLLRRLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRLLRRRRLL/excluded,LLRRRRRRLLRRRRLL,blank,excluded,no translated tail,even cyclic runs,
@@ -64009,7 +64284,9 @@ LLRLRLLLRRLLLLRR/inventory,LLRLRLLLRRLLLLRR,blank,inventory,recorded,finite,revi
 LRLRLRRRLLRRRRLL/inventory,LRLRLRRRLLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLRRLLLLRR/inventory,LRRLRLLLRRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRLLRRRRLL/inventory,LLLRLRRRLLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLRRLLLLRR/inventory,LLLRRLLLRRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLRRLLLLRR/excluded,LLLRRLLLRRLLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLRRLLLLRR/radius_order,LLLRRLLLRRLLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLRRLLLLRR/deep_reads,LLLRRLLLRRLLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRLLRRRLLRRRRLL/inventory,LRRLLRRRLLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLRRLLLLRR/highway,LRLRRLLLRRLLLLRR,blank,highway,period dx dy,116 -2 2,
 LLRLLRRRLLRRRRLL/highway,LLRLLRRRLLRRRRLL,blank,highway,period dx dy,18 -1 -1,
@@ -65009,7 +65286,9 @@ LLRRRRRRRLRLLLRR/inventory,LLRRRRRRRLRLLLRR,blank,inventory,recorded,finite,revi
 LRLLLLLLLRLRRRLL/excluded,LRLLLLLLLRLRRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLRLLLRR/inventory,LRRRRRRRRLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLRLRRRLL/inventory,LLLLLLLLLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRRLLLRR/inventory,LLLLLLLLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRRLLLRR/excluded,LLLLLLLLLRRLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLLLRRLLLRR/radius_order,LLLLLLLLLRRLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLRRLLLRR/deep_reads,LLLLLLLLLRRLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRRRRRRLLRRRLL/inventory,LRRRRRRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRLLLRR/excluded,LRLLLLLLLRRLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRLLRRRLL/inventory,LLRRRRRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -65037,7 +65316,9 @@ LLRLRLLLLRRLLLRR/inventory,LLRLRLLLLRRLLLRR,blank,inventory,recorded,finite,revi
 LRLRLRRRRLLRRRLL/inventory,LRLRLRRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLRRLLLRR/inventory,LRRLRLLLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRRLLRRRLL/inventory,LLLRLRRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLRRLLLRR/inventory,LLLRRLLLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLRRLLLRR/excluded,LLLRRLLLLRRLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLLRRLLLRR/radius_order,LLLRRLLLLRRLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLRRLLLRR/deep_reads,LLLRRLLLLRRLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRLLRRRRLLRRRLL/inventory,LRRLLRRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLLRRLLLRR/inventory,LRLRRLLLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRLLRRRRLLRRRLL/highway,LLRLLRRRRLLRRRLL,blank,highway,period dx dy,18 -1 -1,
@@ -65073,7 +65354,9 @@ LLRRLRLLLRRLLLRR/read_onset,LLRRLRLLLRRLLLRR,blank,read_onset,equals,297,
 LRLLRLRRRLLRRRLL/inventory,LRLLRLRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLRRLLLRR/inventory,LRRRLRLLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRLRRRLLRRRLL/inventory,LLLLRLRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLRRLLLRR/inventory,LLLLRRLLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLRRLLLRR/excluded,LLLLRRLLLRRLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLLRRLLLRR/radius_order,LLLLRRLLLRRLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLRRLLLRR/deep_reads,LLLLRRLLLRRLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LRRRLLRRRLLRRRLL/inventory,LRRRLLRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLRRLLLRR/inventory,LRLLRRLLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLLRRRLLRRRLL/inventory,LLRRLLRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -67936,7 +68219,9 @@ LLRLLLLRRLLLRRLL/excluded,LLRLLLLRRLLLRRLL,blank,excluded,no translated tail,eas
 LLRRRRRLLRRRLLRR/inventory,LLRRRRRLLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLLLRRLL/excluded,LRLLLLLRRLLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRRRLLRR/inventory,LRRRRRRLLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLLLRRLL/inventory,LLLLLLLRRLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLLLRRLL/excluded,LLLLLLLRRLLLRRLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLLRRLLLRRLL/radius_order,LLLLLLLRRLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLRRLLLRRLL/deep_reads,LLLLLLLRRLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLRLRRRLLRR/inventory,LLLLLLLRLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRLLLRRLL/inventory,LRRRRRRLRLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRRRLLRR/excluded,LRLLLLLRLRRRLLRR,blank,excluded,no translated tail,clockwise square,
@@ -68185,6 +68470,8 @@ LLRRRRLLRRRRLLRR/excluded,LLRRRRLLRRRRLLRR,blank,excluded,no translated tail,eve
 LRLLLLRRLLLLRRLL/excluded,LRLLLLRRLLLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRRRRLLRR/inventory,LRRRRRLLRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRRLLLLRRLL/excluded,LLLLLLRRLLLLRRLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLRRLLLLRRLL/radius_order,LLLLLLRRLLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLRRLLLLRRLL/deep_reads,LLLLLLRRLLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLRLRRRRLLRR/highway,LLLLLLRLRRRRLLRR,blank,highway,period dx dy,746 5 -5,
 LRRRRRLRLLLLRRLL/inventory,LRRRRRLRLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRRRRLLRR/inventory,LRLLLLRLRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -68316,7 +68603,9 @@ LLRLLRRLLLLLRRLL/read_onset,LLRLLRRLLLLLRRLL,blank,read_onset,equals,55,
 LLRRRLLRRRRRLLRR/inventory,LLRRRLLRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLLLRRLL/excluded,LRLLLRRLLLLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRRRLLRR/inventory,LRRRRLLRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLLLRRLL/inventory,LLLLLRRLLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLLLRRLL/excluded,LLLLLRRLLLLLRRLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLRRLLLLLRRLL/radius_order,LLLLLRRLLLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLLLRRLL/deep_reads,LLLLLRRLLLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLRLRRRRRLLRR/inventory,LLLLLRLRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLLRRLL/inventory,LRRRRLRLLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRRRLLRR/inventory,LRLLLRLRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -68369,6 +68658,8 @@ LLRRLLRRRRRRLLRR/excluded,LLRRLLRRRRRRLLRR,blank,excluded,no translated tail,eve
 LRLLRRLLLLLLRRLL/inventory,LRLLRRLLLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRRRLLRR/inventory,LRRRLLRRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRRLLLLLLRRLL/excluded,LLLLRRLLLLLLRRLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLRRLLLLLLRRLL/radius_order,LLLLRRLLLLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLLLRRLL/deep_reads,LLLLRRLLLLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRRRRLLRR/inventory,LLLLRLRRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLLRRLL/inventory,LRRRLRLLLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRRRLLRR/inventory,LRLLRLRRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -68400,7 +68691,9 @@ LLRLLRRRRRRRLLRR/pose_onset,LLRLLRRRRRRRLLRR,blank,pose_onset,equals,39,
 LLRLLRRRRRRRLLRR/read_onset,LLRLLRRRRRRRLLRR,blank,read_onset,equals,55,
 LRLRRLLLLLLLRRLL/inventory,LRLRRLLLLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRRRLLRR/inventory,LRRLLRRRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLLLRRLL/inventory,LLLRRLLLLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLLLRRLL/excluded,LLLRRLLLLLLLRRLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLLLLLRRLL/radius_order,LLLRRLLLLLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLLLRRLL/deep_reads,LLLRRLLLLLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRRRRLLRR/inventory,LLLRLRRRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLLRRLL/inventory,LRRLRLLLLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRRRLLRR/inventory,LRLRLRRRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -68425,6 +68718,8 @@ LLRRRRRRRRRRLLRR/excluded,LLRRRRRRRRRRLLRR,blank,excluded,no translated tail,eve
 LRLLLLLLLLLLRRLL/excluded,LRLLLLLLLLLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRRRLLRR/inventory,LRRRRRRRRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLLLLRRLL/excluded,LLLLLLLLLLLLRRLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLLLLLLRRLL/radius_order,LLLLLLLLLLLLRRLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLLLLRRLL/deep_reads,LLLLLLLLLLLLRRLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLLLLRLRR/highway,LLLLLLLLLLLLRLRR,blank,highway,period dx dy,872 -2 2,
 LLLLLLLLLLLLRLRR/least_period,LLLLLLLLLLLLRLRR,blank,least_period,equals,872,
 LLLLLLLLLLLLRLRR/path_onset,LLLLLLLLLLLLRLRR,blank,path_onset,equals,375686964,
@@ -76372,7 +76667,9 @@ LLRLLLRRLLLRRLLL/inventory,LLRLLLRRLLLRRLLL,blank,inventory,recorded,finite,revi
 LLRRRRLLRRRLLRRR/inventory,LLRRRRLLRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLRRLLL/excluded,LRLLLLRRLLLRRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRRRLLRRR/inventory,LRRRRRLLRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLLRRLLL/inventory,LLLLLLRRLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLLRRLLL/excluded,LLLLLLRRLLLRRLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLLRRLLLRRLLL/radius_order,LLLLLLRRLLLRRLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLRRLLLRRLLL/deep_reads,LLLLLLRRLLLRRLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLRLRRRLLRRR/inventory,LLLLLLRLRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLLRRLLL/inventory,LRRRRRLRLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRRRLLRRR/excluded,LRLLLLRLRRRLLRRR,blank,excluded,no translated tail,clockwise square,
@@ -76509,6 +76806,8 @@ LLRRRLLRRRRLLRRR/inventory,LLRRRLLRRRRLLRRR,blank,inventory,recorded,finite,revi
 LRLLLRRLLLLRRLLL/excluded,LRLLLRRLLLLRRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRRLLRRR/inventory,LRRRRLLRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRRLLLLRRLLL/excluded,LLLLLRRLLLLRRLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLRRLLLLRRLLL/radius_order,LLLLLRRLLLLRRLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLLRRLLL/deep_reads,LLLLLRRLLLLRRLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLRLRRRRLLRRR/inventory,LLLLLRLRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLRRLLL/inventory,LRRRRLRLLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRRLLRRR/inventory,LRLLLRLRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -76568,7 +76867,9 @@ LLRLRRLLLLLRRLLL/highway,LLRLRRLLLLLRRLLL,blank,highway,period dx dy,232 -2 2,
 LLRRLLRRRRRLLRRR/inventory,LLRRLLRRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLRRLLL/inventory,LRLLRRLLLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRRLLRRR/inventory,LRRRLLRRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLLRRLLL/inventory,LLLLRRLLLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLLRRLLL/excluded,LLLLRRLLLLLRRLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLLLLRRLLL/radius_order,LLLLRRLLLLLRRLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLLRRLLL/deep_reads,LLLLRRLLLLLRRLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRRRLLRRR/inventory,LLLLRLRRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLRRLLL/inventory,LRRRLRLLLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRRLLRRR/inventory,LRLLRLRRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -76609,6 +76910,8 @@ LLRLLRRRRRRLLRRR/read_onset,LLRLLRRRRRRLLRRR,blank,read_onset,equals,55,
 LRLRRLLLLLLRRLLL/inventory,LRLRRLLLLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRRLLRRR/inventory,LRRLLRRRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRRLLLLLLRRLLL/excluded,LLLRRLLLLLLRRLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLRRLLLLLLRRLLL/radius_order,LLLRRLLLLLLRRLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLLRRLLL/deep_reads,LLLRRLLLLLLRRLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRRRLLRRR/inventory,LLLRLRRRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLRRLLL/inventory,LRRLRLLLLLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRRLLRRR/inventory,LRLRLRRRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -76633,6 +76936,8 @@ LLRRRRRRRRRLLRRR/inventory,LLRRRRRRRRRLLRRR,blank,inventory,recorded,finite,revi
 LRLLLLLLLLLRRLLL/excluded,LRLLLLLLLLLRRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRRLLRRR/inventory,LRRRRRRRRRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLLLRRLLL/excluded,LLLLLLLLLLLRRLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLLLLLRRLLL/radius_order,LLLLLLLLLLLRRLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLLLRRLLL/deep_reads,LLLLLLLLLLLRRLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLLLRLRRR/inventory,LLLLLLLLLLLRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRRRLRLLL/inventory,LRRRRRRRRRRLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLRLRRR/excluded,LRLLLLLLLLLRLRRR,blank,excluded,no translated tail,clockwise square,
@@ -80664,7 +80969,9 @@ LLRLLRRLLLRRLLLL/read_onset,LLRLLRRLLLRRLLLL,blank,read_onset,equals,55,
 LLRRRLLRRRLLRRRR/inventory,LLRRRLLRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLRRLLLL/excluded,LRLLLRRLLLRRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRLLRRRR/inventory,LRRRRLLRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLRRLLLL/inventory,LLLLLRRLLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLRRLLLL/excluded,LLLLLRRLLLRRLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLLRRLLLRRLLLL/radius_order,LLLLLRRLLLRRLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLRRLLLL/deep_reads,LLLLLRRLLLRRLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLRLRRRLLRRRR/inventory,LLLLLRLRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLRRLLLL/inventory,LRRRRLRLLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRLLRRRR/inventory,LRLLLRLRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -80717,6 +81024,8 @@ LLRRLLRRRRLLRRRR/excluded,LLRRLLRRRRLLRRRR,blank,excluded,no translated tail,eve
 LRLLRRLLLLRRLLLL/inventory,LRLLRRLLLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRLLRRRR/inventory,LRRRLLRRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRRLLLLRRLLLL/excluded,LLLLRRLLLLRRLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLRRLLLLRRLLLL/radius_order,LLLLRRLLLLRRLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLRRLLLL/deep_reads,LLLLRRLLLLRRLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRRLLRRRR/inventory,LLLLRLRRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLRRLLLL/inventory,LRRRLRLLLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRLLRRRR/inventory,LRLLRLRRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -80748,7 +81057,9 @@ LLRLLRRRRRLLRRRR/pose_onset,LLRLLRRRRRLLRRRR,blank,pose_onset,equals,39,
 LLRLLRRRRRLLRRRR/read_onset,LLRLLRRRRRLLRRRR,blank,read_onset,equals,55,
 LRLRRLLLLLRRLLLL/inventory,LRLRRLLLLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRLLRRRR/inventory,LRRLLRRRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLRRLLLL/inventory,LLLRRLLLLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLRRLLLL/excluded,LLLRRLLLLLRRLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLLLRRLLLL/radius_order,LLLRRLLLLLRRLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLRRLLLL/deep_reads,LLLRRLLLLLRRLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRRLLRRRR/inventory,LLLRLRRRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLRRLLLL/inventory,LRRLRLLLLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRLLRRRR/inventory,LRLRLRRRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -80773,6 +81084,8 @@ LLRRRRRRRRLLRRRR/excluded,LLRRRRRRRRLLRRRR,blank,excluded,no translated tail,eve
 LRLLLLLLLLRRLLLL/excluded,LRLLLLLLLLRRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRLLRRRR/inventory,LRRRRRRRRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLLRRLLLL/excluded,LLLLLLLLLLRRLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLLLLRRLLLL/radius_order,LLLLLLLLLLRRLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLLRRLLLL/deep_reads,LLLLLLLLLLRRLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLLRLRRRR/highway,LLLLLLLLLLRLRRRR,blank,highway,period dx dy,1032 2 2,
 LRRRRRRRRRLRLLLL/inventory,LRRRRRRRRRLRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRLRRRR/excluded,LRLLLLLLLLRLRRRR,blank,excluded,no translated tail,clockwise square,
@@ -82792,7 +83105,9 @@ LLRLRRLLLRRLLLLL/highway,LLRLRRLLLRRLLLLL,blank,highway,period dx dy,424 2 2,
 LLRRLLRRRLLRRRRR/inventory,LLRRLLRRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLRRLLLLL/inventory,LRLLRRLLLRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRLLRRRRR/inventory,LRRRLLRRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLRRLLLLL/inventory,LLLLRRLLLRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLRRLLLLL/excluded,LLLLRRLLLRRLLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLLRRLLLRRLLLLL/radius_order,LLLLRRLLLRRLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLRRLLLLL/deep_reads,LLLLRRLLLRRLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRLLRRRRR/inventory,LLLLRLRRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLRRLLLLL/inventory,LRRRLRLLLRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRLLRRRRR/inventory,LRLLRLRRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -82829,6 +83144,8 @@ LLRLLRRRRLLRRRRR/read_onset,LLRLLRRRRLLRRRRR,blank,read_onset,equals,55,
 LRLRRLLLLRRLLLLL/inventory,LRLRRLLLLRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRLLRRRRR/inventory,LRRLLRRRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRRLLLLRRLLLLL/excluded,LLLRRLLLLRRLLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLRRLLLLRRLLLLL/radius_order,LLLRRLLLLRRLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLRRLLLLL/deep_reads,LLLRRLLLLRRLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRLLRRRRR/inventory,LLLRLRRRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLRRLLLLL/inventory,LRRLRLLLLRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRLLRRRRR/inventory,LRLRLRRRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -82857,6 +83174,8 @@ LLRRRRRRRLLRRRRR/inventory,LLRRRRRRRLLRRRRR,blank,inventory,recorded,finite,revi
 LRLLLLLLLRRLLLLL/excluded,LRLLLLLLLRRLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLLRRRRR/inventory,LRRRRRRRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLRRLLLLL/excluded,LLLLLLLLLRRLLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLLLRRLLLLL/radius_order,LLLLLLLLLRRLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLLRRLLLLL/deep_reads,LLLLLLLLLRRLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLRLRRRRR/inventory,LLLLLLLLLRLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRLRLLLLL/inventory,LRRRRRRRRLRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLRRRRR/excluded,LRLLLLLLLRLRRRRR,blank,excluded,no translated tail,clockwise square,
@@ -83860,7 +84179,9 @@ LLRLLRRRLLRRRRRR/pose_onset,LLRLLRRRLLRRRRRR,blank,pose_onset,equals,39,
 LLRLLRRRLLRRRRRR/read_onset,LLRLLRRRLLRRRRRR,blank,read_onset,equals,55,
 LRLRRLLLRRLLLLLL/highway,LRLRRLLLRRLLLLLL,blank,highway,period dx dy,116 -2 2,
 LRRLLRRRLLRRRRRR/inventory,LRRLLRRRLLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLRRLLLLLL/inventory,LLLRRLLLRRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLRRLLLLLL/excluded,LLLRRLLLRRLLLLLL,blank,excluded,no translated tail,logarithmic radius (Lean),
+LLLRRLLLRRLLLLLL/radius_order,LLLRRLLLRRLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLRRLLLLLL/deep_reads,LLLRRLLLRRLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRLLRRRRRR/inventory,LLLRLRRRLLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLRRLLLLLL/inventory,LRRLRLLLRRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRLLRRRRRR/inventory,LRLRLRRRLLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -83885,6 +84206,8 @@ LLRRRRRRLLRRRRRR/excluded,LLRRRRRRLLRRRRRR,blank,excluded,no translated tail,eve
 LRLLLLLLRRLLLLLL/excluded,LRLLLLLLRRLLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLRRRRRR/inventory,LRRRRRRRLLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLRRLLLLLL/excluded,LLLLLLLLRRLLLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLLRRLLLLLL/radius_order,LLLLLLLLRRLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLLRRLLLLLL/deep_reads,LLLLLLLLRRLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLRLRRRRRR/highway,LLLLLLLLRLRRRRRR,blank,highway,period dx dy,1528 4 4,
 LRRRRRRRLRLLLLLL/inventory,LRRRRRRRLRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRRRRRR/excluded,LRLLLLLLRLRRRRRR,blank,excluded,no translated tail,clockwise square,
@@ -84397,6 +84720,8 @@ LLRRRRRLLRRRRRRR/inventory,LLRRRRRLLRRRRRRR,blank,inventory,recorded,finite,revi
 LRLLLLLRRLLLLLLL/excluded,LRLLLLLRRLLLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRRRRRRR/inventory,LRRRRRRLLRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRRLLLLLLL/excluded,LLLLLLLRRLLLLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLLRRLLLLLLL/radius_order,LLLLLLLRRLLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLLRRLLLLLLL/deep_reads,LLLLLLLRRLLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLRLRRRRRRR/inventory,LLLLLLLRLRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRLLLLLLL/inventory,LRRRRRRLRLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRRRRRRR/excluded,LRLLLLLRLRRRRRRR,blank,excluded,no translated tail,clockwise square,
@@ -84625,6 +84950,8 @@ LLRRRRLLRRRRRRRR/excluded,LLRRRRLLRRRRRRRR,blank,excluded,no translated tail,eve
 LRLLLLRRLLLLLLLL/excluded,LRLLLLRRLLLLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRRRRRRRR/inventory,LRRRRRLLRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRRLLLLLLLL/excluded,LLLLLLRRLLLLLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLLRRLLLLLLLL/radius_order,LLLLLLRRLLLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLLRRLLLLLLLL/deep_reads,LLLLLLRRLLLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLRLRRRRRRRR/inventory,LLLLLLRLRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLLLLLLL/inventory,LRRRRRLRLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRRRRRRRR/inventory,LRLLLLRLRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -84749,6 +85076,8 @@ LLRRRLLRRRRRRRRR/inventory,LLRRRLLRRRRRRRRR,blank,inventory,recorded,finite,revi
 LRLLLRRLLLLLLLLL/excluded,LRLLLRRLLLLLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRRRRRRR/inventory,LRRRRLLRRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRRLLLLLLLLL/excluded,LLLLLRRLLLLLLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLLRRLLLLLLLLL/radius_order,LLLLLRRLLLLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLLRRLLLLLLLLL/deep_reads,LLLLLRRLLLLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLRLRRRRRRRRR/inventory,LLLLLRLRRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLLLLLL/inventory,LRRRRLRLLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRRRRRRR/inventory,LRLLLRLRRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -84809,6 +85138,8 @@ LLRRLLRRRRRRRRRR/excluded,LLRRLLRRRRRRRRRR,blank,excluded,no translated tail,eve
 LRLLRRLLLLLLLLLL/inventory,LRLLRRLLLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRRRRRRR/inventory,LRRRLLRRRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRRLLLLLLLLLL/excluded,LLLLRRLLLLLLLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLLRRLLLLLLLLLL/radius_order,LLLLRRLLLLLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLLRRLLLLLLLLLL/deep_reads,LLLLRRLLLLLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLRLRRRRRRRRRR/inventory,LLLLRLRRRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLLLLLL/inventory,LRRRLRLLLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRRRRRRR/inventory,LRLLRLRRRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -84841,6 +85172,8 @@ LLRLLRRRRRRRRRRR/read_onset,LLRLLRRRRRRRRRRR,blank,read_onset,equals,55,
 LRLRRLLLLLLLLLLL/inventory,LRLRRLLLLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRRRRRRR/inventory,LRRLLRRRRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRRLLLLLLLLLLL/excluded,LLLRRLLLLLLLLLLL,blank,excluded,no translated tail,even cyclic runs,
+LLLRRLLLLLLLLLLL/radius_order,LLLRRLLLLLLLLLLL,blank,radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRRLLLLLLLLLLL/deep_reads,LLLRRLLLLLLLLLLL,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLRLRRRRRRRRRRR/inventory,LLLRLRRRRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLLLLLL/inventory,LRRLRLLLLLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRRRRRRR/inventory,LRLRLRRRRRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
