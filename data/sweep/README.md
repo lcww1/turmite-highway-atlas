@@ -16,7 +16,7 @@ For the nine roots and their literal powers, the age and radius bounds hold infi
 
 ## Finite period tests · 19 December
 
-The [calculator](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-bounds) covers 13 open words. For the four roots and their doubles the longest test starts at a retained checkpoint. Five slow phases use a shorter blank test. In the register CSV, `scan_root` identifies the walk supplying the evidence. Its `scan_clock` is T, and `onset_plus_period_gt` is the strict threshold T − 128 for periods through `period_cap`. The scan statement has its own `scan_claim_id`. No highway status changes. The original `claim_id` still refers to the classification.
+The [calculator](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-bounds) retains 13 scan records. Twelve cases remain open. The later LLLRR theorem excludes all periods. For the four roots and their doubles the longest test starts at a retained checkpoint. Five slow phases use a shorter blank test. In the register CSV, `scan_root` identifies the walk supplying the evidence. Its `scan_clock` is T, and `onset_plus_period_gt` is the strict threshold T − 128 for periods through `period_cap`. The scan statement has its own `scan_claim_id`. The finite tests alone did not change any highway status. The original `claim_id` still refers to the classification.
 
 [Scan records](short-powers.csv) · [Full evidence](https://github.com/lcww1/turmite-field-atlas/tree/09baea6f83c2f6d53227904054b888265262aeba/data/short-sweep/short-powers) · [Lean proofs](https://github.com/lcww1/turmite-lean/tree/2f9e597075ba7234190c3e9b0aa0c8505f4b1632/studies/short-powers)
 

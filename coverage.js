@@ -94,12 +94,12 @@ function renderRecord(r) {
         record.append(element("p", (r.status === "report" ? "Reported period " : "Period ")
             + fmt(r.period) + " moves" + drift + "."));
     }
-    const shortProof = {LRLRRR: "sweeper", LLLLLRLL: "squares", LLLLRLLL: "squares",
+    const shortProof = {LLLRR: "mirror", LRLRRR: "sweeper", LLLLLRLL: "squares", LLLLRLLL: "squares",
         LRRRLLLR: "squares", LLRRLRLL: "west"}[r.proof_basis];
     if ((r.status === "finite" || shortProof) && r.rule.length <= 8)
         cite(link("open-problems.html#" + r.rule, "Find this spelling in the short-rule register"));
     if (["LRL","LRR","LRLL","LRRR","LRLLRL","LRRLRR","LRLLLRLL","LRRRLRRR",
-        "LLLRR","LLRRL","LLRRR","LRRLL","LRRRL"].includes(r.rule))
+        "LLRRL","LLRRR","LRRLL","LRRRL"].includes(r.rule))
         cite(link("open-problems.html?bound=" + r.rule + "#short-bounds", "Check returns, displacement and onset"),
             " · Lean checks onset plus period above 65,536. Larger bounds rely on finite scans.");
     if (["LRL","LRLLRL"].includes(r.rule))
@@ -148,7 +148,14 @@ function renderRecord(r) {
     if (r.exclusion) {
         if (shortProof) {
             const root = "https://github.com/lcww1/turmite-lean/tree/daa78c05a96bcf2d696c5e1974a9f35bafd7d0d2/studies/short-exclusions/";
-            if (shortProof === "sweeper")
+            if (shortProof === "mirror") {
+                cite(link("https://github.com/josh150/rrrll-finite-starts/tree/281f753996d91165139c4d9750fe4defdf0fe660", "Josh Miller (Wander) · RRRLL finite-start theorem"), " · ",
+                     link("https://github.com/lcww1/turmite-lean/tree/9b4d631c229ab18913abc1131300162fc13b6da5/studies/lllrr", "Liam Welsh · Lean reflection and return proofs"));
+                cite("The maximum distance grows as Θ(log T). No nonzero translation can persist. ",
+                     link("coverage-notes.html#lllrr-proof", "Proof scope and credits"));
+                if (r.rule === "LLLRR")
+                    cite(link("open-problems.html?bound=LLLRR#short-bounds", "Arbitrarily long and wide first returns"));
+            } else if (shortProof === "sweeper")
                 cite(link("https://github.com/lcww1/turmite-field-atlas/tree/248f9e86d25cbeaa4a79e2341a9abdb4e4a0240b/data/short-sweep/exclusions",
                     "Blank replay to move 12,676,478,447"), " · ",
                     link(root + shortProof, "Lean continuation assuming that entrance"));

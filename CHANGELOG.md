@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 28 December 2026 · LLLRR
+
+[Josh Miller’s RRRLL theorem](https://github.com/josh150/rrrll-finite-starts/tree/281f753996d91165139c4d9750fe4defdf0fe660) and the [Lean reflection and return proofs](https://github.com/lcww1/turmite-lean/tree/9b4d631c229ab18913abc1131300162fc13b6da5/studies/lllrr) settle LLLRR in OP-01 and OP-08. The ledger excludes three blank starts including the exact double and triple. This leaves 151 open short spellings (147 primitive roots). The original 157 entries and their finite observations are preserved. [Scope and credits](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html#lllrr-proof)
+
 ## 21 December 2026 · Ten billion moves
 
 [384 additional length-16 highways](FRONTIER.md) bring the illustrated catalogue to 4,832 rules and the full ledger to 9,316 highways. Their traces add 124 drawings and 329 orders to the Shape Index. The [search records](data/frontier/ten-billion.csv) retain each measured stop. Each new case has three onset clocks, independent blank replay and Lean propagation conditional on the measured entrance.

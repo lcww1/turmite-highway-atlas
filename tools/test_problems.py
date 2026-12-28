@@ -69,6 +69,14 @@ class RegisterTests(unittest.TestCase):
         self.assertEqual(self.lookup["LRLRLRRL"]["followup_outcome"], "site limit")
         self.assertEqual(self.lookup["LRLRLRRL"]["followup_moves"], "7967981613824")
 
+    def test_lllrr_only(self):
+        row = self.lookup["LLLRR"]
+        self.assertEqual(row["current_status"], "excluded")
+        self.assertEqual(row["return_claim_id"], "LLLRR/deep_reads")
+        self.assertEqual(row["baseline_status"], "finite")
+        for other in ("LLRRL", "LLRRR", "LRRLL", "LRRRL"):
+            self.assertEqual(self.lookup[other]["current_status"], "finite")
+
     def test_scan_transfer(self):
         rows = [r for r in self.words if r["scan_claim_id"]]
         self.assertEqual(len(rows), 13)

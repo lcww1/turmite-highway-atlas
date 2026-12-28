@@ -153,6 +153,15 @@ function updateBound() {
     byId("cap-seven-result").textContent = capText;
     byId("trip-link").href = "https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/#" + root;
     byId("trip-link").textContent = "Explore a first return for " + root;
+    if (root === "LLLRR") {
+        answer = "No onset can work for LLLRR at any positive period. Lean excludes every nonzero drift.";
+        byId("speed-limit").textContent = "The greatest distance from the start grows as Θ(log T). " +
+            "The earlier period scan is superseded by the proof.";
+        byId("return-limit").textContent = "Arbitrarily late first returns can exceed any chosen age and radius " +
+            "together and end on a nonzero read. The base can avoid any finite set of sites.";
+        byId("trip-link").href = "coverage-notes.html#lllrr-proof";
+        byId("trip-link").textContent = "LLLRR proof and credits";
+    }
     byId("bound-answer").textContent = answer;
 }
 function selectBound(word) {

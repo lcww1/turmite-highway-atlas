@@ -2,6 +2,10 @@
 
 The original 3,254 rule determinations were reviewed on **9 December 2026**. The separate shape review was completed on **10 December 2026**. The attribution question is whether somebody had reported a highway for the same blank-start rule. A whole-word L/R complement is a reflection with the same physical clock. Rotating a rule changes which turn is taken on an untouched cell. Finite seeds, cyclic rule rotations and different rules with similar-looking paths need separate evidence.
 
+## LLLRR · 28 December 2026
+
+[Josh Miller (Wander)](https://github.com/josh150/rrrll-finite-starts/tree/281f753996d91165139c4d9750fe4defdf0fe660) directed the RRRLL finite-start proof, extending the [blank-grid result](https://github.com/josh150/rrrll-logarithmic-growth). His README identifies the mirror rule and proposes the OP-08 application. See [Miller’s AI and source credits](https://github.com/josh150/rrrll-finite-starts/blob/281f753996d91165139c4d9750fe4defdf0fe660/README.md#credit) and [notice](https://github.com/josh150/rrrll-finite-starts/blob/281f753996d91165139c4d9750fe4defdf0fe660/NOTICE). [Tim McNamara](https://github.com/timClicks/turmite-autoresearch/blob/5bb9d76c815394e5b94321d708c6b95d2f9eec30/experiments/active/2026-11-survivor-slow-growers/README.md#L302-L344) highlighted the result in the slow-grower census and explained the box-size comparison and phase restriction. [Liam Welsh (lcww1), with Codex](https://github.com/lcww1/turmite-lean/tree/9b4d631c229ab18913abc1131300162fc13b6da5/studies/lllrr), independently rebuilt the proof and formalised the reflection, return-excursion consequences and transfer to the blank powers. This is a computational check and integration. No claim of independent discovery or human review is made.
+
 ## What each assessment means
 
 | Assessment | Rules | Basis |

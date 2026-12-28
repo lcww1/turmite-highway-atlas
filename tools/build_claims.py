@@ -15,6 +15,8 @@ from build_coverage import SHORT_EXCLUSIONS
 from short_bounds import add_claims, WORDS
 from excursions import add_excursions
 
+MILLER = "281f753996d91165139c4d9750fe4defdf0fe660"
+MIRROR = "9b4d631c229ab18913abc1131300162fc13b6da5"
 SHORT_LEAN = "daa78c05a96bcf2d696c5e1974a9f35bafd7d0d2"
 SHORT_FIELD = "248f9e86d25cbeaa4a79e2341a9abdb4e4a0240b"
 SHORT_DIR = "studies/short-exclusions/"
@@ -176,6 +178,14 @@ def proof_source(c, cid, module, theorem, scope):
            scope, STUDY + "axioms.txt", "cd studies/coverage && lake build TurmiteLean.Highways." + module.replace("/", "."))
 
 
+def mirror_evidence(c, cid, theorem, scope, upstream):
+    c.cite(cid, "lean", "Josh Miller (Wander), RRRLL from any finite start", "Growth.lean",
+           repo="josh150/rrrll-finite-starts", rev=MILLER, decl="RRRLL." + upstream,
+           command="lake exe cache get && sh replay.sh", audit="verification/replay.log", access="pinned-source")
+    c.lean(cid, MIRROR, "studies/lllrr/MillerMirror.lean", "TurmiteLean.Highways.MillerMirror." + theorem,
+           scope, "studies/lllrr/axioms.txt", "python3 -B studies/lllrr/check.py")
+
+
 def exclusions(c, row, cid, roster, extras):
     w, basis = row["rule"], row["proof_basis"]
     family = row["exclusion"]
@@ -192,7 +202,17 @@ def exclusions(c, row, cid, roster, extras):
                    "pair-aligned from index zero", command="lake build TurmiteLean.Highways.PairedReturns")
     elif w in SHORT_EXCLUSIONS:
         assert family == SHORT_EXCLUSIONS[w]
-        if w == "LRLRRR":
+        if w == "LLLRR":
+            mirror_evidence(c, cid, "blank_exclusion", "literal from blank by reflection", "no_highway")
+            deep = c.add(w, "deep_reads", "unbounded", "ages and radii of nonzero first returns")
+            mirror_evidence(c, deep, "blank_returns", "arbitrarily late, outside every finite set", "no_highway")
+            growth = c.add(w, "radius_order", "Theta(log T)", "maximum coordinate distance through T",
+                           start="any valid finite seed, any pose")
+            mirror_evidence(c, growth, "logarithmic", "exact reflected radius", "order")
+            site = c.add(w, "recurring_site", "exists", "some fixed site is visited arbitrarily late",
+                         start="any valid finite seed, any pose")
+            mirror_evidence(c, site, "recurring_site", "site unspecified", "some_site_forever")
+        elif w == "LRLRRR":
             folder = "data/short-sweep/exclusions/"
             c.cite(cid, "blank-replay", "full entrance and exterior at move 12676478447",
                    folder + "audit.cpp", repo="lcww1/turmite-field-atlas", rev=SHORT_FIELD,

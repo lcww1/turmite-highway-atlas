@@ -16,6 +16,7 @@ DATA = ROOT / "data/coverage"
 EVIDENCE = DATA / "evidence"
 MIRROR = str.maketrans("LR", "RL")
 SHORT_EXCLUSIONS = {
+    "LLLRR": "logarithmic growth (Miller, reflected in Lean)",
     "LRLRRR": "column sweeper (external entrance + Lean)",
     "LLLLLRLL": "expanding square (Lean)",
     "LLLLRLLL": "expanding square (Lean)",

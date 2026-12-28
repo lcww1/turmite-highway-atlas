@@ -94,7 +94,7 @@ def short_rules():
             window_radius7=3636021 if root=="LRL" else "",
             period_min_mod0=2*int(bound["period_factor"]) if root in ("LRL","LRLL") else "",
             period_min_mod2=3*int(bound["period_factor"]) if root in ("LRL","LRLL") else "",
-            return_claim_id=f"{w}/deep_reads" if w in EXPANDING else (f"{w}/age_limsup" if bound else "")))
+            return_claim_id=f"{w}/deep_reads" if w in (*EXPANDING, "LLLRR") else (f"{w}/age_limsup" if bound else "")))
     return result, Counter(r["status"] for r in live.values())
 
 
@@ -119,6 +119,8 @@ def row_html(r):
         further = f'<a href="{r["followup_file"]}">{int(r["followup_moves"]):,}</a>{stop}'
     if r["scan_claim_id"]:
         ref = "Return and onset bounds" if w == root else f"Bound via {root}"
+        if w == "LLLRR":
+            ref = "Unbounded first returns"
         link = f'<a href="#short-bounds" data-bound="{w}">{ref}</a>'
         further = link if further == "—" else further + "<br>" + link
     resolved = r["current_status"] not in ("finite", "report")

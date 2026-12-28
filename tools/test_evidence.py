@@ -33,6 +33,23 @@ class EvidenceTest(unittest.TestCase):
             for cid in (root, w * 2 + "/excluded"):
                 self.assertEqual(bool(self.claims[cid]["assumptions"]), w == "LRLRRR")
 
+    def test_lllrr_reflection(self):
+        root = "LLLRR/excluded"
+        for key, theorem in [("excluded", "blank_exclusion"), ("deep_reads", "blank_returns"),
+                             ("radius_order", "logarithmic"), ("recurring_site", "recurring_site")]:
+            cid = "LLLRR/" + key
+            self.assertFalse(self.claims[cid]["assumptions"])
+            proof = {row["repo"]: row for row in self.evidence[cid]}
+            self.assertEqual(set(proof), {"lcww1/turmite-lean", "josh150/rrrll-finite-starts"})
+            self.assertEqual(proof["lcww1/turmite-lean"]["declaration"],
+                             "TurmiteLean.Highways.MillerMirror." + theorem)
+            for row in proof.values():
+                self.assertRegex(row["commit"], r"^[a-f0-9]{40}$")
+                self.assertTrue(row["audit_path"] and row["command"])
+        for k in (2, 3):
+            child = self.evidence["LLLRR" * k + "/excluded"]
+            self.assertEqual([(r["method"], r["basis_claim_id"]) for r in child], [("repetition", root)])
+
     def test_overlap(self):
         self.assertEqual(self.claims.keys(), self.evidence.keys())
         methods = {r["method"] for r in self.evidence["LLLLRRLLR/highway"]}

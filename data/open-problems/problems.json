@@ -4,11 +4,19 @@
     "topic": "Short rules",
     "question": "Which short rules eventually translate?",
     "status": "Open",
-    "reviewed": "2026-12-19",
+    "reviewed": "2026-12-28",
     "scope": "Start each L-first word of one to eight letters on a blank grid, with the head at the origin facing north. A highway repeats the head path from some move onwards, with a positive period and a fixed nonzero displacement.",
-    "known": "Five of the original 157 starts now have exclusions. Lean proves the expansions of LLLLLRLL, LLLLRLLL, LRRRLLLR and LLRRLRLL from blank. For LRLRRR, independent blank replays supply the entrance to a Lean continuation proof. The 152 remaining spellings represent 148 primitive words. The four shortest roots and their doubles have new onset bounds. For these eight and the five phases of LLLRR, Lean proves that onset plus period must exceed 65,536. The larger bounds use external computations. For these 13 spellings, exhaustive searches also force infinitely many nonzero first returns after leaving a 7 × 7 square. Every possible highway has a period at least 58 times its largest absolute displacement component. Unit diagonal drift is impossible for LRL, LRLL and their powers. Combining this with the frontier bounds forces periods of at least 132 and 116 respectively.",
+    "known": "Six of the original 157 starts now have exclusions. Josh Miller’s RRRLL proof, reflected in Lean, gives logarithmic growth of the maximum distance for LLLRR from every finite seed. This rules out a highway for LLLRR and all its exact repetitions from blank. The phase changes LLRRL, LLRRR, LRRLL and LRRRL remain open. Lean proves the expansions of LLLLLRLL, LLLLRLLL, LRRRLLLR and LLRRLRLL from blank. For LRLRRR, independent blank replays supply the entrance to a Lean continuation proof. The 151 remaining spellings represent 147 primitive words. The four shortest open roots and their doubles have new onset bounds. For these eight and the four other five-letter phases, Lean proves that onset plus period must exceed 65,536. The larger bounds use external computations. For these 12 open spellings, exhaustive searches also force infinitely many nonzero first returns after leaving a 7 × 7 square. Every possible highway has a period at least 58 times its largest absolute displacement component. Unit diagonal drift is impossible for LRL, LRLL and their powers. Combining this with the frontier bounds forces periods of at least 132 and 116 respectively.",
     "resolve": "For each start, supply a verified entrance and propagation argument from blank, or prove that every nonzero translating tail is impossible. A longer finite run can improve a record without settling it.",
     "sources": [
+      {
+        "label": "Miller’s finite-start proof",
+        "href": "https://github.com/josh150/rrrll-finite-starts/tree/281f753996d91165139c4d9750fe4defdf0fe660"
+      },
+      {
+        "label": "LLLRR reflection and first returns in Lean",
+        "href": "https://github.com/lcww1/turmite-lean/tree/9b4d631c229ab18913abc1131300162fc13b6da5/studies/lllrr"
+      },
       {
         "label": "Browse the short rules",
         "href": "#short-rules"
@@ -34,7 +42,7 @@
         "href": "https://github.com/lcww1/turmite-field-atlas/tree/09baea6f83c2f6d53227904054b888265262aeba/data/short-sweep/short-powers"
       },
       {
-        "label": "Five exclusions and proof scopes",
+        "label": "Six exclusions and proof scopes",
         "href": "coverage-notes.html#short-exclusions"
       },
       {
@@ -236,11 +244,19 @@
     "topic": "Memory and recurrence",
     "question": "How far can the ant travel before its next visit to a cell?",
     "status": "Open",
-    "reviewed": "2026-12-19",
-    "scope": "Start from blank with LRL, LRR, LRLL, LRRR, their four doubles, or LLLRR, LLRRL, LLRRR, LRRLL and LRRRL. Age counts moves since the previous departure from the same cell. Radius is the largest absolute coordinate change during the trip. The site can vary from trip to trip.",
-    "known": "LRL and LRLLRL force radius at least seven in every 3,636,021 blank moves and in each fresh band of 16 columns. The shorter guarantees are five in 280 moves and six in 105,850. An eventual cap of seven would require translation with at least 82 moves per column of net drift. Every distant last entrance needs at least 16 active sites across six or more columns and five or more rows. A period advancing D columns needs at least 92D/13 useful replacements. At most 6D can last five or more entrances. At least 14D/13 must be used after only one to four entrances. Every pair of gaps must use a write lasting one or two entrances, even with varying stock. In fact L₁ + 2L₂ ≥ D, where Lₖ counts writes lasting k entrances. The total useful writes U satisfy 12U + 398D ≤ 11P for period P, allowing at most 42D at P = 82D. If every entrance has exactly 16 active sites, at least 12 are used within two gaps. At least D/2 replacements must last one entrance and at least 59D/13 must last one or two combined. If also 13U = 92D, at least 31D/13 last exactly two. Lean verifies conditional counting results. The numerical searches remain external. Lean alone forces radius at least four for LRL. Four separate expanding walks have unbounded ages and radii in Lean.",
-    "resolve": "Can the required short lifetimes coexist across successive gaps when the active count varies between 16 and 56? Even at constant stock 16 the bounds still allow replenishment. A prepared example has eight replacements with lifetimes one through four in counts 2, 0, 2 and 4, then violates the cap. Excluding a cap of seven would advance the induction one step. Unbounded ages require excluding all larger caps as well.",
+    "reviewed": "2026-12-28",
+    "scope": "Start from blank with LRL, LRR, LRLL, LRRR, their four doubles, or LLRRL, LLRRR, LRRLL and LRRRL. Age counts moves since the previous departure from the same cell. Radius is the largest absolute coordinate change during the trip. The site can vary from trip to trip.",
+    "known": "The LLLRR case is settled. For any valid finite seed, any time cutoff and any finite set of forbidden base sites, a later first return based outside that set can exceed any prescribed duration and radius together, ending on a nonzero read. This follows by combining Miller’s theorem with the Lean reflection and return criterion. LRL and LRLLRL force radius at least seven in every 3,636,021 blank moves and in each fresh band of 16 columns. The shorter guarantees are five in 280 moves and six in 105,850. An eventual cap of seven would require translation with at least 82 moves per column of net drift. Every distant last entrance needs at least 16 active sites across six or more columns and five or more rows. A period advancing D columns needs at least 92D/13 useful replacements. At most 6D can last five or more entrances. At least 14D/13 must be used after only one to four entrances. Every pair of gaps must use a write lasting one or two entrances, even with varying stock. In fact L₁ + 2L₂ ≥ D, where Lₖ counts writes lasting k entrances. The total useful writes U satisfy 12U + 398D ≤ 11P for period P, allowing at most 42D at P = 82D. If every entrance has exactly 16 active sites, at least 12 are used within two gaps. At least D/2 replacements must last one entrance and at least 59D/13 must last one or two combined. If also 13U = 92D, at least 31D/13 last exactly two. Lean verifies conditional counting results. The numerical searches remain external. Lean alone forces radius at least four for LRL. Four separate expanding walks have unbounded ages and radii in Lean.",
+    "resolve": "For each of the remaining twelve spellings, determine whether arbitrarily late first returns have unbounded radius. For LRL, can the required short lifetimes coexist across successive gaps when the active count varies between 16 and 56? Even at constant stock 16 the bounds still allow replenishment. A prepared example has eight replacements with lifetimes one through four in counts 2, 0, 2 and 4, then violates the cap. Excluding a cap of seven would advance the induction one step. Unbounded ages require excluding all larger caps as well.",
     "sources": [
+      {
+        "label": "Miller’s finite-start proof",
+        "href": "https://github.com/josh150/rrrll-finite-starts/tree/281f753996d91165139c4d9750fe4defdf0fe660"
+      },
+      {
+        "label": "LLLRR reflection and first returns in Lean",
+        "href": "https://github.com/lcww1/turmite-lean/tree/9b4d631c229ab18913abc1131300162fc13b6da5/studies/lllrr"
+      },
       {
         "label": "One and two entrances",
         "href": "https://github.com/lcww1/turmite-field-atlas/tree/8b3bad8f5ebdf4bbe2e66519284086d2a0e702f8/data/short-sweep/induction/seven/renewal/upper/short"

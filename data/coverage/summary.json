@@ -1,10 +1,10 @@
 {
   "atlas": 4832,
-  "date": "2026-12-21",
-  "decided": 13100,
+  "date": "2026-12-28",
+  "decided": 13103,
   "drawings": 901,
   "earlier_drawings": 29,
-  "excluded": 3784,
+  "excluded": 3787,
   "exclusions": {
     "clockwise square": 2493,
     "column sweeper (external entrance + Lean)": 2,
@@ -15,11 +15,12 @@
     "expanding square (strip induction)": 9,
     "expanding triangle (Lean)": 1,
     "four-cell square": 16,
+    "logarithmic growth (Miller, reflected in Lean)": 3,
     "widening strip": 69,
     "widening west strip (Lean)": 2
   },
   "external": 309,
-  "finite": 52435,
+  "finite": 52432,
   "highways": 9316,
   "new_orders": 12,
   "orders": 1550,

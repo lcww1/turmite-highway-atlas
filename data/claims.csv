@@ -50,7 +50,10 @@ LLLRL/least_period,LLLRL,blank,least_period,equals,332,
 LLLRL/path_onset,LLLRL,blank,path_onset,equals,8817703943,
 LLLRL/pose_onset,LLLRL,blank,pose_onset,equals,8817703944,
 LLLRL/read_onset,LLLRL,blank,read_onset,equals,8817704078,
-LLLRR/inventory,LLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRR/excluded,LLLRR,blank,excluded,no translated tail,"logarithmic growth (Miller, reflected in Lean)",
+LLLRR/deep_reads,LLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
+LLLRR/radius_order,LLLRR,"any valid finite seed, any pose",radius_order,maximum coordinate distance through T,Theta(log T),
+LLLRR/recurring_site,LLLRR,"any valid finite seed, any pose",recurring_site,some fixed site is visited arbitrarily late,exists,
 LRRLL/inventory,LRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRR/inventory,LRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRLL/excluded,LLRLL,blank,excluded,no translated tail,east square,
@@ -1162,7 +1165,7 @@ LLRLRLLLRR/inventory,LLRLRLLLRR,blank,inventory,recorded,finite,reviewed searche
 LRLRLRRRLL/inventory,LRLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLRR/inventory,LRRLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRLL/inventory,LLLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLRR/inventory,LLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLRR/excluded,LLLRRLLLRR,blank,excluded,no translated tail,"logarithmic growth (Miller, reflected in Lean)",
 LRRLLRRRLL/inventory,LRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLRR/highway,LRLRRLLLRR,blank,highway,period dx dy,288 4 4,
 LLRLLRRRLL/highway,LLRLLRRRLL,blank,highway,period dx dy,18 -1 -1,
@@ -31990,7 +31993,7 @@ LLRLRLLLRRLLLRR/inventory,LLRLRLLLRRLLLRR,blank,inventory,recorded,finite,review
 LRLRLRRRLLRRRLL/inventory,LRLRLRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLRRLLLRR/inventory,LRRLRLLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRLLRRRLL/inventory,LLLRLRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLRRLLLRR/inventory,LLLRRLLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLRRLLLRR/excluded,LLLRRLLLRRLLLRR,blank,excluded,no translated tail,"logarithmic growth (Miller, reflected in Lean)",
 LRRLLRRRLLRRRLL/inventory,LRRLLRRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLRRLLLRR/highway,LRLRRLLLRRLLLRR,blank,highway,period dx dy,116 -2 2,
 LLRLLRRRLLRRRLL/highway,LLRLLRRRLLRRRLL,blank,highway,period dx dy,18 -1 -1,
