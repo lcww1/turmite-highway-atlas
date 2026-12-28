@@ -120,7 +120,7 @@ def verify():
         ("18","-46","-13"),("23","-24","2"),("23","-23","3")]
     with (ROOT/"data/single-right/exceptions/pending.csv").open()as fp:
         open_cases={int(r["n"])for r in csv.DictReader(fp)}
-    assert len(open_cases)==566 and sum(n<65 for n in open_cases)==26 and not {9,41,45,61,38,55,48,42}&open_cases
+    assert len(open_cases)==559 and sum(n<65 for n in open_cases)==19 and not {9,41,45,61,38,55,48,42,20,24,26,31,43,51,52}&open_cases
 
 
 def main():
@@ -142,7 +142,7 @@ def main():
     html=page()
     if args.write:(ROOT/"sweep-results.html").write_text(html)
     assert (ROOT/"sweep-results.html").read_text()==html
-    print("Verified the two explorers, figures, coverage slice, 566 obligations, 15 exceptional gaps and held-out scores.")
+    print("Verified the two explorers, figures, coverage slice, 559 obligations, 15 exceptional gaps and held-out scores.")
 
 
 if __name__=="__main__":

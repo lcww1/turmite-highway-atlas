@@ -100,12 +100,21 @@ def survey():
     assert old_low=={n:r for n,r in after_nine.items() if n<65}
     assert len(after_nine)==571 and len(old_low)==31 and sum(x["completed_rights"] for x in old_low.values())==8638096128
     # The five full joins are checked in After61x38x55x48x42.lean.
-    current = read(HERE/"pending.csv","24cc2c9185af71247e00ec7c3df8f598d6156040103787a77d026758a9170985")
-    below = read(HERE/"pending-low.csv","e075b5b1519ef40584189a3bda736eb37c36bca69d62edbe5f1c4f750a3d428e")
-    assert current=={n:r for n,r in after_nine.items() if n not in (61,38,55,48,42)}
+    after_five = read(HERE/"pending-566.csv","24cc2c9185af71247e00ec7c3df8f598d6156040103787a77d026758a9170985")
+    low_five = read(HERE/"pending-low-26.csv","e075b5b1519ef40584189a3bda736eb37c36bca69d62edbe5f1c4f750a3d428e")
+    assert after_five=={n:r for n,r in after_nine.items() if n not in (61,38,55,48,42)}
+    assert low_five=={n:r for n,r in after_five.items() if n<65}
+    assert len(after_five)==566 and len(low_five)==26
+    assert sum(x["completed_rights"] for x in low_five.values())==8141545344
+    # AfterSeven.lean proves both filtered lists and their relation.
+    seven = {20,24,26,31,43,51,52}
+    current = read(HERE/"pending.csv","aff6bef9c5ae0fc91178b214996b18df47fd14a7af8b0c1e76f8ce808353143f")
+    below = read(HERE/"pending-low.csv","8f57627f2e109cc1e3f14f680af4bf06a273aa3bce6baa3bb3c7973b846b2520")
+    assert seven <= set(low_five)
+    assert current=={n:r for n,r in after_five.items() if n not in seven}
     assert below=={n:r for n,r in current.items() if n<65}
-    assert len(current)==566 and len(below)==26
-    assert sum(x["completed_rights"] for x in below.values())==8141545344
+    assert len(current)==559 and len(below)==19
+    assert sum(x["completed_rights"] for x in below.values())==7157628160
     result = []
     for n,r in rows.items():
         if n in pending:
@@ -171,4 +180,4 @@ if __name__=="__main__":
     parser.add_argument("--write",action="store_true",help="Rebuild the classification and certificate tables.")
     args = parser.parse_args()
     check(args.blank,args.write)
-    print("683 splits, 117 formal cases, 566 outstanding (26 below 65), 3 exceptional periods and the 24-edge match checked.")
+    print("683 splits, 124 formal cases, 559 outstanding (19 below 65), 3 exceptional periods and the 24-edge match checked.")
