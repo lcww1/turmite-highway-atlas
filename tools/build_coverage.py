@@ -19,7 +19,7 @@ DELAYED_REV = "a6182cffaedc56688d76156540d62d51bbbc6fb7"
 LOG_REV = "a2ec3f22dec2ddf660233f50b3d5594142f13136"
 LOG_FAMILY = "logarithmic radius (Lean)"
 EDGE_WORD = "LRRRRRRLLLLLRRLR"
-EDGE_REV = "0a5f6f795126b46e32961fe35587aa498e0d1307"
+EDGE_REV = "5d1dc1056e7c6d98a103063cb20bda9dca50b14c"
 EDGE_FAMILY = "four-sided expansion (compiled entrance + Lean)"
 SHORT_EXCLUSIONS = {
     "LLLRR": "logarithmic growth (Miller, reflected in Lean)",

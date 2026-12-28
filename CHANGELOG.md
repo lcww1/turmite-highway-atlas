@@ -4,7 +4,7 @@
 
 ## 28 December 2026 · Four-sided expansion
 
-[The computer-assisted proof for LRRRRRRLLLLLRRLR](https://github.com/lcww1/turmite-lean/tree/0a5f6f795126b46e32961fe35587aa498e0d1307/studies/four-edges) combines a compiled Lean replay from blank with a kernel-checked continuation. One previous finite entry becomes an exclusion. The historical frontier still contains 20,493 ten-billion endpoints, of which 18 now have later exclusions.
+[The computer-assisted proof for LRRRRRRLLLLLRRLR](https://github.com/lcww1/turmite-lean/tree/5d1dc1056e7c6d98a103063cb20bda9dca50b14c/studies/four-edges) combines a compiled Lean replay from blank with a kernel-checked continuation. One previous finite entry becomes an exclusion. The historical frontier still contains 20,493 ten-billion endpoints, of which 18 now have later exclusions.
 
 ## 28 December 2026 · Arbitrary lengths, reflection and finite seeds
 

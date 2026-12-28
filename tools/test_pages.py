@@ -118,7 +118,7 @@ class AtlasPages(unittest.TestCase):
         self.page.locator("#status").select_option("finite")
         self.check_page(1, 1080)
         self.jump(1080)
-        expect(self.page.locator("#results li")).to_have_count(8)
+        expect(self.page.locator("#results li")).to_have_count(7)
         self.page.locator("#status").select_option("report")
         expect(self.forms.first).to_be_hidden()
         self.page.locator("#status").select_option("")
