@@ -1,5 +1,10 @@
 """Generate Lean declarations from the positive traces. Regenerate from this package's root."""
 import csv
+import sys
+radeon = sys.argv[1:] == ['--radeon-twelve']
+assert radeon or not sys.argv[1:]
+folder = 'radeon-twelve' if radeon else 'late-twelve'
+module = 'RadeonTwelve' if radeon else 'LateTwelve'
 from pathlib import Path
 data=Path(__file__).resolve().parents[1]/'data'
 out=data/'frontier/lean'
@@ -74,6 +79,6 @@ def prepare(row):
  'end '+ns, '#print axioms '+ns+'.prepared','#print axioms '+ns+'.blank_if_entry','']
  (out/'Cases'/(word+'.lean')).write_text('\n'.join(lines))
  return 'import Cases.'+word
-imports=[prepare(r) for r in csv.DictReader((data/'late-twelve/records.csv').open())]
-(out/'LateTwelve.lean').write_text('\n'.join(imports)+'\n')
+imports=[prepare(r) for r in csv.DictReader((data/folder/'records.csv').open())]
+(out/(module+'.lean')).write_text('\n'.join(imports)+'\n')
 print(len(imports),'cases generated')

@@ -3054,7 +3054,11 @@ LLLRLLRLLLLR/inventory,LLLRLLRLLLLR,blank,inventory,recorded,finite,reviewed sea
 LRRLRRLRRRRL/inventory,LRRLRRLRRRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLLRLLLLR/inventory,LRLRLLRLLLLR,blank,inventory,recorded,finite,reviewed searches only
 LLRLRRLRRRRL/inventory,LLRLRRLRRRRL,blank,inventory,recorded,finite,reviewed searches only
-LLRRLLRLLLLR/inventory,LLRRLLRLLLLR,blank,inventory,recorded,finite,reviewed searches only
+LLRRLLRLLLLR/highway,LLRRLLRLLLLR,blank,highway,period dx dy,66 -1 -1,
+LLRRLLRLLLLR/least_period,LLRRLLRLLLLR,blank,least_period,equals,66,
+LLRRLLRLLLLR/path_onset,LLRRLLRLLLLR,blank,path_onset,equals,335491414,
+LLRRLLRLLLLR/pose_onset,LLRRLLRLLLLR,blank,pose_onset,equals,335491415,
+LLRRLLRLLLLR/read_onset,LLRRLLRLLLLR,blank,read_onset,equals,335491415,
 LRLLRRLRRRRL/highway,LRLLRRLRRRRL,blank,highway,period dx dy,800 2 -6,
 LRLLRRLRRRRL/least_period,LRLLRRLRRRRL,blank,least_period,equals,800,
 LRLLRRLRRRRL/path_onset,LRLLRRLRRRRL,blank,path_onset,equals,122602471,
@@ -3185,7 +3189,11 @@ LLLRRLRLRRRL/inventory,LLLRRLRLRRRL,blank,inventory,recorded,finite,reviewed sea
 LLLRLRLRLLLR/inventory,LLLRLRLRLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLRLRRRL/inventory,LRRLRLRLRRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRLRLLLR/highway,LRLRLRLRLLLR,blank,highway,period dx dy,630 5 -3,
-LLRLRLRLRRRL/inventory,LLRLRLRLRRRL,blank,inventory,recorded,finite,reviewed searches only
+LLRLRLRLRRRL/highway,LLRLRLRLRRRL,blank,highway,period dx dy,240 2 -2,
+LLRLRLRLRRRL/least_period,LLRLRLRLRRRL,blank,least_period,equals,240,
+LLRLRLRLRRRL/path_onset,LLRLRLRLRRRL,blank,path_onset,equals,531008472,
+LLRLRLRLRRRL/pose_onset,LLRLRLRLRRRL,blank,pose_onset,equals,531008473,
+LLRLRLRLRRRL/read_onset,LLRLRLRLRRRL,blank,read_onset,equals,531008473,
 LLRRLRLRLLLR/inventory,LLRRLRLRLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRLRRRL/inventory,LRLLRLRLRRRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLRLLLR/inventory,LRRRLRLRLLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -3194,7 +3202,11 @@ LLLLRRLRLLLR/inventory,LLLLRRLRLLLR,blank,inventory,recorded,finite,reviewed sea
 LRRRLLRLRRRL/inventory,LRRRLLRLRRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLRLLLR/inventory,LRLLRRLRLLLR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLLRLRRRL/inventory,LLRRLLRLRRRL,blank,inventory,recorded,finite,reviewed searches only
-LLRLRRLRLLLR/inventory,LLRLRRLRLLLR,blank,inventory,recorded,finite,reviewed searches only
+LLRLRRLRLLLR/highway,LLRLRRLRLLLR,blank,highway,period dx dy,224 -2 -2,
+LLRLRRLRLLLR/least_period,LLRLRRLRLLLR,blank,least_period,equals,224,
+LLRLRRLRLLLR/path_onset,LLRLRRLRLLLR,blank,path_onset,equals,570520944,
+LLRLRRLRLLLR/pose_onset,LLRLRRLRLLLR,blank,pose_onset,equals,570520945,
+LLRLRRLRLLLR/read_onset,LLRLRRLRLLLR,blank,read_onset,equals,570520945,
 LRLRLLRLRRRL/inventory,LRLRLLRLRRRL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRRLRLLLR/inventory,LRRLRRLRLLLR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLLRLRRRL/inventory,LLLRLLRLRRRL,blank,inventory,recorded,finite,reviewed searches only
@@ -3202,7 +3214,11 @@ LLLRRRLRLLLR/inventory,LLLRRRLRLLLR,blank,inventory,recorded,finite,reviewed sea
 LRRLLLRLRRRL/inventory,LRRLLLRLRRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRRLRLLLR/inventory,LRLRRRLRLLLR,blank,inventory,recorded,finite,reviewed searches only
 LLRLLLRLRRRL/inventory,LLRLLLRLRRRL,blank,inventory,recorded,finite,reviewed searches only
-LLRRRRLRLLLR/inventory,LLRRRRLRLLLR,blank,inventory,recorded,finite,reviewed searches only
+LLRRRRLRLLLR/highway,LLRRRRLRLLLR,blank,highway,period dx dy,204 2 0,
+LLRRRRLRLLLR/least_period,LLRRRRLRLLLR,blank,least_period,equals,204,
+LLRRRRLRLLLR/path_onset,LLRRRRLRLLLR,blank,path_onset,equals,329063584,
+LLRRRRLRLLLR/pose_onset,LLRRRRLRLLLR,blank,pose_onset,equals,329063585,
+LLRRRRLRLLLR/read_onset,LLRRRRLRLLLR,blank,read_onset,equals,329063585,
 LRLLLLRLRRRL/excluded,LRLLLLRLRRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLRLLLR/inventory,LRRRRRLRLLLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRLRRRL/inventory,LLLLLLRLRRRL,blank,inventory,recorded,finite,reviewed searches only
@@ -3314,7 +3330,11 @@ LLRLLRRRLRRL/least_period,LLRLLRRRLRRL,blank,least_period,equals,18,
 LLRLLRRRLRRL/path_onset,LLRLLRRRLRRL,blank,path_onset,equals,38,
 LLRLLRRRLRRL/pose_onset,LLRLLRRRLRRL,blank,pose_onset,equals,39,
 LLRLLRRRLRRL/read_onset,LLRLLRRRLRRL,blank,read_onset,equals,55,
-LLRRRLLLRLLR/inventory,LLRRRLLLRLLR,blank,inventory,recorded,finite,reviewed searches only
+LLRRRLLLRLLR/highway,LLRRRLLLRLLR,blank,highway,period dx dy,948 6 6,
+LLRRRLLLRLLR/least_period,LLRRRLLLRLLR,blank,least_period,equals,948,
+LLRRRLLLRLLR/path_onset,LLRRRLLLRLLR,blank,path_onset,equals,358292389,
+LLRRRLLLRLLR/pose_onset,LLRRRLLLRLLR,blank,pose_onset,equals,358292390,
+LLRRRLLLRLLR/read_onset,LLRRRLLLRLLR,blank,read_onset,equals,358292390,
 LRLLLRRRLRRL/excluded,LRLLLRRRLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLLRLLR/inventory,LRRRRLLLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRRRLRRL/inventory,LLLLLRRRLRRL,blank,inventory,recorded,finite,reviewed searches only
@@ -3343,7 +3363,11 @@ LRRRLLRRLRRL/inventory,LRRRLLRRLRRL,blank,inventory,recorded,finite,reviewed sea
 LRLLRRLLRLLR/highway,LRLLRRLLRLLR,blank,highway,period dx dy,172 2 -2,
 LLRRLLRRLRRL/inventory,LLRRLLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
 LLRLRRLLRLLR/inventory,LLRLRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
-LRLRLLRRLRRL/inventory,LRLRLLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
+LRLRLLRRLRRL/highway,LRLRLLRRLRRL,blank,highway,period dx dy,228 -2 -2,
+LRLRLLRRLRRL/least_period,LRLRLLRRLRRL,blank,least_period,equals,228,
+LRLRLLRRLRRL/path_onset,LRLRLLRRLRRL,blank,path_onset,equals,823350863,
+LRLRLLRRLRRL/pose_onset,LRLRLLRRLRRL,blank,pose_onset,equals,823350864,
+LRLRLLRRLRRL/read_onset,LRLRLLRRLRRL,blank,read_onset,equals,823350864,
 LRRLRRLLRLLR/inventory,LRRLRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLLRRLRRL/highway,LLLRLLRRLRRL,blank,highway,period dx dy,532 -4 4,
 LLLRRRLLRLLR/highway,LLLRRRLLRLLR,blank,highway,period dx dy,354 -5 -5,
@@ -3628,7 +3652,11 @@ LLRLLLLLLRLR/excluded,LLRLLLLLLRLR,blank,excluded,no translated tail,east square
 LRLRRRRRRLRL/inventory,LRLRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLLLLLRLR/inventory,LRRLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLRRRRRRLRL/inventory,LLLRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLRLLLLLRLR/inventory,LLLRLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLRLLLLLRLR/highway,LLLRLLLLLRLR,blank,highway,period dx dy,376 2 -2,
+LLLRLLLLLRLR/least_period,LLLRLLLLLRLR,blank,least_period,equals,376,
+LLLRLLLLLRLR/path_onset,LLLRLLLLLRLR,blank,path_onset,equals,734196904,
+LLLRLLLLLRLR/pose_onset,LLLRLLLLLRLR,blank,pose_onset,equals,734196905,
+LLLRLLLLLRLR/read_onset,LLLRLLLLLRLR,blank,read_onset,equals,734196905,
 LRRLRRRRRLRL/inventory,LRRLRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLLLLLRLR/inventory,LRLRLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLRLRRRRRLRL/inventory,LLRLRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -3733,7 +3761,11 @@ LLRRLRLRRLRL/path_onset,LLRRLRLRRLRL,blank,path_onset,equals,18272,
 LLRRLRLRRLRL/pose_onset,LLRRLRLRRLRL,blank,pose_onset,equals,18273,
 LLRRLRLRRLRL/read_onset,LLRRLRLRRLRL,blank,read_onset,equals,18273,
 LLRLRLRLLRLR/inventory,LLRLRLRLLRLR,blank,inventory,recorded,finite,reviewed searches only
-LRLRLRLRRLRL/inventory,LRLRLRLRRLRL,blank,inventory,recorded,finite,reviewed searches only
+LRLRLRLRRLRL/highway,LRLRLRLRRLRL,blank,highway,period dx dy,1132 -12 -8,
+LRLRLRLRRLRL/least_period,LRLRLRLRRLRL,blank,least_period,equals,1132,
+LRLRLRLRRLRL/path_onset,LRLRLRLRRLRL,blank,path_onset,equals,442788983,
+LRLRLRLRRLRL/pose_onset,LRLRLRLRRLRL,blank,pose_onset,equals,442788984,
+LRLRLRLRRLRL/read_onset,LRLRLRLRRLRL,blank,read_onset,equals,442788984,
 LRRLRLRLLRLR/inventory,LRRLRLRLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRLRRLRL/inventory,LLLRLRLRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LLLRRLRLLRLR/inventory,LLLRRLRLLRLR,blank,inventory,recorded,finite,reviewed searches only
@@ -3811,7 +3843,11 @@ LLLLRRRLRLRL/inventory,LLLLRRRLRLRL,blank,inventory,recorded,finite,reviewed sea
 LLLLRLLRLRLR/inventory,LLLLRLLRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRRLRLRL/inventory,LRRRLRRLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLLRLRLR/inventory,LRLLRLLRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLRRLRRLRLRL/inventory,LLRRLRRLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLRRLRRLRLRL/highway,LLRRLRRLRLRL,blank,highway,period dx dy,148 -2 0,
+LLRRLRRLRLRL/least_period,LLRRLRRLRLRL,blank,least_period,equals,148,
+LLRRLRRLRLRL/path_onset,LLRRLRRLRLRL,blank,path_onset,equals,504911426,
+LLRRLRRLRLRL/pose_onset,LLRRLRRLRLRL,blank,pose_onset,equals,504911427,
+LLRRLRRLRLRL/read_onset,LLRRLRRLRLRL,blank,read_onset,equals,504911427,
 LLRLRLLRLRLR/inventory,LLRLRLLRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRLRLRL/highway,LRLRLRRLRLRL,blank,highway,period dx dy,146 -1 -3,
 LRRLRLLRLRLR/inventory,LRRLRLLRLRLR,blank,inventory,recorded,finite,reviewed searches only
@@ -4060,7 +4096,11 @@ LLRLLRLRLLRL/least_period,LLRLLRLRLLRL,blank,least_period,equals,18,
 LLRLLRLRLLRL/path_onset,LLRLLRLRLLRL,blank,path_onset,equals,38,
 LLRLLRLRLLRL/pose_onset,LLRLLRLRLLRL,blank,pose_onset,equals,39,
 LLRLLRLRLLRL/read_onset,LLRLLRLRLLRL,blank,read_onset,equals,55,
-LLRRRLRLRRLR/inventory,LLRRRLRLRRLR,blank,inventory,recorded,finite,reviewed searches only
+LLRRRLRLRRLR/highway,LLRRRLRLRRLR,blank,highway,period dx dy,390 -3 -3,
+LLRRRLRLRRLR/least_period,LLRRRLRLRRLR,blank,least_period,equals,390,
+LLRRRLRLRRLR/path_onset,LLRRRLRLRRLR,blank,path_onset,equals,927585290,
+LLRRRLRLRRLR/pose_onset,LLRRRLRLRRLR,blank,pose_onset,equals,927585291,
+LLRRRLRLRRLR/read_onset,LLRRRLRLRRLR,blank,read_onset,equals,927585291,
 LRLLLRLRLLRL/inventory,LRLLLRLRLLRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLRRLR/inventory,LRRRRLRLRRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRLLRL/highway,LLLLLRLRLLRL,blank,highway,period dx dy,164 2 2,
@@ -4369,7 +4409,11 @@ LLRRRRLRRRLL/inventory,LLRRRRLRRRLL,blank,inventory,recorded,finite,reviewed sea
 LLRLLLRLLLRR/inventory,LLRLLLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLRRRLRRRLL/highway,LRLRRRLRRRLL,blank,highway,period dx dy,116 -2 -2,
 LRRLLLRLLLRR/inventory,LRRLLLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRRLRRRLL/inventory,LLLRRRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRRLRRRLL/highway,LLLRRRLRRRLL,blank,highway,period dx dy,520 -2 2,
+LLLRRRLRRRLL/least_period,LLLRRRLRRRLL,blank,least_period,equals,520,
+LLLRRRLRRRLL/path_onset,LLLRRRLRRRLL,blank,path_onset,equals,281536171,
+LLLRRRLRRRLL/pose_onset,LLLRRRLRRRLL,blank,pose_onset,equals,281536172,
+LLLRRRLRRRLL/read_onset,LLLRRRLRRRLL,blank,read_onset,equals,281536172,
 LLLRLLRLLLRR/inventory,LLLRLLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRRLRRRLL/inventory,LRRLRRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLLRLLLRR/inventory,LRLRLLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -4383,7 +4427,11 @@ LRRRLRLRRRLL/inventory,LRRRLRLRRRLL,blank,inventory,recorded,finite,reviewed sea
 LRLLRLRLLLRR/inventory,LRLLRLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLRLRRRLL/inventory,LLRRLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LLRLRLRLLLRR/inventory,LLRLRLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
-LRLRLRLRRRLL/inventory,LRLRLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
+LRLRLRLRRRLL/highway,LRLRLRLRRRLL,blank,highway,period dx dy,916 -6 6,
+LRLRLRLRRRLL/least_period,LRLRLRLRRRLL,blank,least_period,equals,916,
+LRLRLRLRRRLL/path_onset,LRLRLRLRRRLL,blank,path_onset,equals,687152562,
+LRLRLRLRRRLL/pose_onset,LRLRLRLRRRLL,blank,pose_onset,equals,687152563,
+LRLRLRLRRRLL/read_onset,LRLRLRLRRRLL,blank,read_onset,equals,687152568,
 LRRLRLRLLLRR/inventory,LRRLRLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRLRRRLL/inventory,LLLRLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LLLRRLRLLLRR/inventory,LLLRRLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -4460,7 +4508,11 @@ LLLRLLLRLLRR/read_onset,LLLRLLLRLLRR,blank,read_onset,equals,79,
 LRRLRRRLRRLL/inventory,LRRLRRRLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLLLRLLRR/inventory,LRLRLLLRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRLRRRLRRLL/inventory,LLRLRRRLRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLRRLLLRLLRR/inventory,LLRRLLLRLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLRRLLLRLLRR/highway,LLRRLLLRLLRR,blank,highway,period dx dy,236 2 2,
+LLRRLLLRLLRR/least_period,LLRRLLLRLLRR,blank,least_period,equals,236,
+LLRRLLLRLLRR/path_onset,LLRRLLLRLLRR,blank,path_onset,equals,402435905,
+LLRRLLLRLLRR/pose_onset,LLRRLLLRLLRR,blank,pose_onset,equals,402435906,
+LLRRLLLRLLRR/read_onset,LLRRLLLRLLRR,blank,read_onset,equals,402435910,
 LRLLRRRLRRLL/inventory,LRLLRRRLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLLRLLRR/inventory,LRRRLLLRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRRRLRRLL/inventory,LLLLRRRLRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -4611,7 +4663,11 @@ LLRRRRRRLRLL/inventory,LLRRRRRRLRLL,blank,inventory,recorded,finite,reviewed sea
 LLRLLLLLRLRR/excluded,LLRLLLLLRLRR,blank,excluded,no translated tail,east square,
 LRLRRRRRLRLL/inventory,LRLRRRRRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLLLLRLRR/inventory,LRRLLLLLRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRRRRLRLL/inventory,LLLRRRRRLRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRRRRLRLL/highway,LLLRRRRRLRLL,blank,highway,period dx dy,162 1 1,
+LLLRRRRRLRLL/least_period,LLLRRRRRLRLL,blank,least_period,equals,162,
+LLLRRRRRLRLL/path_onset,LLLRRRRRLRLL,blank,path_onset,equals,394029470,
+LLLRRRRRLRLL/pose_onset,LLLRRRRRLRLL,blank,pose_onset,equals,394029471,
+LLLRRRRRLRLL/read_onset,LLLRRRRRLRLL,blank,read_onset,equals,394029471,
 LLLRLLLLRLRR/inventory,LLLRLLLLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRRRRLRLL/inventory,LRRLRRRRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLLLLRLRR/inventory,LRLRLLLLRLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -4676,7 +4732,11 @@ LLRLRRLLRLRR/inventory,LLRLRRLLRLRR,blank,inventory,recorded,finite,reviewed sea
 LRLRLLRRLRLL/inventory,LRLRLLRRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRRLLRLRR/inventory,LRRLRRLLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLLRRLRLL/highway,LLLRLLRRLRLL,blank,highway,period dx dy,324 -2 2,
-LLLRRRLLRLRR/inventory,LLLRRRLLRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRRLLRLRR/highway,LLLRRRLLRLRR,blank,highway,period dx dy,288 -2 2,
+LLLRRRLLRLRR/least_period,LLLRRRLLRLRR,blank,least_period,equals,288,
+LLLRRRLLRLRR/path_onset,LLLRRRLLRLRR,blank,path_onset,equals,803671150,
+LLLRRRLLRLRR/pose_onset,LLLRRRLLRLRR,blank,pose_onset,equals,803671151,
+LLLRRRLLRLRR/read_onset,LLLRRRLLRLRR,blank,read_onset,equals,803671151,
 LRRLLLRRLRLL/inventory,LRRLLLRRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRRLLRLRR/inventory,LRLRRRLLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRLLLRRLRLL/inventory,LLRLLLRRLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -4732,7 +4792,11 @@ LLRLLRRLRLRR/read_onset,LLRLLRRLRLRR,blank,read_onset,equals,55,
 LRLRRLLRLRLL/inventory,LRLRRLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRLRLRR/inventory,LRRLLRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRRLLRLRLL/inventory,LLLRRLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLRLRRLRLRR/inventory,LLLRLRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRLRRLRLRR/highway,LLLRLRRLRLRR,blank,highway,period dx dy,122 1 1,
+LLLRLRRLRLRR/least_period,LLLRLRRLRLRR,blank,least_period,equals,122,
+LLLRLRRLRLRR/path_onset,LLLRLRRLRLRR,blank,path_onset,equals,455285114,
+LLLRLRRLRLRR/pose_onset,LLLRLRRLRLRR,blank,pose_onset,equals,455285115,
+LLLRLRRLRLRR/read_onset,LLLRLRRLRLRR,blank,read_onset,equals,455285235,
 LRRLRLLRLRLL/inventory,LRRLRLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRLRLRR/inventory,LRLRLRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRLRLLRLRLL/highway,LLRLRLLRLRLL,blank,highway,period dx dy,192 2 -2,
@@ -4784,7 +4848,11 @@ LLLLRLLRRLRR/highway,LLLLRLLRRLRR,blank,highway,period dx dy,140 2 2,
 LRRRLRRLLRLL/inventory,LRRRLRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLLRRLRR/inventory,LRLLRLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLRRLLRLL/inventory,LLRRLRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLRLRLLRRLRR/inventory,LLRLRLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLRLRLLRRLRR/highway,LLRLRLLRRLRR,blank,highway,period dx dy,392 -2 -2,
+LLRLRLLRRLRR/least_period,LLRLRLLRRLRR,blank,least_period,equals,392,
+LLRLRLLRRLRR/path_onset,LLRLRLLRRLRR,blank,path_onset,equals,482512727,
+LLRLRLLRRLRR/pose_onset,LLRLRLLRRLRR,blank,pose_onset,equals,482512728,
+LLRLRLLRRLRR/read_onset,LLRLRLLRRLRR,blank,read_onset,equals,482512731,
 LRLRLRRLLRLL/inventory,LRLRLRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLRRLRR/inventory,LRRLRLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRLLRLL/inventory,LLLRLRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -4844,7 +4912,11 @@ LLLLLLRRRLRR/highway,LLLLLLRRRLRR,blank,highway,period dx dy,860 -6 6,
 LRRRRRLLLRLL/inventory,LRRRRRLLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRRLRR/excluded,LRLLLLRRRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLLLRLL/inventory,LLRRRRLLLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLRLLLRRRLRR/inventory,LLRLLLRRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLRLLLRRRLRR/highway,LLRLLLRRRLRR,blank,highway,period dx dy,212 2 -2,
+LLRLLLRRRLRR/least_period,LLRLLLRRRLRR,blank,least_period,equals,212,
+LLRLLLRRRLRR/path_onset,LLRLLLRRRLRR,blank,path_onset,equals,542415320,
+LLRLLLRRRLRR/pose_onset,LLRLLLRRRLRR,blank,pose_onset,equals,542415321,
+LLRLLLRRRLRR/read_onset,LLRLLLRRRLRR,blank,read_onset,equals,542415322,
 LRLRRRLLLRLL/inventory,LRLRRRLLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLLRRRLRR/inventory,LRRLLLRRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRRRLLLRLL/highway,LLLRRRLLLRLL,blank,highway,period dx dy,38 1 1,
@@ -5044,7 +5116,11 @@ LLRLRLRLLRRR/inventory,LLRLRLRLLRRR,blank,inventory,recorded,finite,reviewed sea
 LRLRLRLRRLLL/inventory,LRLRLRLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLRLLRRR/inventory,LRRLRLRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRLRRLLL/inventory,LLLRLRLRRLLL,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLRLLRRR/inventory,LLLRRLRLLRRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLRLLRRR/highway,LLLRRLRLLRRR,blank,highway,period dx dy,122 -1 1,
+LLLRRLRLLRRR/least_period,LLLRRLRLLRRR,blank,least_period,equals,122,
+LLLRRLRLLRRR/path_onset,LLLRRLRLLRRR,blank,path_onset,equals,590547903,
+LLLRRLRLLRRR/pose_onset,LLLRRLRLLRRR,blank,pose_onset,equals,590547904,
+LLLRRLRLLRRR/read_onset,LLLRRLRLLRRR,blank,read_onset,equals,590547904,
 LRRLLRLRRLLL/inventory,LRRLLRLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLRLLRRR/inventory,LRLRRLRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LLRLLRLRRLLL/highway,LLRLLRLRRLLL,blank,highway,period dx dy,18 -1 -1,
@@ -5174,7 +5250,11 @@ LLLLRRLRLRRR/inventory,LLLLRRLRLRRR,blank,inventory,recorded,finite,reviewed sea
 LRRRLLRLRLLL/highway,LRRRLLRLRLLL,blank,highway,period dx dy,84 2 2,
 LRLLRRLRLRRR/inventory,LRLLRRLRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLLRLRLLL/inventory,LLRRLLRLRLLL,blank,inventory,recorded,finite,reviewed searches only
-LLRLRRLRLRRR/inventory,LLRLRRLRLRRR,blank,inventory,recorded,finite,reviewed searches only
+LLRLRRLRLRRR/highway,LLRLRRLRLRRR,blank,highway,period dx dy,272 2 -2,
+LLRLRRLRLRRR/least_period,LLRLRRLRLRRR,blank,least_period,equals,272,
+LLRLRRLRLRRR/path_onset,LLRLRRLRLRRR,blank,path_onset,equals,734630746,
+LLRLRRLRLRRR/pose_onset,LLRLRRLRLRRR,blank,pose_onset,equals,734630747,
+LLRLRRLRLRRR/read_onset,LLRLRRLRLRRR,blank,read_onset,equals,734630747,
 LRLRLLRLRLLL/inventory,LRLRLLRLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRRLRLRRR/inventory,LRRLRRLRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLLRLRLLL/inventory,LLLRLLRLRLLL,blank,inventory,recorded,finite,reviewed searches only

@@ -96,16 +96,27 @@ def main():
     proofs = indexed(
         [r for r in json.loads((DATA / "proof-records.json").read_text()) if r["kind"] == METHOD]
     )
-    assert words == proofs.keys() == {w for w in atlas if atlas[w]["prior_status"] == STATUS}
     folder = DATA / "late-twelve"
-    twelve = indexed(read(folder / "records.csv"))
-    metal = indexed(read(folder / "metal.csv"))
-    assert len(twelve) == 7 and twelve.keys() == metal.keys()
-    assert sum(q["first_drift"] == "0" for q in metal.values()) == 6
-    check_kernel(twelve, folder, "LateTwelve")
-    for key, added in [("shape_id", 2), ("traversal_id", 5)]:
+    red = DATA / "radeon-twelve"
+    seven = indexed(read(folder / "records.csv"))
+    radeon = indexed(read(red / "records.csv"))
+    twelve = {**seven, **radeon}
+    assert len(twelve) == 27 and len(radeon) == 20
+    assert words == proofs.keys()
+    assert words | radeon.keys() == {w for w in atlas if atlas[w]["prior_status"] == STATUS}
+    gpu = indexed(read(folder / "metal.csv") + read(red / "endpoints.csv"))
+    assert gpu.keys() == twelve.keys()
+    assert sum(gpu[w]["first_drift"] == "0" for w in seven) == 6
+    assert sum(gpu[w]["first_drift"] == "0" for w in radeon) == 17
+    check_kernel(seven, folder, "LateTwelve")
+    check_kernel(radeon, red, "RadeonTwelve")
+    for key, added, more in [("shape_id", 2, 3), ("traversal_id", 5, 15)]:
         earlier = {r[key] for w, r in members.items() if w not in twelve}
-        assert len({r[key] for r in twelve.values()} - earlier) == added
+        assert len({r[key] for r in seven.values()} - earlier) == added
+        previous = Counter(r[key] for w, r in members.items() if w not in radeon)
+        assert len({r[key] for r in radeon.values()} - previous.keys()) == more
+        field = "earlier_drawings" if key == "shape_id" else "earlier_orders"
+        assert all(previous[r[key]] == int(r[field]) for r in radeon.values())
     for k, count, new, latest, added in [
         ("shape_id", 399, 257, 235, 124), ("traversal_id", 752, 716, 357, 329)
     ]:
@@ -116,28 +127,39 @@ def main():
         previous = {r[k] for w, r in members.items() if w not in late and w not in twelve}
         assert len(ten) == latest and len(ten - previous) == added
     check_kernel(words)
-    method = "Late twelve · blank replay and conditional Lean propagation"
-    for dest, src in [
-        (entries, read(folder / "entries.csv")),
-        (checks, read(folder / "replays.csv")),
-        (forward, json.loads((folder / "independent.json").read_text())),
-        (proofs, [r for r in json.loads((DATA / "proof-records.json").read_text()) if r["kind"] == method]),
+    methods = {}
+    archive = json.loads((DATA / "proof-records.json").read_text())
+    for batch, path, method in [
+        (seven, folder, "Late twelve · blank replay and conditional Lean propagation"),
+        (radeon, red, "Radeon twelve · blank replay and conditional Lean propagation"),
     ]:
-        extra = indexed(src)
-        assert extra.keys() == twelve.keys()
-        dest.update(extra)
-    for w, r in twelve.items():
-        assert len(w) == 12 and r["external_word"] == w.translate(str.maketrans("LR", "RL"))
-        assert atlas[w]["prior_status"] == "Previously reported"
-        assert atlas[w]["source"].endswith("/data/B.jsonl#L" + r["external_line"])
-        assert 10**8 < int(r["path_onset"]) <= int(metal[w]["steps"]) < 2 * 10**8
-        assert metal[w]["edge"] == "1" and metal[w]["steps"] == checks[w]["steps"]
-        assert all(metal[w][k] == checks[w][k] == str(proofs[w][k]) for k in ("period", "dx", "dy"))
-        cases[w] = dict(r, replay_start=checks[w]["replay_start"])
+        for dest, src in [
+            (entries, read(path / "entries.csv")),
+            (checks, read(path / "replays.csv")),
+            (forward, json.loads((path / "independent.json").read_text())),
+            (proofs, [r for r in archive if r["kind"] == method]),
+        ]:
+            extra = indexed(src)
+            assert extra.keys() == batch.keys()
+            dest.update(extra)
+        for w, r in batch.items():
+            methods[w] = method
+            assert len(w) == 12
+            if w in seven:
+                assert r["external_word"] == w.translate(str.maketrans("LR", "RL"))
+                assert atlas[w]["prior_status"] == "Previously reported"
+                assert atlas[w]["source"].endswith("/data/B.jsonl#L" + r["external_line"])
+                assert 10**8 < int(r["path_onset"]) <= int(gpu[w]["steps"]) < 2 * 10**8
+            else:
+                assert atlas[w]["source"].endswith("/data/radeon-twelve/README.md")
+                assert 2 * 10**8 < int(r["path_onset"]) <= int(gpu[w]["steps"]) < 10**9
+            assert gpu[w]["edge"] == "1" and gpu[w]["steps"] == checks[w]["steps"]
+            assert all(gpu[w][k] == checks[w][k] == str(proofs[w][k]) for k in ("period", "dx", "dy"))
+            cases[w] = dict(r, replay_start=checks[w]["replay_start"])
     for w, r in cases.items():
         assert ledger[w]["status"] == "atlas" and len(w) == (12 if w in twelve else 16) and w[0] == "L"
         assert all(atlas[w][k] == members[w][k] == r[k] for k in KEYS)
-        assert atlas[w]["proof"] == (method if w in twelve else METHOD) and r["volunteer_id"] == ledger[w]["volunteer_id"] == "0"
+        assert atlas[w]["proof"] == methods.get(w, METHOD) and r["volunteer_id"] == ledger[w]["volunteer_id"] == "0"
         a, b, c, p, x, y = (int(r[k]) for k in KEYS)
         assert 0 <= a <= b <= c <= int(r["replay_start"])
         trace_file = DATA / "traces" / (w + ".csv")
@@ -168,13 +190,13 @@ def main():
         text = src.read_text()
         assert f"def clock : Nat := {c}\n" in text and f"def period : Nat := {p}\n" in text
         assert f"namespace {NS}{w}\n" in text and "theorem blank_if_entry (hit : band.Entry" in text
-        if w in endpoints or w in metal:
-            if w in metal:
-                q = dict(metal[w], heading=metal[w]["d"], physical_steps=metal[w]["steps"])
+        if w in endpoints or w in gpu:
+            if w in gpu:
+                q = dict(gpu[w], heading=gpu[w]["d"], physical_steps=gpu[w]["steps"])
                 assert (p, x, y) == tuple(int(q[k]) for k in ("period", "dx", "dy"))
             else:
                 q = deep[w] if w in late else endpoints[w]
-            if w not in late and w not in metal:
+            if w not in late and w not in gpu:
                 assert all(q[k] == r[k] for k in KEYS) and q["predicted_pose_check"] == "pass"
             n, i = divmod(int(q["physical_steps"]) - c, p)
             assert (int(q["x"]), int(q["y"]), int(q["heading"])) == (
@@ -183,7 +205,7 @@ def main():
                 int(trace[i]["incoming_heading"]),
             )
     print(
-        "838 frontier records and seven twelve-letter controls with conditional Lean certificates, 782 endpoint predictions and 20,493 historical survivors checked (18 later exclusions)."
+        "838 frontier records and 27 twelve-letter rules with conditional Lean certificates, 802 endpoint predictions and 20,493 historical survivors checked (18 later exclusions)."
     )
 
 

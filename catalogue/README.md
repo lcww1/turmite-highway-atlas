@@ -16,7 +16,7 @@ Each rule opens its plate, onset steps, proof and sources for its determination 
 | 9 | 21 | [Part 1](length-09-1.md) |
 | 10 | 36 | [Part 1](length-10-1.md) |
 | 11 | 70 | [Part 1](length-11-1.md) |
-| 12 | 125 | [Part 1](length-12-1.md) |
+| 12 | 145 | [Part 1](length-12-1.md) |
 | 13 | 306 | [Part 1](length-13-1.md) · [Part 2](length-13-2.md) · [Part 3](length-13-3.md) |
 | 14 | 526 | [Part 1](length-14-1.md) · [Part 2](length-14-2.md) · [Part 3](length-14-3.md) · [Part 4](length-14-4.md) · [Part 5](length-14-5.md) |
 | 15 | 975 | [Part 1](length-15-1.md) · [Part 2](length-15-2.md) · [Part 3](length-15-3.md) · [Part 4](length-15-4.md) · [Part 5](length-15-5.md) · [Part 6](length-15-6.md) · [Part 7](length-15-7.md) · [Part 8](length-15-8.md) |

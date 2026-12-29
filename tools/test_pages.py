@@ -68,18 +68,18 @@ class AtlasPages(unittest.TestCase):
 
     def test_catalogue(self):
         self.load("index.html#catalogue")
-        self.check_page(1, 202)
-        self.jump(202)
-        self.check_page(202, 202)
-        expect(self.page.locator("#list tr")).to_have_count(15)
+        self.check_page(1, 203)
+        self.jump(203)
+        self.check_page(203, 203)
+        expect(self.page.locator("#list tr")).to_have_count(11)
         self.jump(54, bottom=True)
-        self.check_page(54, 202)
+        self.check_page(54, 203)
         self.page.locator("#previous").click()
-        self.check_page(53, 202)
+        self.check_page(53, 203)
         self.page.locator("#top-next").click()
-        self.check_page(54, 202)
+        self.check_page(54, 203)
         self.page.locator("#order").select_option("word")
-        self.check_page(1, 202)
+        self.check_page(1, 203)
         self.page.locator("#search").fill("X")
         expect(self.forms.first).to_be_hidden()
         self.page.locator("#search").fill("LLRLLR")
@@ -102,6 +102,26 @@ class AtlasPages(unittest.TestCase):
                     expect(self.page.locator("#shape-page")).to_have_attribute(
                         "href", "shapes/" + row["shape_id"][:20] + ".html")
 
+    def test_radeon_twelve(self):
+        import csv
+        self.load("index.html?view=radeon-twelve#catalogue")
+        expect(self.page.locator("#list tr")).to_have_count(20)
+        with (ROOT / "data/radeon-twelve/records.csv").open() as stream:
+            for row in csv.DictReader(stream):
+                word = row["rule"]
+                with self.subTest(word=word):
+                    self.load("index.html#" + word)
+                    expect(self.page.locator("#rule-name")).to_have_text(word)
+                    expect(self.page.locator("#prior-title")).to_have_text("Priority unassessed")
+                    expect(self.page.locator("#metrics")).to_contain_text(f"{int(row['full_onset']):,}")
+                    links = self.page.locator("#proof-note a")
+                    expect(links).to_have_count(2)
+                    expect(links.first).to_have_attribute("href", "data/radeon-twelve/records.csv")
+                    expect(links.last).to_have_attribute(
+                        "href", f"https://github.com/lcww1/turmite-highway-atlas/blob/main/rules/12/{word}.md#check-the-evidence")
+                    expect(self.page.locator("#shape-page")).to_have_attribute(
+                        "href", "shapes/" + row["shape_id"][:20] + ".html")
+
     def test_frontier(self):
         self.load("index.html?view=frontier#catalogue")
         self.check_page(1, 35)
@@ -120,7 +140,7 @@ class AtlasPages(unittest.TestCase):
         self.check_page(1, 16)
         expect(self.page.locator("#count")).to_contain_text("384")
         self.page.locator("#campaign").select_option("")
-        self.check_page(1, 202)
+        self.check_page(1, 203)
         self.page.goto(ROOT.as_uri() + "/shapes.html?set=ten-billion#browse")
         expect(self.page.locator("#shape-count")).to_have_text("124 drawings")
         self.load("index.html#LLLLRLLLRRLRRRRL")

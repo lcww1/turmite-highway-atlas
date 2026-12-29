@@ -103,8 +103,8 @@ def plate(c, r, cid, proofs):
                trace, command=command, locator=base)
     twelve = r["proof"].startswith("Late twelve ·")
     if twelve or r["prior_status"] == "Priority unassessed":
-        folder = "late-twelve" if twelve else "frontier"
-        options = "--late-twelve " if twelve else ""
+        folder = "radeon-twelve" if r["proof"].startswith("Radeon twelve ·") else "late-twelve" if twelve else "frontier"
+        options = f"--{folder} " if folder != "frontier" else ""
         for claim in [cid, least, *onsets]:
             c.cite(claim, "independent-replay", "forward walk from blank and translated tape",
                    f"data/{folder}/independent.json", locator=word,
@@ -116,7 +116,7 @@ def plate(c, r, cid, proofs):
                f"data/frontier/lean/Cases/{word}.lean",
                decl=f"TurmiteLean.Highways.Frontier.{word}.blank_if_entry",
                command=f"cd data/frontier/lean && lake build Cases.{word}",
-               audit="data/late-twelve/axioms.txt" if twelve else "data/frontier/lean/axioms.txt")
+               audit=f"data/{folder}/axioms.txt" if folder != "frontier" else "data/frontier/lean/axioms.txt")
     for key in dict.fromkeys([base, word]):
         for number, entry in proofs[key]:
             if word != key and entry["kind"] != "Prefix theorem":

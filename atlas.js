@@ -68,7 +68,10 @@ function showRule(word) {
     el("proof-note").textContent=row.proof.includes("Prefix theorem")
         ? "The opening "+row.trace_rule+" fixes the head path and every read for any finite suffix. The matching rules share this plate."
         : row.proof+". The recorded period starts at the first repeating full event. Each trace row gives the physical position, incoming heading and symbol read.";
-    if (row.prior_status==="Priority unassessed") {
+    if (row.proof.startsWith("Radeon twelve ·")) {
+        el("proof-note").append(" Two numerical walks check the blank entrance. Lean proves propagation given that entrance. ",
+            link("data/radeon-twelve/records.csv","Compare the twenty results."));
+    } else if (row.prior_status==="Priority unassessed") {
         el("proof-note").append(" Two numerical walks check the blank entrance and all three clocks. ",
             link("data/frontier/lean/Cases/"+word+".lean","Lean proves continuation given that entrance."),
             " ",link("frontier.html#"+word,"View the frontier record."));
@@ -137,7 +140,7 @@ function renderList() {
             query + (extra ? " · view the later highway proof and trace" : " · check evidence in rule coverage")));
     }
     const campaign=el("campaign").value;
-    const filtered=rows.filter(r=>(!campaign || (campaign==="ten-billion" ? tenBillionRules.has(r.rule) : r.prior_status==="Priority unassessed")) &&
+    const filtered=rows.filter(r=>(!campaign || (campaign==="ten-billion" ? tenBillionRules.has(r.rule) : campaign==="radeon-twelve" ? r.proof.startsWith("Radeon twelve ·") : r.rule.length===16 && r.prior_status==="Priority unassessed")) &&
         (!status || r.prior_status===status) &&
         (!shape || r.shape_status===shape) && (!traversal || r.traversal_status===traversal) &&
         r.rule.includes(query));
@@ -206,7 +209,7 @@ for(const id of ["search","order","campaign","priority","shape-filter","traversa
     el(id).addEventListener(id==="search"?"input":"change",()=>{page=0;renderList();});
 window.addEventListener("hashchange",()=>route(true));
 const initialView=new URLSearchParams(location.search).get("view");
-if (["frontier","ten-billion"].includes(initialView)) {
+if (["frontier","ten-billion","radeon-twelve"].includes(initialView)) {
     el("assessments").open=true;
     el("campaign").value=initialView;
 }

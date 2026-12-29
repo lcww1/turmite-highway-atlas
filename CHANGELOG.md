@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 29 December 2026 · Twenty twelve-letter highways
+
+The [one-billion-move Radeon search](data/radeon-twelve/README.md) added 20 illustrated records with measured entrances and conditional Lean propagation. The 4,839 earlier plates lacked three of these drawings and 15 turn orders. The comparison does not assess priority.
+
 ## 28 December 2026 · Seven late twelve-letter highways
 
 [Seven blank starts](data/late-twelve/README.md) reported by rayhandestian/slow-ants now have illustrated records, two numerical replays and Lean proofs of propagation conditional on the measured entrances. They add two drawings and five turn orders. The earlier 16-letter search tables retain their original membership.

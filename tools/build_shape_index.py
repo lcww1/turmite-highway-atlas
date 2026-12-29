@@ -64,7 +64,8 @@ def collect():
     # Retain the published lead plate and source when an earlier-sorting word joins a group.
     ten_billion = ten_billion_rules()
     late_twelve = {r["rule"] for r in read_rows(DATA / "late-twelve/records.csv")}
-    for row in sorted(catalogue, key=lambda r: (r["rule"] in late_twelve, r["prior_status"] == "Priority unassessed", r["rule"] in ten_billion)):
+    radeon = {r["rule"] for r in read_rows(DATA / "radeon-twelve/records.csv")}
+    for row in sorted(catalogue, key=lambda r: (r["rule"] in radeon, r["rule"] in late_twelve, r["prior_status"] == "Priority unassessed", r["rule"] in ten_billion)):
         name = row["trace_rule"]
         if name not in representatives:
             if name in COMPACT:

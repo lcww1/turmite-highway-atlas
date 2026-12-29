@@ -21,3 +21,6 @@ name = "AllCases"
 
 [[lean_lib]]
 name = "LateTwelve"
+
+[[lean_lib]]
+name = "RadeonTwelve"
