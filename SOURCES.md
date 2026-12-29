@@ -12,7 +12,7 @@ The original 3,254 rule determinations were reviewed on **9 December 2026**. The
 
 | Assessment | Rules | Basis |
 |---|---:|---|
-| Priority unassessed | 858 | [838 sixteen-letter cases](FRONTIER.md) and [20 twelve-letter cases](data/radeon-twelve/README.md) have no priority assessment. Drawing comparisons use the illustrated index before each addition. |
+| Priority unassessed | 879 | [838 sixteen-letter cases](FRONTIER.md) and two twelve-letter groups of [20](data/radeon-twelve/README.md) and [21](data/radeon-ten/README.md) have no priority assessment. Drawing comparisons use the illustrated index before each addition. |
 | Previously reported | 3,961 | A source identifies the literal word or its mirror and supplies matching period and displacement. |
 | Previously reported family | 2 | The literal rule extends a publicly described opening whose later letters never affect the walk. |
 | Repetition of a reported rule | 8 | Repeating a reported five-, seven- or eight-letter turn word gives the same head path. Each literal colour trace has a separate atlas proof. |

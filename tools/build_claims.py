@@ -103,7 +103,11 @@ def plate(c, r, cid, proofs):
                trace, command=command, locator=base)
     twelve = r["proof"].startswith("Late twelve ·")
     if twelve or r["prior_status"] == "Priority unassessed":
-        folder = "radeon-twelve" if r["proof"].startswith("Radeon twelve ·") else "late-twelve" if twelve else "frontier"
+        folder = "late-twelve" if twelve else "frontier"
+        if r["proof"].startswith("Radeon twelve ·"):
+            folder = "radeon-twelve"
+        elif r["proof"].startswith("Radeon ten ·"):
+            folder = "radeon-ten"
         options = f"--{folder} " if folder != "frontier" else ""
         for claim in [cid, least, *onsets]:
             c.cite(claim, "independent-replay", "forward walk from blank and translated tape",

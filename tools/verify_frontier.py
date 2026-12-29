@@ -100,23 +100,33 @@ def main():
     red = DATA / "radeon-twelve"
     seven = indexed(read(folder / "records.csv"))
     radeon = indexed(read(red / "records.csv"))
-    twelve = {**seven, **radeon}
-    assert len(twelve) == 27 and len(radeon) == 20
+    ten_folder = DATA / "radeon-ten"
+    ten_rules = indexed(read(ten_folder / "records.csv"))
+    twelve = {**seven, **radeon, **ten_rules}
+    assert len(twelve) == 48 and len(radeon) == 20 and len(ten_rules) == 21
     assert words == proofs.keys()
-    assert words | radeon.keys() == {w for w in atlas if atlas[w]["prior_status"] == STATUS}
-    gpu = indexed(read(folder / "metal.csv") + read(red / "endpoints.csv"))
+    assert words | radeon.keys() | ten_rules.keys() == {w for w in atlas if atlas[w]["prior_status"] == STATUS}
+    gpu = indexed(read(folder / "metal.csv") + read(red / "endpoints.csv") + read(ten_folder / "endpoints.csv"))
     assert gpu.keys() == twelve.keys()
     assert sum(gpu[w]["first_drift"] == "0" for w in seven) == 6
     assert sum(gpu[w]["first_drift"] == "0" for w in radeon) == 17
+    assert sum(gpu[w]["first_drift"] == "0" for w in ten_rules) == 13
+    assert Counter(gpu[w]["side"] for w in ten_rules) == {"4096": 19, "8192": 2}
+    check_kernel(ten_rules, ten_folder, "RadeonTen")
     check_kernel(seven, folder, "LateTwelve")
     check_kernel(radeon, red, "RadeonTwelve")
     for key, added, more in [("shape_id", 2, 3), ("traversal_id", 5, 15)]:
         earlier = {r[key] for w, r in members.items() if w not in twelve}
         assert len({r[key] for r in seven.values()} - earlier) == added
-        previous = Counter(r[key] for w, r in members.items() if w not in radeon)
+        previous = Counter(r[key] for w, r in members.items() if w not in radeon and w not in ten_rules)
         assert len({r[key] for r in radeon.values()} - previous.keys()) == more
         field = "earlier_drawings" if key == "shape_id" else "earlier_orders"
         assert all(previous[r[key]] == int(r[field]) for r in radeon.values())
+        previous = Counter(r[key] for w, r in members.items() if w not in ten_rules)
+        distinct = {r[key] for r in ten_rules.values()}
+        assert len(distinct) == (20 if key == "shape_id" else 21)
+        assert len(distinct - previous.keys()) == (5 if key == "shape_id" else 14)
+        assert all(previous[r[key]] == int(r[field]) for r in ten_rules.values())
     for k, count, new, latest, added in [
         ("shape_id", 399, 257, 235, 124), ("traversal_id", 752, 716, 357, 329)
     ]:
@@ -131,6 +141,7 @@ def main():
     archive = json.loads((DATA / "proof-records.json").read_text())
     for batch, path, method in [
         (seven, folder, "Late twelve · blank replay and conditional Lean propagation"),
+        (ten_rules, ten_folder, "Radeon ten · blank replay and conditional Lean propagation"),
         (radeon, red, "Radeon twelve · blank replay and conditional Lean propagation"),
     ]:
         for dest, src in [
@@ -150,6 +161,9 @@ def main():
                 assert atlas[w]["prior_status"] == "Previously reported"
                 assert atlas[w]["source"].endswith("/data/B.jsonl#L" + r["external_line"])
                 assert 10**8 < int(r["path_onset"]) <= int(gpu[w]["steps"]) < 2 * 10**8
+            elif w in ten_rules:
+                assert atlas[w]["source"].endswith("/data/radeon-ten/README.md")
+                assert 10**9 < int(r["path_onset"]) <= int(gpu[w]["steps"]) < 10**10
             else:
                 assert atlas[w]["source"].endswith("/data/radeon-twelve/README.md")
                 assert 2 * 10**8 < int(r["path_onset"]) <= int(gpu[w]["steps"]) < 10**9
@@ -205,7 +219,7 @@ def main():
                 int(trace[i]["incoming_heading"]),
             )
     print(
-        "838 frontier records and 27 twelve-letter rules with conditional Lean certificates, 802 endpoint predictions and 20,493 historical survivors checked (18 later exclusions)."
+        "838 frontier records and 48 twelve-letter rules with conditional Lean certificates, 802 endpoint predictions and 20,493 historical survivors checked (18 later exclusions)."
     )
 
 

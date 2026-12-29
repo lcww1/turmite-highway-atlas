@@ -1,0 +1,569 @@
+[
+  {
+    "rule": "LLLLLLRLLRRL",
+    "onsets": [
+      1364771047,
+      1364771048,
+      1364771348
+    ],
+    "least_period": 592,
+    "dx": 2,
+    "dy": -2,
+    "entry": [
+      300,
+      -696,
+      2,
+      0
+    ],
+    "bounds": [
+      -770,
+      -706,
+      714,
+      688
+    ],
+    "forward_comparisons": 200,
+    "tape_sha256": "d6671abcac0ac7b2c6a340766a8b3f7bf3ae8cfb32ee9f2a7078ec152413a5ef",
+    "window_sha256": "83c7fc5e904989d68233d957ab0b3149d815620d1494f0e779ddc78e44eae4e5",
+    "trace_sha256": "89d04d8b3b996fa913cd4c5cc21e268eaf5229905090941c227ef3dcef653bbd"
+  },
+  {
+    "rule": "LLLLRLLLRLRR",
+    "onsets": [
+      1197558522,
+      1197558523,
+      1197558537
+    ],
+    "least_period": 1052,
+    "dx": -4,
+    "dy": 4,
+    "entry": [
+      19,
+      966,
+      3,
+      11
+    ],
+    "bounds": [
+      -1029,
+      -889,
+      1128,
+      998
+    ],
+    "forward_comparisons": 677,
+    "tape_sha256": "1a4b8af384db1cb75f0a45045e94e54514a4a6375d94a1ae0ae946682d68ecf3",
+    "window_sha256": "fb73b0c4e49d04bd5c3f954f569cc1bf8fe6bca03b4af750b726d72016d0e745",
+    "trace_sha256": "cdf480255c6b5305c90955aafce652e9e06bbba8dd17ba8477931109c038539a"
+  },
+  {
+    "rule": "LLLRLLRLRLLR",
+    "onsets": [
+      3013600541,
+      3013600542,
+      3013600542
+    ],
+    "least_period": 360,
+    "dx": -2,
+    "dy": -2,
+    "entry": [
+      -491,
+      -1087,
+      2,
+      3
+    ],
+    "bounds": [
+      -1091,
+      -1490,
+      1394,
+      1208
+    ],
+    "forward_comparisons": 7507,
+    "tape_sha256": "8857bffe96a4139f027c0d7dabee7315e4ba150ea48164c2a83b3921f896d5ab",
+    "window_sha256": "f82fdb1cd5b8a22cf652c911e76777c5029795ddb76d030bd064d64e98b5fc00",
+    "trace_sha256": "57263c085330277e2429e3a5c8ee80410ca16398316724174ef78a32448707e7"
+  },
+  {
+    "rule": "LLLRLLRLRLRR",
+    "onsets": [
+      1455189506,
+      1455189507,
+      1455189509
+    ],
+    "least_period": 368,
+    "dx": -2,
+    "dy": 2,
+    "entry": [
+      -617,
+      730,
+      3,
+      8
+    ],
+    "bounds": [
+      -1046,
+      -1106,
+      915,
+      1004
+    ],
+    "forward_comparisons": 6325,
+    "tape_sha256": "bf8cc89acc08a2f244818795a6d89d91a00c16965c88f5f1bb28f8d9f8f34eb7",
+    "window_sha256": "e62cbdb65cd9bba894459c04f7ba37a1adaab21a1f501bbf5cc2212a75a7a5e6",
+    "trace_sha256": "eb9347ba6860fd8c40b247b6047721f3d9abbcddf93eb0916400261d9dbc37d0"
+  },
+  {
+    "rule": "LLLRLLRRLRLR",
+    "onsets": [
+      8646351983,
+      8646351984,
+      8646351984
+    ],
+    "least_period": 320,
+    "dx": 2,
+    "dy": -2,
+    "entry": [
+      -26,
+      -1692,
+      2,
+      6
+    ],
+    "bounds": [
+      -1701,
+      -1764,
+      1713,
+      1893
+    ],
+    "forward_comparisons": 1509,
+    "tape_sha256": "4eb6590fc02a703ba33df9a5a888222097935a7e4a0cf46a28d109a4107216e1",
+    "window_sha256": "110cf56a35db76b1f2c185138def3b3f7647d76a1f9f269e7b4e958808eab759",
+    "trace_sha256": "91eb638a998c8443fda6071b9262df78b498f77072b13d2adfe546f68e7b8696"
+  },
+  {
+    "rule": "LLLRLRRLRLLL",
+    "onsets": [
+      1029106792,
+      1029106793,
+      1029106797
+    ],
+    "least_period": 2668,
+    "dx": 10,
+    "dy": 10,
+    "entry": [
+      773,
+      70,
+      3,
+      8
+    ],
+    "bounds": [
+      -833,
+      -754,
+      791,
+      751
+    ],
+    "forward_comparisons": 483,
+    "tape_sha256": "9133c853384d048c429bdb0e5ce01fcb42b7b4adba1be895e3545dc9b03c16fd",
+    "window_sha256": "85b71a9c638d14ea748564f13d028ef4223a6fb20b9e3796c5d00a48c3014dc7",
+    "trace_sha256": "e47c22366d28eb17bd09fc4c0c37fe75e6a0c72fe6f3ed1b3c44e7c2112a7f38"
+  },
+  {
+    "rule": "LLLRRLLLRLRR",
+    "onsets": [
+      6561882433,
+      6561882434,
+      6561882434
+    ],
+    "least_period": 740,
+    "dx": 4,
+    "dy": 4,
+    "entry": [
+      971,
+      603,
+      0,
+      10
+    ],
+    "bounds": [
+      -1025,
+      -1011,
+      1034,
+      1066
+    ],
+    "forward_comparisons": 829,
+    "tape_sha256": "11903ed5b7408539e540765ff4068e6bc8c9f205680ad3187dfaac3b8a7e0b54",
+    "window_sha256": "f6f3404c9c32cf3e4bb54e932cf96394c203e31209d7a3b480fc7fffcaccd265",
+    "trace_sha256": "82ca74e4a725040ac000ef2d451fad99ac53e056976560d406b8980234ec79ce"
+  },
+  {
+    "rule": "LLRLRLRRLLLR",
+    "onsets": [
+      1747790283,
+      1747790284,
+      1747790286
+    ],
+    "least_period": 260,
+    "dx": 2,
+    "dy": -2,
+    "entry": [
+      995,
+      89,
+      2,
+      7
+    ],
+    "bounds": [
+      -1003,
+      -1070,
+      1003,
+      969
+    ],
+    "forward_comparisons": 261,
+    "tape_sha256": "7255fb717d6589916ff3949d0d6a933bf51cbd21faa585c0057a73432a066be6",
+    "window_sha256": "8d2aacb5e6f41a2e57abfd7d1052283e8959d41d7acdc4bb94c5a3164b969e1b",
+    "trace_sha256": "159b28206136f527b105fe53b6cbb2a0f26574d4e9c371f68688eb4d83802982"
+  },
+  {
+    "rule": "LLRLRRLLRLLL",
+    "onsets": [
+      3988337222,
+      3988337223,
+      3988337223
+    ],
+    "least_period": 1692,
+    "dx": 8,
+    "dy": -8,
+    "entry": [
+      2,
+      -1305,
+      1,
+      8
+    ],
+    "bounds": [
+      -1342,
+      -1323,
+      1313,
+      1331
+    ],
+    "forward_comparisons": 476,
+    "tape_sha256": "be00328fda8bf5c22a8cd67c81ce1c92d852d3c0dd093d4e03a7da5d1707e8a1",
+    "window_sha256": "074cbe8baadcd281f4b2d7a5f8e41078e046521291298e535ea7d1276deab782",
+    "trace_sha256": "027be53d381fc2b5f2a7e7855b8173c2d59418a17935dee24d2f638fe0c861df"
+  },
+  {
+    "rule": "LLRLRRLRLLRR",
+    "onsets": [
+      1161576704,
+      1161576705,
+      1161576705
+    ],
+    "least_period": 912,
+    "dx": -2,
+    "dy": -2,
+    "entry": [
+      121,
+      -888,
+      3,
+      6
+    ],
+    "bounds": [
+      -872,
+      -893,
+      855,
+      825
+    ],
+    "forward_comparisons": 604,
+    "tape_sha256": "9b09db795847ea05d77cba8046afcd8923ba689a7ea9450a2fefcd664459f758",
+    "window_sha256": "e30ea9714bb595d4bef86ab8bbcc43f13e852f205b8ba948c8dc24fef77c5be5",
+    "trace_sha256": "17a93fd5aa20093dc32dc9f60468672040c81795a09d477d05c8886d6b26d1a2"
+  },
+  {
+    "rule": "LLRRLRLLLLLL",
+    "onsets": [
+      7243206449,
+      7243206450,
+      7243206450
+    ],
+    "least_period": 332,
+    "dx": -2,
+    "dy": 2,
+    "entry": [
+      -1137,
+      337,
+      0,
+      0
+    ],
+    "bounds": [
+      -1272,
+      -1194,
+      1084,
+      1283
+    ],
+    "forward_comparisons": 1715,
+    "tape_sha256": "e33541fd6c80736e03ffc7701dab218b5a8da0fce7133f2f29bf3fb1f9507eb0",
+    "window_sha256": "59c06dda810ac5e51f22951a0a99b0919e1281f999e13e1f218b8836c6cb16a1",
+    "trace_sha256": "36e865bf61ca9f6b2db460f66deb62738909a3f09c1b49acafd4bbbb97cb4151"
+  },
+  {
+    "rule": "LLRRLRRLRRRL",
+    "onsets": [
+      1640948801,
+      1640948802,
+      1640949341
+    ],
+    "least_period": 78,
+    "dx": -1,
+    "dy": 1,
+    "entry": [
+      -57,
+      764,
+      1,
+      1
+    ],
+    "bounds": [
+      -773,
+      -798,
+      849,
+      801
+    ],
+    "forward_comparisons": 394,
+    "tape_sha256": "1e2237a3940400d904de1880581e1b5df036ce6a9a50665b771a7bad0ee18a9f",
+    "window_sha256": "dff557367ed7f22eb3cbfb58d7e604736dd7ee24cbb72d3240618598d0842687",
+    "trace_sha256": "7dee005952acdd8f73951cda62a3fec6326d81593a08e4d55f87c6166d78290f"
+  },
+  {
+    "rule": "LLRRRLRRLLRL",
+    "onsets": [
+      4631180405,
+      4631180406,
+      4631180674
+    ],
+    "least_period": 284,
+    "dx": 2,
+    "dy": -2,
+    "entry": [
+      697,
+      -925,
+      2,
+      11
+    ],
+    "bounds": [
+      -1200,
+      -1216,
+      1147,
+      1155
+    ],
+    "forward_comparisons": 4357,
+    "tape_sha256": "fa41f5a42d4b55124383b989aa8658394dfa218a130285bd7e2e0057be96ccb2",
+    "window_sha256": "2b3f795a51bad9721709aeba2b8b82dc3f4323b0b23983175a93969a032c3d42",
+    "trace_sha256": "b6b6af10428e7f84ba9752ff350a07de7afa206ebc9e70fd0bbe13f0b77d2b1d"
+  },
+  {
+    "rule": "LRLLRLLLRLLR",
+    "onsets": [
+      1812074954,
+      1812074955,
+      1812074955
+    ],
+    "least_period": 844,
+    "dx": 8,
+    "dy": 0,
+    "entry": [
+      76,
+      1133,
+      1,
+      2
+    ],
+    "bounds": [
+      -1336,
+      -1275,
+      1135,
+      1383
+    ],
+    "forward_comparisons": 14387,
+    "tape_sha256": "9bf4b7a50b37bc8b5a266ef4a370f51c9f9821429c59f52d948c9b2a051de200",
+    "window_sha256": "94047800da7141e5280ad59f336dec8bc45e8f56df890518e4db450259de8e12",
+    "trace_sha256": "01f0e975068898b5411ba2515e607ea52d7f2de8abe599b92db3425634895ea3"
+  },
+  {
+    "rule": "LRLLRLRRLRLL",
+    "onsets": [
+      1000310482,
+      1000310483,
+      1000310483
+    ],
+    "least_period": 232,
+    "dx": 2,
+    "dy": -2,
+    "entry": [
+      444,
+      -697,
+      1,
+      10
+    ],
+    "bounds": [
+      -958,
+      -933,
+      1047,
+      795
+    ],
+    "forward_comparisons": 4241,
+    "tape_sha256": "a416f50ffcdc00a82b592ca694070bc45515f75ed40fa5c59cf9575e4a73a3dc",
+    "window_sha256": "43c48c1dcdf5c74f6e002b8100f2dd97eb324a388e00f0a19be3534b0ceb0981",
+    "trace_sha256": "a6e461bab7c46aeed3d8dfd21d1d906abc1d32651f659f3b13c891c90e32c2b2"
+  },
+  {
+    "rule": "LRLRLRLRRLLR",
+    "onsets": [
+      4495185813,
+      4495185814,
+      4495185814
+    ],
+    "least_period": 392,
+    "dx": -4,
+    "dy": -4,
+    "entry": [
+      -879,
+      -1593,
+      2,
+      2
+    ],
+    "bounds": [
+      -2183,
+      -2190,
+      1783,
+      2366
+    ],
+    "forward_comparisons": 11935,
+    "tape_sha256": "391fa927d44b2690aac7493448c3b9e356a8a8c0f17b3bc392f2f835c6f17c78",
+    "window_sha256": "f11abe05a2ad64cddfb6811e57d84610136e81c87c9ea44976d9dcbd3add20b7",
+    "trace_sha256": "170c68475ba4f9a74d620b4d57de63a7563da3214b75eb6dc647483fec7f0914"
+  },
+  {
+    "rule": "LRLRLRRLLRRR",
+    "onsets": [
+      6454685419,
+      6454685420,
+      6454685427
+    ],
+    "least_period": 188,
+    "dx": 2,
+    "dy": 2,
+    "entry": [
+      772,
+      2281,
+      3,
+      11
+    ],
+    "bounds": [
+      -2876,
+      -2822,
+      2628,
+      2750
+    ],
+    "forward_comparisons": 6783,
+    "tape_sha256": "4533e5e16386919da1a2c6abd595f0d650673aae2f12267bd7d393a471685922",
+    "window_sha256": "78aa2b0fb9b1afb942a5b6b53e81d99432185961160064a204d411de678386cd",
+    "trace_sha256": "668ea337040c38769c3123dc27c0fbf177652dc8343600501714ea72b12877d3"
+  },
+  {
+    "rule": "LRLRRLLLLRLL",
+    "onsets": [
+      6476068247,
+      6476068248,
+      6476068248
+    ],
+    "least_period": 98,
+    "dx": -1,
+    "dy": -1,
+    "entry": [
+      -104,
+      -1246,
+      2,
+      1
+    ],
+    "bounds": [
+      -1279,
+      -1268,
+      1184,
+      1275
+    ],
+    "forward_comparisons": 249,
+    "tape_sha256": "46bcbe04439dbd7ed5f26764f1a73fd30a8fe6a99ad1263a0e0024537f204114",
+    "window_sha256": "24fe0aacb02712b3d325e44d3825304d5d79aefad5141069f73eb683bc8b7036",
+    "trace_sha256": "aa21aa4f2277e63dbd706d1c55008333036a1de63f3e0f600075980e303ba1e2"
+  },
+  {
+    "rule": "LRLRRRLRRRLR",
+    "onsets": [
+      3629133948,
+      3629133949,
+      3629133990
+    ],
+    "least_period": 338,
+    "dx": -1,
+    "dy": -3,
+    "entry": [
+      -1911,
+      -213,
+      2,
+      2
+    ],
+    "bounds": [
+      -1941,
+      -1702,
+      1828,
+      1817
+    ],
+    "forward_comparisons": 1649,
+    "tape_sha256": "be1a641113ba2eff6a8eabb5ab5e3897dbe6ebffb0b35bcbe915fcd82b3152de",
+    "window_sha256": "528fa346e23d87d53648de4ccae663c0d3a86b67c71ac41ffd502c2290ef3d9f",
+    "trace_sha256": "9e3359b5ef56a27b91ac037fc12c2009ae5fbea3bfccabc991acc33efd9b78f0"
+  },
+  {
+    "rule": "LRRLRLLRRLLR",
+    "onsets": [
+      2313795323,
+      2313795324,
+      2313795324
+    ],
+    "least_period": 208,
+    "dx": -2,
+    "dy": 2,
+    "entry": [
+      -512,
+      964,
+      0,
+      0
+    ],
+    "bounds": [
+      -1162,
+      -1171,
+      1166,
+      1142
+    ],
+    "forward_comparisons": 2507,
+    "tape_sha256": "7d6a92064b8a67f5a46dfa501953f6c51094c766983a4592f51114089548e292",
+    "window_sha256": "15546688fdfed469d80b712668b9c6d227c49ec66ce7c3bd43966cecc8c555af",
+    "trace_sha256": "f37b7feca4a061afbea85ef48fc000f89a49c44da3f9b1d0f75dd4485d59d55c"
+  },
+  {
+    "rule": "LRRLRLRRLLRL",
+    "onsets": [
+      5181549450,
+      5181549451,
+      5181549495
+    ],
+    "least_period": 236,
+    "dx": -2,
+    "dy": -2,
+    "entry": [
+      476,
+      -1385,
+      3,
+      5
+    ],
+    "bounds": [
+      -1683,
+      -1536,
+      1460,
+      1349
+    ],
+    "forward_comparisons": 2389,
+    "tape_sha256": "4a33025c88a97c0ecc620a90b0ed362a364ac3591eecde7f2718e0941d4ac4fa",
+    "window_sha256": "35ffb67f1983f946f19b1e17ef9e1df23fa346c955a01848af9e666499717a84",
+    "trace_sha256": "0a1082b146cf65c2387fe3272708e3cb271ab70b1988cb5424deb2136fc4596d"
+  }
+]

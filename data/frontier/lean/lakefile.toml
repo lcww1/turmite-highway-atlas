@@ -24,3 +24,6 @@ name = "LateTwelve"
 
 [[lean_lib]]
 name = "RadeonTwelve"
+
+[[lean_lib]]
+name = "RadeonTen"

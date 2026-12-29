@@ -31,6 +31,7 @@ def build():
     members = [r for r in read(DATA / "shape-members.csv") if r["rule"] not in words]
     later = {r["rule"] for r in read(DATA / "late-twelve/records.csv")}
     later.update(r["rule"] for r in read(DATA / "radeon-twelve/records.csv"))
+    later.update(r["rule"] for r in read(DATA / "radeon-ten/records.csv"))
     members = [r for r in members if r["rule"] not in later]
     assert len(members) == len(atlas) - len(later) == 3994
     old_drawings = {r["shape_id"] for r in members}

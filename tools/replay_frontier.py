@@ -1,4 +1,4 @@
-"""Rebuild both numerical witnesses from blank. Select --late-twelve or --radeon-twelve after the executables for twelve-letter records."""
+"""Rebuild both numerical witnesses from blank. Select --late-twelve, --radeon-twelve or --radeon-ten after the executables for twelve-letter records."""
 
 import concurrent.futures
 import csv
@@ -17,9 +17,10 @@ data_dir = Path(__file__).resolve().parents[1] / "data"
 args = sys.argv[3:]
 late = args[:1] == ["--late-twelve"]
 radeon = args[:1] == ["--radeon-twelve"]
-if late or radeon:
+deep = args[:1] == ["--radeon-ten"]
+if late or radeon or deep:
     args = args[1:]
-root = data_dir / ("radeon-twelve" if radeon else "late-twelve" if late else "frontier")
+root = data_dir / ("radeon-ten" if deep else "radeon-twelve" if radeon else "late-twelve" if late else "frontier")
 folder = root.parent / "traces"
 
 
@@ -172,6 +173,6 @@ def verify_entry(w, record, p, t, dx, dy, bounds, raw, tail):
 
 
 jobs = table("replays.csv")
-assert len(jobs) == (20 if radeon else 7 if late else 838) and jobs.keys() == records.keys() == proofs.keys() == entries.keys()
+assert len(jobs) == (21 if deep else 20 if radeon else 7 if late else 838) and jobs.keys() == records.keys() == proofs.keys() == entries.keys()
 with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
     list(pool.map(check, [jobs[w] for w in args] if args else jobs.values()))

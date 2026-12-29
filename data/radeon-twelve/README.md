@@ -2,7 +2,7 @@
 
 [Browse all 20 plates](https://lcww1.github.io/turmite-highway-atlas/index.html?view=radeon-twelve#catalogue) · [Records and drawing identifiers](records.csv) · [Radeon stops](endpoints.csv) · [Entrance tests](entries.csv)
 
-The 28–29 December 2026 search tested 1,426 primitive twelve-letter rules. Twenty reached a verified highway. The remaining 1,406 reached one billion moves without a verified highway. Their later behaviour is open.
+The 28–29 December 2026 search tested 1,426 primitive twelve-letter rules. Twenty reached a verified highway. The remaining 1,406 reached one billion moves without a verified highway. The [ten-billion follow-up](../radeon-ten/README.md) found 21 more highways.
 
 The comparison set is the [4,839 earlier plates](https://github.com/lcww1/turmite-highway-atlas/blob/1ed79a2d26ee80ed543e1c3901c87b6d8ce52a03/data/shape-members.csv). The 20 highways give 16 drawings and 20 turn orders. Three drawings and 15 orders did not occur in that set. The comparison does not establish historical priority.
 

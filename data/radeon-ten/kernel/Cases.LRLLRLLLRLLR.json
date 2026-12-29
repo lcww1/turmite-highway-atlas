@@ -1,0 +1,17 @@
+{
+  "command": [
+    "leanchecker",
+    "Cases.LRLLRLLLRLLR",
+    "Cases.LLRRRLRRLLRL",
+    "RadeonTen"
+  ],
+  "source_sha256": {
+    "Cases.LRLLRLLLRLLR": "898b8fa6f1830a81fb040549aa19c540906f7417c3a17233d5ac0811c35cd5a6",
+    "Cases.LLRRRLRRLLRL": "a29b5ffd9cf7a19bf07728e70eb76f420e05c17132d3fa6a5f3a78b0548b38aa",
+    "RadeonTen": "df6710390d9ba50c3c42aa01ac72c220938b8d9d6448574e0c6f21d862f07a14"
+  },
+  "returncode": 0,
+  "elapsed": 5.024894084315747,
+  "stdout": "",
+  "stderr": ""
+}

@@ -2,9 +2,10 @@
 import csv
 import sys
 radeon = sys.argv[1:] == ['--radeon-twelve']
-assert radeon or not sys.argv[1:]
-folder = 'radeon-twelve' if radeon else 'late-twelve'
-module = 'RadeonTwelve' if radeon else 'LateTwelve'
+deep = sys.argv[1:] == ["--radeon-ten"]
+assert deep or radeon or not sys.argv[1:]
+folder = 'radeon-ten' if deep else 'radeon-twelve' if radeon else 'late-twelve'
+module = 'RadeonTen' if deep else 'RadeonTwelve' if radeon else 'LateTwelve'
 from pathlib import Path
 data=Path(__file__).resolve().parents[1]/'data'
 out=data/'frontier/lean'
