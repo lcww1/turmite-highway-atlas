@@ -167,8 +167,8 @@ class RegisterTests(unittest.TestCase):
         self.assertTrue(all(p["sources"] and p["known"] and p["scope"] and p["resolve"] for p in problems))
         questions = {p["id"]: p for p in problems}
         self.assertEqual(len(questions), len(problems))
-        self.assertEqual(len(read("data/single-right/exceptions/pending-low.csv")), 19)
-        self.assertEqual(len(read("data/single-right/exceptions/pending.csv")), 559)
+        self.assertEqual(len(read("data/single-right/exceptions/pending-low.csv")), 18)
+        self.assertEqual(len(read("data/single-right/exceptions/pending.csv")), 558)
         for word in {r["word"] for r in read("data/sweep/decisions/timings.csv")}:
             self.assertIn(word, questions["OP-06"]["scope"])
 

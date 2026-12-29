@@ -108,13 +108,21 @@ def survey():
     assert sum(x["completed_rights"] for x in low_five.values())==8141545344
     # AfterSeven.lean proves both filtered lists and their relation.
     seven = {20,24,26,31,43,51,52}
-    current = read(HERE/"pending.csv","aff6bef9c5ae0fc91178b214996b18df47fd14a7af8b0c1e76f8ce808353143f")
-    below = read(HERE/"pending-low.csv","8f57627f2e109cc1e3f14f680af4bf06a273aa3bce6baa3bb3c7973b846b2520")
+    after_seven = read(HERE/"pending-559.csv","aff6bef9c5ae0fc91178b214996b18df47fd14a7af8b0c1e76f8ce808353143f")
+    low_seven = read(HERE/"pending-low-19.csv","8f57627f2e109cc1e3f14f680af4bf06a273aa3bce6baa3bb3c7973b846b2520")
     assert seven <= set(low_five)
-    assert current=={n:r for n,r in after_five.items() if n not in seven}
+    assert after_seven=={n:r for n,r in after_five.items() if n not in seven}
+    assert low_seven=={n:r for n,r in after_seven.items() if n<65}
+    assert len(after_seven)==559 and len(low_seven)==19
+    assert sum(x["completed_rights"] for x in low_seven.values())==7157628160
+    # After39.lean removes only the length-39 blank start.
+    current = read(HERE/"pending.csv","9837c6f67286669aa22d7cb9ecd72e7c33ec45e81f52efd668ad64efdc86f652")
+    below = read(HERE/"pending-low.csv","a3e89daaa9b933d766f9495e595865d71cacfe7fe096255c093d383ff727cd99")
+    assert 39 in low_seven
+    assert current=={n:r for n,r in after_seven.items() if n != 39}
     assert below=={n:r for n,r in current.items() if n<65}
-    assert len(current)==559 and len(below)==19
-    assert sum(x["completed_rights"] for x in below.values())==7157628160
+    assert len(current)==558 and len(below)==18
+    assert sum(x["completed_rights"] for x in below.values())==6998986752
     result = []
     for n,r in rows.items():
         if n in pending:
@@ -180,4 +188,4 @@ if __name__=="__main__":
     parser.add_argument("--write",action="store_true",help="Rebuild the classification and certificate tables.")
     args = parser.parse_args()
     check(args.blank,args.write)
-    print("683 splits, 124 formal cases, 559 outstanding (19 below 65), 3 exceptional periods and the 24-edge match checked.")
+    print("683 splits, 125 formal cases, 558 outstanding (18 below 65), 3 exceptional periods and the 24-edge match checked.")

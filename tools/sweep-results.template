@@ -42,8 +42,8 @@
 <tr><th>Position and heading</th><td>756,289,069</td></tr>
 <tr><th>Position, heading and colour read</th><td>756,289,256</td></tr>
 </tbody></table>
-<p>The proof rules out earlier starts at any positive lag. It joins 86 verified pieces in 11 groups. Together with proofs at lengths 41 and 45, this settles 112 of the 683 lengths from 7 through 689. The <a href="sweep-decisions.html#single">next five proofs</a> brought that total to 117. <a href="exceptions.html#scope">Seven more proofs</a> leave <strong>559 cases</strong>, including 19 below 65. It remains open whether 65 is the first exception to the usual period 56<var>n</var> − 52 for <var>n</var> ≥ 7.</p>
-<p class="links"><a href="exceptions.html#lookup">Look up a length</a><a href="@PROOF@/nine">Proof from blank</a><a href="@PROOF@/classification">Lengths 41 and 45</a><a href="data/single-right/exceptions/pending-low.csv">19 open lengths</a></p>
+<p>The proof rules out earlier starts at any positive lag. It joins 86 verified pieces in 11 groups. Together with proofs at lengths 41 and 45, this settles 112 of the 683 lengths from 7 through 689. The <a href="sweep-decisions.html#single">next five proofs</a> brought that total to 117. <a href="exceptions.html#scope">Seven more proofs and length 39</a> leave <strong>558 cases</strong>, including 18 below 65. It remains open whether 65 is the first exception to the usual period 56<var>n</var> − 52 for <var>n</var> ≥ 7.</p>
+<p class="links"><a href="exceptions.html#lookup">Look up a length</a><a href="@PROOF@/nine">Proof from blank</a><a href="@PROOF@/classification">Lengths 41 and 45</a><a href="data/single-right/exceptions/pending-low.csv">18 open lengths</a></p>
 </section>
 <section id="orders">
 <span class="label">Prepared grids · Proved in Lean</span>

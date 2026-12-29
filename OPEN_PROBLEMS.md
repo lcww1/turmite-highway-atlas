@@ -20,15 +20,15 @@ For each start, supply a verified entrance and propagation argument from blank, 
 
 ## OP-02 · Is 65 the first exceptional length?
 
-**Open** · Reviewed 2026-12-28 · [Permalink](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#OP-02)
+**Open** · Reviewed 2026-12-29 · [Permalink](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#OP-02)
 
 Take n − 2 left turns, then R and L, for n ≥ 7. From blank, is 56n − 52 the least eventual translation period for every length from 7 through 64? Translation at that lag alone would be a weaker claim.
 
-At 65 the proved period is 80n − 68. Lean now proves the ordinary least period from blank at seven more lengths (20, 24, 26, 31, 43, 51 and 52). The combined reduction leaves 19 lengths below 65 and 559 in the full classification.
+At 65 the proved period is 80n − 68. Following the seven proofs at lengths 20, 24, 26, 31, 43, 51 and 52, Lean proves least period 2,132 from blank at length 39. The combined reduction leaves 18 lengths below 65 and 558 in the full classification.
 
-Complete the blank-start proofs and least-period arguments for those 19 lengths, or give a verified smaller exception. An entrance proved only for a prepared field leaves the blank approach open.
+Complete the blank-start proofs and least-period arguments for those 18 lengths, or give a verified smaller exception. An entrance proved only for a prepared field leaves the blank approach open.
 
-[19 remaining lengths](data/single-right/exceptions/pending-low.csv) · [Proof status](exceptions.html#scope) · [Formal reduction](https://github.com/lcww1/turmite-lean/tree/df242e39acfbe490ee79e30c073f7218f9e60a95/studies/single-right-seven)
+[18 remaining lengths](data/single-right/exceptions/pending-low.csv) · [Proof status](exceptions.html#scope) · [Formal reduction](https://github.com/lcww1/turmite-lean/tree/c5168c6bf22141493dc2348265ffd9e221f6725f/studies/single-right-39)
 
 ## OP-03 · How short can the period-812 rules be?
 

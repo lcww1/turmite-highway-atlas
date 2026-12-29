@@ -56,15 +56,18 @@ class AtlasPages(unittest.TestCase):
         length = self.page.locator("#length-input")
         status = self.page.locator("#proof-result")
         period = self.page.locator("#period-result")
-        for n in (20, 24, 26, 31, 43, 51, 52, 65, 143, 283):
+        for n in (20, 24, 26, 31, 39, 43, 51, 52, 65, 143, 283):
             with self.subTest(n=n):
                 length.fill(str(n))
                 moves = 80*n - 68 if n in (65, 143, 283) else 56*n - 52
                 expect(period).to_contain_text(f"{moves:,} moves")
                 expect(status).to_contain_text("Lean")
-        for n in (7, 23, 39, 59):
+                if n == 39:
+                    expect(status).to_contain_text("least period 2,132 from blank")
+                    expect(status).to_contain_text("6,222,103,544")
+        for n in (7, 23, 40, 59):
             length.fill(str(n))
-            expect(status).to_contain_text("559 still awaiting")
+            expect(status).to_contain_text("558 still awaiting")
 
     def test_catalogue(self):
         self.load("index.html#catalogue")

@@ -47,8 +47,9 @@
         get("proof-result").textContent = n>=690n ? "Lean proves the formula for every length from 690 onward."
             : n===9n ? "Lean proves this period and all three first onsets. The path starts translating at 756,289,068, the pose at 756,289,069 and the full read at 756,289,256."
             : [61n,38n,55n,48n,42n].includes(n) ? "Lean proves this least period from blank in the five-case extension. The entrance can be later than the first translating position."
+            : n===39n && verified ? "Lean proves least period 2,132 from blank. The proof uses a sufficient entrance at move 6,222,103,544."
             : verified ? "This blank-start period has a Lean proof in the published developments."
-            : "The computational survey gives this period. This length is among the 559 still awaiting a formal proof.";
+            : "The computational survey gives this period. This length is among the 558 still awaiting a formal proof.";
         get("entrance-result").textContent = "Sufficient entrance at move "+format(step)+
             " · drift ("+dx+", "+dy+") · "+(special?24:20)+" edges per spatial repeat.";
         const link=get("entry-plate");
