@@ -51,6 +51,28 @@ class AtlasPages(unittest.TestCase):
             self.assertEqual(form.locator("[data-step='-1']").is_disabled(), n == 1)
             self.assertEqual(form.locator("[data-step='1']").is_disabled(), n == last)
 
+    def test_three_interruptions(self):
+        self.page.goto((ROOT / "studies.html").as_uri())
+        self.page.locator("a[href='gap726.html']").first.click()
+        expect(self.page.locator("#coords")).to_have_text("(-36, -25)")
+        expect(self.page.locator("#result")).to_contain_text("102,012 · Interrupted")
+        for i, length in enumerate((5, 2, 3), 1):
+            self.page.locator("#choices button").nth(i).click()
+            expect(self.page.locator("#verdict")).to_contain_text(f"{length} blocking cells")
+        self.page.locator("#choices button").last.click()
+        expect(self.page.locator("#result")).to_contain_text("103,465 · Pass")
+        for width in (320, 768, 1024):
+            self.page.set_viewport_size({"width": width, "height": 840})
+            self.assertTrue(self.page.evaluate("document.body.scrollWidth <= innerWidth"), width)
+        self.page.locator("a[href='paths200.html']").first.click()
+        expect(self.page.locator("#body tr")).to_have_count(200)
+        expect(self.page.locator("#facts a").first).to_have_text("Short16/LLRRRLRLRRLLLR.lean")
+        self.page.locator("#filter").select_option(label="New 16 · 16")
+        expect(self.page.locator("#body tr")).to_have_count(16)
+        for width in (320, 768, 1024):
+            self.page.set_viewport_size({"width": width, "height": 840})
+            self.assertTrue(self.page.evaluate("document.body.scrollWidth <= innerWidth"), width)
+
     def test_common_recovery(self):
         self.page.goto((ROOT / "studies.html").as_uri())
         self.page.locator("a[href='marked196.html']").first.click()

@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 30 December 2026 · Three interruptions, one recovery phase
+
+[Follow the three interruptions](https://lcww1.github.io/turmite-highway-atlas/gap726.html) at lags 726, 1,452 and 2,178. The [short note](https://github.com/lcww1/turmite-lean-interop/blob/880f3d1af0817f294602957b3ba1250f270c47c2/studies/atlas-cohort/RESULTS-83886080.md) explains why each recovery comes 13 moves before a cycle boundary. [Explore 200 paths](https://lcww1.github.io/turmite-highway-atlas/paths200.html) from blank. The Atlas data are unchanged.
+
 ## 30 December 2026 · Two interruptions, one last mark
 
 [Explore the common recovery](https://lcww1.github.io/turmite-highway-atlas/marked196.html) on `LLLLLRLLLRLRLLR`. The three- and four-period gaps end at 86,874. The [short note](https://github.com/lcww1/turmite-lean-interop/blob/231d317156b30648443ada2641c9296345aea935/studies/atlas-cohort/RESULTS-75497472.md) explains the shared obstruction and a counterexample on `LLRL`. The [184-path viewer](https://lcww1.github.io/turmite-highway-atlas/paths184.html) adds 30 blank proofs and includes both period-46 paths with identical future readings after alignment. See [checks and attribution](https://github.com/lcww1/turmite-lean-interop/blob/231d317156b30648443ada2641c9296345aea935/studies/atlas-cohort/REVIEW75497472.md). The Atlas records are unchanged.
