@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 30 December 2026 · When gaps return
+
+[Try the exact schedules for LLRL](https://lcww1.github.io/turmite-highway-atlas/returns.html). Five clear multipliers precede another interruption. The [short note](https://github.com/lcww1/turmite-lean-interop/blob/9448eafb57d38931935fcdfda8c808ab33971f3e/studies/atlas-cohort/RESULTS-58720256.md) explains why the gaps eventually stop. A second [explorer](https://lcww1.github.io/turmite-highway-atlas/paths128.html) adds 26 short paths and two longer examples with simultaneous edge changes to the earlier 100. The displays use the [pinned study](https://github.com/lcww1/turmite-lean-interop/blob/9448eafb57d38931935fcdfda8c808ab33971f3e/studies/atlas-cohort/REVIEW58720256.md). No Atlas observation or status has been changed.
+
 ## 30 December 2026 · Sliding rectangles on 100 primitive paths
 
 [Compare the 100 paths](https://lcww1.github.io/turmite-highway-atlas/hundred.html) with individual links to [Lean proofs](https://github.com/lcww1/turmite-lean-interop/blob/44d64ccf0a847e0613cd535b6b2b88af718dc2ea/studies/atlas-cohort/Short38.lean) and Atlas records. The 38 additions extend the earlier 62. This study leaves the catalogue and discovery credits unchanged.

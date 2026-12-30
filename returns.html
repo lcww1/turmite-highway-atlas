@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A highway rectangle can fail again · Turmite Highway Atlas</title>
+<meta name="description" content="Try every lag multiplier for LLRL from blank. Lean proves exactly which schedules have interruptions, and why large multipliers eventually agree.">
+<link rel="stylesheet" href="navigation.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6ef;color:#132f33;font:17px/1.54 Georgia,serif}main{max-width:860px;margin:auto;padding:40px 26px 65px}
+main header,main nav,small,button,label,main footer,.caps,#bands{font-family:system-ui,sans-serif}
+main header,.caps{font-size:12px;text-transform:uppercase;font-weight:700;letter-spacing:.14em;color:#116b5e}
+h1,h2{font-weight:400;line-height:1.05;letter-spacing:-.035em}h1{font-size:clamp(40px,6vw,62px);margin:16px 0}
+h2{font-size:32px;margin:30px 0 12px}p{margin:10px 0}a{color:#0b695b;text-underline-offset:3px}code{font-size:.86em;overflow-wrap:anywhere}
+.lede{font:20px/1.38 Georgia,serif}main nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin:24px 0 10px;padding:14px 0;border-top:2px solid;border-bottom:1px solid #bcc9c6}
+small,main footer,#bands{font-size:14px}main footer{border-top:1px solid #bcc9c6;padding-top:18px;margin-top:36px;color:#3a5353;overflow-wrap:anywhere}
+button{background:white;border:1px solid #98aaa6;color:#132f33;cursor:pointer}
+#bands{margin:16px 0;max-width:830px;background:#f6f7f1;padding:14px;border-radius:8px}
+#bands .bandrow{display:grid;grid-template-columns:52px 1fr;align-items:center;gap:8px;margin:4px 0}
+#bands button{padding:2px 5px;font-size:13px;border-radius:4px}
+#bands button[aria-pressed=true]{color:white;background:#116b5e}
+#bands .track{height:14px;position:relative;background:#167764;border-radius:3px;overflow:hidden}
+#bands .track i{position:absolute;height:100%;background:#ad452a}
+#bands .track i:first-child{background:#c7cece}
+#bands .track b{height:100%;border-left:2px solid #132d33;position:absolute;box-shadow:1px 0 white}
+#bands input{box-sizing:border-box;width:100%;margin:0;accent-color:#116b5e}
+#bands h3{margin:0 0 8px}#bands small{line-height:1.5}
+#bandVerdict{font-weight:bold}#bandStatus{font-variant-numeric:tabular-nums}
+
+#bands{background:white;border:1px solid #d1dbd5;padding:18px}#bandRows{margin:15px 0}#bands button{min-height:28px}
+@media(max-width:540px){main{padding:24px 15px}#bands{padding:12px}main nav{gap:9px 14px}}
+</style></head>
+<body><!-- mast --><a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="open-problems.html">Open problems</a><a href="studies.html" aria-current="page">Studies</a><a href="guide.html">Guide</a></nav></div></header><!-- /mast -->
+<main id="main"><header>TurmiteLean &nbsp; / &nbsp; 30 December 2026</header>
+<h1>A highway rectangle can fail again</h1>
+<p class="lede">A blank ant walk can pass a rectangle test at every later start for five consecutive period multipliers, then fail again at the next multiplier.</p>
+<nav><a href="https://github.com/lcww1/turmite-lean-interop/blob/9448eafb57d38931935fcdfda8c808ab33971f3e/studies/atlas-cohort/RESULTS-58720256.md">Short note</a><a href="https://github.com/lcww1/turmite-lean-interop/blob/9448eafb57d38931935fcdfda8c808ab33971f3e/studies/atlas-cohort/GapBlank/Return.lean">Lean classification</a><a href="paths128.html">Explore 128 paths</a></nav>
+<p>On the primitive rule <code>LLRL</code>, the observations repeat every 384 moves from move 256,241, translated by (4, 4). <a href="https://timclicks.github.io/turmite-autoresearch/experiments/2026-10-highway-decider/">Tim McNamara’s rectangle test</a> also compares cells that the ant never reads. We can ask when the test works for one period, two periods, or any positive multiple.</p>
+<p>Try the marked start at move <strong>257,891</strong>. The rectangle works for seven periods. At eight periods the same start lies inside a gap. From eleven periods onward it is still too early for the first success.</p>
+<section id="bands" aria-label="LLRL schedules">
+<h2 style="font:600 18px system-ui;letter-spacing:normal;margin:0 0 8px">Which starts work at each multiplier?</h2>
+<small>Each row tests a multiple of 384. Grey shows the initial wait, green a pass and rust a later gap.
+Choose a row and slide from move 256,241 through 258,341. All later starts pass.</small>
+<div id="bandRows"></div><div class="bandrow"><label for="bandAt">Offset</label>
+<input type="range" id="bandAt" min="0" max="2100" value="1650"></div>
+<p id="bandVerdict" aria-live="polite"></p><small id="bandStatus"></small>
+</section>
+<p>Lean identifies exactly five interrupted multipliers on this blank path. They are 1, 2, 8, 9 and 10. At every multiplier from 11 onward the first passing start is 258,204, and all later starts pass. <a href="https://github.com/lcww1/turmite-lean-interop/blob/9448eafb57d38931935fcdfda8c808ab33971f3e/studies/atlas-cohort/llrl-bands.csv">See the interval table</a>.</p>
+<h2>Can interruptions return forever?</h2>
+<p>For any <em>fixed</em> translating blank walk, take the tight box containing all departures before the observation onset plus one full period. Once the multiplier reaches the larger side length in cells, every such multiplier has the same first passing start from the onset, followed by permanent success. This general bound can be loose. A uniform bound across different primitive words remains open.</p>
+<p>The <a href="https://github.com/lcww1/turmite-lean-interop/blob/9448eafb57d38931935fcdfda8c808ab33971f3e/studies/atlas-cohort/gap-blank.csv">numerical search</a> found 102 interrupted schedules among 3,931 proposals, including 51 with returns after one or more clear multipliers. The longest return followed 92 clear multipliers. These survey counts are computational.</p>
+<footer>Proofs and data by Liam Welsh · <a href="https://github.com/lcww1/turmite-lean-interop/blob/9448eafb57d38931935fcdfda8c808ab33971f3e/studies/atlas-cohort/GAP-BLANK.md">Reproduce the study</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/9448eafb57d38931935fcdfda8c808ab33971f3e/studies/atlas-cohort/GapBlank/Cutoff.lean">General theorem</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/9448eafb57d38931935fcdfda8c808ab33971f3e/studies/atlas-cohort/REVIEW58720256.md">Attribution and checks</a></footer>
+</main><script>
+const get=id=>document.getElementById(id),num=n=>Number(n).toLocaleString('en-US');
+const schedules=[[1,1,0,43],[1,1,77,229],[1,1,461,613],[2,2,0,647],[2,2,799,1161],[3,7,0,1161],[8,8,0,1161],[8,8,1613,1765],[8,8,1787,1799],[9,9,0,1161],[9,9,1183,1799],[10,10,0,1799],[10,10,1833,1929],[10,10,1951,1963],[11,0,0,1963]];
+let activeBand=8;
+function showBands(){
+ const t=+get('bandAt').value, ratio=x=>100*x/2100+'%';
+ for(const row of get('bandRows').children){
+   const button=row.querySelector('button');
+   button.setAttribute('aria-pressed',+button.value===activeBand);
+   row.querySelector('b').style.left=ratio(t);
+ }
+ const spans=schedules.filter(a=>a[0]===activeBand),last=spans[0][1];
+ const label=last===0?'11 and above':last===activeBand?String(last):activeBand+'–'+last;
+ const hit=spans.find(a=>a[2]<=t&&t<a[3]);
+ get('bandVerdict').textContent='Move '+num(256241+t)+' (+'+num(t)+') · '+(last===activeBand?'Multiplier ':'Multipliers ')+label+' · '+
+     (hit?(hit[2]===0?'Initial wait':'Gap'):'Pass');
+ const gaps=spans.slice(1).map(a=>num(256241+a[2])+'–'+num(256241+a[3]-1));
+ get('bandStatus').textContent='First pass at '+num(256241+spans[0][3])+'. '+
+     (gaps.length?'Later failed starts include both ends of '+gaps.join(' and ')+'.':'Every later start passes.');
+}
+for(const [m,end] of schedules.filter(a=>a[2]===0)){
+ const row=document.createElement('div'),btn=document.createElement('button'),track=document.createElement('div');
+ row.className='bandrow';btn.value=m;btn.textContent=end===0?'11+':end===m?m:m+'–'+end;
+ btn.onclick=()=>{activeBand=m;showBands()};track.className='track';
+ for(const [, ,a,b] of schedules.filter(x=>x[0]===m)){
+   const bar=document.createElement('i');bar.style.left=100*a/2100+'%';bar.style.width=100*(b-a)/2100+'%';
+   bar.title='Failed starts '+num(256241+a)+'–'+num(256241+b-1);track.append(bar);
+ }
+ track.append(document.createElement('b'));row.append(btn,track);get('bandRows').append(row);
+}
+get('bandAt').oninput=showBands;showBands();
+</script>
+<!-- foot --><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer><!-- /foot --></body></html>

@@ -51,6 +51,30 @@ class AtlasPages(unittest.TestCase):
             self.assertEqual(form.locator("[data-step='-1']").is_disabled(), n == 1)
             self.assertEqual(form.locator("[data-step='1']").is_disabled(), n == last)
 
+    def test_return_schedules(self):
+        self.page.goto((ROOT / "studies.html").as_uri())
+        self.page.locator("a[href='returns.html']").first.click()
+        status = self.page.locator("#bandVerdict")
+        expect(status).to_contain_text("257,891")
+        expect(status).to_contain_text("Gap")
+        self.page.locator("#bandRows button[value='3']").click()
+        expect(status).to_contain_text("Pass")
+        self.page.locator("#bandRows button[value='11']").click()
+        expect(status).to_contain_text("Initial wait")
+        for width in (320, 768, 1024):
+            self.page.set_viewport_size({"width": width, "height": 840})
+            self.assertTrue(self.page.evaluate("document.body.scrollWidth <= innerWidth"), width)
+        self.page.locator("a[href='paths128.html']").first.click()
+        expect(self.page.locator("#body tr")).to_have_count(128)
+        expect(self.page.locator("#facts a").first).to_have_text("WrapCases/LLRRLLLRLRR.lean")
+        self.page.locator("#examples button").nth(1).click()
+        expect(self.page.locator("#facts a").first).to_have_text("WrapCases/LRRRRLRRRLLRRR.lean")
+        self.page.locator("#filter").select_option(label="Joint wraps · 2")
+        expect(self.page.locator("#body tr")).to_have_count(2)
+        for width in (320, 768, 1024):
+            self.page.set_viewport_size({"width": width, "height": 840})
+            self.assertTrue(self.page.evaluate("document.body.scrollWidth <= innerWidth"), width)
+
     def test_hundred(self):
         self.page.goto((ROOT / "studies.html").as_uri())
         self.page.locator("a[href='hundred.html']").first.click()
