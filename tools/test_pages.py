@@ -51,6 +51,33 @@ class AtlasPages(unittest.TestCase):
             self.assertEqual(form.locator("[data-step='-1']").is_disabled(), n == 1)
             self.assertEqual(form.locator("[data-step='1']").is_disabled(), n == last)
 
+    def test_common_recovery(self):
+        self.page.goto((ROOT / "studies.html").as_uri())
+        self.page.locator("a[href='marked196.html']").first.click()
+        expect(self.page.locator("#coords")).to_have_text("(-8, 28)")
+        expect(self.page.locator("#result")).to_contain_text("86,540 · gap")
+        self.page.locator("#back").click()
+        expect(self.page.locator("#result")).to_contain_text("86,539 · pass")
+        for i in (1, 2):
+            self.page.locator("#choices button").nth(i).click()
+            expect(self.page.locator("#coords")).to_have_text("(-7, 30)")
+            expect(self.page.locator("#verdict")).to_contain_text("Phase 4")
+        self.page.locator("#choices button").nth(3).click()
+        expect(self.page.locator("#result")).to_contain_text("86,874 · pass")
+        self.page.locator("#choices button").last.click()
+        expect(self.page.locator("#verdict")).to_contain_text("phase 0")
+        for width in (320, 768, 1024):
+            self.page.set_viewport_size({"width": width, "height": 840})
+            self.assertTrue(self.page.evaluate("document.body.scrollWidth <= innerWidth"), width)
+        self.page.locator("a[href='paths184.html']").first.click()
+        expect(self.page.locator("#body tr")).to_have_count(184)
+        expect(self.page.locator("#facts a").first).to_have_text("Short30/LLLLLRLLLRLRLLR.lean")
+        self.page.locator("#filter").select_option(label="New 30 · 30")
+        expect(self.page.locator("#body tr")).to_have_count(30)
+        for width in (320, 768, 1024):
+            self.page.set_viewport_size({"width": width, "height": 840})
+            self.assertTrue(self.page.evaluate("document.body.scrollWidth <= innerWidth"), width)
+
     def test_marked_corner(self):
         self.page.goto((ROOT / "studies.html").as_uri())
         self.page.locator("a[href='return60.html']").first.click()
