@@ -173,6 +173,12 @@ function renderRecord(r) {
                     link(root + shortProof, "Lean continuation assuming that entrance"));
             else cite(link(root + shortProof, "Lean proof from blank for " + r.proof_basis));
             if (r.rule !== r.proof_basis) cite("Exact repetition preserves the path of ", link("#" + r.proof_basis, r.proof_basis), ".");
+        } else if (faceRates[r.rule]) {
+            const proof = "https://github.com/lcww1/turmite-lean/tree/" + faceRevision + "/studies/face-parity";
+            cite("The ant occupies its starting room for at least 1/" + faceRates[r.rule]
+                + " of every nonempty prefix. This excludes nonzero drift even for positions alone. ",
+                link(proof, "Lean proof and mirror"), " · ",
+                link("coverage-notes.html#face-parity", "Counting convention and credits"));
         } else if (logExclusion) cite("Logarithmic growth rules out every nonzero translating tail.");
         else if (r.rule === "LRRRRRRLLLLLRRLR") {
             const study = "https://github.com/lcww1/turmite-lean/tree/" + edgeRevision + "/studies/four-edges";

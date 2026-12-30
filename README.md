@@ -27,13 +27,13 @@ python3 tools/verify_two.py .
 ## Which rules are settled?
 
 <!-- coverage-summary -->
-As of 2026-12-28, the ledger answers the highway question for **13,254 of 65,535** L-first words of lengths 1–16. Every literal starts at the origin facing north on a blank lattice.
+As of 2026-12-30, the ledger answers the highway question for **13,275 of 65,535** L-first words of lengths 1–16. Every literal starts at the origin facing north on a blank lattice.
 
 | Outcome | Words | What the evidence establishes |
 |---|---:|---|
 | Highway | 9,364 | The head path eventually repeats with a fixed nonzero displacement. |
-| Highway excluded | 3,890 | A translating path is impossible. Other questions about growth can remain open. |
-| Finite evidence only | 52,281 | The reviewed searches leave the long-term outcome open. |
+| Highway excluded | 3,911 | A translating path is impossible. Other questions about growth can remain open. |
+| Finite evidence only | 52,260 | The reviewed searches leave the long-term outcome open. |
 | Report awaiting proof | 0 | A report alone cannot establish propagation. |
 
 The highway total includes 4,880 illustrated rules, 309 external certificates, 4,148 archived replays and 27 paths inherited by literal repetition. Each spelling counts once. The illustrated rules trace **911 drawings in 1,584 turn orders**. Within this catalogue 86 proved openings cover 3,158 spellings.

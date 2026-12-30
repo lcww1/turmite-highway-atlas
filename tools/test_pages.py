@@ -1,4 +1,5 @@
 """Browser regression tests. Requires Playwright and Chrome. No server or network needed."""
+import csv
 from pathlib import Path
 import unittest
 
@@ -307,9 +308,12 @@ class AtlasPages(unittest.TestCase):
         self.jump(28)
         self.check_page(28, 1366)
         self.page.locator("#status").select_option("finite")
-        self.check_page(1, 1080)
-        self.jump(1080)
-        expect(self.page.locator("#results li")).to_have_count(7)
+        with (ROOT / "data/coverage/by-length.csv").open(newline="") as stream:
+            finite = int(next(r for r in csv.DictReader(stream) if r["length"] == "16")["finite"])
+        last, offset = divmod(finite - 1, 24)
+        self.check_page(1, last + 1)
+        self.jump(last + 1)
+        expect(self.page.locator("#results li")).to_have_count(offset + 1)
         self.page.locator("#status").select_option("report")
         expect(self.forms.first).to_be_hidden()
         self.page.locator("#status").select_option("")
@@ -354,6 +358,19 @@ class AtlasPages(unittest.TestCase):
         expect(self.page.locator("#LRLRLRRL")).to_be_visible()
         self.page.locator("#LRLRLRRL th a").click()
         expect(self.page.locator("#record h3")).to_have_text("LRLRLRRL")
+
+    def test_face_parity(self):
+        for word, rate in (("L" * 9 + "RLR", 12), ("L" * 12 + "RLLR", 16)):
+            self.load("coverage.html#" + word)
+            record = self.page.locator("#record")
+            expect(record).to_contain_text("Proved non-highway")
+            expect(record).to_contain_text(f"at least 1/{rate} of every nonempty prefix")
+            expect(record.locator('a[href$="/studies/face-parity"]')).to_have_count(1)
+            expect(record.locator('a[href="coverage-notes.html#face-parity"]')).to_have_count(1)
+            expect(record).not_to_contain_text("Proof roster")
+        self.load("coverage.html#LLRLL" + "R" * 10)
+        expect(self.page.locator("#record")).to_contain_text("Period 18 moves")
+        expect(self.page.locator("#record")).not_to_contain_text("starting room")
 
     def test_logarithmic(self):
         for w in ("LLLLLRR", "LLLLRRL", "LLLRRLL", "LLLRRL"):

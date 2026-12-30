@@ -65,6 +65,28 @@ def records(path):
 
 
 LOG_WORDS = logarithmic()
+FACE_REV = "35db5b8d634bb0183cd04427874605dec380cd3a"
+FACE_FAMILY = "starting-room recurrence (Lean)"
+
+
+def face_parity():
+    """Exact copy of studies/face-parity/theorems.csv at FACE_REV."""
+    path = DATA / "face-parity.csv"
+    assert sha256(path.read_bytes()).hexdigest() == "926a6a1385d89ca5782937ef62bbb7eda666f8db166cd42c6f5472d3c45ab5c8"
+    result = {}
+    for row in records(path):
+        w = row["word"]
+        assert re.fullmatch("L[LR]{11,15}", w) and w not in result
+        assert row["mirror"] == w.translate(MIRROR)
+        assert row["theorem"] == "TurmiteLean.Highways.FaceParity.Words.check_" + w
+        assert row["module"] == ("Eight" if len(w) == 16 else "Thirteen")
+        assert 0 < int(row["rate"]) <= (16 if len(w) == 16 else 15)
+        result[w] = row
+    assert Counter(r["module"] for r in result.values()) == {"Thirteen": 13, "Eight": 8}
+    return result
+
+
+FACE_WORDS = face_parity()
 
 
 def number(word):
@@ -236,6 +258,9 @@ def build():
             # including its two transfers by literal repetition.
             if not family and primitive(word) != "LLLRR":
                 family = LOG_FAMILY
+        if word in FACE_WORDS:
+            assert not proofs and not family and primitive(word) == word
+            family = FACE_FAMILY
         if family:
             negative[word] = family
         root = primitive(word)
@@ -360,6 +385,8 @@ def products(rows):
     files["data/coverage/fields.js"] = "const coverageFields = " + json.dumps(FIELDS) + ";\nconst coverageLabels = " + json.dumps(LABELS) + ";\n"
     files["data/coverage/fields.js"] += (
         "const logarithmicWords = new Set(" + json.dumps(list(LOG_WORDS)) + ");\n"
+        "const faceRevision = " + json.dumps(FACE_REV) + ";\n"
+        "const faceRates = " + json.dumps({w: int(r["rate"]) for w, r in FACE_WORDS.items()}) + ";\n"
         "const edgeRevision = " + json.dumps(EDGE_REV) + ";\n"
         "const delayedRevision = " + json.dumps(DELAYED_REV) + ";\n"
         "const logarithmicRevision = " + json.dumps(LOG_REV) + ";\n")

@@ -11,6 +11,7 @@ from pathlib import Path
 from compact_periods import LONG, trace_link
 from coverage_summary import ROOT, read, block
 
+from build_coverage import FACE_WORDS, FACE_FAMILY, FACE_REV
 from build_coverage import SHORT_EXCLUSIONS, LOG_WORDS, LOG_REV, DELAYED_REV, LOG_FAMILY
 from build_coverage import EDGE_WORD, EDGE_REV, EDGE_FAMILY
 from short_bounds import add_claims, WORDS
@@ -238,7 +239,15 @@ def exclusions(c, row, cid, roster, extras):
     if w != basis:
         c.cite(cid, "repetition", "same path", "coverage-notes.html", basis=basis + "/excluded")
         return
-    if family == LOG_FAMILY:
+    if family == FACE_FAMILY:
+        proof = FACE_WORDS[w]
+        frequency = c.add(w, "home_frequency", "1/" + proof["rate"],
+                          "minimum fraction of pre-turn ticks in the starting room for every nonempty prefix")
+        for claim in (cid, frequency):
+            c.lean(claim, FACE_REV, HWY + "FaceParity/" + proof["module"] + ".lean",
+                   proof["theorem"], "blank, north, left room and reflected right room",
+                   "studies/face-parity/axioms.txt", "python3 -B studies/face-parity/check.py")
+    elif family == LOG_FAMILY:
         log_proof(c, cid, w)
     elif w == EDGE_WORD:
         assert family == EDGE_FAMILY

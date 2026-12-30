@@ -2558,7 +2558,7 @@ LLRRRRRRRLLR,12,finite,,,,,2556,0,,,,,,,,100000,100000000,completed,,0,,10000000
 LRLLLLLLLRRL,12,excluded,LRLLLLLLLRRL,,,,2557,0,,,,,,clockwise square,908,100000,1000000000,completed,,0,,100000000,,,,0
 LRRRRRRRRLLR,12,finite,,,,,2558,0,,,,,,,,100000,1217514496,resource_paused,,0,,100000000,,,,0
 LLLLLLLLLRRL,12,excluded,LLLLLLLLLRRL,,,,2559,0,,,,,,even cyclic runs,,100000,0,excluded,,0,,100000000,,,,0
-LLLLLLLLLRLR,12,finite,,,,,2560,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
+LLLLLLLLLRLR,12,excluded,LLLLLLLLLRLR,,,,2560,0,,,,,,starting-room recurrence (Lean),,100000,100000000,completed,,0,,100000000,,,,0
 LRRRRRRRRLRL,12,finite,,,,,2561,0,,,,,,,,100000,1000000000,completed,,0,,100000000,,,,0
 LRLLLLLLLRLR,12,excluded,LRLLLLLLLRLR,,,,2562,0,,,,,,clockwise square,874,100000,1000000000,completed,,0,,100000000,,,,0
 LLRRRRRRRLRL,12,finite,,,,,2563,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
@@ -5118,7 +5118,7 @@ LLRRRRRRRRLLR,13,finite,,,,,5116,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRRL,13,excluded,LRLLLLLLLLRRL,,,,5117,0,,,,,,clockwise square,815,100000,1000000000,completed,,0,,,,,,0
 LRRRRRRRRRLLR,13,finite,,,,,5118,0,,,,,,,,100000,1237175296,resource_paused,,0,,,,,,0
 LLLLLLLLLLRRL,13,excluded,LLLLLLLLLLRRL,,,,5119,0,,,,,,logarithmic radius (Lean),,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLLRLR,13,finite,,,,,5120,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLRLR,13,excluded,LLLLLLLLLLRLR,,,,5120,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRLRL,13,finite,,,,,5121,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLLLLLLRLR,13,excluded,LRLLLLLLLLRLR,,,,5122,0,,,,,,clockwise square,799,100000,1000000000,completed,,0,,,,,,0
 LLRRRRRRRRLRL,13,finite,,,,,5123,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -5629,7 +5629,7 @@ LLRLLLLLLRLRL,13,excluded,LLRLLLLLLRLRL,,,,5627,0,,,,,,east square,156,100000,10
 LLRRRRRRRLRLR,13,finite,,,,,5628,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLRL,13,excluded,LRLLLLLLLRLRL,,,,5629,0,,,,,,clockwise square,875,100000,1000000000,completed,,0,,,,,,0
 LRRRRRRRRLRLR,13,finite,,,,,5630,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLRLRL,13,finite,,,,,5631,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRLRL,13,excluded,LLLLLLLLLRLRL,,,,5631,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRRLR,13,finite,,,,,5632,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLLRL,13,finite,,,,,5633,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRRLR,13,excluded,LRLLLLLLLRRLR,,,,5634,0,,,,,,clockwise square,924,100000,1000000000,completed,,0,,,,,,0
@@ -10238,7 +10238,7 @@ LLRRRRRRRRRLLR,14,finite,,,,,10236,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLLRRL,14,excluded,LRLLLLLLLLLRRL,,,,10237,0,,,,,,clockwise square,770,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRRRLLR,14,finite,,,,,10238,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LLLLLLLLLLLRRL,14,excluded,LLLLLLLLLLLRRL,,,,10239,0,,,,,,even cyclic runs,,100000,0,excluded,,0,,,,,,0
-LLLLLLLLLLLRLR,14,finite,,,,,10240,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLLRLR,14,excluded,LLLLLLLLLLLRLR,,,,10240,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRRLRL,14,finite,,,,,10241,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLLLLRLR,14,excluded,LRLLLLLLLLLRLR,,,,10242,0,,,,,,clockwise square,762,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRRRRLRL,14,finite,,,,,10243,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -11261,7 +11261,7 @@ LLRLLLLLLLRLRL,14,excluded,LLRLLLLLLLRLRL,,,,11259,0,,,,,,east square,91,100000,
 LLRRRRRRRRLRLR,14,finite,,,,,11260,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRLRL,14,excluded,LRLLLLLLLLRLRL,,,,11261,0,,,,,,clockwise square,800,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRRLRLR,14,finite,,,,,11262,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLLLLLLLLLRLRL,14,finite,,,,,11263,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLRLRL,14,excluded,LLLLLLLLLLRLRL,,,,11263,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLLRRLR,14,replay,LLLLLLLLLLRRLR,3836,8,8,11264,752,,spatial-replays.csv.gz:24,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRLLRL,14,finite,,,,,11265,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRRLR,14,excluded,LRLLLLLLLLRRLR,,,,11266,0,,,,,,clockwise square,823,100000,100000000,completed,,0,,,,,,0
@@ -13821,7 +13821,7 @@ LLRLLLLLLRLRLL,14,excluded,LLRLLLLLLRLRLL,,,,13819,0,,,,,,east square,157,100000
 LLRRRRRRRLRLRR,14,finite,,,,,13820,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLRLL,14,excluded,LRLLLLLLLRLRLL,,,,13821,0,,,,,,clockwise square,876,100000,1000000000,completed,,0,,,,,,0
 LRRRRRRRRLRLRR,14,finite,,,,,13822,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
-LLLLLLLLLRLRLL,14,finite,,,,,13823,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRLRLL,14,excluded,LLLLLLLLLRLRLL,,,,13823,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRRLRR,14,finite,,,,,13824,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLLRLL,14,finite,,,,,13825,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLLRRLRR,14,excluded,LRLLLLLLLRRLRR,,,,13826,0,,,,,,clockwise square,933,100000,100000000,completed,,0,,,,,,0
@@ -20478,7 +20478,7 @@ LLRRRRRRRRRRLLR,15,finite,,,,,20476,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLLLRRL,15,excluded,LRLLLLLLLLLLRRL,,,,20477,0,,,,,,clockwise square,745,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRRRRRLLR,15,finite,,,,,20478,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LLLLLLLLLLLLRRL,15,excluded,LLLLLLLLLLLLRRL,,,,20479,0,,,,,,logarithmic radius (Lean),,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLLLLRLR,15,finite,,,,,20480,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLLLRLR,15,excluded,LLLLLLLLLLLLRLR,,,,20480,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRRRLRL,15,finite,,,,,20481,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLLLLLLLLRLR,15,excluded,LRLLLLLLLLLLRLR,,,,20482,0,,,,,,clockwise square,740,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRRRRRLRL,15,finite,,,,,20483,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -22525,7 +22525,7 @@ LLRLLLLLLLLRLRL,15,excluded,LLRLLLLLLLLRLRL,,,,22523,0,,,,,,east square,56,10000
 LLRRRRRRRRRLRLR,15,finite,,,,,22524,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLLRLRL,15,excluded,LRLLLLLLLLLRLRL,,,,22525,0,,,,,,clockwise square,763,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRRRLRLR,15,finite,,,,,22526,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
-LLLLLLLLLLLRLRL,15,finite,,,,,22527,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLLRLRL,15,excluded,LLLLLLLLLLLRLRL,,,,22527,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLLLRRLR,15,finite,,,,,22528,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRRLLRL,15,finite,,,,,22529,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLLRRLR,15,excluded,LRLLLLLLLLLRRLR,,,,22530,0,,,,,,clockwise square,774,100000,10000000,completed,100000000,0,,,,,,0
@@ -26110,7 +26110,7 @@ LLRRRRRRRLRLLRR,15,finite,,,,,26108,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLRRLL,15,excluded,LRLLLLLLLRLRRLL,,,,26109,0,,,,,,clockwise square,893,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRLRLLRR,15,finite,,,,,26110,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRLRRLL,15,replay,LLLLLLLLLRLRRLL,208,-2,-2,26111,1379,,fifteen/certificates.csv:681,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLLLLLLLLRRLLRR,15,finite,,,,,26112,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRRLLRR,15,excluded,LLLLLLLLLRRLLRR,,,,26112,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLLRRLL,15,finite,,,,,26113,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLLLLLLLRRLLRR,15,excluded,LRLLLLLLLRRLLRR,,,,26114,0,,,,,,clockwise square,921,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRRLLRRLL,15,finite,,,,,26115,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
@@ -27645,8 +27645,8 @@ LLRLLLLLLLRLRLL,15,excluded,LLRLLLLLLLRLRLL,,,,27643,0,,,,,,east square,92,10000
 LLRRRRRRRRLRLRR,15,finite,,,,,27644,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRLRLL,15,excluded,LRLLLLLLLLRLRLL,,,,27645,0,,,,,,clockwise square,801,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRRRLRLRR,15,finite,,,,,27646,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
-LLLLLLLLLLRLRLL,15,finite,,,,,27647,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLLRRLRR,15,finite,,,,,27648,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLRLRLL,15,excluded,LLLLLLLLLLRLRLL,,,,27647,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLRRLRR,15,excluded,LLLLLLLLLLRRLRR,,,,27648,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRLLRLL,15,finite,,,,,27649,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLLLRRLRR,15,excluded,LRLLLLLLLLRRLRR,,,,27650,0,,,,,,clockwise square,827,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRRRLLRLL,15,finite,,,,,27651,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -30205,7 +30205,7 @@ LLRLLLLLLRLRLLL,15,excluded,LLRLLLLLLRLRLLL,,,,30203,0,,,,,,east square,158,1000
 LLRRRRRRRLRLRRR,15,finite,,,,,30204,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLRLLL,15,excluded,LRLLLLLLLRLRLLL,,,,30205,0,,,,,,clockwise square,877,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRLRLRRR,15,finite,,,,,30206,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLRLRLLL,15,finite,,,,,30207,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRLRLLL,15,excluded,LLLLLLLLLRLRLLL,,,,30207,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRRLRRR,15,replay,LLLLLLLLLRRLRRR,288,2,2,30208,1575,,fifteen/certificates.csv:902,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRRRRLLRLLL,15,finite,,,,,30209,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRRLRRR,15,excluded,LRLLLLLLLRRLRRR,,,,30210,0,,,,,,clockwise square,937,100000,100000000,completed,,0,,,,,,0
@@ -30718,7 +30718,7 @@ LLRRRRRRRRRLRRR,15,finite,,,,,30716,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLLRLLL,15,excluded,LRLLLLLLLLLRLLL,,,,30717,0,,,,,,clockwise square,754,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRRRLRRR,15,finite,,,,,30718,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLLLRLLL,15,finite,,,,,30719,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
-LLLLLLLLLLLRRRR,15,finite,,,,,30720,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLLRRRR,15,excluded,LLLLLLLLLLLRRRR,,,,30720,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRRLLLL,15,finite,,,,,30721,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLLRRRR,15,excluded,LRLLLLLLLLLRRRR,,,,30722,0,,,,,,clockwise square,781,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRRRRLLLL,15,finite,,,,,30723,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -36862,7 +36862,7 @@ LLRRRRRRRRRRLLLR,16,finite,,,,,36860,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLLLLLLLLRRRL,16,excluded,LRLLLLLLLLLLRRRL,,,,36861,0,,,,,,clockwise square,749,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRRRLLLR,16,finite,,,,,36862,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLLLLRRRL,16,replay,LLLLLLLLLLLLRRRL,1528,2,-2,36863,1851,,sixteen/certificates.csv:2147,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLLLLRLLR,16,finite,,,,,36864,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLLLRLLR,16,excluded,LLLLLLLLLLLLRLLR,,,,36864,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRRRLRRL,16,finite,,,,,36865,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLLLLLLLLRLLR,16,excluded,LRLLLLLLLLLLRLLR,,,,36866,0,,,,,,clockwise square,739,100000,10000000,completed,,0,,,,,,0
 LLRRRRRRRRRRLRRL,16,finite,,,,,36867,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
@@ -37885,7 +37885,7 @@ LLRLLLLLLLRRLRRL,16,excluded,LLRLLLLLLLRRLRRL,,,,37883,0,,,,,,east square,119,10
 LLRRRRRRRRLLRLLR,16,finite,,,,,37884,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRRLRRL,16,excluded,LRLLLLLLLLRRLRRL,,,,37885,0,,,,,,clockwise square,828,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRLLRLLR,16,finite,,,,,37886,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLLRRLRRL,16,finite,,,,,37887,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLRRLRRL,16,excluded,LLLLLLLLLLRRLRRL,,,,37887,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLLRLRLLR,16,atlas,LLLLLLLLLLRLRLLR,880,4,4,37888,1893,,spatial-replays.csv.gz:594,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRRRRRLRLRRL,16,finite,,,,,37889,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRLRLLR,16,excluded,LRLLLLLLLLRLRLLR,,,,37890,0,,,,,,clockwise square,803,100000,10000000,completed,,0,,,,,,0
@@ -40958,7 +40958,7 @@ LLRRRRRRRRRRRLLR,16,finite,,,,,40956,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLLLLLLLLLRRL,16,excluded,LRLLLLLLLLLLLRRL,,,,40957,0,,,,,,clockwise square,734,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRRRRRRLLR,16,finite,,,,,40958,0,,,,,,,,100000,10000000000,completed,,0,,,,,,0
 LLLLLLLLLLLLLRRL,16,excluded,LLLLLLLLLLLLLRRL,,,,40959,0,,,,,,even cyclic runs,,100000,0,excluded,,0,,,,,,0
-LLLLLLLLLLLLLRLR,16,finite,,,,,40960,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLLLLRLR,16,excluded,LLLLLLLLLLLLLRLR,,,,40960,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRRRRLRL,16,finite,,,,,40961,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLLLLRLR,16,excluded,LRLLLLLLLLLLLRLR,,,,40962,0,,,,,,clockwise square,732,100000,10000000,completed,,0,,,,,,0
 LLRRRRRRRRRRRLRL,16,finite,,,,,40963,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -45053,7 +45053,7 @@ LLRLLLLLLLLLRLRL,16,excluded,LLRLLLLLLLLLRLRL,,,,45051,0,,,,,,east square,38,100
 LLRRRRRRRRRRLRLR,16,finite,,,,,45052,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLLLRLRL,16,excluded,LRLLLLLLLLLLRLRL,,,,45053,0,,,,,,clockwise square,741,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRRRRRLRLR,16,finite,,,,,45054,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLLLLRLRL,16,finite,,,,,45055,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLLLRLRL,16,excluded,LLLLLLLLLLLLRLRL,,,,45055,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLLLLRRLR,16,atlas,LLLLLLLLLLLLRRLR,2884,-6,-6,45056,2109,,sixteen/certificates.csv:2179,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRRRRRRRLLRL,16,finite,,,,,45057,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLLLRRLR,16,excluded,LRLLLLLLLLLLRRLR,,,,45058,0,,,,,,clockwise square,747,100000,100000000,completed,,0,,,,,,0
@@ -55293,8 +55293,8 @@ LLRLLLLLLLLRLRLL,16,excluded,LLRLLLLLLLLRLRLL,,,,55291,0,,,,,,east square,57,100
 LLRRRRRRRRRLRLRR,16,finite,,,,,55292,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLLRLRLL,16,excluded,LRLLLLLLLLLRLRLL,,,,55293,0,,,,,,clockwise square,764,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRRRRLRLRR,16,finite,,,,,55294,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
-LLLLLLLLLLLRLRLL,16,finite,,,,,55295,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLLLRRLRR,16,finite,,,,,55296,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLLRLRLL,16,excluded,LLLLLLLLLLLRLRLL,,,,55295,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLLRRLRR,16,excluded,LLLLLLLLLLLRRLRR,,,,55296,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRRLLRLL,16,finite,,,,,55297,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLLLLRRLRR,16,excluded,LRLLLLLLLLLRRLRR,,,,55298,0,,,,,,clockwise square,776,100000,10000000,completed,100000000,0,,,,,,0
 LLRRRRRRRRRLLRLL,16,finite,,,,,55299,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -60413,7 +60413,7 @@ LLRLLLLLLLRLRLLL,16,excluded,LLRLLLLLLLRLRLLL,,,,60411,0,,,,,,east square,93,100
 LLRRRRRRRRLRLRRR,16,finite,,,,,60412,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRLRLLL,16,excluded,LRLLLLLLLLRLRLLL,,,,60413,0,,,,,,clockwise square,802,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRLRLRRR,16,finite,,,,,60414,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLLRLRLLL,16,finite,,,,,60415,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLRLRLLL,16,excluded,LLLLLLLLLLRLRLLL,,,,60415,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLLRRLRRR,16,replay,LLLLLLLLLLRRLRRR,316,2,-2,60416,2595,,sixteen/certificates.csv:1746,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRRRRRLLRLLL,16,finite,,,,,60417,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRRLRRR,16,excluded,LRLLLLLLLLRRLRRR,,,,60418,0,,,,,,clockwise square,829,100000,100000000,completed,,0,,,,,,0
@@ -62973,7 +62973,7 @@ LLRLLLLLLRLRLLLL,16,excluded,LLRLLLLLLRLRLLLL,,,,62971,0,,,,,,east square,159,10
 LLRRRRRRRLRLRRRR,16,finite,,,,,62972,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLRLLLL,16,excluded,LRLLLLLLLRLRLLLL,,,,62973,0,,,,,,clockwise square,878,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRLRLRRRR,16,finite,,,,,62974,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLRLRLLLL,16,finite,,,,,62975,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRLRLLLL,16,excluded,LLLLLLLLLRLRLLLL,,,,62975,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRRLRRRR,16,finite,,,,,62976,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLLRLLLL,16,finite,,,,,62977,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLLRRLRRRR,16,excluded,LRLLLLLLLRRLRRRR,,,,62978,0,,,,,,clockwise square,939,100000,10000000,completed,,0,,,,,,0

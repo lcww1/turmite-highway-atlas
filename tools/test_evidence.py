@@ -7,6 +7,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from build_coverage import products, LOG_WORDS, LOG_REV, DELAYED_REV, LOG_FAMILY, primitive
+from build_coverage import FACE_WORDS, FACE_FAMILY, FACE_REV
 from build_claims import Catalogue
 from coverage_summary import ROOT, read
 from verify_two import blank_walk, forward_ray_check
@@ -50,6 +51,39 @@ class EvidenceTest(unittest.TestCase):
         for k in (2, 3):
             child = self.evidence["LLLRR" * k + "/excluded"]
             self.assertEqual([(r["method"], r["basis_claim_id"]) for r in child], [("repetition", root)])
+
+    def test_face_parity(self):
+        rules = {r["rule"]: r for r in read("data/coverage/rules.csv")}
+        self.assertEqual({w for w, r in rules.items() if r["exclusion"] == FACE_FAMILY},
+                         set(FACE_WORDS))
+        self.assertEqual(len(FACE_WORDS), 21)
+        for w, row in FACE_WORDS.items():
+            self.assertEqual(rules[w]["status"], "excluded")
+            self.assertEqual(rules[w]["proof_basis"], w)
+            self.assertNotIn(w + "/inventory", self.claims)
+            # Independently check all phase budgets, including the final wrap.
+            marked, balance, rate = False, 0, int(row["rate"])
+            for turn in w:
+                cost = (3 if marked else 4) if turn == "R" else (4 if marked else 0)
+                balance += rate - 1 - rate * cost
+                self.assertGreaterEqual(balance, 0, w)
+                marked ^= turn == "R"
+            self.assertFalse(marked)
+            for key, value in (("excluded", FACE_FAMILY), ("home_frequency", f"1/{rate}")):
+                cid = w + "/" + key
+                self.assertEqual(self.claims[cid]["start"], "blank")
+                self.assertEqual(self.claims[cid]["value"], value)
+                self.assertFalse(self.claims[cid]["assumptions"])
+                proof, = self.evidence[cid]
+                self.assertEqual(proof["method"], "lean")
+                self.assertEqual(proof["commit"], FACE_REV)
+                self.assertEqual(proof["repo"], "lcww1/turmite-lean")
+                self.assertEqual(proof["path"], "TurmiteLean/Highways/FaceParity/" + row["module"] + ".lean")
+                self.assertEqual(proof["declaration"], row["theorem"])
+                self.assertEqual(proof["command"], "python3 -B studies/face-parity/check.py")
+        # Rotating L^10 RRLRR through its initial L run and reflecting yields a highway.
+        self.assertIn("L" * 10 + "RRLRR", FACE_WORDS)
+        self.assertEqual(rules["LLRLL" + "R" * 10]["period"], "18")
 
     def test_logarithmic(self):
         rules = {r["rule"]: r for r in read("data/coverage/rules.csv")}

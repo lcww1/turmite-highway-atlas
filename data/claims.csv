@@ -3672,7 +3672,8 @@ LLLLLLLLLRRL/seeded_radius_order,LLLLLLLLLRRL,"any valid finite seed, any pose",
 LLLLLLLLLRRL/seeded_recurring_site,LLLLLLLLLRRL,"any valid finite seed, any pose",seeded_recurring_site,some fixed site is visited arbitrarily late,exists,
 LLLLLLLLLRRL/seeded_deep_reads,LLLLLLLLLRRL,"any valid finite seed, any pose",seeded_deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLRRL/seeded_excluded,LLLLLLLLLRRL,"any valid finite seed, any pose",seeded_excluded,no translated tail,logarithmic radius for finite seeds (Lean),
-LLLLLLLLLRLR/inventory,LLLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRLR/excluded,LLLLLLLLLRLR,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLRLR/home_frequency,LLLLLLLLLRLR,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/12,
 LRRRRRRRRLRL/inventory,LRRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLR/excluded,LRLLLLLLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRLRL/inventory,LLRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -7098,7 +7099,8 @@ LLLLLLLLLLRRL/seeded_radius_order,LLLLLLLLLLRRL,"any valid finite seed, any pose
 LLLLLLLLLLRRL/seeded_recurring_site,LLLLLLLLLLRRL,"any valid finite seed, any pose",seeded_recurring_site,some fixed site is visited arbitrarily late,exists,
 LLLLLLLLLLRRL/seeded_deep_reads,LLLLLLLLLLRRL,"any valid finite seed, any pose",seeded_deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLLRRL/seeded_excluded,LLLLLLLLLLRRL,"any valid finite seed, any pose",seeded_excluded,no translated tail,logarithmic radius for finite seeds (Lean),
-LLLLLLLLLLRLR/inventory,LLLLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLRLR/excluded,LLLLLLLLLLRLR,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLLRLR/home_frequency,LLLLLLLLLLRLR,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/7,
 LRRRRRRRRRLRL/inventory,LRRRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRLR/excluded,LRLLLLLLLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRLRL/inventory,LLRRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -7749,7 +7751,8 @@ LLRLLLLLLRLRL/excluded,LLRLLLLLLRLRL,blank,excluded,no translated tail,east squa
 LLRRRRRRRLRLR/inventory,LLRRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLRL/excluded,LRLLLLLLLRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLRLR/inventory,LRRRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRLRL/inventory,LLLLLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRLRL/excluded,LLLLLLLLLRLRL,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLRLRL/home_frequency,LLLLLLLLLRLRL,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/12,
 LLLLLLLLLRRLR/inventory,LLLLLLLLLRRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRLLRL/inventory,LRRRRRRRRLLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRLR/excluded,LRLLLLLLLRRLR,blank,excluded,no translated tail,clockwise square,
@@ -13798,7 +13801,8 @@ LLLLLLLLLLLRRL/seeded_radius_order,LLLLLLLLLLLRRL,"any valid finite seed, any po
 LLLLLLLLLLLRRL/seeded_recurring_site,LLLLLLLLLLLRRL,"any valid finite seed, any pose",seeded_recurring_site,some fixed site is visited arbitrarily late,exists,
 LLLLLLLLLLLRRL/seeded_deep_reads,LLLLLLLLLLLRRL,"any valid finite seed, any pose",seeded_deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLLLRRL/seeded_excluded,LLLLLLLLLLLRRL,"any valid finite seed, any pose",seeded_excluded,no translated tail,logarithmic radius for finite seeds (Lean),
-LLLLLLLLLLLRLR/inventory,LLLLLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLLRLR/excluded,LLLLLLLLLLLRLR,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLLLRLR/home_frequency,LLLLLLLLLLLRLR,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/5,
 LRRRRRRRRRRLRL/inventory,LRRRRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLRLR/excluded,LRLLLLLLLLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRRLRL/inventory,LLRRRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -15077,7 +15081,8 @@ LLRLLLLLLLRLRL/excluded,LLRLLLLLLLRLRL,blank,excluded,no translated tail,east sq
 LLRRRRRRRRLRLR/inventory,LLRRRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRLRL/excluded,LRLLLLLLLLRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRLRLR/inventory,LRRRRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLRLRL/inventory,LLLLLLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLRLRL/excluded,LLLLLLLLLLRLRL,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLLRLRL/home_frequency,LLLLLLLLLLRLRL,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/7,
 LLLLLLLLLLRRLR/highway,LLLLLLLLLLRRLR,blank,highway,period dx dy,3836 8 8,
 LRRRRRRRRRLLRL/inventory,LRRRRRRRRRLLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRRLR/excluded,LRLLLLLLLLRRLR,blank,excluded,no translated tail,clockwise square,
@@ -18337,7 +18342,8 @@ LLRLLLLLLRLRLL/excluded,LLRLLLLLLRLRLL,blank,excluded,no translated tail,east sq
 LLRRRRRRRLRLRR/inventory,LLRRRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLRLL/excluded,LRLLLLLLLRLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLRLRR/inventory,LRRRRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRLRLL/inventory,LLLLLLLLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRLRLL/excluded,LLLLLLLLLRLRLL,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLRLRLL/home_frequency,LLLLLLLLLRLRLL,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/12,
 LLLLLLLLLRRLRR/inventory,LLLLLLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRLLRLL/inventory,LRRRRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRLRR/excluded,LRLLLLLLLRRLRR,blank,excluded,no translated tail,clockwise square,
@@ -26706,7 +26712,8 @@ LLLLLLLLLLLLRRL/seeded_radius_order,LLLLLLLLLLLLRRL,"any valid finite seed, any 
 LLLLLLLLLLLLRRL/seeded_recurring_site,LLLLLLLLLLLLRRL,"any valid finite seed, any pose",seeded_recurring_site,some fixed site is visited arbitrarily late,exists,
 LLLLLLLLLLLLRRL/seeded_deep_reads,LLLLLLLLLLLLRRL,"any valid finite seed, any pose",seeded_deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLLLLRRL/seeded_excluded,LLLLLLLLLLLLRRL,"any valid finite seed, any pose",seeded_excluded,no translated tail,logarithmic radius for finite seeds (Lean),
-LLLLLLLLLLLLRLR/inventory,LLLLLLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLLLRLR/excluded,LLLLLLLLLLLLRLR,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLLLLRLR/home_frequency,LLLLLLLLLLLLRLR,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/4,
 LRRRRRRRRRRRLRL/inventory,LRRRRRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLLRLR/excluded,LRLLLLLLLLLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRRRLRL/inventory,LLRRRRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -29197,7 +29204,8 @@ LLRLLLLLLLLRLRL/excluded,LLRLLLLLLLLRLRL,blank,excluded,no translated tail,east 
 LLRRRRRRRRRLRLR/inventory,LLRRRRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLRLRL/excluded,LRLLLLLLLLLRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRRLRLR/inventory,LRRRRRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLLRLRL/inventory,LLLLLLLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLLRLRL/excluded,LLLLLLLLLLLRLRL,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLLLRLRL/home_frequency,LLLLLLLLLLLRLRL,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/5,
 LLLLLLLLLLLRRLR/inventory,LLLLLLLLLLLRRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRRRLLRL/inventory,LRRRRRRRRRRLLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLRRLR/excluded,LRLLLLLLLLLRRLR,blank,excluded,no translated tail,clockwise square,
@@ -33726,7 +33734,8 @@ LLRRRRRRRLRLLRR/inventory,LLRRRRRRRLRLLRR,blank,inventory,recorded,finite,review
 LRLLLLLLLRLRRLL/excluded,LRLLLLLLLRLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLRLLRR/inventory,LRRRRRRRRLRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLRLRRLL/highway,LLLLLLLLLRLRRLL,blank,highway,period dx dy,208 -2 -2,
-LLLLLLLLLRRLLRR/inventory,LLLLLLLLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRRLLRR/excluded,LLLLLLLLLRRLLRR,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLRRLLRR/home_frequency,LLLLLLLLLRRLLRR,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/15,
 LRRRRRRRRLLRRLL/inventory,LRRRRRRRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRLLRR/excluded,LRLLLLLLLRRLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRLLRRLL/inventory,LLRRRRRRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -35691,8 +35700,10 @@ LLRLLLLLLLRLRLL/excluded,LLRLLLLLLLRLRLL,blank,excluded,no translated tail,east 
 LLRRRRRRRRLRLRR/inventory,LLRRRRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRLRLL/excluded,LRLLLLLLLLRLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRLRLRR/inventory,LRRRRRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLRLRLL/inventory,LLLLLLLLLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLRRLRR/inventory,LLLLLLLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLRLRLL/excluded,LLLLLLLLLLRLRLL,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLLRLRLL/home_frequency,LLLLLLLLLLRLRLL,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/7,
+LLLLLLLLLLRRLRR/excluded,LLLLLLLLLLRRLRR,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLLRRLRR/home_frequency,LLLLLLLLLLRRLRR,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/15,
 LRRRRRRRRRLLRLL/inventory,LRRRRRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRRLRR/excluded,LRLLLLLLLLRRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRLLRLL/inventory,LLRRRRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -38855,7 +38866,8 @@ LLRLLLLLLRLRLLL/excluded,LLRLLLLLLRLRLLL,blank,excluded,no translated tail,east 
 LLRRRRRRRLRLRRR/inventory,LLRRRRRRRLRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLRLLL/excluded,LRLLLLLLLRLRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLRLRRR/inventory,LRRRRRRRRLRLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRLRLLL/inventory,LLLLLLLLLRLRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRLRLLL/excluded,LLLLLLLLLRLRLLL,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLRLRLLL/home_frequency,LLLLLLLLLRLRLLL,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/12,
 LLLLLLLLLRRLRRR/highway,LLLLLLLLLRRLRRR,blank,highway,period dx dy,288 2 2,
 LRRRRRRRRLLRLLL/inventory,LRRRRRRRRLLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRLRRR/excluded,LRLLLLLLLRRLRRR,blank,excluded,no translated tail,clockwise square,
@@ -39512,7 +39524,8 @@ LLRRRRRRRRRLRRR/inventory,LLRRRRRRRRRLRRR,blank,inventory,recorded,finite,review
 LRLLLLLLLLLRLLL/excluded,LRLLLLLLLLLRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRRLRRR/inventory,LRRRRRRRRRRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLLLRLLL/inventory,LLLLLLLLLLLRLLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLLRRRR/inventory,LLLLLLLLLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLLRRRR/excluded,LLLLLLLLLLLRRRR,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLLLRRRR/home_frequency,LLLLLLLLLLLRRRR,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/15,
 LRRRRRRRRRRLLLL/inventory,LRRRRRRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLRRRR/excluded,LRLLLLLLLLLRRRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRRLLLL/inventory,LLRRRRRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
@@ -47536,7 +47549,8 @@ LLRRRRRRRRRRLLLR/inventory,LLRRRRRRRRRRLLLR,blank,inventory,recorded,finite,revi
 LRLLLLLLLLLLRRRL/excluded,LRLLLLLLLLLLRRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRRRLLLR/inventory,LRRRRRRRRRRRLLLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLLLLRRRL/highway,LLLLLLLLLLLLRRRL,blank,highway,period dx dy,1528 2 -2,
-LLLLLLLLLLLLRLLR/inventory,LLLLLLLLLLLLRLLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLLLRLLR/excluded,LLLLLLLLLLLLRLLR,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLLLLRLLR/home_frequency,LLLLLLLLLLLLRLLR,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/16,
 LRRRRRRRRRRRLRRL/inventory,LRRRRRRRRRRRLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLLRLLR/excluded,LRLLLLLLLLLLRLLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRRRLRRL/inventory,LLRRRRRRRRRRLRRL,blank,inventory,recorded,finite,reviewed searches only
@@ -48895,7 +48909,8 @@ LLRLLLLLLLRRLRRL/excluded,LLRLLLLLLLRRLRRL,blank,excluded,no translated tail,eas
 LLRRRRRRRRLLRLLR/inventory,LLRRRRRRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRRLRRL/excluded,LRLLLLLLLLRRLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRLLRLLR/inventory,LRRRRRRRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLRRLRRL/inventory,LLLLLLLLLLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLRRLRRL/excluded,LLLLLLLLLLRRLRRL,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLLRRLRRL/home_frequency,LLLLLLLLLLRRLRRL,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/15,
 LLLLLLLLLLRLRLLR/highway,LLLLLLLLLLRLRLLR,blank,highway,period dx dy,880 4 4,
 LLLLLLLLLLRLRLLR/least_period,LLLLLLLLLLRLRLLR,blank,least_period,equals,880,
 LLLLLLLLLLRLRLLR/path_onset,LLLLLLLLLLRLRLLR,blank,path_onset,equals,3780,
@@ -53084,7 +53099,8 @@ LLLLLLLLLLLLLRRL/seeded_radius_order,LLLLLLLLLLLLLRRL,"any valid finite seed, an
 LLLLLLLLLLLLLRRL/seeded_recurring_site,LLLLLLLLLLLLLRRL,"any valid finite seed, any pose",seeded_recurring_site,some fixed site is visited arbitrarily late,exists,
 LLLLLLLLLLLLLRRL/seeded_deep_reads,LLLLLLLLLLLLLRRL,"any valid finite seed, any pose",seeded_deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLLLLLRRL/seeded_excluded,LLLLLLLLLLLLLRRL,"any valid finite seed, any pose",seeded_excluded,no translated tail,logarithmic radius for finite seeds (Lean),
-LLLLLLLLLLLLLRLR/inventory,LLLLLLLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLLLLRLR/excluded,LLLLLLLLLLLLLRLR,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLLLLLRLR/home_frequency,LLLLLLLLLLLLLRLR,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/4,
 LRRRRRRRRRRRRLRL/inventory,LRRRRRRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLLLRLR/excluded,LRLLLLLLLLLLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRRRRLRL/inventory,LLRRRRRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -58523,7 +58539,8 @@ LLRLLLLLLLLLRLRL/excluded,LLRLLLLLLLLLRLRL,blank,excluded,no translated tail,eas
 LLRRRRRRRRRRLRLR/inventory,LLRRRRRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLLRLRL/excluded,LRLLLLLLLLLLRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRRRLRLR/inventory,LRRRRRRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLLLRLRL/inventory,LLLLLLLLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLLLRLRL/excluded,LLLLLLLLLLLLRLRL,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLLLLRLRL/home_frequency,LLLLLLLLLLLLRLRL,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/4,
 LLLLLLLLLLLLRRLR/highway,LLLLLLLLLLLLRRLR,blank,highway,period dx dy,2884 -6 -6,
 LLLLLLLLLLLLRRLR/least_period,LLLLLLLLLLLLRRLR,blank,least_period,equals,2884,
 LLLLLLLLLLLLRRLR/path_onset,LLLLLLLLLLLLRRLR,blank,path_onset,equals,2417575,
@@ -72241,8 +72258,10 @@ LLRLLLLLLLLRLRLL/excluded,LLRLLLLLLLLRLRLL,blank,excluded,no translated tail,eas
 LLRRRRRRRRRLRLRR/inventory,LLRRRRRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLRLRLL/excluded,LRLLLLLLLLLRLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRRLRLRR/inventory,LRRRRRRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLLRLRLL/inventory,LLLLLLLLLLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLLRRLRR/inventory,LLLLLLLLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLLRLRLL/excluded,LLLLLLLLLLLRLRLL,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLLLRLRLL/home_frequency,LLLLLLLLLLLRLRLL,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/5,
+LLLLLLLLLLLRRLRR/excluded,LLLLLLLLLLLRRLRR,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLLLRRLRR/home_frequency,LLLLLLLLLLLRRLRR,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/8,
 LRRRRRRRRRRLLRLL/inventory,LRRRRRRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLRRLRR/excluded,LRLLLLLLLLLRRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRRLLRLL/inventory,LLRRRRRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -79139,7 +79158,8 @@ LLRLLLLLLLRLRLLL/excluded,LLRLLLLLLLRLRLLL,blank,excluded,no translated tail,eas
 LLRRRRRRRRLRLRRR/inventory,LLRRRRRRRRLRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRLRLLL/excluded,LRLLLLLLLLRLRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRLRLRRR/inventory,LRRRRRRRRRLRLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLRLRLLL/inventory,LLLLLLLLLLRLRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLRLRLLL/excluded,LLLLLLLLLLRLRLLL,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLLRLRLLL/home_frequency,LLLLLLLLLLRLRLLL,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/7,
 LLLLLLLLLLRRLRRR/highway,LLLLLLLLLLRRLRRR,blank,highway,period dx dy,316 2 -2,
 LRRRRRRRRRLLRLLL/inventory,LRRRRRRRRRLLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRRLRRR/excluded,LRLLLLLLLLRRLRRR,blank,excluded,no translated tail,clockwise square,
@@ -82595,7 +82615,8 @@ LLRLLLLLLRLRLLLL/excluded,LLRLLLLLLRLRLLLL,blank,excluded,no translated tail,eas
 LLRRRRRRRLRLRRRR/inventory,LLRRRRRRRLRLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLRLLLL/excluded,LRLLLLLLLRLRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLRLRRRR/inventory,LRRRRRRRRLRLRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRLRLLLL/inventory,LLLLLLLLLRLRLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRLRLLLL/excluded,LLLLLLLLLRLRLLLL,blank,excluded,no translated tail,starting-room recurrence (Lean),
+LLLLLLLLLRLRLLLL/home_frequency,LLLLLLLLLRLRLLLL,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/12,
 LLLLLLLLLRRLRRRR/inventory,LLLLLLLLLRRLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRLLRLLLL/inventory,LRRRRRRRRLLRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRLRRRR/excluded,LRLLLLLLLRRLRRRR,blank,excluded,no translated tail,clockwise square,

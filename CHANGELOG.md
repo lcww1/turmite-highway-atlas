@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 30 December 2026 · Starting-room recurrence
+
+[Twenty-one blank starts](data/coverage/face-parity.csv) move from finite evidence to proved non-highways. The [proof and counting convention](coverage-notes.html#face-parity) cover thirteen words from Josh Miller’s catalogue and eight additional length-16 words. This brings exclusions to 3,911 and leaves 52,260 finite-only entries. All 9,364 positive results are unchanged.
+
 ## 30 December 2026 · Three interruptions, one recovery phase
 
 [Follow the three interruptions](https://lcww1.github.io/turmite-highway-atlas/gap726.html) at lags 726, 1,452 and 2,178. The [short note](https://github.com/lcww1/turmite-lean-interop/blob/880f3d1af0817f294602957b3ba1250f270c47c2/studies/atlas-cohort/RESULTS-83886080.md) explains why each recovery comes 13 moves before a cycle boundary. [Explore 200 paths](https://lcww1.github.io/turmite-highway-atlas/paths200.html) from blank. The Atlas data are unchanged.
