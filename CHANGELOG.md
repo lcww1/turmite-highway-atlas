@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 30 December 2026 · Sliding rectangles on 100 primitive paths
+
+[Compare the 100 paths](https://lcww1.github.io/turmite-highway-atlas/hundred.html) with individual links to [Lean proofs](https://github.com/lcww1/turmite-lean-interop/blob/44d64ccf0a847e0613cd535b6b2b88af718dc2ea/studies/atlas-cohort/Short38.lean) and Atlas records. The 38 additions extend the earlier 62. This study leaves the catalogue and discovery credits unchanged.
+
 ## 30 December 2026 · Four onset times on 62 blank paths
 
 The [interactive replay](https://lcww1.github.io/turmite-highway-atlas/short62.html) compares 62 existing Atlas paths with [blank-start proofs in TurmiteLean Interop](https://github.com/lcww1/turmite-lean-interop/blob/75684c05b1b7bfb4475367bf535b5b88574156b7/studies/atlas-cohort/Short62.lean). Tim McNamara’s rectangle test succeeds as soon as full observations repeat for 16 of these rules. The other 46 wait between 1 and 553 moves. The [research note](https://github.com/lcww1/turmite-lean-interop/blob/75684c05b1b7bfb4475367bf535b5b88574156b7/studies/atlas-cohort/SHORT62.md) shows how the preceding departure can force a delay. The Atlas ledger and catalogue counts are unchanged.

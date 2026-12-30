@@ -51,6 +51,25 @@ class AtlasPages(unittest.TestCase):
             self.assertEqual(form.locator("[data-step='-1']").is_disabled(), n == 1)
             self.assertEqual(form.locator("[data-step='1']").is_disabled(), n == last)
 
+    def test_hundred(self):
+        self.page.goto((ROOT / "studies.html").as_uri())
+        self.page.locator("a[href='hundred.html']").first.click()
+        expect(self.page.locator("#body tr")).to_have_count(100)
+        expect(self.page.locator("#offset")).to_have_value("4")
+        self.page.get_by_role("button", name="Pair 362", exact=True).click()
+        expect(self.page.locator("#offset")).to_have_value("362")
+        self.page.locator("#examples button").last.click()
+        expect(self.page.locator("#facts a").first).to_have_text("Short38/LLRRLRLRRLL.lean")
+        expect(self.page.locator("#facts a").last).to_have_attribute("href", "index.html#LLRRLRLRRLL")
+        expect(self.page.locator("#offset")).to_have_value("32")
+        self.page.get_by_role("button", name="Wrap 45", exact=True).click()
+        expect(self.page.locator("#balance")).to_contain_text("3 runs")
+        self.page.locator("#filter").select_option(label="First 62")
+        expect(self.page.locator("#body tr")).to_have_count(62)
+        for width in (320, 375, 768, 1024):
+            self.page.set_viewport_size({"width": width, "height": 840})
+            self.assertTrue(self.page.evaluate("document.body.scrollWidth <= innerWidth"), width)
+
     def test_short62(self):
         self.page.goto((ROOT / "studies.html").as_uri())
         self.page.locator("a[href='short62.html']").first.click()

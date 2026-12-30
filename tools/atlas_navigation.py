@@ -32,7 +32,7 @@ def foot(depth=""):
 def static_pages(check=False):
     # Pages with individually written bodies use these two pairs of markers.
     for name, section in (("index", ""), ("guide", "Guide"), ("studies", "Studies"),
-                          ("short62", "Studies"), ("short-highways", "Studies"), ("llrlrl", "Studies"),
+                          ("hundred", "Studies"), ("short62", "Studies"), ("short-highways", "Studies"), ("llrlrl", "Studies"),
                           ("coverage-notes", "Coverage")):
         path = ROOT / (name + ".html")
         html = path.read_text()
