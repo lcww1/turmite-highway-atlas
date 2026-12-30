@@ -52,6 +52,31 @@ class AtlasPages(unittest.TestCase):
             self.assertEqual(form.locator("[data-step='-1']").is_disabled(), n == 1)
             self.assertEqual(form.locator("[data-step='1']").is_disabled(), n == last)
 
+    def test_opposite_corners(self):
+        self.page.goto((ROOT / "studies.html").as_uri())
+        self.page.locator("a[href='opposite.html']").first.click()
+        expect(self.page.locator("#clock")).to_contain_text("143,517")
+        self.page.locator("#lags button").last.click()
+        expect(self.page.locator("#clock")).to_contain_text("143,653")
+        self.page.locator("#words button").nth(1).click()
+        expect(self.page.locator("#clock")).to_contain_text("165,804")
+        self.page.locator("#words button").nth(2).click()
+        expect(self.page.locator("#proof")).to_contain_text("Conditional")
+        for name in ("opposite", "site-runs", "paths218"):
+            if name != "opposite":
+                self.page.locator("a[href='" + name + ".html']").first.click()
+            for width in (320, 768, 1200):
+                self.page.set_viewport_size({"width": width, "height": 900})
+                self.assertTrue(self.page.evaluate("document.body.scrollWidth <= innerWidth"), (name, width))
+            if name == "site-runs":
+                self.page.locator("#examples button").nth(2).click()
+                expect(self.page.locator("#windows tr")).to_have_count(7)
+                self.page.locator("a[href='opposite.html']").first.click()
+        expect(self.page.locator("#body tr")).to_have_count(218)
+        expect(self.page.locator("#facts a").first).to_have_text("Short18/LLLLLRRRLLL.lean")
+        self.page.locator("#filter").select_option(label="New 18 · 18")
+        expect(self.page.locator("#body tr")).to_have_count(18)
+
     def test_three_interruptions(self):
         self.page.goto((ROOT / "studies.html").as_uri())
         self.page.locator("a[href='gap726.html']").first.click()

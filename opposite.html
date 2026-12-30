@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which corner breaks the match? · Turmite Highway Atlas</title>
+<meta name="description" content="Two blank starts drift by the same vector and lose opposite corners. Compare six interruptions including a conditional switch on one rule.">
+<link rel="stylesheet" href="navigation.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f6ef;color:#173537;font:16px/1.5 system-ui,sans-serif;--sea:#04685d;--rust:#983d18;--line:#c1cfca;--pale:#e2f0e9}
+main{max-width:1110px;margin:auto;padding:28px 30px 54px}
+h1,h2,p{margin:0}h1{font:normal clamp(34px,5vw,55px)/1.16 Georgia,serif;letter-spacing:-.03em;margin:20px 0 8px}
+h2{font:normal 27px Georgia,serif}a{color:var(--sea);text-underline-offset:3px}
+.bar,header,nav,.moves,footer,.labels{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:9px 14px}
+main header,footer{font-size:14px}main header{border-bottom:2px solid;padding-bottom:12px}
+.small,summary,button{font-weight:650}.small{color:var(--sea);text-transform:uppercase;letter-spacing:.13em;font-size:12px}
+.lead{max-width:82ch;margin-bottom:20px}
+button{font:600 14px/1.35 system-ui,sans-serif;background:white;color:inherit;cursor:pointer;border:1px solid #9eb5af;border-radius:6px;padding:8px 13px;min-height:39px;touch-action:manipulation}
+button[aria-pressed=true]{color:white;background:var(--sea);border-color:var(--sea)}
+button:disabled{opacity:.47;cursor:default}button:focus-visible,input:focus-visible{outline:3px solid #bd600d;outline-offset:3px}
+button:not(:disabled):hover{box-shadow:inset 0 0 0 1px currentColor}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}nav button{text-align:left;padding:12px 16px}nav span{display:block;font-size:13px;font-weight:450;margin-top:4px}
+code{font:600 16px ui-monospace,monospace}
+#proof{font-size:14px;color:#14574e;padding:10px 0 15px}#proof.conditional{color:#873911}
+#lags,.moves{display:flex;flex-wrap:wrap;gap:7px;justify-content:flex-start}
+.card{border:1px solid var(--line);border-radius:12px;background:#fffefb;padding:21px 23px;font-variant-numeric:tabular-nums}
+.bar{padding-bottom:14px;border-bottom:1px solid var(--line)}
+#summary{font-size:15px;font-weight:600}
+.visual{display:grid;grid-template-columns:1.05fr 1fr;gap:22px;margin-top:17px;align-items:center}
+figure{margin:0}svg{display:block;width:100%;max-height:319px}
+figcaption{text-align:center;font-size:13px;color:#45615c;margin-top:4px}
+#state{font:normal 29px/1.2 Georgia,serif;margin:5px 0 13px;color:var(--rust)}
+#state.pass{color:var(--sea)}
+#evidence{font-size:15px;min-height:52px}#clock{font-size:16px;font-weight:650}
+#slider{width:100%;margin:8px 0 0;accent-color:var(--rust);cursor:pointer;min-height:31px}
+.labels{font-size:13px;color:#415c58;margin-bottom:9px}
+.moves button{padding:7px 10px}
+#why{margin-top:15px;border-left:3px solid var(--sea);background:#edf4ef;padding:13px 16px;font-size:15px}
+#conditional{font-size:14px;margin-top:9px;color:var(--rust)}
+section{margin:22px 0}section p{max-width:85ch;margin-top:8px}
+details{border:1px solid var(--line);background:#fffefa;border-radius:7px;margin-top:16px;padding:13px 16px}
+summary{cursor:pointer;color:var(--sea)}
+.rows{overflow-x:auto}table{width:100%;font-size:14px;margin-top:10px;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:8px;border-bottom:1px solid #e1e7e3;text-align:right;white-space:nowrap}td:first-child,th:first-child{text-align:left}
+footer{border-top:1px solid var(--line);padding-top:14px;justify-content:flex-start}
+@media(max-width:810px){main{padding:19px 16px 32px}.visual{grid-template-columns:1fr;gap:12px}main nav{grid-template-columns:1fr;gap:6px}nav button{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px}nav span{margin:0;text-align:right;font-size:12px}nav code{font-size:14px}.card{padding:15px 13px}#summary{font-size:14px}#state{font-size:25px}h1{margin-top:16px}.lead{margin-bottom:15px}.visual article{grid-row:1}svg{max-height:280px}.moves button{padding:8px;font-size:13px}#evidence{min-height:0}#proof{padding-bottom:10px}}
+</style></head>
+<body><!-- mast --><a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="open-problems.html">Open problems</a><a href="studies.html" aria-current="page">Studies</a><a href="guide.html">Guide</a></nav></div></header><!-- /mast -->
+<main id="main">
+<header><span class="small">TurmiteLean &nbsp; / &nbsp; Highway Atlas</span><a href="paths218.html">Explore 218 paths ↗</a></header>
+<h1>Which corner breaks the match?</h1>
+<p class="lead">Two ants drift two cells west and two north per reading period. One loses the match at the northeast corner, the other at the southwest. A third rule can do both, given a specified entrance.</p>
+<nav id="words" aria-label="Choose rule"></nav>
+<p><a href="https://github.com/lcww1/turmite-lean-interop/blob/ebac1d8b9e88fd0751dbf7eb13a16dab86508aae/studies/atlas-cohort/RESULTS-92274688.md">Short note</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/ebac1d8b9e88fd0751dbf7eb13a16dab86508aae/studies/atlas-cohort/Opposite.lean">Lean proofs</a> · <a href="site-runs.html">Returning sites</a></p><p id="proof"></p>
+<div class="card">
+<div class="bar"><div id="lags" role="group" aria-label="Lag in reading periods"></div><span id="summary"></span></div>
+<div class="visual">
+<figure><svg viewBox="0 0 476 325" role="img" id="field" aria-label="Tight departure box and corner detail"></svg>
+<figcaption>Green marks the box. The numbers are stationary cell digits.<br>Orange cells disagree with a blank one lag ahead.</figcaption></figure>
+<article>
+<div aria-live="polite"><div id="clock"></div><h2 id="state"></h2><p id="evidence"></p></div>
+<input id="slider" aria-label="Physical start from the last pass through recovery" type="range" step="1">
+<div class="labels"><span id="begin"></span><span id="end"></span></div>
+<div class="moves">
+<button id="before">Before</button><button id="loss">Loss</button><button id="back" aria-label="Previous start">−1</button><button id="ahead" aria-label="Next start">+1</button><button id="recover">Recovery</button>
+</div>
+</article></div>
+<p id="why"></p><p id="conditional" hidden>All times for this word use the numerical entrance at 62,357,192. Lean proves the conclusion assuming the pose, the 147 panel digits and blankness outside the panel where x ≥ 543 and y ≤ 302.</p>
+</div>
+<section><h2>Even four corners can miss a failure</h2>
+<p>On blank LLRL at move 257,040, all four corners agree in every copy, yet the 768-move test fails. Two cells on the east edge disagree. Lean proves that the first corner disagreement comes 12 starts later.</p>
+<details><summary>Which failures are visible at a corner?</summary>
+<p>These are offsets from 256,241 on LLRL. The right endpoint is excluded. Of 978 failed tests, 424 would be missed by checking all four corners in every copy.</p>
+<div class="rows"><table><thead><tr><th>Lag</th><th>Interruption</th><th>Visible at a corner</th><th>Missed</th></tr></thead>
+<tbody><tr><td>768</td><td>[799, 1161)</td><td>[811, 1065)</td><td>108</td></tr>
+<tr><td>3,456</td><td>[1183, 1799)</td><td>[1183, 1403), [1415, 1449), [1567, 1613)</td><td>316</td></tr></tbody></table></div></details></section>
+<section><h2>One disagreement can return</h2>
+<p>Once a lag has passed, each disagreeing site has a single interval of offsets within a cycle of that lag. If the site starts in copy <em>j</em>, the interval repeats one lag later in copy <em>j</em> − 1, continuing down to zero. The site and the two digits stay fixed. <a href="site-runs.html">Inspect all 29,262 site records ↗</a></p>
+<details><summary>See both directions of a mismatch on LLRL</summary>
+<p>From blank, lag 384 first passes at 256,284. A mark in the next copy can disagree twice in one test, once as the digit on the left and once on the right at a different site.</p>
+<div class="rows"><table><thead><tr><th>Starts, inclusive</th><th>Compared site</th><th>Digits</th><th>Copy</th></tr></thead>
+<tbody><tr><td>256,318 – 256,469</td><td>(−37, 50)</td><td>0 → 2</td><td>0</td></tr>
+<tr><td>256,318 – 256,469</td><td>(−33, 54)</td><td>2 → 0</td><td>1</td></tr>
+<tr><td>256,702 – 256,853</td><td>(−33, 54)</td><td>2 → 0</td><td>0</td></tr></tbody></table></div></details>
+<details><summary>Compare all six interruptions</summary>
+<div class="rows"><table><thead><tr><th>Rule</th><th>Lag</th><th>First pass</th><th>Loss</th><th>Recovery</th><th>Corner</th><th>Starts</th><th>Cells counted</th></tr></thead><tbody id="table"></tbody></table></div>
+<p>Rows for the third rule are conditional. Recovery is the first working start after the gap. Counts include repetitions across starts and lags. A site in an overlap is counted only once per test.</p></details>
+<details><summary>How to read the evidence</summary><p>The tight rectangle encloses the cells departed during the lag, excluding the final arrival. At each site in the box or a forward copy, compare the current digit with the digit one lag later at the site shifted by the lag displacement. A differing digit rules out the test. The moving line follows a single lag. Other lags can still work.</p>
+<p>Lean supplies the box profiles, corner contacts and exact patches. The illustration uses the independent scan for cell labels. In the numerical survey, 29,262 site records across 460 rule and lag combinations reproduce 762 interrupted intervals. These survey counts are computational evidence.</p></details></section>
+<p><a href="https://github.com/lcww1/turmite-lean-interop/blob/ebac1d8b9e88fd0751dbf7eb13a16dab86508aae/studies/atlas-cohort/RESULTS-92274688.md">Research note</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/ebac1d8b9e88fd0751dbf7eb13a16dab86508aae/studies/atlas-cohort/LastFailure/Intervals.lean">Site theorem</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/ebac1d8b9e88fd0751dbf7eb13a16dab86508aae/studies/atlas-cohort/REVIEW92274688.md">Checks and credit</a> · <a href="https://timclicks.github.io/turmite-autoresearch/experiments/2026-10-highway-decider/">Tim McNamara’s rectangle test</a></p><footer><strong>Download data</strong><a href="https://raw.githubusercontent.com/lcww1/turmite-lean-interop/ebac1d8b9e88fd0751dbf7eb13a16dab86508aae/studies/atlas-cohort/opposite-contacts.csv">Contacts</a><a href="https://raw.githubusercontent.com/lcww1/turmite-lean-interop/ebac1d8b9e88fd0751dbf7eb13a16dab86508aae/studies/atlas-cohort/opposite-geometry.csv">Boxes</a><a href="https://raw.githubusercontent.com/lcww1/turmite-lean-interop/ebac1d8b9e88fd0751dbf7eb13a16dab86508aae/studies/atlas-cohort/opposite-scan.csv">762 gaps</a><a href="https://raw.githubusercontent.com/lcww1/turmite-lean-interop/ebac1d8b9e88fd0751dbf7eb13a16dab86508aae/studies/atlas-cohort/opposite-runs.csv">Site intervals</a></footer>
+</main>
+<script>
+const cases=[{"w":"LLLLLRRRLLL","t":143356,"p":136,"dx":-2,"dy":2,"m":3,"lo":161,"stop":185,"tip":"NE","first":49,"geometry":[{"rule":"LLLLLRRRLLL","west":-34,"south":2,"width":7,"height":6,"lo":0,"stop":25},{"rule":"LLLLLRRRLLL","west":-34,"south":2,"width":7,"height":7,"lo":25,"stop":30},{"rule":"LLLLLRRRLLL","west":-35,"south":2,"width":8,"height":7,"lo":30,"stop":49},{"rule":"LLLLLRRRLLL","west":-35,"south":2,"width":7,"height":7,"lo":49,"stop":62},{"rule":"LLLLLRRRLLL","west":-35,"south":3,"width":7,"height":6,"lo":62,"stop":63},{"rule":"LLLLLRRRLLL","west":-35,"south":3,"width":6,"height":6,"lo":63,"stop":95},{"rule":"LLLLLRRRLLL","west":-35,"south":3,"width":6,"height":7,"lo":95,"stop":100},{"rule":"LLLLLRRRLLL","west":-36,"south":3,"width":7,"height":7,"lo":100,"stop":136}],"cells":[{"rule":"LLLLLRRRLLL","m":3,"first":49,"x":-30,"y":14,"left":1,"right":0,"lo":112,"stop":136,"depth":0}]},{"w":"LLLLLRRRLLL","t":143356,"p":136,"dx":-2,"dy":2,"m":4,"lo":297,"stop":321,"tip":"NE","first":185,"geometry":[{"rule":"LLLLLRRRLLL","west":-34,"south":2,"width":7,"height":6,"lo":0,"stop":25},{"rule":"LLLLLRRRLLL","west":-34,"south":2,"width":7,"height":7,"lo":25,"stop":30},{"rule":"LLLLLRRRLLL","west":-35,"south":2,"width":8,"height":7,"lo":30,"stop":49},{"rule":"LLLLLRRRLLL","west":-35,"south":2,"width":7,"height":7,"lo":49,"stop":62},{"rule":"LLLLLRRRLLL","west":-35,"south":3,"width":7,"height":6,"lo":62,"stop":63},{"rule":"LLLLLRRRLLL","west":-35,"south":3,"width":6,"height":6,"lo":63,"stop":95},{"rule":"LLLLLRRRLLL","west":-35,"south":3,"width":6,"height":7,"lo":95,"stop":100},{"rule":"LLLLLRRRLLL","west":-36,"south":3,"width":7,"height":7,"lo":100,"stop":136}],"cells":[{"rule":"LLLLLRRRLLL","m":4,"first":185,"x":-32,"y":18,"left":1,"right":0,"lo":112,"stop":136,"depth":0}]},{"w":"LLRLRRLLLLLLRL","t":165334,"p":260,"dx":-2,"dy":2,"m":15,"lo":470,"stop":516,"tip":"SW","first":256,"geometry":[{"rule":"LLRLRRLLLLLLRL","west":-10,"south":64,"width":12,"height":14,"lo":0,"stop":9},{"rule":"LLRLRRLLLLLLRL","west":-10,"south":64,"width":11,"height":14,"lo":9,"stop":31},{"rule":"LLRLRRLLLLLLRL","west":-10,"south":64,"width":11,"height":15,"lo":31,"stop":60},{"rule":"LLRLRRLLLLLLRL","west":-11,"south":64,"width":12,"height":15,"lo":60,"stop":181},{"rule":"LLRLRRLLLLLLRL","west":-11,"south":64,"width":12,"height":16,"lo":181,"stop":210},{"rule":"LLRLRRLLLLLLRL","west":-12,"south":64,"width":13,"height":16,"lo":210,"stop":256},{"rule":"LLRLRRLLLLLLRL","west":-12,"south":65,"width":13,"height":15,"lo":256,"stop":258},{"rule":"LLRLRRLLLLLLRL","west":-12,"south":66,"width":13,"height":14,"lo":258,"stop":259},{"rule":"LLRLRRLLLLLLRL","west":-12,"south":66,"width":12,"height":14,"lo":259,"stop":260}],"cells":[{"rule":"LLRLRRLLLLLLRL","m":15,"first":256,"x":-42,"y":66,"left":2,"right":0,"lo":214,"stop":260,"depth":0}]},{"w":"LLLRLLRRLLLLRRR","t":62357192,"p":124,"dx":2,"dy":-2,"m":1,"lo":8,"stop":122,"tip":"NE","first":0,"geometry":[{"rule":"LLLRLLRRLLLLRRR","west":537,"south":297,"width":5,"height":6,"lo":0,"stop":8},{"rule":"LLLRLLRRLLLLRRR","west":537,"south":297,"width":6,"height":6,"lo":8,"stop":25},{"rule":"LLLRLLRRLLLLRRR","west":537,"south":296,"width":6,"height":7,"lo":25,"stop":38},{"rule":"LLLRLLRRLLLLRRR","west":537,"south":296,"width":7,"height":7,"lo":38,"stop":91},{"rule":"LLLRLLRRLLLLRRR","west":537,"south":295,"width":7,"height":8,"lo":91,"stop":107},{"rule":"LLLRLLRRLLLLRRR","west":538,"south":295,"width":6,"height":8,"lo":107,"stop":109},{"rule":"LLLRLLRRLLLLRRR","west":539,"south":295,"width":5,"height":8,"lo":109,"stop":122},{"rule":"LLLRLLRRLLLLRRR","west":539,"south":295,"width":5,"height":7,"lo":122,"stop":124}],"cells":[{"rule":"LLLRLLRRLLLLRRR","m":1,"first":0,"x":542,"y":302,"left":2,"right":0,"lo":8,"stop":122,"depth":0},{"rule":"LLLRLLRRLLLLRRR","m":1,"first":0,"x":543,"y":302,"left":2,"right":0,"lo":38,"stop":122,"depth":0}]},{"w":"LLLRLLRRLLLLRRR","t":62357192,"p":124,"dx":2,"dy":-2,"m":4,"lo":273,"stop":357,"tip":"SW","first":122,"geometry":[{"rule":"LLLRLLRRLLLLRRR","west":537,"south":297,"width":5,"height":6,"lo":0,"stop":8},{"rule":"LLLRLLRRLLLLRRR","west":537,"south":297,"width":6,"height":6,"lo":8,"stop":25},{"rule":"LLLRLLRRLLLLRRR","west":537,"south":296,"width":6,"height":7,"lo":25,"stop":38},{"rule":"LLLRLLRRLLLLRRR","west":537,"south":296,"width":7,"height":7,"lo":38,"stop":91},{"rule":"LLLRLLRRLLLLRRR","west":537,"south":295,"width":7,"height":8,"lo":91,"stop":107},{"rule":"LLLRLLRRLLLLRRR","west":538,"south":295,"width":6,"height":8,"lo":107,"stop":109},{"rule":"LLLRLLRRLLLLRRR","west":539,"south":295,"width":5,"height":8,"lo":109,"stop":122},{"rule":"LLLRLLRRLLLLRRR","west":539,"south":295,"width":5,"height":7,"lo":122,"stop":124}],"cells":[{"rule":"LLLRLLRRLLLLRRR","m":4,"first":122,"x":541,"y":285,"left":7,"right":0,"lo":217,"stop":233,"depth":0},{"rule":"LLLRLLRRLLLLRRR","m":4,"first":122,"x":542,"y":285,"left":3,"right":0,"lo":217,"stop":235,"depth":0},{"rule":"LLLRLLRRLLLLRRR","m":4,"first":122,"x":541,"y":286,"left":3,"right":0,"lo":151,"stop":233,"depth":0},{"rule":"LLLRLLRRLLLLRRR","m":4,"first":122,"x":542,"y":286,"left":3,"right":0,"lo":151,"stop":235,"depth":0}]},{"w":"LLLRLLRRLLLLRRR","t":62357192,"p":124,"dx":2,"dy":-2,"m":5,"lo":149,"stop":357,"tip":"SW","first":122,"geometry":[{"rule":"LLLRLLRRLLLLRRR","west":537,"south":297,"width":5,"height":6,"lo":0,"stop":8},{"rule":"LLLRLLRRLLLLRRR","west":537,"south":297,"width":6,"height":6,"lo":8,"stop":25},{"rule":"LLLRLLRRLLLLRRR","west":537,"south":296,"width":6,"height":7,"lo":25,"stop":38},{"rule":"LLLRLLRRLLLLRRR","west":537,"south":296,"width":7,"height":7,"lo":38,"stop":91},{"rule":"LLLRLLRRLLLLRRR","west":537,"south":295,"width":7,"height":8,"lo":91,"stop":107},{"rule":"LLLRLLRRLLLLRRR","west":538,"south":295,"width":6,"height":8,"lo":107,"stop":109},{"rule":"LLLRLLRRLLLLRRR","west":539,"south":295,"width":5,"height":8,"lo":109,"stop":122},{"rule":"LLLRLLRRLLLLRRR","west":539,"south":295,"width":5,"height":7,"lo":122,"stop":124}],"cells":[{"rule":"LLLRLLRRLLLLRRR","m":5,"first":122,"x":541,"y":283,"left":4,"right":0,"lo":217,"stop":233,"depth":0},{"rule":"LLLRLLRRLLLLRRR","m":5,"first":122,"x":542,"y":283,"left":1,"right":0,"lo":217,"stop":235,"depth":0},{"rule":"LLLRLLRRLLLLRRR","m":5,"first":122,"x":541,"y":284,"left":4,"right":0,"lo":151,"stop":233,"depth":0},{"rule":"LLLRLLRRLLLLRRR","m":5,"first":122,"x":542,"y":284,"left":1,"right":0,"lo":151,"stop":235,"depth":0},{"rule":"LLLRLLRRLLLLRRR","m":5,"first":122,"x":539,"y":285,"left":5,"right":0,"lo":93,"stop":109,"depth":0},{"rule":"LLLRLLRRLLLLRRR","m":5,"first":122,"x":540,"y":285,"left":5,"right":0,"lo":93,"stop":111,"depth":0},{"rule":"LLLRLLRRLLLLRRR","m":5,"first":122,"x":541,"y":285,"left":7,"right":0,"lo":93,"stop":233,"depth":0},{"rule":"LLLRLLRRLLLLRRR","m":5,"first":122,"x":542,"y":285,"left":3,"right":0,"lo":93,"stop":235,"depth":0},{"rule":"LLLRLLRRLLLLRRR","m":5,"first":122,"x":539,"y":286,"left":2,"right":0,"lo":27,"stop":109,"depth":0},{"rule":"LLLRLLRRLLLLRRR","m":5,"first":122,"x":540,"y":286,"left":2,"right":0,"lo":27,"stop":111,"depth":0},{"rule":"LLLRLLRRLLLLRRR","m":5,"first":122,"x":541,"y":286,"left":3,"right":0,"lo":27,"stop":233,"depth":0},{"rule":"LLLRLLRRLLLLRRR","m":5,"first":122,"x":542,"y":286,"left":3,"right":0,"lo":27,"stop":235,"depth":0}]}], $=id=>document.getElementById(id), fmt=x=>x.toLocaleString('en-GB').replace('-','−');
+const rules=[0,2,3], names=['Northeast · 136','Southwest · 260','Both · conditional'], loc=(x,y)=>'('+fmt(x)+', '+fmt(y)+')';
+let idx=0,at=0;
+function button(parent,title,action,pressed){
+ const b=document.createElement('button');b.innerHTML=title;b.onclick=action;b.setAttribute('aria-pressed',pressed);$(parent).append(b);return b;
+}
+for(const [k,i] of rules.entries())button('words','<code>'+cases[i].w+'</code><span>'+names[k]+'</span>',()=>select(i),!k);
+for(const [k,c] of cases.entries()){
+ const cells=c.cells.reduce((a,b)=>a+b.stop-b.lo,0);
+ const tr=$('table').insertRow();
+ for(const v of [c.w,c.p*c.m,c.t+c.first,c.t+c.lo,c.t+c.stop,c.tip,c.stop-c.lo,cells])tr.insertCell().textContent=typeof v==='number'?fmt(v):v;
+}
+function select(i){
+ const keep=i<2&&idx<2?at-cases[idx].lo:0;
+ idx=i;const c=cases[i],cond=i>=3;
+ [...$('words').children].forEach((b,k)=>b.setAttribute('aria-pressed',cases[rules[k]].w===c.w));
+ $('proof').className=cond?'conditional':'';
+ $('proof').textContent=(cond?'Conditional on entrance':'Proved from blank')+'   ·   '+fmt(c.p)+' moves per period   ·   drift '+loc(c.dx,c.dy);
+ $('conditional').hidden=!cond;
+ $('lags').replaceChildren();
+ for(const [k,d] of cases.entries())if(d.w===c.w)button('lags',d.m+' × '+c.p+' moves',()=>select(k),k===idx);
+ $('summary').textContent='First pass '+fmt(c.t+c.first)+'   ·   '+(c.stop-c.lo)+' interrupted starts';
+ $('slider').min=c.lo-1;$('slider').max=c.stop;
+ $('begin').textContent='Before  '+fmt(c.t+c.lo-1);$('end').textContent='Recovery  '+fmt(c.t+c.stop);
+ $('why').textContent=[
+ 'Try the other lag. The same 24 phases fail one period later. The north edge rises onto a mark, then the east edge steps west. Advancing by 136 moves and adding 136 to the lag shifts the corner by (−2, 4), twice the northward drift.',
+ 'Here the west edge steps onto the mark. The south edge rises past it 46 moves later. This lag recovers at 165,850. All positive multiples work together two moves later.',
+ 'At one period the northeast corner fails and no other lag works. At four or five periods the southwest corner fails while the one-period test still passes. Both longer lags recover at 62,357,549.'
+ ][i<2?0:i===2?1:2];
+ draw(c.lo+(at===0?0:keep));
+}
+function draw(u){
+ const c=cases[idx],s=$('slider');at=Math.min(c.stop,Math.max(c.lo-1,u));s.value=at;
+ const f=at%c.p,k=Math.floor(at/c.p),b=c.geometry.find(g=>g.lo<=f&&f<g.stop);
+ const x=b.west+c.dx*k,y=b.south+c.dy*k,ux=c.dx*(c.m-1),uy=c.dy*(c.m-1);
+ const w=x+Math.min(0,ux),e=x+b.width-1+Math.max(0,ux),a=y+Math.min(0,uy),n=y+b.height-1+Math.max(0,uy);
+ const ne=c.tip==='NE',cx=ne?e:w,cy=ne?n:a;
+ const hits=c.cells.filter(r=>r.lo<=at-r.first&&at-r.first<r.stop),bad=hits.length>0;
+ const origin=hits.find(r=>r.x===cx&&r.y===cy);
+ if(bad!==(at>=c.lo&&at<c.stop)||bad&&!origin)throw Error('Contact mismatch');
+ $('clock').textContent='Start  '+fmt(c.t+at)+'   ·   phase '+f+' / '+c.p;
+ $('state').className=bad?'':'pass';
+ $('state').textContent=bad?(ne?'Northeast':'Southwest')+' gap  ·  '+(at-c.lo+1)+' of '+(c.stop-c.lo):'Pass  ·  '+(at===c.stop?'recovery':'before loss');
+ $('evidence').textContent=bad?c.tip+' '+loc(cx,cy)+' holds '+origin.left+'. It faces 0 at '+loc(cx+c.m*c.dx,cy+c.m*c.dy)+' after '+fmt(c.m*c.p)+' moves. '+(hits.length===1?'Only this cell differs.':hits.length+' cells differ, all in copy zero.'):'The corner is at '+loc(cx,cy)+'. All digits in the tight box and every forward copy agree.';
+ $('back').disabled=at===c.lo-1;$('ahead').disabled=at===c.stop;
+ for(const [id,i] of [['before',c.lo-1],['loss',c.lo],['recover',c.stop]]){$(id).onclick=()=>draw(i);$(id).setAttribute('aria-pressed',at===i)}
+ const rect=(x,y,w,h,t)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" '+t+'/>',
+ text=(x,y,t,size=14,col='#355452',weight=550)=>'<text x="'+x+'" y="'+y+'" text-anchor="middle" fill="'+col+'" font-size="'+size+'" font-weight="'+weight+'">'+t+'</text>';
+ const teal='#06685d',rust='#983d18',mark='fill="#d6ece4" stroke="'+teal+'" stroke-width="2.5"';
+ const W=e-w+1,H=n-a+1,d=Math.min(143/W,167/H),l=86-W*d/2,t=151-H*d/2;
+ let g=text(86,26,'Whole box',16)+text(333,26,'Corner detail',16);
+ g+=rect(l,t,W*d,H*d,mark)+rect(l+(x-w)*d,t+(n-y-b.height+1)*d,b.width*d,b.height*d,'fill="#afd3ca" stroke="'+teal+'" stroke-dasharray="3 2"');
+ g+='<circle cx="'+(ne?l+d*W:l)+'" cy="'+(ne?t:t+d*H)+'" r="6" fill="'+(bad?rust:teal)+'" stroke="white" stroke-width="2"/>';
+ g+=text(86,277,W+' × '+H,16)+text(86,302,'Dashed = 1 period',13);
+ const marks=idx<2?cases[0].cells.concat(cases[1].cells):c.cells;
+ const xmin=Math.min(...marks.map(r=>r.x))-Math.floor((7-(Math.max(...marks.map(r=>r.x))-Math.min(...marks.map(r=>r.x))))/2);
+ const ymax=Math.max(...marks.map(r=>r.y))+Math.floor((7-(Math.max(...marks.map(r=>r.y))-Math.min(...marks.map(r=>r.y))))/2);
+ const X=x=>210+31*(x-xmin),Y=y=>49+31*(ymax-y);
+ g+='<clipPath id="clip"><rect x="210" y="49" width="248" height="248"/></clipPath><g clip-path="url(#clip)">';
+ g+=rect(210,49,248,248,'fill="#f3f3eb"')+rect(X(w),Y(n),31*W,31*H,mark);
+ for(let i=0;i<8;i++)for(let j=0;j<8;j++)g+=rect(X(xmin+i),Y(ymax-j),31,31,'fill="none" stroke="#79978f" stroke-opacity=".28"');
+ for(const r of marks){
+  const yes=hits.includes(r),x=X(r.x),y=Y(r.y);
+  g+='<g><title>'+loc(r.x,r.y)+' · '+r.left+(yes?' → 0':' outside')+'</title>'+rect(x+2,y+2,27,27,'rx="4" fill="'+(yes?'#ffce9b':'#fffdf8')+'" stroke="'+(yes?rust:'#a2a89d')+'"')
+    +text(x+15.5,y+21,r.left,17,yes?rust:'#665d50',700)+'</g>';
+ }
+ g+=rect(X(cx)+.5,Y(cy)+.5,30,30,'fill="none" stroke="'+(bad?rust:teal)+'" stroke-width="3"')+'</g>';
+ for(let i=0;i<8;i++)g+=text(X(xmin+i)+15.5,316,fmt(xmin+i),12)+text(192,Y(ymax-i)+20,fmt(ymax-i),12);
+ $('field').innerHTML=g;
+}
+$('slider').oninput=e=>draw(+e.target.value);$('back').onclick=()=>draw(at-1);$('ahead').onclick=()=>draw(at+1);
+select(0);
+</script>
+<!-- foot --><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer><!-- /foot --></body></html>

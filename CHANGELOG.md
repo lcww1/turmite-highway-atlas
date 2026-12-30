@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 30 December 2026 · Opposite corners
+
+[Two rules from blank](https://lcww1.github.io/turmite-highway-atlas/opposite.html) have the same drift per least reading period and lose opposite corners. A third rule switches corners under an explicit entrance hypothesis. [The note](https://github.com/lcww1/turmite-lean-interop/blob/ebac1d8b9e88fd0751dbf7eb13a16dab86508aae/studies/atlas-cohort/RESULTS-92274688.md) gives the Lean statements. [The site explorer](https://lcww1.github.io/turmite-highway-atlas/site-runs.html) illustrates the general theorem on 762 numerically surveyed interruptions. [The path explorer](https://lcww1.github.io/turmite-highway-atlas/paths218.html) compares 218 verified primitive paths.
+
 ## 30 December 2026 · Starting-room recurrence
 
 [Twenty-one blank starts](data/coverage/face-parity.csv) move from finite evidence to proved non-highways. The [proof and counting convention](coverage-notes.html#face-parity) cover thirteen words from Josh Miller’s catalogue and eight additional length-16 words. This brings exclusions to 3,911 and leaves 52,260 finite-only entries. All 9,364 positive results are unchanged.
