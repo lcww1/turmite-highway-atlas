@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nine interruptions from blank · Turmite Highway Atlas</title>
+<meta name="description" content="Return after 27 uninterrupted multipliers on LLLLLLRRLRRR. Follow nine marked corners through the gaps in a translated rectangle test.">
+<link rel="stylesheet" href="navigation.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6ef;color:#152f32;font:16px/1.5 system-ui,sans-serif;--teal:#066b5f;--rust:#af4328;--line:#c8d1cb}
+a{color:#00675d;text-underline-offset:3px}main{max-width:1110px;margin:auto;padding:32px 30px 48px}
+main header,main footer,.top,.line,.move{display:flex;justify-content:space-between;gap:8px 18px;align-items:center;flex-wrap:wrap}
+header{border-bottom:2px solid #213c3d;padding-bottom:12px}header,main footer,small{font-size:14px}
+.kicker{text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:750;color:var(--teal)}
+h1,h2,h3,p{margin:0}h1,h2,.lead{font-family:Georgia,serif;font-weight:400}
+h1{font-size:clamp(37px,5.1vw,66px);line-height:1.06;letter-spacing:-.04em;margin:26px 0 12px}
+.lead{font-size:clamp(19px,2vw,23px);line-height:1.4;max-width:860px}
+h2{font-size:30px;line-height:1.15;letter-spacing:-.02em;margin-bottom:10px}
+h3{font-size:16px}code{font-size:.93em}p+p{margin-top:12px}
+button,input{font:inherit;color:inherit;accent-color:var(--teal);max-width:100%;cursor:pointer}
+button{font-size:14px;line-height:1.3;background:white;border:1px solid #adbfb9;border-radius:5px;padding:7px 10px}
+button:hover{background:#edf7ef}button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}
+button:disabled{opacity:.45;cursor:default}input{min-width:0;margin:0}button:focus-visible,input:focus-visible{outline:3px solid #b58322;outline-offset:2px}
+.compare{display:flex;flex-wrap:wrap;gap:7px;margin:20px 0}
+.study{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);border:1px solid var(--line);border-radius:9px;background:white;overflow:hidden}
+section,aside{padding:22px;min-width:0}aside{background:#eff3ed;border-left:1px solid var(--line)}
+.legend{display:flex;gap:14px;font-size:13px;flex-wrap:wrap;margin:6px 0 12px}
+.legend b{display:inline-block;width:12px;height:12px;vertical-align:-1px;background:var(--color);border-radius:2px;margin-right:4px}
+.row{display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px;align-items:center;margin:4px 0}
+.row button{padding:5px 3px;font-variant-numeric:tabular-nums}
+.bar{position:relative;overflow:hidden;height:17px;border-radius:3px;background:var(--teal);cursor:crosshair}
+.bar i{height:100%;position:absolute;background:var(--rust)}
+.bar i:first-child{background:#cbd1d0}.bar b{height:100%;position:absolute;border-left:2px solid #142628;box-shadow:1px 0 white,-1px 0 white}
+.slide{display:grid;grid-template-columns:76px 1fr;gap:6px;align-items:center;font-size:13px;margin-top:11px}
+.line{margin-top:16px;font-size:14px}.line span{display:flex;gap:5px;flex-wrap:wrap}
+#result{font:normal 29px/1.17 Georgia,serif;color:var(--teal);margin:16px 0 8px}#result[data-failed=true]{color:var(--rust)}
+#detail,#verdict{font-size:14px;line-height:1.5}#plot{display:block;width:100%;max-width:360px;margin:auto}
+aside small,.muted,main footer{color:#43595a}aside small{display:block;line-height:1.45}
+.text{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;margin:28px 0 8px}
+#marks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:16px}
+#marks button{padding:8px 3px;line-height:1.5}#marks span{font-size:12px;display:block}main footer{margin-top:32px;border-top:1px solid var(--line);padding-top:14px}
+@media(max-width:820px){main{padding:20px 15px 32px}.study,.text{grid-template-columns:1fr}section,aside{padding:16px}aside{border-left:0;border-top:1px solid var(--line)}.text{gap:21px}.legend{gap:9px}.row{grid-template-columns:58px minmax(0,1fr);gap:7px}.slide{grid-template-columns:60px 1fr;gap:5px}#marks button{font-size:13px}.move{gap:5px}h2{font-size:26px}}
+</style></head>
+<body><!-- mast --><a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="open-problems.html">Open problems</a><a href="studies.html" aria-current="page">Studies</a><a href="guide.html">Guide</a></nav></div></header><!-- /mast -->
+<main id="main">
+<header><div class="kicker">TurmiteLean &nbsp; / &nbsp; Blank lattice</div>
+<a href="https://github.com/lcww1/turmite-lean-interop/blob/4da8c061559326ebcb7601872829105dd299fc0c/studies/atlas-cohort/RESULTS-67108864.md">Short note</a>
+<a href="https://github.com/lcww1/turmite-lean-interop/blob/4da8c061559326ebcb7601872829105dd299fc0c/studies/atlas-cohort/GapReturn60/Corners.lean">Corner proof</a>
+<a href="returns.html">Compare LLRL</a><a href="paths154.html">154 paths ↗</a></header>
+<h1>Nine interruptions from blank</h1>
+<p class="lead">On <code>LLLLLLRRLRRR</code>, observations repeat every 98 moves with drift (1, 1) from move 560,150. At 59 periods the rectangle works from move 560,909 onward. Add one period and two gaps appear.</p>
+<div class="compare" id="choices" aria-label="Compare the same start at three lags">
+<button data-m="59">59 periods · pass</button><button data-m="60">60 · first gap</button>
+<button data-m="61">61 · still waiting</button><button data-m="60" data-i="913">60 · second gap</button>
+<button data-m="26" data-i="227">26 · five gaps</button></div>
+<div class="study"><section>
+<h2>Which starts work?</h2>
+<div class="legend"><span><b style="--color:#cbd1d0"></b>Initial wait</span><span><b style="--color:#066b5f"></b>Pass</span><span><b style="--color:#af4328"></b>Later gap</span></div>
+<div id="bands"></div>
+<div class="slide"><label for="start">Offset</label><input id="start" type="range" min="0" max="1000" value="815"></div>
+<div class="line"><label for="mult">Periods <strong id="m"></strong></label><input id="mult" type="range" min="1" max="80" value="60">
+<span><button id="back" aria-label="One start earlier">−1</button><button id="forward" aria-label="One start later">+1</button></span></div>
+<div id="result" role="status"></div><p id="detail"></p>
+</section><aside>
+<div class="top"><h3>Northwest corner</h3><code id="coords"></code></div>
+<svg id="plot" viewBox="0 0 330 310" role="img" aria-label="Magnified corner of the departure box and nearby unread marks"></svg>
+<p id="verdict"></p>
+<small>North is up. Shading shows the tight departure box. The dots are nearby extremal marks left on the board at move 560,150. The view follows the corner.</small>
+</aside></div>
+<div class="text"><div>
+<h2>One gap per mark</h2>
+<p>Choose a cell to see the first failure it causes after a pass. The two numbers under each cell give the multiplier and the offset of this failure.</p>
+<div id="marks"></div></div>
+<div><h2>Why exactly 42 starts?</h2>
+<p>Write an offset as 98<i>k</i> + <i>r</i>. For residues 31 through 72, the west edge is at <i>x</i> = 57 + <i>k</i>, and the north edge at <i>y</i> = <i>m</i> + <i>k</i> − 40 for a window of <i>m</i> periods. At each gap a marked cell sits exactly where the edges meet. The ant never reads it again. Its nonzero phase rules out every rectangle enclosing those departures.</p>
+<p>Lean proves the full schedule for every positive multiplier. Every start from 561,105 works for all of them. The chart ends 45 moves later. The row for 61 and above represents infinitely many multipliers. The corner viewer illustrates values up to 80.</p>
+</div></div>
+<p><a href="https://langtonsant.es/db/rules?data%5B1%5D%5B0%5D=3776&amp;fields=895">Langton’s Ant Project · highway 315</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/4da8c061559326ebcb7601872829105dd299fc0c/studies/atlas-cohort/REVIEW67108864.md">Evidence and credit</a></p>
+<footer><span>Source tables exported by Lean · <a href="https://github.com/lcww1/turmite-lean-interop/blob/4da8c061559326ebcb7601872829105dd299fc0c/studies/atlas-cohort/return60-bands.csv">Failures</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/4da8c061559326ebcb7601872829105dd299fc0c/studies/atlas-cohort/return60-geometry.csv">Geometry</a></span>
+<a href="https://timclicks.github.io/turmite-autoresearch/experiments/2026-10-highway-decider/">Tim McNamara’s translated-cycler test</a></footer>
+</main><script>
+'use strict';
+const data={"bands": [[1, 23, 0, 73], [24, 24, 0, 73], [24, 24, 129, 171], [25, 25, 0, 171], [26, 26, 0, 171], [26, 26, 227, 269], [26, 26, 325, 367], [26, 26, 423, 465], [26, 26, 521, 563], [26, 26, 619, 661], [27, 31, 0, 661], [32, 32, 0, 661], [32, 32, 717, 759], [33, 59, 0, 759], [60, 60, 0, 759], [60, 60, 815, 857], [60, 60, 913, 955], [61, 0, 0, 955]], "marks": [[58, -15, 129, 171, 24], [59, -12, 227, 269, 26], [60, -11, 325, 367, 26], [61, -10, 423, 465, 26], [62, -9, 521, 563, 26], [63, -8, 619, 661, 26], [64, -1, 717, 759, 32], [65, 28, 815, 857, 60], [66, 29, 913, 955, 60]], "edges": [[57, -44, 6, 5, 0, 26], [57, -44, 7, 5, 26, 31], [57, -44, 7, 6, 31, 73], [58, -44, 6, 6, 73, 96], [58, -43, 6, 5, 96, 98]]};
+const get=id=>document.getElementById(id), num=n=>n.toLocaleString('en-US'),time=i=>num(560150+i);
+const go=(m,i)=>{get('mult').value=m;get('start').value=i;draw()};
+for (const [lo,hi] of data.bands.filter(row=>row[2]===0)){
+ const row=document.createElement('div'),btn=document.createElement('button'),bar=document.createElement('div');
+ row.className='row';btn.value=lo;btn.textContent=hi===0?'61+':lo===hi?lo:lo+'–'+hi;
+ const select=()=>lo===33?59:lo;
+ btn.onclick=()=>go(select(),get('start').value);bar.className='bar';
+ for(const [,,a,b] of data.bands.filter(r=>r[0]===lo)){
+   const span=document.createElement('i');span.style.left=a/10+'%';span.style.width=(b-a)/10+'%';
+   span.title='Failed starts '+time(a)+'–'+time(b-1);bar.append(span);
+ }
+ bar.append(document.createElement('b'));
+ bar.onclick=e=>go(select(),Math.floor(1000*(e.clientX-bar.getBoundingClientRect().x)/bar.clientWidth));
+ row.append(btn,bar);get('bands').append(row);
+}
+for(const [x,y,a,b,m] of data.marks){
+ const btn=document.createElement('button');btn.value=a;btn.innerHTML='<strong>('+x+', '+y+')</strong><span>'+m+' × · +'+a+'</span>';
+ btn.onclick=()=>go(m,a);get('marks').append(btn);
+}
+function draw(){
+ const i=+get('start').value,m=+get('mult').value,k=Math.floor(i/98),r=i%98;
+ const spans=data.bands.filter(([a,b])=>a<=m&&(!b||m<=b)), hit=spans.find(([,,a,b])=>a<=i&&i<b);
+ get('m').textContent=m;get('back').disabled=!i;get('forward').disabled=i===1000;
+ for(const row of get('bands').children){
+  row.firstChild.setAttribute('aria-pressed',+row.firstChild.value===spans[0][0]);
+  row.querySelector('b').style.left='min('+i/10+'%, calc(100% - 2px))';
+ }
+ const result=get('result');result.dataset.failed=!!hit;
+ result.textContent='Move '+time(i)+' · '+(hit?(hit[2]?'gap':'initial wait'):'pass');
+ const gaps=spans.slice(1);
+ get('detail').textContent='Offset +'+i+' · lag '+num(98*m)+' · first pass '+time(spans[0][3])+'. '+
+   (gaps.length?'Later failures '+gaps.map(([,,a,b])=>time(a)+'–'+time(b-1)).join(', ')+'.':'Every later start passes.');
+ const [x,y,w,h]=data.edges.find(([,,,,a,b])=>a<=r&&r<b),west=x+k,north=y+h-1+k+m-1;
+ const point='('+west+', '+north+')';get('coords').textContent=point;
+ const active=data.marks.find(([x,y,a,b,n])=>m===n&&a<=i&&i<b);
+ if(Boolean(active)!==Boolean(hit&&hit[2])||active&&(active[0]!==west||active[1]!==north))throw Error('Corner mismatch');
+ for(const btn of get('marks').children)btn.setAttribute('aria-pressed',!!active&&+btn.value===active[2]);
+ const hot=hit?'#aa442b':'#006b5e';
+ let svg='<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse" x="8" y="8"><path d="M24,0H0V24" fill="none" stroke="#bdcdc4" stroke-width="1"/></pattern></defs>'+
+ '<rect x="8" y="8" width="312" height="288" fill="#fafbf9"/>'+
+ '<rect x="152" y="128" width="'+Math.min(168,24*(w+m-1))+'" height="'+Math.min(168,24*(h+m-1))+'" fill="#c5dfd5"/>'+
+ '<rect x="8" y="8" width="312" height="288" fill="url(#grid)"/>'+
+ '<path d="M152,'+Math.min(296,128+24*(h+m-1))+'V128H'+Math.min(320,152+24*(w+m-1))+'" fill="none" stroke="#146858" stroke-width="2"/>'+
+ '<rect x="152" y="128" width="24" height="24" stroke="'+hot+'" stroke-width="3" fill="none"/>';
+ for(const [a,b] of data.marks){
+   const cx=164+24*(a-west),cy=140+24*(north-b);if(cx<8||cx>320||cy<8||cy>296)continue;
+   const focus=a===west&&b===north;
+   svg+='<circle cx="'+cx+'" cy="'+cy+'" r="'+(focus?8:5)+'" fill="'+(focus?hot:'#405969')+'"><title>('+a+', '+b+')</title></circle>';
+ }
+ svg+='<text x="17" y="29" fill="#24483d" font-size="13">↑ N</text><text x="310" y="282" text-anchor="end" font-size="13" fill="#235244">'+(w+m-1)+' × '+(h+m-1)+' cells</text>';
+ get('plot').innerHTML=svg;
+ get('verdict').textContent='Period index '+k+', residue '+r+'. '+(active?'Mark '+point+' blocks this corner for 42 starts. The next pass is at '+time(active[3])+'.':hit?'This start precedes the first success. The corner formula describes later interruptions only.':'The rectangle works at this lag and start.');
+ for(const btn of get('choices').children)btn.setAttribute('aria-pressed',m===+btn.dataset.m&&i===+(btn.dataset.i||815));
+}
+for(const btn of get('choices').children)btn.onclick=()=>go(btn.dataset.m,btn.dataset.i||815);
+get('start').oninput=get('mult').oninput=draw;
+get('back').onclick=()=>go(get('mult').value,+get('start').value-1);
+get('forward').onclick=()=>go(get('mult').value,+get('start').value+1);
+draw();
+</script>
+<!-- foot --><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer><!-- /foot --></body></html>

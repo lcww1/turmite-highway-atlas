@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 30 December 2026 · Nine marked corners
+
+[Follow the northwest corner](https://lcww1.github.io/turmite-highway-atlas/return60.html) on `LLLLLLRRLRRR`. Each interruption lasts 42 starts. The last two return after 27 consecutive gapless multipliers. The [short note](https://github.com/lcww1/turmite-lean-interop/blob/4da8c061559326ebcb7601872829105dd299fc0c/studies/atlas-cohort/RESULTS-67108864.md) links the all-lag proof and [historical attribution](https://github.com/lcww1/turmite-lean-interop/blob/4da8c061559326ebcb7601872829105dd299fc0c/studies/atlas-cohort/REVIEW67108864.md). The [154-path viewer](https://lcww1.github.io/turmite-highway-atlas/paths154.html) adds 25 short paths and the marked-corner example. The underlying Atlas records are unchanged.
+
 ## 30 December 2026 · When gaps return
 
 [Try the exact schedules for LLRL](https://lcww1.github.io/turmite-highway-atlas/returns.html). Five clear multipliers precede another interruption. The [short note](https://github.com/lcww1/turmite-lean-interop/blob/9448eafb57d38931935fcdfda8c808ab33971f3e/studies/atlas-cohort/RESULTS-58720256.md) explains why the gaps eventually stop. A second [explorer](https://lcww1.github.io/turmite-highway-atlas/paths128.html) adds 26 short paths and two longer examples with simultaneous edge changes to the earlier 100. The displays use the [pinned study](https://github.com/lcww1/turmite-lean-interop/blob/9448eafb57d38931935fcdfda8c808ab33971f3e/studies/atlas-cohort/REVIEW58720256.md). No Atlas observation or status has been changed.

@@ -51,6 +51,31 @@ class AtlasPages(unittest.TestCase):
             self.assertEqual(form.locator("[data-step='-1']").is_disabled(), n == 1)
             self.assertEqual(form.locator("[data-step='1']").is_disabled(), n == last)
 
+    def test_marked_corner(self):
+        self.page.goto((ROOT / "studies.html").as_uri())
+        self.page.locator("a[href='return60.html']").first.click()
+        expect(self.page.locator("#coords")).to_have_text("(65, 28)")
+        expect(self.page.locator("#result")).to_contain_text("560,965 · gap")
+        self.page.locator("#choices button").first.click()
+        expect(self.page.locator("#result")).to_contain_text("560,965 · pass")
+        self.page.locator("#marks button").last.click()
+        expect(self.page.locator("#result")).to_contain_text("561,063 · gap")
+        self.page.locator("#back").click()
+        expect(self.page.locator("#result")).to_contain_text("561,062 · pass")
+        for width in (320, 768, 1024):
+            self.page.set_viewport_size({"width": width, "height": 840})
+            self.assertTrue(self.page.evaluate("document.body.scrollWidth <= innerWidth"), width)
+        self.page.locator("a[href='paths154.html']").first.click()
+        expect(self.page.locator("#body tr")).to_have_count(154)
+        expect(self.page.locator("#facts a").first).to_have_text("GapReturn60/LLLLLLRRLRRR.lean")
+        self.page.locator("#examples button").nth(1).click()
+        expect(self.page.locator("#offset")).to_have_value("4")
+        self.page.locator("#filter").select_option(label="New 25 · 25")
+        expect(self.page.locator("#body tr")).to_have_count(25)
+        for width in (320, 768, 1024):
+            self.page.set_viewport_size({"width": width, "height": 840})
+            self.assertTrue(self.page.evaluate("document.body.scrollWidth <= innerWidth"), width)
+
     def test_return_schedules(self):
         self.page.goto((ROOT / "studies.html").as_uri())
         self.page.locator("a[href='returns.html']").first.click()
