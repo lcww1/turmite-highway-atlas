@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 30 December 2026 · Four onset times on 62 blank paths
+
+The [interactive replay](https://lcww1.github.io/turmite-highway-atlas/short62.html) compares 62 existing Atlas paths with [blank-start proofs in TurmiteLean Interop](https://github.com/lcww1/turmite-lean-interop/blob/75684c05b1b7bfb4475367bf535b5b88574156b7/studies/atlas-cohort/Short62.lean). Tim McNamara’s rectangle test succeeds as soon as full observations repeat for 16 of these rules. The other 46 wait between 1 and 553 moves. The [research note](https://github.com/lcww1/turmite-lean-interop/blob/75684c05b1b7bfb4475367bf535b5b88574156b7/studies/atlas-cohort/SHORT62.md) shows how the preceding departure can force a delay. The Atlas ledger and catalogue counts are unchanged.
+
 ## 29 December 2026 · Beyond one billion moves
 
 The [ten-billion-move search](data/radeon-ten/README.md) found 21 highways among the 1,406 remaining twelve-letter rules. The earlier Atlas lacked five of the drawings and 14 turn orders. Each record includes two numerical walks and a Lean proof of propagation conditional on the measured entrance. Historical priority remains open.

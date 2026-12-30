@@ -51,6 +51,21 @@ class AtlasPages(unittest.TestCase):
             self.assertEqual(form.locator("[data-step='-1']").is_disabled(), n == 1)
             self.assertEqual(form.locator("[data-step='1']").is_disabled(), n == last)
 
+    def test_short62(self):
+        self.page.goto((ROOT / "studies.html").as_uri())
+        self.page.locator("a[href='short62.html']").first.click()
+        expect(self.page.locator("#body tr")).to_have_count(62)
+        expect(self.page.locator("#facts a")).to_have_attribute("href", "index.html#LLRRRLRLRLRLLLRL")
+        expect(self.page.locator("#decision")).to_have_text("Move 2,508 · fails")
+        self.page.locator("#pass").click()
+        expect(self.page.locator("#decision")).to_have_text("Move 2,509 · passes")
+        self.page.locator("#filter").select_option(label="Immediate · 16")
+        expect(self.page.locator("#body tr")).to_have_count(16)
+        expect(self.page.locator("#last")).to_be_disabled()
+        for width in (320, 375, 768, 1024):
+            self.page.set_viewport_size({"width": width, "height": 840})
+            self.assertTrue(self.page.evaluate("document.body.scrollWidth <= innerWidth"), width)
+
     def test_single_right_proof_status(self):
         self.page.goto((ROOT / "exceptions.html").as_uri())
         length = self.page.locator("#length-input")

@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When does the rectangle work? · Turmite Highway Atlas</title>
+<meta name="description" content="Explore 62 blank-board paths verified in Lean. See why a rectangular highway certificate may take another 553 moves after observations begin to repeat.">
+<link rel="stylesheet" href="navigation.css">
+<style>
+*{box-sizing:border-box}body{background:#f6f6ef;margin:0;color:#162f32;font:16px/1.5 system-ui,-apple-system,sans-serif;--teal:#086b60;--red:#ac412b;--rule:#d6dfd9}
+main{max-width:1110px;margin:auto;padding:32px 28px 0}main header{padding:0 0 14px;border-bottom:2px solid #163c3e}
+.kicker{font:700 12px/1.4 system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.09;letter-spacing:-.027em}
+h1{font-size:clamp(35px,5vw,56px);margin:12px 0}h2{font-size:30px;margin:25px 0 12px}
+p{margin:8px 0}header p{max-width:840px;font-size:17px}a{color:var(--teal)}.lead{font-size:14px;color:#435f62}
+button,select,input{font:inherit;color:inherit;accent-color:var(--teal);max-width:100%}
+button,select{cursor:pointer;background:white;border:1px solid #aabebb;border-radius:6px;padding:7px 12px;font-size:14px}
+select{min-height:40px;font-size:16px}button:hover:not(:disabled){background:#e6f3ed}button:disabled{opacity:.4;cursor:default}
+main nav,.controls,.legend,.step{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.controls{margin:20px 0 12px}.controls label{font-size:13px;font-weight:650}.controls select{margin-right:9px}
+#word{font-family:ui-monospace,monospace;font-weight:650}#amount{margin-left:auto}
+#facts{font:15px/1.5 ui-monospace,monospace;margin:12px 0;color:#315052}
+.clocks{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 14px}
+.clocks>div{border-left:3px solid #87a9a3;padding:4px 11px;background:#fff}.clocks>div:last-child{border-color:#b34c30}
+.clocks b{display:block;font:normal 33px/1.22 Georgia,serif;font-variant-numeric:tabular-nums}
+small,.legend,#amount{font-size:13px;color:#486165}.clocks span{font-weight:600;font-size:14px}
+.figure{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);background:white;border:1px solid var(--rule);border-radius:11px;overflow:hidden}
+#map{display:block;width:100%;height:350px;margin:auto}.plot{background:#f1f5f3;padding:8px;display:flex;flex-direction:column}
+.legend{justify-content:center;gap:6px 16px;margin:7px 0}.legend i{font-style:normal;font-size:16px;color:var(--teal)}
+.legend i.red{color:var(--red)}.side{padding:20px 21px}
+#decision{font:26px/1.12 Georgia,serif;margin:0 0 10px}.yes{color:var(--teal)}.no{color:var(--red)}.step{margin:10px 0}
+.step input{flex:1;min-width:90px}.step button{font-size:18px;padding:3px 11px}
+#reason{font-size:15px}#witness{border-left:3px solid currentColor;padding-left:10px;font-size:14px;margin:15px 0}
+#jumps button[aria-pressed=true],button[aria-current=true]{color:white;background:var(--teal)}
+.scroll{max-height:385px;overflow:auto;border:1px solid var(--rule);border-radius:7px;background:white}
+.data{width:100%;text-align:right;font-variant-numeric:tabular-nums;border-collapse:collapse;white-space:nowrap;font-size:14px}
+.data th,.data td{padding:7px 10px;border-bottom:1px solid var(--rule)}.data th{font-size:12px;background:#ebf1ef;position:sticky;top:0}
+.data td:first-child,.data th:first-child{text-align:left}.data button{font-family:ui-monospace,monospace;border:0;padding:4px 7px}
+.meter{display:inline-block;background:#c96041;height:8px;margin-left:7px}.data td:last-child{text-align:left}.data tr.active{background:#e9f5f0}
+details.guide{margin-top:16px;border-top:1px solid var(--rule);padding-top:11px}summary{cursor:pointer;font-weight:650}
+main footer{margin-top:25px;border-top:1px solid var(--rule);padding:14px 0;font-size:13px;color:#526967}
+@media(max-width:780px){main{padding:20px 14px 0}.clocks{grid-template-columns:repeat(2,1fr);gap:6px}.figure{display:block}#map{height:275px}.clocks b{font-size:26px}.controls label{display:none}#amount{margin:0}.side{padding:14px}.controls select{width:100%;margin:0}.legend{gap:4px 9px}#facts{font-size:13px}.clocks>div{padding:5px 8px}.clocks span{font-size:13px}.clocks small{font-size:12px}}
+</style></head><body><!-- mast --><a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="open-problems.html">Open problems</a><a href="studies.html" aria-current="page">Studies</a><a href="guide.html">Guide</a></nav></div></header><!-- /mast -->
+<main id="main">
+<header><div class="kicker">TurmiteLean &nbsp; / &nbsp; 62 proofs from blank</div>
+<h1>When does the rectangle work?</h1>
+<p>The ant can repeat every observation while marks off its path still prevent a rectangular certificate. Among these 62 primitive rules, <b>16 pass immediately</b> and <b>46 wait</b> up to 553 more moves.</p></header>
+<p class="lead"><a href="https://github.com/lcww1/turmite-lean-interop/blob/75684c05b1b7bfb4475367bf535b5b88574156b7/studies/atlas-cohort/SHORT62.md">Research note</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/75684c05b1b7bfb4475367bf535b5b88574156b7/studies/atlas-cohort/Short62.lean">Lean census</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/75684c05b1b7bfb4475367bf535b5b88574156b7/studies/atlas-cohort/short62-verified.csv">62 records</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/75684c05b1b7bfb4475367bf535b5b88574156b7/studies/atlas-cohort/REVIEW35252.md">Checks and attribution</a></p>
+<noscript>Enable JavaScript for the replay or follow the links above for the verified records and proofs.</noscript>
+<div class="controls" id="pick">
+<label for="filter">Group</label><select id="filter" aria-label="Filter the 62 rules"></select>
+<label for="word">Rule</label><select id="word" aria-label="Choose a rule"></select>
+<button id="prev" aria-label="Previous rule">←</button><button id="next" aria-label="Next rule">→</button>
+<span id="amount"></span></div><p id="facts"></p>
+<div class="clocks" id="times"></div>
+<div class="figure">
+<div class="plot"><svg id="map" role="img" aria-label="Departures in the tight box and projected tape conflicts"></svg>
+<div class="legend"><span><i>●</i> First cell</span><span><i>━</i> One period</span><span><i class="red">×</i> Conflict</span><span><i>◇</i> Prior cell</span></div></div>
+<div class="side">
+<div id="decision" aria-live="polite"></div>
+<div class="step"><button id="minus" aria-label="One move earlier">−</button><input type="range" aria-label="Rectangle start time" id="slider"><button id="plus" aria-label="One move later">+</button></div>
+<nav id="jumps" aria-label="Jump to a start"><button id="first">Observations</button><button id="last">Last failure</button><button id="pass">First pass</button></nav>
+<p id="witness"></p><p id="reason"></p><p class="lead" id="runs"></p>
+</div></div>
+<details class="guide"><summary>How to read the replay</summary>
+<p>Lean verifies these 62 paths from blank. The replay illustrates the result by simulating a finite interval. The rules were selected for short verification runs, so these counts do not estimate how often other rules have delays.</p>
+<p>Clock zero is a blank board. The ant faces north. Each departure reads the phase, turns, advances that phase cyclically and moves one cell. Positions can agree under translation before headings agree. Pose includes heading. Observation also includes the phase read before writing.</p>
+<p>The green box encloses all departures of the next period. Tim McNamara’s rectangle test requires the tape at the start and the shifted tape one period later to agree throughout this box and every forward translate. A red cross shows a mismatch, drawn back into the box by the indicated number of drift steps. More than one mismatch can project to the same cell. The diamond is the departure immediately before observations begin repeating. North is up.</p>
+<p>For these rules Lean proves that a rectangle exists at some lag exactly from the fourth clock onwards. The least lag works at every such start. The display simulates the finite comparison for that lag, from observation onset through one period after the first pass. It makes no claim that every larger multiple passes.</p></details>
+<h2>Compare the four clocks</h2>
+<p class="lead">Select a spelling to inspect it. The initial 13 reach the observation onset plus one period within 1,000 moves. All 62 do so within 5,000. The bars show the wait from observation to rectangle on one scale.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Literal word</th><th>Lag</th><th>Position</th><th>Pose</th><th>Observation</th><th>Rectangle</th><th>Delay &nbsp; / &nbsp; 553</th></tr></thead><tbody id="body"></tbody></table></div>
+<footer>Adapted from Liam Welsh’s <a href="https://github.com/lcww1/turmite-lean-interop/blob/75684c05b1b7bfb4475367bf535b5b88574156b7/studies/atlas-cohort/short62.html">TurmiteLean replay</a>. Uses Liam Welsh’s <a href="https://github.com/lcww1/turmite-highway-atlas/tree/538579ebb13f1449365c057ee58bd7f2aa61fea6">Turmite Highway Atlas</a> © 2026 Liam Welsh, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The proof export adds clock bounds, geometry and witnesses. See <a href="https://github.com/lcww1/turmite-highway-atlas/blob/538579ebb13f1449365c057ee58bd7f2aa61fea6/REUSE.md">data terms</a>.</footer>
+<script type="text/plain" id="records">
+rule,trace,primitive,period,dx,dy,min_visits,alternative,outcome,clock,position,pose,rectangle,delay,box_runs,run_bound,previous_x,previous_y,heading,along,west,south,width,height,contains_previous
+LLLLRLRRLLR,LLLLRLRRLLR,1,148,-2,-2,2,1,flexible,309,308,309,310,1,9,9,0,0,W,2,-6,-6,7,7,true
+LLLRLLRRLLRLRLR,LLLRLLRRLLRLRLR,1,116,-2,2,1,1,flexible,482,446,447,483,1,9,9,-1,2,S,-2,-7,1,7,6,true
+LLRLRLLLRLLRR,LLRLRLLLRLLRR,1,168,2,2,1,1,flexible,457,456,457,457,0,8,9,0,4,E,2,1,-1,7,9,false
+LLRRLLRLLLRRL,LLRRLLRLLLRRL,1,164,2,2,1,1,flexible,474,473,474,619,145,9,9,-1,2,N,2,-2,2,9,6,true
+LLLLRLLRRLLRR,LLLLRLLRRLLRR,1,176,-2,-2,1,1,flexible,503,442,443,522,19,8,9,1,-3,W,2,-7,-7,8,8,false
+LLLLRRRRLRL,LLLLRRRRLRL,1,148,-2,-2,2,1,flexible,535,534,535,535,0,8,9,-1,-3,W,2,-6,-6,5,7,false
+LLLRRRLLRLLRLLLR,LLLRRRLLRLLRLLLR,1,354,5,5,1,1,flexible,434,429,430,551,117,21,21,1,2,S,-5,1,0,11,12,true
+LLLLLLRLRRL,LLLLLLRLRRL,1,152,2,2,2,1,flexible,690,673,674,690,0,8,9,1,0,N,2,1,1,6,6,false
+LLLLRRLRRRL,LLLLRRLRRRL,1,140,2,2,1,1,flexible,759,736,737,780,21,8,9,3,1,E,2,3,1,5,7,true
+LLRRRLRLRLRRLRRL,LLRRRLRLRLRRLRRL,1,550,7,7,1,1,flexible,388,387,388,388,0,28,29,0,1,N,7,0,2,15,13,false
+LLLLRRRLLLRRRRRR,LLLLRRRLLLRRRRRR,1,492,6,6,1,1,flexible,453,210,211,458,5,25,25,2,-2,E,6,2,-2,11,15,true
+LRLRRRRLLLRRRLL,LRLRRRRLLLRRRLL,1,168,-2,2,1,2,flexible,780,616,617,785,5,9,9,-2,5,S,-2,-12,2,11,11,true
+LLRLLLLLLLRRRLLL,LLRLLLLLLLRRRLLL,1,228,-2,-2,1,1,flexible,735,729,730,884,149,8,9,3,-5,W,2,-6,-8,9,7,false
+LLRRRLRLLRRLLLR,LLRRRLRLLRRLLLR,1,482,7,7,1,1,flexible,542,541,542,543,1,29,29,1,2,N,7,1,2,17,16,true
+LRLRRRRRLRRRR,LRLRRRRRLRRRR,1,164,2,-2,1,2,flexible,869,700,701,869,0,8,9,4,-8,E,2,5,-14,9,10,false
+LLLLRLRLRLLRRLRL,LLLLRLRLRLLRRLRL,1,262,3,3,1,1,flexible,793,671,672,885,92,13,13,4,2,E,3,4,2,8,10,true
+LLLRLLRLLRRLRRL,LLLRLLRLLRRLRRL,1,152,-2,-2,3,14,flexible,939,924,925,1071,132,9,9,-3,-3,W,2,-8,-8,7,6,true
+LLRRRLL,LLRRRLL,1,120,-2,-2,1,1,flexible,977,976,977,1086,109,9,9,0,-4,E,-2,-6,-10,8,7,true
+LLLRRRLLRLLRLLRR,LLLRRRLLRLLRLLRR,1,542,7,7,1,1,flexible,717,716,717,730,13,29,29,2,-2,E,7,2,-2,12,16,true
+LLRRRLRLLRLLRR,LLRRRLRLLRLLRR,1,466,7,7,1,1,flexible,818,816,817,819,1,28,29,3,4,N,7,3,4,18,17,true
+LLRRRLRLLRRLLRR,LLRRRLRLLRRLLRR,1,610,-9,-9,1,1,flexible,741,740,741,741,0,36,37,-4,0,W,9,-21,-21,17,22,false
+LRLRRLRRLLLR,LRLRRLRRLLLR,1,100,2,-2,1,2,flexible,1283,1282,1283,1283,0,8,9,7,-3,E,2,8,-10,6,9,false
+LLLLRLLRRLRLL,LLLLRLLRRLRLL,1,296,-2,-2,1,1,flexible,1155,1116,1117,1424,269,9,9,-5,-1,W,2,-10,-8,10,8,true
+LLRRRLRLRRLRLR,LLRRRLRLRRLRLR,1,154,3,-3,1,1,flexible,1384,1383,1384,1390,6,12,13,-4,-7,S,3,-7,-16,11,9,false
+LRLLRLRRLLRRR,LRLLRLRRLLRRR,1,152,-2,2,1,2,flexible,1386,1384,1385,1534,148,9,9,-9,2,N,2,-12,2,10,10,true
+LLLLLRLLLLRLRLRR,LLLLLRLLLLRLRLRR,1,594,7,-3,4,1,flexible,958,956,957,1307,349,20,21,5,2,S,3,2,-6,12,8,false
+LRLRRLLLRLLLLRRR,LRLRRLLLRLLLLRRR,1,196,-2,2,1,2,flexible,1406,1209,1210,1407,1,9,9,-1,6,S,-2,-15,4,15,13,true
+LLLRRRLLRRRLLLRL,LLLRRRLLRRRLLLRL,1,254,-3,-3,1,1,flexible,1349,1348,1349,1349,0,12,13,-4,0,W,3,-13,-13,9,14,false
+LRLRRRRLLRLRRRL,LRLRRRRLLRLRRRL,1,220,2,2,1,2,flexible,1396,1239,1240,1397,1,9,9,2,3,N,2,2,3,10,9,true
+LRLRRRLLLRRLRR,LRLRRRLLLRRLRR,1,186,1,3,1,2,flexible,1466,1428,1429,1468,2,8,9,3,4,N,3,-2,5,11,8,false
+LRLRLRLRLLRL,LRLRLRLRLLRL,1,108,2,-2,1,2,flexible,1585,1584,1585,1585,0,8,9,6,2,E,2,7,-6,7,10,false
+LRRRLLRLRLLLRRRR,LRRRLLRLRLLLRRRR,1,112,-2,2,1,4,flexible,1655,1652,1653,1656,1,9,9,-5,5,W,2,-13,5,9,8,true
+LLLLRLLLRRLRLRLR,LLLLRLLLRRLRLRLR,1,840,6,6,1,1,flexible,931,926,927,931,0,24,25,3,-1,E,6,4,-3,10,19,false
+LLRRRLRLLRRLRRLR,LLRRRLRLLRRLRRLR,1,562,7,7,1,1,flexible,1210,1209,1210,1691,481,29,29,5,6,N,7,5,6,13,12,true
+LLRRRLLLLRRR,LLRRRLLLLRRR,1,120,-2,-2,1,1,flexible,1673,1660,1661,1782,109,9,9,-4,-6,E,-2,-10,-12,8,7,true
+LLLLLLLLRLLLRLLR,LLLLLLLLRLLLRLLR,1,380,-2,2,4,1,flexible,1644,1266,1267,1716,72,9,9,0,5,N,2,-8,1,9,8,true
+LLRRRLRLLRRLRR,LLRRRLRLLRRLRR,1,466,-7,7,1,1,flexible,1755,1754,1755,2195,440,28,29,-7,9,W,7,-17,9,12,12,true
+LLRRRLRLRLRLLL,LLRRRLRLRLRLLL,1,726,7,-7,1,1,flexible,1557,1556,1557,1559,2,28,29,8,2,E,7,9,-14,15,17,false
+LLLLLRLLLRRLLRRL,LLLLLRLLLRRLLRRL,1,324,2,2,2,1,flexible,2075,2056,2057,2420,345,9,9,3,5,E,2,1,3,10,9,true
+LRLRLRRLLLRRLL,LRLRLRRLLLRRLL,1,524,0,8,1,2,flexible,1928,1925,1926,1932,4,16,17,-2,9,N,8,-8,10,14,21,false
+LLRRRLRLLRLLRRRR,LLRRRLRLLRLLRRRR,1,514,7,-7,1,1,flexible,2076,2075,2076,2109,33,29,29,2,-9,S,7,2,-21,17,14,true
+LLRRRLRLRLRLLLRL,LLRRRLRLRLRLLLRL,1,688,-6,6,1,1,flexible,1956,1951,1952,2509,553,25,25,-2,7,N,6,-15,6,16,13,true
+LLLLRLRRLLLRRLR,LLLLRLRRLLLRRLR,1,156,2,2,2,1,flexible,2704,2612,2613,2745,41,9,9,12,1,N,2,11,-1,8,7,true
+LRLRLRLLLLRL,LRLRLRLLLLRL,1,88,2,2,1,2,flexible,2872,2870,2871,2879,7,9,9,-8,15,N,2,-8,14,9,6,true
+LLLLLRLRLRL,LLLLLRLRLRL,1,196,-2,-2,2,1,flexible,2772,2699,2700,2772,0,8,9,-4,-1,S,2,-8,-8,8,7,false
+LLRLLLRR,LLRLLLRR,1,216,2,-2,2,3,flexible,2834,2832,2833,2836,2,8,9,11,-2,S,2,9,-13,6,11,false
+LRLRLRRLLRRRRLRL,LRLRLRRLLRRRRLRL,1,1482,-3,13,1,2,flexible,1720,1718,1719,1730,10,32,33,-8,5,N,13,-16,6,24,25,false
+LLLRRLRLLLRLRL,LLLRRLRLLLRLRL,1,202,3,3,1,1,flexible,3121,3120,3121,3232,111,12,13,8,6,E,3,8,5,6,9,true
+LLRRRLRLLRLLLRL,LLRRRLRLLRLLLRL,1,558,-7,-7,1,1,flexible,2858,2857,2858,3261,403,29,29,-7,-4,S,7,-18,-14,12,12,true
+LLLLLRLLLLRLRRR,LLLLLRLLLLRLRRR,1,586,3,-5,1,1,flexible,2968,2956,2957,2969,1,17,17,2,-9,S,5,2,-18,12,10,true
+LRLRLRRLLLRLRR,LRLRLRRLLLRLRR,1,472,0,-8,1,2,flexible,3674,3673,3674,3776,102,16,17,-3,-12,S,8,-7,-30,13,18,false
+LLRRRLLLLLRLR,LLRRRLLLLLRLR,1,50,1,-1,1,1,flexible,4108,4107,4108,4159,51,5,5,8,-1,S,1,8,-7,7,7,true
+LRLRLRLLLRL,LRLRLRLLLRL,1,88,2,-2,1,2,flexible,4073,4071,4072,4159,86,8,9,6,2,E,2,7,-6,5,9,false
+LLRLRRLLLRRLLL,LLRLRRLLLRRLLL,1,312,-2,-2,1,1,flexible,3885,3684,3685,3885,0,8,9,-14,0,W,2,-25,-16,11,19,false
+LLRRRLRLLLLRLRR,LLRRRLRLLLLRLRR,1,494,-5,5,1,1,flexible,3748,3742,3743,3748,0,20,21,-10,7,N,5,-22,8,13,16,false
+LRLRLRLL,LRLRLRLL,1,88,-2,-2,1,2,flexible,4174,4172,4173,4181,7,9,9,-5,-14,S,2,-13,-18,9,6,true
+LRLRRLRRRLRLLRR,LRLRRLRRRLRLLRR,1,174,-3,1,1,2,flexible,4141,4125,4126,4147,6,8,9,-8,8,W,3,-19,7,11,9,false
+LRLRLRLLLRRR,LRLRLRLLLRRR,1,88,2,-2,1,2,flexible,4253,4252,4253,4254,1,9,9,10,-14,W,-2,6,-21,7,8,true
+LRLRLRLLLLLR,LRLRLRLLLLLR,1,88,-2,2,1,2,flexible,4477,4476,4477,4477,0,8,9,-6,10,W,2,-11,10,5,9,false
+LLLLLRRRLLLRR,LLLLLRRRLLLRR,1,200,2,2,1,1,flexible,4401,4398,4399,4401,0,8,9,6,8,E,2,7,7,6,6,false
+LLLLLLLLLLRLRLLR,LLLLLLLLLLRLRLLR,1,880,4,4,2,1,flexible,3782,3780,3781,4159,377,16,17,7,2,N,4,5,3,11,13,false
+LLLLLRRRLLLL,LLLLLRRRLLLL,1,144,2,-2,1,1,flexible,4686,4684,4685,4686,0,8,9,7,-4,S,2,5,-10,7,6,false
+</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id), num=n=>n.toLocaleString("en-GB");
+const [head,...records]=el("records").textContent.trim().split("\n");
+const rows=records.map(line=>{
+ const entries=line.split(',');
+ return Object.fromEntries(head.split(',').map((k,i)=>[k,isNaN(+entries[i])?entries[i]:+entries[i]]));
+});
+const inside=r=>r.contains_previous==='true';
+const groups=[['All 62',()=>true],['Pilot · 13',(r,i)=>i<13],['Four distinct clocks · 31',r=>r.clock>r.pose&&r.delay],
+ ['Immediate · 16',r=>!r.delay],['Prior cell inside · 33',inside],['Other obstruction · 13',r=>!inside(r)&&r.delay],
+ ['Longer than a period · 2',r=>r.delay>r.period]];
+let selected,group;
+const shifts=[[0,1],[1,0],[0,-1],[-1,0]], key=(x,y)=>x+','+y;
+function replay(r,s){
+ const p=r.period,dx=r.dx,dy=r.dy;
+ let x=0,y=0,h=0,early;
+ const field=new Map(),path=[];
+ for(let i=0;i<s+p;i++){
+   if(i===s)early=new Map(field);
+   const k=key(x,y),a=field.get(k)||0;
+   if(i>=s)path.push([x,y]);
+   if(a+1===r.rule.length)field.delete(k);else field.set(k,a+1);
+   h=(h+(r.rule[a]==='L'?3:1))%4;x+=shifts[h][0];y+=shifts[h][1];
+ }
+ const xs=path.map(z=>z[0]),ys=path.map(z=>z[1]);
+ const w=Math.min(...xs),e=Math.max(...xs),b=Math.min(...ys),n=Math.max(...ys);
+ const domain=new Set(early.keys());
+ for(const label of field.keys()){
+  const [u,v]=label.split(',').map(Number);domain.add(key(u-dx,v-dy));
+ }
+ const clashes=[];
+ for(const label of domain){
+  const [u,v]=label.split(',').map(Number);
+  const a=early.get(label)||0,c=field.get(key(u+dx,v+dy))||0;
+  if(a===c)continue;
+  let i=u,j=v,k=0;
+  while((dx>0?i>e:dx<0&&i<w)||(dy>0?j>n:dy<0&&j<b)){i-=dx;j-=dy;k++}
+  if(w<=i&&i<=e&&b<=j&&j<=n)clashes.push({u,v,a,c,i,j,k});
+ }
+ if((s<r.rectangle)!==!!clashes.length)throw Error('Disagreement at '+r.rule+' '+s);
+ return {path,w,e,b,n,clashes};
+}
+function draw(r,s){
+ const {path,w,e,b,n,clashes}=replay(r,s),a=el('map'),x=r.previous_x,y=r.previous_y;
+ const [i,j]=path[0],width=e-w+1,height=n-b+1;
+ a.setAttribute('viewBox',[Math.min(w,x)-1.5,-Math.max(n,y)-1.5,Math.max(x,e)-Math.min(x,w)+3,Math.max(y,n)-Math.min(y,b)+3].join(' '));
+ const red=clashes.map(q=>'<path transform="translate('+q.i+' '+(-q.j)+')" d="M-.32 -.32L.32 .32M-.32 .32L.32 -.32" stroke="#af3420" stroke-width=".21" stroke-linecap="round"><title>('+q.u+', '+q.v+') · '+q.a+' vs '+q.c+' · copy '+q.k+'</title></path>').join('');
+ a.innerHTML='<defs><pattern id="tile" patternUnits="userSpaceOnUse" x=".5" y=".5" width="1" height="1"><rect width="1" height="1" fill="#fff" stroke="#c5dacf" stroke-width=".045"/></pattern></defs>'+
+ '<rect x="'+(w-.5)+'" y="'+(-n-.5)+'" width="'+width+'" height="'+height+'" fill="url(#tile)" stroke="#157164" stroke-width=".09"/>'+
+ '<polyline stroke="#16816e" opacity=".85" stroke-linejoin="round" fill="none" stroke-width=".15" points="'+path.map(([u,v])=>u+','+(-v)).join(' ')+'"/>'+
+ '<circle cx="'+i+'" cy="'+(-j)+'" r=".34" fill="#064944"><title>First departure</title></circle>'+
+ '<path transform="translate('+x+' '+(-y)+')" d="M0 -.53L.53 0L0 .53L-.53 0Z" stroke="#203557" fill="#dee9fa" stroke-width=".12"><title>Previous departure</title></path>'+red;
+ const q=clashes.find(v=>v.u===x&&v.v===y)||clashes[0],state=q?'no':'yes';
+ el('decision').className=el('witness').className=state;
+ el('decision').textContent='Move '+num(s)+' · '+(q?'fails':'passes');
+ el('witness').textContent=q?(clashes.length===1?'One conflict':num(clashes.length)+' conflicts')+
+  '. At ('+q.u+', '+q.v+') the phase is '+q.a+'. One period later its translate reads '+q.c+'. '+
+  (q.k?'The mark is in forward copy '+q.k+'.':'The mark lies in this box.') :
+  'The '+width+' × '+height+' box and all its forward copies agree. Every later start also works at lag '+num(r.period)+'.';
+ el('reason').textContent='At move '+num(r.clock)+', the prior cell ('+x+', '+y+') '+
+ (inside(r)?'lies inside the box. Its phases disagree, so the first test must fail.':
+  r.delay?'lies outside the box and its entire forward sweep. A different cell must block the first test.':
+  'lies outside the box and the drift points forward along the arrival heading. No conflict blocks the first test.');
+ el('runs').textContent='Across a period the tight box has '+r.box_runs+' runs of identical bounds. The '+(inside(r)?'general':'sharper')+' upper bound is '+(r.run_bound-(inside(r)?0:1))+'.';
+ const slider=el('slider');
+ slider.value=s;el('minus').disabled=s===r.clock;el('plus').disabled=s===+slider.max;
+ for(const [id,t] of [['first',r.clock],['last',r.rectangle-1],['pass',r.rectangle]]){
+  el(id).disabled=t<r.clock;el(id).onclick=()=>draw(r,t);el(id).setAttribute('aria-pressed',s===t);
+ }
+}
+function show(r){
+ selected=r;el('word').value=r.rule;
+ el('amount').textContent=(group.indexOf(r)+1)+' of '+group.length;
+ el('facts').textContent='Lag '+num(r.period)+' · drift ('+r.dx+', '+r.dy+') · minimum visits '+r.min_visits+' · first offset '+r.alternative;
+ const link=document.createElement('a');
+ link.href='index.html#'+r.rule;
+ link.textContent='Atlas record';
+ el('facts').append(' · ',link);
+ el('times').innerHTML=[['Position',r.position,'First translation'],['Pose and turns',r.pose,'+1 move'],
+  ['Observation',r.clock,r.clock===r.pose?'Same move':'+'+(r.clock-r.pose)+' moves'],['Rectangle',r.rectangle,r.delay?'+'+r.delay+(r.delay===1?' move':' moves'):'Same move']]
+  .map(([k,n,note])=>'<div><span>'+k+'</span><b>'+num(n)+'</b><small>'+note+'</small></div>').join('');
+ for(const btn of el('body').querySelectorAll('button')){
+  btn.setAttribute('aria-current',btn.textContent===r.rule);
+  btn.closest('tr').classList.toggle('active',btn.textContent===r.rule);
+ }
+ const s=el('slider');s.min=r.clock;s.max=r.rectangle+r.period;
+ draw(r,r.delay?r.rectangle-1:r.clock);
+}
+function choose(i,preferred){
+ group=rows.filter(groups[i][1]);
+ el('word').replaceChildren(...group.map(r=>new Option(r.rule,r.rule)));
+ el('body').innerHTML=group.map(r=>'<tr><td><button>'+r.rule+'</button></td>'+
+  [r.period,r.position,r.pose,r.clock,r.rectangle].map(x=>'<td>'+num(x)+'</td>').join('')+
+  '<td>'+r.delay+'<span class="meter" style="width:'+100*r.delay/553+'px"></span></td></tr>').join('');
+ el('body').querySelectorAll('button').forEach((b,j)=>b.onclick=()=>{show(group[j]);el('pick').scrollIntoView()});
+ show(group.find(r=>r.rule===preferred)||group[0]);
+}
+groups.forEach(([name],i)=>el('filter').add(new Option(name,i)));
+el('filter').onchange=e=>choose(+e.target.value,selected.rule);
+el('word').onchange=e=>show(group.find(r=>r.rule===e.target.value));
+el('slider').oninput=e=>draw(selected,+e.target.value);
+el('minus').onclick=()=>draw(selected,+el('slider').value-1);
+el('plus').onclick=()=>draw(selected,+el('slider').value+1);
+el('prev').onclick=()=>show(group[(group.indexOf(selected)+group.length-1)%group.length]);
+el('next').onclick=()=>show(group[(group.indexOf(selected)+1)%group.length]);
+choose(0,'LLRRRLRLRLRLLLRL');
+</script></main>
+<!-- foot --><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer><!-- /foot --></body></html>
