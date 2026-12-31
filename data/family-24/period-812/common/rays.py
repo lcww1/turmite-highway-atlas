@@ -74,11 +74,9 @@ def run():
                 print('Second 178-letter approach to order 206 passed')
             else:
                 short[m, i] = r
-    for m in range(173, 192):
+    for m in range(170, 192):
         witnesses = set()
         for i in range(280):
-            if (m, i) == (173, 226):
-                continue
             r = base[i]
             w, t = r['rule'], int(r['time'])
             if (m, i) in short:
@@ -96,9 +94,8 @@ def run():
             require(len(w) == m, (m, i))
             check(w, t, i, tuple(int(r[k]) for k in 'abc'))
             witnesses.add(w)
-        total = 279 if m == 173 else 280
-        require(len(witnesses) == total, 'rule collision')
-        print(f'Length {m} passed {total} ray checks')
+        require(len(witnesses) == 280, 'rule collision')
+        print(f'Length {m} passed 280 ray checks')
 
 
 if __name__ == '__main__':

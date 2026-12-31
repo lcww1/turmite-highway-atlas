@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 31 December 2026 · From 173 down to 170
+
+[Order 226 at 173 letters](data/family-24/period-812/common/README.md) closes the old gap. All 280 orders now occur at every length from 170. A [finite calculation for LLRRL](data/open-problems/research/seams.md) forces a three-level retreat before the next record. The [length-54 replay](data/open-problems/research/README.md) extends the verified prefix from blank. All eight problems remain open.
+
 ## 31 December 2026 · Two ways to reach order 206
 
 The [two 178-letter rules](data/family-24/period-812/common/README.md) enter in opposite phases. All 280 orders now occur at every length from 174. At 173 the search lacks only order 226. The [four-crossing argument for LLRRL](data/open-problems/research/rings.md) gives a fixed retreat depth between records. All eight problems remain open.

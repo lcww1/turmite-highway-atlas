@@ -12,28 +12,33 @@ For 52 Ls followed by RL, the first and last segments and the final strip test p
 
 | Segments | Completed right turns | Status |
 |---|---:|---|
-| 000 | 983,040 | Replayed from blank |
-| 001 | 983,040 | Replayed and joined to 000 |
-| 002–174 | 170,065,920 | Still needed |
+| 000–006 | 6,881,280 | Replayed and joined from blank |
+| 007–174 | 165,150,720 | Still needed |
 | 175 | 158,464 | Replayed from the proposed input |
 | Total | 172,190,464 | Conditional |
 
 The original theorem `Pilot54.leastOfMiddle` joins the ends and proves least period 2,972 with translation (−2, 2) from move 9,352,001,986 **if** the named middle block holds. Its hypothesis is a finite grid computation with the two endpoints fixed. `periodOfMiddle` gives the classification statement under the same hypothesis. Both passed kernel replay with the usual three axioms. The joint reduction still has 18 lengths below 65.
 
-[Part 001 and the join](After001.lean) have now passed [kernel replay](after001.txt). The unconditional theorem `through001` reaches the named end grid from blank after 1,966,080 right turns. This checks the interface between 000 and 001. The new sufficient hypothesis `Remaining` covers 173 segments. The final strip at 175 remains conditional on reaching its starting grid. The standalone run groups segments in batches of eight and checks each join separately. It can establish a result for 54 only after all required parts, joins and the whole-case proof pass.
+[Part 001 and the join](After001.lean) have now passed [kernel replay](after001.txt). The unconditional theorem `through001` reaches the named end grid from blank after 1,966,080 right turns. This checks the interface between 000 and 001. That intermediate reduction covered 173 outstanding segments. The final strip at 175 remains conditional on reaching its starting grid. The standalone run groups segments in batches of eight and checks each join separately. It can establish a result for 54 only after all required parts, joins and the whole-case proof pass.
+
+[The current prefix](Prefix54.lean) extends the verified join through part 006. Lean checked all 7 consecutive segments and the equality of adjacent grids. The theorem `through006` reaches the last of those grids from blank after 6,881,280 right turns. The theorem `leastAfter006` needs the remaining 165,150,720 right turns from this grid to the entry of 175. These counts refer to right turns, not total physical moves. The [record](prefix54.txt) lists source and object hashes for the added parts and the axiom and kernel checks on the join.
 
 To reproduce, use the [pinned kit](https://github.com/lcww1/turmite-lean/tree/3bf9ef8bdfcd66e7cd3446fa6fec647aed75f240/studies/op02-campaign) through its check and prepare steps. In a fresh directory run the following with the two checkout roots and prepared work directory set to absolute paths.
 
 ```sh
 python3 -B "$ATLAS/data/open-problems/research/pilot.py" "$LEAN_REPO" "$WORK"
 python3 -B "$ATLAS/data/open-problems/research/advance54.py" "$LEAN_REPO" "$WORK" pilot
+python3 -B "$ATLAS/data/open-problems/research/prefix54.py" "$LEAN_REPO" "$WORK" pilot 6
+cmp join54-006/Prefix54.lean "$ATLAS/data/open-problems/research/Prefix54.lean"
 ```
 
 These checks used the freshly built common modules. Of the 56 prepared imports, only Grouping.olean differed from the historical object register. Its source matched the kit. The prepared object had SHA-256 `6c9c758a82b0bcc499fe6897497280253b12a3f3b5671441b6ce75399f6d9979`, the registered object `a4b5d09e0aa175135779fe7a6f4e0c0704618c119e94bf88e44798f85a212a68`. No historical object was replaced. These checks do not qualify a machine, populate the production chain or replace the whole-case and joint checks.
 
 ## LLRRL · A sufficient condition using partial retreats
 
-The new [two-ring argument](rings.md) gives four inward crossings from m−1 to m−2 between the first visits to m and m+1, for m ≥ 2. Its [finite checks](rings.csv) cover one million moves. The depth required in the following sufficient condition grows with m.
+A [finite calculation on three levels](seams.md) now forces the walk below m−2 before the first visit to m+1 for every m ≥ 3. It applies to the face radius and to each signed coordinate. At least one trip down to m−3 must return by a different edge or with a different pair of crossing colours from 2 then 3. The [checker](seams.py) exhausts local histories and rules out a consistent combination that avoids this trip.
+
+The earlier [two-ring argument](rings.md) gives four inward crossings from m−1 to m−2 between the first visits to m and m+1, for m ≥ 2. Its [finite checks](rings.csv) cover one million moves. The depth required in the following sufficient condition grows with m.
 
 This is a paper argument for OP-01 and OP-08. The walk starts north on blank. Use the [active face and site conventions](https://github.com/lcww1/turmite-lean/tree/fb6557c6084774b0a7cbd8317e8fe777f7702b2b/studies/record-excursions). Let D be the maximum norm of the active face and let τ(n) be the first time D reaches n. The site and face radii differ by at most one. Left turns keep the face fixed. Right turns change it by a diagonal unit step.
 

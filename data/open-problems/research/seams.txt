@@ -1,0 +1,5 @@
+ordinary 2143 370 62 56 364 125
+corner 2879 1160 118 111 559 409
+maximum internal iterations 24
+No closed walk with one source and one terminal event.
+Control without the C mark constraint admits a terminal event.

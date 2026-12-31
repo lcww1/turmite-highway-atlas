@@ -1,10 +1,29 @@
-# Period 812 at every length from 174
+# Period 812 at every length from 170
 
 31 December 2026 · [Open problems](../../../../OPEN_PROBLEMS.md) · [Period 812](../../../../PERIOD812.md)
 
-**The minimum common length in OP-03 is between 72 and 174 inclusive.** Every length from 174 works. At 173 we have 279 orders, including 206. Order 226 is the only gap in that search. We have no exclusion at 173.
+**The minimum common length in OP-03 is between 72 and 170 inclusive.** Each of the 280 orders has a primitive blank-start rule at every length from 170. No search failure at a smaller length is an exclusion.
 
-Download the blank-start rules at [174](words174.csv), [178](words178.csv) or [182](words182.csv) letters, or the [partial list at 173](words173.csv).
+Download all 280 rules at [170](words170.csv), [171](words171.csv), [172](words172.csv), [173](words173.csv), [174](words174.csv), [178](words178.csv) or [182](words182.csv) letters.
+
+## The last gap at 173
+
+Order 226 reaches the split (4,1,3) at **61,161 moves**, at (9,22) facing east. Take the first 154 letters of the [prefix for order 13](../lengths.csv) and append `LRLRLLRLLLRLLRRLLRR`. Equivalently, keep 152 letters of the prefix for order 206 and append `LRLRLRLLRLLLRLLRRLLRR`. The split index is 333, whose complement to 559 is 226. The [Lean proof](Short173x226.lean) establishes the spelling length, primitivity, entrance, traversal and least period 812 with displacement (2,2).
+
+The busiest cell had 196 departures before entry. Since the rule wraps after 173, repetitions of the first letters affect that approach. Merely deleting a letter can destroy the entrance. The search varied suffixes of words for several neighbouring orders, changing the target phase and location where needed. It rejected branches that already exceeded an unwrapped departure count in the chosen protected region. Final records were independently replayed from blank.
+
+## Closing the next three lengths
+
+| Length | Retained histories | Changed entrances | Order 206 | Order 216 | Order 226 |
+|---:|---:|---:|---:|---:|---:|
+| 173 | 269 | 11 | [80,331](Short173x206.lean) | [85,899](Short173x216.lean) | [61,161](Short173x226.lean) |
+| 172 | 269 | 11 | [84,061](Short172x206.lean) | [97,647](Short172x216.lean) | [98,847](Short172x226.lean) |
+| 171 | 267 | 13 | [67,573](Short171x206.lean) | [76,615](Short171x216.lean) | [87,483](Short171x226.lean) |
+| 170 | 264 | 16 | [83,117](Short170x206.lean) | [67,275](Short170x216.lean) | [74,067](Short170x226.lean) |
+
+The last three columns link entry clocks to individual Lean proofs. At 170, order 206 uses the first 146 letters for order 13 followed by `RRRLLRRRLLLLRLLRLLLLRRRL`. Orders 216 and 226 both keep the first 152 letters for order 196, then use different endings. The [complete records](shorter.csv) include the approach phase and position, time, spelling and peak.
+
+All 16 changed entrances at 170 and all 11 at 173 have Lean proofs, as do the three listed at each of 171 and 172. All-order coverage below 192 relies on the two independent calculations described below. The next common length to test is 169. Even if a particular length is excluded, the search must still consider shorter lengths because the approaches can change.
 
 ## Order 206 at 178 letters
 
@@ -19,11 +38,11 @@ Take the first 159 letters of the [old prefix for 206](../lengths.csv) and appen
 
 The [new table](shorter.csv) records complete words, actual splits, poses and clocks. At 178 both 206 rows are checked. The first is selected by the lookup tool. The seven other replacements at 178 retain their earlier [encodings](replacements.csv). All eight replacements at that length have Lean proofs. The other 272 orders keep their original entrance histories.
 
-## Following the gap down to 173
+## Earlier progress from 182 to 174
 
 The number of changed entrances at lengths 174 through 181 is respectively **10, 9, 8, 9, 8, 8, 8, 8**. Order 206 at 174 uses the first 158 letters of the old prefix for 226 followed by `LLLRLRRRRLRLLRLR`. It enters at (10,23) facing east after 101,539 moves. The phase and location need to travel with the rule.
 
-[Lean kernel replay](short-kernel.txt) covers 17 individual proofs. These are the seven older alternatives at 178 plus the following ten approaches to order 206.
+[Lean kernel replay](short-kernel.txt) now covers 49 individual proofs, including the seven other alternatives at 178 and the following ten approaches to order 206.
 
 | Length | Entry after moves | Lean |
 |---:|---:|---|
@@ -66,12 +85,13 @@ C=data/family-24/period-812/common
 python3 -B "$C/verify.py"
 python3 -B "$C/rays.py"
 python3 -B "$C/counts.py"
-python3 -B data/family-24/realisation/target.py 11 2 4 6 --length 178
+python3 -B data/family-24/realisation/target.py 11 2 6 6 --length 173
+python3 -B data/family-24/realisation/target.py 11 2 4 6 --length 170
 ```
 
 * [The first checker](verify.py) replays all 280 original paths and the alternatives from blank with unwrapped departure counts. It checks the full protected region against the required history, validates primitivity and checks the exported CSV files. The CSV headings 0–3 denote north, east, south, west. An entrance clock is sufficient. It need not be the earliest.
-* [The second checker](rays.py) runs all 5,320 spellings directly with colours modulo their lengths and a separate coordinate implementation. It constructs the requested turn blocks, verifies the 812 turns and ending pose, and compares the two grids on every forward translate of each read site. If the shift is d and a site is q, the final colour at q+d must equal the initial colour at q. Beyond the largest projection on d in either finite grid, both colours vanish. The comparison propagates by induction since one period only updates the sites read and the domain is closed under adding d. A smaller eventual position lag would give a smaller cyclic turn period, excluded by the turn-word check.
-* [The seven generated proofs](prove.py) use the unwrapped replay, transfer it to the shorter cyclic rule, prove its length and primitivity, and identify its traversal and least period. [Kernel replay](kernel.txt) covers those seven replacements. The same generator with `--short` produces [17 further proofs](short-kernel.txt). The combined coverage at 174–191 is computational. The joint Lean theorem starts at 192.
+* [The second checker](rays.py) runs all 6,161 spellings directly with colours modulo their lengths and a separate coordinate implementation. It constructs the requested turn blocks, verifies the 812 turns and ending pose, and compares the two grids on every forward translate of each read site. If the shift is d and a site is q, the final colour at q+d must equal the initial colour at q. Beyond the largest projection on d in either finite grid, both colours vanish. The comparison propagates by induction since one period only updates the sites read and the domain is closed under adding d. A smaller eventual position lag would give a smaller cyclic turn period, excluded by the turn-word check.
+* [The seven generated proofs](prove.py) use the unwrapped replay, transfer it to the shorter cyclic rule, prove its length and primitivity, and identify its traversal and least period. [Kernel replay](kernel.txt) covers those seven replacements. The same generator with `--short` produces [49 further proofs](short-kernel.txt). The combined coverage at 170–191 is computational. The joint Lean theorem starts at 192.
 
 To reproduce both sets of modules in an empty scratch directory, set `ATLAS` to this checkout and `CORE` to the prepared `inputs/core/.lake/build/lib/lean` directory from the [pinned length-54 kit](https://github.com/lcww1/turmite-lean/tree/3bf9ef8bdfcd66e7cd3446fa6fec647aed75f240/studies/op02-campaign). Use Lean 4.34.1 and one worker.
 
@@ -114,6 +134,6 @@ In particular, if K has at most 31 departures, an excess requires a change at G.
 
 **At J and U.** Also consider the separate case of at most 31 departures and at most ten east arrivals at horizontal J. Require J to send N moves north. At vertical U = (0, −5) assume ten south arrivals, all east departures supplying J and a west count f in {8, 10, 12} as in the [inlet calculation](../../../../PERIOD732.md#can-another-count-occur). An excess requires N = 12, ten east arrivals and two west-facing rights at J, with no east-facing right. Hence J has 21–31 departures. At U the ten east departures balance the ten south arrivals, forcing equal right counts by heading. Among 18, 20 and 22 total departures only 22 uses an even number of rights. Thus f = 12 and U has one right of each heading.
 
-[Replaying the 118 alternative spellings](counts.py) gives nine north arrivals every time. Each has ten entries at both F and G, and nine visits to each of J and K. These spellings may overlap earlier histories and are not added to the 1,179,071-record census.
+[Replaying the 159 alternative spellings](counts.py) gives nine north arrivals every time. Each has ten entries at both F and G, and nine visits to each of J and K. These spellings may overlap earlier histories and are not added to the 1,179,071-record census.
 
 To replay the arithmetic independently, copy Approach.lean to an empty directory and run `lean -o Approach.olean Approach.lean` followed by `LEAN_PATH=. leanchecker --verbose Approach` with Lean 4.34.1.

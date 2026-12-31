@@ -182,13 +182,24 @@ class RegisterTests(unittest.TestCase):
         common = ROOT / "data/family-24/period-812/common"
         output = subprocess.check_output([sys.executable, "-B", str(common / "verify.py")],
                                          text=True)
-        for length in range(174, 192):
+        for length in range(170, 192):
             self.assertRegex(output, rf"{length} letters, [0-9]+ replacements, 280 primitive witnesses")
-        self.assertIn("173 letters, 10 replacements, 279 primitive witnesses", output)
+        for length, changed in [(170, 16), (171, 13), (172, 11), (173, 11)]:
+            self.assertIn(f"{length} letters, {changed} replacements, 280 primitive witnesses", output)
+        for length, clock in [(173, 61161), (172, 98847), (171, 87483), (170, 74067)]:
+            with (common / f"words{length}.csv").open() as f:
+                data = list(csv.DictReader(f))
+            self.assertEqual([int(r["order"]) for r in data], list(range(280)))
+            self.assertEqual(int(data[226]["time"]), clock)
+
         self.assertIn("178 letters, 8 replacements, 280 primitive witnesses", output)
         short = (common / "short-kernel.txt").read_text().splitlines()
         names = [f"Short178x{i:03d}" for i in (86, 136, 176, 186, 216, 226, 227)]
         names += [f"Short{m}x206" for m in range(173, 182)] + ["Short178x206Alt"]
+        names += [f"Short173x{i:03d}" for i in (86, 136, 146, 176, 186, 193, 216, 226, 227, 236)]
+        names += [f"Short{m}x{i:03d}" for m in (171, 172) for i in (206, 216, 226)]
+        names += [f"Short170x{i:03d}" for i in
+                  (13, 86, 96, 113, 116, 136, 146, 176, 186, 193, 206, 207, 216, 226, 227, 236)]
         self.assertCountEqual([line for line in short if line.startswith("replaying ")],
                               ["replaying " + name for name in names])
         for name in names:
@@ -196,6 +207,12 @@ class RegisterTests(unittest.TestCase):
         replay = (common / "kernel.txt").read_text().splitlines()
         self.assertEqual([line for line in replay if line.startswith("replaying ")],
                          [f"replaying Short182x{i:03d}" for i in (86, 176, 186, 206, 216, 226, 227)])
+
+    def test_three_level_retreat(self):
+        research = DATA / "research"
+        for script, output in [("seams.py", "seams.txt"), ("trips.py", "trips.csv")]:
+            result = subprocess.check_output([sys.executable, "-B", str(research / script)], text=True)
+            self.assertEqual(result, (research / output).read_text())
 
     def test_questions(self):
         problems = json.loads((DATA / "problems.json").read_text())

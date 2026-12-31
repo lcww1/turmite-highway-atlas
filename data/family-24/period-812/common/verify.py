@@ -61,19 +61,17 @@ def verify():
         else:
             extra[k] = r
     need(alternate == [(178, 206)], 'second phase of order 206')
-    need(min(m for m, _ in extra) == 173, 'shortest records')
+    need(min(m for m, _ in extra) == 170, 'shortest records')
     initial = [play(r['rule'], int(r['time']), r) for r in base]
     print('Replayed all 280 base entrances.')
     seen = set()
-    for length in range(173, 192):
+    for length in range(170, 192):
         export = io.StringIO()
         out = csv.writer(export, lineterminator="\n")
         out.writerow("order,a,b,c,rule,time,x,y,heading".split(','))
         count = 0
         words = set()
         for order, (row, rule, peak) in enumerate(zip(base, tab, initial)):
-            if (length, order) == (173, 226):
-                continue
             t = int(row['time'])
             s = rule['prefix']
             need(target.cycle(row['rule'], peak) == s and len(s) == peak, (order, 'base'))
@@ -105,10 +103,9 @@ def verify():
                     need((target.extend(start, length), clock, actual) == (w, t, phase),
                          (length, order, 'lookup'))
             words.add(w)
-        total = 279 if length == 173 else 280
-        need(len(words) == total, length)
-        print(f'{length} letters, {count} replacements, {total} primitive witnesses')
-        if length in {173, 174, 178, 182}:
+        need(len(words) == 280, length)
+        print(f'{length} letters, {count} replacements, 280 primitive witnesses')
+        if length in {170, 171, 172, 173, 174, 178, 182}:
             dest = HERE / f'words{length}.csv'
             if sys.argv[1:] == ['--export']:
                 dest.write_text(export.getvalue())

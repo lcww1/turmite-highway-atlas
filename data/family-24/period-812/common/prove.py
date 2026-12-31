@@ -15,8 +15,9 @@ def theorem(r, ref, prefix):
     if "rule" in r:
         w = r["rule"]
         ref = dict(ref, **r)
-        need(ref['heading'] == '1', 'eastward entrance')
-        ref.update(dx=2, dy=2)
+        need(ref['heading'] in ('1', '3'), 'horizontal entrance')
+        delta = 2 if ref['heading'] == '1' else -2
+        ref.update(dx=delta, dy=delta)
     else:
         w = prefix[:int(r["keep"])] + r["suffix"]
     t = int(r["time"])
@@ -41,8 +42,12 @@ def records(short):
     prior = rows(HERE / "replacements.csv")
     if not short:
         return [r for r in prior if r['length'] == '182']
-    return ([r for r in prior if r['length'] == '178'] +
-            [r for r in rows(HERE / 'shorter.csv') if r['order'] == '206'])
+    chosen = [r for r in prior if r['length'] == '178']
+    for r in rows(HERE / 'shorter.csv'):
+        m, i = int(r['length']), int(r['order'])
+        if m in (170, 173) or i == 206 or (m in (171, 172) and i in (216, 226)):
+            chosen.append(r)
+    return chosen
 
 
 def main():

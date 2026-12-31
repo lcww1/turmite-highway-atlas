@@ -92,7 +92,7 @@
     "reviewed": "2026-12-31",
     "progress": "18 lengths still need proofs below 65.",
     "scope": "Take n − 2 left turns, then R and L, for n ≥ 7. From blank, is 56n − 52 the least eventual translation period for every length from 7 through 64? Translation at that lag alone would be a weaker claim.",
-    "known": "At length 65 the least period is 5,132 (80n − 68). Lean proves the ordinary least period at 40 of the 58 lengths from 7 through 64. The latest proof, at 39, gives period 2,132 and displacement (2, −2) from move 6,222,103,544.\n\nThe 18 remaining lengths are 7, 8, 10, 16, 17, 18, 19, 22, 23, 25, 28, 34, 37, 40, 54, 57, 58 and 59. These belong to the 558 cases left in the full classification.\n\nFor length 54, Lean joins the first two segments from blank through 1,966,080 right turns. The last segment and strip pass from a supplied grid. Least period 2,972 from move 9,352,001,986 still depends on reaching that grid. The remaining block spans parts 002–174 and 170,065,920 right turns.",
+    "known": "At length 65 the least period is 5,132 (80n − 68). Lean proves the ordinary least period at 40 of the 58 lengths from 7 through 64. The latest proof, at 39, gives period 2,132 and displacement (2, −2) from move 6,222,103,544.\n\nThe 18 remaining lengths are 7, 8, 10, 16, 17, 18, 19, 22, 23, 25, 28, 34, 37, 40, 54, 57, 58 and 59. These belong to the 558 cases left in the full classification.\n\nFor length 54, Lean joins parts 000–006 from blank through 6,881,280 right turns. The last segment and strip pass from a supplied grid. Least period 2,972 from move 9,352,001,986 still depends on reaching that grid. The remaining block spans parts 007–174 and 165,150,720 right turns.",
     "resolve": "Complete the blank-start proofs and least-period arguments for those 18 lengths, or give a verified smaller exception. An entrance proved only for a prepared field leaves the blank approach open.",
     "sources": [
       {
@@ -124,8 +124,8 @@
         "href": "data/single-right/exceptions/pending.csv"
       },
       {
-        "label": "Length 54 through part 001",
-        "href": "https://github.com/lcww1/turmite-highway-atlas/blob/main/data/open-problems/research/After001.lean"
+        "label": "Length 54 through part 006",
+        "href": "https://github.com/lcww1/turmite-highway-atlas/blob/main/data/open-problems/research/Prefix54.lean"
       }
     ]
   },
@@ -135,11 +135,27 @@
     "question": "How short can the period-812 rules be?",
     "status": "Open",
     "reviewed": "2026-12-31",
-    "progress": "The common length lies between 72 and 174.",
+    "progress": "The common length lies between 72 and 170.",
     "scope": "Find the smallest common length M such that every one of the 280 orders in the reference-eleven family can be reached from blank by a primitive M-letter rule. Each order may use a different rule.",
-    "known": "All 280 orders now have primitive blank witnesses at every length from 174. Two independent checks cover 174–191 and the joint Lean theorem covers every length from 192. At 174, ten orders use alternative entrances. At 178, Lean checks all eight changed approaches, with two rules for order 206 entering in opposite phases after 82,125 and 90,347 moves.\n\nAt 173 we have 279 orders. Only order 226 is missing in this search. The lower bound remains 72 because 63 letters are fixed and eight more give at most 256 choices.",
-    "resolve": "Find the least working length M and exclude at least one order at every length from 72 to M − 1 across all compatible approaches. A primitive 173-letter witness for order 226 would lower the upper bound again.",
+    "known": "All 280 orders now have primitive blank witnesses at every length from 170. Two independent checks cover 170–191 and the joint Lean theorem covers every length from 192. Lean verifies all 16 changed entrances at 170 and all 11 at 173. Order 226 at 173 enters at (9,22) heading east after 61,161 moves.\n\nOrder 206 at 170 enters after 83,117 moves. The lower bound remains 72 because 63 letters are fixed and eight more give at most 256 choices.",
+    "resolve": "Find the least working length M and exclude at least one order at every length from 72 to M − 1 across all compatible approaches. The next shorter common length to test is 169.",
     "sources": [
+      {
+        "label": "All 280 words at length 170",
+        "href": "data/family-24/period-812/common/words170.csv"
+      },
+      {
+        "label": "All 280 words at length 171",
+        "href": "data/family-24/period-812/common/words171.csv"
+      },
+      {
+        "label": "All 280 words at length 172",
+        "href": "data/family-24/period-812/common/words172.csv"
+      },
+      {
+        "label": "All 280 words at length 173",
+        "href": "data/family-24/period-812/common/words173.csv"
+      },
       {
         "label": "All 280 words at length 174",
         "href": "data/family-24/period-812/common/words174.csv"
@@ -147,10 +163,6 @@
       {
         "label": "All 280 words at length 178",
         "href": "data/family-24/period-812/common/words178.csv"
-      },
-      {
-        "label": "279 words at length 173",
-        "href": "data/family-24/period-812/common/words173.csv"
       },
       {
         "label": "Shorter approaches and checks",
@@ -337,7 +349,7 @@
     "reviewed": "2026-12-31",
     "progress": "All 1,179,071 recorded approaches gave nine.",
     "scope": "At reference eleven use the short phase and stop at the final arrival at H before the 111-move approach. Assume a compatible blank word, only vertical headings at V = (1, −4), ten south-facing arrivals and ten or twelve westward departures there. Can the number N of north-facing arrivals be 12 or 14? Include the initial heading if the walk starts at V.",
-    "known": "Lean allows N = 9, 12 or 14. All 1,179,071 distinct approach records gave nine. Counting entries at G alone can miss a case with N = 12 and ten westward departures from V. The local inlet test accepts all 282 selected reference-eleven histories. The two prepared examples at eleven have twelve entries at G and still use 36 painted sites elsewhere.\n\nUnder the extra eastern flow and last-step conditions, N = 12 with ten exits to G, or N = 14, needs at least 33 departures at K. With at most 31 departures there, an excess must have N = 12 and twelve exits to G. The extra conditions matter. The 118 alternative spellings checked at lengths 173–191 all have nine north arrivals.",
+    "known": "Lean allows N = 9, 12 or 14. All 1,179,071 distinct approach records gave nine. Counting entries at G alone can miss a case with N = 12 and ten westward departures from V. The local inlet test accepts all 282 selected reference-eleven histories. The two prepared examples at eleven have twelve entries at G and still use 36 painted sites elsewhere.\n\nUnder the extra eastern flow and last-step conditions, N = 12 with ten exits to G, or N = 14, needs at least 33 departures at K. With at most 31 departures there, an excess must have N = 12 and twelve exits to G. The extra conditions matter. The 159 alternative spellings checked at lengths 170–191 all have nine north arrivals.",
     "resolve": "Give a blank witness satisfying the hypotheses and the larger count, or eliminate both larger counts for all such approaches. Preserve the frame, phase and stop condition.",
     "sources": [
       {
@@ -382,7 +394,7 @@
     "reviewed": "2026-12-31",
     "progress": "LLLRR settled. Eight roots remain open.",
     "scope": "From blank, do arbitrarily late first returns ending on a nonzero read reach arbitrarily large radii? Test LRL, LRR, LRLL, LRRR, their four doubles, and LLRRL, LLRRR, LRRLL and LRRRL. Age counts moves between consecutive visits to one cell. Radius is the largest absolute change in either coordinate from that cell during the trip. The base cell may vary.",
-    "known": "Twelve spellings representing eight roots remain open. For these walks, unbounded return radius, unbounded nonzero read age and absence of a highway are equivalent. For LLLRR, Miller’s theorem and its Lean reflection settle all three from any valid finite seed. A single late trip can exceed both thresholds with its base outside any prescribed finite set. Some fixed site also recurs.\n\nFor LLRRL, Lean bounds the number of home-face intervals that set radius records by a logarithmic function of time. A single interval can gain several levels. Both home-trip bounds hold in Lean through move 38,724,000. The finite studies reach 24 trillion moves for LLRRL and 48 trillion for LRRLL. An all-time logarithmic radius bound remains open for both.\n\nLRL and LRLLRL force radius at least seven in every 3,636,021 blank moves and in each fresh band of 16 columns. The shorter guarantees are five in 280 moves and six in 105,850. Lean alone forces radius at least four. The larger numerical bounds use external searches.\n\nFor LRL and its double, an eventual cap of seven on nonzero returns would force translation. Write P for the period and D for the largest absolute displacement component. Then P ≥ 82D. Every distant last entrance needs at least 16 active sites across six or more columns and five or more rows. A period advancing D columns needs at least 92D/13 useful replacements. At most 6D can last five or more entrances. At least 14D/13 must be used after only one to four entrances. Every adjacent pair of gaps must use a write lasting one or two entrances, even with varying stock. In fact L₁ + 2L₂ ≥ D, where Lₖ counts writes lasting k entrances. The total useful writes U satisfy 12U + 398D ≤ 11P for period P, allowing at most 42D at P = 82D.\n\nIf every entrance has exactly 16 active sites, at least 12 are used within two gaps. At least D/2 replacements must last one entrance and at least 59D/13 must last one or two combined. If also 13U = 92D, at least 31D/13 last exactly two. Lean verifies conditional counting results.\n\nFor LLRRL from blank, a paper argument gives four crossings from face radius m−1 to m−2 between the first visits to m and m+1 for m ≥ 2. Only the first descent necessarily follows a visit to m. A sufficient condition for logarithmic radius growth asks for 200 excursions reaching exactly height n above half that height before the first visit to n + 5, for every n ≥ 16. Existing data imply the test through n = 36. The general case remains open.",
+    "known": "Twelve spellings representing eight roots remain open. For these walks, unbounded return radius, unbounded nonzero read age and absence of a highway are equivalent. For LLLRR, Miller’s theorem and its Lean reflection settle all three from any valid finite seed. A single late trip can exceed both thresholds with its base outside any prescribed finite set. Some fixed site also recurs.\n\nFor LLRRL, Lean bounds the number of home-face intervals that set radius records by a logarithmic function of time. A single interval can gain several levels. Both home-trip bounds hold in Lean through move 38,724,000. The finite studies reach 24 trillion moves for LLRRL and 48 trillion for LRRLL. An all-time logarithmic radius bound remains open for both.\n\nLRL and LRLLRL force radius at least seven in every 3,636,021 blank moves and in each fresh band of 16 columns. The shorter guarantees are five in 280 moves and six in 105,850. Lean alone forces radius at least four. The larger numerical bounds use external searches.\n\nFor LRL and its double, an eventual cap of seven on nonzero returns would force translation. Write P for the period and D for the largest absolute displacement component. Then P ≥ 82D. Every distant last entrance needs at least 16 active sites across six or more columns and five or more rows. A period advancing D columns needs at least 92D/13 useful replacements. At most 6D can last five or more entrances. At least 14D/13 must be used after only one to four entrances. Every adjacent pair of gaps must use a write lasting one or two entrances, even with varying stock. In fact L₁ + 2L₂ ≥ D, where Lₖ counts writes lasting k entrances. The total useful writes U satisfy 12U + 398D ≤ 11P for period P, allowing at most 42D at P = 82D.\n\nIf every entrance has exactly 16 active sites, at least 12 are used within two gaps. At least D/2 replacements must last one entrance and at least 59D/13 must last one or two combined. If also 13U = 92D, at least 31D/13 last exactly two. Lean verifies conditional counting results.\n\nFor LLRRL from blank, a paper argument gives four crossings from face radius m−1 to m−2 between the first visits to m and m+1 for m ≥ 2. A computer-assisted argument also forces a retreat to m−3 for every m ≥ 3, both for face radius and for each signed coordinate. The guaranteed depth is still fixed. A sufficient condition for logarithmic radius growth asks for 200 excursions reaching exactly height n above half that height before the first visit to n + 5, for every n ≥ 16. Existing data imply the test through n = 36. The general case remains open.",
     "resolve": "For each root, prove unbounded first-return radii or give an eventual uniform bound. Exact repetitions inherit the head path. For LRL, can successive gaps meet all the replacement requirements with 16 to 56 active sites? Even a proof excluding a cap of seven would leave every larger cap to consider.",
     "sources": [
       {
@@ -556,6 +568,10 @@
       {
         "label": "Four inward crossings for LLRRL",
         "href": "https://github.com/lcww1/turmite-highway-atlas/blob/main/data/open-problems/research/rings.md"
+      },
+      {
+        "label": "Three-level retreat for LLRRL",
+        "href": "https://github.com/lcww1/turmite-highway-atlas/blob/main/data/open-problems/research/seams.md"
       }
     ]
   }
