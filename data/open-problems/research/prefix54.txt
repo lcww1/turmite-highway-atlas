@@ -4,6 +4,13 @@ TurmiteLean.Highways.SingleRight.Finite54.Part003 96ddea1431198634c65c41691b9db5
 TurmiteLean.Highways.SingleRight.Finite54.Part004 badd40568490f228edf16b7f126ecff05a5ca22e4285b22c5966495467f7c340 5646344e75c198664f0fd032afd27f11785f4a2964dad39ae5df186848d6406f
 TurmiteLean.Highways.SingleRight.Finite54.Part005 74045b7346bdd3dc9dbce26bb9d31c422b0cfaac3f9718a73d659cd95a98c4f8 c4f6f48e2c4199dda3a1b23791c78c2e4b0dba1ff849a0d9d7da55a4c9de901b
 TurmiteLean.Highways.SingleRight.Finite54.Part006 1bc70f7fb18e8a6be1b3dfe210c6284aeff5add3b0b523e39b63f8eac0b7bbf5 275d6f0e3ccc9e3be58259aaceb6d177823180fd07b3b95db107b6b718b07d06
+TurmiteLean.Highways.SingleRight.Finite54.Part007 b1459bbc3bf37b18a29c5de594344b0237b57a25c7f052e7e7ab52c2eff7f5ae df50017172d07f2e5dda88cb5aaaeedf46b192b2bae53a0b41b7fd00b68246eb
+TurmiteLean.Highways.SingleRight.Finite54.Part008 044bac94bd5a284d496350059474f039e958ea26ed41a1d870c7342a2a2c343f b5dfa7926ac2f7b92a8bcc6b4149a3cf3d3f7c2939286947a58e9698fb0162cd
+TurmiteLean.Highways.SingleRight.Finite54.Part009 67a15cd78763459bc0edb47ba0593bf22aa09419951e1c54183896d0dbde258a 73bd65b67087266391dc7254b8e06a105afa01e2b7e9ecaced94ff64777eea9a
+TurmiteLean.Highways.SingleRight.Finite54.Part010 7dea4c889aefd3c88eacfb9d4e1c7e99af5edfc56e4b0550304b467f8bbe509a 58d93d591de30339c0c3c9207338ebe734a3cb77c2917c01c69088e52926cb8c
+TurmiteLean.Highways.SingleRight.Finite54.Part011 e3c28432c8bba40f6c4fbb97a215304777ddf2993c27f64e548071dc6f5f2104 23aea227238d278a79b16fbf54b6d9fc883fe1a0da7bdc7edfda2807ccc59e19
+TurmiteLean.Highways.SingleRight.Finite54.Part012 00a36d7797e41d97211fb5fc15fb0f6af990a228745f568b3dcda15cda50098b abd5e9ef4255c4ed86967a62d1abb47495ecd6e573ac5d2e1cfec0f2fb01c306
+TurmiteLean.Highways.SingleRight.Finite54.Part013 21ce6b9154aa818500a68417e84b7218e90b97ba9936743f121ae4e2d529da2a d105833fdae2846a4b6cdbc3ee159f911e1b6c2f41922e96a60a14cedf65943b
 'TurmiteLean.Highways.SingleRight.Blank.Pilot54.fromBlank' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TurmiteLean.Highways.SingleRight.Blank.Pilot54.recordedOfMiddle' depends on axioms: [propext,
  Classical.choice,
@@ -15,11 +22,11 @@ TurmiteLean.Highways.SingleRight.Finite54.Part006 1bc70f7fb18e8a6be1b3dfe210c628
  Classical.choice,
  Quot.sound]
 replaying Middle54
-'TurmiteLean.Highways.SingleRight.Blank.Pilot54.through006' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TurmiteLean.Highways.SingleRight.Blank.Pilot54.middleAfter006' depends on axioms: [propext,
+'TurmiteLean.Highways.SingleRight.Blank.Pilot54.through013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Blank.Pilot54.middleAfter013' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-'TurmiteLean.Highways.SingleRight.Blank.Pilot54.leastAfter006' depends on axioms: [propext,
+'TurmiteLean.Highways.SingleRight.Blank.Pilot54.leastAfter013' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
 replaying Prefix54

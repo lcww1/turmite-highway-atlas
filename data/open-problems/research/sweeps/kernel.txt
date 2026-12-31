@@ -1,0 +1,12 @@
+'TurmiteLean.Highways.Velocity.plateaux_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Velocity.plateaux_iff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Velocity.plateaux_iff_memory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Velocity.opposite_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Velocity.bounded_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Velocity.height_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Velocity.box_passages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Velocity.stale_passages' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Windows
+replaying RecordGaps
+'TurmiteLean.Highways.Velocity.Sweeps.runs_force_plateaux' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Sweeps

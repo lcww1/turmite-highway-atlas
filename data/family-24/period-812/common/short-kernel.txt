@@ -47,6 +47,146 @@ Short178x227
 'Short178x227.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Short178x227.least' depends on axioms: [propext, Classical.choice, Quot.sound]
 replaying Short178x227
+Short166x013
+'Short166x013.length' depends on axioms: [propext, Quot.sound]
+'Short166x013.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x013.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x013.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x013.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x013
+Short166x086
+'Short166x086.length' depends on axioms: [propext, Quot.sound]
+'Short166x086.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x086.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x086.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x086.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x086
+Short166x096
+'Short166x096.length' depends on axioms: [propext, Quot.sound]
+'Short166x096.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x096.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x096.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x096.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x096
+Short166x113
+'Short166x113.length' depends on axioms: [propext, Quot.sound]
+'Short166x113.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x113.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x113.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x113.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x113
+Short166x116
+'Short166x116.length' depends on axioms: [propext, Quot.sound]
+'Short166x116.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x116.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x116.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x116.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x116
+Short166x133
+'Short166x133.length' depends on axioms: [propext, Quot.sound]
+'Short166x133.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x133.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x133.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x133.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x133
+Short166x135
+'Short166x135.length' depends on axioms: [propext, Quot.sound]
+'Short166x135.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x135.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x135.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x135.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x135
+Short166x136
+'Short166x136.length' depends on axioms: [propext, Quot.sound]
+'Short166x136.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x136.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x136.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x136.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x136
+Short166x146
+'Short166x146.length' depends on axioms: [propext, Quot.sound]
+'Short166x146.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x146.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x146.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x146.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x146
+Short166x175
+'Short166x175.length' depends on axioms: [propext, Quot.sound]
+'Short166x175.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x175.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x175.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x175.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x175
+Short166x176
+'Short166x176.length' depends on axioms: [propext, Quot.sound]
+'Short166x176.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x176.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x176.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x176.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x176
+Short166x186
+'Short166x186.length' depends on axioms: [propext, Quot.sound]
+'Short166x186.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x186.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x186.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x186.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x186
+Short166x193
+'Short166x193.length' depends on axioms: [propext, Quot.sound]
+'Short166x193.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x193.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x193.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x193.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x193
+Short166x196
+'Short166x196.length' depends on axioms: [propext, Quot.sound]
+'Short166x196.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x196.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x196.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x196.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x196
+Short166x206
+'Short166x206.length' depends on axioms: [propext, Quot.sound]
+'Short166x206.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x206.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x206.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x206.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x206
+Short166x207
+'Short166x207.length' depends on axioms: [propext, Quot.sound]
+'Short166x207.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x207.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x207.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x207.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x207
+Short166x216
+'Short166x216.length' depends on axioms: [propext, Quot.sound]
+'Short166x216.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x216.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x216.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x216.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x216
+Short166x226
+'Short166x226.length' depends on axioms: [propext, Quot.sound]
+'Short166x226.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x226.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x226.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x226.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x226
+Short166x227
+'Short166x227.length' depends on axioms: [propext, Quot.sound]
+'Short166x227.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x227.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x227.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x227.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x227
+Short166x236
+'Short166x236.length' depends on axioms: [propext, Quot.sound]
+'Short166x236.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x236.primitive' depends on axioms: [propext, Quot.sound]
+'Short166x236.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Short166x236.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Short166x236
 Short167x013
 'Short167x013.length' depends on axioms: [propext, Quot.sound]
 'Short167x013.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+Precommitted predictions from 400 to 12 billion moves for each word. Every chosen passage has the full prefix, repeated 16-byte block and final A. No intervening reads strictly inside the previous horizontal interval in the top two normalised rows. Fit through 100 million. Earlier event data through eight billion already known.
+Thu Dec 31 22:03:46 UTC 2026
+5879c4c73f23c8abe68cf0dfba02519e6bee2ef2fbd558d43acbf9761e91ccfe  sweep.cpp
+e8404315d8cd1024e108a694cb1f7a1f664d74a61be36a26d8afebcf683bc09b  prefix1.txt
+d3c9b91dcc561f1cce51e908a6852683c56d5cf714cf189f73f4cd800d3176c3  prefix2.txt

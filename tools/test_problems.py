@@ -184,18 +184,19 @@ class RegisterTests(unittest.TestCase):
         common = ROOT / "data/family-24/period-812/common"
         output = subprocess.check_output([sys.executable, "-B", str(common / "verify.py")],
                                          text=True)
-        for length in range(167, 192):
+        for length in range(166, 192):
             self.assertRegex(output, rf"{length} letters, [0-9]+ replacements, 280 primitive witnesses")
-        for length, changed in [(167, 19), (168, 18), (169, 17), (170, 16), (171, 13), (172, 11), (173, 11)]:
+        for length, changed in [(166, 20), (167, 19), (168, 18), (169, 17), (170, 16), (171, 13), (172, 11), (173, 11)]:
             self.assertIn(f"{length} letters, {changed} replacements, 280 primitive witnesses", output)
         for length, clock in [(173, 61161), (172, 98847), (171, 87483), (170, 74067), (169, 114673), (168, 74539),
-                              (167, 95061)]:
+                              (167, 95061), (166, 79865)]:
             with (common / f"words{length}.csv").open() as f:
                 data = list(csv.DictReader(f))
             self.assertEqual([int(r["order"]) for r in data], list(range(280)))
             self.assertEqual(int(data[226]["time"]), clock)
-            if length in (167, 168, 169):
-                clocks = {167: [82479, 62849, 95061, 64707],
+            if length in (166, 167, 168, 169):
+                clocks = {166: [123169, 95669, 79865, 47979],
+                          167: [82479, 62849, 95061, 64707],
                           168: [91285, 71689, 74539, 50439],
                           169: [59061, 82659, 114673, 56319]}
                 self.assertEqual([int(data[i]["time"]) for i in (96, 206, 226, 227)],
@@ -213,6 +214,8 @@ class RegisterTests(unittest.TestCase):
                   (13, 86, 96, 113, 116, 136, 146, 176, 186, 193, 206, 207, 216, 226, 227, 236)]
         names += [f"Short{m}x{i:03d}" for m in (167, 168, 169) for i in
                   (13, 86, 96, 113, 116, 136, 146, 176, 186, 193, 196, 206, 207, 216, 226, 227, 236)]
+        names += [f"Short166x{i:03d}" for i in
+                  (13, 86, 96, 113, 116, 133, 135, 136, 146, 175, 176, 186, 193, 196, 206, 207, 216, 226, 227, 236)]
         names.extend(["Short168x175", "Short167x175", "Short167x133"])
         self.assertCountEqual([line for line in short if line.startswith("replaying ")],
                               ["replaying " + name for name in names])
@@ -222,10 +225,19 @@ class RegisterTests(unittest.TestCase):
         self.assertEqual([line for line in replay if line.startswith("replaying ")],
                          [f"replaying Short182x{i:03d}" for i in (86, 176, 186, 206, 216, 226, 227)])
 
+    def test_sweep_units(self):
+        research = DATA / "research/sweeps"
+        result = subprocess.check_output([sys.executable, "-B", str(research / "transfer.py")], text=True)
+        self.assertEqual(len(result.splitlines()), 4)
+        log = (research / "kernel.txt").read_text()
+        self.assertNotIn("sorry", log)
+        for name in ("RecordGaps", "Windows", "Sweeps"):
+            self.assertIn("replaying " + name, log.splitlines())
+
     def test_three_level_retreat(self):
         research = DATA / "research"
         for script, output in [("seams.py", "seams.txt"), ("trips.py", "trips.csv"),
-                               ("two.py", "two.txt")]:
+                               ("two.py", "two.txt"), ("columns.py", "columns.csv")]:
             result = subprocess.check_output([sys.executable, "-B", str(research / script)], text=True)
             self.assertEqual(result, (research / output).read_text())
 

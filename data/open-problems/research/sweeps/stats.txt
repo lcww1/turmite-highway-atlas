@@ -1,0 +1,12 @@
+word 1 events 103304 overlap 5453
+last N E S W 11999501712 11999501651 21530 11999777141
+onset + period > 11999501651
+largest complete box plateau (moves, start, next record) 438211 8894314439 8894752651
+complete sweeps, first n, last n, start >= 8 billion 34029 400 34428 6291
+clean connectors 34028 last sweep (n,start,end,powers) 34428 11999501712 11999777141 17213
+word 2 events 97670 overlap 5166
+last N E S W 11999984082 11999789025 11999593392 11999593331
+onset + period > 11999593392
+largest complete box plateau (moves, start, next record) 1506090 5381238682 5382744773
+complete sweeps, first n, last n, start >= 8 billion 24089 400 24488 4492
+clean connectors 24088 last sweep (n,start,end,powers) 24488 11999593392 11999789025 12214

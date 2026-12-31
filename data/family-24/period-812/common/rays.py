@@ -74,7 +74,7 @@ def run():
                 print('Second 178-letter approach to order 206 passed')
             else:
                 short[m, i] = r
-    for m in range(167, 192):
+    for m in range(166, 192):
         witnesses = set()
         for i in range(280):
             r = base[i]

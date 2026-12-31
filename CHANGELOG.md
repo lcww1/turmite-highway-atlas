@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 31 December 2026 · A sufficient condition for the two 21-letter walks
+
+[Lean reduces OP-06](data/open-problems/research/sweeps/README.md) to a sufficient condition on two pieces in any order. Finite checks cover 12 billion moves per word. [LLRRL](data/open-problems/research/columns.md) needs at least 42m moves to reach face radius m ≥ 3 from blank. [All 280 orders](data/family-24/period-812/common/README.md) now occur at length 166. The [length-54 join](data/open-problems/research/README.md) reaches part 013. All eight questions remain open.
+
 ## 31 December 2026 · All 280 orders down to 167
 
 The [period-812 rules](data/family-24/period-812/common/README.md) cover 169, 168 and 167 letters, with 54 new individual Lean proofs. For LLRRL, [two exceptional trips](data/open-problems/research/two.md) are necessary between consecutive records, with a [four-level retreat](data/open-problems/research/four.md) in each signed direction. A [literal length-54 replay](data/open-problems/research/README.md#an-independent-check-of-all-175-grids) matched all 175 proposed input grids. All eight problems remain open.
