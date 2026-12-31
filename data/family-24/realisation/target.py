@@ -124,6 +124,17 @@ def lookup(n,d,length=None):
         if length==len(r["rule"]):s=r["rule"]
         elif length is not None and 0<length<B and not repeated(s[:length]) and cycle(s[:length],B)==s:
             s=s[:length]
+        # The lengths table describes the original histories. Alternate
+        # entrances need their own clocks when the word wraps before entry.
+        if n==11 and length is not None and length<threshold(s) and length in (178,181,*range(182,192)):
+            with (BASE.parent/f"{folder}/common/replacements.csv").open() as f:
+                alt=next((q for q in csv.DictReader(f)
+                          if int(q["order"])==index and int(q["length"])==length),None)
+            if alt:
+                w=s[:int(alt["keep"])]+alt["suffix"]
+                if len(w)!=length or repeated(w):
+                    raise ValueError("Invalid alternate witness")
+                return w,int(alt["time"]),tuple(int(r[z]) for z in "abc")
         return s,int(r["time"]),tuple(int(r[z]) for z in "abc")
     if n in DIRECT:
         folder=BASE.parent/("period-572" if n==8 or (n==6 and length==53) else "period-492")
@@ -220,6 +231,8 @@ if __name__=="__main__":
                          + (" Direct lengths include "+", ".join(map(str,direct_lengths(a.n,d)))+"." if (a.n in DIRECT or a.n in (10,11,12,13,14,15,16,17)) and a.search is None else ""))
         w=extend(s,threshold(s) if a.length is None else a.length)
         description="Direct witness." if a.length in direct_lengths(a.n,d) and a.search is None else f"Retained prefix {len(s)}."
+        if a.n==11 and a.length is not None and a.search is None and t!=lookup(11,d)[1]:
+            description="Alternate entrance."
         print(f"Length {len(w)}. {description} First split {first} at {t} moves. Least period {80*a.n-68}.")
         if a.output:
             with a.output.open("x") as out:

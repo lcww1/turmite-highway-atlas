@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 31 December 2026 · Shorter period-812 rules
+
+[All 280 orders](data/family-24/period-812/common/README.md) now have primitive blank witnesses at every length from 182. At 178 and 181 only order 206 remains missing in this search. The [register](OPEN_PROBLEMS.md) also links the [length-54 reduction and excursion tests](data/open-problems/research/README.md). All eight problems remain open.
+
 ## 31 December 2026 · One landing, two losses
 
 [Three moves around a unit square](https://lcww1.github.io/turmite-highway-atlas/joint-losses.html) explain how the last two of 32 extremes at move 33,554,432 disappear together. The [Lean study](https://github.com/lcww1/turmite-lean-interop/blob/e4ecd745061a27d77a3e2109c73243dba142e5d0/studies/atlas-cohort/RESULTS-SWITCH32.md) also bounds consecutive pairs, extends LLRRLLR to 50,331,648 and checks five frame exits for the period-172 pilot. The [311-path reader](https://lcww1.github.io/turmite-highway-atlas/paths311.html) adds 22 verified blank paths.

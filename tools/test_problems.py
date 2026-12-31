@@ -1,6 +1,8 @@
 """Check the historical register against the live evidence without any network access."""
 import csv
 import json
+import subprocess
+import sys
 import unittest
 from collections import Counter
 from itertools import product
@@ -175,6 +177,18 @@ class RegisterTests(unittest.TestCase):
                 if key=="stock16_at_floor_exact2_per_13_min":
                     self.assertIn("13U = 92D", claim["assumptions"])
                 self.assertEqual(row["period_factor_ge"],"66")
+
+    def test_period812_alternatives(self):
+        common = ROOT / "data/family-24/period-812/common"
+        output = subprocess.check_output([sys.executable, "-B", str(common / "verify.py")],
+                                         text=True)
+        for length in range(182, 192):
+            self.assertRegex(output, rf"{length} letters, [0-9]+ replacements, 280 primitive witnesses")
+        for length in (178, 181):
+            self.assertIn(f"{length} letters, 7 replacements, 279 primitive witnesses", output)
+        replay = (common / "kernel.txt").read_text().splitlines()
+        self.assertEqual([line for line in replay if line.startswith("replaying ")],
+                         [f"replaying Short182x{i:03d}" for i in (86, 176, 186, 206, 216, 226, 227)])
 
     def test_questions(self):
         problems = json.loads((DATA / "problems.json").read_text())
