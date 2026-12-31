@@ -227,7 +227,9 @@ def products():
         marker = "<!-- " + key + " -->"
         require(body.count(marker) == 1, key)
         body = body.replace(marker, value)
+    cut_rows = [{k: v for k, v in r.items() if k != "line"} for r in limits.values()]
     return {"data/open-problems/short-rules.csv": csv_text(FIELDS, rows),
+            "data/open-problems/return-bounds.csv": csv_text(list(cut_rows[0]), cut_rows),
             "open-problems.html": insert_controls(body),
             "OPEN_PROBLEMS.md": markdown(problems, rows, summary)}
 

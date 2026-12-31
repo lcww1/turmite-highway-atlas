@@ -184,6 +184,11 @@ class RegisterTests(unittest.TestCase):
         common = ROOT / "data/family-24/period-812/common"
         output = subprocess.check_output([sys.executable, "-B", str(common / "verify.py")],
                                          text=True)
+        self.assertIn("165 letters, 21 replacements, 279 primitive witnesses", output)
+        with (common / "partial165.csv").open() as f:
+            partial = {int(r["order"]): int(r["time"]) for r in csv.DictReader(f)}
+        self.assertEqual(set(partial), set(range(280)) - {226})
+        self.assertEqual([partial[i] for i in (96, 136, 206, 227)], [69239, 59207, 99275, 79095])
         for length in range(166, 192):
             self.assertRegex(output, rf"{length} letters, [0-9]+ replacements, 280 primitive witnesses")
         for length, changed in [(166, 20), (167, 19), (168, 18), (169, 17), (170, 16), (171, 13), (172, 11), (173, 11)]:
@@ -216,6 +221,8 @@ class RegisterTests(unittest.TestCase):
                   (13, 86, 96, 113, 116, 136, 146, 176, 186, 193, 196, 206, 207, 216, 226, 227, 236)]
         names += [f"Short166x{i:03d}" for i in
                   (13, 86, 96, 113, 116, 133, 135, 136, 146, 175, 176, 186, 193, 196, 206, 207, 216, 226, 227, 236)]
+        names += [f"Short165x{i:03d}" for i in
+                  (13, 46, 86, 96, 113, 116, 133, 135, 136, 146, 175, 176, 183, 186, 193, 196, 206, 207, 216, 227, 236)]
         names.extend(["Short168x175", "Short167x175", "Short167x133"])
         self.assertCountEqual([line for line in short if line.startswith("replaying ")],
                               ["replaying " + name for name in names])
@@ -233,6 +240,18 @@ class RegisterTests(unittest.TestCase):
         self.assertNotIn("sorry", log)
         for name in ("RecordGaps", "Windows", "Sweeps"):
             self.assertIn("replaying " + name, log.splitlines())
+
+    def test_first_exits_and_fresh_cuts(self):
+        research = DATA / "research"
+        for script, stamp in [("fresh.py", "coefficient 102 loss 301"),
+                              ("sweeps/cap.py", "both prepared counterexamples checked"),
+                              ("sweeps/handoff.py", "2 base release 2814373 checked")]:
+            output = subprocess.check_output([sys.executable, "-B", str(research / script)], text=True)
+            self.assertIn(stamp, output)
+        self.assertEqual(self.lookup["LLRRL"]["period_factor_ge"], "102")
+        log = (research / "sweeps/exits.txt").read_text()
+        self.assertNotIn("sorry", log)
+        self.assertIn("replaying Exits", log.splitlines())
 
     def test_three_level_retreat(self):
         research = DATA / "research"

@@ -1,0 +1,8 @@
+1 exits 35601 last row 36001 clock 13113807870
+last west record 13113366985 last east record 13113807809
+longest interval from release to exit 462621 35911
+sha256 23388984e3c5610e0888607fc4b614b3254fd905f61cff2d4a27259487bbeba3 w1.csv
+2 exits 25601 last row 26001 clock 13528817042
+last west record 13527984173 last east record 13528816981
+longest interval from release to exit 1506140 16402
+sha256 0951a3e9f0e98312b7847e67eff26e6d1cf05c8c23d335aaed7d9757429808d9 w2.csv

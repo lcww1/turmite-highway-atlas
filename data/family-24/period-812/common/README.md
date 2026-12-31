@@ -6,6 +6,12 @@
 
 Download all 280 rules at [166](words166.csv), [167](words167.csv), [168](words168.csv), [169](words169.csv), [170](words170.csv), [171](words171.csv), [172](words172.csv), [173](words173.csv), [174](words174.csv), [178](words178.csv) or [182](words182.csv) letters.
 
+## One remaining order at 165
+
+[279 verified witnesses](partial165.csv) cover all orders except 226. The 258 unchanged histories and 21 replacements passed the two replay checks below. The replacements have individual Lean proofs. At 165 letters [96](Short165x096.lean) enters at move 69,239, [136](Short165x136.lean) at 59,207, [206](Short165x206.lean) at 99,275 and [227](Short165x227.lean) at 79,095.
+
+To reproduce 136, take the first 150 letters of the [order 176 prefix](../lengths.csv), change letters 142 and 144 from R to L counting from one, then append `RLRLRLLRRLLLLLL`. Selected prefix, mutation and rotated-pose searches for 226 found no witness within their budgets. Other approaches remain open.
+
 ## The 166-letter witnesses
 
 At 166 letters, 260 original histories work and [20 entrances](shorter.csv) change. All 20 have individual Lean proofs, including the four orders highlighted below. For example, take the first 150 letters of order 236 in [the 167-letter table](words167.csv) and append `RLLLRRRLLLRLRLRL` to get order 206 at 166. The clocks identify certified entrances.
@@ -83,7 +89,7 @@ The [new table](shorter.csv) records complete words, actual splits, poses and cl
 
 The number of changed entrances at lengths 174 through 181 is respectively **10, 9, 8, 9, 8, 8, 8, 8**. Order 206 at 174 uses the first 158 letters of the old prefix for 226 followed by `LLLRLRRRRLRLLRLR`. It enters at (10,23) facing east after 101,539 moves. The phase and location need to travel with the rule.
 
-[Lean kernel replay](short-kernel.txt) now covers 123 individual proofs, including the seven other alternatives at 178 and the following ten approaches to order 206.
+[Lean kernel replay](short-kernel.txt) now covers 144 individual proofs, including the seven other alternatives at 178 and the following ten approaches to order 206.
 
 | Length | Entry after moves | Lean |
 |---:|---:|---|
@@ -133,8 +139,8 @@ python3 -B data/family-24/realisation/target.py 11 1 1 6 --length 167
 ```
 
 * [The first checker](verify.py) replays all 280 original paths and the alternatives from blank with unwrapped departure counts. It checks the full protected region against the required history, validates primitivity and checks the exported CSV files. The CSV headings 0–3 denote north, east, south, west. An entrance clock is sufficient. It need not be the earliest.
-* [The second checker](rays.py) runs all 7,281 spellings directly with colours modulo their lengths and a separate coordinate implementation. It constructs the requested turn blocks, verifies the 812 turns and ending pose, and compares the two grids on every forward translate of each read site. If the shift is d and a site is q, the final colour at q+d must equal the initial colour at q. Beyond the largest projection on d in either finite grid, both colours vanish. The comparison propagates by induction since one period only updates the sites read and the domain is closed under adding d. A smaller eventual position lag would give a smaller cyclic turn period, excluded by the turn-word check.
-* [The seven generated proofs](prove.py) use the unwrapped replay, transfer it to the shorter cyclic rule, prove its length and primitivity, and identify its traversal and least period. [Kernel replay](kernel.txt) covers those seven replacements. The same generator with `--short` produces [123 further proofs](short-kernel.txt). The combined coverage at 166–191 is computational. The joint Lean theorem starts at 192.
+* [The second checker](rays.py) runs all 7,560 spellings directly with colours modulo their lengths and a separate coordinate implementation. It constructs the requested turn blocks, verifies the 812 turns and ending pose, and compares the two grids on every forward translate of each read site. If the shift is d and a site is q, the final colour at q+d must equal the initial colour at q. Beyond the largest projection on d in either finite grid, both colours vanish. The comparison propagates by induction since one period only updates the sites read and the domain is closed under adding d. A smaller eventual position lag would give a smaller cyclic turn period, excluded by the turn-word check.
+* [The seven generated proofs](prove.py) use the unwrapped replay, transfer it to the shorter cyclic rule, prove its length and primitivity, and identify its traversal and least period. [Kernel replay](kernel.txt) covers those seven replacements. The same generator with `--short` produces [144 further proofs](short-kernel.txt). The combined coverage at 166–191 is computational. The joint Lean theorem starts at 192.
 
 To reproduce both sets of modules in an empty scratch directory, set `ATLAS` to this checkout and `CORE` to the prepared `inputs/core/.lake/build/lib/lean` directory from the [pinned length-54 kit](https://github.com/lcww1/turmite-lean/tree/3bf9ef8bdfcd66e7cd3446fa6fec647aed75f240/studies/op02-campaign). Use Lean 4.34.1 and one worker.
 
@@ -177,6 +183,6 @@ In particular, if K has at most 31 departures, an excess requires a change at G.
 
 **At J and U.** Also consider the separate case of at most 31 departures and at most ten east arrivals at horizontal J. Require J to send N moves north. At vertical U = (0, −5) assume ten south arrivals, all east departures supplying J and a west count f in {8, 10, 12} as in the [inlet calculation](../../../../PERIOD732.md#can-another-count-occur). An excess requires N = 12, ten east arrivals and two west-facing rights at J, with no east-facing right. Hence J has 21–31 departures. At U the ten east departures balance the ten south arrivals, forcing equal right counts by heading. Among 18, 20 and 22 total departures only 22 uses an even number of rights. Thus f = 12 and U has one right of each heading.
 
-[Replaying the 233 alternative spellings](counts.py) gives nine north arrivals every time. Each has ten entries at both F and G, and nine visits to each of J and K. These spellings may overlap earlier histories and are not added to the 1,179,071-record census.
+[Replaying the 254 alternative spellings](counts.py) gives nine north arrivals every time. Each has ten entries at both F and G, and nine visits to each of J and K. These spellings may overlap earlier histories and are not added to the 1,179,071-record census.
 
 To replay the arithmetic independently, copy Approach.lean to an empty directory and run `lean -o Approach.olean Approach.lean` followed by `LEAN_PATH=. leanchecker --verbose Approach` with Lean 4.34.1.

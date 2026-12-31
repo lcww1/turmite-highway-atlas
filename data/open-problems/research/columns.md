@@ -2,6 +2,8 @@
 
 [Open problems](../../../OPEN_PROBLEMS.md) · [Four levels](four.md) · [Finite replay](columns.py) · [Results](columns.csv)
 
+The [25-entry calculation](fresh.md) gives a stronger bound for m ≥ 4. The previous factor 86 also gave a finite-time bound with an additive constant. The independent column proof follows.
+
 **At the first visit to active-face radius m ≥ 3, at least 42m physical moves have elapsed.** This improves the previous 38m from blank. It applies even before any putative highway begins. For eventual translation specifically the [external period factor](../../sweep/excursions.csv) of 86 for LLRRL is stronger.
 
 ## Two adjacent sites

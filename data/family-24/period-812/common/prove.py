@@ -45,7 +45,7 @@ def records(short):
     chosen = [r for r in prior if r['length'] == '178']
     for r in rows(HERE / 'shorter.csv'):
         m, i = int(r['length']), int(r['order'])
-        if m in (166, 167, 168, 169, 170, 173) or i == 206 or (m in (171, 172) and i in (216, 226)):
+        if m in (165, 166, 167, 168, 169, 170, 173) or i == 206 or (m in (171, 172) and i in (216, 226)):
             chosen.append(r)
     return chosen
 

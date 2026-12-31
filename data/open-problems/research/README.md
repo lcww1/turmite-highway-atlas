@@ -2,7 +2,7 @@
 
 [Register](../../../OPEN_PROBLEMS.md) · [Shorter period-812 witnesses and northbound tests](../../family-24/period-812/common/README.md)
 
-See [the OP-06 sweep argument and Lean proofs](sweeps/README.md) and [the LLRRL column bound](columns.md).
+See [first exits](sweeps/exits.md), [boundary counts](sweeps/gates.md), [25 forced returns](fresh.md), [the OP-06 sweep argument and Lean proofs](sweeps/README.md) and [the LLRRL column bound](columns.md).
 
 The register still has eight open questions. The common length in OP-03 has a smaller upper bound. The work below separates verified finite calculations from hypotheses that would settle the other questions.
 
@@ -14,8 +14,8 @@ For 52 Ls followed by RL, the first and last segments and the final strip test p
 
 | Segments | Completed right turns | Status |
 |---|---:|---|
-| 000–013 | 13,762,560 | Replayed and joined from blank |
-| 014–174 | 158,269,440 | Still needed |
+| 000–018 | 18,677,760 | Replayed and joined from blank |
+| 019–174 | 153,354,240 | Still needed |
 | 175 | 158,464 | Replayed from the proposed input |
 | Total | 172,190,464 | Conditional |
 
@@ -23,22 +23,22 @@ The original theorem `Pilot54.leastOfMiddle` joins the ends and proves least per
 
 [Part 001 and the join](After001.lean) have now passed [kernel replay](after001.txt). The unconditional theorem `through001` reaches the named end grid from blank after 1,966,080 right turns. This checks the interface between 000 and 001. That intermediate reduction covered 173 outstanding segments. The final strip at 175 remains conditional on reaching its starting grid. The standalone run groups segments in batches of eight and checks each join separately. It can establish a result for 54 only after all required parts, joins and the whole-case proof pass.
 
-[The current prefix](Prefix54.lean) extends the verified join through part 013. Lean checked all 14 consecutive segments and the equality of adjacent grids. The theorem `through013` reaches the last of those grids from blank after 13,762,560 right turns. The theorem `leastAfter013` needs the remaining 158,269,440 right turns from this grid to the entry of 175. These counts refer to right turns, not total physical moves. The [record](prefix54.txt) lists source and object hashes for the added parts and the axiom and kernel checks on the join.
+[The current prefix](Prefix54.lean) extends the verified join through part 018. Lean checked all 19 consecutive segments and the equality of adjacent grids. The theorem `through018` reaches the last of those grids from blank after 18,677,760 right turns. The theorem `leastAfter018` needs the remaining 153,354,240 right turns from this grid to the entry of 175. These counts refer to right turns, not total physical moves. The [record](prefix54.txt) lists source and object hashes for the added parts and the axiom and kernel checks on the join.
 
 To reproduce, use the [pinned kit](https://github.com/lcww1/turmite-lean/tree/3bf9ef8bdfcd66e7cd3446fa6fec647aed75f240/studies/op02-campaign) through its check and prepare steps. In a fresh directory run the following with the two checkout roots and prepared work directory set to absolute paths.
 
 ```sh
 python3 -B "$ATLAS/data/open-problems/research/pilot.py" "$LEAN_REPO" "$WORK"
 python3 -B "$ATLAS/data/open-problems/research/advance54.py" "$LEAN_REPO" "$WORK" pilot
-python3 -B "$ATLAS/data/open-problems/research/prefix54.py" "$LEAN_REPO" "$WORK" pilot 13
-cmp join54-013/Prefix54.lean "$ATLAS/data/open-problems/research/Prefix54.lean"
+python3 -B "$ATLAS/data/open-problems/research/prefix54.py" "$LEAN_REPO" "$WORK" pilot 18
+cmp join54-018/Prefix54.lean "$ATLAS/data/open-problems/research/Prefix54.lean"
 ```
 
 These checks used the freshly built common modules. Of the 56 prepared imports, only Grouping.olean differed from the historical object register. Its source matched the kit. The prepared object had SHA-256 `6c9c758a82b0bcc499fe6897497280253b12a3f3b5671441b6ce75399f6d9979`, the registered object `a4b5d09e0aa175135779fe7a6f4e0c0704618c119e94bf88e44798f85a212a68`. No historical object was replaced. These checks do not qualify a machine, populate the production chain or replace the whole-case and joint checks.
 
 ### An independent check of all 175 grids
 
-A [literal C++ replay](grids54.cpp) starting at the origin facing north matched **all 175** proposed intermediate grids. The [table](grids54.csv) gives the physical move, number of right turns, head coordinates, heading and nonzero support at each boundary. The first fourteen parts end at move 753,078,228. The input to part 175 occurs at move 9,343,389,676 with the head at (78,−378) facing north. After 172,190,464 right turns and the final left turns, the walk reaches (−657,679) facing south at move 9,352,001,986. This last row is the proposed entrance, immediately before the next right turn.
+A [literal C++ replay](grids54.cpp) starting at the origin facing north matched **all 175** proposed intermediate grids. The [table](grids54.csv) gives the physical move, number of right turns, head coordinates, heading and nonzero support at each boundary. The first nineteen parts end at move 1,020,973,137. The input to part 175 occurs at move 9,343,389,676 with the head at (78,−378) facing north. After 172,190,464 right turns and the final left turns, the walk reaches (−657,679) facing south at move 9,352,001,986. This last row is the proposed entrance, immediately before the next right turn.
 
 The simulator updates one cell per move, turning right exactly on prior colour 52. It compares each input immediately after a multiple of 983,040 right turns, while keeping its own grid throughout. It decodes each 12-bit field by taking its exclusive OR with 52, then subtracting the result from 52 modulo 54. It compares every stored colour, the square's lower-left corner, heading, move count and row limits. Matching the total number of nonzero cells rules out omitted nonzero support. The simulator also checks that it stays inside the allocated field. The support count excludes visited cells that have returned to colour zero.
 

@@ -2,6 +2,8 @@
 
 [Open problems](../../../../OPEN_PROBLEMS.md) · [Earlier timing work](../README.md) · [Kernel replay](kernel.txt) · [Finite results](stats.txt)
 
+See the [first-exit reduction](exits.md) and the [four boundary counts](gates.md) for the latest return tests.
+
 **One sufficient condition for either word is arbitrarily long strings of just two pieces, in any order.** They can occur anywhere in the walk. The formal implication is [runs_force_plateaux](Sweeps.lean). The observed sweeps contain both pieces. Proving that their lengths are unbounded remains open.
 
 ## From old reads to velocity

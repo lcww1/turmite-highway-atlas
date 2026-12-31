@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 31 December 2026 · First exits and 25 forced returns
+
+[OP-06](data/open-problems/research/sweeps/exits.md) now has a first-exit test and 61,202 matched exits. For [LLRRL](data/open-problems/research/fresh.md) the first 25 entries across a fresh cut return and the period factor rises to 102. At length 165 [279 orders](data/family-24/period-812/common/partial165.csv) have witnesses. Order 226 remains. The [length-54 prefix](data/open-problems/research/README.md) joins parts 000–018. All eight problems remain open.
+
 ## 31 December 2026 · A sufficient condition for the two 21-letter walks
 
 [Lean reduces OP-06](data/open-problems/research/sweeps/README.md) to a sufficient condition on two pieces in any order. Finite checks cover 12 billion moves per word. [LLRRL](data/open-problems/research/columns.md) needs at least 42m moves to reach face radius m ≥ 3 from blank. [All 280 orders](data/family-24/period-812/common/README.md) now occur at length 166. The [length-54 join](data/open-problems/research/README.md) reaches part 013. All eight questions remain open.

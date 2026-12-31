@@ -4,6 +4,8 @@
 
 [Explore the grid](https://lcww1.github.io/turmite-highway-atlas/period812.html) · [Build a rule](https://lcww1.github.io/turmite-highway-atlas/realisation.html#target-11-2-4-6) · [All orders](data/family-24/period-812/orders.csv) · [Reproduce the results](#reproduction)
 
+**At 165 letters, [279 orders have witnesses](data/family-24/period-812/common/partial165.csv). Only order 226 remains.**
+
 **All 280 orders have primitive blank-start rules at every length from 166.** [Download the 166-letter words](data/family-24/period-812/common/words166.csv). Two [independent replay checks](data/family-24/period-812/common/README.md) cover lengths 166–191. The [joint Lean theorem](data/family-24/period-812/All812.lean) covers both starting phases from 192. This completes 714 orders for reference lengths five through eleven. The drawing is the same set of 24 edges. The new results concern blank reachability and traversal order. We make no priority claim for the individual long words.
 
 At reference length eleven, the first block has $0\le a\le6$, $0\le b\le7$ and $0\le c\le9$. The next block uses $(6-a,7-b,9-c)$. The order ID is the smaller of $80a+10b+c$ and its complement to 559. These 560 phases give 280 pairs. The two blocks translate the head by $(2,2)$ in the local frame and have combined least period 812. The reference length describes the family. The actual blank-start rules can be much longer.

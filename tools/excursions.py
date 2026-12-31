@@ -37,6 +37,14 @@ def bounds():
     if sha256((ROOT / FILE).read_bytes()).hexdigest() != "393c1f1ff0d6dbcc1c5774f549a3b0f1711c784e27fd94abf8304acabf9250cd":
         raise ValueError("Review the pinned excursion study")
     rows = read(FILE)
+    # Keep the pinned field study intact and apply the later atlas extension.
+    fresh = "data/open-problems/research/fresh.csv"
+    if sha256((ROOT / fresh).read_bytes()).hexdigest() != "886f87aacd270d9aa81a9a2c906cc4c85f3684a3b0a346a68777cccbf2c0a9e0":
+        raise ValueError("Review the LLRRL extension")
+    k = int(read(fresh)[-1]["k"])
+    for row in rows:
+        if row["rule"] == "LLRRL":
+            row.update(return_count=str(k), period_factor=str(4*k+2))
     for r in rows:
         assert 4 * int(r["return_count"]) + 2 == int(r["period_factor"])
     return {r["rule"]: dict(r, line=n) for n, r in enumerate(rows, 2)}
@@ -60,6 +68,13 @@ def add_excursions(c, words):
             if root != w:
                 c.cite(cid,"repetition","colour projection preserves paths and lifts nonzero root reads",
                        FILE,locator=r["line"],basis=root+"/"+key)
+                continue
+            if root == "LLRRL" and key == "period_factor":
+                folder = "data/open-problems/research/"
+                c.cite(cid,"derivation","25 returns across a fresh cut",folder+"fresh.md")
+                c.cite(cid,"exhaustive-search","connected components through entry 25",
+                       folder+"fresh.cpp",audit=folder+"fresh.csv",
+                       command="c++ -std=c++17 -O3 "+folder+"fresh.cpp -o fresh && ./fresh 25")
                 continue
             c.cite(cid,"derivation","bound from the indicated finite search",FILE,locator=r["line"])
             if root=="LRL" and key=="axis_span":
