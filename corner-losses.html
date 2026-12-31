@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fifty cells away · Turmite Highway Atlas</title>
+<meta name="description" content="One step can remove two extreme sites. Explore the 27 sites at move 25,165,824 and a simultaneous loss from 684 cells away.">
+<link rel="stylesheet" href="navigation.css">
+<style>
+:root{--ink:#102f37;--green:#08675b;--clay:#a13919;--line:#c3d2ce;--soft:#e8f3ef;--muted:#466065}
+*{box-sizing:border-box}body{margin:0;background:#fffefa;color:var(--ink);font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1060px,92%);margin:auto;padding-bottom:70px}main header,main nav,.line,.buttons{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+main header,.line{justify-content:space-between}main header{padding:22px 0;border-bottom:1px solid var(--ink)}
+a{color:var(--green);text-underline-offset:4px}main nav{font-size:.91rem;gap:20px}
+label,.eyebrow,th{font-weight:700;font-size:.75rem;letter-spacing:.11em;text-transform:uppercase;color:var(--green)}
+h1,h2,h3,p{margin:0}h1,h2,h3{font:normal clamp(2rem,4.1vw,3.1rem)/1.13 Georgia,serif;letter-spacing:-.02em}
+h1{font-size:clamp(2.6rem,6vw,4.7rem);margin:8px 0 15px}h2{font-size:2rem;margin-bottom:12px}h3{font-size:1.7rem}
+.intro{margin:30px 0 26px;max-width:850px}.intro p{font-size:clamp(1rem,1.75vw,1.2rem);max-width:69ch}
+code{font: .92em ui-monospace,monospace;overflow-wrap:anywhere}
+button,select{background:transparent;border:1px solid #829897;color:var(--ink);border-radius:6px;min-height:42px;padding:7px 13px;font:inherit;cursor:pointer}
+button[aria-pressed=true],tr[aria-current=true] button{background:var(--green);color:white;border-color:var(--green)}
+button:disabled{opacity:.44;cursor:default}button:hover:enabled:not([aria-pressed=true]){box-shadow:inset 0 0 0 1px var(--green)}
+button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b66912;outline-offset:3px}
+.grid{display:grid;grid-template-columns:1.05fr 1fr;gap:30px;align-items:start;border-top:1px solid var(--line);margin:18px 0;padding:21px 0 8px}
+figure{margin:0;min-width:0}svg{display:block;width:100%;overflow:visible}svg text{fill:var(--ink);font:16px system-ui,sans-serif}
+figcaption,.note{color:var(--muted);font-size:.9rem}.plot{background:#f3f7f3;border-radius:9px;margin-bottom:8px}
+#kind{color:var(--clay)}#heading{margin:6px 0 8px}#result{margin:8px 0 12px}#explain{margin:8px 0}
+.stat{display:grid;grid-template-columns:repeat(2,1fr);border-block:1px solid var(--line);gap:8px;padding:14px 0}
+.stat b{display:block;font-size:clamp(1.2rem,2.4vw,1.6rem);font-weight:600}.stat small{color:var(--muted)}
+#return{border-left:4px solid var(--green);padding:10px 15px;background:var(--soft);margin:15px 0}
+.step{border-block:1px solid var(--line);padding:17px 0}.step input{width:100%;accent-color:var(--green);height:24px;margin:6px 0}.step .note{font-size:.85rem}
+section{margin-top:30px}section p{max-width:80ch;margin:10px 0}
+.table{overflow:auto;max-height:480px;border-bottom:1px solid var(--line);margin-top:15px}
+table{border-collapse:collapse;width:100%;font-size:.91rem;white-space:nowrap;text-align:left}
+th,td{border-bottom:1px solid var(--line);padding:8px}th{position:sticky;top:0;background:#ecf1ee;font-size:.69rem}
+tr[aria-current=true]{background:var(--soft)}td button{padding:5px 8px;min-height:34px}.away{color:var(--clay);font-weight:650}
+details{border-block:1px solid var(--line);margin:22px 0;padding:15px 0}summary{font-weight:650;cursor:pointer}
+@media(max-width:750px){.grid{grid-template-columns:1fr;gap:18px}.grid figure{max-width:475px;margin:auto}.buttons{gap:6px}button,select{font-size:.93rem;padding:8px}.intro{margin:20px 0}main header{gap:7px;padding:16px 0}main nav{gap:14px}h2{font-size:1.75rem}}
+</style>
+</head>
+<body><!-- mast --><a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="open-problems.html">Open problems</a><a href="studies.html" aria-current="page">Studies</a><a href="guide.html">Guide</a></nav></div></header><!-- /mast -->
+<main id="main">
+<header><div class="eyebrow">TurmiteLean &nbsp; / &nbsp; Corner geometry</div>
+<nav><a href="extreme-visits.html">Earlier 22 sites</a><a href="paths289.html">289 paths</a><a href="losses27.csv" download>Download CSV ↓</a></nav></header>
+<div class="intro"><div class="eyebrow">LLLRLLRRLLLLRRR &nbsp; · &nbsp; from blank</div>
+<h1>Fifty cells away</h1>
+<p>At move 25,165,824 there are 27 extreme sites. Of the 25 with three earlier departures, 24 lose their place as the ant leaves them again. The exception is (446, 395). It loses when the ant crosses its column, almost two million moves before the ant returns. <a href="#pair">Two losses at once ↓</a></p></div>
+<div class="buttons" id="picks" aria-label="Compare losses">
+<button data-t="27235247">50 cells south</button><button data-t="26110581">46 cells south</button>
+<button data-t="26093838">One cell west</button><button data-t="29136120">Final departure</button>
+</div>
+<div class="grid" id="detail">
+<figure><svg class="plot" id="plot" viewBox="0 0 470 330" role="img" aria-label="Step diagram"></svg>
+<figcaption>North is up. The circle marks the site, the arrow shows the ant’s single step and the diamond shows the landing. Shading marks the directions that can displace the site. Diagram is schematic.</figcaption></figure>
+<div aria-live="polite" aria-atomic="true"><div id="kind" class="eyebrow"></div><h2 id="heading"></h2>
+<div class="stat"><div><small>Last extreme at</small><b id="before"></b></div><div><small>First lost at</small><b id="loss"></b></div></div>
+<p id="explain"></p><div id="return"></div><p id="result" class="note"></p></div>
+</div>
+<div class="step">
+<div class="line"><label for="slider" id="step"></label><div class="buttons"><button id="prev">← Earlier</button><button id="next">Later →</button></div></div>
+<input type="range" id="slider" min="0" max="26" step="1" aria-label="Loss in chronological order">
+<div class="line note"><span>First &nbsp; 26,088,385</span><span>Last &nbsp; 29,136,120</span></div></div>
+<section><h2>Which sites survive?</h2>
+<p>A site is extreme for a corner while no <em>other</em> reached site lies at least as far in both directions. One coordinate may tie. A new landing counts immediately. Once a site loses in that order, the landing remains in its history forever.</p>
+<div class="line"><div><label for="filter">Show &nbsp;</label><select id="filter">
+<option value="all">All 27 sites</option><option value="remote">Displaced from elsewhere</option><option value="local">Departure at the site</option><option>NE</option><option>NW</option><option>SW</option><option>SE</option></select></div><span id="found" class="note"></span></div>
+<div class="table" tabindex="0" aria-label="Losses from the checkpoint">
+<table><thead><tr><th>Move</th><th>Order</th><th>Site</th><th>Count</th><th>Last step</th><th>Where</th></tr></thead><tbody id="events"></tbody></table></div>
+<p class="note">Count means departures strictly before the checkpoint. Choose any move to inspect it. The slider always covers the full chronology.</p></section>
+<section id="pair"><div class="eyebrow">Earlier in the same blank walk</div>
+<h2>One new site replaces two</h2>
+<p>At move 14,019,719 the ant steps east to (354, −355). This single landing removes exactly two sites from the southeast frontier. It ties the departure site’s row and the other site’s column. The vertical gap is 684 cells.</p>
+<div class="grid"><figure>
+<svg class="plot" viewBox="0 0 470 324" role="img" aria-label="At x equals 354 the new landing lies 684 cells south of the other displaced site.">
+<defs><marker id="otherTip" markerWidth="5" markerHeight="5" refX="4.7" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#a13919"/></marker></defs>
+<rect x="268" y="248" width="202" height="76" fill="#d3e9e1"/>
+<path d="M268 58V248" stroke-dasharray="8 6" stroke="#08675b" stroke-width="2.3"/>
+<path d="M147 248H251" marker-end="url(#otherTip)" stroke="#a13919" stroke-width="4"/>
+<g fill="#08675b"><circle cx="134" cy="248" r="13"/><circle cx="268" cy="58" r="13"/></g>
+<path fill="#a13919" d="M268 235l13 13-13 13-13-13z"/>
+<g text-anchor="middle"><text x="268" y="28">(354, 329)</text><text x="134" y="287">(353, −355)</text><text x="311" y="287">(354, −355)</text>
+<text x="199" y="230">1 step</text><text x="333" y="157">684 cells</text></g></svg>
+<figcaption>The two green sites are lost simultaneously. The new landing, in red, had never been reached. Distances are labelled, with the vertical scale compressed.</figcaption>
+</figure><div><h3>How many can disappear?</h3>
+<p><strong>Two is the limit across all four corners together.</strong> On this eastward step the departure point protects both western fronts. The site 684 cells north of the landing protects the northeast front. Only the southeast changes. Losing two sites and gaining the landing reduces its size by one. Any two losses there away from the departure point would have to be in the same column, and one would already have displaced the other.</p>
+<p>In two further Lean checks, a one-departure site loses from 684 cells away and a two-departure site from 686. The proofs establish each event. A wider numerical search suggests these are the largest such distances through move 62,357,192.</p>
+<p><strong>After the first move, at most one corner can lose any sites per step.</strong> If only the departure site is lost, consider an eastward step. The ant entered from the north or south, so that earlier site already rules out one eastern corner. The same argument works in all directions.</p>
+<p class="note">See <code>Sweep27.AllOrders</code> and the library theorems <code>Extreme.unchanged</code>, <code>Extreme.unique_order</code> and <code>two_losses</code>.</p></div></div></section>
+<section><h2>What this proves about the switch</h2>
+<p>All 27 sites have lost their original place by 29,136,120, and the last one is still extreme one move earlier. Other sites have replaced them. The later switch between northeast and southwest failures remains conditional. A further 32,451,336 moves separate this endpoint from the verified approach at 61,587,456.</p>
+<details><summary>How to check these claims in Lean</summary>
+<p>In <code>studies/atlas-cohort</code>, run <code>lake build Sweep27</code>. In the namespace <code>AtlasFrontier.SwitchGuard.Losses</code>, <code>complete</code> identifies the full list, <code>correct</code> verifies every first loss and <code>sharp</code> gives the final threshold. The histories are in <code>remote</code> and <code>other</code>.</p>
+<p>For a loss caused elsewhere, the head has to enter the site’s row or column. At an even landing it crosses the row. At an odd landing it crosses the column. See <code>TurmiteInterop.Itinerary.Corner.Extreme.parity</code>.</p></details></section>
+<script>
+const data=[["NE",454,444,3,26088385,454,444,455,444],["NE",300,458,3,26089369,300,458,301,458],["NE",296,504,3,26089669,296,504,297,504],["NE",64,538,3,26091249,64,538,65,538],["NE",60,560,3,26091389,60,560,61,560],["NW",-227,560,3,26093254,-227,560,-227,561],["NW",-246,521,1,26093838,-247,520,-247,521],["NW",-337,520,3,26094370,-337,520,-337,521],["NW",-431,472,3,26095382,-431,472,-431,473],["NW",-437,458,3,26095526,-437,458,-437,459],["NW",-443,444,3,26095638,-443,444,-443,445],["NW",-445,194,3,26097158,-445,194,-445,195],["SW",-445,-101,3,26098879,-445,-101,-446,-101],["SW",-427,-207,3,26099663,-427,-207,-428,-207],["SW",-417,-421,3,26101015,-417,-421,-418,-421],["SE",420,-421,3,26106028,420,-421,420,-422],["SE",422,265,3,26110164,422,265,422,264],["SE",424,267,3,26110180,424,267,424,266],["SE",426,269,3,26110196,426,269,426,268],["SE",428,279,3,26110260,428,279,428,278],["SE",442,349,3,26110580,442,349,442,348],["SE",443,394,2,26110581,442,348,443,348],["SE",446,395,3,27235247,445,345,446,345],["SE",448,399,3,29136052,448,399,448,398],["SE",450,403,3,29136088,450,403,450,402],["SE",452,405,3,29136104,452,405,452,404],["SE",454,407,3,29136120,454,407,454,406]];
+const $=s=>document.getElementById(s),num=n=>n.toLocaleString('en-US'),pt=(x,y)=>'('+x+', '+y+')';
+const detail={NW:'Northwest',SW:'Southwest',NE:'Northeast',SE:'Southeast'};
+const local=r=>r[1]===r[5]&&r[2]===r[6];
+let current=22;
+const choices=[...$('picks').children];
+function diagram(r){
+ const [c,x,y,k,t,u,v,a,b]=r,here=local(r),sx=c[1]==='E'?1:-1,sy=c[0]==='N'?-1:1;
+ const col=a===x,dist=Math.abs(a-x)+Math.abs(b-y);
+ const dx=Math.sign(a-x),dy=Math.sign(y-b);
+ const X=col?265:235-dx*104,Y=col?165-dy*95:145;
+ const A=X+dx*208,B=Y+dy*190,U=here?X:A-(a-u)*85,V=here?Y:B+(b-v)*80;
+ const w=sx>0?470-X:X,h=sy>0?330-Y:Y;
+ const label=(x,y,s,anchor='middle')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'">'+s+'</text>';
+ const dash=(x,y,a,b)=>'<path d="M'+x+' '+y+' L'+a+' '+b+'" stroke="#8aa8a1" stroke-width="1.5" stroke-dasharray="4 5"/>';
+ const L=Math.hypot(A-U,B-V),ex=(A-U)/L,ey=(B-V)/L;
+ let svg='<defs><marker id="tip" markerWidth="5" markerHeight="5" refX="4.7" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#a13919"/></marker></defs>'+
+  '<rect x="'+(sx>0?X:0)+'" y="'+(sy>0?Y:0)+'" width="'+w+'" height="'+h+'" fill="#d3e9e1"/>'+
+  dash(X,0,X,330)+dash(0,Y,470,Y);
+ if(!here)svg+='<path d="M'+X+' '+Y+' L'+A+' '+B+'" stroke="#08675b" stroke-width="2.3" stroke-dasharray="7 6"/>';
+ svg+='<path d="M'+U+' '+V+' L'+(A-17*ex)+' '+(B-17*ey)+'" stroke="#a13919" stroke-width="4" marker-end="url(#tip)"/>'+
+  '<circle cx="'+X+'" cy="'+Y+'" r="13" fill="#08675b" stroke="white" stroke-width="2"/>'+
+  '<path transform="translate('+A+' '+B+')" d="M0 -13L13 0L0 13L-13 0Z" fill="#a13919" stroke="white" stroke-width="2"/>';
+ if(col){
+  svg+=label(X,Y-26*dy+5,pt(x,y))+label(A,B+36*dy+5,pt(a,b));
+  svg+=label(X+24,171,dist+(dist===1?' cell':' cells'),'start');
+  if(!here)svg+=label(U-15,V+5,pt(u,v),'end');
+ }else{
+  svg+=label(X,Y-26,pt(x,y))+label(A,B-26,pt(a,b))+label(235,B+35,'1 cell');
+  if(!here)svg+=label(U,V+33,pt(u,v));
+ }
+ if(!here)svg+='<circle cx="'+U+'" cy="'+V+'" r="6" fill="#a13919"/>';
+ $('plot').innerHTML=svg;
+ $('plot').setAttribute('aria-label','Loss at '+pt(x,y)+' on the step from '+pt(u,v)+' to '+pt(a,b)+'.');
+}
+function list(){
+ const f=$('filter').value;
+ const items=data.map((r,i)=>{
+  const [c,x,y,k,t,u,v,a,b]=r;
+  if(f!=='all'&&c!==f&&f!==(local(r)?'local':'remote'))return '';
+  return '<tr aria-current="'+(i===current)+'"><td><button data-i="'+i+'">'+num(t)+'</button></td><td>'+c+'</td><td>'+pt(x,y)+'</td><td>'+k+'</td><td>'+pt(u,v)+' → '+pt(a,b)+'</td><td>'+(local(r)?'At site':'<span class="away">Elsewhere</span>')+'</td></tr>';
+ }).filter(Boolean);
+ $('events').innerHTML=items.join('');$('found').textContent=items.length+' of 27 sites';
+}
+function show(i){
+ current=i;
+ const r=data[i],[c,x,y,k,t,u,v,a,b]=r;
+ for(const e of choices)e.setAttribute('aria-pressed',+e.dataset.t===t);
+ $('kind').textContent=detail[c]+' · '+(local(r)?'Departure at the site':'Displaced from elsewhere');
+ $('heading').textContent=pt(x,y)+' after '+k+(k===1?' departure':' departures');
+ $('before').textContent=num(t-1);$('loss').textContent=num(t);
+ const tie=a===x?'column '+x:'row '+y,dist=Math.abs(x-a)+Math.abs(y-b),side=a===x?(b<y?'south':'north'):(a<x?'west':'east');
+ $('explain').textContent='From '+pt(u,v)+' the ant steps to '+pt(a,b)+'. The landing shares '+tie+' and lies '+dist+(dist===1?' cell ':' cells ')+side+' of the site.';
+ const back=t===27235247?29136043:t===26110581?26110849:null;
+ $('return').textContent=local(r)?'The ant reaches this site on move '+num(t-1)+' for its fourth visit. Its next step removes the site from the '+detail[c].toLowerCase()+' frontier.':back?'The ant next reaches the site at '+num(back)+', exactly '+num(back-t)+' moves after displacement. Earlier visits occurred at '+(k===3?'24,792,491, 24,792,495 and 24,792,499.':'24,792,481 and 24,792,485.'):'The only visit through move 29,136,042 was at 24,797,647. The site loses its place without a second visit.';
+ $('result').textContent=i===25?'One original site still holds its place after this step.':(26-i)+' of the 27 original sites still hold their place after this step.';
+ $('step').textContent='Loss '+(i+1)+' of 27';$('slider').value=i;
+ $('slider').setAttribute('aria-valuetext','Loss '+(i+1)+' at move '+num(t));
+ $('prev').disabled=i===0;$('next').disabled=i===26;
+ diagram(r);list();
+}
+$('slider').oninput=e=>show(+e.target.value);
+$('prev').onclick=()=>show(current-1);$('next').onclick=()=>show(current+1);
+$('filter').onchange=list;
+$('events').onclick=e=>{if(e.target.dataset.i!==undefined){show(+e.target.dataset.i);$('detail').scrollIntoView();$('slider').focus({preventScroll:true})}};
+for(const b of choices)b.onclick=()=>show(data.findIndex(r=>r[4]===+b.dataset.t));
+show(data.findIndex(r=>r[4]===27235247));
+</script>
+<p><a href="https://github.com/lcww1/turmite-lean-interop/blob/2feb4176956f057fbb480cb00586023c5d1faefd/studies/atlas-cohort/RESULTS-SWITCH24.md">Short research note</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/2feb4176956f057fbb480cb00586023c5d1faefd/docs/CornerLoss.md">General bound</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/2feb4176956f057fbb480cb00586023c5d1faefd/studies/atlas-cohort/Sweep27.lean">The 27 losses in Lean</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/2feb4176956f057fbb480cb00586023c5d1faefd/studies/atlas-cohort/REVIEW-SWITCH24.md">Credit and verification</a></p></main>
+<!-- foot --><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer><!-- /foot --></body></html>

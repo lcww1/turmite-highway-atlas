@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 31 December 2026 · Fifty cells away
+
+[One step replaces two sites](https://lcww1.github.io/turmite-highway-atlas/corner-losses.html) in the blank walk of LLLRLLRRLLLLRRR. At 25,165,824 moves the four frontiers have 27 distinct sites. By 29,136,120 every one has lost its place. The [Lean proofs](https://github.com/lcww1/turmite-lean-interop/blob/2feb4176956f057fbb480cb00586023c5d1faefd/studies/atlas-cohort/RESULTS-SWITCH24.md) leave the later switch conditional. The [path explorer](https://lcww1.github.io/turmite-highway-atlas/paths289.html) adds 25 blank paths, including a case with 1,296 choices of initial phases per six columns.
+
 ## 31 December 2026 · Twice around a square
 
 [Inspect the 22 extremes](https://lcww1.github.io/turmite-highway-atlas/extreme-visits.html) of a path at 16,777,216 moves and the precise order in which they lose their places. The later corner switch remains conditional. [Compare 264 primitive paths](https://lcww1.github.io/turmite-highway-atlas/paths264.html) including one with 50 passing starts followed by 272 failures at every lag. [Lean proofs and credit](https://github.com/lcww1/turmite-lean-interop/blob/7f10454cf472902373eca4368fd842b17dacab5b/studies/atlas-cohort/RESULTS-SWITCH16.md).
