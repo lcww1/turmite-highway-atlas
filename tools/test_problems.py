@@ -86,6 +86,20 @@ class RegisterTests(unittest.TestCase):
         for other in ("LLRRL", "LLRRR", "LRRLL", "LRRRL"):
             self.assertEqual(self.lookup[other]["current_status"], "finite")
 
+    def test_phase_observations_are_separate_from_period_scans(self):
+        stops = {"LLLRR": 2**38, "LLRRL": 24_000_000_000_000, "LRRLL": 48_000_000_000_000}
+        rows = read(DATA / "phase-runs.csv")
+        self.assertEqual({r["rule"]: int(r["moves"]) for r in rows}, stops)
+        for r in rows:
+            row = self.lookup[r["rule"]]
+            self.assertRegex(r["source"], r"^https://github\.com/lcww1/turmite-lean/blob/[a-f0-9]{40}/")
+            self.assertEqual(row["followup_file"], "data/open-problems/phase-runs.csv")
+            self.assertEqual(int(row["followup_moves"]), stops[r["rule"]])
+            self.assertEqual(int(row["scan_clock"]), 2**34 + 128)
+            self.assertEqual(int(row["onset_plus_period_gt"]), 2**34)
+        for mirror in ("LLRRR", "LRRRL"):
+            self.assertNotEqual(self.lookup[mirror]["followup_file"], "data/open-problems/phase-runs.csv")
+
     def test_scan_transfer(self):
         rows = [r for r in self.words if r["scan_claim_id"]]
         self.assertEqual(len(rows), 13)
@@ -164,10 +178,12 @@ class RegisterTests(unittest.TestCase):
 
     def test_questions(self):
         problems = json.loads((DATA / "problems.json").read_text())
-        self.assertTrue(all(p["sources"] and p["known"] and p["scope"] and p["resolve"] for p in problems))
+        self.assertTrue(all(p["sources"] and p["progress"] and p["known"] and p["scope"] and p["resolve"] for p in problems))
         questions = {p["id"]: p for p in problems}
         self.assertEqual(len(questions), len(problems))
-        self.assertEqual(len(read("data/single-right/exceptions/pending-low.csv")), 18)
+        low = sorted(int(r["n"]) for r in read("data/single-right/exceptions/pending-low.csv"))
+        self.assertEqual(len(low), 18)
+        self.assertIn(", ".join(map(str, low[:-1])) + " and " + str(low[-1]), questions["OP-02"]["known"])
         self.assertEqual(len(read("data/single-right/exceptions/pending.csv")), 558)
         for word in {r["word"] for r in read("data/sweep/decisions/timings.csv")}:
             self.assertIn(word, questions["OP-06"]["scope"])

@@ -50,8 +50,8 @@ def short_rules():
     sweep = index([dict(r, line=i) for i, r in enumerate(read(DATA / "field-sweep.csv"), 2)])
     require(set(sweep) == {primitive(w) for w in baseline}, "Field sweep must cover the primitive words")
     follow = {}
-    for file in ("observations", "follow-up", "replication"):
-        path = f"data/sweep/{file}.csv"
+    for path in ("data/sweep/observations.csv", "data/sweep/follow-up.csv",
+                 "data/sweep/replication.csv", "data/open-problems/phase-runs.csv"):
         for i, r in enumerate(read(path), 2):
             w = r["rule"]
             if w in original and int(r["moves"]) > int(follow.get(w, {}).get("moves", 0)):
@@ -99,11 +99,12 @@ def short_rules():
 
 
 def section(p):
+    known = "</p>\n<p>".join(escape(paragraph) for paragraph in p["known"].split("\n\n"))
     sources = " · ".join(f'<a href="{escape(s["href"])}">{escape(s["label"])}</a>' for s in p["sources"])
     return f'''<details class="question" id="{p['id']}">
 <summary><span class="number">{p['id']}</span><span>{escape(p['question'])}</span></summary>
 <div><p class="meta">{escape(p['topic'])} · {escape(p['status'])} · Reviewed {p['reviewed']} · <a href="#{p['id']}">Permalink</a></p>
-<p>{escape(p['scope'])}</p><p><strong>What is known.</strong> {escape(p['known'])}</p>
+<p>{escape(p['scope'])}</p><p><strong>What is known.</strong> {known}</p>
 <p><strong>What would settle it.</strong> {escape(p['resolve'])}</p><p>{sources}</p></div></details>'''
 
 
@@ -148,15 +149,23 @@ def chart(counts):
 
 def markdown(problems, rows, summary):
     def source_url(href):
-        return SITE+"open-problems.html"+href if href.startswith("#") else href
+        if href.startswith("#"):
+            return SITE + "open-problems.html" + href
+        if href.partition("#")[0].endswith(".html") and "://" not in href:
+            return SITE + href
+        return href
 
     lines = ["# Open problems", "", f"[Interactive register]({SITE}open-problems.html) · "
              "[Short-rule CSV](data/open-problems/short-rules.csv) · "
              f"[Onset calculator]({SITE}open-problems.html#short-bounds) · "
              "[Questions and references](data/open-problems/problems.json) · "
              "[Data and update policy](data/open-problems/)", "",
-             summary, "", "These questions are open in the cited research at the dates shown. "
-             "A finite observation describes a particular run.", ""]
+             summary, "", "Status reflects the cited research at each review date. "
+             "A finite observation describes a particular run.", "",
+             "| Problem | Question | Progress |", "|---|---|---|"]
+    for p in problems:
+        lines.append(f"| [{p['id']}]({SITE}open-problems.html#{p['id']}) | {p['question']} | {p['progress']} |")
+    lines.append("")
     for p in problems:
         lines.extend([f"## {p['id']} · {p['question']}", "",
                       f"**{p['status']}** · Reviewed {p['reviewed']} · [Permalink]({SITE}open-problems.html#{p['id']})", "",
@@ -167,7 +176,8 @@ def markdown(problems, rows, summary):
                   "The [CSV](data/open-problems/short-rules.csv) gives the primitive roots and observed clocks.", ""])
     for n in sorted({r["length"] for r in rows}):
         group = [r for r in rows if r["length"] == n]
-        lines += [f"### {n} letters · {len(group)} original words", "",
+        open_count = sum(r["current_status"] in ("finite", "report") for r in group)
+        lines += [f"### {n} letters · {open_count} open of {len(group)} original words", "",
                   " · ".join(f'[{r["rule"]}]({r["coverage_url"]})' +
                              ("" if r["current_status"] in ("finite", "report") else
                               " (excluded)" if r["current_status"] == "excluded" else " (highway)") for r in group), ""]

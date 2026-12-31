@@ -4,11 +4,32 @@
     "topic": "Short rules",
     "question": "Which short rules eventually translate?",
     "status": "Open",
-    "reviewed": "2026-12-28",
+    "reviewed": "2026-12-31",
+    "progress": "148 spellings open across 144 primitive roots.",
     "scope": "Start each L-first word of one to eight letters on a blank grid, with the head at the origin facing north. A highway repeats the head path from some move onwards, with a positive period and a fixed nonzero displacement.",
-    "known": "Nine of the original 157 starts now have exclusions. The arbitrary-length family in Lean extends 167 blank results to every valid finite seed and pose, including LLLLLRR, LLLLRRL and LLLRRLL. It gives logarithmic maximum displacement and unbounded first-return ages and radii for both orientations. Josh Miller’s RRRLL proof, reflected in Lean, gives logarithmic growth of the maximum distance for LLLRR from every finite seed. This rules out a highway for LLLRR and all its exact repetitions from blank. The phase changes LLRRL, LLRRR, LRRLL and LRRRL remain open. Lean proves the expansions of LLLLLRLL, LLLLRLLL, LRRRLLLR and LLRRLRLL from blank. For LRLRRR, independent blank replays supply the entrance to a Lean continuation proof. The 148 remaining spellings represent 144 primitive words. The four shortest open roots and their doubles have new onset bounds. For these eight and the four other five-letter phases, Lean proves that onset plus period must exceed 65,536. The larger bounds use external computations. For these 12 open spellings, exhaustive searches also force infinitely many nonzero first returns after leaving a 7 × 7 square. Every possible highway has a period at least 58 times its largest absolute displacement component. Unit diagonal drift is impossible for LRL, LRLL and their powers. Combining this with the frontier bounds forces periods of at least 132 and 116 respectively.",
-    "resolve": "For each start, supply a verified entrance and propagation argument from blank, or prove that every nonzero translating tail is impossible. A longer finite run can improve a record without settling it.",
+    "known": "Of the original 157 starts, 148 spellings representing 144 primitive roots remain open. LLLRR, LLLLLRR, LLLLRRL and LLLRRLL have logarithmic maximum displacement from any finite seed. Lean proves expansion from blank for LLLLLRLL, LLLLRLLL, LRRRLLLR and LLRRLRLL. For LRLRRR three independent replays supply the entrance to a Lean continuation proof.\n\nBlank LRLL remains open. With index 3 at (−1,0) and zero elsewhere, LRLL makes expanding circuits forever. The two paths first differ after move 18. For LRRRLLR the repeated 42-move diagonal passage eventually exhausts any finite supply of paint. In the rotated phase RRLLRLR the same passage repeats forever from blank. The highway question for LRRRLLR remains open.\n\nFor the 12 open spellings in OP-08, Lean proves that onset plus period exceeds 65,536. External searches imply that any highway period must be at least 58 times the largest absolute component of its displacement. Ruling out unit diagonal drift raises the minimum possible period to 132 for LRL and 116 for LRLL. Their doubles inherit these bounds.",
+    "resolve": "For each remaining blank start, prove a translating tail or rule one out. The velocity theorem gives an equivalent test. The limiting velocity exists, is rational and is nonzero exactly on a highway.",
     "sources": [
+      {
+        "label": "Velocity and highways",
+        "href": "https://github.com/lcww1/turmite-lean/tree/f9eddbeaf94b57abd921d1290a3f8c5d08e03e64/studies/velocity"
+      },
+      {
+        "label": "LRLL with one painted cell and the blank control",
+        "href": "https://github.com/lcww1/turmite-lean/tree/811ac1e2411f2076f6a18e8839c71d21b811fad8/studies/prepared-lrll"
+      },
+      {
+        "label": "Two phases of the 42-move passage",
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/55bce19fd4512010c1bc0c18b96eeea7ee80094d/studies/corridors/launch"
+      },
+      {
+        "label": "Which entrances fail from blank?",
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/55bce19fd4512010c1bc0c18b96eeea7ee80094d/studies/corridors/competition"
+      },
+      {
+        "label": "Expansion and discovery rates",
+        "href": "https://github.com/lcww1/turmite-lean/tree/ca2aff49c8aefb2f5290f54b929ae404bc137fa5/studies/expansion"
+      },
       {
         "label": "Arbitrary lengths, reflection and finite seeds",
         "href": "https://github.com/lcww1/turmite-lean/tree/a6182cffaedc56688d76156540d62d51bbbc6fb7/studies/delayed"
@@ -68,9 +89,10 @@
     "topic": "Single-right rules",
     "question": "Is 65 the first exceptional length?",
     "status": "Open",
-    "reviewed": "2026-12-29",
+    "reviewed": "2026-12-31",
+    "progress": "18 lengths still need proofs below 65.",
     "scope": "Take n − 2 left turns, then R and L, for n ≥ 7. From blank, is 56n − 52 the least eventual translation period for every length from 7 through 64? Translation at that lag alone would be a weaker claim.",
-    "known": "At 65 the proved period is 80n − 68. Following the seven proofs at lengths 20, 24, 26, 31, 43, 51 and 52, Lean proves least period 2,132 from blank at length 39. The combined reduction leaves 18 lengths below 65 and 558 in the full classification.",
+    "known": "At length 65 the least period is 5,132 (80n − 68). Lean proves the ordinary least period at 40 of the 58 lengths from 7 through 64. The latest proof, at 39, gives period 2,132 and displacement (2, −2) from move 6,222,103,544.\n\nThe 18 remaining lengths are 7, 8, 10, 16, 17, 18, 19, 22, 23, 25, 28, 34, 37, 40, 54, 57, 58 and 59. These belong to the 558 cases left in the full classification. At length 54 the proposed entrance at move 9,352,001,986 still needs a proof from blank and a least-period argument for 2,972.",
     "resolve": "Complete the blank-start proofs and least-period arguments for those 18 lengths, or give a verified smaller exception. An entrance proved only for a prepared field leaves the blank approach open.",
     "sources": [
       {
@@ -84,6 +106,14 @@
       {
         "label": "Formal reduction",
         "href": "https://github.com/lcww1/turmite-lean/tree/c5168c6bf22141493dc2348265ffd9e221f6725f/studies/single-right-39"
+      },
+      {
+        "label": "Length 54 preparation and proof obligations",
+        "href": "https://github.com/lcww1/turmite-lean/tree/3bf9ef8bdfcd66e7cd3446fa6fec647aed75f240/studies/op02-campaign"
+      },
+      {
+        "label": "Full pending list",
+        "href": "data/single-right/exceptions/pending.csv"
       }
     ]
   },
@@ -92,10 +122,11 @@
     "topic": "Turn orders",
     "question": "How short can the period-812 rules be?",
     "status": "Open",
-    "reviewed": "2026-12-19",
+    "reviewed": "2026-12-31",
+    "progress": "The common length lies between 72 and 192.",
     "scope": "Find the smallest common length M such that every one of the 280 orders in the reference-eleven family can be reached from blank by a primitive M-letter rule. Each order may use a different rule.",
-    "known": "Counting gives M ≥ 72 for this construction. The selected approaches work at 192 and all greater lengths. The minimum of 192 applies to those particular approaches.",
-    "resolve": "Give witnesses for every order at one common length and exclude at least one order at each smaller candidate length. Alternative entrances must be considered. Orders 186 and 216 set the current bound.",
+    "known": "The minimum lies between 72 and 192 inclusive. The construction fixes 63 letters. Eight more give at most 256 choices for 280 orders. The published approaches work at every length from 192. Orders 186 and 216 both need 192 letters to preserve their particular approaches.",
+    "resolve": "Give blank witnesses for all 280 orders at one common length M. For every candidate length from 72 up to M − 1, prove that at least one order is impossible by any compatible approach. A shorter route to just one of 186 and 216 would still leave the other to check.",
     "sources": [
       {
         "label": "Compare the orders",
@@ -108,6 +139,10 @@
       {
         "label": "Bounds and hypotheses",
         "href": "https://github.com/lcww1/turmite-highway-atlas/blob/f6f88dbe952448f16ad1278c4b4217b058c2c003/PERIOD812.md#which-lengths-work"
+      },
+      {
+        "label": "Both phases of all 280 orders",
+        "href": "data/family-24/period-812/All812.lean"
       }
     ]
   },
@@ -116,11 +151,20 @@
     "topic": "Reachability",
     "question": "Can every order in the 24-edge family start from blank?",
     "status": "Open",
-    "reviewed": "2026-12-19",
+    "reviewed": "2026-12-31",
+    "progress": "All orders reached through reference 17.",
     "scope": "For every reference length n ≥ 5, does each admissible cyclic order of the 29-right construction arise from some finite primitive word on a blank grid? The witness length may differ from n.",
-    "known": "All 5,915 orders at references five through seventeen have blank witnesses. At seventeen every order occurs at every length from 461. Twelve common suffixes work through nineteen. A compatible 21-turn entrance excludes the 29-turn period for every reference length from six. Reachability for arbitrary n and split remains open.",
-    "resolve": "Construct a compatible approach for arbitrary n and split, or rule out every possible blank approach to a particular admissible order. Missing a deadline only excludes that search window.",
+    "known": "All 5,915 orders at references 5 through 17 have blank witnesses. At reference 17 all 1,456 orders occur at every length from 461. Twelve shared suffixes give examples at each reference from 12 to 19. Coverage of every order beyond 17 remains open. For n ≥ 6, a compatible entrance to the family with 21 right turns per block rules out the period 80n − 68 for that word.",
+    "resolve": "Give a compatible blank approach for every n and split, or exclude all blank approaches for one admissible order. The finite search covers every history up to a chosen deadline. A proof that an appropriate deadline always suffices would settle reachability.",
     "sources": [
+      {
+        "label": "All orders at reference 17",
+        "href": "https://github.com/lcww1/turmite-highway-atlas/blob/4d5f37a0bc638237de8ead696604eaaf820721fc/PERIOD1292.md#all-1456-orders-at-seventeen"
+      },
+      {
+        "label": "Competing 21-turn highways",
+        "href": "https://github.com/lcww1/turmite-highway-atlas/blob/4d5f37a0bc638237de8ead696604eaaf820721fc/PERIOD1132.md#why-the-competing-highways-persist"
+      },
       {
         "label": "Period 1,292 and eight references",
         "href": "period1292.html#shared"
@@ -168,11 +212,24 @@
     "topic": "Recurrent growth",
     "question": "Does LLRR reach new sites in polynomial time?",
     "status": "Open",
-    "reviewed": "2026-12-19",
+    "reviewed": "2026-12-31",
+    "progress": "Lap repetition transfers the question to every fixed dilation.",
     "scope": "Let T(m) be the first move by which the blank LLRR walk has visited m distinct sites, counting the starting site. Do constants C and q exist with T(m) ≤ C m^q for all m ≥ 1?",
-    "known": "Arbitrarily late returns exclude a highway. An exponential upper bound is proved. All 17 measured doubling intervals through 16,777,215 completed gaps meet two sufficient conditions for a quadratic clock. Their universal validity is open.",
+    "known": "Returns to the origin rule out a highway. The unconditional upper bound on T(m) is exponential. The new lap theorem shows that repeating each letter k times repeats each LLRR lap k times. If Tₖ(m) is the discovery time for this new walk, the inclusion of visited sets gives T(m) ≤ Tₖ(m) ≤ k T(m). A polynomial bound for any fixed positive k would therefore settle the question for LLRR too.\n\nThe replay reached 16,777,215 complete discovery gaps at move 629,908,770,019. All 17 doubling intervals starting at area 128 met the width and traffic limits that would imply a quadratic bound if they held forever. The first 16 helped set the limits and the last had already begun when they were fixed.",
     "resolve": "Prove a polynomial upper bound for every m, or show that every fixed polynomial bound fails. A failure of one quadratic estimate would leave larger powers open.",
     "sources": [
+      {
+        "label": "Lap repetition and footprint inclusions",
+        "href": "https://github.com/lcww1/turmite-lean/blob/3057fceef86331d74a7713c15ca3543a84701c0b/studies/even-dilation/THEOREM.md"
+      },
+      {
+        "label": "Conditional quadratic bound",
+        "href": "https://github.com/lcww1/turmite-lean/blob/4b8b8e7e96eda1ac42ea5b54a083e0713ddb1173/studies/short-sweep/mechanisms/gaps/Traffic.lean"
+      },
+      {
+        "label": "17 measured intervals",
+        "href": "data/sweep/mechanisms/bands.csv"
+      },
       {
         "label": "LLRR coverage",
         "href": "coverage.html#LLRR"
@@ -183,7 +240,7 @@
       },
       {
         "label": "Growth proofs",
-        "href": "https://github.com/lcww1/turmite-lean/blob/e9352f3a74b5a93beb9fddc16df1a159bd3a9af3/RESULTS.md#growth-of-the-visited-region"
+        "href": "https://github.com/lcww1/turmite-lean/blob/466fae1e1001aecac9c8754ab3df0460ec473aea/RESULTS.md#growth-of-the-visited-region"
       },
       {
         "label": "Full doubling test",
@@ -196,13 +253,22 @@
     "topic": "Longer words",
     "question": "What happens to the two remaining 21-letter starts?",
     "status": "Open",
-    "reviewed": "2026-12-19",
+    "reviewed": "2026-12-31",
+    "progress": "3,109 passages lack a duration forecast in the latest test.",
     "scope": "Classify the blank walks of LLRLRRLLLRLLLLLLLLLRL and LLRLRRLLLRLLLLRRLLLRR. These two words lie outside the short-rule ledger.",
-    "known": "Of 304 selected starts, 265 have highway certificates and 37 have verified expanding schedules. Between seven and eight billion moves, all 7,510 issued passage times matched. The other 3,109 passages matched their final 1,024 predicted reads. Predicting those reads does not give the full duration.",
-    "resolve": "For each literal word, prove a translating tail or rule one out. A useful intermediate target is a rule for the missing journey on each circuit, checked on new data.",
+    "known": "Of 304 selected starts, 265 have highway certificates and 37 have verified expanding schedules. For the other two, all 10,619 edge positions, headings and areas forecast between seven and eight billion moves matched. All 7,510 predicted durations matched.\n\nThe untimed passages comprise 1,818 west-to-east trips for the first word and 1,291 north-to-west trips for the second. The model matched the last 1,024 reads on every such trip. After scoring, the researchers found that just the parity of the departing edge distance selected the ending for each word. The duration before that ending remains unknown in advance.",
+    "resolve": "Prove or exclude a translating tail for each literal word. An intermediate test would predict the full duration of the missing leg on new circuits before observing the next edge.",
     "sources": [
       {
-        "label": "Timing observations",
+        "label": "Eight-billion-move replay and scoring protocol",
+        "href": "https://github.com/lcww1/turmite-field-atlas/tree/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms/columns/transfer"
+      },
+      {
+        "label": "3,109 terminal segments",
+        "href": "data/sweep/mechanisms/test.csv"
+      },
+      {
+        "label": "Earlier timing observations through seven billion",
         "href": "data/sweep/decisions/timings.csv"
       },
       {
@@ -224,9 +290,10 @@
     "topic": "Entrance geometry",
     "question": "Can more than nine arrivals come from the south?",
     "status": "Open",
-    "reviewed": "2026-12-19",
-    "scope": "At reference eleven, use the short phase and the hypotheses of the northbound supply theorem. Count north-facing arrivals at V = (1, −4) up to the prescribed stop at H. Can a compatible blank approach give 12 or 14?",
-    "known": "The theorem permits 9, 12 or 14. All 1,179,071 distinct approach records in the reported search gave nine. Many visits just below V need not change this count. A later local test accepts all 282 selected reference-eleven histories. New high-G constructions still use 36 painted sites farther away.",
+    "reviewed": "2026-12-31",
+    "progress": "All 1,179,071 recorded approaches gave nine.",
+    "scope": "At reference eleven use the short phase and stop at the final arrival at H before the 111-move approach. Assume a compatible blank word, only vertical headings at V = (1, −4), ten south-facing arrivals and ten or twelve westward departures there. Can the number N of north-facing arrivals be 12 or 14? Include the initial heading if the walk starts at V.",
+    "known": "Lean allows N = 9, 12 or 14. All 1,179,071 distinct approach records gave nine. Counting entries at G alone can miss a case with N = 12 and ten westward departures from V. The local inlet test accepts all 282 selected reference-eleven histories. The two prepared examples at eleven have twelve entries at G and still use 36 painted sites elsewhere.",
     "resolve": "Give a blank witness satisfying the hypotheses and the larger count, or eliminate both larger counts for all such approaches. Preserve the frame, phase and stop condition.",
     "sources": [
       {
@@ -244,6 +311,14 @@
       {
         "label": "Local inlet obstruction",
         "href": "sweep-mechanisms.html#entrance"
+      },
+      {
+        "label": "Arrival counts by approach",
+        "href": "data/family-24/period-812/supply.csv"
+      },
+      {
+        "label": "56 prepared approaches",
+        "href": "data/sweep/mechanisms/checked.csv"
       }
     ]
   },
@@ -252,11 +327,32 @@
     "topic": "Memory and recurrence",
     "question": "How far can the ant travel before its next visit to a cell?",
     "status": "Open",
-    "reviewed": "2026-12-28",
-    "scope": "Start from blank with LRL, LRR, LRLL, LRRR, their four doubles, or LLRRL, LLRRR, LRRLL and LRRRL. Age counts moves since the previous departure from the same cell. Radius is the largest absolute coordinate change during the trip. The site can vary from trip to trip.",
-    "known": "The LLLRR case is settled. For any valid finite seed, any time cutoff and any finite set of forbidden base sites, a later first return based outside that set can exceed any prescribed duration and radius together, ending on a nonzero read. This follows by combining Miller’s theorem with the Lean reflection and return criterion. LRL and LRLLRL force radius at least seven in every 3,636,021 blank moves and in each fresh band of 16 columns. The shorter guarantees are five in 280 moves and six in 105,850. An eventual cap of seven would require translation with at least 82 moves per column of net drift. Every distant last entrance needs at least 16 active sites across six or more columns and five or more rows. A period advancing D columns needs at least 92D/13 useful replacements. At most 6D can last five or more entrances. At least 14D/13 must be used after only one to four entrances. Every pair of gaps must use a write lasting one or two entrances, even with varying stock. In fact L₁ + 2L₂ ≥ D, where Lₖ counts writes lasting k entrances. The total useful writes U satisfy 12U + 398D ≤ 11P for period P, allowing at most 42D at P = 82D. If every entrance has exactly 16 active sites, at least 12 are used within two gaps. At least D/2 replacements must last one entrance and at least 59D/13 must last one or two combined. If also 13U = 92D, at least 31D/13 last exactly two. Lean verifies conditional counting results. The numerical searches remain external. Lean alone forces radius at least four for LRL. Four separate expanding walks have unbounded ages and radii in Lean.",
-    "resolve": "For each of the remaining twelve spellings, determine whether arbitrarily late first returns have unbounded radius. For LRL, can the required short lifetimes coexist across successive gaps when the active count varies between 16 and 56? Even at constant stock 16 the bounds still allow replenishment. A prepared example has eight replacements with lifetimes one through four in counts 2, 0, 2 and 4, then violates the cap. Excluding a cap of seven would advance the induction one step. Unbounded ages require excluding all larger caps as well.",
+    "reviewed": "2026-12-31",
+    "progress": "LLLRR settled. Eight roots remain open.",
+    "scope": "From blank, do arbitrarily late first returns ending on a nonzero read reach arbitrarily large radii? Test LRL, LRR, LRLL, LRRR, their four doubles, and LLRRL, LLRRR, LRRLL and LRRRL. Age counts moves between consecutive visits to one cell. Radius is the largest absolute change in either coordinate from that cell during the trip. The base cell may vary.",
+    "known": "Twelve spellings representing eight roots remain open. For these walks, unbounded return radius, unbounded nonzero read age and absence of a highway are equivalent. For LLLRR, Miller’s theorem and its Lean reflection settle all three from any valid finite seed. A single late trip can exceed both thresholds with its base outside any prescribed finite set. Some fixed site also recurs.\n\nFor LLRRL, Lean bounds the number of home-face intervals that set radius records by a logarithmic function of time. A single interval can gain several levels. Both home-trip bounds hold in Lean through move 38,724,000. The finite studies reach 24 trillion moves for LLRRL and 48 trillion for LRRLL. An all-time logarithmic radius bound remains open for both.\n\nLRL and LRLLRL force radius at least seven in every 3,636,021 blank moves and in each fresh band of 16 columns. The shorter guarantees are five in 280 moves and six in 105,850. Lean alone forces radius at least four. The larger numerical bounds use external searches.\n\nFor LRL and its double, an eventual cap of seven on nonzero returns would force translation. Write P for the period and D for the largest absolute displacement component. Then P ≥ 82D. Every distant last entrance needs at least 16 active sites across six or more columns and five or more rows. A period advancing D columns needs at least 92D/13 useful replacements. At most 6D can last five or more entrances. At least 14D/13 must be used after only one to four entrances. Every adjacent pair of gaps must use a write lasting one or two entrances, even with varying stock. In fact L₁ + 2L₂ ≥ D, where Lₖ counts writes lasting k entrances. The total useful writes U satisfy 12U + 398D ≤ 11P for period P, allowing at most 42D at P = 82D.\n\nIf every entrance has exactly 16 active sites, at least 12 are used within two gaps. At least D/2 replacements must last one entrance and at least 59D/13 must last one or two combined. If also 13U = 92D, at least 31D/13 last exactly two. Lean verifies conditional counting results.",
+    "resolve": "For each root, prove unbounded first-return radii or give an eventual uniform bound. Exact repetitions inherit the head path. For LRL, can successive gaps meet all the replacement requirements with 16 to 56 active sites? Even a proof excluding a cap of seven would leave every larger cap to consider.",
     "sources": [
+      {
+        "label": "LLRRL record-setting intervals",
+        "href": "https://github.com/lcww1/turmite-lean/tree/fb6557c6084774b0a7cbd8317e8fe777f7702b2b/studies/record-excursions"
+      },
+      {
+        "label": "LLRRL and LRRLL at 24 and 48 trillion moves",
+        "href": "https://github.com/lcww1/turmite-lean/tree/031e0adfe74ab3852f39f6e265264e25cd15580e/studies/before-read"
+      },
+      {
+        "label": "Arbitrary lengths, reflection and finite seeds",
+        "href": "https://github.com/lcww1/turmite-lean/tree/a6182cffaedc56688d76156540d62d51bbbc6fb7/studies/delayed"
+      },
+      {
+        "label": "Finite observations by literal word",
+        "href": "data/open-problems/phase-runs.csv"
+      },
+      {
+        "label": "Related highway question",
+        "href": "#OP-01"
+      },
       {
         "label": "Miller’s finite-start proof",
         "href": "https://github.com/josh150/rrrll-finite-starts/tree/281f753996d91165139c4d9750fe4defdf0fe660"

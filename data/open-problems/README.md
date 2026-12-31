@@ -4,9 +4,13 @@ The [arbitrary-length theorem](https://github.com/lcww1/turmite-lean/tree/a6182c
 
 [Browse the register](https://lcww1.github.io/turmite-highway-atlas/open-problems.html) · [Read it on GitHub](../../OPEN_PROBLEMS.md) · [Download the 157 entries](short-rules.csv) · [Research questions](problems.json)
 
-## Progress on 28 December
+## Review of 31 December 2026
 
 Nine exclusions leave 148 open spellings and 144 primitive roots. The register retains all 157 IDs and updates each live claim. Select **Settled** on the website or filter the CSV on `current_status=excluded`. [Proof scopes](https://lcww1.github.io/turmite-highway-atlas/coverage-notes.html#short-exclusions)
+
+Of the 13 spellings in the onset calculator, 12 remain open. The [LRLL proof](https://github.com/lcww1/turmite-lean/tree/811ac1e2411f2076f6a18e8839c71d21b811fad8/studies/prepared-lrll) starts with one painted cell. Its path first differs from blank after move 18.
+
+The [five-letter observations](phase-runs.csv) give physical stops from the [five-phase comparison](https://github.com/lcww1/turmite-lean/tree/41c63d555c02fd9a36d413032c216eb57f8af5b6/studies/five-phases) and the [longer LLRRL and LRRLL runs](https://github.com/lcww1/turmite-lean/tree/031e0adfe74ab3852f39f6e265264e25cd15580e/studies/before-read). Each row links to its original record. The comparison ran RRLLL and RLLLR directly, so the register leaves the follow-up clocks of their reflections LLRRR and LRRRL empty. These observations change neither the earlier mismatch tests nor the classification proofs.
 
 ## Testing a cap of seven
 
@@ -53,12 +57,12 @@ The shortest exact period of the spelling gives the primitive root. For example,
 * `id` is a permanent identifier such as `OP-01/LRL`. The literal `rule`, `length`, `primitive_root` and `copies` specify the word exactly. Every short start has one north-facing head at the origin of a blank, unbounded square lattice.
 * `baseline_status` comes from [baseline.csv](baseline.csv), the rule and status columns of the pinned ledger through length eight in their original order. `current_status`, `claim_id` and `coverage_url` lead to the present [ledger](../coverage/rules.csv) and [claims](../claims.csv). A subsequently settled entry stays in this list. An exclusion answers only the translating-highway question.
 * `field_label`, `field_moves` and `field_stop` are the literal row’s **final**, **moves** and **stop** fields from the [original short sweep](https://github.com/lcww1/turmite-field-atlas/blob/aea991f3d66e16c445067059428533c0f7121cac/data/short-sweep/rules.csv). [field-sweep.csv](field-sweep.csv) is a byte-for-byte copy. Its empirical labels describe a finite observation. Four repeated spellings have no original sweep row.
-* `followup_outcome` and `followup_moves` select the largest physical stop recorded for that exact word among [checkpoint extensions](../sweep/short-powers.csv) for the four deep roots, [observations](../sweep/observations.csv), [follow-ups](../sweep/follow-up.csv) and [replication](../sweep/replication.csv). `followup_file` is relative to the repository root. `field_line` and `followup_line` count the header as line 1. A blank means no applicable row.
+* `followup_outcome` and `followup_moves` select the largest physical stop recorded for that exact word among [checkpoint extensions](../sweep/short-powers.csv) for the four deep roots, [observations](../sweep/observations.csv), [follow-ups](../sweep/follow-up.csv), [replication](../sweep/replication.csv) and [five-letter observations](phase-runs.csv). `followup_file` is relative to the repository root. `field_line` and `followup_line` count the header as line 1. A blank means no applicable row.
 * The site-limited stop of `LRLRLRRL` remains distinct from its [separate continuation](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/replication/#limit). For historical replays, extended-period windows, different detector limits and other stops, follow the coverage link. Never add clocks from independent runs or infer a universal onset bound from a stop.
 
 ## Update and verify
 
-Use Python 3.12 or newer in the repository root. The two frozen inputs are hash-checked. No network or simulation is needed. After a coverage change, regenerate the coverage and claims first. Edit [problems.json](problems.json) to update a mathematical question with its review date, scope, evidence and resolution condition. Keep IDs stable and add links to resolutions.
+Use Python 3.12 or newer in the repository root. The two frozen inputs are hash-checked. No network or simulation is needed. After a coverage change, regenerate the coverage and claims first. Edit [problems.json](problems.json) to update a mathematical question with its review date, one-line progress summary, scope, evidence and resolution condition. Keep IDs stable and add links to resolutions.
 
 ```sh
 python3 -B tools/build_problems.py

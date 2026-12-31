@@ -1,0 +1,4 @@
+rule,moves,outcome,source
+LLLRR,274877906944,layer counts,https://github.com/lcww1/turmite-lean/blob/41c63d555c02fd9a36d413032c216eb57f8af5b6/studies/five-phases/evidence/layer_counts.csv
+LLRRL,24000000000000,home trips,https://github.com/lcww1/turmite-lean/blob/031e0adfe74ab3852f39f6e265264e25cd15580e/studies/before-read/evidence/llrrl.txt
+LRRLL,48000000000000,layer counts,https://github.com/lcww1/turmite-lean/blob/031e0adfe74ab3852f39f6e265264e25cd15580e/studies/before-read/evidence/validation.txt
