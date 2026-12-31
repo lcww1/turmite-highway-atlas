@@ -1,4 +1,4 @@
-"""Generate and check the seven changed approaches at length 182 in a scratch tree."""
+"""Generate and check period-812 replacements in a scratch tree."""
 import os
 from pathlib import Path
 import subprocess
@@ -10,17 +10,23 @@ import proof812
 
 
 def theorem(r, ref, prefix):
+    m = int(r["length"])
     i = int(r["order"])
-    w = prefix[:int(r["keep"])] + r["suffix"]
+    if "rule" in r:
+        w = r["rule"]
+        ref = dict(ref, **r)
+        need(ref['heading'] == '1', 'eastward entrance')
+        ref.update(dx=2, dy=2)
+    else:
+        w = prefix[:int(r["keep"])] + r["suffix"]
     t = int(r["time"])
     peak = play(w, t, ref)
-    need(len(w) == 182, i)
+    need(len(w) == m, i)
     old, src = proof812.script(dict(ref, rule=w, threshold=peak, time=t, certified_from=t))
-    name = f"Short182x{i:03d}"
-    # The peak exceeds 182. Transfer the wrapped word, omitting any claim
-    # that *this history* can be extended continuously from 182.
+    name = f"Short{m}x{i:03d}" + ("Alt" if (m, i, str(ref["a"])) == (178, 206, "2") else "")
+    # Transfer the wrapped word without claiming this approach extends to every larger length.
     body = src.split("theorem every (")[0].replace(old, name)
-    body += """theorem length : witness.turns.length = 182 := by
+    body += f"""theorem length : witness.turns.length = {m} := by
   rw [witness, Lift.length]
 #print axioms length
 #print axioms transferred
@@ -31,16 +37,25 @@ end """ + name + "\n"
     return name, body
 
 
+def records(short):
+    prior = rows(HERE / "replacements.csv")
+    if not short:
+        return [r for r in prior if r['length'] == '182']
+    return ([r for r in prior if r['length'] == '178'] +
+            [r for r in rows(HERE / 'shorter.csv') if r['order'] == '206'])
+
+
 def main():
+    need(sys.argv[1:] in ([], ['--short']), 'usage: prove.py [--short]')
+    short = bool(sys.argv[1:])
     need(Path("CheckPrefix.olean").exists(), "build CheckPrefix in a scratch tree first")
     ref = rows(HERE.parent / 'fixed11.csv')
     prefixes = rows(HERE.parent / 'lengths.csv')
     env = dict(os.environ, LEAN_NUM_THREADS="1")
     env["LEAN_PATH"] = os.getcwd() + os.pathsep + env.get("LEAN_PATH", "")
     reports = []
-    for r in rows(HERE / "replacements.csv"):
-        if r['length'] != '182':
-            continue
+    selected = records(short)
+    for r in selected:
         order = int(r['order'])
         name, src = theorem(r, ref[order], prefixes[order]['prefix'])
         print(name, flush=True)
@@ -61,7 +76,7 @@ def main():
         need(check.splitlines() == ["replaying " + name], check)
         print(check, end="", flush=True)
         reports.append(name)
-    need(len(set(reports)) == len(reports) == 7, reports)
+    need(len(set(reports)) == len(reports) == len(selected), reports)
 
 
 if __name__ == '__main__':

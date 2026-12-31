@@ -45,18 +45,34 @@ def verify():
     repl = rows(HERE / 'replacements.csv')
     changed = {(int(r['length']), int(r['order'])): r for r in repl}
     need(len(changed) == len(repl), 'repeated replacement')
+    extra = {}
+    alternate = []
+    for r in rows(HERE / 'shorter.csv'):
+        k = int(r['length']), int(r['order'])
+        w = r['rule']
+        need(k not in changed and len(w) == k[0] and set(w) == {'L', 'R'} and
+             w.startswith(target.prefix(11)) and not target.repeated(w), k)
+        need(play(w, int(r['time']), r) == int(r['peak']), k)
+        if k in extra:
+            need(k == (178, 206) and w != extra[k]['rule'] and
+                 tuple(int(r[z]) for z in 'abc') ==
+                 target.flip(11, tuple(int(extra[k][z]) for z in 'abc')), k)
+            alternate.append(k)
+        else:
+            extra[k] = r
+    need(alternate == [(178, 206)], 'second phase of order 206')
+    need(min(m for m, _ in extra) == 173, 'shortest records')
     initial = [play(r['rule'], int(r['time']), r) for r in base]
     print('Replayed all 280 base entrances.')
-    export = io.StringIO()
-    out = csv.writer(export, lineterminator="\n")
-    out.writerow("order,a,b,c,rule,time,x,y,heading".split(','))
     seen = set()
-    for length in (178, 181, *range(182, 192)):
-        total = 279 if length < 182 else 280
+    for length in range(173, 192):
+        export = io.StringIO()
+        out = csv.writer(export, lineterminator="\n")
+        out.writerow("order,a,b,c,rule,time,x,y,heading".split(','))
         count = 0
         words = set()
         for order, (row, rule, peak) in enumerate(zip(base, tab, initial)):
-            if total == 279 and order == 206:
+            if (length, order) == (173, 226):
                 continue
             t = int(row['time'])
             s = rule['prefix']
@@ -66,34 +82,38 @@ def verify():
             else:
                 w = s[:length]
             if target.repeated(w) or target.cycle(w, peak) != s:
-                r = changed[length, order]
-                keep = int(r['keep'])
-                need(63 <= keep <= min(peak, length), 'bad cut')
-                w = s[:keep] + r['suffix']
-                t = int(r['time'])
-                measured = play(w, t, row)
                 seen.add((length, order))
-                print(length, order, t, measured)
                 count += 1
+                if (length, order) in extra:
+                    row = extra[length, order]
+                    w, t = row['rule'], int(row['time'])
+                else:
+                    r = changed[length, order]
+                    keep = int(r['keep'])
+                    need(63 <= keep <= min(peak, length), 'bad cut')
+                    w = s[:keep] + r['suffix']
+                    t = int(r['time'])
+                    play(w, t, row)
             need(len(w) == length and set(w) == {'L','R'} and
                  w.startswith(target.prefix(11)) and not target.repeated(w), (length, order))
-            if length == 182:
-                out.writerow([order, *[row[k] for k in 'abc'], w, t,
-                              row['x'], row['y'], row['heading']])
-            if length == 182 or (length, order) in changed:
+            out.writerow([order, *[row[k] for k in 'abc'], w, t,
+                          row['x'], row['y'], row['heading']])
+            if length <= 182 or (length, order) in changed:
                 phase = tuple(int(row[k]) for k in 'abc')
                 for d in (phase, target.flip(11, phase)):
                     start, clock, actual = target.lookup(11, d, length)
                     need((target.extend(start, length), clock, actual) == (w, t, phase),
                          (length, order, 'lookup'))
             words.add(w)
+        total = 279 if length == 173 else 280
         need(len(words) == total, length)
         print(f'{length} letters, {count} replacements, {total} primitive witnesses')
-    need(seen == set(changed), 'unused rows')
-    dest = HERE / 'words182.csv'
-    if sys.argv[1:] == ['--export']:
-        dest.write_text(export.getvalue())
-    need(dest.read_text() == export.getvalue(), 'stale 182-letter export')
+        if length in {173, 174, 178, 182}:
+            dest = HERE / f'words{length}.csv'
+            if sys.argv[1:] == ['--export']:
+                dest.write_text(export.getvalue())
+            need(dest.read_text() == export.getvalue(), f'stale {length}-letter export')
+    need(seen == set(changed) | set(extra), 'unused rows')
 
 
 if __name__ == '__main__':

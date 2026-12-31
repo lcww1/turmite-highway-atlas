@@ -126,7 +126,18 @@ def lookup(n,d,length=None):
             s=s[:length]
         # The lengths table describes the original histories. Alternate
         # entrances need their own clocks when the word wraps before entry.
-        if n==11 and length is not None and length<threshold(s) and length in (178,181,*range(182,192)):
+        if n==11 and length is not None and length<threshold(s):
+            common=BASE.parent/folder/"common"
+            if length < 182:
+                with (common/"shorter.csv").open() as f:
+                    alt=next((q for q in csv.DictReader(f)
+                              if int(q["order"])==index and int(q["length"])==length),None)
+                if alt:
+                    phase=tuple(int(alt[z]) for z in "abc")
+                    w=alt["rule"]
+                    if len(w)!=length or repeated(w) or key(11,phase)!=target:
+                        raise ValueError("Invalid shorter witness")
+                    return w,int(alt["time"]),phase
             with (BASE.parent/f"{folder}/common/replacements.csv").open() as f:
                 alt=next((q for q in csv.DictReader(f)
                           if int(q["order"])==index and int(q["length"])==length),None)

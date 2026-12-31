@@ -1,0 +1,31 @@
+TurmiteLean.Highways.SingleRight.Finite54.Part001
+source ce58475cb62abc63cacb241979b37d6afd3aadb1438cb902bfb72b71096467c4
+object 101aa6dfbe406dad9381fb9556db7372464adc55cf10d0feebefd60a29b8fa65
+srRaw54p1: 131072 of 983040 right turns
+srRaw54p1: 262144 of 983040 right turns
+srRaw54p1: 393216 of 983040 right turns
+srRaw54p1: 524288 of 983040 right turns
+srRaw54p1: 655360 of 983040 right turns
+srRaw54p1: 786432 of 983040 right turns
+srRaw54p1: 917504 of 983040 right turns
+'srNamed54p1' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TurmiteLean.Highways.SingleRight.Finite54.Part001
+'TurmiteLean.Highways.SingleRight.Blank.Pilot54.fromBlank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Blank.Pilot54.recordedOfMiddle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Blank.Pilot54.leastOfMiddle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Blank.Pilot54.periodOfMiddle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+replaying Middle54
+'TurmiteLean.Highways.SingleRight.Blank.Pilot54.through001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Blank.Pilot54.middleOfRemaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Blank.Pilot54.leastOfRemaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+replaying After001

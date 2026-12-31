@@ -64,15 +64,27 @@ def run():
         base = list(csv.DictReader(f))
     with (here / 'replacements.csv').open() as f:
         edits = {(int(r['length']), int(r['order'])): r for r in csv.DictReader(f)}
-    for m in (178, 181, *range(182, 192)):
-        total = 279 if m < 182 else 280
+    short = {}
+    with (here / 'shorter.csv').open() as f:
+        for r in csv.DictReader(f):
+            m, i = int(r['length']), int(r['order'])
+            if (m, i) in short:
+                require((m, i) == (178, 206) and len(r['rule']) == 178, 'extra phase')
+                check(r['rule'], int(r['time']), i, tuple(int(r[k]) for k in 'abc'))
+                print('Second 178-letter approach to order 206 passed')
+            else:
+                short[m, i] = r
+    for m in range(173, 192):
         witnesses = set()
         for i in range(280):
-            if total == 279 and i == 206:
+            if (m, i) == (173, 226):
                 continue
             r = base[i]
             w, t = r['rule'], int(r['time'])
-            if (m, i) in edits:
+            if (m, i) in short:
+                r = short[m, i]
+                w, t = r['rule'], int(r['time'])
+            elif (m, i) in edits:
                 e = edits[m, i]
                 w, t = (w*4)[:int(e['keep'])] + e['suffix'], int(e['time'])
             else:
@@ -84,6 +96,7 @@ def run():
             require(len(w) == m, (m, i))
             check(w, t, i, tuple(int(r[k]) for k in 'abc'))
             witnesses.add(w)
+        total = 279 if m == 173 else 280
         require(len(witnesses) == total, 'rule collision')
         print(f'Length {m} passed {total} ray checks')
 

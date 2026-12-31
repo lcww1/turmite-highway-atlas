@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 31 December 2026 · Two ways to reach order 206
+
+The [two 178-letter rules](data/family-24/period-812/common/README.md) enter in opposite phases. All 280 orders now occur at every length from 174. At 173 the search lacks only order 226. The [four-crossing argument for LLRRL](data/open-problems/research/rings.md) gives a fixed retreat depth between records. All eight problems remain open.
+
 ## 31 December 2026 · Shorter period-812 rules
 
 [All 280 orders](data/family-24/period-812/common/README.md) now have primitive blank witnesses at every length from 182. At 178 and 181 only order 206 remains missing in this search. The [register](OPEN_PROBLEMS.md) also links the [length-54 reduction and excursion tests](data/open-problems/research/README.md). All eight problems remain open.

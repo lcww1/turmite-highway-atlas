@@ -13,21 +13,27 @@ For 52 Ls followed by RL, the first and last segments and the final strip test p
 | Segments | Completed right turns | Status |
 |---|---:|---|
 | 000 | 983,040 | Replayed from blank |
-| 001–174 | 171,048,960 | Missing |
+| 001 | 983,040 | Replayed and joined to 000 |
+| 002–174 | 170,065,920 | Still needed |
 | 175 | 158,464 | Replayed from the proposed input |
 | Total | 172,190,464 | Conditional |
 
-The new theorem `Pilot54.leastOfMiddle` joins the ends and proves least period 2,972 with translation (−2, 2) from move 9,352,001,986 **if** the named middle block holds. Its hypothesis is a finite grid computation with the two endpoints fixed. `periodOfMiddle` gives the classification statement under the same hypothesis. Both passed kernel replay with the usual three axioms. The joint reduction still has 18 lengths below 65.
+The original theorem `Pilot54.leastOfMiddle` joins the ends and proves least period 2,972 with translation (−2, 2) from move 9,352,001,986 **if** the named middle block holds. Its hypothesis is a finite grid computation with the two endpoints fixed. `periodOfMiddle` gives the classification statement under the same hypothesis. Both passed kernel replay with the usual three axioms. The joint reduction still has 18 lengths below 65.
+
+[Part 001 and the join](After001.lean) have now passed [kernel replay](after001.txt). The unconditional theorem `through001` reaches the named end grid from blank after 1,966,080 right turns. This checks the interface between 000 and 001. The new sufficient hypothesis `Remaining` covers 173 segments. The final strip at 175 remains conditional on reaching its starting grid. The standalone run groups segments in batches of eight and checks each join separately. It can establish a result for 54 only after all required parts, joins and the whole-case proof pass.
 
 To reproduce, use the [pinned kit](https://github.com/lcww1/turmite-lean/tree/3bf9ef8bdfcd66e7cd3446fa6fec647aed75f240/studies/op02-campaign) through its check and prepare steps. In a fresh directory run the following with the two checkout roots and prepared work directory set to absolute paths.
 
 ```sh
 python3 -B "$ATLAS/data/open-problems/research/pilot.py" "$LEAN_REPO" "$WORK"
+python3 -B "$ATLAS/data/open-problems/research/advance54.py" "$LEAN_REPO" "$WORK" pilot
 ```
 
 These checks used the freshly built common modules. Of the 56 prepared imports, only Grouping.olean differed from the historical object register. Its source matched the kit. The prepared object had SHA-256 `6c9c758a82b0bcc499fe6897497280253b12a3f3b5671441b6ce75399f6d9979`, the registered object `a4b5d09e0aa175135779fe7a6f4e0c0704618c119e94bf88e44798f85a212a68`. No historical object was replaced. These checks do not qualify a machine, populate the production chain or replace the whole-case and joint checks.
 
 ## LLRRL · A sufficient condition using partial retreats
+
+The new [two-ring argument](rings.md) gives four inward crossings from m−1 to m−2 between the first visits to m and m+1, for m ≥ 2. Its [finite checks](rings.csv) cover one million moves. The depth required in the following sufficient condition grows with m.
 
 This is a paper argument for OP-01 and OP-08. The walk starts north on blank. Use the [active face and site conventions](https://github.com/lcww1/turmite-lean/tree/fb6557c6084774b0a7cbd8317e8fe777f7702b2b/studies/record-excursions). Let D be the maximum norm of the active face and let τ(n) be the first time D reaches n. The site and face radii differ by at most one. Left turns keep the face fixed. Right turns change it by a diagonal unit step.
 
@@ -113,4 +119,4 @@ cmp allowed.json "$D/allowed.json"
 python3 -B "$D/retreats.py" arrivals.csv
 ```
 
-The research used Codex agents for the shorter words and counting arguments. Claude Code suggested the signed shell weights. agy independently reviewed the face-distance argument. The replay and proof records above specify which claims were checked by machine.
+The research used Codex agents for the shorter words and counting arguments. Claude Code suggested the signed shell weights. agy independently reviewed the face-distance argument. For the two-ring argument, Claude Code and agy flagged the corner-leaf case. Claude Code also reviewed the stronger four-crossing proof. The replay and proof records above specify which claims were checked by machine.

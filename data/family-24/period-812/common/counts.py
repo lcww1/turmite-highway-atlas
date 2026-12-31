@@ -17,7 +17,12 @@ for r in rows(HERE / 'replacements.csv'):
     p = collar.profile(dict(base[i], rule=w, time=int(r['time'])))
     north = p['Gpre'] - p['Gsouth']
     counts[north, p['G'], p['F'], p['Feast'], p['Geast']] += 1
+extra = rows(HERE / 'shorter.csv')
+for r in extra:
+    p = collar.profile(dict(base[int(r['order'])], **r))
+    north = p['Gpre'] - p['Gsouth']
+    counts[north, p['G'], p['F'], p['Feast'], p['Geast']] += 1
 print('N, G, F, J visits, K visits, spellings')
 for k, v in sorted(counts.items()):
     print(*k, v)
-need(counts == Counter({(9, 10, 10, 9, 9): 53}), 'unexpected exterior counts')
+need(counts == Counter({(9, 10, 10, 9, 9): 53 + len(extra)}), 'unexpected exterior counts')
