@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 31 December 2026 · All 280 orders down to 167
+
+The [period-812 rules](data/family-24/period-812/common/README.md) cover 169, 168 and 167 letters, with 54 new individual Lean proofs. For LLRRL, [two exceptional trips](data/open-problems/research/two.md) are necessary between consecutive records, with a [four-level retreat](data/open-problems/research/four.md) in each signed direction. A [literal length-54 replay](data/open-problems/research/README.md#an-independent-check-of-all-175-grids) matched all 175 proposed input grids. All eight problems remain open.
+
 ## 31 December 2026 · From 173 down to 170
 
 [Order 226 at 173 letters](data/family-24/period-812/common/README.md) closes the old gap. All 280 orders now occur at every length from 170. A [finite calculation for LLRRL](data/open-problems/research/seams.md) forces a three-level retreat before the next record. The [length-54 replay](data/open-problems/research/README.md) extends the verified prefix from blank. All eight problems remain open.

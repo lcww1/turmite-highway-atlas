@@ -20,6 +20,7 @@ def run(steps):
     grid = {}
     rows = []
     directions = [(0, 1), (1, 0), (0, -1), (-1, 0)]
+    rights = previous = 0
     face = (0, 0)
     old = heights(*face)
     for t in range(1, steps + 1):
@@ -32,13 +33,23 @@ def run(steps):
         x, y = x + dx, y + dy
         if turn == 'L':
             continue
+        rights += 1
         here = (x + int(heading in (2, 3)), y + int(heading in (1, 2)))
         current = heights(*here)
         for k, level in enumerate(current):
             m = peaks[k]
             if level > m:
+                if k == 0:
+                    if level >= 3 and rights < 19 * level:
+                        raise ValueError(('right turns by record', level, rights))
+                    if m >= 12 and rights - previous < 19:
+                        raise ValueError(('right turns since record', level, rights - previous))
+                    if level in (3, 12) and rights != {3: 93, 12: 72104}[level]:
+                        raise ValueError(('record check', level, rights))
+                    previous = rights
                 if m >= 3:
-                    if gap[k] is not None or exceptional[k] < 1 or deepest[k] < 3:
+                    required = 4 if k != 0 and m >= 4 else 3
+                    if gap[k] is not None or exceptional[k] < 2 or deepest[k] < required:
                         raise ValueError((t, names[k], m))
                     rows.append((names[k], m, opened[k], t, deepest[k], simple[k],
                                  exceptional[k], changed[k]))
@@ -57,6 +68,8 @@ def run(steps):
                         changed[k] += int(origin != here)
                     gap[k] = None
         face, old = here, current
+    if steps >= 1_000_000 and peaks[0] < 13:
+        raise ValueError('missing initial record intervals')
     out = csv.writer(sys.stdout, lineterminator='\n')
     out.writerow('height,m,first,next,depth,retraced,exceptional,changed_face'.split(','))
     out.writerows(rows)

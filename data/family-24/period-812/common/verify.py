@@ -61,11 +61,11 @@ def verify():
         else:
             extra[k] = r
     need(alternate == [(178, 206)], 'second phase of order 206')
-    need(min(m for m, _ in extra) == 170, 'shortest records')
+    need(min(m for m, _ in extra) == 167, 'shortest records')
     initial = [play(r['rule'], int(r['time']), r) for r in base]
     print('Replayed all 280 base entrances.')
     seen = set()
-    for length in range(170, 192):
+    for length in range(167, 192):
         export = io.StringIO()
         out = csv.writer(export, lineterminator="\n")
         out.writerow("order,a,b,c,rule,time,x,y,heading".split(','))
@@ -105,7 +105,7 @@ def verify():
             words.add(w)
         need(len(words) == 280, length)
         print(f'{length} letters, {count} replacements, 280 primitive witnesses')
-        if length in {170, 171, 172, 173, 174, 178, 182}:
+        if length in {167, 168, 169, 170, 171, 172, 173, 174, 178, 182}:
             dest = HERE / f'words{length}.csv'
             if sys.argv[1:] == ['--export']:
                 dest.write_text(export.getvalue())

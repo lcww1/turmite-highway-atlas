@@ -8,7 +8,7 @@ The register still has eight open questions. The common length in OP-03 has a sm
 
 [Conditional Lean proof](Middle54.lean) · [Replay record](pilot.txt) · [Reproduction](pilot.py)
 
-For 52 Ls followed by RL, the first and last segments and the final strip test passed standalone Lean 4.34.1 builds and kernel replay. The first segment starts from the empty grid. The last starts at a **supplied grid**. No calculation here establishes that the walk reaches that grid.
+For 52 Ls followed by RL, the first and last segments and the final strip test passed standalone Lean 4.34.1 builds and kernel replay. The first segment starts from the empty grid. The last starts at a **supplied grid**. The move-by-move computation below reaches that grid. The Lean proof still needs the intervening segments.
 
 | Segments | Completed right turns | Status |
 |---|---:|---|
@@ -34,11 +34,32 @@ cmp join54-006/Prefix54.lean "$ATLAS/data/open-problems/research/Prefix54.lean"
 
 These checks used the freshly built common modules. Of the 56 prepared imports, only Grouping.olean differed from the historical object register. Its source matched the kit. The prepared object had SHA-256 `6c9c758a82b0bcc499fe6897497280253b12a3f3b5671441b6ce75399f6d9979`, the registered object `a4b5d09e0aa175135779fe7a6f4e0c0704618c119e94bf88e44798f85a212a68`. No historical object was replaced. These checks do not qualify a machine, populate the production chain or replace the whole-case and joint checks.
 
+### An independent check of all 175 grids
+
+A [literal C++ replay](grids54.cpp) starting at the origin facing north matched **all 175** proposed intermediate grids. The [table](grids54.csv) gives the physical move, number of right turns, head coordinates, heading and nonzero support at each boundary. The first seven parts end at move 377,757,278. The input to part 175 occurs at move 9,343,389,676 with the head at (78,−378) facing north. After 172,190,464 right turns and the final left turns, the walk reaches (−657,679) facing south at move 9,352,001,986. This last row is the proposed entrance, immediately before the next right turn.
+
+The simulator updates one cell per move, turning right exactly on prior colour 52. It compares each input immediately after a multiple of 983,040 right turns, while keeping its own grid throughout. It decodes each 12-bit field by taking its exclusive OR with 52, then subtracting the result from 52 modulo 54. It compares every stored colour, the square's lower-left corner, heading, move count and row limits. Matching the total number of nonzero cells rules out omitted nonzero support. The simulator also checks that it stays inside the allocated field. The support count excludes visited cells that have returned to colour zero.
+
+**Period check.** Before emitting the entry row the checker copies the reached grid, runs another 2,972 moves and verifies the heading and displacement (−2,2). At every cell read during the block and every forward translate of that cell, it compares the starting colour with the ending colour one displacement ahead. Beyond the allocated field both grids are blank. This forward-closed set contains all sites the block reads, so the same comparison propagates to each successive copy. The block of directions has no proper divisor period. A shorter eventual period of position differences would give one by taking the greatest common divisor with 2,972. This proves computationally that the least lag is 2,972 and that this entrance suffices. The check does not determine the earliest possible entrance.
+
+From this directory, use the prepared inputs and pinned repository above. The [wrapper](grids54.py) checks each file against the pinned register before running the replay.
+
+```sh
+scratch=$(mktemp -d)
+c++ -std=c++17 -O3 -Wall -Wextra grids54.cpp -o "$scratch/grids54"
+python3 -B grids54.py "$LEAN_REPO" "$WORK/inputs/.lake/finite-input/54" "$scratch/grids54" >"$scratch/grids54.csv" &&
+    diff -u grids54.csv "$scratch/grids54.csv"
+```
+
+This tests all intermediate grids independently of the compressed generator. The result is computational. It supplies no missing Lean term and makes no change to the joint classification.
+
 ## LLRRL · A sufficient condition using partial retreats
 
-A [finite calculation on three levels](seams.md) now forces the walk below m−2 before the first visit to m+1 for every m ≥ 3. It applies to the face radius and to each signed coordinate. At least one trip down to m−3 must return by a different edge or with a different pair of crossing colours from 2 then 3. The [checker](seams.py) exhausts local histories and rules out a consistent combination that avoids this trip.
+[Two exceptional trips](two.md) are necessary between consecutive first records for m ≥ 3, in both the radius and the four signed coordinates. A [four-level calculation](four.md) also forces a retreat to m−4 between records m and m+1 of each signed coordinate for m ≥ 4. For the radius it gives the same retreat unless every cut around the square is crossed in that interval. The two calculations use finite sets of local histories with no bound on the duration of the walk.
 
-The earlier [two-ring argument](rings.md) gives four inward crossings from m−1 to m−2 between the first visits to m and m+1, for m ≥ 2. Its [finite checks](rings.csv) cover one million moves. The depth required in the following sufficient condition grows with m.
+The earlier [finite calculation on three levels](seams.md) forces the walk below m−2 before the first visit to m+1 for every m ≥ 3. It applies to the face radius and to each signed coordinate. At least one trip down to m−3 must return by a different edge or with a different pair of crossing colours from 2 then 3. The [checker](seams.py) exhausts local histories and rules out a consistent combination that avoids this trip.
+
+The [two-ring argument](rings.md) gives four inward crossings from m−1 to m−2 between the first visits to m and m+1, for m ≥ 2. Its [finite checks](rings.csv) cover one million moves. The depth required in the following sufficient condition grows with m.
 
 This is a paper argument for OP-01 and OP-08. The walk starts north on blank. Use the [active face and site conventions](https://github.com/lcww1/turmite-lean/tree/fb6557c6084774b0a7cbd8317e8fe777f7702b2b/studies/record-excursions). Let D be the maximum norm of the active face and let τ(n) be the first time D reaches n. The site and face radii differ by at most one. Left turns keep the face fixed. Right turns change it by a diagonal unit step.
 

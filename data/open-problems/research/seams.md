@@ -2,6 +2,8 @@
 
 [Register](../../../OPEN_PROBLEMS.md) · [Two-ring argument and conventions](rings.md) · [Excursion criterion](README.md)
 
+**Further results.** The walk needs [at least two exceptional trips](two.md). A [four-level argument](four.md) strengthens the directional conclusion and gives an alternative for the radius.
+
 **Result.** Start the literal rule LLRRL north on blank. Let D be the maximum norm of the active face. For every m ≥ 3, if the walk first reaches m+1, then **between the first visits to m and m+1 it visits m−3**. This also holds separately for each of the four signed face coordinates x, −x, y and −y.
 
 For example, the first radius 3 occurs at move 263. The walk has to return to face (0,0) before it reaches radius 4 at move 533. The statement concerns the active face. A return to this face need not restore the head, heading or grid.

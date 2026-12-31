@@ -1,8 +1,10 @@
 """Check the historical register against the live evidence without any network access."""
 import csv
 import json
+import shutil
 import subprocess
 import sys
+import tempfile
 import unittest
 from collections import Counter
 from itertools import product
@@ -182,15 +184,24 @@ class RegisterTests(unittest.TestCase):
         common = ROOT / "data/family-24/period-812/common"
         output = subprocess.check_output([sys.executable, "-B", str(common / "verify.py")],
                                          text=True)
-        for length in range(170, 192):
+        for length in range(167, 192):
             self.assertRegex(output, rf"{length} letters, [0-9]+ replacements, 280 primitive witnesses")
-        for length, changed in [(170, 16), (171, 13), (172, 11), (173, 11)]:
+        for length, changed in [(167, 19), (168, 18), (169, 17), (170, 16), (171, 13), (172, 11), (173, 11)]:
             self.assertIn(f"{length} letters, {changed} replacements, 280 primitive witnesses", output)
-        for length, clock in [(173, 61161), (172, 98847), (171, 87483), (170, 74067)]:
+        for length, clock in [(173, 61161), (172, 98847), (171, 87483), (170, 74067), (169, 114673), (168, 74539),
+                              (167, 95061)]:
             with (common / f"words{length}.csv").open() as f:
                 data = list(csv.DictReader(f))
             self.assertEqual([int(r["order"]) for r in data], list(range(280)))
             self.assertEqual(int(data[226]["time"]), clock)
+            if length in (167, 168, 169):
+                clocks = {167: [82479, 62849, 95061, 64707],
+                          168: [91285, 71689, 74539, 50439],
+                          169: [59061, 82659, 114673, 56319]}
+                self.assertEqual([int(data[i]["time"]) for i in (96, 206, 226, 227)],
+                                 clocks[length])
+                self.assertEqual([int(data[i]["heading"]) for i in (96, 206, 226, 227)],
+                                 [1, 1, 1, 3])
 
         self.assertIn("178 letters, 8 replacements, 280 primitive witnesses", output)
         short = (common / "short-kernel.txt").read_text().splitlines()
@@ -200,6 +211,9 @@ class RegisterTests(unittest.TestCase):
         names += [f"Short{m}x{i:03d}" for m in (171, 172) for i in (206, 216, 226)]
         names += [f"Short170x{i:03d}" for i in
                   (13, 86, 96, 113, 116, 136, 146, 176, 186, 193, 206, 207, 216, 226, 227, 236)]
+        names += [f"Short{m}x{i:03d}" for m in (167, 168, 169) for i in
+                  (13, 86, 96, 113, 116, 136, 146, 176, 186, 193, 196, 206, 207, 216, 226, 227, 236)]
+        names.extend(["Short168x175", "Short167x175", "Short167x133"])
         self.assertCountEqual([line for line in short if line.startswith("replaying ")],
                               ["replaying " + name for name in names])
         for name in names:
@@ -210,9 +224,38 @@ class RegisterTests(unittest.TestCase):
 
     def test_three_level_retreat(self):
         research = DATA / "research"
-        for script, output in [("seams.py", "seams.txt"), ("trips.py", "trips.csv")]:
+        for script, output in [("seams.py", "seams.txt"), ("trips.py", "trips.csv"),
+                               ("two.py", "two.txt")]:
             result = subprocess.check_output([sys.executable, "-B", str(research / script)], text=True)
             self.assertEqual(result, (research / output).read_text())
+
+    @unittest.skipUnless(shutil.which("c++"), "C++17 compiler unavailable")
+    def test_four_level_retreat(self):
+        research = DATA / "research"
+        with tempfile.TemporaryDirectory() as folder:
+            checker = folder + "/four"
+            subprocess.run(["c++", "-std=c++17", "-O3", str(research / "four.cpp"),
+                            "-o", checker], check=True)
+            result = subprocess.check_output([checker], text=True)
+            self.assertEqual(result, (research / "four.csv").read_text())
+            control = subprocess.check_output([checker, "--control"], text=True)
+            self.assertEqual(control.splitlines()[-1], "Control admits an opening at 3825 labels.")
+
+    def test_research_runs(self):
+        research = DATA / "research"
+        with (research / "grids54.csv").open() as f:
+            grids = list(csv.DictReader(f))
+        self.assertEqual([r["grid"] for r in grids], [str(i) for i in range(1, 176)] + ["entry"])
+        self.assertEqual([int(r["rights"]) for r in grids[:-1]], [983040*i for i in range(1, 176)])
+        self.assertTrue(all(int(a["moves"]) < int(b["moves"]) for a, b in zip(grids, grids[1:])))
+        self.assertEqual([int(grids[-1][k]) for k in ("rights", "moves", "x", "y", "heading")],
+                         [172190464, 9352001986, -657, 679, 2])
+        with (research / "four.csv").open() as f:
+            rounds = list(csv.DictReader(f))
+        self.assertEqual([int(r["labels"]) for r in rounds],
+                         [36] + [int(r["labels"]) + int(r["added"]) for r in rounds[:-1]])
+        self.assertEqual([int(rounds[-1][k]) for k in ("labels", "max_length", "added")],
+                         [4149, 14, 0])
 
     def test_questions(self):
         problems = json.loads((DATA / "problems.json").read_text())

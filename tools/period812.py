@@ -62,7 +62,7 @@ def study():
         data.append(rec)
     return f"""<p class="breadcrumb"><a href="studies.html#geometry">Studies</a> · <a href="family24.html">24 edges</a> · <a href="period732.html">Period 732</a> · <a href="period892.html">Period 892</a></p>
 <h1>Period 812 · All 280 orders from blank</h1>
-<p>One drawing has 560 starting phases at reference eleven. Each pair gives a different cyclic walk. All 280 occur at <strong>every rule length from 170</strong>. <a href="data/family-24/period-812/common/words170.csv">Download all 170-letter rules</a>. The original proofs below cover every length from 192. Choose a cell to see that approach, its measured onset and its proof.</p>
+<p>One drawing has 560 starting phases at reference eleven. Each pair gives a different cyclic walk. All 280 occur at <strong>every rule length from 167</strong>. Download all 280 rules at <a href="data/family-24/period-812/common/words167.csv">167</a>, <a href="data/family-24/period-812/common/words168.csv">168</a> or <a href="data/family-24/period-812/common/words169.csv">169</a> letters. The original proofs below cover every length from 192. Choose a cell to see that approach, its measured onset and its proof.</p>
 <p><a href="#supply">Northbound arrivals</a> · <a href="#clocks">The second free turn</a> · <a href="#table812">280 pairs</a> · <a href="#files812">Plates and proofs</a> · <a href="PERIOD812.md">Report and reproduction</a></p>
 <section class="sr-console" id="lab{p}" hidden>
 <div class="six-layout">
