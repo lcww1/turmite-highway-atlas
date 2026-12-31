@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When does the rectangle catch up? · Turmite Highway Atlas</title>
+<meta name="description" content="Compare the waits for observations and rectangles on 237 primitive paths from blank.">
+<link rel="stylesheet" href="navigation.css">
+<style>
+*{box-sizing:border-box}body{background:#f6f6ef;margin:0;color:#162f32;font:16px/1.5 system-ui,-apple-system,sans-serif;--teal:#086b60;--red:#ac412b;--rule:#d6dfd9}
+main{max-width:1110px;margin:auto;padding:32px 28px 12px}main header{padding:0 0 14px;border-bottom:2px solid #163c3e}
+.kicker{font:700 12px/1.4 system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.09;letter-spacing:-.027em}
+h1{font-size:clamp(35px,5vw,56px);margin:12px 0}h2{font-size:30px;margin:25px 0 12px}
+p{margin:8px 0}header p{max-width:840px;font-size:17px}a{color:var(--teal)}.lead{font-size:14px;color:#435f62}
+button,select,input{font:inherit;color:inherit;accent-color:var(--teal);max-width:100%}
+button,select{cursor:pointer;background:white;border:1px solid #aabebb;border-radius:6px;padding:7px 12px;font-size:14px}
+select{min-height:40px;font-size:16px}button:hover:not(:disabled){background:#e6f3ed}button:disabled{opacity:.4;cursor:default}
+main nav,.controls,.legend,.step{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.controls{margin:20px 0 12px}.controls label{font-size:13px;font-weight:650}.controls select{margin-right:9px}
+#word{font-family:ui-monospace,monospace;font-weight:650}#amount{margin-left:auto}
+#facts{font:15px/1.5 ui-monospace,monospace;margin:12px 0;color:#315052}
+.clocks{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 14px}
+.clocks>div{border-left:3px solid #87a9a3;padding:4px 11px;background:#fff}.clocks>div:last-child{border-color:#b34c30}
+.clocks b{display:block;font:normal 33px/1.22 Georgia,serif;font-variant-numeric:tabular-nums}
+small,.legend,#amount{font-size:13px;color:#486165}.clocks span{font-weight:600;font-size:14px}
+.figure{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);background:white;border:1px solid var(--rule);border-radius:11px;overflow:hidden}
+#map{display:block;width:100%;height:350px;margin:auto}.plot{background:#f1f5f3;padding:8px;display:flex;flex-direction:column}
+.legend{justify-content:center;gap:6px 16px;margin:7px 0}.legend i{font-style:normal;font-size:16px;color:var(--teal)}
+.legend i.red{color:var(--red)}.side{padding:20px 21px}
+#decision{font:26px/1.12 Georgia,serif;margin:0 0 10px}.yes{color:var(--teal)}.no{color:var(--red)}.step{margin:10px 0}
+.step input{flex:1;min-width:90px}.step button{font-size:18px;padding:3px 11px}
+#reason{font-size:15px}#witness{border-left:3px solid currentColor;padding-left:10px;font-size:14px;margin:15px 0}
+#jumps button[aria-pressed=true],button[aria-current=true]{color:white;background:var(--teal)}
+.scroll{max-height:385px;overflow:auto;border:1px solid var(--rule);border-radius:7px;background:white}
+.data{width:100%;text-align:right;font-variant-numeric:tabular-nums;border-collapse:collapse;white-space:nowrap;font-size:14px}
+.data th,.data td{padding:7px 10px;border-bottom:1px solid var(--rule)}.data th{font-size:12px;background:#ebf1ef;position:sticky;top:0}
+.data td:first-child,.data th:first-child{text-align:left}.data button{font-family:ui-monospace,monospace;border:0;padding:4px 7px}
+.meter{display:inline-block;background:#c96041;height:8px;margin-left:7px}.data td:last-child{text-align:left}.data tr.active{background:#e9f5f0}
+details.guide{margin-top:16px;border-top:1px solid var(--rule);padding-top:11px}summary{cursor:pointer;font-weight:650}
+footer{margin-top:25px;border-top:1px solid var(--rule);padding:14px 0;font-size:13px;color:#526967}
+@media(max-width:780px){main{padding:20px 14px}.clocks{grid-template-columns:repeat(2,1fr);gap:6px}.figure{display:block}#map{height:275px}.clocks b{font-size:26px}.controls label{display:none}#amount{margin:0}.side{padding:14px}.controls select{width:100%;margin:0}.legend{gap:4px 9px}#facts{font-size:13px}.clocks>div{padding:5px 8px}.clocks span{font-size:13px}.clocks small{font-size:12px}}
+
+#motion{display:block;width:100%;height:315px;margin:auto}
+#facts{overflow-wrap:anywhere}#facts code{font-size:13px}
+#transition{font:25px/1.2 Georgia,serif;margin-bottom:6px}
+#offsets button[aria-pressed=true],#examples button[aria-pressed=true]{color:white;background:var(--teal)}
+#examples{margin-top:16px}#examples button,#offsets button{padding:6px 10px}
+#balance{background:#e9f4ef;color:#134b43;padding:9px 11px;border-radius:6px;font-size:14px}
+#effect{margin:13px 0 6px;font-size:15px}#edges .legend .out{color:#a53d1e}
+#edges .legend .in{color:#006259}#edges .legend span{white-space:nowrap}
+@media(max-width:780px){#motion{height:255px}#transition{font-size:22px}#examples{gap:6px}}
+</style></head><body><!-- mast --><a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="open-problems.html">Open problems</a><a href="studies.html" aria-current="page">Studies</a><a href="guide.html">Guide</a></nav></div></header><!-- /mast -->
+<main id="main">
+<header><div class="kicker">TurmiteLean &nbsp; / &nbsp; 237 primitive rules from blank</div>
+<h1>When does the rectangle catch up?</h1>
+<p>On <code>LRLLRRL</code>, the first passing rectangle comes 100 moves after
+observations begin translating. At five periods there are two later interruptions.
+<a href="drift-lines.html">Follow the two sites ↗</a></p>
+<nav id="examples" aria-label="Compare verified cases">
+<button value="LRLLRRL">Two interruptions · 168</button>
+<button value="LLLLLLLLLLLRL">Ten visits</button>
+<button value="LLLLLRRRLLL">Northeast · 136</button>
+<button value="LLRLRRLLLLLLRL">Southwest · 260</button>
+<button value="LLRRRLRLRRLLLR">Three interruptions · 726</button>
+<button value="LLLLLLRRLRRR">Nine interruptions · 98</button></nav></header>
+<p class="lead"><a href="https://github.com/lcww1/turmite-lean-interop/blob/1321e526e06674cd2728a975cf56f44e0aee400a/studies/atlas-cohort/RESULTS-102375435.md">Short note</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/1321e526e06674cd2728a975cf56f44e0aee400a/studies/atlas-cohort/Short19.lean">Lean accounting</a> · <a href="paths218.html">Previous 218 paths</a></p>
+<div class="controls" id="pick">
+<label for="filter">Group</label><select id="filter" aria-label="Filter the 237 rules"></select>
+<label for="word">Rule</label><select id="word" aria-label="Choose a rule"></select>
+<button id="prev" aria-label="Previous rule">←</button><button id="next" aria-label="Next rule">→</button>
+<span id="amount"></span></div><p id="facts"></p>
+<div class="clocks" id="times"></div>
+
+<div class="figure" id="edges">
+<div class="plot"><svg id="motion" role="img" aria-label="Sliding departure window"></svg>
+<div class="legend"><span class="out">− Removed · dashed box</span>
+<span class="in">+ Added · solid box</span></div></div>
+<div class="side">
+<div id="transition" aria-live="polite"></div><small id="where"></small>
+<div class="step"><button id="back" aria-label="Previous offset">−</button>
+<input type="range" aria-label="Offset from observation onset" min="0" id="offset">
+<button id="forward" aria-label="Next offset">+</button></div>
+<nav id="offsets" aria-label="Paired changes and wrap"></nav>
+<p id="effect"></p><p id="balance"></p>
+<button id="inspect">Test this start ↓</button>
+</div></div>
+<details class="guide"><summary>How the box count works</summary>
+<p>At offset zero, start at the first repeating observation. A window contains one period of
+departures. Slide by one move to remove the first departure and add the next one.
+The shaded strips show exactly which cells leave or enter the tight box.</p>
+<p>A run is a maximal consecutive set of identical boxes in the first period of starts.
+The four edges move a total of 2(|dx| + |dy|) cells over a period. Adding one gives the general
+run bound. Two edges moving together use two units for a single change. The wrap from the
+last offset to the translated first box lies outside the list of starts.</p>
+<p>Count one deduction per paired change and one if the box changes at the wrap.
+The 234 short paths have 93 changing wraps and sixteen paired slides, all interior.
+Two further paths each have a pair at the wrap, so the same slide counts twice.
+The 98-move example has neither deduction. Across the 237 paths,
+4,177 − 95 − 18 = 4,064 runs. Rectangle times below record the first pass.
+The period-726 case can later fail at every lag.
+Lean proves the accounting identity. This page replays the moves to display the offsets.</p></details>
+<h2 id="test">Test a rectangle</h2>
+<p class="lead">The box counts above concern geometry. Test the phase field separately here,
+or use “Test this start” above to compare the tapes at the selected offset.</p>
+<div class="figure">
+<div class="plot"><svg id="map" role="img" aria-label="Departures in the tight box and projected tape conflicts"></svg>
+<div class="legend"><span><i>●</i> First cell</span><span><i>━</i> One period</span><span><i class="red">×</i> Conflict</span><span><i>◇</i> Prior cell</span></div></div>
+<div class="side">
+<div id="decision" aria-live="polite"></div>
+<div class="step"><button id="minus" aria-label="One move earlier">−</button><input type="range" aria-label="Rectangle start time" id="slider"><button id="plus" aria-label="One move later">+</button></div>
+<nav id="jumps" aria-label="Jump to a start"><button id="first">Observations</button><button id="last">Last failure</button><button id="pass">First pass</button><button id="loss">Loss</button><button id="clear">Recovery</button></nav>
+<p id="witness"></p><p id="reason"></p><p class="lead" id="runs"></p>
+</div></div>
+<details class="guide"><summary>How to read the replay</summary>
+<p>Clock zero is a blank board. The ant faces north. Each departure reads the phase, turns, advances that phase cyclically and moves one cell. Positions can agree under translation before headings agree. Pose includes heading. Observation also includes the phase read before writing.</p>
+<p>The green box encloses all departures of the next period. Tim McNamara’s rectangle test requires the tape at the start and the shifted tape one period later to agree throughout this box and every forward translate. A red cross shows a mismatch, drawn back into the box by the indicated number of drift steps. More than one mismatch can project to the same cell. The diamond is the departure immediately before observations begin repeating. North is up.</p>
+<p>The fourth clock is the first start admitting a rectangle at any lag. Only LLRRRLRLRRLLLR later fails at every lag, from 101,501 through 102,012 inclusive. Whenever some lag works, the least lag works. The display simulates the finite comparison for that lag, from observation onset through one period after the first pass. It makes no claim that every larger multiple passes.</p></details>
+<h2>Compare the four clocks</h2>
+<p class="lead">Select a spelling to inspect it. Of 234 short paths and three targeted cases, 52 pass at the observation onset. Wrap counts a change at the last offset. The bars show the wait from observation to rectangle on one scale.</p>
+<div class="scroll"><table class="data"><thead><tr><th>Literal word</th><th>Lag</th><th>Position</th><th>Pose</th><th>Observation</th><th>Rectangle</th><th>Runs</th><th>Wrap</th><th>Pairs</th><th>Delay &nbsp; / &nbsp; 6,425</th></tr></thead><tbody id="body"></tbody></table></div>
+<footer>Adapted from Liam Welsh’s <a href="https://github.com/lcww1/turmite-lean-interop/blob/1321e526e06674cd2728a975cf56f44e0aee400a/studies/atlas-cohort/explore_lines.py">TurmiteLean explorer</a>. Uses Liam Welsh’s <a href="https://github.com/lcww1/turmite-highway-atlas/tree/538579ebb13f1449365c057ee58bd7f2aa61fea6">Turmite Highway Atlas</a> © 2026 Liam Welsh, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The proof export adds clock bounds, geometry and witnesses. See <a href="https://github.com/lcww1/turmite-highway-atlas/blob/538579ebb13f1449365c057ee58bd7f2aa61fea6/REUSE.md">data terms</a>.</footer>
+<script type="text/plain" id="records">
+rule,trace,primitive,period,dx,dy,min_visits,alternative,outcome,clock,position,pose,rectangle,delay,box_runs,run_bound,previous_x,previous_y,heading,along,west,south,width,height,contains_previous
+LLLLRLRRLLR,LLLLRLRRLLR,1,148,-2,-2,2,1,flexible,309,308,309,310,1,9,9,0,0,W,2,-6,-6,7,7,true
+LLLRLLRRLLRLRLR,LLLRLLRRLLRLRLR,1,116,-2,2,1,1,flexible,482,446,447,483,1,9,9,-1,2,S,-2,-7,1,7,6,true
+LLRLRLLLRLLRR,LLRLRLLLRLLRR,1,168,2,2,1,1,flexible,457,456,457,457,0,8,9,0,4,E,2,1,-1,7,9,false
+LLRRLLRLLLRRL,LLRRLLRLLLRRL,1,164,2,2,1,1,flexible,474,473,474,619,145,9,9,-1,2,N,2,-2,2,9,6,true
+LLLLRLLRRLLRR,LLLLRLLRRLLRR,1,176,-2,-2,1,1,flexible,503,442,443,522,19,8,9,1,-3,W,2,-7,-7,8,8,false
+LLLLRRRRLRL,LLLLRRRRLRL,1,148,-2,-2,2,1,flexible,535,534,535,535,0,8,9,-1,-3,W,2,-6,-6,5,7,false
+LLLRRRLLRLLRLLLR,LLLRRRLLRLLRLLLR,1,354,5,5,1,1,flexible,434,429,430,551,117,21,21,1,2,S,-5,1,0,11,12,true
+LLLLLLRLRRL,LLLLLLRLRRL,1,152,2,2,2,1,flexible,690,673,674,690,0,8,9,1,0,N,2,1,1,6,6,false
+LLLLRRLRRRL,LLLLRRLRRRL,1,140,2,2,1,1,flexible,759,736,737,780,21,8,9,3,1,E,2,3,1,5,7,true
+LLRRRLRLRLRRLRRL,LLRRRLRLRLRRLRRL,1,550,7,7,1,1,flexible,388,387,388,388,0,28,29,0,1,N,7,0,2,15,13,false
+LLLLRRRLLLRRRRRR,LLLLRRRLLLRRRRRR,1,492,6,6,1,1,flexible,453,210,211,458,5,25,25,2,-2,E,6,2,-2,11,15,true
+LRLRRRRLLLRRRLL,LRLRRRRLLLRRRLL,1,168,-2,2,1,2,flexible,780,616,617,785,5,9,9,-2,5,S,-2,-12,2,11,11,true
+LLRLLLLLLLRRRLLL,LLRLLLLLLLRRRLLL,1,228,-2,-2,1,1,flexible,735,729,730,884,149,8,9,3,-5,W,2,-6,-8,9,7,false
+LLRRRLRLLRRLLLR,LLRRRLRLLRRLLLR,1,482,7,7,1,1,flexible,542,541,542,543,1,29,29,1,2,N,7,1,2,17,16,true
+LRLRRRRRLRRRR,LRLRRRRRLRRRR,1,164,2,-2,1,2,flexible,869,700,701,869,0,8,9,4,-8,E,2,5,-14,9,10,false
+LLLLRLRLRLLRRLRL,LLLLRLRLRLLRRLRL,1,262,3,3,1,1,flexible,793,671,672,885,92,13,13,4,2,E,3,4,2,8,10,true
+LLLRLLRLLRRLRRL,LLLRLLRLLRRLRRL,1,152,-2,-2,3,14,flexible,939,924,925,1071,132,9,9,-3,-3,W,2,-8,-8,7,6,true
+LLRRRLL,LLRRRLL,1,120,-2,-2,1,1,flexible,977,976,977,1086,109,9,9,0,-4,E,-2,-6,-10,8,7,true
+LLLRRRLLRLLRLLRR,LLLRRRLLRLLRLLRR,1,542,7,7,1,1,flexible,717,716,717,730,13,29,29,2,-2,E,7,2,-2,12,16,true
+LLRRRLRLLRLLRR,LLRRRLRLLRLLRR,1,466,7,7,1,1,flexible,818,816,817,819,1,28,29,3,4,N,7,3,4,18,17,true
+LLRRRLRLLRRLLRR,LLRRRLRLLRRLLRR,1,610,-9,-9,1,1,flexible,741,740,741,741,0,36,37,-4,0,W,9,-21,-21,17,22,false
+LRLRRLRRLLLR,LRLRRLRRLLLR,1,100,2,-2,1,2,flexible,1283,1282,1283,1283,0,8,9,7,-3,E,2,8,-10,6,9,false
+LLLLRLLRRLRLL,LLLLRLLRRLRLL,1,296,-2,-2,1,1,flexible,1155,1116,1117,1424,269,9,9,-5,-1,W,2,-10,-8,10,8,true
+LLRRRLRLRRLRLR,LLRRRLRLRRLRLR,1,154,3,-3,1,1,flexible,1384,1383,1384,1390,6,12,13,-4,-7,S,3,-7,-16,11,9,false
+LRLLRLRRLLRRR,LRLLRLRRLLRRR,1,152,-2,2,1,2,flexible,1386,1384,1385,1534,148,9,9,-9,2,N,2,-12,2,10,10,true
+LLLLLRLLLLRLRLRR,LLLLLRLLLLRLRLRR,1,594,7,-3,4,1,flexible,958,956,957,1307,349,20,21,5,2,S,3,2,-6,12,8,false
+LRLRRLLLRLLLLRRR,LRLRRLLLRLLLLRRR,1,196,-2,2,1,2,flexible,1406,1209,1210,1407,1,9,9,-1,6,S,-2,-15,4,15,13,true
+LLLRRRLLRRRLLLRL,LLLRRRLLRRRLLLRL,1,254,-3,-3,1,1,flexible,1349,1348,1349,1349,0,12,13,-4,0,W,3,-13,-13,9,14,false
+LRLRRRRLLRLRRRL,LRLRRRRLLRLRRRL,1,220,2,2,1,2,flexible,1396,1239,1240,1397,1,9,9,2,3,N,2,2,3,10,9,true
+LRLRRRLLLRRLRR,LRLRRRLLLRRLRR,1,186,1,3,1,2,flexible,1466,1428,1429,1468,2,8,9,3,4,N,3,-2,5,11,8,false
+LRLRLRLRLLRL,LRLRLRLRLLRL,1,108,2,-2,1,2,flexible,1585,1584,1585,1585,0,8,9,6,2,E,2,7,-6,7,10,false
+LRRRLLRLRLLLRRRR,LRRRLLRLRLLLRRRR,1,112,-2,2,1,4,flexible,1655,1652,1653,1656,1,9,9,-5,5,W,2,-13,5,9,8,true
+LLLLRLLLRRLRLRLR,LLLLRLLLRRLRLRLR,1,840,6,6,1,1,flexible,931,926,927,931,0,24,25,3,-1,E,6,4,-3,10,19,false
+LLRRRLRLLRRLRRLR,LLRRRLRLLRRLRRLR,1,562,7,7,1,1,flexible,1210,1209,1210,1691,481,29,29,5,6,N,7,5,6,13,12,true
+LLRRRLLLLRRR,LLRRRLLLLRRR,1,120,-2,-2,1,1,flexible,1673,1660,1661,1782,109,9,9,-4,-6,E,-2,-10,-12,8,7,true
+LLLLLLLLRLLLRLLR,LLLLLLLLRLLLRLLR,1,380,-2,2,4,1,flexible,1644,1266,1267,1716,72,9,9,0,5,N,2,-8,1,9,8,true
+LLRRRLRLLRRLRR,LLRRRLRLLRRLRR,1,466,-7,7,1,1,flexible,1755,1754,1755,2195,440,28,29,-7,9,W,7,-17,9,12,12,true
+LLRRRLRLRLRLLL,LLRRRLRLRLRLLL,1,726,7,-7,1,1,flexible,1557,1556,1557,1559,2,28,29,8,2,E,7,9,-14,15,17,false
+LLLLLRLLLRRLLRRL,LLLLLRLLLRRLLRRL,1,324,2,2,2,1,flexible,2075,2056,2057,2420,345,9,9,3,5,E,2,1,3,10,9,true
+LRLRLRRLLLRRLL,LRLRLRRLLLRRLL,1,524,0,8,1,2,flexible,1928,1925,1926,1932,4,16,17,-2,9,N,8,-8,10,14,21,false
+LLRRRLRLLRLLRRRR,LLRRRLRLLRLLRRRR,1,514,7,-7,1,1,flexible,2076,2075,2076,2109,33,29,29,2,-9,S,7,2,-21,17,14,true
+LLRRRLRLRLRLLLRL,LLRRRLRLRLRLLLRL,1,688,-6,6,1,1,flexible,1956,1951,1952,2509,553,25,25,-2,7,N,6,-15,6,16,13,true
+LLLLRLRRLLLRRLR,LLLLRLRRLLLRRLR,1,156,2,2,2,1,flexible,2704,2612,2613,2745,41,9,9,12,1,N,2,11,-1,8,7,true
+LRLRLRLLLLRL,LRLRLRLLLLRL,1,88,2,2,1,2,flexible,2872,2870,2871,2879,7,9,9,-8,15,N,2,-8,14,9,6,true
+LLLLLRLRLRL,LLLLLRLRLRL,1,196,-2,-2,2,1,flexible,2772,2699,2700,2772,0,8,9,-4,-1,S,2,-8,-8,8,7,false
+LLRLLLRR,LLRLLLRR,1,216,2,-2,2,3,flexible,2834,2832,2833,2836,2,8,9,11,-2,S,2,9,-13,6,11,false
+LRLRLRRLLRRRRLRL,LRLRLRRLLRRRRLRL,1,1482,-3,13,1,2,flexible,1720,1718,1719,1730,10,32,33,-8,5,N,13,-16,6,24,25,false
+LLLRRLRLLLRLRL,LLLRRLRLLLRLRL,1,202,3,3,1,1,flexible,3121,3120,3121,3232,111,12,13,8,6,E,3,8,5,6,9,true
+LLRRRLRLLRLLLRL,LLRRRLRLLRLLLRL,1,558,-7,-7,1,1,flexible,2858,2857,2858,3261,403,29,29,-7,-4,S,7,-18,-14,12,12,true
+LLLLLRLLLLRLRRR,LLLLLRLLLLRLRRR,1,586,3,-5,1,1,flexible,2968,2956,2957,2969,1,17,17,2,-9,S,5,2,-18,12,10,true
+LRLRLRRLLLRLRR,LRLRLRRLLLRLRR,1,472,0,-8,1,2,flexible,3674,3673,3674,3776,102,16,17,-3,-12,S,8,-7,-30,13,18,false
+LLRRRLLLLLRLR,LLRRRLLLLLRLR,1,50,1,-1,1,1,flexible,4108,4107,4108,4159,51,5,5,8,-1,S,1,8,-7,7,7,true
+LRLRLRLLLRL,LRLRLRLLLRL,1,88,2,-2,1,2,flexible,4073,4071,4072,4159,86,8,9,6,2,E,2,7,-6,5,9,false
+LLRLRRLLLRRLLL,LLRLRRLLLRRLLL,1,312,-2,-2,1,1,flexible,3885,3684,3685,3885,0,8,9,-14,0,W,2,-25,-16,11,19,false
+LLRRRLRLLLLRLRR,LLRRRLRLLLLRLRR,1,494,-5,5,1,1,flexible,3748,3742,3743,3748,0,20,21,-10,7,N,5,-22,8,13,16,false
+LRLRLRLL,LRLRLRLL,1,88,-2,-2,1,2,flexible,4174,4172,4173,4181,7,9,9,-5,-14,S,2,-13,-18,9,6,true
+LRLRRLRRRLRLLRR,LRLRRLRRRLRLLRR,1,174,-3,1,1,2,flexible,4141,4125,4126,4147,6,8,9,-8,8,W,3,-19,7,11,9,false
+LRLRLRLLLRRR,LRLRLRLLLRRR,1,88,2,-2,1,2,flexible,4253,4252,4253,4254,1,9,9,10,-14,W,-2,6,-21,7,8,true
+LRLRLRLLLLLR,LRLRLRLLLLLR,1,88,-2,2,1,2,flexible,4477,4476,4477,4477,0,8,9,-6,10,W,2,-11,10,5,9,false
+LLLLLRRRLLLRR,LLLLLRRRLLLRR,1,200,2,2,1,1,flexible,4401,4398,4399,4401,0,8,9,6,8,E,2,7,7,6,6,false
+LLLLLLLLLLRLRLLR,LLLLLLLLLLRLRLLR,1,880,4,4,2,1,flexible,3782,3780,3781,4159,377,16,17,7,2,N,4,5,3,11,13,false
+LLLLLRRRLLLL,LLLLLRRRLLLL,1,144,2,-2,1,1,flexible,4686,4684,4685,4686,0,8,9,7,-4,S,2,5,-10,7,6,false
+LLRRRLLLLLLLL,LLRRRLLLLLLLL,1,292,-2,-2,1,1,flexible,4712,4708,4709,5000,288,9,9,-6,-5,S,2,-11,-13,8,9,true
+LRLRLRLRLRLRL,LRLRLRLRLRLRL,1,894,11,-7,1,2,flexible,4395,4394,4395,4395,0,36,37,9,-9,E,11,10,-20,18,18,false
+LRLLRLRRLLLRRRR,LRLLRLRRLLLRRRR,1,200,-2,2,1,2,flexible,5137,5136,5137,5482,345,8,9,-8,12,W,2,-20,7,12,10,false
+LLLRRRLLRRRLRLLR,LLLRRRLLRRRLRLLR,1,556,-6,6,1,1,flexible,4851,4849,4850,4853,2,24,25,-5,5,W,6,-22,2,17,16,false
+LRLRLRLRLRRL,LRLRLRLRLRRL,1,104,-2,-2,1,2,flexible,5405,5404,5405,5405,0,8,9,-12,-4,W,2,-21,-9,9,6,false
+LRLRRLRLLRRLL,LRLRRLRLLRRLL,1,422,3,-5,1,2,flexible,5100,5099,5100,5101,1,17,17,0,-9,S,5,0,-22,15,15,true
+LRRLRLRRRLLLL,LRRLRLRRRLLLL,1,152,2,2,1,3,flexible,5545,5502,5503,5583,38,8,9,12,10,E,2,9,9,9,9,true
+LRLLRLRLRLLLRRRR,LRLLRLRLRLLLRRRR,1,1026,7,9,1,2,flexible,4931,4083,4084,4932,1,33,33,1,7,E,7,1,7,23,22,true
+LLLRRRL,LLLRRRL,1,268,-2,2,1,1,flexible,5716,5705,5706,5719,3,9,9,-6,11,N,2,-18,9,13,9,true
+LLRRRLRLLLRLLRLR,LLRRRLRLLLRLLRLR,1,382,5,5,1,1,flexible,5879,5878,5879,5983,104,21,21,13,11,E,5,13,10,10,11,true
+LLRRRLRLLRRLRRR,LLRRRLRLLRRLRRR,1,450,-7,7,1,1,flexible,5966,5965,5966,5977,11,29,29,-13,12,N,7,-30,11,18,15,true
+LLRRRLRLLRRLLR,LLRRRLRLLRRLLR,1,386,-7,-7,1,1,flexible,6604,6603,6604,6622,18,28,29,-10,-3,S,7,-21,-13,12,12,true
+LLLLLLRRRLRRL,LLLLLLRRRLRRL,1,1644,6,6,3,1,flexible,5477,5084,5085,6687,1210,25,25,10,6,E,6,10,5,15,20,true
+LLRLRLLRLLLLL,LLRLRLLRLLLLL,1,148,2,-2,1,1,flexible,7025,7013,7014,7145,120,9,9,10,0,E,2,9,-6,6,8,true
+LLLLLRRLLLLRLRRL,LLLLLRRLLLLRLRRL,1,1356,6,6,1,1,flexible,5818,5817,5818,5818,0,24,25,11,8,N,6,9,9,14,14,false
+LLLRLRLLLLRRR,LLLRLRLLLLRRR,1,148,-2,2,1,1,flexible,7576,7453,7454,7577,1,9,9,-6,13,N,2,-14,12,9,8,true
+LLLRRRLLLLRRLLRL,LLLRRRLLLLRRLLRL,1,680,-6,6,1,1,flexible,7702,7398,7399,7707,5,23,25,-3,8,N,6,-17,6,15,11,true
+LLRLRRLLRLRLRRL,LLRLRRLLRLRLRRL,1,180,2,2,2,6,flexible,8277,8276,8277,8280,3,9,9,16,-6,W,-2,13,-6,8,8,true
+LLRRRLRLLRLLRRRL,LLRRRLRLLRLLRRRL,1,562,7,7,1,1,flexible,7938,7937,7938,7939,1,29,29,11,8,N,7,11,7,16,18,true
+LLRRRLRRRRLRRRLR,LLRRRLRRRRLRRRLR,1,1816,10,10,1,1,flexible,6899,6898,6899,8655,1756,41,41,15,9,E,10,10,8,32,34,true
+LLLLLRLLLRLRRLR,LLLLLRLLLRLRRLR,1,908,6,6,1,1,flexible,8275,7431,7432,8275,0,24,25,11,11,E,6,12,11,15,20,false
+LLRLRRLLLLRLRR,LLRLRRLLLLRLRR,1,264,2,-2,1,1,flexible,9518,9374,9375,9519,1,9,9,7,-12,S,2,7,-21,16,11,true
+LLRLLLLLLRRRLLL,LLRLLLLLLRRRLLL,1,208,-2,-2,1,1,flexible,10559,10556,10557,10763,204,9,9,-7,-13,W,2,-14,-16,8,7,true
+LLRRRLRLLRLLRLLR,LLRRRLRLLRLLRLLR,1,1090,7,7,1,1,flexible,9715,9714,9715,9922,207,29,29,25,19,E,7,23,19,17,21,true
+LLLRRRLLRLRRR,LLLRRRLLRLRRR,1,466,5,-5,1,1,flexible,10689,10685,10686,11114,425,21,21,4,-16,E,5,4,-24,12,11,true
+LRLRLRRLRLRLL,LRLRLRRLRLRLL,1,146,-1,-3,1,2,flexible,11729,11728,11729,11826,97,8,9,-14,-30,W,1,-23,-36,9,9,false
+LLLLRLLRRRLLRLR,LLLLRLLRRRLLRLR,1,136,-2,-2,2,1,flexible,11744,11740,11741,11878,134,8,9,-18,-19,S,2,-21,-24,7,5,false
+LLRLRLLRRLLLLRRL,LLRLRLLRRLLLLRRL,1,480,-2,-2,2,5,flexible,11690,11687,11688,12166,476,9,9,-29,6,S,2,-33,-10,14,17,true
+LLRLRLLRRLLLLL,LLRLRLLRRLLLLL,1,312,-2,-2,2,5,flexible,11933,11864,11865,12245,312,8,9,-12,-2,W,2,-21,-9,9,15,false
+LLRRLRLRRLL,LLRRLRLRRLL,1,46,1,1,1,1,flexible,12247,12246,12247,12280,33,3,5,13,3,E,1,14,1,5,5,false
+LLLRRRRRLLRLLRR,LLLRRRRRLLRLLRR,1,1670,7,7,1,1,flexible,10968,10967,10968,10971,3,29,29,28,23,N,7,28,22,21,27,true
+LLLLLLLRRLLRLRR,LLLLLLLRRLLRLRR,1,2096,-10,-10,1,1,flexible,11005,10997,10998,11006,1,41,41,-18,-12,W,10,-30,-30,15,19,true
+LLRLRRLLLRRLL,LLRLRRLLLRRLL,1,360,2,2,1,1,flexible,13427,13288,13289,13432,5,9,9,21,1,E,2,21,1,18,18,true
+LRRLLRLRRLLRLR,LRRLLRLRRLLRLR,1,636,6,-6,1,3,flexible,13520,13429,13430,14003,483,25,25,-4,-21,S,6,-4,-29,13,12,true
+LRLRRRRLRRRLLL,LRLRRRRLRRRLLL,1,284,2,-2,1,2,flexible,14101,13815,13816,14101,0,8,9,10,-18,E,2,11,-26,15,12,false
+LLRLRRLLLLLLR,LLRLRRLLLLLLR,1,168,-2,-2,1,1,flexible,14326,14325,14326,14331,5,9,9,-21,-6,N,-2,-28,-12,8,11,true
+LLLRLLRLRRRLLLLL,LLLRLLRLRRRLLLLL,1,4888,12,-24,1,1,flexible,9831,9830,9831,10125,294,73,73,9,-15,E,12,3,-60,25,48,true
+LLRRLRLRLLLRRLL,LLRRLRLRLLLRRLL,1,4058,15,-15,1,1,flexible,10800,10799,10800,10802,2,60,61,16,-7,S,15,14,-41,26,34,false
+LLRRRLLLLLRRL,LLRRRLLLLLRRL,1,364,-2,-2,1,1,flexible,14715,14714,14715,15077,362,9,9,-7,-15,W,2,-19,-21,13,12,true
+LRLRLRRLRRRLL,LRLRLRRLRRRLL,1,192,-2,-2,1,2,flexible,15019,15013,15014,15019,0,8,9,-25,-27,W,2,-36,-34,11,8,false
+LRLRRRLRRLRRRRRL,LRLRRRLRRLRRRRRL,1,172,2,2,1,2,flexible,16038,15880,15881,16038,0,8,9,19,16,N,2,18,17,10,11,false
+LLLRRRLRRRLLLL,LLLRRRLRRRLLLL,1,500,-2,2,1,1,flexible,16006,15989,15990,16990,984,9,9,-9,10,N,2,-21,7,19,16,true
+LLLLLRLLLRRRLLR,LLLLLRLLLRRRLLR,1,180,2,-2,2,1,flexible,16557,16553,16554,16730,173,9,9,-8,-16,E,2,-9,-21,6,7,true
+LLRLRRLLLRRRR,LLRLRRLLLRRRR,1,196,-2,-2,1,1,flexible,16809,16734,16735,16927,118,8,9,-14,-16,W,2,-24,-24,10,11,false
+LLLRLRRLRLLRLLLL,LLLRLRRLRLLRLLLL,1,912,-6,6,1,1,flexible,16154,16149,16150,16415,261,25,25,-31,4,N,6,-41,3,12,18,true
+LLRLRLLRRLLLLLR,LLRLRLLRRLLLLLR,1,448,-2,-2,2,5,flexible,17490,17489,17490,18165,675,9,9,-17,-12,S,2,-22,-31,12,21,true
+LLRLRLLRRLLLLLL,LLRLRLLRRLLLLLL,1,676,-2,2,2,5,flexible,17642,17641,17642,18602,960,9,9,-3,12,N,2,-19,10,20,21,true
+LLRRLRLRRLRL,LLRRLRLRRLRL,1,58,1,-1,1,1,flexible,18273,18272,18273,18273,0,4,5,2,-16,E,1,3,-21,6,6,false
+LLRLRRLLLLLRRR,LLRLRRLLLLLRRR,1,328,-2,2,1,1,flexible,18078,17950,17951,18079,1,9,9,-21,24,N,2,-34,23,14,19,true
+LLLRRLRLLLRRLLRL,LLLRRLRLLLRRLLRL,1,542,5,5,1,1,flexible,18157,18156,18157,18465,308,21,21,14,12,E,5,13,11,12,12,true
+LLRRRLRLRLLRRRLR,LLRRRLRLRLLRRRLR,1,3272,14,-14,1,1,flexible,15638,15637,15638,18511,2873,57,57,35,-6,N,-14,34,-39,33,37,true
+LRLRRRRLLLLLRRR,LRLRRRRLLLLLRRR,1,496,2,-6,1,2,flexible,19447,19446,19447,19548,101,17,17,15,-15,E,2,15,-27,10,13,true
+LRLRRLRRLRRLLLLL,LRLRRLRRLRRLLLLL,1,1362,9,-11,1,2,flexible,18739,18683,18684,18739,0,40,41,15,-11,E,9,16,-34,22,26,false
+LLRLRLLRRLLLRRL,LLRLRLLRRLLLRRL,1,500,2,2,2,5,flexible,19843,19834,19835,21076,1233,8,9,23,21,E,2,24,10,18,16,false
+LRLRRLRLLLRLRLRL,LRLRRLRLLLRLRLRL,1,4696,22,18,1,2,flexible,15926,15925,15926,16071,145,81,81,-11,40,N,18,-13,32,37,38,true
+LRLRLRLRLLLRLL,LRLRLRLRLLLRLL,1,732,-6,6,1,2,flexible,20243,20242,20243,20718,475,25,25,-37,9,W,6,-50,8,19,16,true
+LLLRLLRLRLRRRLRR,LLLRLLRLRLRRRLRR,1,266,-5,1,1,1,flexible,21271,21103,21104,21271,0,12,13,-5,15,W,5,-15,14,10,8,false
+LLRLRRLLLLRLR,LLRLRRLLLLRLR,1,232,-2,-2,1,1,flexible,21491,21399,21400,21496,5,9,9,-15,-15,W,2,-26,-26,12,12,true
+LLLLRLRLLRL,LLLLRLRLLRL,1,148,2,2,2,1,flexible,22327,22297,22298,22351,24,9,9,15,5,E,2,13,5,6,7,true
+LLRRRLRLLRLLLR,LLRRRLRLLRLLLR,1,6828,-14,-14,1,1,flexible,16421,16416,16417,22846,6425,57,57,-12,-10,W,14,-48,-48,56,41,true
+LLRRRLRLLRLLRRR,LLRRRLRLLRLLRRR,1,2682,-19,19,1,1,flexible,21069,21068,21069,21073,4,77,77,-14,36,W,19,-46,35,33,27,true
+LRLRRLRLRLRRLLLL,LRLRRLRLRLRRLLLL,1,272,-2,-2,1,2,flexible,23964,23961,23962,24249,285,9,9,-10,-9,S,2,-22,-20,14,15,true
+LRLLRLRRLLLRRR,LRLLRLRRLLLRRR,1,236,2,2,1,2,flexible,24306,24305,24306,24423,117,9,9,33,20,S,-2,32,17,10,12,true
+LRLLRLRRLLRRL,LRLLRLRRLLRRL,1,152,-2,2,1,2,flexible,24525,24523,24524,24525,0,8,9,-14,16,W,2,-24,11,10,9,false
+LRLRLRRLLLRRRR,LRLRLRRLLLRRRR,1,218,-1,-3,1,2,flexible,25920,25910,25911,26124,204,9,9,-12,-39,S,3,-18,-49,11,12,true
+LRRRLRLRLLRRLRRL,LRRRLRLRLLRRLRRL,1,254,-3,-3,1,4,flexible,27559,27346,27347,27582,23,13,13,-17,-15,W,3,-24,-24,9,11,true
+LLRRRLRLRRLLLRL,LLRRRLRLRRLLLRL,1,1500,-10,10,1,1,flexible,26484,26475,26476,27184,700,41,41,-24,39,N,10,-54,36,31,26,true
+LLLLLRRLLRLLL,LLLLLRRLLRLLL,1,588,-2,-2,1,1,flexible,28065,27947,27948,28698,633,9,9,-14,-10,W,2,-20,-21,10,14,true
+LRLLRLRRLLLRRRL,LRLLRLRRLLLRRRL,1,204,-2,2,1,2,flexible,28961,28761,28762,29266,305,9,9,-6,24,W,2,-15,22,12,10,true
+LLRRRLLRLLLLR,LLRRRLLRLLLLR,1,714,-5,-5,1,1,flexible,29689,29682,29683,30027,338,20,21,-4,-14,W,5,-11,-29,12,16,true
+LLLLLRRRLLLLL,LLLLLRRRLLLLL,1,840,-2,-4,1,1,flexible,29941,29940,29941,30612,671,13,13,-16,-14,W,2,-21,-26,13,13,true
+LRLRLRRLRRRLRRR,LRLRLRRLRRRLRRR,1,2214,7,-17,1,2,flexible,29229,28976,28977,30714,1485,49,49,26,-36,E,7,18,-62,27,34,true
+LRLRRRLRRLLLRR,LRLRRRLRRLLLRR,1,128,2,-2,1,2,flexible,32243,32110,32111,32243,0,8,9,17,-19,E,2,18,-25,9,10,false
+LLLRLRRLRRLR,LLLRLRRLRRLR,1,46,-1,1,2,1,flexible,34464,34462,34463,34464,0,4,5,-24,-5,N,1,-27,-4,6,5,false
+LLRLRRLLLLRRRLR,LLRLRRLLLLRRRLR,1,580,-2,-2,1,1,flexible,35021,35020,35021,35597,576,9,9,-22,-8,W,2,-42,-42,21,35,true
+LRLRLRRLLLRRLR,LRLRLRRLLLRRLR,1,484,0,8,1,2,flexible,35733,35628,35629,36090,357,17,17,20,28,W,0,10,28,13,19,true
+LLLLLLLRRLLRRLRL,LLLLLLLRRLLRRLRL,1,3172,-10,10,1,1,flexible,34328,34307,34308,35426,1098,41,41,-8,19,N,10,-29,17,22,16,true
+LLRRLLRRRLRLLL,LLRRLLRRRLRLLL,1,444,-2,2,1,1,flexible,37444,37440,37441,38064,620,9,9,-24,21,N,2,-29,19,20,10,true
+LLRLRRLLLLRRRR,LLRLRRLLLLRRRR,1,552,-2,2,1,1,flexible,37898,37660,37661,37898,0,8,9,-39,32,N,2,-62,33,25,29,false
+LLRLRLRRLLRRLLLL,LLRLRLRRLLRRLLLL,1,264,-2,-2,2,8,flexible,38333,38330,38331,38660,327,8,9,-12,-28,W,2,-25,-32,13,13,false
+LLRRRLRLLRLLRLRL,LLRRRLRLLRLLRLRL,1,870,7,7,1,1,flexible,37813,37803,37804,38610,797,28,29,14,38,E,7,15,36,21,20,false
+LLLLRLLLRLLLL,LLLLRLLLRLLLL,1,448,2,2,2,1,flexible,41026,41021,41022,41474,448,8,9,21,-2,N,2,17,-1,9,11,false
+LLRLRRLLLRRRL,LLRLRRLLLRRRL,1,168,-2,2,1,1,flexible,41420,41412,41413,41433,13,9,9,-14,25,N,2,-24,25,11,7,true
+LLRRRLLLLLRLRR,LLRRRLLLLLRLRR,1,756,-2,2,1,1,flexible,41179,41178,41179,41931,752,9,9,-21,47,W,2,-53,45,33,8,true
+LLLRLLRLRLRRRL,LLLRLLRLRLRRRL,1,972,-10,2,1,1,flexible,45741,45736,45737,45745,4,24,25,-34,-10,W,10,-55,-16,21,13,false
+LLRLRLLRRLLLRR,LLRLRLLRRLLLRR,1,712,2,2,2,5,flexible,46511,46146,46147,46857,346,8,9,11,69,E,2,12,58,23,19,false
+LRLLRLRRLLLRRLL,LRLLRLRRLLLRRLL,1,220,2,2,1,2,flexible,47074,47073,47074,47399,325,9,9,13,14,N,2,11,12,10,12,true
+LLRRLLLRRLRLLR,LLRRLLLRRLRLLR,1,116,2,0,2,4,flexible,47304,47267,47268,47309,5,5,5,26,-11,N,0,26,-14,7,7,true
+LLRLRRLLLRRLR,LLRLRRLLLRRLR,1,424,2,2,1,1,flexible,48355,48116,48117,48356,1,9,9,27,9,E,2,27,9,16,26,true
+LRLRLRLRRRRRR,LRLRLRLRRRRRR,1,3260,24,0,1,2,flexible,47237,47234,47235,47263,26,48,49,-14,-48,E,24,-13,-62,38,30,false
+LLLRLLRRRLRRL,LLLRLLRRRLRRL,1,196,2,-2,3,12,flexible,52293,52222,52223,52419,126,8,9,16,-26,E,2,17,-31,7,9,false
+LLRRLRLRLLLRRLLL,LLRRLRLRLLLRRLLL,1,4954,15,-15,1,1,flexible,49860,49859,49860,50629,769,61,61,62,-57,S,15,62,-91,25,35,true
+LLRRLRLRRLLR,LLRRLRLRRLLR,1,46,-1,-1,1,1,flexible,54889,54888,54889,54940,51,4,5,-16,-10,W,1,-19,-15,5,6,true
+LLLLRRRL,LLLLRRRL,1,532,-2,2,1,1,flexible,55912,55908,55909,55912,0,8,9,-24,17,N,2,-27,18,10,16,false
+LLRLRRLLLLLRR,LLRLRRLLLLLRR,1,168,-2,2,1,1,flexible,56708,56608,56609,56721,13,9,9,-34,-3,N,2,-44,-3,11,7,true
+LLRLRLLRRLLLLRRR,LLRLRLLRRLLLLRRR,1,440,-2,-2,2,5,flexible,57713,57476,57477,57915,202,8,9,-16,-30,W,2,-29,-37,13,16,false
+LLLLRLLRRLLRLRLL,LLLLRLLRRLLRLRLL,1,916,6,6,2,1,flexible,57658,57657,57658,57658,0,24,25,17,16,N,6,17,17,18,15,false
+LLRRRLRLRLLRRRR,LLRRRLRLRLLRRRR,1,1542,7,7,1,1,flexible,57340,57327,57328,58762,1422,28,29,28,33,N,7,17,34,32,23,false
+LLLLRRRLRRLRLLRL,LLLLRRRLRRLRLLRL,1,782,-5,5,1,1,flexible,58674,57974,57975,58679,5,21,21,-31,18,N,5,-51,17,21,16,true
+LLLLLLRRRLL,LLLLLLRRRLL,1,144,2,-2,1,1,flexible,59426,59424,59425,59426,0,8,9,5,-24,S,2,3,-30,7,6,false
+LLRRRLLRRLRLRLL,LLRRRLLRRLRLRLL,1,550,5,5,1,1,flexible,60896,60574,60575,61109,213,20,21,20,17,N,5,17,18,14,13,false
+LLRLRRLLLLRLRLR,LLRLRRLLLLRLRLR,1,680,-2,2,1,1,flexible,61558,61258,61259,61559,1,9,9,-33,24,N,2,-57,22,25,41,true
+LLLRLLRLRRRLLR,LLLRLLRLRRRLLR,1,296,-2,4,1,1,flexible,63477,63228,63229,63477,0,12,13,-24,20,W,2,-33,18,9,11,false
+LLLLRRLRRRLLLLRL,LLLLRRLRRRLLLLRL,1,1142,-7,7,1,1,flexible,62672,62666,62667,63230,558,29,29,-16,21,N,7,-31,18,16,15,true
+LLLLRLRLRLLR,LLLLRLRLRLLR,1,66,-1,1,2,1,flexible,69892,69891,69892,69916,24,5,5,2,27,N,1,-3,25,6,5,true
+LLLLLLLRLRLLR,LLLLLLLRLRLLR,1,372,-2,2,2,1,flexible,71060,71051,71052,71069,9,9,9,-18,17,N,2,-28,16,12,10,true
+LLRLRRLLLLRRRRRR,LLRLRRLLLLRRRRRR,1,644,-2,2,1,1,flexible,70798,70793,70794,71434,636,9,9,-27,8,N,2,-47,6,21,41,true
+LLRLRRLLLRLLR,LLRLRRLLLRLLR,1,232,-2,2,1,1,flexible,74380,74288,74289,74385,5,9,9,-24,27,N,2,-35,27,12,12,true
+LRLRRRRRLLLRRRR,LRLRRRRRLLLRRRR,1,348,-2,-2,1,2,flexible,77554,77535,77536,77554,0,8,9,-21,-12,S,2,-30,-23,10,11,false
+LLLRLRRLRLRRLLL,LLLRLRRLRLRRLLL,1,11288,28,4,1,1,flexible,67081,67079,67080,67083,2,64,65,40,-2,E,28,41,-6,66,50,false
+LLRRRLRL,LLRRRLRL,1,58,-1,1,1,1,flexible,79451,79450,79451,79503,52,5,5,-5,27,W,1,-9,27,5,6,true
+LLRRLRRRLRLLLL,LLRRLRRRLRLLLL,1,1896,-12,0,1,1,flexible,78934,78932,78933,78961,27,25,25,-65,4,N,0,-88,0,25,17,true
+LLRRRLRRRLRLLLL,LLRRRLRRRLRLLLL,1,8544,-18,18,1,1,flexible,72872,72871,72872,81290,8418,72,73,-2,69,N,18,-36,66,46,41,true
+LLLLLLLLRRRRLRLL,LLLLLLLLRRRRLRLL,1,2344,-6,6,1,1,flexible,82640,82016,82017,82775,135,25,25,-20,27,N,6,-41,24,22,15,true
+LLLLLRLLLRLRLLR,LLLLLRLLLRLRLLR,1,196,2,2,4,1,flexible,86451,86450,86451,86484,33,9,9,-23,27,E,2,-24,26,9,7,true
+LLLRRRLLRRRLL,LLLRRRLLRRRLL,1,422,3,3,1,1,flexible,86276,86143,86144,86520,244,13,13,28,25,N,3,24,25,14,13,true
+LLLLLRLLLRRLR,LLLLLRLLLRRLR,1,240,-2,2,2,1,flexible,89622,89413,89414,89622,0,8,9,-43,2,N,2,-48,3,9,9,false
+LLRLLLRRRLLLL,LLRLLLRRRLLLL,1,244,-2,-2,1,1,flexible,92353,92351,92352,92420,67,8,9,-20,-30,W,2,-34,-33,14,7,false
+LLLRRRLLRRRLLLLL,LLLRRRLLRRRLLLLL,1,626,3,-3,1,1,flexible,97602,97594,97595,97611,9,13,13,25,-16,S,3,25,-27,22,16,true
+LRRLRLRLLLRRRRR,LRRLRLRLLLRRRRR,1,120,-2,-2,1,3,flexible,100027,99958,99959,100115,88,9,9,-21,-23,W,2,-26,-28,6,6,true
+LLRRRLLRLLLRL,LLRRRLLRLLLRL,1,358,3,3,1,1,flexible,101427,101426,101427,101782,355,12,13,51,-7,E,3,48,-7,9,14,true
+LLRRRLRLRRLLLR,LLRRRLRLRRLLLR,1,726,-5,-5,1,1,flexible,101300,101298,101299,101327,27,21,21,-34,3,S,5,-56,-20,24,24,true
+LLRLLLLLRRLRLRRR,LLRLLLLLRRLRLRRR,1,140,2,-2,2,3,flexible,103861,103858,103859,103862,1,8,9,30,-38,E,2,31,-46,8,9,false
+LLRRLLRRRLLLLRL,LLRRLLRRRLLLLRL,1,334,-3,-3,1,1,flexible,103671,103582,103583,103684,13,11,13,-27,-17,W,3,-34,-26,9,10,true
+LLLLLRRLRRRLLLLR,LLLLLRRLRRRLLLLR,1,1172,6,-6,2,1,flexible,102916,102914,102915,103105,189,24,25,28,-19,S,6,21,-34,19,15,false
+LLLLLRRRRRLLL,LLLLLRRRRRLLL,1,2796,6,-6,1,1,flexible,102115,102107,102108,103047,932,25,25,23,-15,E,6,22,-31,31,19,true
+LLLRLRRRLLRLRLLL,LLLRLRRRLLRLRLLL,1,494,3,3,1,1,flexible,106908,106907,106908,107310,402,13,13,6,33,N,3,5,33,15,11,true
+LRLRRRRLRRLLRL,LRLRRRRLRRLLRL,1,270,1,3,1,2,flexible,107170,107168,107169,107170,0,8,9,27,8,N,3,26,9,11,10,false
+LLRLRRLL,LLRLRRLL,1,436,-2,2,1,1,flexible,109818,109817,109818,110250,432,9,9,-37,8,N,2,-53,7,17,24,true
+LLRRRLLLRRRLR,LLRRRLLLRRRLR,1,224,2,-2,1,1,flexible,115215,115214,115215,115215,0,8,9,27,-13,E,2,28,-20,10,8,false
+LLRLRLRRRLLRRLRR,LLRLRLRRRLLRRLRR,1,8852,36,12,1,1,flexible,109034,108718,108719,109129,95,96,97,63,14,N,12,60,15,99,38,false
+LLLRLLRLRLRRRLL,LLLRLLRLRLRRRLL,1,1012,2,10,1,1,flexible,117530,117527,117528,117574,44,24,25,-37,48,N,10,-38,49,13,24,false
+LRLRLRRLRRRRR,LRLRLRRLRRRRR,1,180,-2,-2,1,2,flexible,120470,120293,120294,120470,0,8,9,17,-34,S,2,5,-43,13,9,false
+LLRRLRLRRLLL,LLRRLRLRRLLL,1,46,1,1,1,1,flexible,122448,122430,122431,122482,34,4,5,18,29,N,1,18,28,6,5,true
+LLLRRLRLLLRRLLR,LLLRRLRLLLRRLLR,1,644,-6,-6,1,1,flexible,123839,123746,123747,124158,319,25,25,-27,-29,W,6,-38,-40,13,13,true
+LRLRRRLRRLLRRRR,LRLRRRLRRLLRRRR,1,198,1,3,1,2,flexible,126149,126147,126148,126149,0,8,9,52,26,E,1,53,24,9,7,false
+LRLRRRLRRLRLRR,LRLRRRLRRLRLRR,1,144,2,2,1,2,flexible,128260,128258,128259,128388,128,9,9,36,53,N,2,35,53,10,10,true
+LRLRRLRR,LRLRRLRR,1,120,2,2,1,2,flexible,129218,129215,129216,129334,116,9,9,27,40,N,2,27,40,9,6,true
+LLLRLLRLRRRLLLL,LLLRLLRLRRRLLLL,1,4604,24,12,1,1,flexible,128338,128337,128338,128475,137,73,73,33,30,N,12,31,22,48,25,true
+LLRRRLLLLRLLL,LLRRRLLLLRLLL,1,276,-2,2,1,1,flexible,135918,135718,135719,135922,4,9,9,-17,12,N,2,-24,12,9,14,true
+LLRLLLRRLLLRLRRL,LLRLLLRRLLLRLRRL,1,292,-2,-2,2,3,flexible,141563,141561,141562,141563,0,8,9,-29,-43,W,2,-41,-46,12,8,false
+LLLLLRRRLLL,LLLLLRRRLLL,1,136,-2,2,1,1,flexible,143356,143355,143356,143405,49,8,9,-30,1,N,2,-34,2,7,6,false
+LRLRRRLLLRRLRRL,LRLRRRLLLRRLRRL,1,166,-1,-3,1,2,flexible,143396,143395,143396,143396,0,8,9,-24,-25,S,3,-31,-33,8,8,false
+LLRLRLLLRLLLLLL,LLRLRLLLRLLLLLL,1,428,-2,2,2,5,flexible,145322,144909,144910,145690,368,9,9,-45,38,N,2,-54,30,10,22,true
+LLLLRRRRRLLLLLR,LLLLRRRRRLLLLLR,1,474,3,3,1,1,flexible,149793,149792,149793,150264,471,13,13,30,28,E,3,24,28,11,11,true
+LLLRLRRRRL,LLLRLRRRRL,1,168,-2,-2,1,1,flexible,163366,163365,163366,163367,1,9,9,-41,-30,S,2,-47,-35,7,7,true
+LLRLRRLLLLLLRL,LLRLRRLLLLLLRL,1,260,-2,2,1,1,flexible,165334,165333,165334,165590,256,9,9,1,64,N,2,-10,64,12,14,true
+LLLLLLLRRLLRRRL,LLLLLLLRRLLRRRL,1,2404,6,6,1,1,flexible,163225,162046,162047,163225,0,24,25,54,-36,E,6,55,-36,14,25,false
+LRRLLRLRLRLLL,LRRLLRLRLRLLL,1,132,2,2,1,3,flexible,166793,166791,166792,166793,0,8,9,36,32,E,2,37,28,7,8,false
+LRLRLRRLLLRLRRLL,LRLRLRRLLLRLRRLL,1,560,-8,0,1,2,flexible,167093,167092,167093,167113,20,16,17,-96,32,W,8,-119,25,23,13,false
+LRRLLRLRLRLLLRRR,LRRLLRLRLRLLLRRR,1,1726,-9,-3,1,3,flexible,166215,166214,166215,166217,2,24,25,-35,-41,W,9,-70,-60,35,25,false
+LRLLLRRLRLLRRLR,LRLLLRRLRLLRRLR,1,140,-2,-2,1,2,flexible,170325,170320,170321,170422,97,9,9,-14,-46,W,2,-20,-50,9,6,true
+LLRLRLLLRLRRL,LLRLRLLLRLRRL,1,244,-2,2,2,5,flexible,171852,171847,171848,172089,237,9,9,-32,35,N,2,-40,33,9,11,true
+LLLLRLLLRLRLRLL,LLLLRLLLRLRLRLL,1,340,-2,2,1,1,flexible,176246,175926,175927,176263,17,9,9,-15,36,N,2,-28,36,14,7,true
+LRLRRRRLRRRLRRR,LRLRRRRLRRRLRRR,1,212,-2,2,1,2,flexible,185763,185552,185553,185763,0,8,9,-53,19,W,2,-64,16,11,10,false
+LLRLRRLLLLLRLLRR,LLRLRRLLLLLRLLRR,1,712,2,2,1,1,flexible,185849,185581,185582,185850,1,9,9,60,52,E,2,59,52,40,29,true
+LRLRRRRLLLRRRLR,LRLRRRRLLLRRRLR,1,168,-2,2,1,2,flexible,186647,186516,186517,186686,39,9,9,-19,39,W,2,-25,39,8,10,true
+LRLRLRRLLLRLRRL,LRLRLRRLLLRLRRL,1,660,0,8,1,2,flexible,187171,187170,187171,187732,561,17,17,-55,61,E,0,-60,60,16,25,true
+LRLLRRL,LRLLRRL,1,168,2,-2,1,2,flexible,192632,192626,192627,192732,100,9,9,44,-9,S,2,43,-15,7,10,true
+LLRRRLRLLLLRLLLL,LLRRRLRLLLLRLLLL,1,1242,9,-9,1,1,flexible,192690,192512,192513,192691,1,37,37,-7,-36,S,9,-7,-54,21,19,true
+LLRRRLRLLLRLLRRL,LLRRRLRLLLRLLRRL,1,1702,-15,15,1,1,flexible,193422,193417,193418,193467,45,60,61,-47,10,N,15,-75,11,29,24,false
+LLLLLLRRLLRRLRL,LLLLLLRRLLRRLRL,1,1516,-6,-6,2,1,flexible,194333,194331,194332,194368,35,25,25,-42,8,W,6,-52,-8,11,17,true
+LLRRRLRLRLLRLRRR,LLRRRLRLRLLRLRRR,1,638,-5,-5,1,1,flexible,196108,195466,195467,196108,0,20,21,-52,-33,S,5,-65,-53,20,20,false
+LRRRLRRLLLLRRRL,LRRRLRRLLLLRRRL,1,270,-3,3,1,4,flexible,209697,209695,209696,209697,0,12,13,-62,46,W,3,-70,45,8,7,false
+LLLRLLRLLRLRLRR,LLLRLLRLLRLRLRR,1,164,-2,-2,2,1,flexible,221031,221025,221026,221031,0,8,9,-57,-19,W,2,-65,-23,8,7,false
+LLRLRRLLLLLLLLRR,LLRLRRLLLLLLLLRR,1,648,-2,2,1,1,flexible,222102,221765,221766,222102,0,8,9,-13,58,N,2,-50,59,40,23,false
+LLLRRLRLLLLLLLRL,LLLRRLRLLLLLLLRL,1,1324,-6,-6,1,1,flexible,222489,222488,222489,223001,512,25,25,-42,-28,W,6,-52,-46,11,19,true
+LLRRLRLLRLRLLRLR,LLRRLRLLRLRLLRLR,1,692,6,-6,1,1,flexible,223310,223308,223309,223310,0,24,25,7,-50,S,6,6,-68,18,18,false
+LRLRRRLLLRRRLRR,LRLRRRLLLRRRLRR,1,186,3,-1,1,2,flexible,224308,224307,224308,224427,119,9,9,38,-23,N,-1,38,-27,9,9,true
+LRLRRRRLRRRRLR,LRLRRRRLRRRRLR,1,292,-2,-2,1,2,flexible,229416,229381,229382,229420,4,9,9,-14,-37,S,2,-24,-48,11,12,true
+LLLLLLLLLLLRL,LLLLLLLLLLLRL,1,676,2,-2,10,1,flexible,245516,245094,245095,245516,0,8,9,22,-41,S,2,18,-49,8,8,false
+LLRLRRLLLRLLL,LLRLRRLLLRLLL,1,168,2,2,1,1,flexible,248591,248583,248584,248604,13,9,9,57,13,E,2,57,13,7,11,true
+LLRRLLLRLRR,LLRRLLLRLRR,1,62,-1,1,1,1,flexible,547533,547470,547471,547533,0,3,5,-30,44,W,1,-35,40,5,6,false
+LRRRRLRRRLLRRR,LRRRRLRRRLLRRR,1,240,-2,2,1,5,flexible,3440817,3440816,3440817,3440876,59,7,9,-46,106,W,2,-56,99,10,10,false
+LLLLLLRRLRRR,LLLLLLRRLRRR,1,98,1,1,3,1,flexible,560150,560147,560148,560223,73,5,5,57,-44,N,1,57,-44,6,5,true
+</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id), num=n=>n.toLocaleString("en-GB");
+const [head,...records]=el("records").textContent.trim().split("\n");
+const rows=records.map(line=>{
+ const entries=line.split(',');
+ return Object.fromEntries(head.split(',').map((k,i)=>[k,isNaN(+entries[i])?entries[i]:+entries[i]]));
+});
+const inside=r=>r.contains_previous==='true';
+
+const paired=r=>r.run_bound-r.box_runs-Number(!inside(r));
+const joint=r=>r.rule==='LLRRLLLRLRR'||r.rule==='LRRRRLRRRLLRRR';
+const groups=[['All 237',()=>true],['New 19',(_,i)=>i>=215&&i<234],
+ ['First 10 of 19',(_,i)=>i>=215&&i<225],['Next 9 of 19',(_,i)=>i>=225&&i<234],['Previous 18',(_,i)=>i>=197&&i<215],
+ ['First 9 of 18',(_,i)=>i>=197&&i<206],['Next 9 of 18',(_,i)=>i>=206&&i<215],
+ ['Position to box > period',r=>r.rectangle-r.position>r.period],
+ ['Two short waits',r=>r.rectangle-r.position>r.period&&r.clock-r.position<=r.period&&r.delay<=r.period],['Previous 16',(_,i)=>i>=181&&i<197],
+ ['First 7 of 16',(_,i)=>i>=181&&i<188],['Next 9 of 16',(_,i)=>i>=188&&i<197],['Previous 30',(_,i)=>i>=151&&i<181],
+ ['First 11 of 30',(_,i)=>i>=151&&i<162],['Next 19 of 30',(_,i)=>i>=162&&i<181],['Previous 25',(_,i)=>i>=126&&i<151],
+ ['First 10 of 25',(_,i)=>i>=126&&i<136],['Next 15 of 25',(_,i)=>i>=136&&i<151],['Joint wraps',joint],['Previous 26',(_,i)=>i>=100&&i<126],
+ ['First 14 of 26',(_,i)=>i>=100&&i<114],['Last 12 of 26',(_,i)=>i>=114&&i<126],
+ ['Short sample',(_,i)=>i<234],['First 62',(_,i)=>i<62],['Next 38',(_,i)=>i>=62&&i<100],
+ ['Paired changes',paired],['Changing wrap',r=>!inside(r)],['Two deductions',r=>r.run_bound-r.box_runs===2],
+ ['Four distinct clocks',r=>r.clock>r.pose&&r.delay],['Immediate',r=>!r.delay],
+ ['Prior cell inside',inside],['Other obstruction',r=>!inside(r)&&r.delay],['Longer than a period',r=>r.delay>r.period]]
+ .map(([name,f],i)=>[i===0?name:name+' · '+rows.filter(f).length,f]);
+
+function inspectWindows(r){
+ const p=r.period,points=replay(r,r.clock).path.concat(replay(r,r.clock+p).path);
+ const X=new Map(),Y=new Map(),boxes=[],pairs=[];
+ const outside=([x,y],[w,e,s,n])=>x<w||x>e||y<s||y>n;
+ const change=(M,x,n)=>{const v=(M.get(x)||0)+n;if(v)M.set(x,v);else M.delete(x)};
+ const update=([x,y],n)=>{change(X,x,n);change(Y,y,n)};
+ const hull=()=>[Math.min(...X.keys()),Math.max(...X.keys()),Math.min(...Y.keys()),Math.max(...Y.keys())];
+ points.slice(0,p).forEach(z=>update(z,1));boxes.push(hull());
+ let runs=1,wrap=0;
+ for(let i=0;i<p;i++){
+   update(points[i],-1);update(points[i+p],1);
+   const next=hull(),moves=next.filter((v,j)=>v!==boxes[i][j]).length;
+   boxes.push(next);
+   const loss=outside(points[i],next),gain=outside(points[i+p],boxes[i]);
+   if(moves!==Number(loss)+Number(gain))throw Error('Unexpected edge motion at '+r.rule+' '+i);
+   if(loss&&gain)pairs.push(i);
+   if(i===p-1)wrap=Number(moves>0);else if(moves)runs++;
+ }
+ if(runs!==r.box_runs||wrap!==Number(!inside(r))||pairs.length!==paired(r)||pairs.includes(p-1)!==joint(r))
+   throw Error('Window count mismatch for '+r.rule);
+ const slider=el('offset'),buttons=el('offsets');
+ slider.max=p-1;buttons.replaceChildren();
+ function slide(i){
+   slider.value=i;el('back').disabled=i===0;el('forward').disabled=i===p-1;
+   for(const btn of buttons.children)btn.setAttribute('aria-pressed',+btn.value===i);
+   const a=boxes[i],b=boxes[i+1],out=points[i],added=points[i+p],seam=i===p-1;
+   const names=['west','east','south','north'],diff=[];
+   a.forEach((v,j)=>{if(v!==b[j])diff.push(names[j]+' edge moves from '+v+' to '+b[j])});
+   const kind=diff.length===2?'Paired change':diff.length?'One edge moves':'Unchanged box';
+   el('transition').textContent=kind+(seam?' · wrap':'');
+   el('where').textContent='Offset '+num(i)+' → '+num(i+1)+' · start '+num(r.clock+i);
+   el('effect').textContent='Remove ('+out.join(', ')+') and add ('+added.join(', ')+'). '+
+    (diff.length?'The '+diff.join(' and the ')+'.':'All four bounds stay fixed.')+
+    (seam?' This step reaches the translated first window.':'');
+   el('balance').textContent=r.run_bound+' bound − '+pairs.length+' paired − '+wrap+' wrap = '+runs+' runs';
+   const svg=el('motion'),l=Math.min(a[0],b[0]),u=Math.max(a[1],b[1]),d=Math.min(a[2],b[2]),t=Math.max(a[3],b[3]);
+   svg.setAttribute('viewBox',[l-1.25,-t-1.25,u-l+2.5,t-d+2.5].join(' '));
+   svg.setAttribute('aria-label',el('where').textContent+'. '+el('effect').textContent);
+   const rect=([w,e,s,n],style)=>`<rect x="${w-.5}" y="${-n-.5}" width="${e-w+1}" height="${n-s+1}" ${style}/>`;
+   const mark=([x,y],color,plus)=>`<g transform="translate(${x} ${-y})"><circle r=".45" fill="${color}"/>
+    <path d="M-.27 0H.27 ${plus?'M0 -.27V.27':''}" stroke="#fff" stroke-width=".115"/></g>`;
+   const center=[Math.max(a[0],b[0]),Math.min(a[1],b[1]),Math.max(a[2],b[2]),Math.min(a[3],b[3])];
+   svg.innerHTML=rect(a,'fill="#fbc6ad"')+rect(b,'fill="#93dec8"')+rect(center,'fill="url(#tile)"')+
+    '<polyline fill="none" stroke="#618b84" opacity=".68" stroke-width=".13" points="'+
+    points.slice(i,i+p+1).map(([x,y])=>x+','+(-y)).join(' ')+'"/>'+
+    rect(b,'fill="none" stroke="#026b5e" stroke-width=".15"')+
+    rect(a,'fill="none" stroke="#a4421b" stroke-dasharray=".37 .25" stroke-width=".095"')+
+    mark(out,'#a53d1e',false)+mark(added,'#006259',true);
+   el('inspect').onclick=()=>{draw(r,r.clock+i);el('test').scrollIntoView()};
+ }
+ for(const i of new Set([...pairs,p-1])){
+   const b=document.createElement('button');b.value=i;
+   b.textContent=(i===p-1?'Wrap ':'Pair ')+num(i);b.onclick=()=>slide(i);buttons.append(b);
+ }
+ slider.oninput=()=>slide(+slider.value);
+ el('back').onclick=()=>slide(+slider.value-1);el('forward').onclick=()=>slide(+slider.value+1);
+ slide(pairs[0]??(wrap?p-1:0));
+ const j=rows.indexOf(r);
+ const file=(j<62?'Short62':j<100?'Short38':j<126?'Short26':j<151?'Short25':j<181?'Short30':j<197?'Short16':j<215?'Short18':j<234?'Short19':j<236?'WrapCases':'GapReturn60')+'/'+r.rule+'.lean';
+ const src=document.createElement('a');src.textContent=file;
+ src.href='https://github.com/lcww1/turmite-lean-interop/blob/1321e526e06674cd2728a975cf56f44e0aee400a/studies/atlas-cohort/'+file;
+ const ref=document.createElement('a');ref.href='index.html#'+r.rule;ref.textContent='Atlas';
+ el('facts').append(' · ',src,' · ',ref);
+ for(const b of el('examples').children)b.setAttribute('aria-pressed',b.value===r.rule);
+}
+let selected,group;
+const shifts=[[0,1],[1,0],[0,-1],[-1,0]], key=(x,y)=>x+','+y;
+const origins=new Map();
+function replay(r,s){
+ const p=r.period,dx=r.dx,dy=r.dy;
+ const saved=origins.get(r);
+ if(s<r.clock)throw Error('Start before the observation clock');
+ let x=0,y=0,h=0,early;
+ if(saved)({x,y,h}=saved);
+ const field=new Map(saved?.tape),path=[];
+ for(let i=saved?r.clock:0;i<s+p;i++){
+   if(!saved&&i===r.clock)origins.set(r,{x,y,h,tape:new Map(field)});
+   if(i===s)early=new Map(field);
+   const k=key(x,y),a=field.get(k)||0;
+   if(i>=s)path.push([x,y]);
+   if(a+1===r.rule.length)field.delete(k);else field.set(k,a+1);
+   h=(h+(r.rule[a]==='L'?3:1))%4;x+=shifts[h][0];y+=shifts[h][1];
+ }
+ const xs=path.map(z=>z[0]),ys=path.map(z=>z[1]);
+ const w=Math.min(...xs),e=Math.max(...xs),b=Math.min(...ys),n=Math.max(...ys);
+ const domain=new Set(early.keys());
+ for(const label of field.keys()){
+  const [u,v]=label.split(',').map(Number);domain.add(key(u-dx,v-dy));
+ }
+ const clashes=[];
+ for(const label of domain){
+  const [u,v]=label.split(',').map(Number);
+  const a=early.get(label)||0,c=field.get(key(u+dx,v+dy))||0;
+  if(a===c)continue;
+  let i=u,j=v,k=0;
+  while((dx>0?i>e:dx<0&&i<w)||(dy>0?j>n:dy<0&&j<b)){i-=dx;j-=dy;k++}
+  if(w<=i&&i<=e&&b<=j&&j<=n)clashes.push({u,v,a,c,i,j,k});
+ }
+ const lost=r.rule==='LLRRRLRLRRLLLR'&&s>=101501&&s<102013;
+ if((s<r.rectangle||lost)!==!!clashes.length)throw Error('Disagreement at '+r.rule+' '+s);
+ return {path,w,e,b,n,clashes};
+}
+function draw(r,s){
+ const {path,w,e,b,n,clashes}=replay(r,s),a=el('map'),x=r.previous_x,y=r.previous_y;
+ const [i,j]=path[0],width=e-w+1,height=n-b+1;
+ a.setAttribute('viewBox',[Math.min(w,x)-1.5,-Math.max(n,y)-1.5,Math.max(x,e)-Math.min(x,w)+3,Math.max(y,n)-Math.min(y,b)+3].join(' '));
+ const red=clashes.map(q=>'<path transform="translate('+q.i+' '+(-q.j)+')" d="M-.32 -.32L.32 .32M-.32 .32L.32 -.32" stroke="#af3420" stroke-width=".21" stroke-linecap="round"><title>('+q.u+', '+q.v+') · '+q.a+' vs '+q.c+' · copy '+q.k+'</title></path>').join('');
+ a.innerHTML='<defs><pattern id="tile" patternUnits="userSpaceOnUse" x=".5" y=".5" width="1" height="1"><rect width="1" height="1" fill="#fff" stroke="#c5dacf" stroke-width=".045"/></pattern></defs>'+
+ '<rect x="'+(w-.5)+'" y="'+(-n-.5)+'" width="'+width+'" height="'+height+'" fill="url(#tile)" stroke="#157164" stroke-width=".09"/>'+
+ '<polyline stroke="#16816e" opacity=".85" stroke-linejoin="round" fill="none" stroke-width=".15" points="'+path.map(([u,v])=>u+','+(-v)).join(' ')+'"/>'+
+ '<circle cx="'+i+'" cy="'+(-j)+'" r=".34" fill="#064944"><title>First departure</title></circle>'+
+ '<path transform="translate('+x+' '+(-y)+')" d="M0 -.53L.53 0L0 .53L-.53 0Z" stroke="#203557" fill="#dee9fa" stroke-width=".12"><title>Previous departure</title></path>'+red;
+ const q=clashes.find(v=>v.u===x&&v.v===y)||clashes[0],state=q?'no':'yes';
+ el('decision').className=el('witness').className=state;
+ el('decision').textContent='Move '+num(s)+' · '+(q?'fails':'passes');
+ el('witness').textContent=q?(clashes.length===1?'One conflict':num(clashes.length)+' conflicts')+
+  '. At ('+q.u+', '+q.v+') the phase is '+q.a+'. One period later its translate reads '+q.c+'. '+
+  (q.k?'The mark is in forward copy '+q.k+'.':'The mark lies in this box.') :
+  'The '+width+' × '+height+' box and all its forward copies agree. '+(r.rule==='LLRRRLRLRRLLLR'&&s<101501?
+   'The next interruption begins at 101,501 and clears at 102,013.':
+   'Every later start also works at lag '+num(r.period)+'.');
+ el('reason').textContent='At move '+num(r.clock)+', the prior cell ('+x+', '+y+') '+
+ (inside(r)?'lies inside the box. Its phases disagree, so the first test must fail.':
+  r.delay?'lies outside the box and its entire forward sweep. A different cell must block the first test.':
+  'lies outside the box and the drift points forward along the arrival heading. No conflict blocks the first test.');
+ el('runs').textContent='There are '+r.box_runs+' runs in the first period of starts. '+
+   (inside(r)?'The wrap leaves the bound of '+r.run_bound+' unchanged.':
+    'The wrap lowers the bound from '+r.run_bound+' to '+(r.run_bound-1)+'.')+
+   (paired(r)?' Paired changes account for the remaining difference.':'');
+ for(const [id,t] of [['loss',101501],['clear',102013]]){
+  el(id).hidden=r.rule!=='LLRRRLRLRRLLLR';el(id).onclick=()=>draw(r,t);
+  el(id).setAttribute('aria-pressed',s===t);
+ }
+ const slider=el('slider');
+ slider.value=s;el('minus').disabled=s===r.clock;el('plus').disabled=s===+slider.max;
+ for(const [id,t] of [['first',r.clock],['last',r.rule==='LLRRRLRLRRLLLR'?102012:r.rectangle-1],['pass',r.rectangle]]){
+  el(id).disabled=t<r.clock;el(id).onclick=()=>draw(r,t);el(id).setAttribute('aria-pressed',s===t);
+ }
+}
+function show(r){
+ selected=r;el('word').value=r.rule;
+ el('amount').textContent=(group.indexOf(r)+1)+' of '+group.length;
+ el('facts').textContent='Lag '+num(r.period)+' · drift ('+r.dx+', '+r.dy+') · minimum visits '+r.min_visits+' · least alternative phase '+r.alternative;
+ el('times').innerHTML=[['Position',r.position,'First translation'],['Pose and turns',r.pose,'+1 move'],
+  ['Observation',r.clock,r.clock===r.pose?'Same move':'+'+(r.clock-r.pose)+' moves'],['Rectangle',r.rectangle,r.delay?'+'+r.delay+(r.delay===1?' move':' moves'):'Same move']]
+  .map(([k,n,note])=>'<div><span>'+k+'</span><b>'+num(n)+'</b><small>'+note+'</small></div>').join('');
+ for(const btn of el('body').querySelectorAll('button')){
+  btn.setAttribute('aria-current',btn.textContent===r.rule);
+  btn.closest('tr').classList.toggle('active',btn.textContent===r.rule);
+ }
+ const s=el('slider');s.min=r.clock;s.max=r.rectangle+r.period;
+ draw(r,r.delay?r.rectangle-1:r.clock);inspectWindows(r);
+}
+function choose(i,preferred){
+ group=rows.filter(groups[i][1]);
+ el('word').replaceChildren(...group.map(r=>new Option(r.rule,r.rule)));
+ el('body').innerHTML=group.map(r=>'<tr><td><button>'+r.rule+'</button></td>'+
+  [r.period,r.position,r.pose,r.clock,r.rectangle,r.box_runs,+!inside(r),paired(r)].map(x=>'<td>'+num(x)+'</td>').join('')+
+  '<td>'+r.delay+'<span class="meter" style="width:'+100*r.delay/6425+'px"></span></td></tr>').join('');
+ el('body').querySelectorAll('button').forEach((b,j)=>b.onclick=()=>{show(group[j]);el('pick').scrollIntoView()});
+ show(group.find(r=>r.rule===preferred)||group[0]);
+}
+groups.forEach(([name],i)=>el('filter').add(new Option(name,i)));
+el('filter').onchange=e=>choose(+e.target.value,selected.rule);
+el('word').onchange=e=>show(group.find(r=>r.rule===e.target.value));
+el('slider').oninput=e=>draw(selected,+e.target.value);
+el('minus').onclick=()=>draw(selected,+el('slider').value-1);
+el('plus').onclick=()=>draw(selected,+el('slider').value+1);
+el('prev').onclick=()=>show(group[(group.indexOf(selected)+group.length-1)%group.length]);
+el('next').onclick=()=>show(group[(group.indexOf(selected)+1)%group.length]);
+for(const btn of el('examples').children)
+ btn.onclick=()=>{el('filter').value=0;choose(0,btn.value)};
+choose(0,el('examples').firstElementChild.value);
+</script></main>
+<!-- foot --><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer><!-- /foot --></body></html>

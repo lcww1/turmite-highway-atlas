@@ -52,6 +52,30 @@ class AtlasPages(unittest.TestCase):
             self.assertEqual(form.locator("[data-step='-1']").is_disabled(), n == 1)
             self.assertEqual(form.locator("[data-step='1']").is_disabled(), n == last)
 
+    def test_corner_history(self):
+        self.page.goto((ROOT / "studies.html").as_uri())
+        self.page.locator("a[href='corner-history.html']").first.click()
+        expect(self.page.locator("#name")).to_contain_text("Last 72")
+        self.page.locator("#walks button").nth(1).click()
+        expect(self.page.locator("#readout")).to_contain_text("phase 15")
+        self.page.locator("#time").select_option("4")
+        expect(self.page.locator("#readout")).to_contain_text("16 departures · phase 0")
+        for name in ("corner-history", "drift-lines", "paths237"):
+            if name != "corner-history":
+                self.page.locator("a[href='" + name + ".html']").first.click()
+            for width in (320, 390, 768, 1200):
+                self.page.set_viewport_size({"width": width, "height": 900})
+                self.assertTrue(self.page.evaluate("document.body.scrollWidth <= innerWidth"), (name, width))
+            if name == "drift-lines":
+                expect(self.page.locator(".stripe")).to_have_count(2)
+                self.page.locator("#examples button").nth(1).click()
+                expect(self.page.locator(".stripe")).to_have_count(3)
+                self.page.locator("#copy").uncheck()
+                expect(self.page.locator(".stripe")).to_have_count(2)
+        expect(self.page.locator("#body tr")).to_have_count(237)
+        self.page.locator("#filter").select_option(label="New 19 · 19")
+        expect(self.page.locator("#body tr")).to_have_count(19)
+
     def test_opposite_corners(self):
         self.page.goto((ROOT / "studies.html").as_uri())
         self.page.locator("a[href='opposite.html']").first.click()

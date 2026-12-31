@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 31 December 2026 · What a snapshot remembers
+
+The [snapshot reader](https://lcww1.github.io/turmite-highway-atlas/corner-history.html) follows the erasure of the last shared site on a control proved from blank and two permanent marks on a conditional path. The [line explorer](https://lcww1.github.io/turmite-highway-atlas/drift-lines.html) plots 5,933 lines of disagreements, including two interruptions proved for LRLLRRL. The [short-path study](https://lcww1.github.io/turmite-highway-atlas/paths237.html) now covers 237 primitive paths. [Proofs and attribution](https://github.com/lcww1/turmite-lean-interop/blob/1321e526e06674cd2728a975cf56f44e0aee400a/studies/atlas-cohort/RESULTS-102375435.md).
+
 ## 30 December 2026 · Opposite corners
 
 [Two rules from blank](https://lcww1.github.io/turmite-highway-atlas/opposite.html) have the same drift per least reading period and lose opposite corners. A third rule switches corners under an explicit entrance hypothesis. [The note](https://github.com/lcww1/turmite-lean-interop/blob/ebac1d8b9e88fd0751dbf7eb13a16dab86508aae/studies/atlas-cohort/RESULTS-92274688.md) gives the Lean statements. [The site explorer](https://lcww1.github.io/turmite-highway-atlas/site-runs.html) illustrates the general theorem on 762 numerically surveyed interruptions. [The path explorer](https://lcww1.github.io/turmite-highway-atlas/paths218.html) compares 218 verified primitive paths.
