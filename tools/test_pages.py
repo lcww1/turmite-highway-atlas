@@ -52,6 +52,29 @@ class AtlasPages(unittest.TestCase):
             self.assertEqual(form.locator("[data-step='-1']").is_disabled(), n == 1)
             self.assertEqual(form.locator("[data-step='1']").is_disabled(), n == last)
 
+    def test_twice_around(self):
+        self.page.goto((ROOT / "studies.html").as_uri())
+        self.page.locator("a[href='extreme-visits.html']").first.click()
+        expect(self.page.locator("#focus")).to_contain_text("17,276,019")
+        self.page.locator("#nextLoss").click()
+        self.page.locator("#nextLoss").click()
+        expect(self.page.locator("#focus")).to_contain_text("17,276,158")
+        self.page.locator("button[data-t='3']").first.click()
+        expect(self.page.locator("#time0")).to_have_text("16,329,027")
+        for name in ("extreme-visits", "paths264"):
+            if name == "paths264":
+                self.page.locator("a[href='paths264.html']").first.click()
+            for width in (320, 390, 768, 1200):
+                self.page.set_viewport_size({"width": width, "height": 900})
+                self.assertTrue(self.page.evaluate("document.body.scrollWidth <= innerWidth"), (name, width))
+        expect(self.page.locator("#body tr")).to_have_count(264)
+        self.page.locator("#word").select_option("LLRRRLLLLRRLL")
+        self.page.locator("#loss").click()
+        expect(self.page.locator("#decision")).to_contain_text("508,773")
+        self.page.locator("#clear").click()
+        expect(self.page.locator("#decision")).to_contain_text("509,045")
+        self.assertTrue(self.page.locator("#facts a").first.get_attribute("href").endswith("/Gap328.lean"))
+
     def test_corner_history(self):
         self.page.goto((ROOT / "studies.html").as_uri())
         self.page.locator("a[href='corner-history.html']").first.click()

@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 31 December 2026 · Twice around a square
+
+[Inspect the 22 extremes](https://lcww1.github.io/turmite-highway-atlas/extreme-visits.html) of a path at 16,777,216 moves and the precise order in which they lose their places. The later corner switch remains conditional. [Compare 264 primitive paths](https://lcww1.github.io/turmite-highway-atlas/paths264.html) including one with 50 passing starts followed by 272 failures at every lag. [Lean proofs and credit](https://github.com/lcww1/turmite-lean-interop/blob/7f10454cf472902373eca4368fd842b17dacab5b/studies/atlas-cohort/RESULTS-SWITCH16.md).
+
 ## 31 December 2026 · What a snapshot remembers
 
 The [snapshot reader](https://lcww1.github.io/turmite-highway-atlas/corner-history.html) follows the erasure of the last shared site on a control proved from blank and two permanent marks on a conditional path. The [line explorer](https://lcww1.github.io/turmite-highway-atlas/drift-lines.html) plots 5,933 lines of disagreements, including two interruptions proved for LRLLRRL. The [short-path study](https://lcww1.github.io/turmite-highway-atlas/paths237.html) now covers 237 primitive paths. [Proofs and attribution](https://github.com/lcww1/turmite-lean-interop/blob/1321e526e06674cd2728a975cf56f44e0aee400a/studies/atlas-cohort/RESULTS-102375435.md).
