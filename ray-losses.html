@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One loss or two? · Turmite Highway Atlas</title>
+<meta name="description" content="Compare 31 landings. Two earlier approaches agree on all 81 phases around the head and the first 54 history queries, yet they have different outcomes.">
+<link rel="stylesheet" href="navigation.css">
+<style>
+:root{--ink:#102f37;--green:#08675b;--clay:#a13919;--line:#c3d2ce;--soft:#e8f3ef;--muted:#466065}
+*{box-sizing:border-box}body{margin:0;background:#fffefa;color:var(--ink);font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1060px,92%);margin:auto;padding-bottom:70px}main header,main nav,.line,.buttons{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+main header,.line{justify-content:space-between}main header{padding:22px 0;border-bottom:1px solid var(--ink)}
+a{color:var(--green);text-underline-offset:4px}main nav{font-size:.91rem;gap:20px}
+label,.eyebrow,th{font-weight:700;font-size:.75rem;letter-spacing:.11em;text-transform:uppercase;color:var(--green)}
+h1,h2,h3,p{margin:0}h1,h2,h3{font:normal clamp(2rem,4.1vw,3.1rem)/1.13 Georgia,serif;letter-spacing:-.02em}
+h1{font-size:clamp(2.6rem,6vw,4.7rem);margin:8px 0 15px}h2{font-size:2rem;margin-bottom:12px}h3{font-size:1.7rem}
+.intro{margin:30px 0 26px;max-width:850px}.intro p{font-size:clamp(1rem,1.75vw,1.2rem);max-width:69ch}
+code{font: .92em ui-monospace,monospace;overflow-wrap:anywhere}
+button,select{background:transparent;border:1px solid #829897;color:var(--ink);border-radius:6px;min-height:42px;padding:7px 13px;font:inherit;cursor:pointer}
+button[aria-pressed=true],tr[aria-current=true] button{background:var(--green);color:white;border-color:var(--green)}
+button:disabled{opacity:.44;cursor:default}button:hover:enabled:not([aria-pressed=true]){box-shadow:inset 0 0 0 1px var(--green)}
+button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b66912;outline-offset:3px}
+.grid{display:grid;grid-template-columns:1.05fr 1fr;gap:30px;align-items:start;border-top:1px solid var(--line);margin:18px 0;padding:21px 0 8px}
+figure{margin:0;min-width:0}svg{display:block;width:100%;overflow:visible}svg text{fill:var(--ink);font:16px system-ui,sans-serif}
+figcaption,.note{color:var(--muted);font-size:.9rem}.plot{background:#f3f7f3;border-radius:9px;margin-bottom:8px}
+.grid{align-items:center;border-bottom:1px solid var(--line);padding-bottom:1.1em}
+#plot text{font-weight:650;text-anchor:middle;dominant-baseline:central}
+#plot .night{fill:white}
+#kind,h3{color:var(--clay)}
+#clock{margin:.35em 0}
+#bar{flex:1;min-width:60px;accent-color:var(--green)}
+#records{display:grid;grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:6px;margin:1em 0 2em}
+#records button{font-size:13px;padding:.4em}
+#records button strong{display:block}
+#records button:not([aria-pressed=true]) strong{color:var(--green)}
+article{max-width:82ch}
+p{margin:.6em 0}
+h3{margin:1em 0 .5em}
+.tip{margin:1em 0;padding:1em;border-left:4px solid var(--green);background:var(--soft)}
+#facts{display:grid;grid-template-columns:1fr 1fr;gap:.4em;font-size:14px;margin:1em 0}
+#facts b{border-top:1px solid var(--line);padding-top:.35em}
+#tile{display:grid;grid-template-columns:repeat(9,1fr);gap:2px;max-width:330px;margin:0 auto 10px}
+#tile span{display:grid;place-items:center;aspect-ratio:1;font:600 .96rem ui-monospace,monospace;background:#f3f6f3;color:#617878;border-radius:3px}
+#tile .ink,#tile .B,#tile .E{background:#d2e6df;color:var(--ink)}
+#tile .C{background:var(--clay);color:#fff}
+#tile .D{background:var(--green);color:#fff}
+#tile .A{background:var(--ink);color:#fff}
+.compare{max-width:100%;grid-template-columns:minmax(250px,340px) 1fr}
+@media(max-width:750px){.grid.compare{grid-template-columns:minmax(0,1fr)}}
+main footer{margin-top:2em;border-top:1px solid var(--line);padding-top:1em}
+@media(max-width:750px){.grid{grid-template-columns:1fr;gap:1em}#plot{max-height:300px}.buttons{gap:6px}.buttons button{font-size:14px;padding:6px 9px}#records{grid-template-columns:repeat(3,minmax(0,1fr))}#records button{font-size:12px}.intro{margin:20px 0}}
+</style>
+</head>
+<body><!-- mast --><a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="open-problems.html">Open problems</a><a href="studies.html" aria-current="page">Studies</a><a href="guide.html">Guide</a></nav></div></header><!-- /mast -->
+<main id="main">
+<header><b>TurmiteLean &nbsp; / &nbsp; LLLRLLRRLLLLRRR</b><nav><a href="joint-losses.html">Previous checkpoint</a><a href="paths331.html">331 blank paths</a></nav></header>
+<div class="intro">
+<div class="eyebrow">From blank &nbsp; / &nbsp; 41,943,040 moves</div>
+<h1>One loss or two?</h1>
+<p>At this checkpoint, 31 sites lie on the outer corners of the ant’s path. Each loses its place on a different move. On 16 of those moves a second site disappears from the same boundary. The difference is what the ant has visited along one ray.</p>
+</div>
+<div class="buttons">
+<button data-pick="0">Two losses</button><button data-pick="-2">Distant blocker</button><button data-pick="-3">Matching board</button><button data-pick="11">One loss</button>
+<button data-pick="5">Earlier blocker</button><button data-pick="-1">Two-cell gap</button>
+</div>
+<section class="grid" id="panel">
+<figure>
+<svg id="plot" class="plot" viewBox="0 0 438 368" role="img" aria-label="Path round a unit square and ray from A"></svg>
+<figcaption>North is up. Grey dots mark the lattice. A cross marks a blocker.</figcaption>
+</figure>
+<div aria-live="polite">
+<div class="eyebrow" id="label"></div>
+<h2 id="clock"></h2>
+<strong id="kind"></strong><p id="why"></p>
+<div id="facts"></div>
+<div class="line"><button id="prev" aria-label="Previous landing">←</button>
+<input id="bar" type="range" min="0" max="30" value="0" aria-label="Landing in time order">
+<button id="next" aria-label="Next landing">→</button></div>
+</div>
+</section>
+<h3>All 31 landings in time order</h3>
+<p>Choose a landing. The ant steps from the previous extreme C to the new head D. By the last landing, every original site has lost its place. <a href="losses40.csv" download>Download the records</a></p>
+<div id="records"></div>
+<article>
+<h2>Why the ray decides</h2>
+<p>For a northwest extreme, no other reached site is both at least as far north and at least as far west. Imagine C at (0, 0), A at (1, 1) and D at (0, 1). Before D, a site that could prevent A from being extreme must be directly north of A. Anything farther west would already have ruled out C. Other corners follow by rotation.</p>
+<p>When the ant lands at D, only C and A can lose their place in this order. Anything else D covers was already covered by C or A. A loses its place exactly when the entire open ray was clear. An old visit still counts even if the colour has cycled back to zero.</p>
+<div class="tip"><b>Try the gap.</b> On move 5,886 the two nearest cells are unvisited, but the third cell was reached on move 5,876. <button id="gap">See move 5,886</button></div>
+<h3>What the four reads tell us</h3>
+<p>At these 31 landings the approach is E → A → B → C → D. A, B and C read 0, 3 and 3. A read of 0 at E predicts a pair and 3 predicts a single. This shortcut works for the table. The ray argument applies to any rule with the same geometry.</p>
+</article>
+<section class="grid compare">
+<figure><div id="tile" role="img" aria-label="Nine by nine phases at both departures. C reads three, D has phase zero and A has phase one."><span class="blank" title="(-4, 4)">0</span><span class="blank" title="(-3, 4)">0</span><span class="blank" title="(-2, 4)">0</span><span class="blank" title="(-1, 4)">0</span><span class="blank" title="(0, 4)">0</span><span class="blank" title="(1, 4)">0</span><span class="blank" title="(2, 4)">0</span><span class="blank" title="(3, 4)">0</span><span class="blank" title="(4, 4)">0</span><span class="blank" title="(-4, 3)">0</span><span class="blank" title="(-3, 3)">0</span><span class="blank" title="(-2, 3)">0</span><span class="blank" title="(-1, 3)">0</span><span class="blank" title="(0, 3)">0</span><span class="blank" title="(1, 3)">0</span><span class="blank" title="(2, 3)">0</span><span class="blank" title="(3, 3)">0</span><span class="blank" title="(4, 3)">0</span><span class="blank" title="(-4, 2)">0</span><span class="blank" title="(-3, 2)">0</span><span class="blank" title="(-2, 2)">0</span><span class="blank" title="(-1, 2)">0</span><span class="blank" title="(0, 2)">0</span><span class="blank" title="(1, 2)">0</span><span class="blank" title="(2, 2)">0</span><span class="blank" title="(3, 2)">0</span><span class="blank" title="(4, 2)">0</span><span class="blank" title="(-4, 1)">0</span><span class="blank" title="(-3, 1)">0</span><span class="blank" title="(-2, 1)">0</span><span class="blank" title="(-1, 1)">0</span><span class="D" title="D · (0, 1)">0</span><span class="A" title="A · (1, 1)">1</span><span class="E" title="E · (2, 1)">1</span><span class="ink" title="(3, 1)">1</span><span class="ink" title="(4, 1)">1</span><span class="blank" title="(-4, 0)">0</span><span class="blank" title="(-3, 0)">0</span><span class="blank" title="(-2, 0)">0</span><span class="blank" title="(-1, 0)">0</span><span class="C" title="C · (0, 0)">3</span><span class="B" title="B · (1, 0)">4</span><span class="ink" title="(2, 0)">4</span><span class="ink" title="(3, 0)">4</span><span class="ink" title="(4, 0)">4</span><span class="blank" title="(-4, -1)">0</span><span class="blank" title="(-3, -1)">0</span><span class="blank" title="(-2, -1)">0</span><span class="blank" title="(-1, -1)">0</span><span class="ink" title="(0, -1)">3</span><span class="ink" title="(1, -1)">7</span><span class="ink" title="(2, -1)">7</span><span class="ink" title="(3, -1)">7</span><span class="ink" title="(4, -1)">7</span><span class="blank" title="(-4, -2)">0</span><span class="blank" title="(-3, -2)">0</span><span class="blank" title="(-2, -2)">0</span><span class="blank" title="(-1, -2)">0</span><span class="ink" title="(0, -2)">3</span><span class="ink" title="(1, -2)">6</span><span class="ink" title="(2, -2)">10</span><span class="ink" title="(3, -2)">10</span><span class="ink" title="(4, -2)">9</span><span class="blank" title="(-4, -3)">0</span><span class="blank" title="(-3, -3)">0</span><span class="blank" title="(-2, -3)">0</span><span class="blank" title="(-1, -3)">0</span><span class="ink" title="(0, -3)">3</span><span class="ink" title="(1, -3)">6</span><span class="ink" title="(2, -3)">8</span><span class="ink" title="(3, -3)">10</span><span class="ink" title="(4, -3)">11</span><span class="blank" title="(-4, -4)">0</span><span class="blank" title="(-3, -4)">0</span><span class="blank" title="(-2, -4)">0</span><span class="blank" title="(-1, -4)">0</span><span class="ink" title="(0, -4)">3</span><span class="ink" title="(1, -4)">6</span><span class="ink" title="(2, -4)">6</span><span class="ink" title="(3, -4)">8</span><span class="ink" title="(4, -4)">12</span></div>
+<figcaption>North is up. The ant faces west on the rust cell C. Its next landing D is green. A is dark.</figcaption></figure>
+<div>
+<h2>Same board nearby, different losses</h2>
+<p>This 9 × 9 square shows the phases immediately before two northwest landings. All 81 entries match. Both approaches read 0, 0, 3, 3. Even the first 54 cells north of A were unvisited on both occasions.</p>
+<p>At move 459,604 the whole ray was clear. At 3,740,694 an old visit 55 cells away kept A off the boundary. Choose a move to compare it in the diagram above.</p>
+<div class="buttons"><button data-jump="-3">459,604 · two</button><button data-jump="-2">3,740,694 · one</button><button data-jump="0">44,048,792 · two</button></div>
+<p class="note">The third example has the same four reads. The 9 × 9 match concerns the first two examples.</p>
+</div>
+</section>
+<article>
+<p>There are 47 distinct sites lost on the listed landings. The count excludes other moves between them. A later change of obstructing corner for a translating rectangle remains conditional on 17,514,700 moves to the proposed handoff.</p>
+</article>
+<script>
+const rows=[["NW",-290,567,3,3,44048792,-290,567,-290,568,0],["NW",-380,563,3,3,44049356,-380,563,-380,564,0],["NW",-474,515,3,3,44050032,-474,515,-474,516,0],["NW",-480,501,3,3,44050112,-480,501,-480,502,0],["NW",-486,487,3,3,44050224,-486,487,-486,488,0],["NW",-488,237,3,3,44051712,-488,237,-488,238,14],["SW",-488,-144,3,3,44054053,-488,-144,-489,-144,0],["SW",-470,-250,3,3,44054741,-470,-250,-471,-250,0],["SW",-460,-464,3,3,44056061,-460,-464,-461,-464,0],["SE",463,-464,3,3,44061614,463,-464,463,-465,0],["SE",465,222,3,3,44065718,465,222,465,221,14],["SE",467,224,3,3,44065734,467,224,467,223,6],["SE",469,226,3,3,44065750,469,226,469,225,6],["SE",471,236,3,3,44065814,471,236,471,235,6],["SE",481,310,3,3,44066422,481,310,481,309,0],["SE",483,364,3,3,44066766,483,364,483,363,14],["SE",485,368,3,3,44066786,485,368,485,367,6],["SE",487,370,3,3,44066802,487,370,487,369,6],["SE",489,372,3,3,44066818,489,372,489,371,6],["SE",491,382,3,3,44066882,491,382,491,381,14],["SE",493,384,3,3,44066898,493,384,493,383,6],["SE",495,386,3,3,44066914,495,386,495,385,6],["SE",497,388,3,3,44066930,497,388,497,387,6],["SE",499,390,3,3,44066946,499,390,499,389,6],["SE",501,392,3,3,44066962,501,392,501,391,6],["NE",501,491,3,3,44067555,501,491,502,491,0],["NE",347,505,3,3,44068571,347,505,348,505,0],["NE",343,551,3,3,44068855,343,551,344,551,0],["NE",111,585,3,3,44070451,111,585,112,585,0],["NE",107,607,3,3,44070607,107,607,108,607,0],["NW",-274,607,3,3,44072756,-274,607,-274,608,0]];
+const el=id=>document.getElementById(id),fmt=n=>n.toLocaleString('en-US'),pt=v=>'('+v.join(', ')+')',plus=(a,b,k=1)=>[a[0]+k*b[0],a[1]+k*b[1]];
+let idx=0;
+function draw(j){
+ idx=j;
+ const far=j===-2,twin=j===-3,gap=j<0, [corner,x,y,,,t,,,u,v,lag]=twin?["NW",-66,85,3,3,459604,-66,85,-66,86,0]:far?["NW",-173,-20,3,3,3740694,-173,-20,-173,-19,378]:gap?['SE',15,2,3,3,5886,15,2,15,1,10]:rows[j];
+ const C=[x,y],D=[u,v],step=[u-x,v-y],side=[step[1],-step[0]],A=plus(D,side),B=plus(C,side),E=plus(A,side),F=plus(A,step,far?55:gap?3:1);
+ const labels=j===-1?{A,B,C,D}:{E,A,B,C,D};
+ const path=Object.values(labels),pts=[...path,plus(A,step,3)];
+ const center=q=>(Math.min(...pts.map(p=>p[q]))+Math.max(...pts.map(p=>p[q])))/2;
+ const cx=center(0),cy=center(1),s=gap?67:76,xy=p=>[219+s*(p[0]-cx),184-s*(p[1]-cy)];
+ const dot=(p,r,fill,border='none')=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+r+'" fill="'+fill+'" stroke="'+border+'" stroke-width="2"/>';
+ const text=(p,l,k)=>'<text class="'+k+'" x="'+p[0]+'" y="'+p[1]+'">'+l+'</text>';
+ const ink='#102f37',red='#a13919',green='#08675b',paper='#fffefa';
+ let g='<defs><marker id="arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="'+ink+'"/></marker></defs>';
+ for(let a=-6;a<7;a++)for(let b=-6;b<7;b++){
+  const p=xy(plus(A,[a,b]));
+  if(p[0]>4&&p[0]<434&&p[1]>4&&p[1]<364)g+=dot(p,2.3,'#ccd6ce');
+ }
+ const line=(a,b,color,attrs)=>'<path d="M'+a.join(' ')+' L'+b.join(' ')+'" stroke="'+color+'" stroke-width="3" '+attrs+'/>';
+ g+=line(xy(A),xy(plus(A,step,3.32)),green,'stroke-dasharray="5 6"');
+ for(let i=1;i<=3;i++){
+   const p=xy(plus(A,step,i)),block=lag&&i===(gap?3:1);
+   if(far&&i===2){g+=dot(p,15,paper)+text(p,'⋮','ink');continue}
+   if(!lag||gap||block)g+=dot(p,block?16:8,block?ink:paper,green);
+   if(block)g+=text(p,'×','night');
+ }
+ for(let i=1;i<path.length;i++){
+   const a=xy(path[i-1]),b=xy(path[i]),r=[(b[0]-a[0])/s,(b[1]-a[1])/s];
+   g+=line(plus(a,r,19),plus(b,r,-22),ink,'marker-end="url(#arr)"');
+ }
+ for(const [name,z] of Object.entries(labels)){
+   const p=xy(z),fill=name==='C'||(name==='A'&&!lag)?red:name==='D'?green:paper;
+   g+=dot(p,18,fill,fill===paper?ink:fill)+text(p,name,fill===paper?'':'night');
+ }
+ el('plot').innerHTML=g;
+ el('plot').setAttribute('aria-label',corner+' landing at '+pt(D)+', '+(lag?'blocker at '+pt(F):'clear ray')+'.');
+ el('label').textContent=(gap?'Earlier example':'Landing '+(j+1)+' of 31')+' · '+corner;
+ el('clock').textContent='Move '+fmt(t);
+ el('kind').textContent=lag?'Only C loses its place.':'C and A both lose their place.';
+ el('why').textContent=twin?'The phases in the 9 × 9 square around C match those at 3,740,694. Here the entire ray north of A was unvisited, so A was still extreme.':far?'The ant reached '+pt(F)+' at 3,740,316. All 54 cells between A and this blocker were unvisited. The diagram shortens the ray.':gap?'A was already blocked. The ant reached '+pt(F)+' ten moves earlier, beyond two unvisited cells.':lag?'The ant reached '+pt(F)+' at '+fmt(t-lag)+', '+lag+' moves before D. That visit prevented A from being extreme.':'The ant first reached A three moves earlier. No site anywhere on the dashed ray had been reached. A was still extreme when the ant left C.';
+ el('facts').innerHTML=['C · '+pt(C),'D · '+pt(D),'A · '+pt(A),j===-1?'Outside the census':'Reads · '+(lag&&!far?3:0)+' → 0 → 3 → 3'].map(t=>'<b>'+t+'</b>').join('');
+ el('bar').disabled=gap;el('bar').value=Math.max(0,j);
+ el('prev').disabled=gap||j===0;el('next').disabled=j===30;
+ document.querySelectorAll('#records button').forEach((b,i)=>b.setAttribute('aria-pressed',i===j));
+ document.querySelectorAll('[data-pick]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.pick===j));
+}
+rows.forEach((r,j)=>{
+ const b=document.createElement('button');
+ b.innerHTML='<strong>'+r[0]+' · '+(r[10]?'single':'pair')+'</strong>'+fmt(r[5]);
+ b.onclick=()=>draw(j);el('records').append(b);
+});
+document.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>draw(+b.dataset.pick));
+el('bar').oninput=e=>draw(+e.target.value);
+el('prev').onclick=()=>draw(idx-1);el('next').onclick=()=>draw(Math.max(0,idx+1));
+document.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>{
+ draw(+b.dataset.jump);el('panel').scrollIntoView({block:'center'});
+});
+el('gap').onclick=()=>{draw(-1);el('panel').scrollIntoView()};
+draw(0);
+</script>
+<p><a href="https://github.com/lcww1/turmite-lean-interop/blob/8ea4150cbf9dc968a7274ee5b9a1c18be2137283/studies/atlas-cohort/RESULTS-SWITCH40.md">Short research note</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/8ea4150cbf9dc968a7274ee5b9a1c18be2137283/docs/CornerRay.md">General theorem</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/8ea4150cbf9dc968a7274ee5b9a1c18be2137283/studies/atlas-cohort/Sweep40/Contrast.lean">Matching windows in Lean</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/8ea4150cbf9dc968a7274ee5b9a1c18be2137283/studies/atlas-cohort/REVIEW-SWITCH40.md">Credit and verification</a></p></main>
+<!-- foot --><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer><!-- /foot --></body>
+</html>

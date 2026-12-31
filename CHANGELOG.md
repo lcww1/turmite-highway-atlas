@@ -6,6 +6,10 @@
 
 [Order 226 at 173 letters](data/family-24/period-812/common/README.md) closes the old gap. All 280 orders now occur at every length from 170. A [finite calculation for LLRRL](data/open-problems/research/seams.md) forces a three-level retreat before the next record. The [length-54 replay](data/open-problems/research/README.md) extends the verified prefix from blank. All eight problems remain open.
 
+## 31 December 2026 · One loss or two?
+
+[The new reader](https://lcww1.github.io/turmite-highway-atlas/ray-losses.html) explains all 47 losses on 31 landings after 41,943,040 moves. It also illustrates two earlier landings where a 9 × 9 view misses the difference. The [Lean study](https://github.com/lcww1/turmite-lean-interop/blob/8ea4150cbf9dc968a7274ee5b9a1c18be2137283/studies/atlas-cohort/RESULTS-SWITCH40.md) verifies the blank walk through 44,072,756, extends LLRRLLR through 58,720,256 and the period-172 pilot through 16,777,216. [Twenty more paths](https://lcww1.github.io/turmite-highway-atlas/paths331.html) bring the sample to 331.
+
 ## 31 December 2026 · Two ways to reach order 206
 
 The [two 178-letter rules](data/family-24/period-812/common/README.md) enter in opposite phases. All 280 orders now occur at every length from 174. At 173 the search lacks only order 226. The [four-crossing argument for LLRRL](data/open-problems/research/rings.md) gives a fixed retreat depth between records. All eight problems remain open.
