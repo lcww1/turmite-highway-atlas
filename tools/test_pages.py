@@ -52,6 +52,25 @@ class AtlasPages(unittest.TestCase):
             self.assertEqual(form.locator("[data-step='-1']").is_disabled(), n == 1)
             self.assertEqual(form.locator("[data-step='1']").is_disabled(), n == last)
 
+    def test_joint_losses(self):
+        self.page.goto((ROOT / "studies.html").as_uri())
+        self.page.locator("a[href='joint-losses.html']").first.click()
+        expect(self.page.locator("#changes")).to_contain_text("lost together")
+        self.page.locator("#sequence button").first.click()
+        expect(self.page.locator("#time")).to_contain_text("34,465,559")
+        self.page.locator("#sequence button").last.click()
+        expect(self.page.locator("#time")).to_contain_text("34,465,562")
+        expect(self.page.locator("#body tr")).to_have_count(32)
+        for name in ("joint-losses", "paths311"):
+            if name == "paths311":
+                self.page.locator("a[href='paths311.html']").first.click()
+            for width in (320, 390, 768, 1200):
+                self.page.set_viewport_size({"width": width, "height": 900})
+                self.assertTrue(self.page.evaluate("document.body.scrollWidth <= innerWidth"), (name, width))
+        expect(self.page.locator("#body tr")).to_have_count(311)
+        self.page.locator("#word").select_option("LRLRLRLRRRRRRLLR")
+        self.assertTrue(self.page.locator("#facts a").first.get_attribute("href").endswith("/Short700/LRLRLRLRRRRRRLLR.lean"))
+
     def test_losses(self):
         self.page.goto((ROOT / "studies.html").as_uri())
         self.page.locator("a[href='corner-losses.html']").first.click()

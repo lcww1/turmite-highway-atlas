@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 31 December 2026 · One landing, two losses
+
+[Three moves around a unit square](https://lcww1.github.io/turmite-highway-atlas/joint-losses.html) explain how the last two of 32 extremes at move 33,554,432 disappear together. The [Lean study](https://github.com/lcww1/turmite-lean-interop/blob/e4ecd745061a27d77a3e2109c73243dba142e5d0/studies/atlas-cohort/RESULTS-SWITCH32.md) also bounds consecutive pairs, extends LLRRLLR to 50,331,648 and checks five frame exits for the period-172 pilot. The [311-path reader](https://lcww1.github.io/turmite-highway-atlas/paths311.html) adds 22 verified blank paths.
+
 ## 31 December 2026 · Fifty cells away
 
 [One step replaces two sites](https://lcww1.github.io/turmite-highway-atlas/corner-losses.html) in the blank walk of LLLRLLRRLLLLRRR. At 25,165,824 moves the four frontiers have 27 distinct sites. By 29,136,120 every one has lost its place. The [Lean proofs](https://github.com/lcww1/turmite-lean-interop/blob/2feb4176956f057fbb480cb00586023c5d1faefd/studies/atlas-cohort/RESULTS-SWITCH24.md) leave the later switch conditional. The [path explorer](https://lcww1.github.io/turmite-highway-atlas/paths289.html) adds 25 blank paths, including a case with 1,296 choices of initial phases per six columns.
