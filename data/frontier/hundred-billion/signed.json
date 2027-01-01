@@ -1,0 +1,9 @@
+{
+  "time": "2027-01-01T19:01:55+00:00",
+  "horizon": 100000000000,
+  "inputs": 20493,
+  "conditional_highways": 406,
+  "finite": 20087,
+  "endpoints": "ffd916344559db260587627b2f1f9f0022cda63716f49749fc8992e9d132d0ec",
+  "proof": "35469228e9f791a890948ff93b54c93f15261c895645caa76458ad7904511b48"
+}

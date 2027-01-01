@@ -143,7 +143,7 @@ function renderList() {
             query + (extra ? " · view the later highway proof and trace" : " · check evidence in rule coverage")));
     }
     const campaign=el("campaign").value;
-    const filtered=rows.filter(r=>(!campaign || (campaign==="ten-billion" ? tenBillionRules.has(r.rule) : campaign==="radeon-ten" ? r.proof.startsWith("Radeon ten ·") : campaign==="radeon-twelve" ? r.proof.startsWith("Radeon twelve ·") : r.rule.length===16 && r.prior_status==="Priority unassessed")) &&
+    const filtered=rows.filter(r=>(!campaign || (campaign==="hundred-billion" ? hundredBillionRules.has(r.rule) : campaign==="ten-billion" ? tenBillionRules.has(r.rule) : campaign==="radeon-ten" ? r.proof.startsWith("Radeon ten ·") : campaign==="radeon-twelve" ? r.proof.startsWith("Radeon twelve ·") : r.rule.length===16 && r.prior_status==="Priority unassessed")) &&
         (!status || r.prior_status===status) &&
         (!shape || r.shape_status===shape) && (!traversal || r.traversal_status===traversal) &&
         r.rule.includes(query));
@@ -212,7 +212,7 @@ for(const id of ["search","order","campaign","priority","shape-filter","traversa
     el(id).addEventListener(id==="search"?"input":"change",()=>{page=0;renderList();});
 window.addEventListener("hashchange",()=>route(true));
 const initialView=new URLSearchParams(location.search).get("view");
-if (["frontier","ten-billion","radeon-twelve","radeon-ten"].includes(initialView)) {
+if (["frontier","hundred-billion","ten-billion","radeon-twelve","radeon-ten"].includes(initialView)) {
     el("assessments").open=true;
     el("campaign").value=initialView;
 }

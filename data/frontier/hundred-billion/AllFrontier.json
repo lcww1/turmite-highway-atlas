@@ -1,0 +1,13 @@
+{
+  "command": [
+    "leanchecker",
+    "AllFrontier"
+  ],
+  "source_sha256": {
+    "AllFrontier": "69c61ab26621692cebc9ce57d9e9910277ddf0155e2c86e0bf3c667959177f00"
+  },
+  "returncode": 0,
+  "elapsed": 188.93701237486675,
+  "stdout": "",
+  "stderr": ""
+}

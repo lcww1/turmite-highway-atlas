@@ -11,7 +11,7 @@ The first check replays two blank starts on a sparse board, checks the [forward 
 
 ## GPU frontier
 
-[Rebuild the 838 cases](FRONTIER.md) to check the physical clocks using C++ and C, reconstruct the measured entrances and run Lean. Only propagation from the stated entrance is a Lean claim about the blank orbit.
+[Rebuild the 1,244 cases](FRONTIER.md) to check the physical clocks using C++ and C, reconstruct the measured entrances and run Lean. Only propagation from the stated entrance is a Lean claim about the blank orbit.
 
 ## Look up a claim
 
@@ -43,7 +43,7 @@ A blank commit means the current checkout. The SHA-256 column hashes the entire 
 
 ## Literal replay
 
-For ordinary illustrated traces compile the C++17 checker. The three largest traces use their own compressed sheet checkers, linked on the cards. Some approaches take billions of moves.
+For ordinary illustrated traces compile the C++17 checker. For the full frontier, including `LRRLRRLLLLLRLRRL`, use the [larger-board build](FRONTIER.md#how-a-case-qualifies) with `-DLARGE_BOARD`. The three largest traces use their own compressed sheet checkers, linked on the cards. Some approaches take billions of moves.
 
 ```sh
 c++ -O3 -std=c++17 tools/replay.cpp -o replay
@@ -93,6 +93,6 @@ The catalogue checker validates trace consistency, plates and prefix families. I
 
 The [website](https://lcww1.github.io/turmite-highway-atlas/) includes the static pages, their local link targets and the files used by the interactive viewers. The repository and [release ZIP](https://github.com/lcww1/turmite-highway-atlas/releases/latest) include the full research archive. Use either of those for reproduction, including search inputs, deferred branches, source code and individual Markdown rule cards.
 
-For the period-1,212 study, the period-1,292 study and subsequent large studies the deployed site links to evidence files in the same Git revision using GitHub raw URLs. The ZIP keeps relative links to the local copies. A deployment can be reproduced from a tagged checkout with `GITHUB_SHA=$(git rev-parse HEAD) python3 -B tools/build_pages.py /path/to/new-directory`.
+For the 24-edge studies from period 1,132 onwards the deployed site links to evidence files in the same Git revision using GitHub raw URLs. The ZIP keeps relative links to the local copies. A deployment can be reproduced from a tagged checkout with `GITHUB_SHA=$(git rev-parse HEAD) python3 -B tools/build_pages.py /path/to/new-directory`.
 
 The [Pages workflow](.github/workflows/pages.yml) stages a web edition below the [GitHub Pages size limit](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits). Run `python3 -B tools/build_pages.py /path/to/new-directory` from a checkout to inspect it. The builder follows links from published HTML. When adding a download built dynamically in JavaScript, include its path in [the web build](tools/build_pages.py) and check the staged site.

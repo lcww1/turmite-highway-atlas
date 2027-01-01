@@ -281,6 +281,12 @@ function renderRecord(r) {
         clocks.append(element("li", link("data/frontier/ten-billion.csv", "Ten-billion-move search"),
             " · " + fmt(moves) + " physical moves (" + method + ")."));
     }
+    if (coverageRefs.hundredBillion[r.rule]) {
+        const [moves, source] = coverageRefs.hundredBillion[r.rule];
+        const method = source === "sparse" ? "sparse CPU replay" : "Metal GPU";
+        clocks.append(element("li", link("data/frontier/hundred-billion.csv", "100-billion-move search"),
+            " · " + fmt(moves) + " physical moves (" + method + ")."));
+    }
     if (coverageRefs.frontier[r.rule]) {
         const [path, pose, full] = coverageRefs.frontier[r.rule];
         cite(link("frontier.html#"+r.rule,"Frontier highway")," · position " + fmt(path) +

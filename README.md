@@ -4,6 +4,8 @@ How many ways can an ant trace the same drawing? In [one family](FAMILY24.md) th
 
 **[Browse the atlas](https://lcww1.github.io/turmite-highway-atlas/) · [Rule records by length](catalogue/README.md) · [Open problems](OPEN_PROBLEMS.md) · [Check a rule](#check-a-rule) · [Download the ledger](data/coverage/rules.csv) · [Explore the drawings](https://lcww1.github.io/turmite-highway-atlas/shapes.html) · [Browse studies](https://lcww1.github.io/turmite-highway-atlas/studies.html)**
 
+**1 January 2027** · [406 highways from 100 billion moves](https://lcww1.github.io/turmite-highway-atlas/index.html?view=hundred-billion#catalogue) · [118 added drawings](https://lcww1.github.io/turmite-highway-atlas/shapes.html?set=hundred-billion#browse) · [Three clocks and Lean certificates](https://lcww1.github.io/turmite-highway-atlas/frontier.html#clocks) · [Results, cost and next experiments](FRONTIER.md#what-the-extra-moves-bought)
+
 **29 December 2026** · [21 more twelve-letter highways by ten billion moves](data/radeon-ten/README.md) · [Browse the plates](https://lcww1.github.io/turmite-highway-atlas/index.html?view=radeon-ten#catalogue) · Five added drawings and 14 added turn orders.
 
 **29 December 2026** · [Twenty twelve-letter highways in 1,426 rules](data/radeon-twelve/README.md) · [Browse the plates](https://lcww1.github.io/turmite-highway-atlas/index.html?view=radeon-twelve#catalogue) · Three added drawings and 15 added turn orders.
@@ -27,20 +29,20 @@ python3 tools/verify_two.py .
 ## Which rules are settled?
 
 <!-- coverage-summary -->
-As of 2027-01-01, the ledger answers the highway question for **13,479 of 65,535** L-first words of lengths 1–16. Every literal starts at the origin facing north on a blank lattice.
+As of 2027-01-01, the ledger answers the highway question for **13,885 of 65,535** L-first words of lengths 1–16. Every literal starts at the origin facing north on a blank lattice.
 
 | Outcome | Words | What the evidence establishes |
 |---|---:|---|
-| Highway | 9,364 | The head path eventually repeats with a fixed nonzero displacement. |
+| Highway | 9,770 | The head path eventually repeats with a fixed nonzero displacement. |
 | Highway excluded | 4,115 | A translating path is impossible. Other questions about growth can remain open. |
-| Finite evidence only | 52,056 | The reviewed searches leave the long-term outcome open. |
+| Finite evidence only | 51,650 | The reviewed searches leave the long-term outcome open. |
 | Report awaiting proof | 0 | A report alone cannot establish propagation. |
 
-The highway total includes 4,880 illustrated rules, 309 external certificates, 4,148 archived replays and 27 paths inherited by literal repetition. Each spelling counts once. The illustrated rules trace **911 drawings in 1,584 turn orders**. Within this catalogue 86 proved openings cover 3,158 spellings.
+The highway total includes 5,286 illustrated rules, 309 external certificates, 4,148 archived replays and 27 paths inherited by literal repetition. Each spelling counts once. The illustrated rules trace **1,029 drawings in 1,933 turn orders**. Within this catalogue 86 proved openings cover 3,158 spellings.
 
 ## Prior reports
 
-Historical priority is unassessed for [838 sixteen-letter frontier additions](FRONTIER.md) and two twelve-letter searches with [20](data/radeon-twelve/README.md) and [21](data/radeon-ten/README.md) results. The earlier review below covers the other illustrated rules.
+Historical priority is unassessed for [1,244 sixteen-letter frontier additions](FRONTIER.md) and two twelve-letter searches with [20](data/radeon-twelve/README.md) and [21](data/radeon-ten/README.md) results. The earlier review below covers the other illustrated rules.
 
 **3,961** rules have an earlier rule-level report and 2 have a published family description. **8** repetitions inherit prior reports and 1 had an earlier escape flag. Of the [29 blank starts with no earlier determination in the sources reviewed](catalogue/apparently-novel.md), 29 have an earlier drawing and 12 have no earlier matching traversal in those sources. [Review scope](SOURCES.md) · [Drawing comparisons](SHAPES.md)
 <!-- /coverage-summary -->

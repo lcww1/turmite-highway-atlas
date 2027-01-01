@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 1 January 2027 · 406 highways from the 100-billion-move search
+
+The [M5 Pro campaign](FRONTIER.md) adds 406 sixteen-letter blank starts with three numerical onset clocks, independent entrance checks and conditional Lean propagation. The [Shape Index](https://lcww1.github.io/turmite-highway-atlas/shapes.html?set=hundred-billion#browse) gains 118 drawings and 349 orders. The [campaign assessment](FRONTIER.md#what-the-extra-moves-bought) compares discovery yield, rejected proposals and the contribution of sparse replay. The [outcome table](data/frontier/hundred-billion.csv) preserves all 20,493 results.
+
 ## 1 January 2027 · Losing the last shared witness
 
 [Two marked-entrance proofs](https://lcww1.github.io/turmite-highway-atlas/loss260.html) explain 260 losses on one walk and two jointly necessary waiting tests at 360 starts on another. The blank replays to those entrances are open. The [comparison explorer](https://lcww1.github.io/turmite-highway-atlas/minima.html) shows how the length of a block reduces the minimum from 39 comparisons to 22. Nine additional blank proofs bring the [sample to 427 walks](https://lcww1.github.io/turmite-highway-atlas/paths427.html). The independent period-172 prefix reaches 67,108,864 moves. [Research note](https://github.com/lcww1/turmite-lean-interop/blob/3577be4ff97036019cd58878ec894da5aa4f07bd/studies/atlas-cohort/RESULTS-LOSS.md)

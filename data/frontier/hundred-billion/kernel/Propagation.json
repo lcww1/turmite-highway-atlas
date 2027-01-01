@@ -1,0 +1,13 @@
+{
+  "command": [
+    "leanchecker",
+    "Propagation"
+  ],
+  "source_sha256": {
+    "Propagation": "692be868435d32ed786ec4bc5ca737bdd3c58d52caa4a923600fa9b61ea0b12d"
+  },
+  "returncode": 0,
+  "elapsed": 0.7953420418780297,
+  "stdout": "",
+  "stderr": ""
+}

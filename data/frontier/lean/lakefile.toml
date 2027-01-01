@@ -1,6 +1,6 @@
 name = "Frontier"
 version = "0.1.0"
-defaultTargets = ["AllCases"]
+defaultTargets = ["AllFrontier"]
 
 [[lean_lib]]
 name = "TurmiteLean"
@@ -27,3 +27,9 @@ name = "RadeonTwelve"
 
 [[lean_lib]]
 name = "RadeonTen"
+
+[[lean_lib]]
+name = "HundredBillion"
+
+[[lean_lib]]
+name = "AllFrontier"

@@ -1,0 +1,40 @@
+{
+  "metal_start": "2026-12-21T23:54:57+00:00",
+  "metal_finish": "2026-12-30T20:32:15+00:00",
+  "batches": 48,
+  "sparse_finish": "2027-01-01T09:23:41+00:00",
+  "campaign_finish": "2027-01-01T19:01:55+00:00",
+  "checkpoint": {
+    "completed_inputs": 20493,
+    "endpoint": {
+      "d": "0",
+      "dx": "0",
+      "dy": "2",
+      "edge": "0",
+      "first_drift": "642490112",
+      "nonzero": "24839470016",
+      "period": "4",
+      "rule": "LRRLLRLRLLRLLRRL",
+      "steps": "100000000000",
+      "trace_state_hash": "7861659724549762835",
+      "x": "273582",
+      "y": "107674"
+    },
+    "matched_overlap": 16,
+    "pre_digest": "aa760cbed5487444f875a62d9ae1b73c31d20b752fea298bf6b956f615b1212b",
+    "pre_disconnect_step": 91000000000,
+    "receipts": 406,
+    "resolutions": 223,
+    "restored_step": 75000000000,
+    "rule": "LRRLLRLRLLRLLRRL",
+    "time": "2026-12-30T23:18:10+00:00"
+  },
+  "archive": {
+    "entries": 182102,
+    "manifest_sha256": "0bb6531690b858f8833c33417804f042b1df838479f1cb999b40881fded4649d",
+    "archive_sha256": "f9c437e043f2644181b1abadd5ee0a9cebf135f31d64a09e2a18f7187a4e63c0",
+    "archive_bytes": 4405350630,
+    "verified": true,
+    "originals_retained": true
+  }
+}

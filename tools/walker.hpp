@@ -19,23 +19,32 @@ using Colour = std::uint8_t;
 constexpr int colour_limit = 255;
 #endif
 using Step = std::int64_t;
+// The largest entrance in the 100-billion search exceeds 32,768 cells
+// from the origin. A wider allocation also needs a wider flat index.
+#ifdef LARGE_BOARD
+using CellIndex = std::int64_t;
+constexpr int side = 81920;
+#else
+using CellIndex = int;
 constexpr int side = 32768;
+#endif
 constexpr int middle = side / 2;
 constexpr std::array<int,4> delta = {side, 1, -side, -1};
 
 struct Pose {
-    int cell, heading;
+    CellIndex cell;
+    int heading;
 };
 struct Sample {
     Pose pose;
     Colour read;
 };
-int x(int cell) { return cell % side - middle; }
-int y(int cell) { return cell / side - middle; }
-int shifted(int cell, int dx, int dy) {
+int x(CellIndex cell) { return cell % side - middle; }
+int y(CellIndex cell) { return cell / side - middle; }
+CellIndex shifted(CellIndex cell, int dx, int dy) {
     int a = x(cell) + dx, b = y(cell) + dy;
     if (a < -middle || a >= middle || b < -middle || b >= middle) return -1;
-    return (b + middle) * side + (a + middle);
+    return CellIndex(b + middle) * side + (a + middle);
 }
 
 class Walker {
@@ -50,7 +59,7 @@ class Walker {
         pose.cell += delta[pose.heading];
     }
 public:
-    Pose pose{middle*side+middle,0};
+    Pose pose{CellIndex(middle)*side+middle,0};
     explicit Walker(const std::string &rule) {
         if (!tape) throw std::bad_alloc();
         if (rule.empty() || rule.size()>colour_limit || rule.find_first_not_of("LR")!=std::string::npos)
@@ -61,7 +70,7 @@ public:
             previous[next[i]] = i;
         }
     }
-    Colour at(int cell) const { return cell<0 ? 0 : tape.get()[cell]; }
+    Colour at(CellIndex cell) const { return cell<0 ? 0 : tape.get()[cell]; }
     void advance(Step count) {
         while (count>0) {
             int margin = std::min({middle+x(pose.cell),middle-1-x(pose.cell),
@@ -83,7 +92,7 @@ public:
     // Prove W_after(z+D) = W_before(z) on the union of all forward
     // rays through this period. Induction then supplies every translated copy.
     std::vector<Sample> certify(int p, int dx, int dy) {
-        std::map<int,Colour> before;
+        std::map<CellIndex,Colour> before;
         std::vector<Sample> trace;
         for (int i=0; i<p; ++i) {
             trace.push_back(sample());
@@ -95,7 +104,7 @@ public:
         bool reset = closes;
         for (const auto &site : before) {
             if (!reset) break;
-            for (int z=site.first; z>=0; z=shifted(z,dx,dy)) {
+            for (CellIndex z=site.first; z>=0; z=shifted(z,dx,dy)) {
                 const auto it=before.find(z);
                 const auto old=it==before.end() ? at(z) : it->second;
                 if (old!=at(shifted(z,dx,dy))) { reset=false; break; }

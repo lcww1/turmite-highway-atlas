@@ -1,6 +1,8 @@
 # Which highway shapes appear to be new?
 
-The [ten-billion-move search](FRONTIER.md) adds 124 drawings and 329 orders to the 20 December index. Both frontier releases together add 257 drawings and 716 orders to the 19 December index. The source review below retains its original scope.
+The [100-billion-move search](FRONTIER.md) adds 118 drawings and 349 orders to the previous illustrated index. Its 406 highways yield 213 drawings and 379 orders. Across all 1,244 frontier rules there are 539 drawings and 1,112 orders. Priority outside the index remains open.
+
+The [ten-billion-move search](FRONTIER.md) adds 124 drawings and 329 orders to the 20 December index. Both December frontier releases together add 257 drawings and 716 orders to the 19 December index. The source review below retains its original scope.
 
 Of the twelve rules in the original table below, **4** have an earlier example of the same ordered traversal. The other **8** draw an earlier footprint with a different traversal. Across the original review of 25 literal blank starts, the corresponding counts are **17** and **8**. The [four additions in v1.8.0](#one-right-turn-in-the-rule) bring the totals to 29 apparently novel determinations, 17 earlier traversals and 12 apparently new traversals. All 29 have earlier drawings.
 

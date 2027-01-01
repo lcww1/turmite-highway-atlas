@@ -8,6 +8,8 @@ import subprocess
 from urllib.parse import unquote, urlsplit
 from check_navigation import Links, ROOT
 
+REMOTE_PERIOD = 1132
+
 
 def plan():
     files = {Path(f) for f in subprocess.check_output(
@@ -44,7 +46,7 @@ def plan():
         if path.parts[0] in {"LICENSE", "LICENSES", "CITATION.cff", "robots.txt"}:
             selected.add(path)
     return {p for p in selected if p.parts[:2] != ("data", "family-24") or
-            not re.fullmatch(r"period-\d+", p.parts[2]) or int(p.parts[2][7:]) < 1212}
+            not re.fullmatch(r"period-\d+", p.parts[2]) or int(p.parts[2][7:]) < REMOTE_PERIOD}
 
 
 def archive_base():
@@ -61,11 +63,14 @@ def web_html(src, base):
     html = src.read_text()
     def asset(m):
         kind, path, period = m.groups()
-        if int(period) < 1212:
+        if int(period) < REMOTE_PERIOD:
             return m.group(0)
         return kind + base + path
     html = re.sub(r'((?:href|src)=")(?:[.][.]/)?(data/family-24/period-(\d+)/)', asset, html)
-    if src.name in {"realisation.html","period1212.html","period1292.html"}:
+    study = re.fullmatch(r"period(\d+)\.html", src.name)
+    if src.name == "realisation.html" or (study and int(study[1]) >= REMOTE_PERIOD):
+        html = html.replace('src="realisation.js"', 'src="realisation.js?v=1132"')
+        html = html.replace('src="period572.js"', 'src="period572.js?v=1132"')
         html = html.replace("</head>", f'<meta name="atlas-archive" content="{base}"></head>', 1)
     return html.encode()
 

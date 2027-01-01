@@ -1,0 +1,13 @@
+{
+  "command": [
+    "leanchecker",
+    "Cases.LLRLLLRRRLRLRRLL"
+  ],
+  "source_sha256": {
+    "Cases.LLRLLLRRRLRLRRLL": "696bd0091e66b763a9f17103977ef05bffae767988bb6fad69dab2d3f499902a"
+  },
+  "returncode": 0,
+  "elapsed": 0.6799490419216454,
+  "stdout": "",
+  "stderr": ""
+}

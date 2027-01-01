@@ -3,6 +3,7 @@
 import concurrent.futures
 import csv
 import hashlib
+import mmap
 import json
 from pathlib import Path
 import re
@@ -54,7 +55,8 @@ def check(r):
         bounds = list(map(int, meta.strip().split()[-4:]))
         x1, y1, x2, y2 = bounds
         W = x2 - x1 + 1
-        raw = bp.read_bytes()
+        with bp.open("rb") as tape:
+            raw = mmap.mmap(tape.fileno(), 0, access=mmap.ACCESS_READ)
         assert len(raw) == W * (y2 - y1 + 1)
         events = [tuple(map(int, v[1:])) for v in list(csv.reader(fp.open()))[1:]]
         assert len(events) == c + p + 1 - lo and any([dx, dy])
@@ -110,6 +112,7 @@ def check(r):
         )
         assert json.loads(json.dumps(result)) == proofs[w], w
         verify_entry(w, record, p, c, dx, dy, bounds, raw, tail)
+        raw.close()
         print(w, clocks, p, dx, dy, "PASS", flush=True)
 
 
@@ -129,7 +132,8 @@ def verify_entry(w, record, p, t, dx, dy, bounds, raw, tail):
     x, y, h, code = re.fullmatch(
         r"def a0 : Packed := ⟨\((-?\d+),(-?\d+)\),\.([a-z]+),0x([a-f0-9]+)⟩", face
     ).groups()
-    code = int(code, 16)
+    code = int(code, 16).to_bytes(W * H, "little")
+    mask = M.to_bytes((W * H + 7) // 8, "little")
     left, south, right, north = bounds
     board = raw
     assert tuple(tail[0][:3]) == (int(x), int(y), ["north", "east", "south", "west"].index(h))
@@ -145,11 +149,11 @@ def verify_entry(w, record, p, t, dx, dy, bounds, raw, tail):
         if not (a <= u < a + W and b <= v < b + H):
             return 0
         # Zone.raw uses a byte per cell. Higher bytes can affect residues modulo 12.
-        return ((code >> (8 * ((v - b) * W + u - a))) & 255) % len(w)
+        return code[(v - b) * W + u - a] % len(w)
 
     seen = set()
     for j in range(W * H):
-        if not ((M >> j) & 1):
+        if not (mask[j // 8] & (1 << (j % 8))):
             continue
         u, v = a + j % W, b + j // W
         while (
@@ -173,6 +177,6 @@ def verify_entry(w, record, p, t, dx, dy, bounds, raw, tail):
 
 
 jobs = table("replays.csv")
-assert len(jobs) == (21 if deep else 20 if radeon else 7 if late else 838) and jobs.keys() == records.keys() == proofs.keys() == entries.keys()
+assert len(jobs) == (21 if deep else 20 if radeon else 7 if late else 1244) and jobs.keys() == records.keys() == proofs.keys() == entries.keys()
 with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
     list(pool.map(check, [jobs[w] for w in args] if args else jobs.values()))

@@ -123,7 +123,9 @@ def plate(c, r, cid, proofs):
                f"data/frontier/lean/Cases/{word}.lean",
                decl=f"TurmiteLean.Highways.Frontier.{word}.blank_if_entry",
                command=f"cd data/frontier/lean && lake build Cases.{word}",
-               audit=f"data/{folder}/axioms.txt" if folder != "frontier" else "data/frontier/lean/axioms.txt")
+               audit=("data/frontier/hundred-billion/axioms.txt"
+                      if r["source_label"] == "Frontier search · Hundred billion" else
+                      f"data/{folder}/axioms.txt" if folder != "frontier" else "data/frontier/lean/axioms.txt"))
     for key in dict.fromkeys([base, word]):
         for number, entry in proofs[key]:
             if word != key and entry["kind"] != "Prefix theorem":

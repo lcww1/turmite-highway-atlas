@@ -1,0 +1,12 @@
+{
+  "mode": "M5 100B campaign",
+  "finished": "2027-01-01T19:01:49.952951+00:00",
+  "status": "passed",
+  "metal_certified": 406,
+  "certificates": 406,
+  "review_needed": [],
+  "combined_receipt": "final-kernel/AllCases.json",
+  "manifest_sha256": "5f7d7339b1700207988d6e12b984a336001758a890acfb0ff55a4e339223f821",
+  "imports_sha256": "d2ab50354eb3ea92e174db8314601f441525b245cfcb01a134b5ff4f18e9faa9",
+  "scope": "Conditional propagation for independently verified cases. Finite search decisions remain separate."
+}

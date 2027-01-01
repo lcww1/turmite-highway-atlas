@@ -85,7 +85,7 @@ The highway total includes {stats['atlas']:,} illustrated rules, {stats['externa
 
 ## Prior reports
 
-Historical priority is unassessed for [838 sixteen-letter frontier additions](FRONTIER.md) and two twelve-letter searches with [20](data/radeon-twelve/README.md) and [21](data/radeon-ten/README.md) results. The earlier review below covers the other illustrated rules.
+Historical priority is unassessed for [1,244 sixteen-letter frontier additions](FRONTIER.md) and two twelve-letter searches with [20](data/radeon-twelve/README.md) and [21](data/radeon-ten/README.md) results. The earlier review below covers the other illustrated rules.
 
 **{prior['Previously reported']:,}** rules have an earlier rule-level report and {prior['Previously reported family']} have a published family description. **{prior['Repetition of a reported rule']:,}** repetitions inherit prior reports and {prior['Earlier escape flag']} had an earlier escape flag. Of the [{n} blank starts with no earlier determination in the sources reviewed](catalogue/apparently-novel.md), {stats['earlier_drawings']} have an earlier drawing and {stats['new_orders']} have no earlier matching traversal in those sources. [Review scope](SOURCES.md) · [Drawing comparisons](SHAPES.md)
 """

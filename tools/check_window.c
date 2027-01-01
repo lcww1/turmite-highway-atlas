@@ -5,7 +5,11 @@
 #include <stdlib.h>
 #include <stdint.h>
 #include <inttypes.h>
+#ifdef LARGE_BOARD
+#define MID 40960
+#else
 #define MID 16384
+#endif
 #ifdef WIDE_TAPE
 typedef uint16_t Colour;
 #define COLOUR_LIMIT 2048
@@ -13,7 +17,7 @@ typedef uint16_t Colour;
 typedef uint8_t Colour;
 #define COLOUR_LIMIT 255
 #endif
-static Colour field[2*MID][2*MID];
+
 int main(int argc,char **argv) {
     if (argc!=7) return 2;
     const char *word = argv[1];
@@ -22,6 +26,8 @@ int main(int argc,char **argv) {
     const int64_t start = atoll(argv[2]), end = atoll(argv[3]), snapshot = atoll(argv[4]);
     if (start<0 || end<=start || end>INT64_C(100000000000) ||
         (snapshot!=-1 && (snapshot<start || snapshot>=end))) return 2;
+    Colour (*field)[2*MID] = calloc(2*MID, sizeof(*field));
+    if (!field) return 7;
     int x=0,y=0,h=0,xmin=0,ymin=0,xmax=0,ymax=0;
     const int ex[]={0,1,0,-1},ny[]={1,0,-1,0};
     FILE *out=fopen(argv[5],"w");
@@ -49,5 +55,6 @@ int main(int argc,char **argv) {
         x+=ex[h];
         y+=ny[h];
     }
+    free(field);
     return fclose(out);
 }
