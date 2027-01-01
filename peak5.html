@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five interruptions, one cell · Turmite Highway Atlas</title>
+<meta name="description" content="See one marked cell stop five tests for 32 starts on a period-610 walk.">
+<link rel="stylesheet" href="navigation.css">
+<style>
+:root{--ink:#172e32;--muted:#486268;--teal:#075c5b;--amber:#a34118;--rust:#bf501e;--bg:#f7f6ef;--line:#cad5d0;--pass:#d3e8e0;--wait:#e6e2d9}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.52 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,main footer{width:min(1040px,92%);margin:auto}main{padding:46px 0 12px}
+h1,h2,h3,p{margin:0 0 .65em}h1,h2{font-family:Georgia,serif;font-weight:500;text-wrap:balance;line-height:1.05}
+h1{font-size:clamp(38px,6vw,69px);letter-spacing:-.042em;margin:.2em 0 .32em}
+h2{font-size:clamp(29px,4vw,39px);letter-spacing:-.03em}h3{font-size:17px}
+a{color:var(--teal);text-underline-offset:3px}p{max-width:75ch}code{overflow-wrap:anywhere}
+.eyebrow{font-size:12px;letter-spacing:.12em;font-weight:750;text-transform:uppercase;color:var(--teal)}
+.lead{font-size:clamp(17px,2vw,20px);max-width:70ch}
+section{margin:32px 0;border-top:1px solid var(--line);padding-top:24px}
+small,.note,figcaption{font-size:14px;color:var(--muted)}
+.stats{display:flex;flex-wrap:wrap;gap:14px 50px;margin-top:20px}.stats b{display:block;font-size:26px;font-weight:650;color:var(--teal)}
+.card{background:#fffefa;border:1px solid var(--line);border-radius:14px;padding:clamp(12px,2.3vw,24px)}
+button,input,select{font:inherit;color:var(--ink);accent-color:var(--teal);cursor:pointer}
+button,select{border:1px solid #96b1ab;background:transparent;border-radius:7px;min-height:41px;padding:6px 12px;font-size:15px}
+button:hover{background:var(--pass)}button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}
+:focus-visible{outline:3px solid #b95b24;outline-offset:3px}
+.buttons{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 15px}.buttons button{flex:1;white-space:nowrap}
+.controls{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px}
+input[type=range]{width:100%;margin:0;min-width:0;display:block}
+.box{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:clamp(20px,3vw,36px)}
+figure{margin:0;min-width:0}svg{width:100%;height:auto;display:block}
+#map{aspect-ratio:400/302}#map text{fill:var(--muted);font:13px system-ui}
+#details{border-top:1px solid var(--line);padding-top:15px}
+#ray{color:var(--amber);font-size:23px;font-weight:600}
+.marker{display:inline-block;width:11px;height:11px;margin-right:6px;border-radius:2px}
+.legend{display:flex;gap:7px 20px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin:10px 0}
+.pass{background:var(--pass)}.wait{background:var(--wait)}.off{background:var(--rust)}
+.timeline{margin:20px 0;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:3px 10px;font-size:13px}
+.lane{height:18px;position:relative;background:var(--pass)}
+.lane i{height:100%;position:absolute;top:0}
+.lane:after{content:'';position:absolute;left:var(--cursor);background:#172e32;width:2px;top:-2px;bottom:-2px}
+.axis{display:flex;justify-content:space-between;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid var(--line);text-align:left;vertical-align:top;padding:7px 6px;overflow-wrap:anywhere}
+details{margin:16px 0}summary{font-weight:650;cursor:pointer;color:var(--teal)}main footer{border-top:1px solid var(--line);padding:20px 0 48px;font-size:14px;color:var(--muted)}
+#copyRow{min-height:44px}#info{min-height:3.2em}output{font-weight:650}#cross{color:var(--amber)}
+@media(max-width:720px){.box{grid-template-columns:1fr;gap:13px}.controls{grid-template-columns:1fr 1fr;gap:3px}.controls input{grid-column:1/-1;grid-row:2;min-height:36px}.controls output{text-align:right}.buttons button{padding:6px 9px}.stats{gap:12px 22px}.stats b{font-size:21px}main{padding-top:24px}.card{padding:13px}.legend{font-size:13px}.timeline{gap:4px 6px}td,th{font-size:13px;padding:6px 3px}}
+</style>
+</head>
+<body><!-- mast --><a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="open-problems.html">Open problems</a><a href="studies.html" aria-current="page">Studies</a><a href="guide.html">Guide</a></nav></div></header><!-- /mast -->
+<main id="main">
+<header>
+<div class="eyebrow">TurmiteLean · From the blank grid &nbsp; / &nbsp; LRLRRLRRLRRLRLL</div>
+<h1>Five interruptions, one cell</h1><p style="font-size:15px"><a href="https://github.com/lcww1/turmite-lean-interop/blob/6567685c756fe1adfd6dc2de1fb72299abc18d54/studies/atlas-cohort/RESULTS-FIVE.md">Research note</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/6567685c756fe1adfd6dc2de1fb72299abc18d54/studies/atlas-cohort/Five.lean">Lean proof</a> · <a href="peak10.html">Ten simultaneous interruptions</a> · <a href="paths403.html">403 walks</a></p>
+<p class="lead">The ant repeats its readings every 610 moves while shifting seven cells west and five south. A rectangle around the path also contains cells the ant skips. One old mark makes five previously successful rectangle tests fail together.</p>
+<div class="stats">
+<div><b>908,381–908,412</b>32 consecutive starts</div>
+<div><b>5 lags</b>1,830 to 4,270 moves</div>
+<div><b>(−72, 59)</b>one shared witness</div>
+</div>
+</header>
+<section>
+<div class="eyebrow">01 &nbsp; The peak</div>
+<h2>Where do the symbols disagree?</h2>
+<p>Choose a start and a multiple of 610. Compare the board at that start with the board one lag later, shifted back by the drift for that lag. Test the smallest rectangle covering the departures, then every forward copy. A single unequal pair prevents a pass.</p>
+<div class="card">
+<div class="controls"><label for="step">Start</label><input id="step" type="range" min="3016" max="3047" value="3016"><output id="time" for="step"></output></div>
+<div class="buttons" id="stretches" aria-label="First start of each stretch"></div>
+<div class="buttons" id="lags" aria-label="Multiplier"></div>
+<div class="box">
+<figure>
+<svg id="map" viewBox="0 0 400 302" role="img" aria-labelledby="mapTitle mapDesc"></svg>
+<figcaption>The thin line follows the departures inside the tight rectangle. North is up. Each coloured square is a disagreement. Use the table below to read all coordinates.</figcaption>
+</figure>
+<div>
+<h3 id="test"></h3>
+<div id="copyRow" class="buttons"></div>
+<p id="info" aria-live="polite"></p>
+<div id="details"><div class="eyebrow">Southeast corner symbols</div>
+<div id="ray"></div><p id="explain"></p></div>
+</div></div>
+<div class="legend"><span><i class="marker" style="background:#075c5b"></i>Shared cell</span><span><i class="marker off"></i>Other disagreement</span><span>□ Southeast corner</span></div>
+<details><summary id="caption">All disagreements</summary>
+<table><thead><tr><th>Copy</th><th>Cell</th><th>Shifted cell</th><th>Symbols</th></tr></thead><tbody id="cells"></tbody></table></details>
+</div>
+</section>
+<section>
+<div class="eyebrow">02 &nbsp; All starts</div>
+<h2>When does a failure count?</h2>
+<p>A test is <strong>interrupted</strong> only if the same lag and drift pass both earlier and later. At the peak, multipliers 1 and 2 pass. Every multiplier from 8 upwards still awaits its first success. Counting these waits as interruptions would give the wrong answer.</p>
+<div class="card">
+<div class="controls"><label for="offset">Moves after 905,365</label><input id="offset" type="range" min="0" value="3016" max="7420"><output id="at" for="offset"></output></div>
+<div class="buttons" id="jumps"></div>
+<div class="legend"><span><i class="marker wait"></i>Initial wait</span><span><i class="marker pass"></i>Pass</span><span><i class="marker off"></i>Interrupted</span></div>
+<div class="timeline" id="plot"></div>
+<p id="cross" aria-live="polite"></p><p class="note" id="waiting"></p>
+<details><summary>Exact schedule in offsets</summary>
+<p class="note">Add 905,365 for the absolute start. Intervals include the left endpoint and exclude the right.</p>
+<table><thead><tr><th>Multiplier</th><th>First pass</th><th>Interruptions [start, end)</th></tr></thead><tbody id="rows"></tbody></table></details>
+</div>
+</section>
+<section>
+<div class="eyebrow">03 &nbsp; The proof</div>
+<h2>Why the count stops at five</h2>
+<p>Only eight multipliers ever have an interruption. Their 17 intervals cover 5,508 different starts, for 13,600 interrupted lag–start pairs. Checking the exact endpoints leaves a single stretch with five. Every admissible lag passes from start 912,785 onwards.</p>
+<p>In the 160 peak tests, 4,302 disagreements occur in the first rectangle and 40 in the second. No later copy adds one. At multiplier 6 the second copy contributes two neighbouring cells at each of the first 20 starts. At multiplier 7 no corner in <em>any</em> copy reveals the failure.</p>
+<p>Lean checks the unbounded statement from blank. This page displays the verified schedule and a separate simulation matched against the Lean export. The count treats each start, lag, copy and physical cell separately.</p>
+<p><a href="peaks-five.csv" download>Download the 160 tests</a> · <a href="paths403.html">Explore 403 primitive paths</a></p>
+</section>
+<footer>Liam Welsh · TurmiteLean &nbsp;·&nbsp; Highway geometry previously recorded under volunteer rule 26,917 by reflection. The moving rectangle condition follows Tim McNamara’s work. These counts concern this literal word on the blank grid.</footer></main>
+<script>
+'use strict'
+const data={"rows":[[1,100,[]],[2,100,[]],[3,100,[[1186,1218],[3016,3048]]],[4,732,[[2406,3172]]],[5,122,[[1796,3172]]],[6,100,[[1186,3172],[6066,6200],[6204,6222],[6258,6352],[6400,6662],[6666,6696]]],[7,100,[[576,3172],[5456,6832]]],[8,3172,[[3350,3612],[3616,3648],[4846,6832]]],[9,3648,[[4236,6832]]],[10,6832,[]],[11,6832,[]],[12,6832,[]],[13,6832,[]],[14,6832,[]],[15,6832,[]],[16,6832,[]],[17,6832,[]],[18,6832,[[7286,7308]]],[19,7420,[]],[20,7420,[]],[21,7420,[]],[22,7420,[]],[23,7420,[]],[24,7420,[]],[25,7420,[]],[26,7420,[]],[27,7420,[]],[28,7420,[]],[29,7420,[]],[30,7420,[]],[31,7420,[]]],"marks":[[-122,-53],[-121,-52],[-120,-51],[-117,-50],[-116,11],[-115,12],[-112,15],[-111,16],[-110,17],[-109,18],[-108,19],[-79,20],[-78,29],[-77,30],[-76,31],[-74,57],[-73,58],[-72,59]],"path":[[-39,104],[-39,103],[-40,103],[-40,102],[-41,102],[-41,103],[-42,103],[-42,102],[-43,102],[-43,101],[-42,101],[-42,102],[-43,102],[-43,103],[-42,103],[-42,102],[-43,102],[-43,101],[-44,101],[-44,100],[-43,100],[-43,101],[-44,101],[-44,102],[-45,102],[-45,101],[-44,101],[-44,102],[-43,102],[-43,101],[-44,101],[-44,102],[-45,102],[-45,103],[-46,103],[-46,102],[-45,102],[-45,103],[-44,103],[-44,104],[-45,104],[-45,103],[-44,103],[-44,102],[-45,102],[-45,103],[-44,103],[-44,104],[-43,104],[-43,105],[-44,105],[-44,104],[-43,104],[-43,103],[-42,103],[-42,102],[-43,102],[-43,103],[-42,103],[-42,104],[-41,104],[-41,103],[-42,103],[-42,104],[-43,104],[-43,105],[-42,105],[-42,104],[-43,104],[-43,103],[-44,103],[-44,104],[-43,104],[-43,103],[-42,103],[-42,102],[-41,102],[-41,103],[-40,103],[-40,102],[-39,102],[-39,101],[-38,101],[-38,102],[-39,102],[-39,101],[-40,101],[-40,102],[-39,102],[-39,101],[-38,101],[-38,100],[-39,100],[-39,99],[-38,99],[-38,100],[-39,100],[-39,101],[-38,101],[-38,100],[-39,100],[-39,99],[-40,99],[-40,98],[-39,98],[-39,99],[-40,99],[-40,100],[-41,100],[-41,99],[-40,99],[-40,100],[-39,100],[-39,99],[-40,99],[-40,100],[-41,100],[-41,101],[-40,101],[-40,102],[-39,102],[-39,101],[-40,101],[-40,102],[-41,102],[-41,103],[-42,103],[-42,102],[-43,102],[-43,101],[-44,101],[-44,102],[-43,102],[-43,101],[-42,101],[-42,100],[-41,100],[-41,101],[-42,101],[-42,100],[-43,100],[-43,101],[-42,101],[-42,100],[-41,100],[-41,99],[-42,99],[-42,98],[-41,98],[-41,99],[-42,99],[-42,100],[-41,100],[-41,99],[-42,99],[-42,98],[-43,98],[-43,97],[-42,97],[-42,98],[-43,98],[-43,99],[-44,99],[-44,98],[-43,98],[-43,99],[-42,99],[-42,98],[-43,98],[-43,99],[-44,99],[-44,100],[-43,100],[-43,101],[-42,101],[-42,100],[-43,100],[-43,101],[-44,101],[-44,100],[-43,100],[-43,99],[-44,99],[-44,98],[-45,98],[-45,97],[-44,97],[-44,98],[-45,98],[-45,99],[-46,99],[-46,98],[-45,98],[-45,99],[-44,99],[-44,98],[-45,98],[-45,99],[-46,99],[-46,100],[-47,100],[-47,99],[-46,99],[-46,100],[-45,100],[-45,101],[-44,101],[-44,100],[-45,100],[-45,101],[-46,101],[-46,100],[-45,100],[-45,101],[-44,101],[-44,100],[-45,100],[-45,101],[-44,101],[-44,102],[-45,102],[-45,103],[-44,103],[-44,102],[-45,102],[-45,101],[-44,101],[-44,100],[-43,100],[-43,101],[-42,101],[-42,102],[-41,102],[-41,101],[-42,101],[-42,102],[-43,102],[-43,103],[-42,103],[-42,102],[-43,102],[-43,101],[-44,101],[-44,102],[-43,102],[-43,101],[-42,101],[-42,100],[-41,100],[-41,101],[-40,101],[-40,100],[-41,100],[-41,101],[-42,101],[-42,100],[-43,100],[-43,101],[-42,101],[-42,100],[-43,100],[-43,101],[-44,101],[-44,100],[-45,100],[-45,101],[-44,101],[-44,100],[-45,100],[-45,99],[-46,99],[-46,100],[-45,100],[-45,99],[-46,99],[-46,100],[-45,100],[-45,99],[-44,99],[-44,98],[-45,98],[-45,99],[-44,99],[-44,100],[-45,100],[-45,99],[-46,99],[-46,98],[-47,98],[-47,97],[-46,97],[-46,98],[-47,98],[-47,99],[-46,99],[-46,98],[-47,98],[-47,97],[-48,97],[-48,96],[-47,96],[-47,97],[-48,97],[-48,98],[-49,98],[-49,97],[-48,97],[-48,98],[-47,98],[-47,97],[-48,97],[-48,98],[-49,98],[-49,99],[-50,99],[-50,98],[-49,98],[-49,99],[-48,99],[-48,100],[-49,100],[-49,99],[-48,99],[-48,98],[-49,98],[-49,99],[-48,99],[-48,100],[-47,100],[-47,99],[-46,99],[-46,98],[-47,98],[-47,99],[-46,99],[-46,100],[-47,100],[-47,99],[-48,99],[-48,100],[-49,100],[-49,101],[-50,101],[-50,100],[-49,100],[-49,101],[-48,101],[-48,102],[-49,102],[-49,101],[-48,101],[-48,100],[-49,100],[-49,101],[-48,101],[-48,102],[-47,102],[-47,103],[-48,103],[-48,102],[-47,102],[-47,101],[-46,101],[-46,100],[-47,100],[-47,101],[-46,101],[-46,102],[-45,102],[-45,101],[-46,101],[-46,102],[-47,102],[-47,101],[-46,101],[-46,100],[-47,100],[-47,101],[-46,101],[-46,102],[-45,102],[-45,101],[-44,101],[-44,102],[-45,102],[-45,101],[-46,101],[-46,102],[-45,102],[-45,101],[-46,101],[-46,102],[-47,102],[-47,103],[-46,103],[-46,102],[-47,102],[-47,103],[-48,103],[-48,104],[-49,104],[-49,103],[-48,103],[-48,104],[-47,104],[-47,105],[-48,105],[-48,104],[-47,104],[-47,103],[-48,103],[-48,104],[-47,104],[-47,105],[-46,105],[-46,106],[-47,106],[-47,105],[-46,105],[-46,104],[-45,104],[-45,103],[-44,103],[-44,104],[-43,104],[-43,103],[-44,103],[-44,104],[-45,104],[-45,103],[-46,103],[-46,102],[-47,102],[-47,101],[-48,101],[-48,102],[-47,102],[-47,101],[-46,101],[-46,102],[-47,102],[-47,103],[-46,103],[-46,102],[-47,102],[-47,101],[-48,101],[-48,102],[-47,102],[-47,101],[-48,101],[-48,100],[-49,100],[-49,101],[-48,101],[-48,100],[-47,100],[-47,101],[-48,101],[-48,102],[-49,102],[-49,103],[-48,103],[-48,102],[-49,102],[-49,101],[-48,101],[-48,102],[-47,102],[-47,101],[-48,101],[-48,102],[-49,102],[-49,103],[-50,103],[-50,102],[-49,102],[-49,101],[-50,101],[-50,102],[-49,102],[-49,103],[-48,103],[-48,104],[-47,104],[-47,103],[-46,103],[-46,102],[-47,102],[-47,101],[-48,101],[-48,102],[-47,102],[-47,101],[-46,101],[-46,100],[-45,100],[-45,99],[-44,99],[-44,98],[-43,98],[-43,97],[-44,97],[-44,98],[-43,98],[-43,99],[-42,99],[-42,98],[-43,98],[-43,99],[-44,99],[-44,100],[-43,100],[-43,101],[-44,101],[-44,100],[-45,100],[-45,101],[-46,101],[-46,102],[-47,102],[-47,101],[-48,101],[-48,100],[-49,100],[-49,99],[-50,99],[-50,100],[-49,100],[-49,99],[-48,99],[-48,98],[-49,98],[-49,99],[-48,99],[-48,100],[-47,100],[-47,99],[-46,99],[-46,98],[-45,98],[-45,99],[-44,99],[-44,100],[-45,100],[-45,99],[-46,99],[-46,100],[-45,100],[-45,99],[-44,99],[-44,98],[-45,98],[-45,99],[-44,99],[-44,98],[-43,98],[-43,97],[-42,97],[-42,96],[-41,96],[-41,97],[-42,97],[-42,96],[-43,96],[-43,95],[-42,95],[-42,96],[-43,96],[-43,97],[-42,97],[-42,96],[-43,96],[-43,95],[-44,95],[-44,94],[-43,94],[-43,95],[-44,95],[-44,96],[-45,96],[-45,95],[-44,95],[-44,96],[-43,96],[-43,95],[-44,95],[-44,96],[-45,96],[-45,97],[-44,97],[-44,98],[-43,98],[-43,99],[-42,99],[-42,100],[-43,100],[-43,101],[-44,101],[-44,100],[-45,100],[-45,99],[-44,99],[-44,100],[-45,100],[-45,99],[-44,99],[-44,98],[-45,98],[-45,99]],"tests":[[3016,3,-99,-70,59,81,0,0,0,[[0,-72,59,1,0],[0,-71,59,1,0]]],[3016,4,-106,-70,54,81,5,0,0,[[0,-74,54,1,0],[0,-74,55,1,0],[0,-74,56,1,0],[0,-74,57,1,0],[0,-73,54,4,0],[0,-73,55,4,0],[0,-73,56,4,0],[0,-73,57,4,0],[0,-73,58,1,0],[0,-72,54,5,0],[0,-72,55,4,0],[0,-72,56,4,0],[0,-72,57,4,0],[0,-72,58,4,0],[0,-72,59,1,0],[0,-71,54,4,0],[0,-71,55,3,0],[0,-71,56,3,0],[0,-71,57,3,0],[0,-71,58,4,0],[0,-71,59,1,0],[0,-70,54,5,0],[0,-70,55,4,0],[0,-70,56,4,0],[0,-70,57,3,0],[0,-70,58,1,0]]],[3016,5,-113,-70,49,81,5,0,0,[[0,-74,54,1,0],[0,-74,55,1,0],[0,-74,56,1,0],[0,-74,57,1,0],[0,-73,53,1,0],[0,-73,54,4,0],[0,-73,55,4,0],[0,-73,56,4,0],[0,-73,57,4,0],[0,-73,58,1,0],[0,-72,52,1,0],[0,-72,53,5,0],[0,-72,54,5,0],[0,-72,55,4,0],[0,-72,56,4,0],[0,-72,57,4,0],[0,-72,58,4,0],[0,-72,59,1,0],[0,-71,49,1,0],[0,-71,50,2,0],[0,-71,51,3,0],[0,-71,52,8,0],[0,-71,53,10,0],[0,-71,54,4,0],[0,-71,55,3,0],[0,-71,56,3,0],[0,-71,57,3,0],[0,-71,58,4,0],[0,-71,59,1,0],[0,-70,49,5,0],[0,-70,50,7,0],[0,-70,51,10,0],[0,-70,52,10,0],[0,-70,53,6,0],[0,-70,54,5,0],[0,-70,55,4,0],[0,-70,56,4,0],[0,-70,57,3,0],[0,-70,58,1,0]]],[3016,6,-120,-70,44,81,4,1,0,[[0,-74,54,1,0],[0,-74,55,1,0],[0,-74,56,1,0],[0,-74,57,1,0],[0,-73,53,1,0],[0,-73,54,4,0],[0,-73,55,4,0],[0,-73,56,4,0],[0,-73,57,4,0],[0,-73,58,1,0],[0,-72,52,1,0],[0,-72,53,5,0],[0,-72,54,5,0],[0,-72,55,4,0],[0,-72,56,4,0],[0,-72,57,4,0],[0,-72,58,4,0],[0,-72,59,1,0],[0,-71,44,1,0],[0,-71,45,1,0],[0,-71,46,1,0],[0,-71,47,1,0],[0,-71,48,1,0],[0,-71,49,1,0],[0,-71,50,2,0],[0,-71,51,3,0],[0,-71,52,8,0],[0,-71,53,10,0],[0,-71,54,4,0],[0,-71,55,3,0],[0,-71,56,3,0],[0,-71,57,3,0],[0,-71,58,4,0],[0,-71,59,1,0],[0,-70,44,4,1],[0,-70,45,4,1],[0,-70,46,4,0],[0,-70,47,3,0],[0,-70,48,3,0],[0,-70,49,5,0],[0,-70,50,7,0],[0,-70,51,10,0],[0,-70,52,10,0],[0,-70,53,6,0],[0,-70,54,5,0],[0,-70,55,4,0],[0,-70,56,4,0],[0,-70,57,3,0],[0,-70,58,1,0],[1,-112,14,1,0],[1,-112,15,1,0]]],[3016,7,-127,-70,39,81,0,0,0,[[0,-74,54,1,0],[0,-74,55,1,0],[0,-74,56,1,0],[0,-74,57,1,0],[0,-73,53,1,0],[0,-73,54,4,0],[0,-73,55,4,0],[0,-73,56,4,0],[0,-73,57,4,0],[0,-73,58,1,0],[0,-72,52,1,0],[0,-72,53,5,0],[0,-72,54,5,0],[0,-72,55,4,0],[0,-72,56,4,0],[0,-72,57,4,0],[0,-72,58,4,0],[0,-72,59,1,0],[0,-71,43,1,0],[0,-71,44,1,0],[0,-71,45,1,0],[0,-71,46,1,0],[0,-71,47,1,0],[0,-71,48,1,0],[0,-71,49,1,0],[0,-71,50,2,0],[0,-71,51,3,0],[0,-71,52,8,0],[0,-71,53,10,0],[0,-71,54,4,0],[0,-71,55,3,0],[0,-71,56,3,0],[0,-71,57,3,0],[0,-71,58,4,0],[0,-71,59,1,0],[0,-70,42,1,0],[0,-70,43,4,0],[0,-70,44,4,0],[0,-70,45,4,0],[0,-70,46,4,0],[0,-70,47,3,0],[0,-70,48,3,0],[0,-70,49,5,0],[0,-70,50,7,0],[0,-70,51,10,0],[0,-70,52,10,0],[0,-70,53,6,0],[0,-70,54,5,0],[0,-70,55,4,0],[0,-70,56,4,0],[0,-70,57,3,0],[0,-70,58,1,0]]],[3036,3,-99,-71,59,81,1,0,0,[[0,-72,59,1,0],[0,-71,59,1,0]]],[3036,4,-106,-71,54,81,4,0,0,[[0,-74,54,1,0],[0,-74,55,1,0],[0,-74,56,1,0],[0,-74,57,1,0],[0,-73,54,4,0],[0,-73,55,4,0],[0,-73,56,4,0],[0,-73,57,4,0],[0,-73,58,1,0],[0,-72,54,5,0],[0,-72,55,4,0],[0,-72,56,4,0],[0,-72,57,4,0],[0,-72,58,4,0],[0,-72,59,1,0],[0,-71,54,4,0],[0,-71,55,3,0],[0,-71,56,3,0],[0,-71,57,3,0],[0,-71,58,4,0],[0,-71,59,1,0]]],[3036,5,-113,-71,49,81,1,0,0,[[0,-74,54,1,0],[0,-74,55,1,0],[0,-74,56,1,0],[0,-74,57,1,0],[0,-73,53,1,0],[0,-73,54,4,0],[0,-73,55,4,0],[0,-73,56,4,0],[0,-73,57,4,0],[0,-73,58,1,0],[0,-72,52,1,0],[0,-72,53,5,0],[0,-72,54,5,0],[0,-72,55,4,0],[0,-72,56,4,0],[0,-72,57,4,0],[0,-72,58,4,0],[0,-72,59,1,0],[0,-71,49,1,0],[0,-71,50,2,0],[0,-71,51,3,0],[0,-71,52,8,0],[0,-71,53,10,0],[0,-71,54,4,0],[0,-71,55,3,0],[0,-71,56,3,0],[0,-71,57,3,0],[0,-71,58,4,0],[0,-71,59,1,0]]],[3036,6,-120,-71,44,81,1,0,0,[[0,-74,54,1,0],[0,-74,55,1,0],[0,-74,56,1,0],[0,-74,57,1,0],[0,-73,53,1,0],[0,-73,54,4,0],[0,-73,55,4,0],[0,-73,56,4,0],[0,-73,57,4,0],[0,-73,58,1,0],[0,-72,52,1,0],[0,-72,53,5,0],[0,-72,54,5,0],[0,-72,55,4,0],[0,-72,56,4,0],[0,-72,57,4,0],[0,-72,58,4,0],[0,-72,59,1,0],[0,-71,44,1,0],[0,-71,45,1,0],[0,-71,46,1,0],[0,-71,47,1,0],[0,-71,48,1,0],[0,-71,49,1,0],[0,-71,50,2,0],[0,-71,51,3,0],[0,-71,52,8,0],[0,-71,53,10,0],[0,-71,54,4,0],[0,-71,55,3,0],[0,-71,56,3,0],[0,-71,57,3,0],[0,-71,58,4,0],[0,-71,59,1,0]]],[3036,7,-127,-71,39,81,0,0,0,[[0,-74,54,1,0],[0,-74,55,1,0],[0,-74,56,1,0],[0,-74,57,1,0],[0,-73,53,1,0],[0,-73,54,4,0],[0,-73,55,4,0],[0,-73,56,4,0],[0,-73,57,4,0],[0,-73,58,1,0],[0,-72,52,1,0],[0,-72,53,5,0],[0,-72,54,5,0],[0,-72,55,4,0],[0,-72,56,4,0],[0,-72,57,4,0],[0,-72,58,4,0],[0,-72,59,1,0],[0,-71,43,1,0],[0,-71,44,1,0],[0,-71,45,1,0],[0,-71,46,1,0],[0,-71,47,1,0],[0,-71,48,1,0],[0,-71,49,1,0],[0,-71,50,2,0],[0,-71,51,3,0],[0,-71,52,8,0],[0,-71,53,10,0],[0,-71,54,4,0],[0,-71,55,3,0],[0,-71,56,3,0],[0,-71,57,3,0],[0,-71,58,4,0],[0,-71,59,1,0]]],[3038,3,-99,-72,59,81,1,0,0,[[0,-72,59,1,0]]],[3038,4,-106,-72,54,81,5,0,0,[[0,-74,54,1,0],[0,-74,55,1,0],[0,-74,56,1,0],[0,-74,57,1,0],[0,-73,54,4,0],[0,-73,55,4,0],[0,-73,56,4,0],[0,-73,57,4,0],[0,-73,58,1,0],[0,-72,54,5,0],[0,-72,55,4,0],[0,-72,56,4,0],[0,-72,57,4,0],[0,-72,58,4,0],[0,-72,59,1,0]]],[3038,5,-113,-72,49,81,0,0,0,[[0,-74,54,1,0],[0,-74,55,1,0],[0,-74,56,1,0],[0,-74,57,1,0],[0,-73,53,1,0],[0,-73,54,4,0],[0,-73,55,4,0],[0,-73,56,4,0],[0,-73,57,4,0],[0,-73,58,1,0],[0,-72,52,1,0],[0,-72,53,5,0],[0,-72,54,5,0],[0,-72,55,4,0],[0,-72,56,4,0],[0,-72,57,4,0],[0,-72,58,4,0],[0,-72,59,1,0]]],[3038,6,-120,-72,44,81,0,0,0,[[0,-74,54,1,0],[0,-74,55,1,0],[0,-74,56,1,0],[0,-74,57,1,0],[0,-73,53,1,0],[0,-73,54,4,0],[0,-73,55,4,0],[0,-73,56,4,0],[0,-73,57,4,0],[0,-73,58,1,0],[0,-72,52,1,0],[0,-72,53,5,0],[0,-72,54,5,0],[0,-72,55,4,0],[0,-72,56,4,0],[0,-72,57,4,0],[0,-72,58,4,0],[0,-72,59,1,0]]],[3038,7,-127,-72,39,81,0,0,0,[[0,-74,54,1,0],[0,-74,55,1,0],[0,-74,56,1,0],[0,-74,57,1,0],[0,-73,53,1,0],[0,-73,54,4,0],[0,-73,55,4,0],[0,-73,56,4,0],[0,-73,57,4,0],[0,-73,58,1,0],[0,-72,52,1,0],[0,-72,53,5,0],[0,-72,54,5,0],[0,-72,55,4,0],[0,-72,56,4,0],[0,-72,57,4,0],[0,-72,58,4,0],[0,-72,59,1,0]]]]}, $=id=>document.getElementById(id), fmt=new Intl.NumberFormat('en-US').format, coord=(x,y)=>('('+x+', '+y+')').replaceAll('-','−')
+let mult=6, copy=0
+function buttons(id,pairs,action){
+ for(const [v,title] of pairs){
+  const b=document.createElement('button')
+  b.type='button';b.textContent=title;b.value=v;b.onclick=()=>action(v)
+  $(id).append(b)
+ }
+}
+function pressed(id,v){for(const b of $(id).children)b.setAttribute('aria-pressed',Number(b.value)===v)}
+function draw(){
+ const i=Number($('step').value),k=i<3036?3016:i<3038?3036:3038
+ const [,,w,e,s,n,a,b,c,hits]=data.tests.find(t=>t[0]===k&&t[1]===mult)
+ const later=hits.filter(h=>h[0]===1).length
+ if(!later)copy=0
+ const shown=hits.filter(h=>h[0]===copy), dx=-7*mult,dy=-5*mult
+ const x0=w+copy*dx,x1=e+copy*dx,y0=s+copy*dy,y1=n+copy*dy
+ $('time').textContent=fmt(905365+i)
+ pressed('stretches',k);pressed('lags',mult);pressed('copyRow',copy)
+ $('copyRow').lastChild.hidden=!later
+ $('test').textContent=fmt(610*mult)+' moves · drift '+coord(dx,dy)
+ $('info').textContent=shown.length+(shown.length===1?' disagreement':' disagreements')+' in this copy. '+(copy?'Both cells change from 1 to 0.':'At (−72, 59), 1 faces 0 at '+coord(-72+dx,59+dy)+'.')
+ $('ray').textContent=[a,b,c].join(' → ')+' → …'
+ $('explain').textContent=(a!==b&&b!==c?'Two changes. The corner and the cell immediately north both change twice.':a!==b?'The corner reveals the failure in the first copy.':'All four corners match their translates in every copy. The test still fails.')
+ const unit=Math.min(346/(e-w+1),242/(n-s+1))
+ const X=x=>200+(x-(x0+x1)/2)*unit,Y=y=>148+((y0+y1)/2-y)*unit
+ const shape=(x,y,d,color,stroke='none',r=0)=>'<rect x="'+(X(x)-d/2)+'" y="'+(Y(y)-d/2)+'" width="'+d+'" height="'+d+'" rx="'+r+'" fill="'+color+'" stroke="'+stroke+'" stroke-width="1.6"/>'
+ let svg='<title id="mapTitle">Copy '+copy+' at start '+fmt(905365+i)+'</title><desc id="mapDesc">'+shown.length+' disagreements between '+coord(x0,y0)+' and '+coord(x1,y1)+'. Southeast corner '+coord(x1,y0)+'.</desc>'
+ svg+='<rect x="'+X(x0-.5)+'" y="'+Y(y1+.5)+'" width="'+unit*(x1-x0+1)+'" height="'+unit*(y1-y0+1)+'" fill="#f2f5f0" stroke="#96b1ab"/>'
+ svg+='<text x="'+X(x0-.5)+'" y="'+(Y(y1+.5)-8)+'">'+coord(x0,y1)+'</text><text text-anchor="end" x="'+X(x1+.5)+'" y="'+(Y(y0-.5)+20)+'">'+coord(x1,y0)+'</text>'
+ const pts=[]
+ for(let k=i;k<i+610*mult;k++){
+  const [x,y]=data.path[k%610],p=Math.floor(k/610)+copy*mult
+  pts.push(X(x-7*p).toFixed(1)+','+Y(y-5*p).toFixed(1))
+ }
+ svg+='<polyline points="'+pts.join(' ')+'" fill="none" stroke="#9cafa9" stroke-width="'+Math.max(1,unit*.24)+'" stroke-linejoin="round"/>'
+ for(const [,x,y,l,r] of shown){
+  const common=x===-72&&y===59
+  svg+='<g><title>'+coord(x,y)+' · '+l+' → '+r+'</title>'+shape(x,y,unit*.87,common?'#075c5b':'#bf501e','none',.8)+'</g>'
+  if(common)svg+='<circle cx="'+X(x)+'" cy="'+Y(y)+'" r="'+(unit*.82)+'" stroke="#075c5b" fill="none" stroke-width="1.6"/>'
+ }
+ svg+=shape(x1,y0,unit*1.22,'none','#172e32')
+ $('map').innerHTML=svg
+ $('caption').textContent=(hits.length===1?'One disagreement':'All '+hits.length+' disagreements')+' across every copy'
+ $('cells').innerHTML=hits.map(([j,x,y,l,r])=>'<tr><td>'+j+'</td><td>'+coord(x,y)+'</td><td>'+coord(x+dx,y+dy)+'</td><td>'+l+' → '+r+'</td></tr>').join('')
+}
+const groups=data.rows.slice(0,19).filter(([m])=>m<=10||m>=18)
+function tag(m){return m===10?'10–17':m===19?'≥19':String(m)}
+function plot(){
+ const bar=(a,b,kind)=>'<i class="'+kind+'" style="left:'+100*a/7420+'%;width:'+100*(b-a)/7420+'%"></i>'
+ for(const [m,f,gaps] of groups){
+  $('plot').insertAdjacentHTML('beforeend','<span>× '+tag(m)+'</span><div class="lane">'+bar(0,f,'wait')+gaps.map(([a,b])=>bar(a,b,'off')).join('')+'</div>')
+  $('rows').insertAdjacentHTML('beforeend','<tr><td>'+tag(m)+'</td><td>'+fmt(f)+'</td><td>'+(gaps.map(([a,b])=>'['+a+', '+b+')').join(' · ')||'—')+'</td></tr>')
+ }
+ $('plot').insertAdjacentHTML('beforeend','<span></span><div class="axis"><span>0</span><span>3,710</span><span>7,420</span></div>')
+}
+function scan(){
+ const i=Number($('offset').value)
+ const active=groups.filter(([m,f,g])=>g.some(([a,b])=>a<=i&&i<b)).map(t=>t[0])
+ const waits=groups.filter(([m,f])=>f>i).map(t=>tag(t[0]))
+ $('plot').style.setProperty('--cursor',100*i/7420+'%')
+ $('at').textContent='+'+fmt(i)+' · '+fmt(i+905365)
+ $('cross').textContent=active.length?active.length+' interrupted · '+active.map(m=>fmt(610*m)).join(' / ')+' moves':'No interruption'
+ $('waiting').textContent=waits.length?'Still waiting at multipliers '+waits.join(', ')+'.':'Every multiplier has already passed at least once.'
+}
+function peak(i){$('step').value=i;$('offset').value=i;copy=0;draw();scan()}
+buttons('stretches',[[3016,'First 20'],[3036,'Next 2'],[3038,'Last 10']],peak)
+buttons('lags',[3,4,5,6,7].map(m=>[m,'× '+m]),m=>{mult=m;copy=0;draw()})
+buttons('copyRow',[[0,'First copy'],[1,'Second copy']],j=>{copy=j;draw()})
+buttons('jumps',[[100,'First pass'],[3015,'Before peak'],[3016,'Peak'],[3048,'After peak'],[7286,'Last gap'],[7420,'All pass']],i=>{$('offset').value=i;scan()})
+$('step').oninput=()=>peak(Number($('step').value))
+$('offset').oninput=scan
+plot();peak(3016)
+</script>
+
+<!-- foot --><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer><!-- /foot --></body></html>

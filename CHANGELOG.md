@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 1 January 2027 · One cell, ten interrupted tests
+
+For 78 consecutive starts on `LLRRRLLRLRLLLRR`, a single cell explains all ten interruptions. [Explore the initial waits](https://lcww1.github.io/turmite-highway-atlas/peak10.html) and compare [a five-way peak](https://lcww1.github.io/turmite-highway-atlas/peak5.html). Both walks have [Lean proofs from blank](https://github.com/lcww1/turmite-lean-interop/blob/6567685c756fe1adfd6dc2de1fb72299abc18d54/studies/atlas-cohort/RESULTS-FIVE-TEN.md). The [onset comparison](https://lcww1.github.io/turmite-highway-atlas/paths403.html) now covers 403 primitive walks.
+
 ## 1 January 2027 · When the corner switches
 
 [Inspect the interruptions](https://lcww1.github.io/turmite-highway-atlas/switch56.html) for `LLLRLLRRLLLLRRR`. The [Lean proof](https://github.com/lcww1/turmite-lean-interop/blob/38860eaff39e8edf5991ffdcbae504a81da94628/studies/atlas-cohort/RESULTS-SWITCH56.md) reaches the highway at 62,357,192 moves from blank and classifies every translated rectangle test. Lag 124 fails at the northeast corner after an earlier success. Lags 496 and 620 have overlapping interruptions at the southwest corner. The [path reader](https://lcww1.github.io/turmite-highway-atlas/paths368.html) adds 20 primitive paths. Together with the switch, this brings the [survey count](https://github.com/lcww1/turmite-lean-interop/blob/38860eaff39e8edf5991ffdcbae504a81da94628/studies/atlas-cohort/PROGRESS.md) to 3,565 classifications from blank among 4,880 spellings.

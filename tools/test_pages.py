@@ -52,6 +52,25 @@ class AtlasPages(unittest.TestCase):
             self.assertEqual(form.locator("[data-step='-1']").is_disabled(), n == 1)
             self.assertEqual(form.locator("[data-step='1']").is_disabled(), n == last)
 
+    def test_ten(self):
+        self.page.goto((ROOT / "studies.html").as_uri())
+        self.page.locator("a[href='peak10.html']").first.click()
+        self.page.locator('#cases [value="2674"]').click()
+        expect(self.page.locator("#lags")).to_have_text("10")
+        self.page.locator('#cases [value="94"]').click()
+        expect(self.page.locator("#waiting")).to_contain_text("516")
+        self.page.locator("a[href='peak5.html']").first.click()
+        expect(self.page.locator("#lags button")).to_have_count(5)
+        self.page.locator("a[href='paths403.html']").first.click()
+        expect(self.page.locator("#body tr")).to_have_count(403)
+        self.page.locator("#word").select_option("LLRRRLLRLRLLLRR")
+        expect(self.page.locator("#facts a").first).to_contain_text("Ten/")
+        for name in ("peak10", "peak5", "paths403"):
+            self.page.goto((ROOT / (name+".html")).as_uri())
+            for width in (320, 390, 768, 1200):
+                self.page.set_viewport_size({"width": width, "height": 900})
+                self.assertTrue(self.page.evaluate("document.body.scrollWidth <= innerWidth"), (name, width))
+
     def test_switch56(self):
         self.page.goto((ROOT / "studies.html").as_uri())
         self.page.locator("a[href='switch56.html']").first.click()
