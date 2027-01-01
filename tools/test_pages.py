@@ -52,6 +52,26 @@ class AtlasPages(unittest.TestCase):
             self.assertEqual(form.locator("[data-step='-1']").is_disabled(), n == 1)
             self.assertEqual(form.locator("[data-step='1']").is_disabled(), n == last)
 
+    def test_switch48(self):
+        self.page.goto((ROOT / "studies.html").as_uri())
+        self.page.locator("a[href='switch48.html']").first.click()
+        expect(self.page.locator("#pick option")).to_have_count(10)
+        expect(self.page.locator("#clock")).to_have_text("51,667,423")
+        self.page.locator("#next").click()
+        expect(self.page.locator("#clock")).to_have_text("52,330,092")
+        expect(self.page.locator("#choices button")).to_have_count(31)
+        self.page.locator("#choices button").last.click()
+        expect(self.page.locator("#compare")).to_contain_text("52,332,729")
+        for name in ("switch48", "paths348"):
+            if name == "paths348":
+                self.page.locator("a[href='paths348.html']").first.click()
+            for width in (320, 390, 768, 1200):
+                self.page.set_viewport_size({"width": width, "height": 900})
+                self.assertTrue(self.page.evaluate("document.body.scrollWidth <= innerWidth"), (name, width))
+        expect(self.page.locator("#body tr")).to_have_count(348)
+        self.page.locator("#word").select_option("LLLLLRRRRRRRLL")
+        self.assertTrue(self.page.locator("#facts a").first.get_attribute("href").endswith("/Short1300/LLLLLRRRRRRRLL.lean"))
+
     def test_ray_losses(self):
         self.page.goto((ROOT / "studies.html").as_uri())
         self.page.locator("a[href='ray-losses.html']").first.click()

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ten changes between losses · Turmite Highway Atlas</title>
+<meta name="description" content="Two new extremes enter the trail. One lasts one move and the other survives 669,636. Explore the verified interval between losses on the blank walk.">
+<link rel="stylesheet" href="navigation.css">
+<style>
+:root{--ink:#143339;--dim:#466267;--green:#006457;--light:#e6f3ef;--rust:#9e411c;--line:#c2d3d0;--paper:#fffefa}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:16px/1.52 system-ui,sans-serif;background:var(--paper);font-variant-numeric:tabular-nums}
+main{max-width:1060px;margin:auto;padding:24px clamp(16px,4vw,46px) 56px}
+main header,section{margin-bottom:30px}
+main header div,.kicker{letter-spacing:.1em;font-size:.77rem;font-weight:750;color:var(--green);text-transform:uppercase}
+a{color:var(--green);text-underline-offset:3px}
+h1,h2{font-family:Georgia,serif;line-height:1.08;letter-spacing:-.025em;margin:.42em 0}
+h1{font-size:clamp(2.3rem,5vw,3.7rem)}h2{font-size:clamp(1.8rem,3vw,2.4rem)}
+p{max-width:78ch;margin:.6em 0}main header p{font-size:1.08rem}
+strong{font-weight:725}
+.strip,.cols,.pair{display:grid;gap:18px}
+.strip{grid-template-columns:1fr 1.5fr 1fr;gap:5px;margin-top:19px}
+.strip div{border-top:4px solid var(--line);padding:9px 3px 0}.strip .hi{border-color:var(--rust);color:var(--rust)}
+.strip b,.strip small{display:block}.strip small{font-size:.86rem}
+.cols{grid-template-columns:1.03fr 1fr;align-items:start}
+.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:clamp(12px,2.4vw,24px)}
+button,select{font:inherit;color:inherit;cursor:pointer;background:#fff;border:1px solid #9cb6b3;border-radius:7px;min-height:40px;padding:5px 9px}
+button:hover{background:var(--light)}button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+:focus-visible{outline:3px solid #cb6a1b;outline-offset:2px}
+label{display:block;font-size:.86rem;font-weight:650;margin-bottom:6px}
+select{width:100%;font-size:.96rem}
+.actions{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px}
+#live{margin-top:22px;border-top:1px solid var(--line);padding-top:14px}
+#clock{font:bold 2.15rem/1.2 Georgia,serif}#action{font-weight:650}
+#span,figcaption,main footer,.small{color:var(--dim);font-size:.9rem}
+figure{margin:0}svg{max-width:100%;width:100%;display:block;font:15px system-ui,sans-serif}
+figcaption{min-height:3em}
+#lifetimes{margin-top:24px}.pair{grid-template-columns:1fr 1fr}
+dd,dt{margin:0}dt{font-weight:700}dd{font-size:.96rem;margin-top:4px}
+.big{display:block;font:700 1.95rem/1.3 Georgia,serif;color:var(--green)}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+#choices{display:grid;grid-template-columns:repeat(17,minmax(0,1fr));gap:4px;margin:16px 0}
+#choices button{padding:5px 0;font-size:.87rem}#choices button span{display:block;font-size:.76rem}
+#choices button:nth-child(18){grid-column:1}
+#choices button:not([aria-pressed=true]).single{background:#f8eee4;color:var(--rust);border-color:#dcb8a6}
+#compare{border-left:4px solid var(--green);background:var(--light);padding:14px 18px}
+#compare b{display:block;font-size:1.1rem}#compare p{margin:.25em 0}
+main footer{padding-top:17px;border-top:1px solid var(--line)}
+@media(max-width:720px){.cols,.pair{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1.2fr 1fr;font-size:.87rem}
+.strip small{font-size:.78rem}.strip div{padding-inline:0}#choices{grid-template-columns:repeat(8,minmax(0,1fr))}
+#choices button:nth-child(18){grid-column:auto}main header p{font-size:1rem}.panel{min-width:0}main{padding-top:19px}#live{margin-top:14px}}
+</style></head>
+<body><!-- mast --><a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="open-problems.html">Open problems</a><a href="studies.html" aria-current="page">Studies</a><a href="guide.html">Guide</a></nav></div></header><!-- /mast -->
+<main id="main">
+<header>
+<div>TurmiteLean &nbsp; / &nbsp; LLLRLLRRLLLLRRR</div>
+<h1>What changed in the gap?</h1>
+<p>At move <strong>50,331,648</strong> the walk has 31 extreme sites. Seventeen lose their places in quick succession. Then almost two million moves pass before another of the original sites falls. Other sites keep changing.</p>
+<div class="strip">
+<div><b>17th loss</b><small>50,352,142</small></div>
+<div class="hi"><b>10 changes</b><small>1,977,997 intervening moves</small></div>
+<div><b>18th loss</b><small>52,330,140</small></div>
+</div>
+</header>
+<section aria-label="Explore changes">
+<div class="cols">
+<div class="panel">
+<label for="pick">Change in the open interval</label>
+<select id="pick"></select>
+<div class="actions"><button id="back" aria-label="Previous change">← Back</button><b id="count"></b><button id="next">Next →</button></div>
+<div id="live" aria-live="polite"><div id="kind" class="kicker"></div><div id="clock"></div><p id="action"></p><p id="span"></p></div>
+</div>
+<figure><svg id="plot" viewBox="0 0 388 252" role="img" aria-labelledby="desc"></svg>
+<figcaption id="caption"></figcaption></figure>
+</div>
+<p class="small">A northwest extreme has no other reached site both as far west and as far north. Reverse both comparisons for southeast. The head counts on arrival, including on a blank cell. All four corners are checked at every time in the gap.</p>
+</section>
+<section id="lifetimes"><h2>Two arrivals displaced nothing</h2>
+<p>All eight other changes shifted a southeast site one cell east. The two unopposed arrivals had very different lifetimes.</p>
+<dl class="pair">
+<div class="panel"><dt>Northwest · (−290, 581)</dt><dd><span class="big">669,636 moves</span>Entered at 51,667,423. A landing 42 cells north at 52,337,059 displaced it and a second site that had entered just one move earlier.</dd></div>
+<div class="panel"><dt>Southeast · (488, 294)</dt><dd><span class="big">1 move</span>Entered at 52,330,092. The very next step went east to (489, 294), ending its time as an extreme.</dd></div>
+</dl>
+</section>
+<hr>
+<section><h2>Which losses repeat?</h2>
+<p>Compare each original site with its counterpart 8,388,608 moves earlier at the previous census. The last three events of the earlier list come first here. Every matched site has shifted outwards on a diagonal. The number of sites lost on each matched landing is unchanged.</p>
+<p class="small">Choose a landing. The number is its order in time. The corner and the number of sites lost appear beneath it.</p>
+<div id="choices" role="group" aria-label="31 first losses"></div>
+<div id="compare" aria-live="polite"></div>
+<p class="small">Three blocker witnesses changed from six moves before the landing to fourteen, or vice versa. These are particular visits used in the proof. The correspondence between two lists does not imply a periodic walk.</p>
+</section>
+<footer>
+<strong>Scope of the proof.</strong> The ant starts from blank, facing north. At move 52,337,059 it is at (−290, 623), facing west. Another 9,250,397 moves are needed to connect this prefix to the proposed input of the checked final segment. The later switch of marked rectangle corners remains conditional.
+<p><a href="changes48.csv">Ten changes · CSV</a> &nbsp; <a href="losses48.csv">31 landings · CSV</a> &nbsp; <a href="ray-losses.html">Earlier ray test</a> &nbsp; <a href="paths348.html">348 paths</a></p>
+<p><a href="https://github.com/lcww1/turmite-lean-interop/blob/6d97ee1a2ff46b8a24d24a8afa71a147406fdd1e/studies/atlas-cohort/RESULTS-SWITCH48.md">Short note</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/6d97ee1a2ff46b8a24d24a8afa71a147406fdd1e/docs/CornerInterval.md">Interval theorem</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/6d97ee1a2ff46b8a24d24a8afa71a147406fdd1e/studies/atlas-cohort/Sweep48.lean">Lifetimes in Lean</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/6d97ee1a2ff46b8a24d24a8afa71a147406fdd1e/studies/atlas-cohort/REVIEW-SWITCH48.md">Checks and credit</a></p>
+</footer></main>
+<script>
+'use strict';
+const [rows,old,changes]=[[["NE",125,599,3,3,50332095,125,599,126,599,0],["NE",121,621,3,3,50332251,121,621,122,621,0],["NW",-288,621,3,3,50334568,-288,621,-288,622,0],["NW",-302,579,3,3,50334832,-302,579,-302,580,0],["NW",-392,575,3,3,50335396,-392,575,-392,576,0],["NW",-486,527,3,3,50336072,-486,527,-486,528,0],["NW",-492,513,3,3,50336152,-492,513,-492,514,0],["NW",-498,499,3,3,50336264,-498,499,-498,500,0],["NW",-500,249,3,3,50337752,-500,249,-500,250,14],["SW",-500,-156,3,3,50340237,-500,-156,-501,-156,0],["SW",-482,-262,3,3,50340925,-482,-262,-483,-262,0],["SW",-472,-476,3,3,50342245,-472,-476,-473,-476,0],["SE",475,-476,3,3,50347942,475,-476,475,-477,0],["SE",477,210,3,3,50352046,477,210,477,209,14],["SE",479,212,3,3,50352062,479,212,479,211,6],["SE",481,214,3,3,50352078,481,214,481,213,6],["SE",483,224,3,3,50352142,483,224,483,223,6],["SE",496,295,3,3,52330140,496,295,496,294,0],["SE",498,349,3,3,52330452,498,349,498,348,6],["SE",500,353,3,3,52330488,500,353,500,352,14],["SE",502,355,3,3,52330504,502,355,502,354,6],["SE",504,357,3,3,52330520,504,357,504,356,6],["SE",506,367,3,3,52330584,506,367,506,366,6],["SE",508,369,3,3,52330600,508,369,508,368,6],["SE",510,371,3,3,52330616,510,371,510,370,6],["SE",512,373,3,3,52330632,512,373,512,372,6],["SE",514,375,3,3,52330648,514,375,514,374,6],["SE",516,377,3,3,52330664,516,377,516,376,6],["NE",516,506,3,3,52331445,516,506,517,506,0],["NE",362,520,3,3,52332429,362,520,363,520,0],["NE",358,566,3,3,52332729,358,566,359,566,0]],[["NE",111,585,3,3,44070451,111,585,112,585,0],["NE",107,607,3,3,44070607,107,607,108,607,0],["NW",-274,607,3,3,44072756,-274,607,-274,608,0],["NW",-290,567,3,3,44048792,-290,567,-290,568,0],["NW",-380,563,3,3,44049356,-380,563,-380,564,0],["NW",-474,515,3,3,44050032,-474,515,-474,516,0],["NW",-480,501,3,3,44050112,-480,501,-480,502,0],["NW",-486,487,3,3,44050224,-486,487,-486,488,0],["NW",-488,237,3,3,44051712,-488,237,-488,238,14],["SW",-488,-144,3,3,44054053,-488,-144,-489,-144,0],["SW",-470,-250,3,3,44054741,-470,-250,-471,-250,0],["SW",-460,-464,3,3,44056061,-460,-464,-461,-464,0],["SE",463,-464,3,3,44061614,463,-464,463,-465,0],["SE",465,222,3,3,44065718,465,222,465,221,14],["SE",467,224,3,3,44065734,467,224,467,223,6],["SE",469,226,3,3,44065750,469,226,469,225,6],["SE",471,236,3,3,44065814,471,236,471,235,6],["SE",481,310,3,3,44066422,481,310,481,309,0],["SE",483,364,3,3,44066766,483,364,483,363,14],["SE",485,368,3,3,44066786,485,368,485,367,6],["SE",487,370,3,3,44066802,487,370,487,369,6],["SE",489,372,3,3,44066818,489,372,489,371,6],["SE",491,382,3,3,44066882,491,382,491,381,14],["SE",493,384,3,3,44066898,493,384,493,383,6],["SE",495,386,3,3,44066914,495,386,495,385,6],["SE",497,388,3,3,44066930,497,388,497,387,6],["SE",499,390,3,3,44066946,499,390,499,389,6],["SE",501,392,3,3,44066962,501,392,501,391,6],["NE",501,491,3,3,44067555,501,491,502,491,0],["NE",347,505,3,3,44068571,347,505,348,505,0],["NE",343,551,3,3,44068855,343,551,344,551,0]],[[50352143,"SE",484,223,483,223],[51667423,"NW",-290,581,null,null],[52330092,"SE",488,294,null,null],[52330093,"SE",489,294,488,294],[52330112,"SE",490,294,489,294],[52330113,"SE",491,294,490,294],[52330116,"SE",492,294,491,294],[52330117,"SE",493,294,492,294],[52330136,"SE",494,294,493,294],[52330137,"SE",495,294,494,294]]];
+const el=k=>document.getElementById(k), num=x=>x.toLocaleString('en-US').replace('-','−');
+const pt=(x,y)=>'('+num(x)+', '+num(y)+')';
+const corners={NE:'Northeast',NW:'Northwest',SE:'Southeast',SW:'Southwest'};
+const pick=el('pick'),colors=['#006457','#9e411c','#143339','#a5b9b8'];
+const label=(x,y,txt,c=2,anchor='start')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" fill="'+colors[c]+'">'+txt+'</text>';
+const line=(x,y,u,v,c=3,extra='')=>'<path d="M'+x+' '+y+' L'+u+' '+v+'" stroke="'+colors[c]+'" stroke-width="2" '+extra+'/>';
+const dot=(x,y,c=0,outline=false)=>'<circle cx="'+x+'" cy="'+y+'" r="7" stroke="'+colors[c]+'" stroke-width="3" fill="'+(outline?'#fffefa':colors[c])+'"/>';
+function plot(i){
+ const [t,c,x,y,a,b]=changes[i];
+ let text='',s='';
+ if(c==='NW'){
+   s=label(18,22,'Northwest · distance along one column',2)+line(94,55,94,112,0)+line(94,143,94,214,0)
+     +line(86,128,102,117,0)+line(86,136,102,125,0)
+     +dot(94,55,1,true)+label(120,58,'Future landing (−290, 623)',1)
+     +label(120,122,'42 cells due north')+label(120,143,'669,636 moves later')
+     +dot(94,214)+label(120,218,'New site (−290, 581)',0);
+   text='The solid point enters with no loss. The open point marks its eventual replacement, beyond the gap.';
+ }else if(i===0){
+   s=label(18,22,'Southeast · row 223')+line(80,128,296,128,3)+dot(80,128,1,true)+dot(296,128)
+    +label(80,98,'(483, 223)',1,'middle')+label(296,98,'(484, 223)',0,'middle')
+    +label(188,161,'One cell east',2,'middle')+label(188,129,'→',2,'middle');
+   text='A new southeast extreme displaces the previous head one move after the 17th original loss.';
+ }else{
+   s=label(18,22,'Southeast · row 294')+line(28,135,356,135);
+   for(let j=488;j<=496;j++){
+    const k=28+(j-488)*41;
+    s+=line(k,128,k,142)+label(k,164,j,2,'middle');
+    if(j===x)s+=dot(k,135);
+    else if(j===a)s+=dot(k,135,1,true);
+    else if(j<x)s+=dot(k,135,3,true);
+   }
+   s+=label(Math.max(76,Math.min(311,28+(x-488)*41)),106,pt(x,y),0,'middle')
+     +label(18,214,x===488?'Enters without a loss':'Replaces '+pt(a,b),x===488?0:1);
+   text='Solid green marks the new extreme. The open rust circle marks a loss. Column 496 is reached on the 18th original loss.';
+ }
+ el('plot').innerHTML='<title id="desc">'+text+'</title>'+s;
+ el('caption').textContent=text;
+}
+changes.forEach(([t,c,x,y,a],i)=>pick.add(new Option(num(t)+' · '+c+' · '+(a===null?'Entry':'Replacement'),i)));
+function show(i){
+ i=(i+changes.length)%changes.length;pick.value=String(i);
+ const [t,c,x,y,a,b]=changes[i],u=i===9?rows[17][5]:changes[i+1][0];
+ el('count').textContent=(i+1)+' of 10';el('clock').textContent=num(t);
+ el('kind').textContent=corners[c]+(a===null?' · Entry':' · Replacement');
+ el('action').textContent=pt(x,y)+(a===null?' enters without displacing any site.':' replaces '+pt(a,b)+'.');
+ const total=31+(i>=1)+(i>=2);
+ el('span').textContent='All 14 original survivors remain. '+total+' sites are extreme across the four corners. '+
+   (u-t===1?'The next move changes the frontier again.':'The next change comes '+num(u-t)+' moves later.');
+ plot(i);
+}
+el('next').onclick=()=>show(+pick.value+1);el('back').onclick=()=>show(+pick.value-1);pick.onchange=()=>show(+pick.value);
+function compare(i){
+ const [c,x,y,,,t,,,u,v,l]=rows[i],a=old[i];
+ for(const [j,b] of Array.from(el('choices').children).entries())b.setAttribute('aria-pressed',String(i===j));
+ el('compare').innerHTML='<b>'+corners[c]+' · move '+num(t)+' · '+(l?'one site':'two sites')+' lost</b>'+
+  '<p>'+pt(x,y)+' gives way to '+pt(u,v)+'. '+(l?'A blocker was visited '+l+' moves earlier.':'The companion '+pt(u+v-y,v-u+x)+' also loses its place.')+'</p>'+
+  '<p>At '+num(a[5])+' the corresponding site was '+pt(a[1],a[2])+'. The shift is '+pt(x-a[1],y-a[2])+'. '+(a[10]!==l?'The earlier blocker witness was '+a[10]+' moves before its landing.':'')+'</p>';
+}
+rows.forEach(([c,,,,,t,,,,,l],i)=>{
+ const b=document.createElement('button');b.className=l?'single':'pairing';
+ b.innerHTML='<strong>'+(i+1)+'</strong><span>'+c+' '+(l?1:2)+'</span>';b.setAttribute('aria-label','Landing '+(i+1)+' at '+num(t)+', '+c+', '+(l?'one loss':'two losses'));
+ b.onclick=()=>compare(i);el('choices').appendChild(b);
+});
+show(1);compare(16);
+</script>
+<!-- foot --><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer><!-- /foot --></body></html>
