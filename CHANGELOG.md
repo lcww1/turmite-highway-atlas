@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 1 January 2027 · When the corner switches
+
+[Inspect the interruptions](https://lcww1.github.io/turmite-highway-atlas/switch56.html) for `LLLRLLRRLLLLRRR`. The [Lean proof](https://github.com/lcww1/turmite-lean-interop/blob/38860eaff39e8edf5991ffdcbae504a81da94628/studies/atlas-cohort/RESULTS-SWITCH56.md) reaches the highway at 62,357,192 moves from blank and classifies every translated rectangle test. Lag 124 fails at the northeast corner after an earlier success. Lags 496 and 620 have overlapping interruptions at the southwest corner. The [path reader](https://lcww1.github.io/turmite-highway-atlas/paths368.html) adds 20 primitive paths. Together with the switch, this brings the [survey count](https://github.com/lcww1/turmite-lean-interop/blob/38860eaff39e8edf5991ffdcbae504a81da94628/studies/atlas-cohort/PROGRESS.md) to 3,565 classifications from blank among 4,880 spellings.
+
 ## 1 January 2027 · 70 more highway exclusions at θ = 1
 
 The [Lean extension](https://github.com/lcww1/turmite-lean/tree/d0911a69a5e3dad2768f0755febd9e313f041b9c/studies/face-parity/equality) of [Josh Miller’s room argument](https://github.com/josh150/homing-ants/tree/676973e9749ace20fe60731800acd8915ff425cd) gives a square-root distance bound for [80 literal words](data/coverage/homing-equality.csv). Ten keep earlier even-run proofs. The other 70 move from finite evidence to proved non-highway, including 18 from the ten-billion-move frontier. The ledger now records 9,364 highways, 4,115 exclusions and 52,056 finite-only entries. All search clocks are preserved.
