@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 1 January 2027 · Counting from snapshots and including initial waits
+
+Two cells read twice suffice to [prove a spatial count period of 36](https://lcww1.github.io/turmite-highway-atlas/residues.html) from the verified boards and departure hull. In a separate [45-walk comparison](https://lcww1.github.io/turmite-highway-atlas/waits.html), adding tests still waiting for a first success removes the last shared witness at 2,000 starts. Across all 35,774 peak starts the set remains unchanged. These are numerical findings. The [short note](https://github.com/lcww1/turmite-lean-interop/blob/b3234c84d1c23c5edcfd88c19e9ea122125822f9/studies/atlas-cohort/RESULTS-WAITS.md) explains which cases Lean proves. The [detailed sample](https://lcww1.github.io/turmite-highway-atlas/paths418.html) now covers 418 blank walks.
+
 ## 1 January 2027 · One cell, ten interrupted tests
 
 For 78 consecutive starts on `LLRRRLLRLRLLLRR`, a single cell explains all ten interruptions. [Explore the initial waits](https://lcww1.github.io/turmite-highway-atlas/peak10.html) and compare [a five-way peak](https://lcww1.github.io/turmite-highway-atlas/peak5.html). Both walks have [Lean proofs from blank](https://github.com/lcww1/turmite-lean-interop/blob/6567685c756fe1adfd6dc2de1fb72299abc18d54/studies/atlas-cohort/RESULTS-FIVE-TEN.md). The [onset comparison](https://lcww1.github.io/turmite-highway-atlas/paths403.html) now covers 403 primitive walks.

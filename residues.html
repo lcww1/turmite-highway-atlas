@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How few cells reveal the period? · Turmite Highway Atlas</title>
+<meta name="description" content="Inspect two verified endpoint boards and exclude shifts by comparing visit counts modulo 16.">
+<link rel="stylesheet" href="navigation.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f5;color:#163437;font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1080px;margin:auto;padding:24px}
+main header,main nav,.line{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap}main header,.line{justify-content:space-between}main header{border-bottom:1px solid #ccd9d3;padding-bottom:14px}
+small,main footer,.note{color:#496567;font-size:.92rem}small{font-size:.79rem;font-weight:650;letter-spacing:.04em}a{color:#006b5e;text-underline-offset:4px}
+h1,h2{font:normal clamp(2.1rem,4vw,3.3rem)/1.1 Georgia,serif;letter-spacing:-.026em;margin:22px 0 8px}h2{font-size:1.7rem;margin:0 0 12px}
+p{margin:6px 0 12px}button,select{font:inherit;cursor:pointer;border:1px solid #a7bcb7;border-radius:6px;background:white;color:inherit;padding:8px 12px;max-width:100%}
+button[aria-pressed=true],button:hover{background:#163437;color:white}:focus-visible{outline:3px solid #aa5505;outline-offset:2px}
+#cases{gap:7px;margin:20px 0 12px}.frame{border:1px solid #ccd9d3;border-radius:10px;background:white;margin-bottom:16px;padding:22px}
+#rule{font:600 1rem ui-monospace,monospace}.split{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;margin-top:14px}.split>*{min-width:0}
+#diagram{display:block;width:100%;max-height:368px}#diagram text{font:15px system-ui,sans-serif;fill:#345251}
+#diagram .point{font:600 15px ui-monospace,monospace;fill:white}
+#label{font-size:.93rem;background:#e1f2eb;color:#006b5e;padding:4px 10px;border-radius:4px;font-weight:600}
+#rows{display:grid;gap:10px}.group{display:grid;grid-template-columns:2em 1fr;gap:8px;align-items:start;border-bottom:1px solid #dce4e1;padding:0 0 10px}
+.dot{display:grid;place-items:center;color:white;border-radius:50%;width:28px;height:28px;font-weight:650}
+.cell{display:flex;justify-content:space-between;gap:8px;color:#496567;font: .93rem/1.6 ui-monospace,monospace}
+#reason{border-left:4px solid #006b5e;background:#eaf5f0;padding:13px 15px;min-height:4.6em;margin-top:18px}
+.tests{display:flex;gap:10px 22px;flex-wrap:wrap}
+.tests{margin-top:14px}.tests>div{flex:1 0 min(100%,230px);padding:12px;background:#f5f6f2;border-radius:6px}
+#n{width:100%;accent-color:#006b5e;margin:12px 0 2px}main footer{padding:8px 4px}
+@media(max-width:710px){main{padding:14px}.frame{padding:14px}.split{grid-template-columns:1fr;gap:14px}#diagram text{font-size:17px}#cases button{font-size:.91rem}}
+</style></head><body><!-- mast --><a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="open-problems.html">Open problems</a><a href="studies.html" aria-current="page">Studies</a><a href="guide.html">Guide</a></nav></div></header><!-- /mast -->
+<main id="main">
+<header><small>TURMITELEAN &nbsp; / &nbsp; VISIT COUNTS</small><nav><a href="paths418.html">418 paths</a><a href="waits.html">Initial waits</a></nav><nav style="font-size:15px"><a href="https://github.com/lcww1/turmite-lean-interop/blob/b3234c84d1c23c5edcfd88c19e9ea122125822f9/studies/atlas-cohort/RESULTS-WAITS.md">Short note</a><a href="https://github.com/lcww1/turmite-lean-interop/blob/b3234c84d1c23c5edcfd88c19e9ea122125822f9/studies/atlas-cohort/RESIDUE-COST.md">Why two cells suffice</a><a href="https://github.com/lcww1/turmite-lean-interop/blob/b3234c84d1c23c5edcfd88c19e9ea122125822f9/studies/atlas-cohort/PROGRESS.md">Verification ledger</a></nav></header>
+<h1>How few cells reveal the period?</h1>
+<p>Each departure advances a phase by one, wrapping after 15. Read the same cells at two times and compare the changes. Even when the exact counts are unknown, different residues rule out equal counts.</p>
+<nav id="cases" aria-label="Choose a proof"><button>Diagonal · 2 cells</button><button>Diagonal · 5 cells</button><button>West · 8 cells</button></nav>
+<section class="frame">
+<div class="line"><b id="rule"></b><span id="label"></span></div>
+<p id="clock" class="note"></p>
+<div class="split"><div>
+<svg id="diagram" viewBox="0 0 480 360" role="img" aria-label="Departure hull and selected drift classes"></svg>
+<p class="note" id="bounds"></p><p id="explain"></p>
+</div><div>
+<h2>Read each class twice</h2>
+<p class="note">Each letter groups cells separated by whole drifts. The numbers show the initial and final phases.</p>
+<div id="rows"></div>
+</div></div>
+</section>
+<section class="frame">
+<h2>Test a proposed spatial shift</h2>
+<div class="line"><label for="n">Steps along <strong id="dir"></strong></label><strong id="step"></strong></div>
+<input type="range" id="n" min="1" max="72" value="24">
+<div class="line"><small>1 step</small><button id="period">Try the full drift</button><small id="end"></small></div>
+<div id="tests" class="tests"></div><div id="reason" role="status"></div>
+</section>
+<footer>Lean proves these count periods along the stated direction from the blank walk, using the whole departure hull and verified endpoints. This display uses the <a href="residue-readings.csv">individual phase readings</a>. It counts only cells needed for the count comparison. <a href="spatial-length18.csv">Next 18 proposals</a>.</footer>
+</main>
+<script>
+const examples=[{"word":"LLLLRLLLRRLRRLLL","hull":[6,202,82,64],"span":36,"step":[1,1],"drift":[36,36],"groups":[{"label":[1,230],"cells":[],"sums":[0,0],"r":0},{"label":[13,242],"cells":[[13,242,0,2]],"sums":[0,2],"r":2},{"label":[31,260],"cells":[[31,260,0,0]],"sums":[0,0],"r":0}],"tests":[[0,1,12],[1,2,18]],"t":4386833,"p":22500},{"word":"LLLLRLLLRRLRRLLL","hull":[6,202,82,64],"span":36,"step":[1,1],"drift":[36,36],"groups":[{"label":[0,179],"cells":[[36,215,13,13],[72,251,0,13]],"sums":[13,26],"r":13},{"label":[18,197],"cells":[[54,233,0,15]],"sums":[0,15],"r":15},{"label":[12,191],"cells":[[48,227,8,15],[84,263,0,8]],"sums":[8,23],"r":15}],"tests":[[0,1,18],[0,2,12]],"t":4386833,"p":22500},{"word":"LRLRLRRLLLRLRRRR","hull":[-190,127,34,18],"span":8,"step":[-1,0],"drift":[-8,0],"groups":[{"label":[0,128],"cells":[[-184,128,0,1],[-176,128,1,1],[-168,128,1,1],[-160,128,1,1]],"sums":[3,4],"r":1},{"label":[-4,128],"cells":[[-188,128,0,0],[-180,128,0,0],[-172,128,0,0],[-164,128,0,3]],"sums":[0,3],"r":3}],"tests":[[0,1,4]],"t":4394004,"p":912}], $=id=>document.getElementById(id), col=['#186e65','#ad442a','#50518e'],letter=i=>'ABC'[i],
+  pair=([x,y])=>'('+x+', '+y+')',num=n=>n.toLocaleString('en-US');
+let current;
+function diagram(index){
+ const {hull:[x,y,w,h],groups,drift:[dx,dy]}=current;
+ const west=dx<0;
+ const [xmin,xmax,ymin,ymax]=west?[x-1,x+w,y-1,y+h]:index===0?[-3,91,198,271]:[0,92,200,269];
+ const s=Math.min(420/(xmax-xmin),306/(ymax-ymin));
+ const X=i=>240+s*(i-(xmax+xmin)/2), Y=i=>180-s*(i-(ymax+ymin)/2);
+ let svg='<defs><pattern id="grid" width="'+s+'" height="'+s+'" x="'+X(x)+'" y="'+Y(y)+'" patternUnits="userSpaceOnUse"><circle r=".94" fill="#c7d4d0"/></pattern></defs>';
+ svg+='<rect x="'+X(x-.5)+'" y="'+Y(y+h-.5)+'" width="'+s*w+'" height="'+s*h+'" fill="url(#grid)" stroke="#78998f"/>';
+ if(index===0){
+   svg+='<path d="M'+X(1)+' '+Y(230)+' L'+X(37)+' '+Y(266)+'" stroke="'+col[0]+'" stroke-dasharray="5 4" fill="none" stroke-width="2"/>';
+   for(const [a,b] of [[1,230],[37,266]])svg+='<circle cx="'+X(a)+'" cy="'+Y(b)+'" r="4" stroke="'+col[0]+'" stroke-width="2" fill="white"/><text x="'+(X(a)+(a===1?-13:14))+'" y="'+(Y(b)+3)+'" text-anchor="middle">A</text>';
+ }
+ groups.forEach((g,k)=>{
+   const points=g.cells.map(([a,b])=>X(a)+','+Y(b)).join(' ');
+   if(g.cells.length>1)svg+='<polyline points="'+points+'" fill="none" stroke="'+col[k]+'" stroke-width="2" stroke-dasharray="3 4"/>';
+   for(const [a,b] of g.cells)svg+='<circle cx="'+X(a)+'" cy="'+Y(b)+'" r="12" fill="'+col[k]+'"/><text class="point" x="'+X(a)+'" y="'+(Y(b)+5)+'" text-anchor="middle">'+letter(k)+'</text>';
+ });
+ $('diagram').innerHTML=svg;
+ $('bounds').textContent='Departure hull ['+x+', '+(x+w-1)+'] × ['+y+', '+(y+h-1)+']. North is up.';
+ $('explain').textContent=['Both outlined A points miss the hull. Start at (1, 230), left of it. Add one drift to reach (37, 266), already above it. Class A needs no readings.','The representative of a class can lie outside the hull. For A, adding one or two whole drifts to (0, 179) yields the two points inside.','A drift of (−8, 0) repeats each class horizontally. Shifting by four steps takes an A to a B. Each has four possible representatives in the hull.'][index];
+}
+function shift(){
+ const {span:d,tests,groups}=current,n=+$('n').value;
+ let a=n,b=d;while(b)[a,b]=[b,a%b];
+ $('step').textContent=num(n)+' of '+(2*d);
+ const probe=tests.find(t=>t[2]%a===0);
+ $('reason').textContent=probe?'Excluded. If '+n+' and '+d+' were periods, their greatest common divisor '+a+' would be one too. Then '+probe[2]+' would preserve counts, but '+letter(probe[0])+' and '+letter(probe[1])+' have different residues.':'Confirmed. '+n+' is a multiple of '+d+', so every cell stays in its original drift class.';
+}
+function show(index){
+ current=examples[index];const {word,hull,step,span,t,p,drift,groups,tests}=current;
+ [...$('cases').children].forEach((b,j)=>b.setAttribute('aria-pressed',index===j));
+ $('rule').textContent=word;
+ const count=groups.reduce((n,g)=>n+g.cells.length,0);
+ $('label').textContent=count+' cells · '+(2*count)+' readings';
+ $('clock').textContent='Moves '+num(t)+' and '+num(t+p)+' · Time lag '+num(p)+' · Drift '+pair(drift);
+ $('rows').innerHTML=groups.map(({label,cells,sums:[a,b],r},k)=>'<div class="group"><span class="dot" style="background:'+col[k]+'">'+letter(k)+'</span><div><strong>Class of '+pair(label)+'</strong>'+
+  (cells.map(c=>'<div class="cell"><span>'+pair(c)+'</span><span>'+c[2]+' → '+c[3]+'</span></div>').join('')||'<div class="note">No cell inside</div>')+'<b>'+b+' − '+a+' ≡ '+r+' (mod 16)</b></div></div>').join('');
+ $('tests').innerHTML=tests.map(([a,b,k])=>'<div><strong>'+k+' steps · '+letter(a)+' to '+letter(b)+'</strong><br>Residues '+groups[a].r+' and '+groups[b].r+'</div>').join('');
+ $('dir').textContent=pair(step);$('end').textContent=(2*span)+' steps';
+ $('n').max=2*span;$('n').value=span===36?24:4;
+ diagram(index);shift();
+}
+[...$('cases').children].forEach((b,i)=>b.onclick=()=>show(i));
+$('n').oninput=shift;$('period').onclick=()=>{$('n').value=current.span;shift()};show(0);
+</script>
+<!-- foot --><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer><!-- /foot --></body></html>

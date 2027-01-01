@@ -32,6 +32,7 @@ def foot(depth=""):
 def static_pages(check=False):
     # Pages with individually written bodies use these two pairs of markers.
     for name, section in (("index", ""), ("guide", "Guide"), ("studies", "Studies"),
+                          ("residues", "Studies"), ("waits", "Studies"), ("paths418", "Studies"),
                           ("peak10", "Studies"), ("peak5", "Studies"), ("paths403", "Studies"),
                           ("switch56", "Studies"), ("paths368", "Studies"),
                           ("switch48", "Studies"), ("paths348", "Studies"),

@@ -52,6 +52,26 @@ class AtlasPages(unittest.TestCase):
             self.assertEqual(form.locator("[data-step='-1']").is_disabled(), n == 1)
             self.assertEqual(form.locator("[data-step='1']").is_disabled(), n == last)
 
+    def test_waits(self):
+        self.page.goto((ROOT / "studies.html").as_uri())
+        self.page.locator("a[href='residues.html']").first.click()
+        expect(self.page.locator('#label')).to_contain_text('4 readings')
+        self.page.locator('#period').click()
+        expect(self.page.locator('#reason')).to_contain_text('Confirmed')
+        self.page.locator("a[href='waits.html']").first.click()
+        self.page.locator('#examples button').nth(2).click()
+        expect(self.page.locator('#before')).to_have_text('1')
+        expect(self.page.locator('#after')).to_have_text('0')
+        self.page.locator("a[href='paths418.html']").first.click()
+        expect(self.page.locator('#body tr')).to_have_count(418)
+        self.page.locator('#word').select_option('LLLLRLLLRRLRRLLL')
+        expect(self.page.locator('#facts a').first).to_contain_text('Grouped/')
+        for name in ('residues', 'waits', 'paths418'):
+            self.page.goto((ROOT / (name+'.html')).as_uri())
+            for width in (320, 390, 768, 1200):
+                self.page.set_viewport_size({"width": width, "height": 900})
+                self.assertTrue(self.page.evaluate("document.body.scrollWidth <= innerWidth"), (name, width))
+
     def test_ten(self):
         self.page.goto((ROOT / "studies.html").as_uri())
         self.page.locator("a[href='peak10.html']").first.click()
