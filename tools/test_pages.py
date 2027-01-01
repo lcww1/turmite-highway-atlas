@@ -52,6 +52,27 @@ class AtlasPages(unittest.TestCase):
             self.assertEqual(form.locator("[data-step='-1']").is_disabled(), n == 1)
             self.assertEqual(form.locator("[data-step='1']").is_disabled(), n == last)
 
+    def test_loss(self):
+        self.page.goto((ROOT / "studies.html").as_uri())
+        self.page.locator("a[href='loss260.html']").first.click()
+        self.page.locator('#two button').nth(1).click()
+        expect(self.page.locator('#twooutput')).to_contain_text('western')
+        self.page.locator('#two button').nth(2).click()
+        expect(self.page.locator('#twooutput')).to_contain_text('No shared')
+        self.page.locator("a[href='minima.html']").first.click()
+        expect(self.page.locator('#walk option')).to_have_count(18)
+        self.page.locator('#tests button').first.click()
+        expect(self.page.locator('#verdict')).to_contain_text('Still possible')
+        self.page.locator("a[href='paths427.html']").first.click()
+        expect(self.page.locator('#body tr')).to_have_count(427)
+        self.page.locator('#word').select_option('LLLRRRLLRRRLRLRR')
+        expect(self.page.locator('#facts a').first).to_contain_text('ByLength/')
+        for name in ('minima', 'loss260', 'paths427'):
+            self.page.goto((ROOT / (name+'.html')).as_uri())
+            for width in (320, 390, 768, 1200):
+                self.page.set_viewport_size({"width": width, "height": 900})
+                self.assertTrue(self.page.evaluate("document.body.scrollWidth <= innerWidth"), (name, width))
+
     def test_waits(self):
         self.page.goto((ROOT / "studies.html").as_uri())
         self.page.locator("a[href='residues.html']").first.click()

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How many shifts need testing? · Turmite Highway Atlas</title>
+<meta name="description" content="Try the length criterion on 18 residue plans. Two have proofs of the board readings from blank.">
+<link rel="stylesheet" href="navigation.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f9faf7;color:#172f33;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:990px;margin:auto;padding:24px clamp(16px,4vw,40px) 53px}
+main nav,.line,.strip{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+main nav{font-size:.91rem;border-bottom:1px solid #c9d9d4;padding-bottom:12px}
+main nav strong{margin-right:auto;letter-spacing:.07em}
+a{color:#006453;text-underline-offset:3px}
+h1{font:normal clamp(31px,4vw,45px)/1.08 Georgia,serif;margin:26px 0 0}
+h2{font-size:1.07rem;margin:0}
+p{color:#405b5d;margin:8px 0 0;max-width:825px}
+.line{margin:24px 0 13px}
+select,button{font:inherit;max-width:100%;padding:7px 10px;border:1px solid #94afa8;border-radius:6px;background:white;color:#005949}
+button{cursor:pointer;font-weight:560}
+button[aria-pressed=true]{background:#006453;color:white;border-color:#006453}
+:focus-visible{outline:3px solid #1563b3;outline-offset:3px}
+#scope{font-size:.94rem;margin:8px 0 20px}
+#scope b{color:#006453}
+section{border-top:1px solid #cadcd6;padding:16px 0}
+.strip{gap:6px;margin:12px 0 3px}
+.strip span{border:1px solid #b5c9c3;text-align:center;padding:4px 9px;min-width:44px;border-radius:5px;background:white}
+.strip .out{color:#546359;background:#edf0ec;text-decoration:line-through;border-color:transparent}
+.strip .max{color:#0f4f91;border:2px solid #3077ac;padding:3px 8px;font-weight:670;background:#edf6fd}
+#verdict{color:#006453;font-weight:640;margin:15px 0 5px}
+#verdict.open{color:#943307}
+small{font-size:.9rem}
+@media(max-width:550px){main nav strong{width:100%}select{font-size:.91rem}.strip span{min-width:38px}}
+</style></head>
+<body><!-- mast --><a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="open-problems.html">Open problems</a><a href="studies.html" aria-current="page">Studies</a><a href="guide.html">Guide</a></nav></div></header><!-- /mast -->
+<main id="main">
+<nav><strong>TURMITELEAN &nbsp; / &nbsp; RESIDUES</strong><a href="comparison-minima.csv">18 minima</a><a href="residues.html">Earlier examples</a><a href="paths427.html">427 proofs</a></nav>
+<h1>How many shifts need testing?</h1>
+<p>The length of a repeating block rules out some possible periods of its visit counts without reading any cells. Across 18 plans this lowers the arithmetic minimum from <b>39 comparisons to 22</b>.</p>
+<div class="line"><label for="walk"><b>Walk</b></label><select id="walk"></select><span id="save"></span></div>
+<p id="scope"></p>
+<section>
+<h2>1 &nbsp; Check the block length</h2>
+<p id="length"></p><div class="strip" id="divs"></div>
+<p><small>Crossed out means the length rules it out. Blue outlines mark the surviving divisors that divide no larger survivor.</small></p>
+</section>
+<section>
+<h2>2 &nbsp; Try the comparisons</h2>
+<p>Switch a comparison on or off. The two numbers beside the shift are departure counts modulo the word length for two different classes. Unequal residues exclude every candidate dividing that shift.</p>
+<div class="strip" id="tests" role="group" aria-label="Select mismatches"></div>
+<p id="verdict" aria-live="polite"></p>
+<p id="price"></p>
+</section>
+<section>
+<h2>Why the minimum is exact</h2>
+<p>One unequal pair can exclude at most one blue divisor. If its shift were a multiple of two of them, their least common multiple would be a larger survivor or the whole drift span. In the latter case the comparison would be within the same class, where the counts agree.</p>
+<p>Lean certifies the arithmetic minima for all 18 sets of parameters. The first two walks also have Lean proofs of the actual mismatches, count periods and minimum reading costs from blank. The other sixteen use numerical residues. The number of comparisons alone does not determine how many cells need reading.</p>
+</section>
+<p><a href="https://github.com/lcww1/turmite-lean-interop/blob/3577be4ff97036019cd58878ec894da5aa4f07bd/studies/atlas-cohort/RESULTS-LOSS.md">Short note</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/3577be4ff97036019cd58878ec894da5aa4f07bd/studies/atlas-cohort/BY-LENGTH.md">Cost proofs</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/3577be4ff97036019cd58878ec894da5aa4f07bd/studies/atlas-cohort/PROGRESS.md">Verification ledger</a></p><p><a href="https://github.com/lcww1/turmite-lean-interop/blob/3577be4ff97036019cd58878ec894da5aa4f07bd/docs/VisitResidues.md">Reusable Lean theorem</a> · <a href="loss260.html">Shared witnesses</a></p></main>
+<script>
+const plans=[{"word":"LLLRRRLLRRRLRLRR","p":22280,"d":42,"divs":[1,2,3,6,7,14,21],"remaining":[21],"raw":[6,14,21],"marks":[21],"tests":[[21,1,0]],"reads":"4"},{"word":"LRLRLRRLLRLLLRRR","p":780,"d":8,"divs":[1,2,4],"remaining":[2,4],"raw":[4],"marks":[4],"tests":[[4,1,0]],"reads":"12"},{"word":"LLRRLRRRLRLLL","p":2632,"d":12,"divs":[1,2,3,4,6],"remaining":[3,6],"raw":[4,6],"marks":[6],"tests":[[6,1,2]],"reads":"12"},{"word":"LRLRLRRRRLLRLRL","p":1168,"d":8,"divs":[1,2,4],"remaining":[1,2,4],"raw":[4],"marks":[4],"tests":[[4,4,3]],"reads":"10"},{"word":"LLLRRLLLRLRRLLLR","p":6264,"d":18,"divs":[1,2,3,6,9],"remaining":[1,2,3,6,9],"raw":[6,9],"marks":[6,9],"tests":[[9,0,2],[12,0,1]],"reads":"8"},{"word":"LLRLRRRLRRLLL","p":63500,"d":84,"divs":[1,2,3,4,6,7,12,14,21,28,42],"remaining":[21,42],"raw":[12,28,42],"marks":[42],"tests":[[42,12,10]],"reads":"4"},{"word":"LRLLRRLRLRLRRRLL","p":3984,"d":18,"divs":[1,2,3,6,9],"remaining":[3,6,9],"raw":[6,9],"marks":[6,9],"tests":[[9,0,1],[12,1,0]],"reads":"2"},{"word":"LLLLLRRLLLLRLLL","p":30584,"d":30,"divs":[1,2,3,5,6,10,15],"remaining":[15],"raw":[6,10,15],"marks":[15],"tests":[[15,0,1]],"reads":"6"},{"word":"LLRRRLRLRLRRRLRR","p":10656,"d":8,"divs":[1,2,4],"remaining":[1,2,4],"raw":[4],"marks":[4],"tests":[[4,11,12]],"reads":"4"},{"word":"LLRLRRLRRRLLLLLL","p":1769928,"d":336,"divs":[1,2,3,4,6,7,8,12,14,16,21,24,28,42,48,56,84,112,168],"remaining":[14,28,42,56,84,112,168],"raw":[48,112,168],"marks":[112,168],"tests":[[112,12,11],[168,14,13]],"reads":""},{"word":"LLRRRLLLRRRRRLRR","p":20776,"d":42,"divs":[1,2,3,6,7,14,21],"remaining":[3,6,21],"raw":[6,14,21],"marks":[6,21],"tests":[[21,1,0],[36,1,0]],"reads":"12"},{"word":"LLRLRRLRRRLLLLL","p":34911892,"d":4368,"divs":[1,2,3,4,6,7,8,12,13,14,16,21,24,26,28,39,42,48,52,56,78,84,91,104,112,156,168,182,208,273,312,336,364,546,624,728,1092,1456,2184],"remaining":[1092,2184],"raw":[336,624,1456,2184],"marks":[2184],"tests":[[2184,14,0]],"reads":""},{"word":"LLRLRLLLRLRLLLRR","p":2684,"d":18,"divs":[1,2,3,6,9],"remaining":[9],"raw":[6,9],"marks":[9],"tests":[[9,2,0]],"reads":"2"},{"word":"LLRLLLLRLLRLLRRR","p":2788,"d":8,"divs":[1,2,4],"remaining":[2,4],"raw":[4],"marks":[4],"tests":[[4,11,9]],"reads":"12"},{"word":"LLRRRLRRLLRLLRR","p":1196,"d":8,"divs":[1,2,4],"remaining":[2,4],"raw":[4],"marks":[4],"tests":[[4,1,0]],"reads":"8"},{"word":"LLRLLLLRLLRRRRLL","p":35592,"d":68,"divs":[1,2,4,17,34],"remaining":[17,34],"raw":[4,34],"marks":[34],"tests":[[34,7,8]],"reads":"4"},{"word":"LLRLLLLRLLRRRR","p":6244,"d":12,"divs":[1,2,3,4,6],"remaining":[3,6],"raw":[4,6],"marks":[6],"tests":[[6,0,2]],"reads":"6"},{"word":"LLRRRLRLR","p":17552,"d":42,"divs":[1,2,3,6,7,14,21],"remaining":[21],"raw":[6,14,21],"marks":[21],"tests":[[21,3,0]],"reads":"6"}];
+const el=id=>document.getElementById(id);
+const fmt=n=>n.toLocaleString('en-US');
+plans.forEach((r,i)=>el('walk').add(new Option((i+1)+' · '+r.word+' · '+fmt(r.p),i)));
+function show(){
+ const i=+el('walk').value,r=plans[i];
+ el('save').textContent='Minimum comparisons  '+r.raw.length+' → '+r.marks.length;
+ el('scope').innerHTML='<b>'+(i<2?'Verified from blank':'Arithmetic verified · residues numerical')+'</b> &nbsp; Block length '+fmt(r.p)+' · Drift span '+fmt(r.d)+' · Modulus '+r.word.length;
+ el('length').textContent='Start with each proper divisor t of '+fmt(r.d)+'. Keep it only if '+fmt(r.d)+' divides '+fmt(r.p)+' × t.';
+ el('divs').replaceChildren(...r.divs.map(n=>{
+   const span=document.createElement('span');
+   span.textContent=fmt(n);
+   span.className=r.marks.includes(n)?'max':r.remaining.includes(n)?'':'out';
+   span.setAttribute('aria-label',fmt(n)+(span.className==='max'?', maximal survivor':span.className==='out'?', excluded':', survivor'));
+   return span;
+ }));
+ const checks=r.tests.map(([k,a,b])=>{
+   const btn=document.createElement('button');btn.textContent='Shift '+fmt(k)+' · '+a+' ≠ '+b;
+   btn.setAttribute('aria-pressed','true');
+   btn.onclick=()=>{btn.setAttribute('aria-pressed',btn.getAttribute('aria-pressed')!=='true');update()};
+   return btn;
+ });
+ el('tests').replaceChildren(...checks);
+ el('price').textContent=r.reads?(i<2?'Proved minimum':'Proposed cost')+' with full departure hulls · '+(Number(r.reads)/2)+' distinct '+(r.reads==='2'?'cell':'cells')+' read twice, '+r.reads+' readings in total.':'Reading cost unavailable for this walk.';
+ function update(){
+   const left=r.remaining.filter(t=>!checks.some((btn,j)=>btn.getAttribute('aria-pressed')==='true'&&r.tests[j][0]%t===0));
+   el('verdict').className=left.length?'open':'';
+   el('verdict').textContent=left.length?'Still possible under this test · '+left.map(fmt).join(', '):
+      (i<2?'Proved count period · ':'Count period if the numerical mismatches hold · ')+fmt(r.d);
+ }
+ update();
+}
+el('walk').onchange=show;show();
+</script>
+<!-- foot --><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer><!-- /foot --></body></html>

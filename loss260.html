@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When the last shared witness disappears · Turmite Highway Atlas</title>
+<meta name="description" content="Explore two ways a cell stops explaining a failed rectangle test and two waiting tests that work together. The proofs assume marked entrances.">
+<link rel="stylesheet" href="navigation.css">
+<style>
+:root{color-scheme:light;--ink:#172f33;--muted:#475f61;--green:#006453;--line:#c9d9d4;--light:#e9f2ed;--blue:#174ca4;--red:#aa390c}
+*{box-sizing:border-box}
+body{margin:0;background:#f9faf7;color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1140px;margin:auto;padding:24px clamp(16px,4vw,42px) 55px}
+h1,h2,p,figure{margin:0}
+main nav,.controls,.readout,.key,.choices{display:flex;align-items:center;gap:9px 17px;flex-wrap:wrap}
+main nav{border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:23px;font-size:.9rem}
+main nav strong{margin-right:auto;font-weight:680;letter-spacing:.07em}
+a{color:var(--green);text-underline-offset:3px}
+h1{font:normal clamp(32px,4vw,46px)/1.08 Georgia,serif;letter-spacing:-.02em;max-width:900px}
+p{margin-top:10px;color:var(--muted);max-width:890px}
+.summary{font-size:1.1rem;line-height:1.5}
+code{font-size:.92em}
+.controls{margin-top:22px;gap:8px;padding:12px 0;border-top:1px solid var(--line)}
+.controls input{min-width:105px;flex:1;accent-color:var(--green)}
+button{font:inherit;font-size:.94rem;font-weight:560;background:white;border:1px solid #98b1a9;border-radius:6px;padding:7px 13px;color:var(--green);cursor:pointer}
+button[aria-pressed=true]{color:white;background:var(--green);border-color:var(--green)}
+button:hover{border-color:var(--ink)}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid #1563b3;outline-offset:3px}
+.readout{justify-content:space-between;font-size:.98rem;margin-top:4px}
+.readout b{font-size:1.3rem;color:var(--green)}
+.key{margin-top:12px;font-size:.94rem}
+.blue{color:var(--blue)}.red{color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+figure{padding:13px 14px;background:white;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+figure:last-child{border:2px solid var(--green);padding:12px 13px}
+figcaption{font-weight:670;font-size:1.06rem}
+figcaption small{color:var(--muted);float:right;font-weight:500;font-size:.85rem;margin-top:3px}
+svg{width:100%;height:auto;display:block;margin:5px auto;color:var(--muted);max-width:400px}
+figure p{font-size:.94rem;line-height:1.43;margin-top:6px}
+#result{padding:16px 18px;background:var(--light);border-radius:8px;margin-top:14px}
+#result p{margin:3px 0;color:var(--ink)}
+h2{font-size:1.22rem;margin-top:22px}
+.choices{gap:7px}
+main footer{margin-top:26px;border-top:1px solid var(--line);font-size:.93rem}
+@media(max-width:790px){.grid{grid-template-columns:1fr}.controls .choices{width:100%;margin-top:6px}button{padding:8px 10px}main nav strong{width:100%}main{max-width:550px}}
+#two{border-top:1px solid var(--line);margin-top:26px;padding-top:1px}
+#two .choices{margin-top:16px;gap:9px}
+#two table{border-collapse:collapse;width:100%;max-width:755px;margin:18px 0 10px}
+#two th,#two td{padding:8px;border-bottom:1px solid var(--line);text-align:center}
+#two th:first-child{text-align:left}
+#two .on{background:var(--light)}
+#two .equal{background:#fae8da;color:#80310d;font-weight:700}
+#twooutput{font-weight:700;color:var(--green)}
+@media(max-width:480px){#two th,#two td{font-size:.89rem;padding:6px 2px}#two th:first-child{max-width:85px}}
+</style>
+</head>
+<body><!-- mast --><a class="skip-atlas" href="#main">Skip to content</a>
+<header class="atlas-head"><div class="mast-inner">
+<a href="index.html" class="atlas-brand"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13H7V3H17V8H12V18H22V13H17V23H27V18H22V28H30" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="29" cy="28" r="3" fill="#c44b21"/></svg>Turmite Highway Atlas</a>
+<nav aria-label="Atlas"><a href="index.html#catalogue">Rules</a><a href="shapes.html">Drawings</a><a href="coverage.html">Coverage</a><a href="open-problems.html">Open problems</a><a href="studies.html" aria-current="page">Studies</a><a href="guide.html">Guide</a></nav></div></header><!-- /mast -->
+<main id="main">
+<nav><strong>TURMITELEAN &nbsp; / &nbsp; HIGHWAYS</strong><a href="waits.html">45 walks</a><a href="paths427.html">427 proofs</a><a href="#two">Two waits</a><a href="#proof">Proof scope</a></nav>
+<h1>When the last shared witness disappears</h1>
+<p class="summary">For 260 consecutive starts, two interrupted tests share cells that explain both failures. Include the first test still waiting for success and every shared cell disappears.</p>
+<p><code id="word"></code> &nbsp; · &nbsp; Base period 264 &nbsp; · &nbsp; Drift (2, 2) &nbsp; · &nbsp; Proposed entrance <i>T</i> = 42,917,485</p>
+<div class="controls">
+<label for="slider">Offset</label>
+<button id="prev" aria-label="Previous offset">−</button>
+<input type="range" id="slider" min="959" max="1218" step="1" value="959">
+<button id="next" aria-label="Next offset">+</button>
+<div id="choices" class="choices" aria-label="Jump to the beginning of an interval"></div>
+</div>
+<div class="readout" aria-live="polite" id="readout"></div>
+<div class="key"><b class="blue">● Western cells</b><b class="red">◆ Eastern cells</b><span>Each marker is one earlier-board site.</span></div>
+<div id="grid" class="grid"></div>
+<section id="result"></section>
+<h2>How to read the rectangles</h2>
+<p>A test at multiplier <i>m</i> compares boards 264<i>m</i> moves apart, matching a cell with its partner (2<i>m</i>, 2<i>m</i>) farther north-east. A witness is an earlier cell whose two readings differ. It must lie in the tight departure rectangle or a forward copy. The three main plots share the same axes. Each square in a detail view is one cell. Subsequent copies start above all the marked cells.</p>
+<p>The western cells are blank and face nonzero partners in the interrupted tests. The eastern cells carry ink and face blank partners. During an initial wait, the same test has never yet passed. An interrupted test has already passed once and will pass again.</p>
+<footer id="proof"><p><strong>What Lean proves.</strong> Given the entrance field and its marked exterior, these are exactly the loss times among starts with at least two interruptions. Two further nonzero readings suffice for both effects to occur throughout. The exact lists require eight, including those two. The simulation confirms all eight. The 42,917,485 moves to the entrance have not been proved from blank. The diagrams use the numerical hull profiles cross-checked against the Lean data.</p></footer>
+<section id="two">
+<h2>Can one waiting test always remove the last witness?</h2>
+<p>On <code>LRLRLRRLRRRLLRL</code>, the interrupted tests share two witnesses at offsets 5,060–5,309 and 5,320–5,429. Both cells lie inside every waiting rectangle. Select any combination of waits to compare each cell with its partner. An equal reading rules the cell out.</p>
+<div class="choices" role="group" aria-label="Choose waiting multipliers">
+<button type="button" aria-pressed="true">First wait · 15</button><button type="button" aria-pressed="false">Wait 22</button><button type="button" aria-pressed="false">Wait 23</button>
+</div>
+<table aria-label="Earlier phases and their translated partners">
+<thead><tr><th scope="col">Cell</th><th scope="col">Earlier</th><th scope="col">15</th><th scope="col">22</th><th scope="col">23</th></tr></thead>
+<tbody><tr><th scope="row">West (469, 198)</th><td>1</td><td>0</td><td>4</td><td>1</td></tr>
+<tr><th scope="row">East (470, 198)</th><td>1</td><td>0</td><td>1</td><td>0</td></tr></tbody>
+</table>
+<p id="twooutput" aria-live="polite"></p>
+<p>All other waits give the same partner readings as 15. During the ten intervening starts the intersection is empty even before adding waits. Lean proves these statements about the witnesses under a separate entrance hypothesis at 86,636,585, including the exterior marks and local readings. Reaching that entrance from blank remains open.</p>
+</section>
+<p><a href="https://github.com/lcww1/turmite-lean-interop/blob/3577be4ff97036019cd58878ec894da5aa4f07bd/studies/atlas-cohort/RESULTS-LOSS.md">Short note</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/3577be4ff97036019cd58878ec894da5aa4f07bd/studies/atlas-cohort/LOSS260.md">The 260 starts</a> · <a href="https://github.com/lcww1/turmite-lean-interop/blob/3577be4ff97036019cd58878ec894da5aa4f07bd/studies/atlas-cohort/PROGRESS.md">Verification ledger</a></p><p><a href="https://github.com/lcww1/turmite-lean-interop/blob/3577be4ff97036019cd58878ec894da5aa4f07bd/studies/atlas-cohort/COVERS.md">Two necessary waits</a> · <a href="wait-covers.csv">2,000 numerical losses</a> · <a href="minima.html">Count periods</a></p></main>
+<script>
+(()=>{
+ const btns=Array.from(document.querySelectorAll('#two button'));
+ const tbl=document.querySelector('#two table');
+ function update(){
+   const active=btns.map(b=>b.getAttribute('aria-pressed')==='true');
+   const alive=[true,true];
+   Array.from(tbl.rows).forEach((row,r)=>active.forEach((on,i)=>{
+     const cell=row.cells[i+2], equal=on && r>0 && cell.textContent===row.cells[1].textContent;
+     cell.className=equal?'equal':on?'on':'';
+     if(equal)alive[r-1]=false;
+   }));
+   document.querySelector('#twooutput').textContent=alive.every(Boolean)?'Both cells remain shared witnesses.':
+     alive[0]?'Only the western cell remains.':alive[1]?'Only the eastern cell remains.':'No shared witness remains. Both waits 22 and 23 are necessary.';
+ }
+ btns.forEach(b=>b.onclick=()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');update()});
+ update();
+})();
+</script>
+<script id="payload" type="application/json">{"word":"LLLRLRLRLLRRLLRL","clock":42917485,"rows":[{"lo":959,"end":965,"west":[[-96,250],[-96,251]],"east":[[-66,282],[-66,283]]},{"lo":965,"end":1121,"west":[[-96,251]],"east":[[-66,283]]},{"lo":1121,"end":1219,"west":[[-96,251],[-95,251]],"east":[[-66,283],[-65,283]]}],"boxes":[[0,-142,243,-132,250],[65,-142,243,-131,250],[94,-142,243,-131,251],[163,-142,243,-130,251],[167,-142,244,-130,251],[173,-142,245,-130,251],[200,-142,245,-130,252],[256,-141,245,-130,252],[262,-140,245,-130,252]]}</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('payload').textContent);
+const el=id=>document.getElementById(id);
+el('word').textContent=data.word;
+const fmt=n=>n.toLocaleString('en-US');
+const cells=zs=>zs.map(([x,y])=>'('+x+', '+y+')').join(' and ');
+const slider=el('slider');
+function diagram(i,m,r,wait){
+  const k=Math.floor(i/264);
+  const [,a,b,u,v]=data.boxes.filter(t=>t[0]<=i%264).pop();
+  const x=a+2*k,y=b+2*k,h=u+2*(k+m-1),top=v+2*(k+m-1);
+  const X=t=>31+2.9*(t+140),Y=t=>256-2.9*(t-245);
+  let svg='';
+  for(let t=-140;t<=-60;t+=20){
+    svg+='<path stroke="#e2e9e5" d="M'+X(t)+' 6V258"/><text x="'+X(t)+'" y="274" text-anchor="middle">'+t+'</text>';
+  }
+  for(let t=250;t<=320;t+=10){
+    svg+='<path stroke="#e2e9e5" d="M25 '+Y(t)+'H299"/><text text-anchor="end" x="22" y="'+(Y(t)+4)+'">'+t+'</text>';
+  }
+  for(let j=0;j<2;j++){
+    const d=2*j*m;
+    svg+='<rect x="'+X(x+d-.5)+'" y="'+Y(top+d+.5)+'" width="'+2.9*(h-x+1)+'" height="'+2.9*(top-y+1)+'" fill="#508875" fill-opacity=".12" stroke="#377a6d" stroke-width="1.15" '+(j?'stroke-dasharray="4,2"':'')+'/>';
+    svg+='<text x="'+X(x+d+3)+'" y="'+Y(top+d-6)+'" fill="#295f54" font-size="13">'+(j?'Copy 1':'Original')+'</text>';
+  }
+  for(const [x0,y0] of r.west){
+    svg+='<circle cx="'+X(x0)+'" cy="'+Y(y0)+'" r="1.38" fill="#174ca4"/>';
+  }
+  for(const [x0,y0] of r.east){
+    svg+='<path transform="translate('+X(x0)+' '+Y(y0)+')" d="M0 -1.5L1.5 0 0 1.5 -1.5 0Z" fill="#aa390c"/>';
+  }
+  // Magnify the two neighbourhoods without moving any site relative to a box.
+  for(let side=0;side<2;side++){
+    const px=side?161:11,py=309,s=10,id='clip'+m+'-'+side;
+    const x0=side?-72:-99,y0=side?290:256;
+    svg+='<text x="'+(px+65)+'" y="301" text-anchor="middle" font-weight="650" fill="'+(side?'#aa390c':'#174ca4')+'">'+(side?'East':'West')+' · detail</text>';
+    svg+='<clipPath id="'+id+'"><rect x="'+px+'" y="'+py+'" width="130" height="110"/></clipPath><g clip-path="url(#'+id+')">';
+    for(let j=0;j<2;j++){
+      const d=2*j*m;
+      svg+='<rect x="'+(px+(x+d-x0)*s)+'" y="'+(py+(y0-top-d)*s)+'" width="'+s*(h-x+1)+'" height="'+s*(top-y+1)+'" fill="#508875" fill-opacity=".18" stroke="#377a6d" stroke-width="1.8" '+(j?'stroke-dasharray="4,2"':'')+'/>';
+    }
+    for(let j=0;j<14;j++) svg+='<path stroke="#a4b7ae" stroke-width=".35" d="M'+(px+s*j)+' '+py+'v110M'+px+' '+(py+s*j)+'h130"/>';
+    for(const [a,b] of (side?r.east:r.west)){
+      const u=px+(a-x0+.5)*s,v=py+(y0-b+.5)*s;
+      svg+='<path transform="translate('+u+' '+v+')" d="'+(side?'M0 -4.8L4.8 0 0 4.8 -4.8 0Z':'M-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0')+'" fill="'+(side?'#aa390c':'#174ca4')+'"/>';
+    }
+    svg+='</g><rect x="'+px+'" y="'+py+'" width="130" height="110" fill="none" stroke="#a4b7ae" stroke-width=".7"/>';
+  }
+  const status=wait?'Still waiting':'Interrupted';
+  return '<figure data-m="'+m+'"><figcaption>Multiplier '+m+' <small>'+status+'</small></figcaption>'+
+    '<svg viewBox="0 0 302 432" role="img" aria-label="Multiplier '+m+'. Original reaches x '+h+' and copy 1 begins at y '+(y+2*m)+'."><g font-size="11" fill="#475f61">'+svg+'</g></svg>'+
+    '<p>Original ends at <b>x = '+h+'</b>.<br>Copy 1 starts at <b>y = '+(y+2*m)+'</b>.</p>'+
+    '<p>'+(wait?'The western sites are inside. The eastern sites miss both boxes.':'Western sites lie in the original. Eastern sites lie in copy 1.')+'</p></figure>';
+}
+function update(i){
+  slider.value=i;
+  const r=data.rows.find(t=>t.lo<=i&&i<t.end),n=i<965?17:19;
+  el('prev').disabled=i===959;
+  el('next').disabled=i===1218;
+  for(const b of el('choices').children) b.setAttribute('aria-pressed',String(+b.dataset.lo===r.lo));
+  el('readout').innerHTML='<span>Offset <b>'+fmt(i)+'</b> &nbsp; · &nbsp; Start '+fmt(data.clock+i)+'</span><span><b>'+(r.west.length+r.east.length)+' → 0</b> shared cells after including ×'+n+'</span>';
+  el('grid').innerHTML=[15,16,n].map(m=>diagram(i,m,r,m===n)).join('');
+  const offset=2*n;
+  el('result').innerHTML='<p><b class="blue">● Equal readings.</b> '+cells(r.west)+'. Each is blank, as is its partner '+offset+' steps east and '+offset+' north on the later board.</p>'+
+    '<p><b class="red">◆ Outside the sweep.</b> '+cells(r.east)+'. Each lies east of the original and south of every later copy.</p>'+
+    '<p>Multiplier 17 first passes at offset 965. '+(n===17?'It is still waiting here.':'It passes here, as does 18. The first waiting multiplier is now 19.')+'</p>';
+}
+data.rows.forEach(r=>{
+  const b=document.createElement('button');
+  b.textContent=fmt(r.lo)+'–'+fmt(r.end-1);
+  b.dataset.lo=r.lo;
+  b.onclick=()=>update(r.lo);
+  el('choices').appendChild(b);
+});
+slider.oninput=()=>update(+slider.value);
+el('prev').onclick=()=>update(+slider.value-1);
+el('next').onclick=()=>update(+slider.value+1);
+update(959);
+</script>
+
+<!-- foot --><footer class="atlas-foot"><div class="mast-inner"><a href="index.html">Turmite Highway Atlas</a>
+<div><a href="guide.html#methods">Methods &amp; data</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas/blob/main/SOURCES.md">Sources</a>
+<a href="https://lcww1.github.io/turmite-field-atlas/">Field Atlas</a>
+<a href="https://github.com/lcww1/turmite-lean">TurmiteLean</a>
+<a href="https://github.com/lcww1/turmite-highway-atlas">GitHub ↗</a></div></div></footer><!-- /foot --></body>
+</html>
