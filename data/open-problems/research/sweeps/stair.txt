@@ -1,0 +1,16 @@
+initial B, patch size 34
+A abaccdddd 14 B 256
+A c 30 C 1
+B abacddd 14 A 60
+C e 6 D 1
+D acc 30 C 2
+D acabaccdddd 14 B 1150
+accepted local sequences 1470
+blank replay 35601 stages, next edge and state -23692 A
+A abaccdddd 11746
+A c 6
+B abacddd 11753
+C e 6048
+D acabaccdddd 6
+D acc 6042
+sha256 ca6bb5e02fd3525263867bf3d166919ea539d42b372e84b660f7dba3fbb4fa97

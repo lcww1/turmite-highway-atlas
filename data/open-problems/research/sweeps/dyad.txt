@@ -1,0 +1,10 @@
+word 1 row 400 template from blank at 1694384
+word 1 row 401 template from blank at 1702542
+blank checkpoint 767 6098758 -362
+record 1535 24127170
+record 3071 96105598
+record 6143 383817554
+record 12287 1534253682
+record 24575 6133927174
+record 49151 24531045726
+record 98303 98127975434

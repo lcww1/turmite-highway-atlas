@@ -2,6 +2,8 @@
 
 [Open problems](../../../../OPEN_PROBLEMS.md) · [Earlier timing work](../README.md) · [Kernel replay](kernel.txt) · [Finite results](stats.txt)
 
+For word 1 see the [twelve-row checkpoints and weaker speed test](epochs.md) and the [four patch states](stair.md).
+
 The [lower-field induction](turns.md) now reduces the [first-exit test](exits.md) to one western contact. The [four boundary counts](gates.md) give another sufficient test.
 
 **One sufficient condition for either word is arbitrarily long strings of just two pieces, in any order.** They can occur anywhere in the walk. The formal implication is [runs_force_plateaux](Sweeps.lean). The observed sweeps contain both pieces. Proving that their lengths are unbounded remains open.

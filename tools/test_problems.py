@@ -294,6 +294,9 @@ class RegisterTests(unittest.TestCase):
             (research / "sweeps", "east.py", "corner moves 10 164 depth 14 handoff passed"),
             (research / "sweeps", "edge.py", "initial X = -187"),
             (research / "sweeps", "turns.py", "18 word 2 turns, at most 64 first reads"),
+            (research / "sweeps", "stair.py", "accepted local sequences 1470"),
+            (research / "sweeps", "dyad.py", "record 98303 98127975434"),
+            (research, "ordered.py", "6,6,9066,132125,1"),
             (research, "waves.py", "303 connected histories checked"),
             (ROOT / "data/family-24/period-812/common", "tails226.py", "(110, (1, 3, 0)"),
         ]:

@@ -1,0 +1,3 @@
+'TurmiteLean.Highways.Velocity.East.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Velocity.East.bursts_force_plateaux' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying East
