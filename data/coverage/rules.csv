@@ -638,7 +638,7 @@ LLRRRRRLLR,10,finite,,,,,636,0,,,,,,,,100000,100000000,completed,,100000000,,100
 LRLLLLLRRL,10,excluded,LRLLLLLRRL,,,,637,0,,,,,,clockwise square,1407,100000,1000000000,completed,,100000000,,100000000,1000000000,4293886755,,0
 LRRRRRRLLR,10,finite,,,,,638,0,,,,,,,,100000,1165814528,resource_paused,,100000000,,100000000,949644785,,,0
 LLLLLLLRRL,10,excluded,LLLLLLLRRL,,,,639,0,,,,,,even cyclic runs,,100000,0,excluded,,100000000,,100000000,1000000000,100000000000,,0
-LLLLLLLRLR,10,finite,,,,,640,0,,,,,,,,100000,100000000,completed,,100000000,,100000000,1000000000,100000000000,,0
+LLLLLLLRLR,10,excluded,LLLLLLLRLR,,,,640,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,100000000,completed,,100000000,,100000000,1000000000,100000000000,,0
 LRRRRRRLRL,10,finite,,,,,641,0,,,,,,,,100000,1000000000,completed,,100000000,,100000000,537637154,,,0
 LRLLLLLRLR,10,excluded,LRLLLLLRLR,,,,642,0,,,,,,clockwise square,1277,100000,1000000000,completed,,100000000,,100000000,1000000000,4294017335,,0
 LLRRRRRLRL,10,finite,,,,,643,0,,,,,,,,100000,1000000000,completed,,100000000,,100000000,1000000000,100000000000,,0
@@ -862,7 +862,7 @@ LLRRRLRLRR,10,external,LLRRRLRLRR,88,-2,-2,860,95,5525,,5524,156,,,,100000,0,con
 LRLLLRLRLL,10,atlas,LRLLLRLRLL,248,-2,-2,861,0,,ten/certificates.csv:3,6171,,,,,100000,100000000,completed,,100000000,,100000000,1000000000,13870160075,13872191691,0
 LRRRRLRLRR,10,finite,,,,,862,0,,,,,,,,100000,1000000000,completed,,100000000,,100000000,1000000000,100000000000,,0
 LLLLLRLRLL,10,finite,,,,,863,0,,,,,,,,100000,100000000,completed,,100000000,,100000000,1000000000,100000000000,,0
-LLLLLRRLRR,10,finite,,,,,864,0,,,,,,,,100000,100000000,completed,,100000000,,100000000,1000000000,100000000000,,0
+LLLLLRRLRR,10,excluded,LLLLLRRLRR,,,,864,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,100000000,completed,,100000000,,100000000,1000000000,100000000000,,0
 LRRRRLLRLL,10,finite,,,,,865,0,,,,,,,,100000,1000000000,completed,,100000000,,100000000,1000000000,100000000000,,0
 LRLLLRRLRR,10,excluded,LRLLLRRLRR,,,,866,0,,,,,,clockwise square,3003,100000,1000000000,completed,,100000000,,100000000,1000000000,4293911318,,0
 LLRRRLLRLL,10,external,LLRRRLLRLL,224,2,2,867,97,5333,,5332,151,,,,100000,0,control,,16480942,,6833570,,,,0
@@ -1181,7 +1181,7 @@ LLRLLRRLRRL,11,atlas,LLRLLRRLRRL,18,-1,-1,1179,14,3650,,3645,,,,,100000,46257792
 LLRRRLLRLLR,11,finite,,,,,1180,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLLLRRLRRL,11,excluded,LRLLLRRLRRL,,,,1181,0,,,,,,clockwise square,3004,100000,1000000000,completed,,0,,100000000,,,,0
 LRRRRLLRLLR,11,finite,,,,,1182,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
-LLLLLRRLRRL,11,finite,,,,,1183,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
+LLLLLRRLRRL,11,excluded,LLLLLRRLRRL,,,,1183,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,100000000,completed,,0,,100000000,,,,0
 LLLLLRLRLLR,11,finite,,,,,1184,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRRRRLRLRRL,11,finite,,,,,1185,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLLLRLRLLR,11,finite,,,,,1186,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
@@ -1229,7 +1229,7 @@ LLRLRRLLRRL,11,finite,,,,,1227,0,,,,,,,,100000,10000000000,completed,,0,,1000000
 LLRRLLRRLLR,11,finite,,,,,1228,0,,,,,,,,100000,1000000000,completed,,0,,100000000,,,,0
 LRLLRRLLRRL,11,finite,,,,,1229,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRRRLLRRLLR,11,finite,,,,,1230,0,,,,,,,,100000,1000000000,completed,,0,,100000000,,,,0
-LLLLRRLLRRL,11,finite,,,,,1231,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
+LLLLRRLLRRL,11,excluded,LLLLRRLLRRL,,,,1231,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,100000000,completed,,0,,100000000,,,,0
 LLLLRLRRLLR,11,atlas,LLLLRLRRLLR,148,-2,-2,1232,126,1033,,1028,,,,,100000,100000000,candidate_pending,,0,,303039,,,,0
 LRRRLRLLRRL,11,finite,,,,,1233,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLLRLRRLLR,11,external,LRLLRLRRLLR,172,2,-2,1234,127,6530,,6528,,,,,100000,100000000,candidate_pending,,0,,355597,,,,0
@@ -1278,7 +1278,7 @@ LLRRRRRRLLR,11,finite,,,,,1276,0,,,,,,,,100000,100000000,completed,,0,,100000000
 LRLLLLLLRRL,11,excluded,LRLLLLLLRRL,,,,1277,0,,,,,,clockwise square,1087,100000,1000000000,completed,,0,,100000000,,,,0
 LRRRRRRRLLR,11,finite,,,,,1278,0,,,,,,,,100000,1128196864,resource_paused,,0,,100000000,,,,0
 LLLLLLLLRRL,11,excluded,LLLLLLLLRRL,,,,1279,0,,,,,,logarithmic radius (Lean),,100000,100000000,completed,,0,,100000000,,,,0
-LLLLLLLLRLR,11,finite,,,,,1280,0,,,,,,,,100000,1000000000,completed,,0,,100000000,,,,0
+LLLLLLLLRLR,11,excluded,LLLLLLLLRLR,,,,1280,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,1000000000,completed,,0,,100000000,,,,0
 LRRRRRRRLRL,11,finite,,,,,1281,0,,,,,,,,100000,1000000000,completed,,0,,100000000,,,,0
 LRLLLLLLRLR,11,excluded,LRLLLLLLRLR,,,,1282,0,,,,,,clockwise square,1021,100000,1000000000,completed,,0,,100000000,,,,0
 LLRRRRRRLRL,11,finite,,,,,1283,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
@@ -1405,7 +1405,7 @@ LLRLLLLRLRL,11,atlas,LLRLLLLRLRL,332,-2,2,1403,0,,,,,,,,100000,100000000,complet
 LLRRRRRLRLR,11,finite,,,,,1404,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLLLLLRLRL,11,excluded,LRLLLLLRLRL,,,,1405,0,,,,,,clockwise square,1278,100000,1000000000,completed,,0,,100000000,,,,0
 LRRRRRRLRLR,11,finite,,,,,1406,0,,,,,,,,100000,2560637184,resource_paused,,0,,100000000,,,,0
-LLLLLLLRLRL,11,finite,,,,,1407,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
+LLLLLLLRLRL,11,excluded,LLLLLLLRLRL,,,,1407,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,100000000,completed,,0,,100000000,,,,0
 LLLLLLLRRLR,11,external,LLLLLLLRRLR,2188,6,6,1408,153,148,,147,,,,,100000,100000000,candidate_pending,,0,,62882398,,,,0
 LRRRRRRLLRL,11,finite,,,,,1409,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLLLLLRRLR,11,excluded,LRLLLLLRRLR,,,,1410,0,,,,,,clockwise square,1476,100000,1302834432,resource_paused,,0,,100000000,,,,0
@@ -1630,7 +1630,7 @@ LLRRRLRLLRR,11,external,LLRRRLRLLRR,394,7,7,1628,164,5483,,5480,,,,,100000,96392
 LRLLLRLRRLL,11,finite,,,,,1629,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRRRRLRLLRR,11,finite,,,,,1630,0,,,,,,,,100000,1000000000,completed,,0,,100000000,,,,0
 LLLLLRLRRLL,11,finite,,,,,1631,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
-LLLLLRRLLRR,11,finite,,,,,1632,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
+LLLLLRRLLRR,11,excluded,LLLLLRRLLRR,,,,1632,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,100000000,completed,,0,,100000000,,,,0
 LRRRRLLRRLL,11,finite,,,,,1633,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLLLRRLLRR,11,excluded,LRLLLRRLLRR,,,,1634,0,,,,,,clockwise square,2816,100000,1000000000,completed,,0,,100000000,,,,0
 LLRRRLLRRLL,11,finite,,,,,1635,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
@@ -1726,7 +1726,7 @@ LLRRRRLRLRR,11,finite,,,,,1724,0,,,,,,,,100000,1000000000,completed,,0,,10000000
 LRLLLLRLRLL,11,excluded,LRLLLLRLRLL,,,,1725,0,,,,,,clockwise square,1746,100000,1000000000,completed,,0,,100000000,,,,0
 LRRRRRLRLRR,11,finite,,,,,1726,0,,,,,,,,100000,10000000000,completed,,0,,100000000,,,,0
 LLLLLLRLRLL,11,finite,,,,,1727,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
-LLLLLLRRLRR,11,finite,,,,,1728,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
+LLLLLLRRLRR,11,excluded,LLLLLLRRLRR,,,,1728,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,100000000,completed,,0,,100000000,,,,0
 LRRRRRLLRLL,11,finite,,,,,1729,0,,,,,,,,100000,10000000000,completed,,0,,100000000,,,,1
 LRLLLLRRLRR,11,excluded,LRLLLLRRLRR,,,,1730,0,,,,,,clockwise square,2128,100000,1000000000,completed,,0,,100000000,,,,0
 LLRRRRLLRLL,11,finite,,,,,1731,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
@@ -1918,7 +1918,7 @@ LLRRRRRLRRR,11,finite,,,,,1916,0,,,,,,,,100000,100000000,completed,,0,,100000000
 LRLLLLLRLLL,11,finite,,,,,1917,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRRRRRRLRRR,11,finite,,,,,1918,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LLLLLLLRLLL,11,finite,,,,,1919,0,,,,,,,,100000,5210436608,resource_paused,,0,,100000000,,,,0
-LLLLLLLRRRR,11,finite,,,,,1920,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
+LLLLLLLRRRR,11,excluded,LLLLLLLRRRR,,,,1920,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,100000000,completed,,0,,100000000,,,,0
 LRRRRRRLLLL,11,finite,,,,,1921,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLLLLLRRRR,11,excluded,LRLLLLLRRRR,,,,1922,0,,,,,,clockwise square,1620,100000,1000000000,completed,,0,,100000000,,,,0
 LLRRRRRLLLL,11,finite,,,,,1923,0,,,,,,,,100000,1000100000000,completed,,0,,100000000,,,,2
@@ -2365,7 +2365,7 @@ LLRLLLRRLRRL,12,finite,,,,,2363,0,,,,,,,,100000,100000000,completed,,0,,10000000
 LLRRRRLLRLLR,12,finite,,,,,2364,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLLLLRRLRRL,12,excluded,LRLLLLRRLRRL,,,,2365,0,,,,,,clockwise square,2130,100000,1302834432,resource_paused,,0,,100000000,,,,0
 LRRRRRLLRLLR,12,finite,,,,,2366,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
-LLLLLLRRLRRL,12,finite,,,,,2367,0,,,,,,,,100000,1000000000,completed,,0,,100000000,,,,0
+LLLLLLRRLRRL,12,excluded,LLLLLLRRLRRL,,,,2367,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,1000000000,completed,,0,,100000000,,,,0
 LLLLLLRLRLLR,12,external,LLLLLLRLRLLR,340,-2,-2,2368,220,240,,238,,,,,100000,100000000,candidate_pending,,0,,705267,,,,0
 LRRRRRLRLRRL,12,finite,,,,,2369,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLLLLRLRLLR,12,excluded,LRLLLLRLRLLR,,,,2370,0,,,,,,clockwise square,1777,100000,1000000000,completed,,0,,100000000,,,,0
@@ -2813,7 +2813,7 @@ LLRLLLLLRLRL,12,excluded,LLRLLLLLRLRL,,,,2811,0,,,,,,east square,257,100000,1000
 LLRRRRRRLRLR,12,finite,,,,,2812,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLLLLLLRLRL,12,excluded,LRLLLLLLRLRL,,,,2813,0,,,,,,clockwise square,1022,100000,1000000000,completed,,0,,100000000,,,,0
 LRRRRRRRLRLR,12,finite,,,,,2814,0,,,,,,,,100000,1000000000,completed,,0,,100000000,,,,0
-LLLLLLLLRLRL,12,finite,,,,,2815,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
+LLLLLLLLRLRL,12,excluded,LLLLLLLLRLRL,,,,2815,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,100000000,completed,,0,,100000000,,,,0
 LLLLLLLLRRLR,12,finite,,,,,2816,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRRRRRRRLLRL,12,finite,,,,,2817,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLLLLLLRRLR,12,excluded,LRLLLLLLRRLR,,,,2818,0,,,,,,clockwise square,1120,100000,1000000000,completed,,0,,100000000,,,,0
@@ -3229,7 +3229,7 @@ LLRLLRRLRRLL,12,atlas,LLRLLRRLRRLL,18,-1,-1,3227,14,3657,,3652,,,,,100000,462577
 LLRRRLLRLLRR,12,finite,,,,,3228,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLLLRRLRRLL,12,excluded,LRLLLRRLRRLL,,,,3229,0,,,,,,clockwise square,3005,100000,1000000000,completed,,0,,100000000,,,,0
 LRRRRLLRLLRR,12,finite,,,,,3230,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
-LLLLLRRLRRLL,12,finite,,,,,3231,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
+LLLLLRRLRRLL,12,excluded,LLLLLRRLRRLL,,,,3231,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,100000000,completed,,0,,100000000,,,,0
 LLLLLRLRLLRR,12,finite,,,,,3232,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRRRRLRLRRLL,12,finite,,,,,3233,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLLLRLRLLRR,12,finite,,,,,3234,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
@@ -3453,8 +3453,8 @@ LLRLLLLRLRLL,12,finite,,,,,3451,0,,,,,,,,100000,100000000,completed,,0,400000000
 LLRRRRRLRLRR,12,finite,,,,,3452,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLLLLLRLRLL,12,excluded,LRLLLLLRLRLL,,,,3453,0,,,,,,clockwise square,1279,100000,1000000000,completed,,0,,100000000,,,,0
 LRRRRRRLRLRR,12,finite,,,,,3454,0,,,,,,,,100000,2749823744,resource_paused,,0,,100000000,,,,0
-LLLLLLLRLRLL,12,finite,,,,,3455,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
-LLLLLLLRRLRR,12,finite,,,,,3456,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
+LLLLLLLRLRLL,12,excluded,LLLLLLLRLRLL,,,,3455,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,100000000,completed,,0,,100000000,,,,0
+LLLLLLLRRLRR,12,excluded,LLLLLLLRRLRR,,,,3456,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,100000000,completed,,0,,100000000,,,,0
 LRRRRRRLLRLL,12,finite,,,,,3457,0,,,,,,,,100000,2160571648,resource_paused,,0,,100000000,,,,0
 LRLLLLLRRLRR,12,excluded,LRLLLLLRRLRR,,,,3458,0,,,,,,clockwise square,1515,100000,1000000000,completed,,0,,100000000,,,,0
 LLRRRRRLLRLL,12,finite,,,,,3459,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
@@ -4349,7 +4349,7 @@ LLRLLLLLRRRRL,13,excluded,LLRLLLLLRRRRL,,,,4347,0,,,,,,east square,400,100000,10
 LLRRRRRRLLLLR,13,finite,,,,,4348,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLLLLLLRRRRL,13,excluded,LRLLLLLLRRRRL,,,,4349,0,,,,,,clockwise square,1188,100000,1000000000,completed,,0,,,,,,0
 LRRRRRRRLLLLR,13,finite,,,,,4350,0,,,,,,,,100000,10000000000,completed,,0,,,,,,1
-LLLLLLLLRRRRL,13,finite,,,,,4351,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRRRRL,13,excluded,LLLLLLLLRRRRL,,,,4351,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRLLLR,13,finite,,,,,4352,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRLRRRL,13,finite,,,,,4353,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLLLR,13,excluded,LRLLLLLLRLLLR,,,,4354,0,,,,,,clockwise square,977,100000,1000000000,completed,,0,,,,,,0
@@ -4733,7 +4733,7 @@ LLRLLLLRRLRRL,13,excluded,LLRLLLLRRLRRL,,,,4731,0,,,,,,east square,557,100000,10
 LLRRRRRLLRLLR,13,finite,,,,,4732,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLRRL,13,excluded,LRLLLLLRRLRRL,,,,4733,0,,,,,,clockwise square,1516,100000,100000000,completed,,0,,,,,,0
 LRRRRRRLLRLLR,13,finite,,,,,4734,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
-LLLLLLLRRLRRL,13,finite,,,,,4735,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRLRRL,13,excluded,LLLLLLLRRLRRL,,,,4735,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLRLLR,13,atlas,LLLLLLLRLRLLR,372,-2,2,4736,371,,thirteen/certificates.csv:254,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRRLRLRRL,13,finite,,,,,4737,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRLLR,13,excluded,LRLLLLLRLRLLR,,,,4738,0,,,,,,clockwise square,1295,100000,1000000000,completed,,0,,,,,,0
@@ -4925,7 +4925,7 @@ LLRLLLRRLLRRL,13,finite,,,,,4923,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRRRLLRRLLR,13,finite,,,,,4924,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLLLLRRLLRRL,13,excluded,LRLLLLRRLLRRL,,,,4925,0,,,,,,clockwise square,2025,100000,100000000,completed,,0,,,,,,0
 LRRRRRLLRRLLR,13,finite,,,,,4926,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLLLLLRRLLRRL,13,finite,,,,,4927,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRLLRRL,13,excluded,LLLLLLRRLLRRL,,,,4927,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLRRLLR,13,finite,,,,,4928,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRRRRRLRLLRRL,13,finite,,,,,4929,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLLRLRRLLR,13,excluded,LRLLLLRLRRLLR,,,,4930,0,,,,,,clockwise square,1867,100000,100000000,completed,,0,,,,,,0
@@ -6269,7 +6269,7 @@ LLRLLLLRRRRLL,13,excluded,LLRLLLLRRRRLL,,,,6267,0,,,,,,east square,629,100000,10
 LLRRRRRLLLLRR,13,finite,,,,,6268,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRRRLL,13,excluded,LRLLLLLRRRRLL,,,,6269,0,,,,,,clockwise square,1622,100000,100000000,completed,,0,,,,,,0
 LRRRRRRLLLLRR,13,finite,,,,,6270,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLLLLLLRRRRLL,13,finite,,,,,6271,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
+LLLLLLLRRRRLL,13,excluded,LLLLLLLRRRRLL,,,,6271,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,100000000,0,,,,,,0
 LLLLLLLRLLLRR,13,finite,,,,,6272,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRRRRRRLRRRLL,13,finite,,,,,6273,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLLLRLLLRR,13,finite,,,,,6274,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
@@ -6461,7 +6461,7 @@ LLRLLLRRLRRLL,13,finite,,,,,6459,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRRRLLRLLRR,13,finite,,,,,6460,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLRRLL,13,excluded,LRLLLLRRLRRLL,,,,6461,0,,,,,,clockwise square,2132,100000,100000000,completed,,0,,,,,,0
 LRRRRRLLRLLRR,13,finite,,,,,6462,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLLLLLRRLRRLL,13,finite,,,,,6463,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
+LLLLLLRRLRRLL,13,excluded,LLLLLLRRLRRLL,,,,6463,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,100000000,completed,,0,,,,,,0
 LLLLLLRLRLLRR,13,finite,,,,,6464,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRLRRLL,13,finite,,,,,6465,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRLLRR,13,excluded,LRLLLLRLRLLRR,,,,6466,0,,,,,,clockwise square,1794,100000,100000000,completed,,0,,,,,,0
@@ -6526,7 +6526,7 @@ LLRRRRRLRLLRR,13,finite,,,,,6524,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRRLL,13,excluded,LRLLLLLRLRRLL,,,,6525,0,,,,,,clockwise square,1344,100000,1000000000,completed,,0,,,,,,0
 LRRRRRRLRLLRR,13,finite,,,,,6526,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLLLLLRLRRLL,13,replay,LLLLLLLRLRRLL,176,-2,-2,6527,456,,thirteen/certificates.csv:152,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLLLLLLRRLLRR,13,finite,,,,,6528,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRLLRR,13,excluded,LLLLLLLRRLLRR,,,,6528,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLLRRLL,13,finite,,,,,6529,0,,,,,,,,100000,100100000000,completed,,0,,,,,,2
 LRLLLLLRRLLRR,13,excluded,LRLLLLLRRLLRR,,,,6530,0,,,,,,clockwise square,1460,100000,100000000,completed,,0,,,,,,0
 LLRRRRRLLRRLL,13,finite,,,,,6531,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
@@ -6557,7 +6557,7 @@ LLRLLRRLLRRLL,13,atlas,LLRLLRRLLRRLL,18,-1,-1,6555,14,,,,,,,,100000,10000000,can
 LLRRRLLRRLLRR,13,finite,,,,,6556,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLLRRLL,13,excluded,LRLLLRRLLRRLL,,,,6557,0,,,,,,clockwise square,2818,100000,100000000,completed,,0,,,,,,0
 LRRRRLLRRLLRR,13,finite,,,,,6558,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLLLLRRLLRRLL,13,finite,,,,,6559,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLLRRLL,13,excluded,LLLLLRRLLRRLL,,,,6559,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRLLRR,13,atlas,LLLLLRLRRLLRR,324,-2,2,6560,0,,,,,,,,100000,882722816,resource_paused,,0,,,,,,0
 LRRRRLRLLRRLL,13,finite,,,,,6561,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLRRLLRR,13,finite,,,,,6562,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -6909,8 +6909,8 @@ LLRLLLLLRLRLL,13,excluded,LLRLLLLLRLRLL,,,,6907,0,,,,,,east square,258,100000,10
 LLRRRRRRLRLRR,13,finite,,,,,6908,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLRLL,13,excluded,LRLLLLLLRLRLL,,,,6909,0,,,,,,clockwise square,1023,100000,1000000000,completed,,0,,,,,,0
 LRRRRRRRLRLRR,13,finite,,,,,6910,0,,,,,,,,100000,1963389696,resource_paused,,0,,,,,,0
-LLLLLLLLRLRLL,13,finite,,,,,6911,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLLLLLLLRRLRR,13,finite,,,,,6912,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRLRLL,13,excluded,LLLLLLLLRLRLL,,,,6911,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,100000000,completed,,0,,,,,,0
+LLLLLLLLRRLRR,13,excluded,LLLLLLLLRRLRR,,,,6912,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLLRLL,13,finite,,,,,6913,0,,,,,,,,100000,10000000000,completed,,0,,,,,,0
 LRLLLLLLRRLRR,13,excluded,LRLLLLLLRRLRR,,,,6914,0,,,,,,clockwise square,1138,100000,1000000000,completed,,0,,,,,,0
 LLRRRRRRLLRLL,13,finite,,,,,6915,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -7325,7 +7325,7 @@ LLRLLRRLRRLLL,13,atlas,LLRLLRRLRRLLL,18,-1,-1,7323,14,,,,,,,,100000,10000000,can
 LLRRRLLRLLRRR,13,finite,,,,,7324,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLLLRRLRRLLL,13,excluded,LRLLLRRLRRLLL,,,,7325,0,,,,,,clockwise square,3006,100000,100000000,completed,,0,,,,,,0
 LRRRRLLRLLRRR,13,finite,,,,,7326,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
-LLLLLRRLRRLLL,13,finite,,,,,7327,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
+LLLLLRRLRRLLL,13,excluded,LLLLLRRLRRLLL,,,,7327,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,100000000,completed,,0,,,,,,0
 LLLLLRLRLLRRR,13,finite,,,,,7328,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLRRLLL,13,finite,,,,,7329,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLRLLRRR,13,finite,,,,,7330,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
@@ -7373,7 +7373,7 @@ LLRLRRLLRRLLL,13,finite,,,,,7371,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLRRLLRRLLRRR,13,finite,,,,,7372,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLRRLLRRLLL,13,finite,,,,,7373,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRRRLLRRLLRRR,13,finite,,,,,7374,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLLLRRLLRRLLL,13,finite,,,,,7375,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRRLLRRLLL,13,excluded,LLLLRRLLRRLLL,,,,7375,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRLLRRR,13,replay,LLLLRLRRLLRRR,204,2,-2,7376,509,,thirteen/certificates.csv:190,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRLRLLRRLLL,13,finite,,,,,7377,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRRLLRRR,13,atlas,LRLLRLRRLLRRR,152,-2,2,7378,275,,thirteen/certificates.csv:114,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -7549,7 +7549,7 @@ LLRLLLLRLRLLL,13,finite,,,,,7547,0,,,,,,,,100000,100000000,completed,,0,40000000
 LLRRRRRLRLRRR,13,finite,,,,,7548,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRLLL,13,excluded,LRLLLLLRLRLLL,,,,7549,0,,,,,,clockwise square,1280,100000,1000000000,completed,,0,,,,,,0
 LRRRRRRLRLRRR,13,finite,,,,,7550,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLLLLLLRLRLLL,13,finite,,,,,7551,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRLRLLL,13,excluded,LLLLLLLRLRLLL,,,,7551,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRRLRRR,13,finite,,,,,7552,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLLRLLL,13,finite,,,,,7553,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLRRR,13,excluded,LRLLLLLRRLRRR,,,,7554,0,,,,,,clockwise square,1531,100000,100000000,completed,,0,,,,,,0
@@ -7678,7 +7678,7 @@ LLRRRRRRRLRRR,13,finite,,,,,7676,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLLL,13,excluded,LRLLLLLLLRLLL,,,,7677,0,,,,,,clockwise square,848,100000,1000000000,completed,,0,,,,,,0
 LRRRRRRRRLRRR,13,finite,,,,,7678,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LLLLLLLLLRLLL,13,finite,,,,,7679,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
-LLLLLLLLLRRRR,13,finite,,,,,7680,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRRRR,13,excluded,LLLLLLLLLRRRR,,,,7680,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLLLL,13,finite,,,,,7681,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLLLLLRRRR,13,excluded,LRLLLLLLLRRRR,,,,7682,0,,,,,,clockwise square,956,100000,1000000000,completed,,0,,,,,,0
 LLRRRRRRRLLLL,13,finite,,,,,7683,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -9214,7 +9214,7 @@ LLRRRRRRRRLLLR,14,finite,,,,,9212,0,,,,,,,,100000,10000000000,completed,,0,,,,,,
 LRLLLLLLLLRRRL,14,excluded,LRLLLLLLLLRRRL,,,,9213,0,,,,,,clockwise square,831,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRRLLLR,14,finite,,,,,9214,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLLRRRL,14,replay,LLLLLLLLLLRRRL,800,2,-2,9215,616,,fourteen/certificates.csv:573,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLLLLLLLLLRLLR,14,finite,,,,,9216,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLRLLR,14,excluded,LLLLLLLLLLRLLR,,,,9216,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRLRRL,14,finite,,,,,9217,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLLLLLLRLLR,14,excluded,LRLLLLLLLLRLLR,,,,9218,0,,,,,,clockwise square,792,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRRRLRRL,14,finite,,,,,9219,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
@@ -9469,7 +9469,7 @@ LLRLLLLLRRLRRL,14,excluded,LLRLLLLLRRLRRL,,,,9467,0,,,,,,east square,353,100000,
 LLRRRRRRLLRLLR,14,finite,,,,,9468,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRRLRRL,14,excluded,LRLLLLLLRRLRRL,,,,9469,0,,,,,,clockwise square,1139,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRLLRLLR,14,finite,,,,,9470,0,,,,,,,,100000,10000000000,completed,,0,,,,,,0
-LLLLLLLLRRLRRL,14,finite,,,,,9471,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRRLRRL,14,excluded,LLLLLLLLRRLRRL,,,,9471,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRLRLLR,14,finite,,,,,9472,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLRLRRL,14,finite,,,,,9473,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLRLLR,14,excluded,LRLLLLLLRLRLLR,,,,9474,0,,,,,,clockwise square,1031,100000,100000000,completed,,0,,,,,,0
@@ -12925,7 +12925,7 @@ LLRLLLLRRLRRLL,14,excluded,LLRLLLLRRLRRLL,,,,12923,0,,,,,,east square,558,100000
 LLRRRRRLLRLLRR,14,finite,,,,,12924,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLRRLL,14,excluded,LRLLLLLRRLRRLL,,,,12925,0,,,,,,clockwise square,1517,100000,100000000,completed,,0,,,,,,0
 LRRRRRRLLRLLRR,14,finite,,,,,12926,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
-LLLLLLLRRLRRLL,14,finite,,,,,12927,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRLRRLL,14,excluded,LLLLLLLRRLRRLL,,,,12927,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLRLLRR,14,finite,,,,,12928,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLRLRRLL,14,finite,,,,,12929,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRLLRR,14,excluded,LRLLLLLRLRLLRR,,,,12930,0,,,,,,clockwise square,1304,100000,100000000,completed,,0,,,,,,0
@@ -13822,7 +13822,7 @@ LLRRRRRRRLRLRR,14,finite,,,,,13820,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLRLL,14,excluded,LRLLLLLLLRLRLL,,,,13821,0,,,,,,clockwise square,876,100000,1000000000,completed,,0,,,,,,0
 LRRRRRRRRLRLRR,14,finite,,,,,13822,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LLLLLLLLLRLRLL,14,excluded,LLLLLLLLLRLRLL,,,,13823,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLRRLRR,14,finite,,,,,13824,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRRLRR,14,excluded,LLLLLLLLLRRLRR,,,,13824,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLLRLL,14,finite,,,,,13825,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLLRRLRR,14,excluded,LRLLLLLLLRRLRR,,,,13826,0,,,,,,clockwise square,933,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRRLLRLL,14,finite,,,,,13827,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -14653,7 +14653,7 @@ LLRLLLRRLRRLLL,14,finite,,,,,14651,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRRRLLRLLRRR,14,finite,,,,,14652,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLRRLLL,14,excluded,LRLLLLRRLRRLLL,,,,14653,0,,,,,,clockwise square,2133,100000,100000000,completed,,0,,,,,,0
 LRRRRRLLRLLRRR,14,finite,,,,,14654,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRRLRRLLL,14,finite,,,,,14655,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRLRRLLL,14,excluded,LLLLLLRRLRRLLL,,,,14655,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLRLLRRR,14,replay,LLLLLLRLRLLRRR,528,-4,4,14656,899,,spatial-replays.csv.gz:103,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRLRLRRLLL,14,finite,,,,,14657,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRLLRRR,14,excluded,LRLLLLRLRLLRRR,,,,14658,0,,,,,,clockwise square,1802,100000,100000000,completed,,0,,,,,,0
@@ -15101,7 +15101,7 @@ LLRLLLLLRLRLLL,14,excluded,LLRLLLLLRLRLLL,,,,15099,0,,,,,,east square,259,100000
 LLRRRRRRLRLRRR,14,finite,,,,,15100,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLRLLL,14,excluded,LRLLLLLLRLRLLL,,,,15101,0,,,,,,clockwise square,1024,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRLRLRRR,14,finite,,,,,15102,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLRLRLLL,14,finite,,,,,15103,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRLRLLL,14,excluded,LLLLLLLLRLRLLL,,,,15103,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRRLRRR,14,replay,LLLLLLLLRRLRRR,130,1,1,15104,921,,fourteen/certificates.csv:188,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRRRLLRLLL,14,finite,,,,,15105,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRRLRRR,14,excluded,LRLLLLLLRRLRRR,,,,15106,0,,,,,,clockwise square,1146,100000,100000000,completed,,0,,,,,,0
@@ -15517,7 +15517,7 @@ LLRLLRRLRRLLLL,14,atlas,LLRLLRRLRRLLLL,18,-1,-1,15515,14,,,,,,,,100000,10000000,
 LLRRRLLRLLRRRR,14,finite,,,,,15516,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLRRLLLL,14,excluded,LRLLLRRLRRLLLL,,,,15517,0,,,,,,clockwise square,3007,100000,100000000,completed,,0,,,,,,0
 LRRRRLLRLLRRRR,14,finite,,,,,15518,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLRRLLLL,14,finite,,,,,15519,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
+LLLLLRRLRRLLLL,14,excluded,LLLLLRRLRRLLLL,,,,15519,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,100000000,completed,,0,,,,,,0
 LLLLLRLRLLRRRR,14,finite,,,,,15520,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLRRLLLL,14,finite,,,,,15521,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLRLLRRRR,14,finite,,,,,15522,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -15741,7 +15741,7 @@ LLRLLLLRLRLLLL,14,finite,,,,,15739,0,,,,,,,,100000,10000000,completed,,0,4000000
 LLRRRRRLRLRRRR,14,finite,,,,,15740,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRLLLL,14,excluded,LRLLLLLRLRLLLL,,,,15741,0,,,,,,clockwise square,1281,100000,100000000,completed,,0,,,,,,0
 LRRRRRRLRLRRRR,14,finite,,,,,15742,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLLLLLLRLRLLLL,14,finite,,,,,15743,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRLRLLLL,14,excluded,LLLLLLLRLRLLLL,,,,15743,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRRLRRRR,14,finite,,,,,15744,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLLRLLLL,14,finite,,,,,15745,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLRRRR,14,excluded,LRLLLLLRRLRRRR,,,,15746,0,,,,,,clockwise square,1539,100000,100000000,completed,,0,,,,,,0
@@ -17405,7 +17405,7 @@ LLRLLLLLLLRRRRL,15,excluded,LLRLLLLLLLRRRRL,,,,17403,0,,,,,,east square,129,1000
 LLRRRRRRRRLLLLR,15,finite,,,,,17404,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRRRRL,15,excluded,LRLLLLLLLLRRRRL,,,,17405,0,,,,,,clockwise square,839,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRRRLLLLR,15,finite,,,,,17406,0,,,,,,,,100000,10000000000,completed,,0,,,,,,0
-LLLLLLLLLLRRRRL,15,finite,,,,,17407,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLRRRRL,15,excluded,LLLLLLLLLLRRRRL,,,,17407,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLLRLLLR,15,finite,,,,,17408,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRLRRRL,15,finite,,,,,17409,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLLLLLLLLRLLLR,15,excluded,LRLLLLLLLLRLLLR,,,,17410,0,,,,,,clockwise square,789,100000,10000000,completed,100000000,0,,,,,,0
@@ -18430,7 +18430,7 @@ LLRRRRRRRRRLLLR,15,finite,,,,,18428,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLLRRRL,15,excluded,LRLLLLLLLLLRRRL,,,,18429,0,,,,,,clockwise square,778,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRRRLLLR,15,finite,,,,,18430,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLLLRRRL,15,replay,LLLLLLLLLLLRRRL,784,2,-2,18431,1083,,fifteen/certificates.csv:1088,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLLLRLLR,15,finite,,,,,18432,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLLRLLR,15,excluded,LLLLLLLLLLLRLLR,,,,18432,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRRLRRL,15,finite,,,,,18433,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLLLLRLLR,15,excluded,LRLLLLLLLLLRLLR,,,,18434,0,,,,,,clockwise square,758,100000,10000000,completed,100000000,0,,,,,,0
 LLRRRRRRRRRLRRL,15,finite,,,,,18435,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -18941,7 +18941,7 @@ LLRLLLLLLRRLRRL,15,excluded,LLRLLLLLLRRLRRL,,,,18939,0,,,,,,east square,212,1000
 LLRRRRRRRLLRLLR,15,finite,,,,,18940,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRRLRRL,15,excluded,LRLLLLLLLRRLRRL,,,,18941,0,,,,,,clockwise square,934,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRLLRLLR,15,finite,,,,,18942,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLRRLRRL,15,finite,,,,,18943,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRRLRRL,15,excluded,LLLLLLLLLRRLRRL,,,,18943,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRLRLLR,15,replay,LLLLLLLLLRLRLLR,268,2,-2,18944,1100,,fifteen/certificates.csv:871,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRRRRLRLRRL,15,finite,,,,,18945,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLRLLR,15,excluded,LRLLLLLLLRLRLLR,,,,18946,0,,,,,,clockwise square,880,100000,100000000,completed,,0,,,,,,0
@@ -19709,7 +19709,7 @@ LLRLLLLLRRLLRRL,15,excluded,LLRLLLLLRRLLRRL,,,,19707,0,,,,,,east square,331,1000
 LLRRRRRRLLRRLLR,15,finite,,,,,19708,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRRLLRRL,15,excluded,LRLLLLLLRRLLRRL,,,,19709,0,,,,,,clockwise square,1114,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRLLRRLLR,15,finite,,,,,19710,0,,,,,,,,100000,10000000000,completed,,0,,,,,,0
-LLLLLLLLRRLLRRL,15,finite,,,,,19711,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRRLLRRL,15,excluded,LLLLLLLLRRLLRRL,,,,19711,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRLRRLLR,15,finite,,,,,19712,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLRLLRRL,15,finite,,,,,19713,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLRLRRLLR,15,excluded,LRLLLLLLRLRRLLR,,,,19714,0,,,,,,clockwise square,1059,100000,10000000,completed,100000000,0,,,,,,0
@@ -20526,7 +20526,7 @@ LLRRLRLLLLLLRLR,15,finite,,,,,20524,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRRRRRRLRL,15,finite,,,,,20525,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLLLLLRLR,15,finite,,,,,20526,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRRRRRLRL,15,finite,,,,,20527,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLRRLLLLLLRLR,15,finite,,,,,20528,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRRLLLLLLRLR,15,excluded,LLLLRRLLLLLLRLR,,,,20528,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRRLRL,15,finite,,,,,20529,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLLRLR,15,finite,,,,,20530,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRRRLRL,15,finite,,,,,20531,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -20574,7 +20574,7 @@ LLRRRLRLLLLLRLR,15,finite,,,,,20572,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLRRRRRLRL,15,finite,,,,,20573,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLLLLLRLR,15,finite,,,,,20574,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRRRRLRL,15,finite,,,,,20575,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLLLLLRLR,15,finite,,,,,20576,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLLLLLRLR,15,excluded,LLLLLRRLLLLLRLR,,,,20576,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRLLRRRRRLRL,15,finite,,,,,20577,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLLLLLRLR,15,excluded,LRLLLRRLLLLLRLR,,,,20578,0,,,,,,clockwise square,2637,100000,100000000,completed,,0,,,,,,0
 LLRRRLLRRRRRLRL,15,finite,,,,,20579,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -20670,7 +20670,7 @@ LLRRRRLRLLLLRLR,15,finite,,,,,20668,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRRRRLRL,15,finite,,,,,20669,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRLLLLRLR,15,finite,,,,,20670,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLRRRRLRL,15,finite,,,,,20671,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRRLLLLRLR,15,finite,,,,,20672,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRLLLLRLR,15,excluded,LLLLLLRRLLLLRLR,,,,20672,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLRRRRLRL,15,finite,,,,,20673,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLLLLRLR,15,excluded,LRLLLLRRLLLLRLR,,,,20674,0,,,,,,clockwise square,1948,100000,100000000,completed,,0,,,,,,0
 LLRRRRLLRRRRLRL,15,finite,,,,,20675,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -20862,7 +20862,7 @@ LLRRRRRLRLLLRLR,15,finite,,,,,20860,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRRRLRL,15,excluded,LRLLLLLRLRRRLRL,,,,20861,0,,,,,,clockwise square,1385,100000,100000000,completed,,0,,,,,,0
 LRRRRRRLRLLLRLR,15,finite,,,,,20862,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLRRRLRL,15,replay,LLLLLLLRLRRRLRL,352,-2,-2,20863,1175,,fifteen/certificates.csv:965,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLLLLLLRRLLLRLR,15,finite,,,,,20864,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRLLLRLR,15,excluded,LLLLLLLRRLLLRLR,,,,20864,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLLRRRLRL,15,finite,,,,,20865,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLLLRLR,15,excluded,LRLLLLLRRLLLRLR,,,,20866,0,,,,,,clockwise square,1430,100000,100000000,completed,,0,,,,,,0
 LLRRRRRLLRRRLRL,15,finite,,,,,20867,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -21246,7 +21246,7 @@ LLRRRRRRLRLLRLR,15,finite,,,,,21244,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLRRLRL,15,excluded,LRLLLLLLRLRRLRL,,,,21245,0,,,,,,clockwise square,1064,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRLRLLRLR,15,finite,,,,,21246,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRLRRLRL,15,finite,,,,,21247,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLRRLLRLR,15,finite,,,,,21248,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRRLLRLR,15,excluded,LLLLLLLLRRLLRLR,,,,21248,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLLRRLRL,15,finite,,,,,21249,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLRRLLRLR,15,excluded,LRLLLLLLRRLLRLR,,,,21250,0,,,,,,clockwise square,1110,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRLLRRLRL,15,finite,,,,,21251,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -22014,7 +22014,7 @@ LLRRRRRRRLRLRLR,15,finite,,,,,22012,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLRLRL,15,excluded,LRLLLLLLLRLRLRL,,,,22013,0,,,,,,clockwise square,884,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRRLRLRLR,15,finite,,,,,22014,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRLRLRL,15,finite,,,,,22015,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLRRLRLR,15,finite,,,,,22016,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRRLRLR,15,excluded,LLLLLLLLLRRLRLR,,,,22016,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLLRLRL,15,finite,,,,,22017,0,,,,,,,,100000,10000000000,completed,,0,,,,,,0
 LRLLLLLLLRRLRLR,15,excluded,LRLLLLLLLRRLRLR,,,,22018,0,,,,,,clockwise square,930,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRRLLRLRL,15,finite,,,,,22019,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
@@ -23549,8 +23549,8 @@ LLRLLLLLLLRLLRL,15,excluded,LLRLLLLLLLRLLRL,,,,23547,0,,,,,,east square,84,10000
 LLRRRRRRRRLRRLR,15,finite,,,,,23548,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRLLRL,15,excluded,LRLLLLLLLLRLLRL,,,,23549,0,,,,,,clockwise square,793,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRRLRRLR,15,finite,,,,,23550,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
-LLLLLLLLLLRLLRL,15,finite,,,,,23551,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLLRRRLR,15,finite,,,,,23552,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLRLLRL,15,excluded,LLLLLLLLLLRLLRL,,,,23551,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLRRRLR,15,excluded,LLLLLLLLLLRRRLR,,,,23552,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRLLLRL,15,finite,,,,,23553,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLLLLLLLLRRRLR,15,excluded,LRLLLLLLLLRRRLR,,,,23554,0,,,,,,clockwise square,835,100000,10000000,completed,100000000,0,,,,,,0
 LLRRRRRRRRLLLRL,15,finite,,,,,23555,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -25085,7 +25085,7 @@ LLRLLLLLLRRRRLL,15,excluded,LLRLLLLLLRRRRLL,,,,25083,0,,,,,,east square,235,1000
 LLRRRRRRRLLLLRR,15,finite,,,,,25084,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRRRRLL,15,excluded,LRLLLLLLLRRRRLL,,,,25085,0,,,,,,clockwise square,958,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRLLLLRR,15,finite,,,,,25086,0,,,,,,,,100000,10000000000,completed,,0,,,,,,0
-LLLLLLLLLRRRRLL,15,finite,,,,,25087,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRRRRLL,15,excluded,LLLLLLLLLRRRRLL,,,,25087,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRLLLRR,15,replay,LLLLLLLLLRLLLRR,224,-2,-2,25088,1353,,fifteen/certificates.csv:758,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRRRRLRRRLL,15,finite,,,,,25089,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLLLRR,15,excluded,LRLLLLLLLRLLLRR,,,,25090,0,,,,,,clockwise square,856,100000,100000000,completed,,0,,,,,,0
@@ -25214,7 +25214,7 @@ LLRRRRRLLRLLLRR,15,finite,,,,,25212,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLRRRLL,15,excluded,LRLLLLLRRLRRRLL,,,,25213,0,,,,,,clockwise square,1533,100000,1000000000,completed,,0,,,,,,0
 LRRRRRRLLRLLLRR,15,finite,,,,,25214,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRRLRRRLL,15,replay,LLLLLLLRRLRRRLL,404,2,-2,25215,1361,,fifteen/certificates.csv:996,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLLLLLLRLRLLLRR,15,finite,,,,,25216,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRLRLLLRR,15,excluded,LLLLLLLRLRLLLRR,,,,25216,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLRLRRRLL,15,finite,,,,,25217,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRLLLRR,15,excluded,LRLLLLLRLRLLLRR,,,,25218,0,,,,,,clockwise square,1292,100000,100000000,completed,,0,,,,,,0
 LLRRRRRLRLRRRLL,15,finite,,,,,25219,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -25390,7 +25390,7 @@ LLRRLRLLRRLLLRR,15,finite,,,,,25388,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRRLLRRRLL,15,replay,LRLLRLRRLLRRRLL,152,2,-2,25389,383,,fifteen/certificates.csv:437,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRLRLLRRLLLRR,15,finite,,,,,25390,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRLLRRRLL,15,replay,LLLLRLRRLLRRRLL,364,2,-2,25391,1373,,fifteen/certificates.csv:974,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLLLRRLLRRLLLRR,15,finite,,,,,25392,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRRLLRRLLLRR,15,excluded,LLLLRRLLRRLLLRR,,,,25392,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRLLRRRLL,15,finite,,,,,25393,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLRRLLLRR,15,finite,,,,,25394,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRLLRRRLL,15,finite,,,,,25395,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -25438,7 +25438,7 @@ LLRRRLRLRRLLLRR,15,finite,,,,,25436,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLRLLRRRLL,15,finite,,,,,25437,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLRRLLLRR,15,finite,,,,,25438,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRLLRRRLL,15,finite,,,,,25439,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLRRLLLRR,15,finite,,,,,25440,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLRRLLLRR,15,excluded,LLLLLRRLRRLLLRR,,,,25440,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRLLRLLRRRLL,15,finite,,,,,25441,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLRRLLLRR,15,excluded,LRLLLRRLRRLLLRR,,,,25442,0,,,,,,clockwise square,3018,100000,100000000,completed,,0,,,,,,0
 LLRRRLLRLLRRRLL,15,finite,,,,,25443,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -25853,8 +25853,8 @@ LLRLLLLLRRLRRLL,15,excluded,LLRLLLLLRRLRRLL,,,,25851,0,,,,,,east square,354,1000
 LLRRRRRRLLRLLRR,15,finite,,,,,25852,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRRLRRLL,15,excluded,LRLLLLLLRRLRRLL,,,,25853,0,,,,,,clockwise square,1140,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRLLRLLRR,15,finite,,,,,25854,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLRRLRRLL,15,finite,,,,,25855,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLRLRLLRR,15,finite,,,,,25856,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRRLRRLL,15,excluded,LLLLLLLLRRLRRLL,,,,25855,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRLRLLRR,15,excluded,LLLLLLLLRLRLLRR,,,,25856,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLRLRRLL,15,finite,,,,,25857,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLRLRLLRR,15,excluded,LRLLLLLLRLRLLRR,,,,25858,0,,,,,,clockwise square,1035,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRLRLRRLL,15,finite,,,,,25859,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -26134,7 +26134,7 @@ LLRLRLLLLRRLLRR,15,finite,,,,,26132,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRRRRLLRRLL,15,finite,,,,,26133,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLLRRLLRR,15,finite,,,,,26134,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRRRLLRRLL,15,replay,LLLRLRRRRLLRRLL,1316,-4,-4,26135,1423,,spatial-replays.csv.gz:345,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRRLLLLRRLLRR,15,finite,,,,,26136,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLRRLLLLRRLLRR,15,excluded,LLLRRLLLLRRLLRR,,,,26136,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRLLRRRRLLRRLL,15,finite,,,,,26137,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLLLLRRLLRR,15,finite,,,,,26138,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRRRRLLRRLL,15,atlas,LLRLLRRRRLLRRLL,18,-1,-1,26139,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -26158,7 +26158,7 @@ LLRRLRLLLRRLLRR,15,atlas,LLRRLRLLLRRLLRR,42,-1,-1,26156,63,,,,,,,,100000,1000000
 LRLLRLRRRLLRRLL,15,finite,,,,,26157,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLLRRLLRR,15,finite,,,,,26158,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRRLLRRLL,15,finite,,,,,26159,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLRRLLLRRLLRR,15,finite,,,,,26160,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRRLLLRRLLRR,15,excluded,LLLLRRLLLRRLLRR,,,,26160,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRLLRRLL,15,finite,,,,,26161,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLRRLLRR,15,finite,,,,,26162,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRLLRRLL,15,finite,,,,,26163,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -26206,7 +26206,7 @@ LLRRRLRLLRRLLRR,15,atlas,LLRRRLRLLRRLLRR,610,-9,-9,26204,1408,,fifteen/certifica
 LRLLLRLRRLLRRLL,15,excluded,LRLLLRLRRLLRRLL,,,,26205,0,,,,,,clockwise square,2601,100000,100000000,completed,,0,,,,,,0
 LRRRRLRLLRRLLRR,15,finite,,,,,26206,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRLLRRLL,15,finite,,,,,26207,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLLRRLLRR,15,finite,,,,,26208,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLLRRLLRR,15,excluded,LLLLLRRLLRRLLRR,,,,26208,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRLLRRLLRRLL,15,finite,,,,,26209,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLLRRLLRR,15,excluded,LRLLLRRLLRRLLRR,,,,26210,0,,,,,,clockwise square,2830,100000,100000000,completed,,0,,,,,,0
 LLRRRLLRRLLRRLL,15,finite,,,,,26211,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -26237,7 +26237,7 @@ LLRLLLLRRLLRRLL,15,excluded,LLRLLLLRRLLRRLL,,,,26235,0,,,,,,east square,514,1000
 LLRRRRRLLRRLLRR,15,finite,,,,,26236,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLLRRLL,15,excluded,LRLLLLLRRLLRRLL,,,,26237,0,,,,,,clockwise square,1462,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRLLRRLLRR,15,finite,,,,,26238,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRRLLRRLL,15,finite,,,,,26239,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRLLRRLL,15,excluded,LLLLLLLRRLLRRLL,,,,26239,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLRRLLRR,15,atlas,LLLLLLLRLRRLLRR,272,-2,2,26240,1409,,fifteen/certificates.csv:882,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRRLRLLRRLL,15,finite,,,,,26241,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRRLLRR,15,excluded,LRLLLLLRLRRLLRR,,,,26242,0,,,,,,clockwise square,1357,100000,100000000,completed,,0,,,,,,0
@@ -26302,7 +26302,7 @@ LLRRRRLRLRRLLRR,15,finite,,,,,26300,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRLLRRLL,15,excluded,LRLLLLRLRLLRRLL,,,,26301,0,,,,,,clockwise square,1796,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRLRLRRLLRR,15,finite,,,,,26302,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLRLLRRLL,15,finite,,,,,26303,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRRLRRLLRR,15,finite,,,,,26304,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRLRRLLRR,15,excluded,LLLLLLRRLRRLLRR,,,,26304,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLRLLRRLL,15,finite,,,,,26305,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLRRLLRR,15,excluded,LRLLLLRRLRRLLRR,,,,26306,0,,,,,,clockwise square,2145,100000,10000000,completed,100000000,0,,,,,,0
 LLRRRRLLRLLRRLL,15,finite,,,,,26307,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -27134,7 +27134,7 @@ LLRRRRRRRLLRLRR,15,finite,,,,,27132,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRRLRLL,15,excluded,LRLLLLLLLRRLRLL,,,,27133,0,,,,,,clockwise square,926,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRRLLRLRR,15,finite,,,,,27134,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLLLLLLLRRLRLL,15,excluded,LLLLLLLLLRRLRLL,,,,27135,0,,,,,,widening strip,3,100000,10000000000,completed,,0,,,,,,0
-LLLLLLLLLRLRLRR,15,finite,,,,,27136,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRLRLRR,15,excluded,LLLLLLLLLRLRLRR,,,,27136,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLRLRLL,15,finite,,,,,27137,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLRLRR,15,excluded,LRLLLLLLLRLRLRR,,,,27138,0,,,,,,clockwise square,888,100000,10000000,completed,100000000,0,,,,,,0
 LLRRRRRRRLRLRLL,15,finite,,,,,27139,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -27670,7 +27670,7 @@ LLRLRLLLLLRRLRR,15,finite,,,,,27668,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRRRRRLLRLL,15,finite,,,,,27669,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLLLRRLRR,15,finite,,,,,27670,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRRRRLLRLL,15,finite,,,,,27671,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRRLLLLLRRLRR,15,finite,,,,,27672,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLRRLLLLLRRLRR,15,excluded,LLLRRLLLLLRRLRR,,,,27672,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRLLRRRRRLLRLL,15,finite,,,,,27673,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLLLLLRRLRR,15,finite,,,,,27674,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRRRRRLLRLL,15,atlas,LLRLLRRRRRLLRLL,18,-1,-1,27675,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -27694,7 +27694,7 @@ LLRRLRLLLLRRLRR,15,finite,,,,,27692,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRRRRLLRLL,15,finite,,,,,27693,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLLLRRLRR,15,finite,,,,,27694,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRRRLLRLL,15,finite,,,,,27695,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLRRLLLLRRLRR,15,finite,,,,,27696,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRRLLLLRRLRR,15,excluded,LLLLRRLLLLRRLRR,,,,27696,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRLLRLL,15,finite,,,,,27697,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLRRLRR,15,finite,,,,,27698,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRLLRLL,15,finite,,,,,27699,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -27742,7 +27742,7 @@ LLRRRLRLLLRRLRR,15,finite,,,,,27740,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLRRRLLRLL,15,finite,,,,,27741,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLLLRRLRR,15,finite,,,,,27742,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRRLLRLL,15,finite,,,,,27743,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLLLRRLRR,15,finite,,,,,27744,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLLLRRLRR,15,excluded,LLLLLRRLLLRRLRR,,,,27744,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRLLRRRLLRLL,15,finite,,,,,27745,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLLLRRLRR,15,excluded,LRLLLRRLLLRRLRR,,,,27746,0,,,,,,clockwise square,2726,100000,100000000,completed,,0,,,,,,0
 LLRRRLLRRRLLRLL,15,finite,,,,,27747,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -27838,7 +27838,7 @@ LLRRRRLRLLRRLRR,15,finite,,,,,27836,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRRLLRLL,15,excluded,LRLLLLRLRRLLRLL,,,,27837,0,,,,,,clockwise square,1869,100000,100000000,completed,,0,,,,,,0
 LRRRRRLRLLRRLRR,15,finite,,,,,27838,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLRRLLRLL,15,finite,,,,,27839,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLLLLLRRLLRRLRR,15,finite,,,,,27840,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRLLRRLRR,15,excluded,LLLLLLRRLLRRLRR,,,,27840,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLRRLLRLL,15,finite,,,,,27841,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLLRRLRR,15,excluded,LRLLLLRRLLRRLRR,,,,27842,0,,,,,,clockwise square,2038,100000,100000000,completed,,0,,,,,,0
 LLRRRRLLRRLLRLL,15,finite,,,,,27843,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -28030,7 +28030,7 @@ LLRRRRRLRLRRLRR,15,finite,,,,,28028,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRLLRLL,15,excluded,LRLLLLLRLRLLRLL,,,,28029,0,,,,,,clockwise square,1297,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRLRLRRLRR,15,finite,,,,,28030,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLRLLRLL,15,replay,LLLLLLLRLRLLRLL,448,-2,-2,28031,1485,,fifteen/certificates.csv:1017,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLLLLLLRRLRRLRR,15,finite,,,,,28032,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRLRRLRR,15,excluded,LLLLLLLRRLRRLRR,,,,28032,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLLRLLRLL,15,finite,,,,,28033,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLRRLRR,15,excluded,LRLLLLLRRLRRLRR,,,,28034,0,,,,,,clockwise square,1528,100000,100000000,completed,,0,,,,,,0
 LLRRRRRLLRLLRLL,15,finite,,,,,28035,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -28925,7 +28925,7 @@ LLRLLLLLRRRRLLL,15,excluded,LLRLLLLLRRRRLLL,,,,28923,0,,,,,,east square,402,1000
 LLRRRRRRLLLLRRR,15,finite,,,,,28924,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRRRRLLL,15,excluded,LRLLLLLLRRRRLLL,,,,28925,0,,,,,,clockwise square,1190,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRLLLLRRR,15,finite,,,,,28926,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLRRRRLLL,15,finite,,,,,28927,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRRRRLLL,15,excluded,LLLLLLLLRRRRLLL,,,,28927,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRLLLRRR,15,finite,,,,,28928,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLRRRLLL,15,finite,,,,,28929,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLLLRRR,15,excluded,LRLLLLLLRLLLRRR,,,,28930,0,,,,,,clockwise square,986,100000,10000000,completed,100000000,0,,,,,,0
@@ -29309,7 +29309,7 @@ LLRLLLLRRLRRLLL,15,excluded,LLRLLLLRRLRRLLL,,,,29307,0,,,,,,east square,559,1000
 LLRRRRRLLRLLRRR,15,finite,,,,,29308,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLRRLLL,15,excluded,LRLLLLLRRLRRLLL,,,,29309,0,,,,,,clockwise square,1518,100000,1000000000,completed,,0,,,,,,0
 LRRRRRRLLRLLRRR,15,finite,,,,,29310,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRRLRRLLL,15,finite,,,,,29311,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRLRRLLL,15,excluded,LLLLLLLRRLRRLLL,,,,29311,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLRLLRRR,15,replay,LLLLLLLRLRLLRRR,576,4,4,29312,1544,,spatial-replays.csv.gz:417,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRRLRLRRLLL,15,finite,,,,,29313,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRLLRRR,15,excluded,LRLLLLLRLRLLRRR,,,,29314,0,,,,,,clockwise square,1308,100000,100000000,completed,,0,,,,,,0
@@ -29501,7 +29501,7 @@ LLRLLLRRLLRRLLL,15,finite,,,,,29499,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRRRLLRRLLRRR,15,finite,,,,,29500,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLLRRLLL,15,excluded,LRLLLLRRLLRRLLL,,,,29501,0,,,,,,clockwise square,2028,100000,100000000,completed,,0,,,,,,0
 LRRRRRLLRRLLRRR,15,finite,,,,,29502,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRRLLRRLLL,15,finite,,,,,29503,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRLLRRLLL,15,excluded,LLLLLLRRLLRRLLL,,,,29503,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLRRLLRRR,15,finite,,,,,29504,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRLLRRLLL,15,finite,,,,,29505,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRRLLRRR,15,finite,,,,,29506,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -29694,7 +29694,7 @@ LLRRRRRRRRLLRRR,15,finite,,,,,29692,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRRLLL,15,excluded,LRLLLLLLLLRRLLL,,,,29693,0,,,,,,clockwise square,817,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRRRLLRRR,15,finite,,,,,29694,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLLRRLLL,15,excluded,LLLLLLLLLLRRLLL,,,,29695,0,,,,,,logarithmic radius (Lean),,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLLRLRRR,15,finite,,,,,29696,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLRLRRR,15,excluded,LLLLLLLLLLRLRRR,,,,29696,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRLRLLL,15,finite,,,,,29697,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRLRRR,15,excluded,LRLLLLLLLLRLRRR,,,,29698,0,,,,,,clockwise square,811,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRRRLRLLL,15,finite,,,,,29699,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -30845,7 +30845,7 @@ LLRLLLLRRRRLLLL,15,excluded,LLRLLLLRRRRLLLL,,,,30843,0,,,,,,east square,630,1000
 LLRRRRRLLLLRRRR,15,finite,,,,,30844,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRRRLLLL,15,excluded,LRLLLLLRRRRLLLL,,,,30845,0,,,,,,clockwise square,1624,100000,100000000,completed,,0,,,,,,0
 LRRRRRRLLLLRRRR,15,finite,,,,,30846,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRRRRLLLL,15,finite,,,,,30847,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRRRLLLL,15,excluded,LLLLLLLRRRRLLLL,,,,30847,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLLLRRRR,15,finite,,,,,30848,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLRRRLLLL,15,finite,,,,,30849,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLLLRRRR,15,finite,,,,,30850,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -31037,7 +31037,7 @@ LLRLLLRRLRRLLLL,15,finite,,,,,31035,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRRRLLRLLRRRR,15,finite,,,,,31036,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLRRLLLL,15,excluded,LRLLLLRRLRRLLLL,,,,31037,0,,,,,,clockwise square,2134,100000,100000000,completed,,0,,,,,,0
 LRRRRRLLRLLRRRR,15,finite,,,,,31038,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRRLRRLLLL,15,finite,,,,,31039,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRLRRLLLL,15,excluded,LLLLLLRRLRRLLLL,,,,31039,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLRLLRRRR,15,finite,,,,,31040,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRLRRLLLL,15,finite,,,,,31041,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRLLRRRR,15,excluded,LRLLLLRLRLLRRRR,,,,31042,0,,,,,,clockwise square,1806,100000,1000000000,completed,,0,,,,,,0
@@ -31133,7 +31133,7 @@ LLRLLRRLLRRLLLL,15,atlas,LLRLLRRLLRRLLLL,18,-1,-1,31131,14,,,,,,,,100000,1000000
 LLRRRLLRRLLRRRR,15,finite,,,,,31132,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLLRRLLLL,15,excluded,LRLLLRRLLRRLLLL,,,,31133,0,,,,,,clockwise square,2820,100000,100000000,completed,,0,,,,,,0
 LRRRRLLRRLLRRRR,15,finite,,,,,31134,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLLRRLLLL,15,finite,,,,,31135,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLLRRLLLL,15,excluded,LLLLLRRLLRRLLLL,,,,31135,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRLLRRRR,15,replay,LLLLLRLRRLLRRRR,86,1,-1,31136,1622,,fifteen/certificates.csv:139,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRLRLLRRLLLL,15,finite,,,,,31137,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLRRLLRRRR,15,finite,,,,,31138,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -31485,7 +31485,7 @@ LLRLLLLLRLRLLLL,15,excluded,LLRLLLLLRLRLLLL,,,,31483,0,,,,,,east square,260,1000
 LLRRRRRRLRLRRRR,15,finite,,,,,31484,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLRLLLL,15,excluded,LRLLLLLLRLRLLLL,,,,31485,0,,,,,,clockwise square,1025,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRLRLRRRR,15,finite,,,,,31486,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLRLRLLLL,15,finite,,,,,31487,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRLRLLLL,15,excluded,LLLLLLLLRLRLLLL,,,,31487,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRRLRRRR,15,finite,,,,,31488,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLLRLLLL,15,finite,,,,,31489,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLRRLRRRR,15,excluded,LRLLLLLLRRLRRRR,,,,31490,0,,,,,,clockwise square,1150,100000,100000000,completed,,0,,,,,,0
@@ -31901,7 +31901,7 @@ LLRLLRRLRRLLLLL,15,atlas,LLRLLRRLRRLLLLL,18,-1,-1,31899,14,,,,,,,,100000,1000000
 LLRRRLLRLLRRRRR,15,finite,,,,,31900,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLRRLLLLL,15,excluded,LRLLLRRLRRLLLLL,,,,31901,0,,,,,,clockwise square,3008,100000,100000000,completed,,0,,,,,,0
 LRRRRLLRLLRRRRR,15,finite,,,,,31902,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLRRLLLLL,15,finite,,,,,31903,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLRRLLLLL,15,excluded,LLLLLRRLRRLLLLL,,,,31903,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRLLRRRRR,15,finite,,,,,31904,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLRRLLLLL,15,finite,,,,,31905,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLRLLRRRRR,15,finite,,,,,31906,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -31949,7 +31949,7 @@ LLRLRRLLRRLLLLL,15,finite,,,,,31947,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRLLRRRRR,15,finite,,,,,31948,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLRRLLLLL,15,finite,,,,,31949,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRLLRRRRR,15,finite,,,,,31950,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLRRLLRRLLLLL,15,finite,,,,,31951,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRRLLRRLLLLL,15,excluded,LLLLRRLLRRLLLLL,,,,31951,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRLLRRRRR,15,replay,LLLLRLRRLLRRRRR,1316,4,4,31952,1658,,spatial-replays.csv.gz:480,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRLRLLRRLLLLL,15,finite,,,,,31953,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRRLLRRRRR,15,replay,LRLLRLRRLLRRRRR,152,2,2,31954,275,,fifteen/certificates.csv:446,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -32125,7 +32125,7 @@ LLRLLLLRLRLLLLL,15,finite,,,,,32123,0,,,,,,,,100000,10000000,completed,,0,400000
 LLRRRRRLRLRRRRR,15,finite,,,,,32124,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRLLLLL,15,excluded,LRLLLLLRLRLLLLL,,,,32125,0,,,,,,clockwise square,1282,100000,100000000,completed,,0,,,,,,0
 LRRRRRRLRLRRRRR,15,finite,,,,,32126,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRLRLLLLL,15,finite,,,,,32127,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRLRLLLLL,15,excluded,LLLLLLLRLRLLLLL,,,,32127,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRRLRRRRR,15,replay,LLLLLLLRRLRRRRR,388,-2,2,32128,1665,,fifteen/certificates.csv:989,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRRLLRLLLLL,15,finite,,,,,32129,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLRRRRR,15,excluded,LRLLLLLRRLRRRRR,,,,32130,0,,,,,,clockwise square,1543,100000,100000000,completed,,0,,,,,,0
@@ -35837,7 +35837,7 @@ LLRLLLLLLLRLRRRL,16,excluded,LLRLLLLLLLRLRRRL,,,,35835,0,,,,,,east square,103,10
 LLRRRRRRRRLRLLLR,16,finite,,,,,35836,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRLRRRL,16,excluded,LRLLLLLLLLRLRRRL,,,,35837,0,,,,,,clockwise square,812,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRRLRLLLR,16,finite,,,,,35838,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLLRLRRRL,16,finite,,,,,35839,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLRLRRRL,16,excluded,LLLLLLLLLLRLRRRL,,,,35839,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLLRRLLLR,16,finite,,,,,35840,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRLLRRRL,16,finite,,,,,35841,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRRLLLR,16,excluded,LRLLLLLLLLRRLLLR,,,,35842,0,,,,,,clockwise square,819,100000,100000000,completed,,0,,,,,,0
@@ -37501,7 +37501,7 @@ LLRLLLLRRLRRLRRL,16,excluded,LLRLLLLRRLRRLRRL,,,,37499,0,,,,,,east square,569,10
 LLRRRRRLLRLLRLLR,16,finite,,,,,37500,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLRRLRRL,16,excluded,LRLLLLLRRLRRLRRL,,,,37501,0,,,,,,clockwise square,1529,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLLRLLRLLR,16,finite,,,,,37502,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRRLRRLRRL,16,finite,,,,,37503,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRLRRLRRL,16,excluded,LLLLLLLRRLRRLRRL,,,,37503,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLRLLRLLR,16,finite,,,,,37504,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLRLRRLRRL,16,finite,,,,,37505,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRLLRLLR,16,excluded,LRLLLLLRLRLLRLLR,,,,37506,0,,,,,,clockwise square,1299,100000,10000000,completed,100000000,0,,,,,,0
@@ -37693,7 +37693,7 @@ LLRLLLRRLLRRLRRL,16,finite,,,,,37691,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LLRRRRLLRRLLRLLR,16,finite,,,,,37692,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLLRRLRRL,16,excluded,LRLLLLRRLLRRLRRL,,,,37693,0,,,,,,clockwise square,2039,100000,100000000,completed,,0,,,,,,0
 LRRRRRLLRRLLRLLR,16,finite,,,,,37694,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRRLLRRLRRL,16,finite,,,,,37695,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRLLRRLRRL,16,excluded,LLLLLLRRLLRRLRRL,,,,37695,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLRRLLRLLR,16,finite,,,,,37696,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRLLRRLRRL,16,finite,,,,,37697,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRRLLRLLR,16,excluded,LRLLLLRLRRLLRLLR,,,,37698,0,,,,,,clockwise square,1871,100000,10000000,completed,,0,,,,,,0
@@ -37789,7 +37789,7 @@ LLRLLRRLLLRRLRRL,16,atlas,LLRLLRRLLLRRLRRL,18,-1,-1,37787,14,,,,,,,,100000,10000
 LLRRRLLRRRLLRLLR,16,finite,,,,,37788,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLLLRRLRRL,16,excluded,LRLLLRRLLLRRLRRL,,,,37789,0,,,,,,clockwise square,2727,100000,10000000,completed,,0,,,,,,0
 LRRRRLLRRRLLRLLR,16,finite,,,,,37790,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLLLRRLRRL,16,finite,,,,,37791,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLLLRRLRRL,16,excluded,LLLLLRRLLLRRLRRL,,,,37791,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRRLLRLLR,16,finite,,,,,37792,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLLLRRLRRL,16,finite,,,,,37793,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLRRRLLRLLR,16,finite,,,,,37794,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -37837,7 +37837,7 @@ LLRLRRLLLLRRLRRL,16,replay,LLRLRRLLLLRRLRRL,232,-2,2,37835,417,,sixteen/certific
 LLRRLLRRRRLLRLLR,16,finite,,,,,37836,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLRRLRRL,16,finite,,,,,37837,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRLLRLLR,16,finite,,,,,37838,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLRRLLLLRRLRRL,16,finite,,,,,37839,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRRLLLLRRLRRL,16,excluded,LLLLRRLLLLRRLRRL,,,,37839,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRRRLLRLLR,16,finite,,,,,37840,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLLLRRLRRL,16,finite,,,,,37841,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRRRRLLRLLR,16,finite,,,,,37842,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -37861,7 +37861,7 @@ LLRRRLLLLLRRLRRL,16,finite,,,,,37859,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LLRLLRRRRRLLRLLR,16,atlas,LLRLLRRRRRLLRLLR,18,-1,-1,37860,5,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRRLLLLLRRLRRL,16,finite,,,,,37861,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRRRRRLLRLLR,16,finite,,,,,37862,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRRLLLLLRRLRRL,16,finite,,,,,37863,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLRRLLLLLRRLRRL,16,excluded,LLLRRLLLLLRRLRRL,,,,37863,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLRLRRRRRLLRLLR,16,finite,,,,,37864,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLLLRRLRRL,16,finite,,,,,37865,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRRRRRLLRLLR,16,finite,,,,,37866,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -38397,7 +38397,7 @@ LLRLLLLLLRLRLRRL,16,excluded,LLRLLLLLLRLRLRRL,,,,38395,0,,,,,,east square,169,10
 LLRRRRRRRLRLRLLR,16,finite,,,,,38396,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLRLRRL,16,excluded,LRLLLLLLLRLRLRRL,,,,38397,0,,,,,,clockwise square,889,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRLRLRLLR,16,finite,,,,,38398,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
-LLLLLLLLLRLRLRRL,16,finite,,,,,38399,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRLRLRRL,16,excluded,LLLLLLLLLRLRLRRL,,,,38399,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRRLRLLR,16,finite,,,,,38400,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLLRLRRL,16,finite,,,,,38401,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRRLRLLR,16,excluded,LRLLLLLLLRRLRLLR,,,,38402,0,,,,,,clockwise square,929,100000,10000000,completed,100000000,0,,,,,,0
@@ -39229,7 +39229,7 @@ LLRLLLRRLRRLLRRL,16,finite,,,,,39227,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LLRRRRLLRLLRRLLR,16,finite,,,,,39228,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLRRLLRRL,16,excluded,LRLLLLRRLRRLLRRL,,,,39229,0,,,,,,clockwise square,2146,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLRLLRRLLR,16,finite,,,,,39230,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRRLRRLLRRL,16,finite,,,,,39231,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRLRRLLRRL,16,excluded,LLLLLLRRLRRLLRRL,,,,39231,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLRLLRRLLR,16,finite,,,,,39232,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRLRRLLRRL,16,finite,,,,,39233,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRLLRRLLR,16,excluded,LRLLLLRLRLLRRLLR,,,,39234,0,,,,,,clockwise square,1798,100000,10000000,completed,,0,,,,,,0
@@ -39373,7 +39373,7 @@ LLRLRRLLLRRLLRRL,16,replay,LLRLRRLLLRRLLRRL,196,2,2,39371,229,,sixteen/certifica
 LLRRLLRRRLLRRLLR,16,finite,,,,,39372,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLRRLLLRRLLRRL,16,atlas,LRLLRRLLLRRLLRRL,556,4,-4,39373,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRLLRRLLR,16,finite,,,,,39374,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLRRLLLRRLLRRL,16,finite,,,,,39375,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRRLLLRRLLRRL,16,excluded,LLLLRRLLLRRLLRRL,,,,39375,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRRLLRRLLR,16,finite,,,,,39376,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLLRRLLRRL,16,finite,,,,,39377,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRRRLLRRLLR,16,finite,,,,,39378,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -39677,7 +39677,7 @@ LLRLLLLLRLRLLRRL,16,excluded,LLRLLLLLRLRLLRRL,,,,39675,0,,,,,,east square,271,10
 LLRRRRRRLRLRRLLR,16,finite,,,,,39676,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLRLLRRL,16,excluded,LRLLLLLLRLRLLRRL,,,,39677,0,,,,,,clockwise square,1036,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLRLRRLLR,16,finite,,,,,39678,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLRLRLLRRL,16,finite,,,,,39679,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRLRLLRRL,16,excluded,LLLLLLLLRLRLLRRL,,,,39679,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRRLRRLLR,16,replay,LLLLLLLLRRLRRLLR,202,-1,-1,39680,1950,,sixteen/certificates.csv:1232,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRRRLLRLLRRL,16,finite,,,,,39681,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRRLRRLLR,16,excluded,LRLLLLLLRRLRRLLR,,,,39682,0,,,,,,clockwise square,1142,100000,10000000,completed,,0,,,,,,0
@@ -40093,7 +40093,7 @@ LLRLLRRLRRLLLRRL,16,atlas,LLRLLRRLRRLLLRRL,18,-1,-1,40091,14,,,,,,,,100000,10000
 LLRRRLLRLLRRRLLR,16,finite,,,,,40092,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLRRLLLRRL,16,excluded,LRLLLRRLRRLLLRRL,,,,40093,0,,,,,,clockwise square,3020,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRLLRLLRRRLLR,16,finite,,,,,40094,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLRRLLLRRL,16,finite,,,,,40095,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLRRLLLRRL,16,excluded,LLLLLRRLRRLLLRRL,,,,40095,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRLLRRRLLR,16,finite,,,,,40096,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLRRLLLRRL,16,finite,,,,,40097,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLRLLRRRLLR,16,finite,,,,,40098,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -40141,7 +40141,7 @@ LLRLRRLLRRLLLRRL,16,finite,,,,,40139,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LLRRLLRRLLRRRLLR,16,finite,,,,,40140,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLRRLLLRRL,16,finite,,,,,40141,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRLLRRRLLR,16,finite,,,,,40142,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLRRLLRRLLLRRL,16,finite,,,,,40143,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRRLLRRLLLRRL,16,excluded,LLLLRRLLRRLLLRRL,,,,40143,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRLLRRRLLR,16,replay,LLLLRLRRLLRRRLLR,196,2,-2,40144,461,,sixteen/certificates.csv:1163,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRLRLLRRLLLRRL,16,finite,,,,,40145,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRRLLRRRLLR,16,replay,LRLLRLRRLLRRRLLR,152,-2,2,40146,275,,sixteen/certificates.csv:840,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -40317,7 +40317,7 @@ LLRLLLLRLRLLLRRL,16,finite,,,,,40315,0,,,,,,,,100000,10000000,completed,,0,40000
 LLRRRRRLRLRRRLLR,16,finite,,,,,40316,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRLLLRRL,16,excluded,LRLLLLLRLRLLLRRL,,,,40317,0,,,,,,clockwise square,1293,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLRLRRRLLR,16,finite,,,,,40318,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRLRLLLRRL,16,finite,,,,,40319,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRLRLLLRRL,16,excluded,LLLLLLLRLRLLLRRL,,,,40319,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRRLRRRLLR,16,finite,,,,,40320,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLLRLLLRRL,16,finite,,,,,40321,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLRRRLLR,16,excluded,LRLLLLLRRLRRRLLR,,,,40322,0,,,,,,clockwise square,1535,100000,10000000,completed,100000000,0,,,,,,0
@@ -41006,7 +41006,7 @@ LLRRLRLLLLLLLRLR,16,finite,,,,,41004,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLRLRRRRRRRLRL,16,finite,,,,,41005,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLLLLLLRLR,16,finite,,,,,41006,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRRRRRRLRL,16,finite,,,,,41007,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLRRLLLLLLLRLR,16,finite,,,,,41008,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRRLLLLLLLRLR,16,excluded,LLLLRRLLLLLLLRLR,,,,41008,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRRRLRL,16,finite,,,,,41009,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLLLRLR,16,finite,,,,,41010,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRRRRLRL,16,finite,,,,,41011,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -41054,7 +41054,7 @@ LLRRRLRLLLLLLRLR,16,finite,,,,,41052,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLRLRRRRRRLRL,16,finite,,,,,41053,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLLLLLLRLR,16,finite,,,,,41054,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRRRRRLRL,16,finite,,,,,41055,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLLLLLLRLR,16,finite,,,,,41056,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
+LLLLLRRLLLLLLRLR,16,excluded,LLLLLRRLLLLLLRLR,,,,41056,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,100000000,completed,,0,,,,,,0
 LRRRRLLRRRRRRLRL,16,finite,,,,,41057,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLLLLLLRLR,16,excluded,LRLLLRRLLLLLLRLR,,,,41058,0,,,,,,clockwise square,2627,100000,10000000,completed,100000000,0,,,,,,0
 LLRRRLLRRRRRRLRL,16,finite,,,,,41059,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -41150,7 +41150,7 @@ LLRRRRLRLLLLLRLR,16,finite,,,,,41148,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLLRLRRRRRLRL,16,finite,,,,,41149,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRLLLLLRLR,16,finite,,,,,41150,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLRRRRRLRL,16,finite,,,,,41151,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRRLLLLLRLR,16,finite,,,,,41152,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRLLLLLRLR,16,excluded,LLLLLLRRLLLLLRLR,,,,41152,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLRRRRRLRL,16,finite,,,,,41153,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLLRRLLLLLRLR,16,excluded,LRLLLLRRLLLLLRLR,,,,41154,0,,,,,,clockwise square,1939,100000,100000000,completed,,0,,,,,,0
 LLRRRRLLRRRRRLRL,16,finite,,,,,41155,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -41342,7 +41342,7 @@ LLRRRRRLRLLLLRLR,16,finite,,,,,41340,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLLLRLRRRRLRL,16,excluded,LRLLLLLRLRRRRLRL,,,,41341,0,,,,,,clockwise square,1397,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRLRLLLLRLR,16,finite,,,,,41342,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLRRRRLRL,16,finite,,,,,41343,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRRLLLLRLR,16,finite,,,,,41344,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRLLLLRLR,16,excluded,LLLLLLLRRLLLLRLR,,,,41344,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLLRRRRLRL,16,finite,,,,,41345,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLLLLRLR,16,excluded,LRLLLLLRRLLLLRLR,,,,41346,0,,,,,,clockwise square,1421,100000,10000000,completed,100000000,0,,,,,,0
 LLRRRRRLLRRRRLRL,16,finite,,,,,41347,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -41726,7 +41726,7 @@ LLRRRRRRLRLLLRLR,16,finite,,,,,41724,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLLLLRLRRRLRL,16,excluded,LRLLLLLLRLRRRLRL,,,,41725,0,,,,,,clockwise square,1076,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLRLLLRLR,16,finite,,,,,41726,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRLRRRLRL,16,replay,LLLLLLLLRLRRRLRL,380,2,2,41727,1793,,sixteen/certificates.csv:1843,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLLLLLLLRRLLLRLR,16,finite,,,,,41728,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRRLLLRLR,16,excluded,LLLLLLLLRRLLLRLR,,,,41728,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLLRRRLRL,16,finite,,,,,41729,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLRRLLLRLR,16,excluded,LRLLLLLLRRLLLRLR,,,,41730,0,,,,,,clockwise square,1101,100000,10000000,completed,,0,,,,,,0
 LLRRRRRRLLRRRLRL,16,finite,,,,,41731,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -41981,7 +41981,7 @@ LLRLLLLLLLRRRLRL,16,excluded,LLRLLLLLLLRRRLRL,,,,41979,0,,,,,,east square,126,10
 LLRRRRRRRRLLLRLR,16,finite,,,,,41980,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRRRLRL,16,excluded,LRLLLLLLLLRRRLRL,,,,41981,0,,,,,,clockwise square,836,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRLLLRLR,16,finite,,,,,41982,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLLLLLLLLLRRRLRL,16,finite,,,,,41983,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLRRRLRL,16,excluded,LLLLLLLLLLRRRLRL,,,,41983,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLLRLLRLR,16,finite,,,,,41984,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRLRRLRL,16,finite,,,,,41985,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRLLRLR,16,excluded,LRLLLLLLLLRLLRLR,,,,41986,0,,,,,,clockwise square,795,100000,100000000,completed,,0,,,,,,0
@@ -42494,7 +42494,7 @@ LLRRRRRRRLRLLRLR,16,finite,,,,,42492,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLLLLLRLRRLRL,16,excluded,LRLLLLLLLRLRRLRL,,,,42493,0,,,,,,clockwise square,897,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRLRLLRLR,16,finite,,,,,42494,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRLRRLRL,16,finite,,,,,42495,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLRRLLRLR,16,finite,,,,,42496,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRRLLRLR,16,excluded,LLLLLLLLLRRLLRLR,,,,42496,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLLRRLRL,16,finite,,,,,42497,0,,,,,,,,100000,10000000000,completed,,0,,,,,,0
 LRLLLLLLLRRLLRLR,16,excluded,LRLLLLLLLRRLLRLR,,,,42498,0,,,,,,clockwise square,920,100000,10000000,completed,100000000,0,,,,,,0
 LLRRRRRRRLLRRLRL,16,finite,,,,,42499,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -43517,7 +43517,7 @@ LLRLLLLLLRRLRLRL,16,excluded,LLRLLLLLLRRLRLRL,,,,43515,0,,,,,,east square,209,10
 LLRRRRRRRLLRLRLR,16,finite,,,,,43516,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRRLRLRL,16,excluded,LRLLLLLLLRRLRLRL,,,,43517,0,,,,,,clockwise square,931,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLLRLRLR,16,finite,,,,,43518,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
-LLLLLLLLLRRLRLRL,16,finite,,,,,43519,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRRLRLRL,16,excluded,LLLLLLLLLRRLRLRL,,,,43519,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRLRLRLR,16,finite,,,,,43520,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLRLRLRL,16,finite,,,,,43521,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLRLRLR,16,excluded,LRLLLLLLLRLRLRLR,,,,43522,0,,,,,,clockwise square,887,100000,10000000,completed,100000000,0,,,,,,0
@@ -44030,7 +44030,7 @@ LLRRRRRRRRLRLRLR,16,finite,,,,,44028,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLLLLLLRLRLRL,16,excluded,LRLLLLLLLLRLRLRL,,,,44029,0,,,,,,clockwise square,805,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRRRLRLRLR,16,finite,,,,,44030,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLLRLRLRL,16,finite,,,,,44031,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLLRRLRLR,16,finite,,,,,44032,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLRRLRLR,16,excluded,LLLLLLLLLLRRLRLR,,,,44032,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRLLRLRL,16,finite,,,,,44033,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRRLRLR,16,excluded,LRLLLLLLLLRRLRLR,,,,44034,0,,,,,,clockwise square,826,100000,10000000,completed,,0,,,,,,0
 LLRRRRRRRRLLRLRL,16,finite,,,,,44035,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -44285,7 +44285,7 @@ LLRLLLLLRRLLRLRL,16,excluded,LLRLLLLLRRLLRLRL,,,,44283,0,,,,,,east square,328,10
 LLRRRRRRLLRRLRLR,16,finite,,,,,44284,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRRLLRLRL,16,excluded,LRLLLLLLRRLLRLRL,,,,44285,0,,,,,,clockwise square,1111,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRLLRRLRLR,16,finite,,,,,44286,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLRRLLRLRL,16,finite,,,,,44287,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRRLLRLRL,16,excluded,LLLLLLLLRRLLRLRL,,,,44287,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRLRRLRLR,16,atlas,LLLLLLLLRLRRLRLR,460,2,2,44288,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLRLLRLRL,16,finite,,,,,44289,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLRRLRLR,16,excluded,LRLLLLLLRLRRLRLR,,,,44290,0,,,,,,clockwise square,1066,100000,100000000,completed,,0,,,,,,0
@@ -44669,7 +44669,7 @@ LLRLLLLRRLLLRLRL,16,excluded,LLRLLLLRRLLLRLRL,,,,44667,0,,,,,,east square,487,10
 LLRRRRRLLRRRLRLR,16,finite,,,,,44668,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLLLRLRL,16,excluded,LRLLLLLRRLLLRLRL,,,,44669,0,,,,,,clockwise square,1431,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRLLRRRLRLR,16,finite,,,,,44670,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRRLLLRLRL,16,finite,,,,,44671,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRLLLRLRL,16,excluded,LLLLLLLRRLLLRLRL,,,,44671,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLRRRLRLR,16,finite,,,,,44672,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLRLLLRLRL,16,finite,,,,,44673,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRRRLRLR,16,excluded,LRLLLLLRLRRRLRLR,,,,44674,0,,,,,,clockwise square,1387,100000,100000000,completed,,0,,,,,,0
@@ -44861,7 +44861,7 @@ LLRLLLRRLLLLRLRL,16,finite,,,,,44859,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LLRRRRLLRRRRLRLR,16,finite,,,,,44860,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLLLLRLRL,16,excluded,LRLLLLRRLLLLRLRL,,,,44861,0,,,,,,clockwise square,1949,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRLLRRRRLRLR,16,finite,,,,,44862,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRRLLLLRLRL,16,finite,,,,,44863,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRLLLLRLRL,16,excluded,LLLLLLRRLLLLRLRL,,,,44863,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLRRRRLRLR,16,finite,,,,,44864,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRLLLLRLRL,16,finite,,,,,44865,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRRRRLRLR,16,excluded,LRLLLLRLRRRRLRLR,,,,44866,0,,,,,,clockwise square,1915,100000,100000000,completed,,0,,,,,,0
@@ -44957,7 +44957,7 @@ LLRLLRRLLLLLRLRL,16,atlas,LLRLLRRLLLLLRLRL,18,-1,-1,44955,14,,,,,,,,100000,10000
 LLRRRLLRRRRRLRLR,16,finite,,,,,44956,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLLLLLRLRL,16,excluded,LRLLLRRLLLLLRLRL,,,,44957,0,,,,,,clockwise square,2638,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRLLRRRRRLRLR,16,finite,,,,,44958,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLLLLLRLRL,16,finite,,,,,44959,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLLLLLRLRL,16,excluded,LLLLLRRLLLLLRLRL,,,,44959,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRRRRLRLR,16,finite,,,,,44960,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLLLLLRLRL,16,finite,,,,,44961,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLRRRRRLRLR,16,finite,,,,,44962,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -45005,7 +45005,7 @@ LLRLRRLLLLLLRLRL,16,excluded,LLRLRRLLLLLLRLRL,,,,45003,0,,,,,,expanding path (in
 LLRRLLRRRRRRLRLR,16,finite,,,,,45004,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLLRLRL,16,finite,,,,,45005,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRRLRLR,16,finite,,,,,45006,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLLLRRLLLLLLRLRL,16,finite,,,,,45007,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRRLLLLLLRLRL,16,excluded,LLLLRRLLLLLLRLRL,,,,45007,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRRRRRLRLR,16,finite,,,,,45008,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLLLLLRLRL,16,finite,,,,,45009,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRRRRRRLRLR,16,finite,,,,,45010,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -47101,8 +47101,8 @@ LLRLLLLLLLLRLLRL,16,excluded,LLRLLLLLLLLRLLRL,,,,47099,0,,,,,,east square,53,100
 LLRRRRRRRRRLRRLR,16,finite,,,,,47100,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLLRLLRL,16,excluded,LRLLLLLLLLLRLLRL,,,,47101,0,,,,,,clockwise square,759,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRRRRLRRLR,16,finite,,,,,47102,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
-LLLLLLLLLLLRLLRL,16,finite,,,,,47103,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLLLRRRLR,16,finite,,,,,47104,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLLRLLRL,16,excluded,LLLLLLLLLLLRLLRL,,,,47103,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLLRRRLR,16,excluded,LLLLLLLLLLLRRRLR,,,,47104,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRRLLLRL,16,finite,,,,,47105,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLLLLLLLRRRLR,16,excluded,LRLLLLLLLLLRRRLR,,,,47106,0,,,,,,clockwise square,780,100000,10000000,completed,,0,,,,,,0
 LLRRRRRRRRRLLLRL,16,finite,,,,,47107,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -49790,7 +49790,7 @@ LLRRRRRLLRLLLLRR,16,finite,,,,,49788,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLLLRRLRRRRLL,16,excluded,LRLLLLLRRLRRRRLL,,,,49789,0,,,,,,clockwise square,1541,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRLLRLLLLRR,16,finite,,,,,49790,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRRLRRRRLL,16,finite,,,,,49791,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRLRLLLLRR,16,finite,,,,,49792,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRLRLLLLRR,16,excluded,LLLLLLLRLRLLLLRR,,,,49792,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLRLRRRRLL,16,finite,,,,,49793,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRLLLLRR,16,excluded,LRLLLLLRLRLLLLRR,,,,49794,0,,,,,,clockwise square,1287,100000,100000000,completed,,0,,,,,,0
 LLRRRRRLRLRRRRLL,16,finite,,,,,49795,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -50014,7 +50014,7 @@ LLRRRLRLRRLLLLRR,16,replay,LLRRRLRLRRLLLLRR,258,-5,-5,50012,1022,,sixteen/certif
 LRLLLRLRLLRRRRLL,16,finite,,,,,50013,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLRRLLLLRR,16,finite,,,,,50014,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRLLRRRRLL,16,finite,,,,,50015,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLRRLLLLRR,16,finite,,,,,50016,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLRRLLLLRR,16,excluded,LLLLLRRLRRLLLLRR,,,,50016,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRLLRLLRRRRLL,16,finite,,,,,50017,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLRRLLLLRR,16,excluded,LRLLLRRLRRLLLLRR,,,,50018,0,,,,,,clockwise square,3013,100000,10000000,completed,100000000,0,,,,,,0
 LLRRRLLRLLRRRRLL,16,finite,,,,,50019,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -50430,7 +50430,7 @@ LLRRRRRRLLRLLLRR,16,finite,,,,,50428,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLLLLRRLRRRLL,16,excluded,LRLLLLLLRRLRRRLL,,,,50429,0,,,,,,clockwise square,1148,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLLRLLLRR,16,finite,,,,,50430,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRRLRRRLL,16,replay,LLLLLLLLRRLRRRLL,436,-2,-2,50431,2284,,sixteen/certificates.csv:1915,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLLLLLLLRLRLLLRR,16,finite,,,,,50432,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRLRLLLRR,16,excluded,LLLLLLLLRLRLLLRR,,,,50432,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLRLRRRLL,16,finite,,,,,50433,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLRLLLRR,16,excluded,LRLLLLLLRLRLLLRR,,,,50434,0,,,,,,clockwise square,1030,100000,10000000,completed,,0,,,,,,0
 LLRRRRRRLRLRRRLL,16,finite,,,,,50435,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -50782,7 +50782,7 @@ LLRRRLRLLRRLLLRR,16,replay,LLRRRLRLLRRLLLRR,398,-7,-7,50780,2295,,sixteen/certif
 LRLLLRLRRLLRRRLL,16,finite,,,,,50781,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLLRRLLLRR,16,finite,,,,,50782,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRLLRRRLL,16,finite,,,,,50783,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLLRRLLLRR,16,finite,,,,,50784,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLLRRLLLRR,16,excluded,LLLLLRRLLRRLLLRR,,,,50784,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRLLRRLLRRRLL,16,finite,,,,,50785,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLLRRLLLRR,16,excluded,LRLLLRRLLRRLLLRR,,,,50786,0,,,,,,clockwise square,2825,100000,10000000,completed,,0,,,,,,0
 LLRRRLLRRLLRRRLL,16,finite,,,,,50787,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -50878,7 +50878,7 @@ LLRRRRLRLRRLLLRR,16,finite,,,,,50876,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLLRLRLLRRRLL,16,excluded,LRLLLLRLRLLRRRLL,,,,50877,0,,,,,,clockwise square,1804,100000,100000000,completed,,0,,,,,,0
 LRRRRRLRLRRLLLRR,16,finite,,,,,50878,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLRLLRRRLL,16,finite,,,,,50879,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRRLRRLLLRR,16,finite,,,,,50880,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRLRRLLLRR,16,excluded,LLLLLLRRLRRLLLRR,,,,50880,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLRLLRRRLL,16,finite,,,,,50881,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLRRLLLRR,16,excluded,LRLLLLRRLRRLLLRR,,,,50882,0,,,,,,clockwise square,2139,100000,10000000,completed,100000000,0,,,,,,0
 LLRRRRLLRLLRRRLL,16,finite,,,,,50883,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -51070,7 +51070,7 @@ LLRRRRRLRRRLLLRR,16,finite,,,,,51068,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLLLRLLLRRRLL,16,finite,,,,,51069,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLRRRLLLRR,16,finite,,,,,51070,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLLLRRRLL,16,finite,,,,,51071,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRRRRLLLRR,16,finite,,,,,51072,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRRRLLLRR,16,excluded,LLLLLLLRRRRLLLRR,,,,51072,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLLLLRRRLL,16,finite,,,,,51073,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRRRLLLRR,16,excluded,LRLLLLLRRRRLLLRR,,,,51074,0,,,,,,clockwise square,1630,100000,100000000,completed,,0,,,,,,0
 LLRRRRRLLLLRRRLL,16,finite,,,,,51075,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -51709,8 +51709,8 @@ LLRLLLLLLRRLRRLL,16,excluded,LLRLLLLLLRRLRRLL,,,,51707,0,,,,,,east square,213,10
 LLRRRRRRRLLRLLRR,16,finite,,,,,51708,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRRLRRLL,16,excluded,LRLLLLLLLRRLRRLL,,,,51709,0,,,,,,clockwise square,935,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRLLRLLRR,16,finite,,,,,51710,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLRRLRRLL,16,finite,,,,,51711,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLRLRLLRR,16,finite,,,,,51712,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRRLRRLL,16,excluded,LLLLLLLLLRRLRRLL,,,,51711,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRLRLLRR,16,excluded,LLLLLLLLLRLRLLRR,,,,51712,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLRLRRLL,16,finite,,,,,51713,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLLRLRLLRR,16,excluded,LRLLLLLLLRLRLLRR,,,,51714,0,,,,,,clockwise square,882,100000,10000000,completed,,0,,,,,,0
 LLRRRRRRRLRLRRLL,16,finite,,,,,51715,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -52246,7 +52246,7 @@ LLRLRLLLLLRRLLRR,16,finite,,,,,52244,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLRLRRRRRLLRRLL,16,finite,,,,,52245,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLLLRRLLRR,16,finite,,,,,52246,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRRRRLLRRLL,16,finite,,,,,52247,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRRLLLLLRRLLRR,16,finite,,,,,52248,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
+LLLRRLLLLLRRLLRR,16,excluded,LLLRRLLLLLRRLLRR,,,,52248,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,100000000,completed,,0,,,,,,0
 LRRLLRRRRRLLRRLL,16,finite,,,,,52249,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLLLLLRRLLRR,16,finite,,,,,52250,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRRRRRLLRRLL,16,atlas,LLRLLRRRRRLLRRLL,18,-1,-1,52251,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -52318,7 +52318,7 @@ LLRRRLRLLLRRLLRR,16,finite,,,,,52316,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLRLRRRLLRRLL,16,finite,,,,,52317,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLLLRRLLRR,16,finite,,,,,52318,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRRLLRRLL,16,finite,,,,,52319,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLLLRRLLRR,16,finite,,,,,52320,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLLLRRLLRR,16,excluded,LLLLLRRLLLRRLLRR,,,,52320,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRLLRRRLLRRLL,16,finite,,,,,52321,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLLLRRLLRR,16,excluded,LRLLLRRLLLRRLLRR,,,,52322,0,,,,,,clockwise square,2720,100000,10000000,completed,100000000,0,,,,,,0
 LLRRRLLRRRLLRRLL,16,finite,,,,,52323,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -52606,7 +52606,7 @@ LLRRRRRLRLRRLLRR,16,finite,,,,,52604,0,,,,,,,,100000,100000000,completed,,0,,,,,
 LRLLLLLRLRLLRRLL,16,excluded,LRLLLLLRLRLLRRLL,,,,52605,0,,,,,,clockwise square,1306,100000,100000000,completed,,0,,,,,,0
 LRRRRRRLRLRRLLRR,16,finite,,,,,52606,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLRLLRRLL,16,finite,,,,,52607,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRRLRRLLRR,16,finite,,,,,52608,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRLRRLLRR,16,excluded,LLLLLLLRRLRRLLRR,,,,52608,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLLRLLRRLL,16,finite,,,,,52609,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLRRLLRR,16,excluded,LRLLLLLRRLRRLLRR,,,,52610,0,,,,,,clockwise square,1523,100000,100000000,completed,,0,,,,,,0
 LLRRRRRLLRLLRRLL,16,finite,,,,,52611,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -54270,7 +54270,7 @@ LLRRRRRRRRLLRLRR,16,finite,,,,,54268,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLLLLLLRRLRLL,16,excluded,LRLLLLLLLLRRLRLL,,,,54269,0,,,,,,clockwise square,825,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRRLLRLRR,16,finite,,,,,54270,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLLRRLRLL,16,excluded,LLLLLLLLLLRRLRLL,,,,54271,0,,,,,,widening strip,2,100000,10000000000,completed,,0,,,,,,0
-LLLLLLLLLLRLRLRR,16,finite,,,,,54272,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLRLRLRR,16,excluded,LLLLLLLLLLRLRLRR,,,,54272,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRLRLRLL,16,finite,,,,,54273,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRLRLRR,16,excluded,LRLLLLLLLLRLRLRR,,,,54274,0,,,,,,clockwise square,806,100000,10000000,completed,,0,,,,,,0
 LLRRRRRRRRLRLRLL,16,finite,,,,,54275,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -55318,7 +55318,7 @@ LLRLRLLLLLLRRLRR,16,finite,,,,,55316,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLRLRRRRRRLLRLL,16,finite,,,,,55317,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLLLLRRLRR,16,finite,,,,,55318,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRRRRRLLRLL,16,finite,,,,,55319,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRRLLLLLLRRLRR,16,finite,,,,,55320,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLLRRLLLLLLRRLRR,16,excluded,LLLRRLLLLLLRRLRR,,,,55320,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,1000000000,completed,,0,,,,,,0
 LRRLLRRRRRRLLRLL,16,finite,,,,,55321,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLLLLLLRRLRR,16,finite,,,,,55322,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRRRRRRLLRLL,16,atlas,LLRLLRRRRRRLLRLL,18,-1,-1,55323,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -55342,7 +55342,7 @@ LLRRLRLLLLLRRLRR,16,finite,,,,,55340,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLRLRRRRRLLRLL,16,finite,,,,,55341,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLLLLRRLRR,16,finite,,,,,55342,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRRRRLLRLL,16,finite,,,,,55343,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLRRLLLLLRRLRR,16,finite,,,,,55344,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRRLLLLLRRLRR,16,excluded,LLLLRRLLLLLRRLRR,,,,55344,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRLLRLL,16,finite,,,,,55345,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLRRLRR,16,finite,,,,,55346,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRRLLRLL,16,finite,,,,,55347,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -55390,7 +55390,7 @@ LLRRRLRLLLLRRLRR,16,replay,LLRRRLRLLLLRRLRR,82,-1,-1,55388,2431,,sixteen/certifi
 LRLLLRLRRRRLLRLL,16,finite,,,,,55389,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLLLLRRLRR,16,finite,,,,,55390,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRRRLLRLL,16,finite,,,,,55391,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLLLLRRLRR,16,finite,,,,,55392,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLLLLRRLRR,16,excluded,LLLLLRRLLLLRRLRR,,,,55392,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRLLRRRRLLRLL,16,finite,,,,,55393,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLLLLRRLRR,16,excluded,LRLLLRRLLLLRRLRR,,,,55394,0,,,,,,clockwise square,2672,100000,10000000,completed,100000000,0,,,,,,0
 LLRRRLLRRRRLLRLL,16,finite,,,,,55395,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -55486,7 +55486,7 @@ LLRRRRLRLLLRRLRR,16,atlas,LLRRRRLRLLLRRLRR,140,0,-2,55484,2429,,sixteen/certific
 LRLLLLRLRRRLLRLL,16,finite,,,,,55485,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRLLLRRLRR,16,finite,,,,,55486,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLRRRLLRLL,16,finite,,,,,55487,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRRLLLRRLRR,16,finite,,,,,55488,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRLLLRRLRR,16,excluded,LLLLLLRRLLLRRLRR,,,,55488,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLRRRLLRLL,16,finite,,,,,55489,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLLLRRLRR,16,excluded,LRLLLLRRLLLRRLRR,,,,55490,0,,,,,,clockwise square,1982,100000,10000000,completed,,0,,,,,,0
 LLRRRRLLRRRLLRLL,16,finite,,,,,55491,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -55678,7 +55678,7 @@ LLRRRRRLRLLRRLRR,16,finite,,,,,55676,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLLLRLRRLLRLL,16,excluded,LRLLLLLRLRRLLRLL,,,,55677,0,,,,,,clockwise square,1355,100000,100000000,completed,,0,,,,,,0
 LRRRRRRLRLLRRLRR,16,finite,,,,,55678,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLRRLLRLL,16,finite,,,,,55679,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRRLLRRLRR,16,finite,,,,,55680,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRLLRRLRR,16,excluded,LLLLLLLRRLLRRLRR,,,,55680,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLLRRLLRLL,16,finite,,,,,55681,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLLRRLRR,16,excluded,LRLLLLLRRLLRRLRR,,,,55682,0,,,,,,clockwise square,1467,100000,10000000,completed,,0,,,,,,0
 LLRRRRRLLRRLLRLL,16,finite,,,,,55683,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -56062,7 +56062,7 @@ LLRRRRRRLRLRRLRR,16,finite,,,,,56060,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLLLLRLRLLRLL,16,excluded,LRLLLLLLRLRLLRLL,,,,56061,0,,,,,,clockwise square,1033,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRLRLRRLRR,16,finite,,,,,56062,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRLRLLRLL,16,replay,LLLLLLLLRLRLLRLL,484,-2,-2,56063,2448,,sixteen/certificates.csv:1949,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLLLLLLLRRLRRLRR,16,finite,,,,,56064,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRRLRRLRR,16,excluded,LLLLLLLLRRLRRLRR,,,,56064,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLLRLLRLL,16,finite,,,,,56065,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLLLLRRLRRLRR,16,excluded,LRLLLLLLRRLRRLRR,,,,56066,0,,,,,,clockwise square,1145,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRLLRLLRLL,16,finite,,,,,56067,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -56317,7 +56317,7 @@ LLRLLLLLLLRLLRLL,16,excluded,LLRLLLLLLLRLLRLL,,,,56315,0,,,,,,east square,85,100
 LLRRRRRRRRLRRLRR,16,finite,,,,,56316,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRLLRLL,16,excluded,LRLLLLLLLLRLLRLL,,,,56317,0,,,,,,clockwise square,794,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRRRLRRLRR,16,finite,,,,,56318,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLLRLLRLL,16,finite,,,,,56319,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLRLLRLL,16,excluded,LLLLLLLLLLRLLRLL,,,,56319,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLLRRRLRR,16,replay,LLLLLLLLLLRRRLRR,424,-2,-2,56320,2453,,sixteen/certificates.csv:1900,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRRRRRLLLRLL,16,finite,,,,,56321,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLRRRLRR,16,excluded,LRLLLLLLLLRRRLRR,,,,56322,0,,,,,,clockwise square,837,100000,10000000,completed,,0,,,,,,0
@@ -56830,7 +56830,7 @@ LLRRRRRRRLRRRLRR,16,finite,,,,,56828,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLLLLLRLLLRLL,16,excluded,LRLLLLLLLRLLLRLL,,,,56829,0,,,,,,clockwise square,854,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRRLRRRLRR,16,finite,,,,,56830,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRLLLRLL,16,finite,,,,,56831,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLRRRRLRR,16,finite,,,,,56832,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRRRRLRR,16,excluded,LLLLLLLLLRRRRLRR,,,,56832,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLLLLRLL,16,finite,,,,,56833,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLLRRRRLRR,16,excluded,LRLLLLLLLRRRRLRR,,,,56834,0,,,,,,clockwise square,963,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRRLLLLRLL,16,finite,,,,,56835,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -58621,7 +58621,7 @@ LLRLLLLLRRLRRLLL,16,excluded,LLRLLLLLRRLRRLLL,,,,58619,0,,,,,,east square,355,10
 LLRRRRRRLLRLLRRR,16,finite,,,,,58620,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRRLRRLLL,16,excluded,LRLLLLLLRRLRRLLL,,,,58621,0,,,,,,clockwise square,1141,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRLLRLLRRR,16,finite,,,,,58622,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLRRLRRLLL,16,finite,,,,,58623,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRRLRRLLL,16,excluded,LLLLLLLLRRLRRLLL,,,,58623,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRLRLLRRR,16,replay,LLLLLLLLRLRLLRRR,760,-4,4,58624,2548,,spatial-replays.csv.gz:914,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRRRLRLRRLLL,16,finite,,,,,58625,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLRLLRRR,16,excluded,LRLLLLLLRLRLLRRR,,,,58626,0,,,,,,clockwise square,1037,100000,100000000,completed,,0,,,,,,0
@@ -59390,7 +59390,7 @@ LLRRRRRRRRRLLRRR,16,finite,,,,,59388,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLLLLLLLRRLLL,16,excluded,LRLLLLLLLLLRRLLL,,,,59389,0,,,,,,clockwise square,772,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRRRRLLRRR,16,finite,,,,,59390,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLLLRRLLL,16,excluded,LLLLLLLLLLLRRLLL,,,,59391,0,,,,,,even cyclic runs,,100000,0,excluded,,0,,,,,,0
-LLLLLLLLLLLRLRRR,16,finite,,,,,59392,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLLLRLRRR,16,excluded,LLLLLLLLLLLRLRRR,,,,59392,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRRRLRLLL,16,finite,,,,,59393,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLLLRLRRR,16,excluded,LRLLLLLLLLLRLRRR,,,,59394,0,,,,,,clockwise square,768,100000,10000000,completed,100000000,0,,,,,,0
 LLRRRRRRRRRLRLLL,16,finite,,,,,59395,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -61534,7 +61534,7 @@ LLRRRLRLLLLLRRRR,16,finite,,,,,61532,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLRLRRRRRLLLL,16,finite,,,,,61533,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLLLLLRRRR,16,finite,,,,,61534,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRRRRLLLL,16,finite,,,,,61535,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLLLLLRRRR,16,finite,,,,,61536,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLLLLLRRRR,16,excluded,LLLLLRRLLLLLRRRR,,,,61536,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRLLRRRRRLLLL,16,finite,,,,,61537,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLLLLLRRRR,16,excluded,LRLLLRRLLLLLRRRR,,,,61538,0,,,,,,clockwise square,2646,100000,10000000,completed,100000000,0,,,,,,0
 LLRRRLLRRRRRLLLL,16,finite,,,,,61539,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -61822,7 +61822,7 @@ LLRRRRRLRLLLRRRR,16,finite,,,,,61820,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLLLRLRRRLLLL,16,excluded,LRLLLLLRLRRRLLLL,,,,61821,0,,,,,,clockwise square,1379,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLRLLLRRRR,16,finite,,,,,61822,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLRRRLLLL,16,finite,,,,,61823,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRRLLLRRRR,16,finite,,,,,61824,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRLLLRRRR,16,excluded,LLLLLLLRRLLLRRRR,,,,61824,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLLRRRLLLL,16,finite,,,,,61825,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLLLRRRR,16,excluded,LRLLLLLRRLLLRRRR,,,,61826,0,,,,,,clockwise square,1440,100000,100000000,completed,,0,,,,,,0
 LLRRRRRLLRRRLLLL,16,finite,,,,,61827,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -62077,7 +62077,7 @@ LLRLLLLRRLRRLLLL,16,excluded,LLRLLLLRRLRRLLLL,,,,62075,0,,,,,,east square,560,10
 LLRRRRRLLRLLRRRR,16,finite,,,,,62076,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLRRLLLL,16,excluded,LRLLLLLRRLRRLLLL,,,,62077,0,,,,,,clockwise square,1519,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRLLRLLRRRR,16,finite,,,,,62078,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRRLRRLLLL,16,finite,,,,,62079,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRLRRLLLL,16,excluded,LLLLLLLRRLRRLLLL,,,,62079,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLRLLRRRR,16,finite,,,,,62080,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLRLRRLLLL,16,finite,,,,,62081,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRLLRRRR,16,excluded,LRLLLLLRLRLLRRRR,,,,62082,0,,,,,,clockwise square,1310,100000,10000000,completed,100000000,0,,,,,,0
@@ -62974,7 +62974,7 @@ LLRRRRRRRLRLRRRR,16,finite,,,,,62972,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLLLLLRLRLLLL,16,excluded,LRLLLLLLLRLRLLLL,,,,62973,0,,,,,,clockwise square,878,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRLRLRRRR,16,finite,,,,,62974,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRLRLLLL,16,excluded,LLLLLLLLLRLRLLLL,,,,62975,0,,,,,,starting-room recurrence (Lean),,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLRRLRRRR,16,finite,,,,,62976,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRRLRRRR,16,excluded,LLLLLLLLLRRLRRRR,,,,62976,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLLRLLLL,16,finite,,,,,62977,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLLRRLRRRR,16,excluded,LRLLLLLLLRRLRRRR,,,,62978,0,,,,,,clockwise square,939,100000,10000000,completed,,0,,,,,,0
 LLRRRRRRRLLRLLLL,16,finite,,,,,62979,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -63805,7 +63805,7 @@ LLRLLLRRLRRLLLLL,16,finite,,,,,63803,0,,,,,,,,100000,10000000,completed,10000000
 LLRRRRLLRLLRRRRR,16,finite,,,,,63804,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLRRLLLLL,16,excluded,LRLLLLRRLRRLLLLL,,,,63805,0,,,,,,clockwise square,2135,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRLLRLLRRRRR,16,finite,,,,,63806,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRRLRRLLLLL,16,finite,,,,,63807,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRLRRLLLLL,16,excluded,LLLLLLRRLRRLLLLL,,,,63807,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLRLLRRRRR,16,finite,,,,,63808,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRLRRLLLLL,16,finite,,,,,63809,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRLLRRRRR,16,finite,,,,,63810,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -64253,7 +64253,7 @@ LLRLLLLLRLRLLLLL,16,excluded,LLRLLLLLRLRLLLLL,,,,64251,0,,,,,,east square,261,10
 LLRRRRRRLRLRRRRR,16,finite,,,,,64252,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLRLLLLL,16,excluded,LRLLLLLLRLRLLLLL,,,,64253,0,,,,,,clockwise square,1026,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRLRLRRRRR,16,finite,,,,,64254,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLRLRLLLLL,16,finite,,,,,64255,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRLRLLLLL,16,excluded,LLLLLLLLRLRLLLLL,,,,64255,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRRLRRRRR,16,replay,LLLLLLLLRRLRRRRR,524,2,-2,64256,2726,,sixteen/certificates.csv:1966,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRRRLLRLLLLL,16,finite,,,,,64257,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRRLRRRRR,16,excluded,LRLLLLLLRRLRRRRR,,,,64258,0,,,,,,clockwise square,1152,100000,10000000,completed,,0,,,,,,0
@@ -64669,7 +64669,7 @@ LLRLLRRLRRLLLLLL,16,atlas,LLRLLRRLRRLLLLLL,18,-1,-1,64667,14,,,,,,,,100000,10000
 LLRRRLLRLLRRRRRR,16,finite,,,,,64668,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLRRLLLLLL,16,excluded,LRLLLRRLRRLLLLLL,,,,64669,0,,,,,,clockwise square,3009,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRLLRLLRRRRRR,16,finite,,,,,64670,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLRRLLLLLL,16,finite,,,,,64671,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLRRLLLLLL,16,excluded,LLLLLRRLRRLLLLLL,,,,64671,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRLLRRRRRR,16,finite,,,,,64672,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLRRLLLLLL,16,finite,,,,,64673,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLRLLRRRRRR,16,finite,,,,,64674,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -64893,7 +64893,7 @@ LLRLLLLRLRLLLLLL,16,finite,,,,,64891,0,,,,,,,,100000,10000000,completed,,0,40000
 LLRRRRRLRLRRRRRR,16,finite,,,,,64892,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRLLLLLL,16,excluded,LRLLLLLRLRLLLLLL,,,,64893,0,,,,,,clockwise square,1283,100000,100000000,completed,,0,,,,,,0
 LRRRRRRLRLRRRRRR,16,finite,,,,,64894,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRLRLLLLLL,16,finite,,,,,64895,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRLRLLLLLL,16,excluded,LLLLLLLRLRLLLLLL,,,,64895,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRRLRRRRRR,16,finite,,,,,64896,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLLRLLLLLL,16,finite,,,,,64897,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLRRRRRR,16,excluded,LRLLLLLRRLRRRRRR,,,,64898,0,,,,,,clockwise square,1546,100000,100000000,completed,,0,,,,,,0

@@ -29,7 +29,7 @@ The Radeon follow-up revisited pilot survivors, so the stages overlap. The [pilo
 
 For all 384 highways the published period, displacement and full-onset trace predict the measured position and heading at the successful stop. For the other 20,493 rules the finite search leaves eventual behaviour open. Reaching a board edge or rejecting a particular period gives no general exclusion.
 
-Subsequent proofs exclude 26 of those 20,493 historical survivors. [Logarithmic growth](coverage-notes.html#paired-crossings) accounts for 17, [four-sided expansion](coverage-notes.html#four-edges) for one and [starting-room recurrence](coverage-notes.html#face-parity) for eight. The current ledger leaves 20,467 open.
+Subsequent proofs exclude 73 of those 20,493 historical survivors. [Logarithmic growth](coverage-notes.html#paired-crossings) accounts for 17, [four-sided expansion](coverage-notes.html#four-edges) for one and [starting-room recurrence](coverage-notes.html#face-parity) for eight. The [positional transfer of Josh Miller’s homing theorem](coverage-notes.html#homing) adds 47. The current ledger leaves 20,420 open.
 
 The latest full onset was [LLLLRLLLRRLRRRRL](rules/16/LLLLRLLLRRLRRRRL.md) at 9,897,470,641 moves. For [LLRLRLLLLLRRRLLR](rules/16/LLRLRLLLLLRRRLLR.md), the position settles at 8,253,233,919 and the incoming heading one move later. The colour read takes a further 13,203 moves, more than five periods of 2,428.
 

@@ -1074,7 +1074,7 @@ LLLLLLLRRL/seeded_radius_order,LLLLLLLRRL,"any valid finite seed, any pose",seed
 LLLLLLLRRL/seeded_recurring_site,LLLLLLLRRL,"any valid finite seed, any pose",seeded_recurring_site,some fixed site is visited arbitrarily late,exists,
 LLLLLLLRRL/seeded_deep_reads,LLLLLLLRRL,"any valid finite seed, any pose",seeded_deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLRRL/seeded_excluded,LLLLLLLRRL,"any valid finite seed, any pose",seeded_excluded,no translated tail,logarithmic radius for finite seeds (Lean),
-LLLLLLLRLR/inventory,LLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRLR/excluded,LLLLLLLRLR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRLRL/inventory,LRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLR/excluded,LRLLLLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLRL/inventory,LLRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -1372,7 +1372,7 @@ LRLLLRLRLL/pose_onset,LRLLLRLRLL,blank,pose_onset,equals,13868369366,
 LRLLLRLRLL/read_onset,LRLLLRLRLL,blank,read_onset,equals,13868369366,
 LRRRRLRLRR/inventory,LRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRLL/inventory,LLLLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLRR/inventory,LLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLRR/excluded,LLLLLRRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRLLRLL/inventory,LRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLRR/excluded,LRLLLRRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRLLRLL/highway,LLRRRLLRLL,blank,highway,period dx dy,224 2 2,
@@ -1793,7 +1793,7 @@ LLRLLRRLRRL/read_onset,LLRLLRRLRRL,blank,read_onset,equals,55,
 LLRRRLLRLLR/inventory,LLRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLRRL/excluded,LRLLLRRLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRLLR/inventory,LRRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLRRL/inventory,LLLLLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLRRL/excluded,LLLLLRRLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLRLRLLR/inventory,LLLLLRLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLRRL/inventory,LRRRRLRLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRLLR/inventory,LRLLLRLRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -1849,7 +1849,7 @@ LLRLRRLLRRL/inventory,LLRLRRLLRRL,blank,inventory,recorded,finite,reviewed searc
 LLRRLLRRLLR/inventory,LLRRLLRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLRRL/inventory,LRLLRRLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRLLR/inventory,LRRRLLRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLRRL/inventory,LLLLRRLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLRRL/excluded,LLLLRRLLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLRLRRLLR/highway,LLLLRLRRLLR,blank,highway,period dx dy,148 -2 -2,
 LLLLRLRRLLR/least_period,LLLLRLRRLLR,blank,least_period,equals,148,
 LLLLRLRRLLR/path_onset,LLLLRLRRLLR,blank,path_onset,equals,308,
@@ -1922,7 +1922,7 @@ LLLLLLLLRRL/seeded_radius_order,LLLLLLLLRRL,"any valid finite seed, any pose",se
 LLLLLLLLRRL/seeded_recurring_site,LLLLLLLLRRL,"any valid finite seed, any pose",seeded_recurring_site,some fixed site is visited arbitrarily late,exists,
 LLLLLLLLRRL/seeded_deep_reads,LLLLLLLLRRL,"any valid finite seed, any pose",seeded_deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLRRL/seeded_excluded,LLLLLLLLRRL,"any valid finite seed, any pose",seeded_excluded,no translated tail,logarithmic radius for finite seeds (Lean),
-LLLLLLLLRLR/inventory,LLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRLR/excluded,LLLLLLLLRLR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRLRL/inventory,LRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLR/excluded,LRLLLLLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRLRL/inventory,LLRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -2097,7 +2097,7 @@ LLRLLLLRLRL/read_onset,LLRLLLLRLRL,blank,read_onset,equals,2128371487,
 LLRRRRRLRLR/inventory,LLRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRL/excluded,LRLLLLLRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLR/inventory,LRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRLRL/inventory,LLLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRLRL/excluded,LLLLLLLRLRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLRRLR/highway,LLLLLLLRRLR,blank,highway,period dx dy,2188 6 6,
 LRRRRRRLLRL/inventory,LRRRRRRLLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLR/excluded,LRLLLLLRRLR,blank,excluded,no translated tail,clockwise square,
@@ -2412,7 +2412,7 @@ LLRRRLRLLRR/highway,LLRRRLRLLRR,blank,highway,period dx dy,394 7 7,
 LRLLLRLRRLL/inventory,LRLLLRLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLRR/inventory,LRRRRLRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRRLL/inventory,LLLLLRLRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLRR/inventory,LLLLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLRR/excluded,LLLLLRRLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRLLRRLL/inventory,LRRRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLRR/excluded,LRLLLRRLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRLLRRLL/inventory,LLRRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -2538,7 +2538,7 @@ LLRRRRLRLRR/inventory,LLRRRRLRLRR,blank,inventory,recorded,finite,reviewed searc
 LRLLLLRLRLL/excluded,LRLLLLRLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLRLRR/inventory,LRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRLRLL/inventory,LLLLLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLRR/inventory,LLLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLRR/excluded,LLLLLLRRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRLLRLL/inventory,LRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLRR/excluded,LRLLLLRRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLLRLL/inventory,LLRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -2788,7 +2788,7 @@ LLRRRRRLRRR/inventory,LLRRRRRLRRR,blank,inventory,recorded,finite,reviewed searc
 LRLLLLLRLLL/inventory,LRLLLLLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRRR/inventory,LRRRRRRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRLLL/inventory,LLLLLLLRLLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRRR/inventory,LLLLLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRRR/excluded,LLLLLLLRRRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRLLLL/inventory,LRRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRRR/excluded,LRLLLLLRRRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLLLL/inventory,LLRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
@@ -3389,7 +3389,7 @@ LLRLLLRRLRRL/inventory,LLRLLLRRLRRL,blank,inventory,recorded,finite,reviewed sea
 LLRRRRLLRLLR/inventory,LLRRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLRRL/excluded,LRLLLLRRLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRLLR/inventory,LRRRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLRRL/inventory,LLLLLLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLRRL/excluded,LLLLLLRRLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLRLRLLR/highway,LLLLLLRLRLLR,blank,highway,period dx dy,340 -2 -2,
 LRRRRRLRLRRL/inventory,LRRRRRLRLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRLLR/excluded,LRLLLLRLRLLR,blank,excluded,no translated tail,clockwise square,
@@ -4012,7 +4012,7 @@ LLRLLLLLRLRL/excluded,LLRLLLLLRLRL,blank,excluded,no translated tail,east square
 LLRRRRRRLRLR/inventory,LLRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRL/excluded,LRLLLLLLRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLRLR/inventory,LRRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRLRL/inventory,LLLLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRLRL/excluded,LLLLLLLLRLRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLLRRLR/inventory,LLLLLLLLRRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRLLRL/inventory,LRRRRRRRLLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLR/excluded,LRLLLLLLRRLR,blank,excluded,no translated tail,clockwise square,
@@ -4580,7 +4580,7 @@ LLRLLRRLRRLL/read_onset,LLRLLRRLRRLL,blank,read_onset,equals,55,
 LLRRRLLRLLRR/inventory,LLRRRLLRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLRRLL/excluded,LRLLLRRLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRLLRR/inventory,LRRRRLLRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLRRLL/inventory,LLLLLRRLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLRRLL/excluded,LLLLLRRLRRLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLRLRLLRR/inventory,LLLLLRLRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLRRLL/inventory,LRRRRLRLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRLLRR/inventory,LRLLLRLRLLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -4888,8 +4888,8 @@ LLRLLLLRLRLL/inventory,LLRLLLLRLRLL,blank,inventory,recorded,finite,reviewed sea
 LLRRRRRLRLRR/inventory,LLRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRLL/excluded,LRLLLLLRLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLRR/inventory,LRRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRLRLL/inventory,LLLLLLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLRR/inventory,LLLLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRLRLL/excluded,LLLLLLLRLRLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
+LLLLLLLRRLRR/excluded,LLLLLLLRRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRLLRLL/inventory,LRRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLRR/excluded,LRLLLLLRRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLLRLL/inventory,LLRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -6078,7 +6078,7 @@ LLRLLLLLRRRRL/excluded,LLRLLLLLRRRRL,blank,excluded,no translated tail,east squa
 LLRRRRRRLLLLR/inventory,LLRRRRRRLLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRRRL/excluded,LRLLLLLLRRRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLLLR/inventory,LRRRRRRRLLLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRRRL/inventory,LLLLLLLLRRRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRRRL/excluded,LLLLLLLLRRRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLLRLLLR/inventory,LLLLLLLLRLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRLRRRL/inventory,LRRRRRRRLRRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLLLR/excluded,LRLLLLLLRLLLR,blank,excluded,no translated tail,clockwise square,
@@ -6598,7 +6598,7 @@ LLRLLLLRRLRRL/excluded,LLRLLLLRRLRRL,blank,excluded,no translated tail,east squa
 LLRRRRRLLRLLR/inventory,LLRRRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLRRL/excluded,LRLLLLLRRLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRLLR/inventory,LRRRRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLRRL/inventory,LLLLLLLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLRRL/excluded,LLLLLLLRRLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLRLRLLR/highway,LLLLLLLRLRLLR,blank,highway,period dx dy,372 -2 2,
 LLLLLLLRLRLLR/least_period,LLLLLLLRLRLLR,blank,least_period,equals,372,
 LLLLLLLRLRLLR/path_onset,LLLLLLLRLRLLR,blank,path_onset,equals,71051,
@@ -6842,7 +6842,7 @@ LLRLLLRRLLRRL/inventory,LLRLLLRRLLRRL,blank,inventory,recorded,finite,reviewed s
 LLRRRRLLRRLLR/inventory,LLRRRRLLRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLRRL/excluded,LRLLLLRRLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRRLLR/inventory,LRRRRRLLRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLRRL/inventory,LLLLLLRRLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLRRL/excluded,LLLLLLRRLLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLRLRRLLR/inventory,LLLLLLRLRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLRRL/inventory,LRRRRRLRLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRRLLR/excluded,LRLLLLRLRRLLR,blank,excluded,no translated tail,clockwise square,
@@ -8600,7 +8600,7 @@ LLRLLLLRRRRLL/excluded,LLRLLLLRRRRLL,blank,excluded,no translated tail,east squa
 LLRRRRRLLLLRR/inventory,LLRRRRRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRRRLL/excluded,LRLLLLLRRRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLLLRR/inventory,LRRRRRRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRRRLL/inventory,LLLLLLLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRRRLL/excluded,LLLLLLLRRRRLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLRLLLRR/inventory,LLLLLLLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRRRLL/inventory,LRRRRRRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLLLRR/inventory,LRLLLLLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -8858,7 +8858,7 @@ LLRLLLRRLRRLL/inventory,LLRLLLRRLRRLL,blank,inventory,recorded,finite,reviewed s
 LLRRRRLLRLLRR/inventory,LLRRRRLLRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLRRLL/excluded,LRLLLLRRLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRLLRR/inventory,LRRRRRLLRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLRRLL/inventory,LLLLLLRRLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLRRLL/excluded,LLLLLLRRLRRLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLRLRLLRR/inventory,LLLLLLRLRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLRRLL/inventory,LRRRRRLRLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRLLRR/excluded,LRLLLLRLRLLRR,blank,excluded,no translated tail,clockwise square,
@@ -8943,7 +8943,7 @@ LLRRRRRLRLLRR/inventory,LLRRRRRLRLLRR,blank,inventory,recorded,finite,reviewed s
 LRLLLLLRLRRLL/excluded,LRLLLLLRLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLLRR/inventory,LRRRRRRLRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRLRRLL/highway,LLLLLLLRLRRLL,blank,highway,period dx dy,176 -2 -2,
-LLLLLLLRRLLRR/inventory,LLLLLLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLLRR/excluded,LLLLLLLRRLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRLLRRLL/inventory,LRRRRRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLLRR/excluded,LRLLLLLRRLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLLRRLL/inventory,LLRRRRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -8986,7 +8986,7 @@ LLRLLRRLLRRLL/read_onset,LLRLLRRLLRRLL,blank,read_onset,equals,55,
 LLRRRLLRRLLRR/inventory,LLRRRLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLRRLL/excluded,LRLLLRRLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRLLRR/inventory,LRRRRLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLRRLL/inventory,LLLLLRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLRRLL/excluded,LLLLLRRLLRRLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLRLRRLLRR/highway,LLLLLRLRRLLRR,blank,highway,period dx dy,324 -2 2,
 LLLLLRLRRLLRR/least_period,LLLLLRLRRLLRR,blank,least_period,equals,324,
 LLLLLRLRRLLRR/path_onset,LLLLLRLRRLLRR,blank,path_onset,equals,468006390,
@@ -9484,8 +9484,8 @@ LLRLLLLLRLRLL/excluded,LLRLLLLLRLRLL,blank,excluded,no translated tail,east squa
 LLRRRRRRLRLRR/inventory,LLRRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRLL/excluded,LRLLLLLLRLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLRLRR/inventory,LRRRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRLRLL/inventory,LLLLLLLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRLRR/inventory,LLLLLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRLRLL/excluded,LLLLLLLLRLRLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
+LLLLLLLLRRLRR/excluded,LLLLLLLLRRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRLLRLL/inventory,LRRRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLRR/excluded,LRLLLLLLRRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRLLRLL/inventory,LLRRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -9996,7 +9996,7 @@ LLRLLRRLRRLLL/read_onset,LLRLLRRLRRLLL,blank,read_onset,equals,55,
 LLRRRLLRLLRRR/inventory,LLRRRLLRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLRRLLL/excluded,LRLLLRRLRRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRLLRRR/inventory,LRRRRLLRLLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLRRLLL/inventory,LLLLLRRLRRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLRRLLL/excluded,LLLLLRRLRRLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLRLRLLRRR/inventory,LLLLLRLRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLRRLLL/inventory,LRRRRLRLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRLLRRR/inventory,LRLLLRLRLLRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -10048,7 +10048,7 @@ LLRLRRLLRRLLL/inventory,LLRLRRLLRRLLL,blank,inventory,recorded,finite,reviewed s
 LLRRLLRRLLRRR/inventory,LLRRLLRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLRRLLL/inventory,LRLLRRLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRLLRRR/inventory,LRRRLLRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLRRLLL/inventory,LLLLRRLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLRRLLL/excluded,LLLLRRLLRRLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLRLRRLLRRR/highway,LLLLRLRRLLRRR,blank,highway,period dx dy,204 2 -2,
 LRRRLRLLRRLLL/inventory,LRRRLRLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRLLRRR/highway,LRLLRLRRLLRRR,blank,highway,period dx dy,152 -2 2,
@@ -10296,7 +10296,7 @@ LLRLLLLRLRLLL/inventory,LLRLLLLRLRLLL,blank,inventory,recorded,finite,reviewed s
 LLRRRRRLRLRRR/inventory,LLRRRRRLRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRLLL/excluded,LRLLLLLRLRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLRRR/inventory,LRRRRRRLRLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRLRLLL/inventory,LLLLLLLRLRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRLRLLL/excluded,LLLLLLLRLRLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLRRLRRR/inventory,LLLLLLLRRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLLRLLL/inventory,LRRRRRRLLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLRRR/excluded,LRLLLLLRRLRRR,blank,excluded,no translated tail,clockwise square,
@@ -10477,7 +10477,7 @@ LLRRRRRRRLRRR/inventory,LLRRRRRRRLRRR,blank,inventory,recorded,finite,reviewed s
 LRLLLLLLLRLLL/excluded,LRLLLLLLLRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLRRR/inventory,LRRRRRRRRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLRLLL/inventory,LLLLLLLLLRLLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRRRR/inventory,LLLLLLLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRRRR/excluded,LLLLLLLLLRRRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRRLLLL/inventory,LRRRRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRRR/excluded,LRLLLLLLLRRRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRLLLL/inventory,LLRRRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
@@ -12491,7 +12491,7 @@ LLRRRRRRRRLLLR/inventory,LLRRRRRRRRLLLR,blank,inventory,recorded,finite,reviewed
 LRLLLLLLLLRRRL/excluded,LRLLLLLLLLRRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRLLLR/inventory,LRRRRRRRRRLLLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLLRRRL/highway,LLLLLLLLLLRRRL,blank,highway,period dx dy,800 2 -2,
-LLLLLLLLLLRLLR/inventory,LLLLLLLLLLRLLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLRLLR/excluded,LLLLLLLLLLRLLR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRRRLRRL/inventory,LRRRRRRRRRLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRLLR/excluded,LRLLLLLLLLRLLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRLRRL/inventory,LLRRRRRRRRLRRL,blank,inventory,recorded,finite,reviewed searches only
@@ -12798,7 +12798,7 @@ LLRLLLLLRRLRRL/excluded,LLRLLLLLRRLRRL,blank,excluded,no translated tail,east sq
 LLRRRRRRLLRLLR/inventory,LLRRRRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLRRL/excluded,LRLLLLLLRRLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLRLLR/inventory,LRRRRRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRLRRL/inventory,LLLLLLLLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRLRRL/excluded,LLLLLLLLRRLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLLRLRLLR/inventory,LLLLLLLLRLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRLRLRRL/inventory,LRRRRRRRLRLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRLLR/excluded,LRLLLLLLRLRLLR,blank,excluded,no translated tail,clockwise square,
@@ -17206,7 +17206,7 @@ LLRLLLLRRLRRLL/excluded,LLRLLLLRRLRRLL,blank,excluded,no translated tail,east sq
 LLRRRRRLLRLLRR/inventory,LLRRRRRLLRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLRRLL/excluded,LRLLLLLRRLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRLLRR/inventory,LRRRRRRLLRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLRRLL/inventory,LLLLLLLRRLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLRRLL/excluded,LLLLLLLRRLRRLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLRLRLLRR/inventory,LLLLLLLRLRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRLRRLL/inventory,LRRRRRRLRLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRLLRR/excluded,LRLLLLLRLRLLRR,blank,excluded,no translated tail,clockwise square,
@@ -18344,7 +18344,7 @@ LRLLLLLLLRLRLL/excluded,LRLLLLLLLRLRLL,blank,excluded,no translated tail,clockwi
 LRRRRRRRRLRLRR/inventory,LRRRRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLRLRLL/excluded,LLLLLLLLLRLRLL,blank,excluded,no translated tail,starting-room recurrence (Lean),
 LLLLLLLLLRLRLL/home_frequency,LLLLLLLLLRLRLL,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/12,
-LLLLLLLLLRRLRR/inventory,LLLLLLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRRLRR/excluded,LLLLLLLLLRRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRRLLRLL/inventory,LRRRRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRLRR/excluded,LRLLLLLLLRRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRLLRLL/inventory,LLRRRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -19411,7 +19411,7 @@ LLRLLLRRLRRLLL/inventory,LLRLLLRRLRRLLL,blank,inventory,recorded,finite,reviewed
 LLRRRRLLRLLRRR/inventory,LLRRRRLLRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLRRLLL/excluded,LRLLLLRRLRRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRLLRRR/inventory,LRRRRRLLRLLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLRRLLL/inventory,LLLLLLRRLRRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLRRLLL/excluded,LLLLLLRRLRRLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLRLRLLRRR/highway,LLLLLLRLRLLRRR,blank,highway,period dx dy,528 -4 4,
 LRRRRRLRLRRLLL/inventory,LRRRRRLRLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRLLRRR/excluded,LRLLLLRLRLLRRR,blank,excluded,no translated tail,clockwise square,
@@ -20005,7 +20005,7 @@ LLRLLLLLRLRLLL/excluded,LLRLLLLLRLRLLL,blank,excluded,no translated tail,east sq
 LLRRRRRRLRLRRR/inventory,LLRRRRRRLRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRLLL/excluded,LRLLLLLLRLRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLRLRRR/inventory,LRRRRRRRLRLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRLRLLL/inventory,LLLLLLLLRLRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRLRLLL/excluded,LLLLLLLLRLRLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLLRRLRRR/highway,LLLLLLLLRRLRRR,blank,highway,period dx dy,130 1 1,
 LRRRRRRRLLRLLL/inventory,LRRRRRRRLLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLRRR/excluded,LRLLLLLLRRLRRR,blank,excluded,no translated tail,clockwise square,
@@ -20529,7 +20529,7 @@ LLRLLRRLRRLLLL/read_onset,LLRLLRRLRRLLLL,blank,read_onset,equals,55,
 LLRRRLLRLLRRRR/inventory,LLRRRLLRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLRRLLLL/excluded,LRLLLRRLRRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRLLRRRR/inventory,LRRRRLLRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLRRLLLL/inventory,LLLLLRRLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLRRLLLL/excluded,LLLLLRRLRRLLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLRLRLLRRRR/inventory,LLLLLRLRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLRRLLLL/inventory,LRRRRLRLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRLLRRRR/inventory,LRLLLRLRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -20817,7 +20817,7 @@ LLRLLLLRLRLLLL/inventory,LLRLLLLRLRLLLL,blank,inventory,recorded,finite,reviewed
 LLRRRRRLRLRRRR/inventory,LLRRRRRLRLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRLLLL/excluded,LRLLLLLRLRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLRRRR/inventory,LRRRRRRLRLRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRLRLLLL/inventory,LLLLLLLRLRLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRLRLLLL/excluded,LLLLLLLRLRLLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLRRLRRRR/inventory,LLLLLLLRRLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLLRLLLL/inventory,LRRRRRRLLRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLRRRR/excluded,LRLLLLLRRLRRRR,blank,excluded,no translated tail,clockwise square,
@@ -22903,7 +22903,7 @@ LLRLLLLLLLRRRRL/excluded,LLRLLLLLLLRRRRL,blank,excluded,no translated tail,east 
 LLRRRRRRRRLLLLR/inventory,LLRRRRRRRRLLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRRRRL/excluded,LRLLLLLLLLRRRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRLLLLR/inventory,LRRRRRRRRRLLLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLRRRRL/inventory,LLLLLLLLLLRRRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLRRRRL/excluded,LLLLLLLLLLRRRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLLLLRLLLR/inventory,LLLLLLLLLLRLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRRLRRRL/inventory,LRRRRRRRRRLRRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRLLLR/excluded,LRLLLLLLLLRLLLR,blank,excluded,no translated tail,clockwise square,
@@ -24156,7 +24156,7 @@ LLRRRRRRRRRLLLR/inventory,LLRRRRRRRRRLLLR,blank,inventory,recorded,finite,review
 LRLLLLLLLLLRRRL/excluded,LRLLLLLLLLLRRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRRLLLR/inventory,LRRRRRRRRRRLLLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLLLRRRL/highway,LLLLLLLLLLLRRRL,blank,highway,period dx dy,784 2 -2,
-LLLLLLLLLLLRLLR/inventory,LLLLLLLLLLLRLLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLLRLLR/excluded,LLLLLLLLLLLRLLR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRRRRLRRL/inventory,LRRRRRRRRRRLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLRLLR/excluded,LRLLLLLLLLLRLLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRRLRRL/inventory,LLRRRRRRRRRLRRL,blank,inventory,recorded,finite,reviewed searches only
@@ -24795,7 +24795,7 @@ LLRLLLLLLRRLRRL/excluded,LLRLLLLLLRRLRRL,blank,excluded,no translated tail,east 
 LLRRRRRRRLLRLLR/inventory,LLRRRRRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRLRRL/excluded,LRLLLLLLLRRLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLLRLLR/inventory,LRRRRRRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRRLRRL/inventory,LLLLLLLLLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRRLRRL/excluded,LLLLLLLLLRRLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLLLRLRLLR/highway,LLLLLLLLLRLRLLR,blank,highway,period dx dy,268 2 -2,
 LRRRRRRRRLRLRRL/inventory,LRRRRRRRRLRLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLRLLR/excluded,LRLLLLLLLRLRLLR,blank,excluded,no translated tail,clockwise square,
@@ -25731,7 +25731,7 @@ LLRLLLLLRRLLRRL/excluded,LLRLLLLLRRLLRRL,blank,excluded,no translated tail,east 
 LLRRRRRRLLRRLLR/inventory,LLRRRRRRLLRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLLRRL/excluded,LRLLLLLLRRLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLRRLLR/inventory,LRRRRRRRLLRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRLLRRL/inventory,LLLLLLLLRRLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRLLRRL/excluded,LLLLLLLLRRLLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLLRLRRLLR/inventory,LLLLLLLLRLRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRLRLLRRL/inventory,LRRRRRRRLRLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRRLLR/excluded,LRLLLLLLRLRRLLR,blank,excluded,no translated tail,clockwise square,
@@ -26769,7 +26769,7 @@ LLRRLRLLLLLLRLR/inventory,LLRRLRLLLLLLRLR,blank,inventory,recorded,finite,review
 LRLLRLRRRRRRLRL/inventory,LRLLRLRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLLRLR/inventory,LRRRLRLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRLRRRRRRLRL/inventory,LLLLRLRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLLLRLR/inventory,LLLLRRLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLLLRLR/excluded,LLLLRRLLLLLLRLR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRLLRRRRRRLRL/inventory,LRRRLLRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLLRLR/inventory,LRLLRRLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLLRRRRRRLRL/inventory,LLRRLLRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -26821,7 +26821,7 @@ LLRRRLRLLLLLRLR/inventory,LLRRRLRLLLLLRLR,blank,inventory,recorded,finite,review
 LRLLLRLRRRRRLRL/inventory,LRLLLRLRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLLRLR/inventory,LRRRRLRLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRRRRRLRL/inventory,LLLLLRLRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLLLRLR/inventory,LLLLLRRLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLLLRLR/excluded,LLLLLRRLLLLLRLR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRLLRRRRRLRL/inventory,LRRRRLLRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLLLRLR/excluded,LRLLLRRLLLLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRLLRRRRRLRL/inventory,LLRRRLLRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -26945,7 +26945,7 @@ LLRRRRLRLLLLRLR/inventory,LLRRRRLRLLLLRLR,blank,inventory,recorded,finite,review
 LRLLLLRLRRRRLRL/inventory,LRLLLLRLRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLLLRLR/inventory,LRRRRRLRLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRLRRRRLRL/inventory,LLLLLLRLRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLLLRLR/inventory,LLLLLLRRLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLLLRLR/excluded,LLLLLLRRLLLLRLR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRLLRRRRLRL/inventory,LRRRRRLLRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLLRLR/excluded,LRLLLLRRLLLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLLRRRRLRL/inventory,LLRRRRLLRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -27173,7 +27173,7 @@ LLRRRRRLRLLLRLR/inventory,LLRRRRRLRLLLRLR,blank,inventory,recorded,finite,review
 LRLLLLLRLRRRLRL/excluded,LRLLLLLRLRRRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLLLRLR/inventory,LRRRRRRLRLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRLRRRLRL/highway,LLLLLLLRLRRRLRL,blank,highway,period dx dy,352 -2 -2,
-LLLLLLLRRLLLRLR/inventory,LLLLLLLRRLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLLLRLR/excluded,LLLLLLLRRLLLRLR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRLLRRRLRL/inventory,LRRRRRRLLRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLLLRLR/excluded,LRLLLLLRRLLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLLRRRLRL/inventory,LLRRRRRLLRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -27645,7 +27645,7 @@ LLRRRRRRLRLLRLR/inventory,LLRRRRRRLRLLRLR,blank,inventory,recorded,finite,review
 LRLLLLLLRLRRLRL/excluded,LRLLLLLLRLRRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLRLLRLR/inventory,LRRRRRRRLRLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLRLRRLRL/inventory,LLLLLLLLRLRRLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRLLRLR/inventory,LLLLLLLLRRLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRLLRLR/excluded,LLLLLLLLRRLLRLR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRLLRRLRL/inventory,LRRRRRRRLLRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLLRLR/excluded,LRLLLLLLRRLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRLLRRLRL/inventory,LLRRRRRRLLRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -28577,7 +28577,7 @@ LLRRRRRRRLRLRLR/inventory,LLRRRRRRRLRLRLR,blank,inventory,recorded,finite,review
 LRLLLLLLLRLRLRL/excluded,LRLLLLLLLRLRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLRLRLR/inventory,LRRRRRRRRLRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLRLRLRL/inventory,LLLLLLLLLRLRLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRRLRLR/inventory,LLLLLLLLLRRLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRRLRLR/excluded,LLLLLLLLLRRLRLR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRRLLRLRL/inventory,LRRRRRRRRLLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRLRLR/excluded,LRLLLLLLLRRLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRLLRLRL/inventory,LLRRRRRRRLLRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -30481,8 +30481,8 @@ LLRLLLLLLLRLLRL/excluded,LLRLLLLLLLRLLRL,blank,excluded,no translated tail,east 
 LLRRRRRRRRLRRLR/inventory,LLRRRRRRRRLRRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRLLRL/excluded,LRLLLLLLLLRLLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRLRRLR/inventory,LRRRRRRRRRLRRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLRLLRL/inventory,LLLLLLLLLLRLLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLRRRLR/inventory,LLLLLLLLLLRRRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLRLLRL/excluded,LLLLLLLLLLRLLRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
+LLLLLLLLLLRRRLR/excluded,LLLLLLLLLLRRRLR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRRRLLLRL/inventory,LRRRRRRRRRLLLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRRRLR/excluded,LRLLLLLLLLRRRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRLLLRL/inventory,LLRRRRRRRRLLLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -32445,7 +32445,7 @@ LLRLLLLLLRRRRLL/excluded,LLRLLLLLLRRRRLL,blank,excluded,no translated tail,east 
 LLRRRRRRRLLLLRR/inventory,LLRRRRRRRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRRRLL/excluded,LRLLLLLLLRRRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLLLLRR/inventory,LRRRRRRRRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRRRRLL/inventory,LLLLLLLLLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRRRRLL/excluded,LLLLLLLLLRRRRLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLLLRLLLRR/highway,LLLLLLLLLRLLLRR,blank,highway,period dx dy,224 -2 -2,
 LRRRRRRRRLRRRLL/inventory,LRRRRRRRRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLLLRR/excluded,LRLLLLLLLRLLLRR,blank,excluded,no translated tail,clockwise square,
@@ -32614,7 +32614,7 @@ LLRRRRRLLRLLLRR/inventory,LLRRRRRLLRLLLRR,blank,inventory,recorded,finite,review
 LRLLLLLRRLRRRLL/excluded,LRLLLLLRRLRRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRLLLRR/inventory,LRRRRRRLLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRRLRRRLL/highway,LLLLLLLRRLRRRLL,blank,highway,period dx dy,404 2 -2,
-LLLLLLLRLRLLLRR/inventory,LLLLLLLRLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRLRLLLRR/excluded,LLLLLLLRLRLLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRLRLRRRLL/inventory,LRRRRRRLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRLLLRR/excluded,LRLLLLLRLRLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLRLRRRLL/inventory,LLRRRRRLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -32846,7 +32846,7 @@ LLRRLRLLRRLLLRR/inventory,LLRRLRLLRRLLLRR,blank,inventory,recorded,finite,review
 LRLLRLRRLLRRRLL/highway,LRLLRLRRLLRRRLL,blank,highway,period dx dy,152 2 -2,
 LRRRLRLLRRLLLRR/inventory,LRRRLRLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRLRRLLRRRLL/highway,LLLLRLRRLLRRRLL,blank,highway,period dx dy,364 2 -2,
-LLLLRRLLRRLLLRR/inventory,LLLLRRLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLRRLLLRR/excluded,LLLLRRLLRRLLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRLLRRLLRRRLL/inventory,LRRRLLRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLRRLLLRR/inventory,LRLLRRLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLLRRLLRRRLL/inventory,LLRRLLRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -32898,7 +32898,7 @@ LLRRRLRLRRLLLRR/inventory,LLRRRLRLRRLLLRR,blank,inventory,recorded,finite,review
 LRLLLRLRLLRRRLL/inventory,LRLLLRLRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLRRLLLRR/inventory,LRRRRLRLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRLLRRRLL/inventory,LLLLLRLRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLRRLLLRR/inventory,LLLLLRRLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLRRLLLRR/excluded,LLLLLRRLRRLLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRLLRLLRRRLL/inventory,LRRRRLLRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLRRLLLRR/excluded,LRLLLRRLRRLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRLLRLLRRRLL/inventory,LLRRRLLRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -33405,8 +33405,8 @@ LLRLLLLLRRLRRLL/excluded,LLRLLLLLRRLRRLL,blank,excluded,no translated tail,east 
 LLRRRRRRLLRLLRR/inventory,LLRRRRRRLLRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLRRLL/excluded,LRLLLLLLRRLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLRLLRR/inventory,LRRRRRRRLLRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRLRRLL/inventory,LLLLLLLLRRLRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRLRLLRR/inventory,LLLLLLLLRLRLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRLRRLL/excluded,LLLLLLLLRRLRRLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
+LLLLLLLLRLRLLRR/excluded,LLLLLLLLRLRLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRLRLRRLL/inventory,LRRRRRRRLRLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRLLRR/excluded,LRLLLLLLRLRLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRLRLRRLL/inventory,LLRRRRRRLRLRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -33763,7 +33763,7 @@ LLRLRLLLLRRLLRR/inventory,LLRLRLLLLRRLLRR,blank,inventory,recorded,finite,review
 LRLRLRRRRLLRRLL/inventory,LRLRLRRRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLRRLLRR/inventory,LRRLRLLLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRRLLRRLL/highway,LLLRLRRRRLLRRLL,blank,highway,period dx dy,1316 -4 -4,
-LLLRRLLLLRRLLRR/inventory,LLLRRLLLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLRRLLRR/excluded,LLLRRLLLLRRLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRLLRRRRLLRRLL/inventory,LRRLLRRRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLLRRLLRR/inventory,LRLRRLLLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRLLRRRRLLRRLL/highway,LLRLLRRRRLLRRLL,blank,highway,period dx dy,18 -1 -1,
@@ -33799,7 +33799,7 @@ LLRRLRLLLRRLLRR/read_onset,LLRRLRLLLRRLLRR,blank,read_onset,equals,337,
 LRLLRLRRRLLRRLL/inventory,LRLLRLRRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLRRLLRR/inventory,LRRRLRLLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRLRRRLLRRLL/inventory,LLLLRLRRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLRRLLRR/inventory,LLLLRRLLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLRRLLRR/excluded,LLLLRRLLLRRLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRLLRRRLLRRLL/inventory,LRRRLLRRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLRRLLRR/inventory,LRLLRRLLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLLRRRLLRRLL/inventory,LLRRLLRRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -33859,7 +33859,7 @@ LLRRRLRLLRRLLRR/read_onset,LLRRRLRLLRRLLRR,blank,read_onset,equals,741,
 LRLLLRLRRLLRRLL/excluded,LRLLLRLRRLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLRLLRRLLRR/inventory,LRRRRLRLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRRLLRRLL/inventory,LLLLLRLRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLRRLLRR/inventory,LLLLLRRLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLRRLLRR/excluded,LLLLLRRLLRRLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRLLRRLLRRLL/inventory,LRRRRLLRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLRRLLRR/excluded,LRLLLRRLLRRLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRLLRRLLRRLL/inventory,LLRRRLLRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -33898,7 +33898,7 @@ LLRLLLLRRLLRRLL/excluded,LLRLLLLRRLLRRLL,blank,excluded,no translated tail,east 
 LLRRRRRLLRRLLRR/inventory,LLRRRRRLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLLRRLL/excluded,LRLLLLLRRLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRRLLRR/inventory,LRRRRRRLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLLRRLL/inventory,LLLLLLLRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLLRRLL/excluded,LLLLLLLRRLLRRLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLRLRRLLRR/highway,LLLLLLLRLRRLLRR,blank,highway,period dx dy,272 -2 2,
 LLLLLLLRLRRLLRR/least_period,LLLLLLLRLRRLLRR,blank,least_period,equals,272,
 LLLLLLLRLRRLLRR/path_onset,LLLLLLLRLRRLLRR,blank,path_onset,equals,290526,
@@ -33983,7 +33983,7 @@ LLRRRRLRLRRLLRR/inventory,LLRRRRLRLRRLLRR,blank,inventory,recorded,finite,review
 LRLLLLRLRLLRRLL/excluded,LRLLLLRLRLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLRLRRLLRR/inventory,LRRRRRLRLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRLRLLRRLL/inventory,LLLLLLRLRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLRRLLRR/inventory,LLLLLLRRLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLRRLLRR/excluded,LLLLLLRRLRRLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRLLRLLRRLL/inventory,LRRRRRLLRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLRRLLRR/excluded,LRLLLLRRLRRLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLLRLLRRLL/inventory,LLRRRRLLRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -35061,7 +35061,7 @@ LLRRRRRRRLLRLRR/inventory,LLRRRRRRRLLRLRR,blank,inventory,recorded,finite,review
 LRLLLLLLLRRLRLL/excluded,LRLLLLLLLRRLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLLRLRR/inventory,LRRRRRRRRLLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLRRLRLL/excluded,LLLLLLLLLRRLRLL,blank,excluded,no translated tail,widening strip,
-LLLLLLLLLRLRLRR/inventory,LLLLLLLLLRLRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRLRLRR/excluded,LLLLLLLLLRLRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRRLRLRLL/inventory,LRRRRRRRRLRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLRLRR/excluded,LRLLLLLLLRLRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRLRLRLL/inventory,LLRRRRRRRLRLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -35727,7 +35727,7 @@ LLRLRLLLLLRRLRR/inventory,LLRLRLLLLLRRLRR,blank,inventory,recorded,finite,review
 LRLRLRRRRRLLRLL/inventory,LRLRLRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLRRLRR/inventory,LRRLRLLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRRRLLRLL/inventory,LLLRLRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLRRLRR/inventory,LLLRRLLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLRRLRR/excluded,LLLRRLLLLLRRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRLLRRRRRLLRLL/inventory,LRRLLRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLLLRRLRR/inventory,LRLRRLLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRLLRRRRRLLRLL/highway,LLRLLRRRRRLLRLL,blank,highway,period dx dy,18 -1 -1,
@@ -35759,7 +35759,7 @@ LLRRLRLLLLRRLRR/inventory,LLRRLRLLLLRRLRR,blank,inventory,recorded,finite,review
 LRLLRLRRRRLLRLL/inventory,LRLLRLRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLRRLRR/inventory,LRRRLRLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRLRRRRLLRLL/inventory,LLLLRLRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLRRLRR/inventory,LLLLRRLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLRRLRR/excluded,LLLLRRLLLLRRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRLLRRRRLLRLL/inventory,LRRRLLRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLRRLRR/inventory,LRLLRRLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLLRRRRLLRLL/inventory,LLRRLLRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -35815,7 +35815,7 @@ LLRRRLRLLLRRLRR/inventory,LLRRRLRLLLRRLRR,blank,inventory,recorded,finite,review
 LRLLLRLRRRLLRLL/inventory,LRLLLRLRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLRRLRR/inventory,LRRRRLRLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRRRLLRLL/inventory,LLLLLRLRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLRRLRR/inventory,LLLLLRRLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLRRLRR/excluded,LLLLLRRLLLRRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRLLRRRLLRLL/inventory,LRRRRLLRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLRRLRR/excluded,LRLLLRRLLLRRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRLLRRRLLRLL/inventory,LLRRRLLRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -35939,7 +35939,7 @@ LLRRRRLRLLRRLRR/inventory,LLRRRRLRLLRRLRR,blank,inventory,recorded,finite,review
 LRLLLLRLRRLLRLL/excluded,LRLLLLRLRRLLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLRLLRRLRR/inventory,LRRRRRLRLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRLRRLLRLL/inventory,LLLLLLRLRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLRRLRR/inventory,LLLLLLRRLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLRRLRR/excluded,LLLLLLRRLLRRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRLLRRLLRLL/inventory,LRRRRRLLRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLRRLRR/excluded,LRLLLLRRLLRRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLLRRLLRLL/inventory,LLRRRRLLRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -36167,7 +36167,7 @@ LLRRRRRLRLRRLRR/inventory,LLRRRRRLRLRRLRR,blank,inventory,recorded,finite,review
 LRLLLLLRLRLLRLL/excluded,LRLLLLLRLRLLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLRRLRR/inventory,LRRRRRRLRLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRLRLLRLL/highway,LLLLLLLRLRLLRLL,blank,highway,period dx dy,448 -2 -2,
-LLLLLLLRRLRRLRR/inventory,LLLLLLLRRLRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLRRLRR/excluded,LLLLLLLRRLRRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRLLRLLRLL/inventory,LRRRRRRLLRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLRRLRR/excluded,LRLLLLLRRLRRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLLRLLRLL/inventory,LLRRRRRLLRLLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -37266,7 +37266,7 @@ LLRLLLLLRRRRLLL/excluded,LLRLLLLLRRRRLLL,blank,excluded,no translated tail,east 
 LLRRRRRRLLLLRRR/inventory,LLRRRRRRLLLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRRRLLL/excluded,LRLLLLLLRRRRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLLLRRR/inventory,LRRRRRRRLLLLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRRRLLL/inventory,LLLLLLLLRRRRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRRRLLL/excluded,LLLLLLLLRRRRLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLLRLLLRRR/inventory,LLLLLLLLRLLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRLRRRLLL/inventory,LRRRRRRRLRRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLLLRRR/excluded,LRLLLLLLRLLLRRR,blank,excluded,no translated tail,clockwise square,
@@ -37750,7 +37750,7 @@ LLRLLLLRRLRRLLL/excluded,LLRLLLLRRLRRLLL,blank,excluded,no translated tail,east 
 LLRRRRRLLRLLRRR/inventory,LLRRRRRLLRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLRRLLL/excluded,LRLLLLLRRLRRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRLLRRR/inventory,LRRRRRRLLRLLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLRRLLL/inventory,LLLLLLLRRLRRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLRRLLL/excluded,LLLLLLLRRLRRLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLRLRLLRRR/highway,LLLLLLLRLRLLRRR,blank,highway,period dx dy,576 4 4,
 LRRRRRRLRLRRLLL/inventory,LRRRRRRLRLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRLLRRR/excluded,LRLLLLLRLRLLRRR,blank,excluded,no translated tail,clockwise square,
@@ -37982,7 +37982,7 @@ LLRLLLRRLLRRLLL/inventory,LLRLLLRRLLRRLLL,blank,inventory,recorded,finite,review
 LLRRRRLLRRLLRRR/inventory,LLRRRRLLRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLRRLLL/excluded,LRLLLLRRLLRRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRRLLRRR/inventory,LRRRRRLLRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLRRLLL/inventory,LLLLLLRRLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLRRLLL/excluded,LLLLLLRRLLRRLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLRLRRLLRRR/inventory,LLLLLLRLRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLRRLLL/inventory,LRRRRRLRLLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRRLLRRR/inventory,LRLLLLRLRRLLRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -38235,7 +38235,7 @@ LLLLLLLLLLRRLLL/seeded_radius_order,LLLLLLLLLLRRLLL,"any valid finite seed, any 
 LLLLLLLLLLRRLLL/seeded_recurring_site,LLLLLLLLLLRRLLL,"any valid finite seed, any pose",seeded_recurring_site,some fixed site is visited arbitrarily late,exists,
 LLLLLLLLLLRRLLL/seeded_deep_reads,LLLLLLLLLLRRLLL,"any valid finite seed, any pose",seeded_deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLLRRLLL/seeded_excluded,LLLLLLLLLLRRLLL,"any valid finite seed, any pose",seeded_excluded,no translated tail,logarithmic radius for finite seeds (Lean),
-LLLLLLLLLLRLRRR/inventory,LLLLLLLLLLRLRRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLRLRRR/excluded,LLLLLLLLLLRLRRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRRRLRLLL/inventory,LRRRRRRRRRLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRLRRR/excluded,LRLLLLLLLLRLRRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRLRLLL/inventory,LLRRRRRRRRLRLLL,blank,inventory,recorded,finite,reviewed searches only
@@ -39692,7 +39692,7 @@ LLRLLLLRRRRLLLL/excluded,LLRLLLLRRRRLLLL,blank,excluded,no translated tail,east 
 LLRRRRRLLLLRRRR/inventory,LLRRRRRLLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRRRLLLL/excluded,LRLLLLLRRRRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLLLRRRR/inventory,LRRRRRRLLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRRRLLLL/inventory,LLLLLLLRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRRRLLLL/excluded,LLLLLLLRRRRLLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLRLLLRRRR/inventory,LLLLLLLRLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRRRLLLL/inventory,LRRRRRRLRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLLLRRRR/inventory,LRLLLLLRLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -39936,7 +39936,7 @@ LLRLLLRRLRRLLLL/inventory,LLRLLLRRLRRLLLL,blank,inventory,recorded,finite,review
 LLRRRRLLRLLRRRR/inventory,LLRRRRLLRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLRRLLLL/excluded,LRLLLLRRLRRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRLLRRRR/inventory,LRRRRRLLRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLRRLLLL/inventory,LLLLLLRRLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLRRLLLL/excluded,LLLLLLRRLRRLLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLRLRLLRRRR/inventory,LLLLLLRLRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLRRLLLL/inventory,LRRRRRLRLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRLLRRRR/excluded,LRLLLLRLRLLRRRR,blank,excluded,no translated tail,clockwise square,
@@ -40056,7 +40056,7 @@ LLRLLRRLLRRLLLL/read_onset,LLRLLRRLLRRLLLL,blank,read_onset,equals,55,
 LLRRRLLRRLLRRRR/inventory,LLRRRLLRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLRRLLLL/excluded,LRLLLRRLLRRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRLLRRRR/inventory,LRRRRLLRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLRRLLLL/inventory,LLLLLRRLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLRRLLLL/excluded,LLLLLRRLLRRLLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLRLRRLLRRRR/highway,LLLLLRLRRLLRRRR,blank,highway,period dx dy,86 1 -1,
 LRRRRLRLLRRLLLL/inventory,LRRRRLRLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRLLRRRR/inventory,LRLLLRLRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -40522,7 +40522,7 @@ LLRLLLLLRLRLLLL/excluded,LLRLLLLLRLRLLLL,blank,excluded,no translated tail,east 
 LLRRRRRRLRLRRRR/inventory,LLRRRRRRLRLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRLLLL/excluded,LRLLLLLLRLRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLRLRRRR/inventory,LRRRRRRRLRLRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRLRLLLL/inventory,LLLLLLLLRLRLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRLRLLLL/excluded,LLLLLLLLRLRLLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLLRRLRRRR/inventory,LLLLLLLLRRLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRLLRLLLL/inventory,LRRRRRRRLLRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLRRRR/excluded,LRLLLLLLRRLRRRR,blank,excluded,no translated tail,clockwise square,
@@ -41030,7 +41030,7 @@ LLRLLRRLRRLLLLL/read_onset,LLRLLRRLRRLLLLL,blank,read_onset,equals,55,
 LLRRRLLRLLRRRRR/inventory,LLRRRLLRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLRRLLLLL/excluded,LRLLLRRLRRLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRLLRRRRR/inventory,LRRRRLLRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLRRLLLLL/inventory,LLLLLRRLRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLRRLLLLL/excluded,LLLLLRRLRRLLLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLRLRLLRRRRR/inventory,LLLLLRLRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLRRLLLLL/inventory,LRRRRLRLRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRLLRRRRR/inventory,LRLLLRLRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -41082,7 +41082,7 @@ LLRLRRLLRRLLLLL/inventory,LLRLRRLLRRLLLLL,blank,inventory,recorded,finite,review
 LLRRLLRRLLRRRRR/inventory,LLRRLLRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLRRLLLLL/inventory,LRLLRRLLRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRLLRRRRR/inventory,LRRRLLRRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLRRLLLLL/inventory,LLLLRRLLRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLRRLLLLL/excluded,LLLLRRLLRRLLLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLRLRRLLRRRRR/highway,LLLLRLRRLLRRRRR,blank,highway,period dx dy,1316 4 4,
 LRRRLRLLRRLLLLL/inventory,LRRRLRLLRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRLLRRRRR/highway,LRLLRLRRLLRRRRR,blank,highway,period dx dy,152 2 2,
@@ -41310,7 +41310,7 @@ LLRLLLLRLRLLLLL/inventory,LLRLLLLRLRLLLLL,blank,inventory,recorded,finite,review
 LLRRRRRLRLRRRRR/inventory,LLRRRRRLRLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRLLLLL/excluded,LRLLLLLRLRLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLRRRRR/inventory,LRRRRRRLRLRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRLRLLLLL/inventory,LLLLLLLRLRLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRLRLLLLL/excluded,LLLLLLLRLRLLLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLRRLRRRRR/highway,LLLLLLLRRLRRRRR,blank,highway,period dx dy,388 -2 2,
 LRRRRRRLLRLLLLL/inventory,LRRRRRRLLRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLRRRRR/excluded,LRLLLLLRRLRRRRR,blank,excluded,no translated tail,clockwise square,
@@ -46184,7 +46184,7 @@ LLRLLLLLLLRLRRRL/excluded,LLRLLLLLLLRLRRRL,blank,excluded,no translated tail,eas
 LLRRRRRRRRLRLLLR/inventory,LLRRRRRRRRLRLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRLRRRL/excluded,LRLLLLLLLLRLRRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRLRLLLR/inventory,LRRRRRRRRRLRLLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLRLRRRL/inventory,LLLLLLLLLLRLRRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLRLRRRL/excluded,LLLLLLLLLLRLRRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLLLLRRLLLR/inventory,LLLLLLLLLLRRLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRRLLRRRL/inventory,LRRRRRRRRRLLRRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRRLLLR/excluded,LRLLLLLLLLRRLLLR,blank,excluded,no translated tail,clockwise square,
@@ -48405,7 +48405,7 @@ LLRLLLLRRLRRLRRL/excluded,LLRLLLLRRLRRLRRL,blank,excluded,no translated tail,eas
 LLRRRRRLLRLLRLLR/inventory,LLRRRRRLLRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLRRLRRL/excluded,LRLLLLLRRLRRLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRLLRLLR/inventory,LRRRRRRLLRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLRRLRRL/inventory,LLLLLLLRRLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLRRLRRL/excluded,LLLLLLLRRLRRLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLRLRLLRLLR/inventory,LLLLLLLRLRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRLRRLRRL/inventory,LRRRRRRLRLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRLLRLLR/excluded,LRLLLLLRLRLLRLLR,blank,excluded,no translated tail,clockwise square,
@@ -48665,7 +48665,7 @@ LLRLLLRRLLRRLRRL/inventory,LLRLLLRRLLRRLRRL,blank,inventory,recorded,finite,revi
 LLRRRRLLRRLLRLLR/inventory,LLRRRRLLRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLRRLRRL/excluded,LRLLLLRRLLRRLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRRLLRLLR/inventory,LRRRRRLLRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLRRLRRL/inventory,LLLLLLRRLLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLRRLRRL/excluded,LLLLLLRRLLRRLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLRLRRLLRLLR/inventory,LLLLLLRLRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLRRLRRL/inventory,LRRRRRLRLLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRRLLRLLR/excluded,LRLLLLRLRRLLRLLR,blank,excluded,no translated tail,clockwise square,
@@ -48793,7 +48793,7 @@ LLRLLRRLLLRRLRRL/read_onset,LLRLLRRLLLRRLRRL,blank,read_onset,equals,55,
 LLRRRLLRRRLLRLLR/inventory,LLRRRLLRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLRRLRRL/excluded,LRLLLRRLLLRRLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRLLRLLR/inventory,LRRRRLLRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLRRLRRL/inventory,LLLLLRRLLLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLRRLRRL/excluded,LLLLLRRLLLRRLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLRLRRRLLRLLR/inventory,LLLLLRLRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLRRLRRL/inventory,LRRRRLRLLLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRLLRLLR/inventory,LRLLLRLRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -48849,7 +48849,7 @@ LLRLRRLLLLRRLRRL/highway,LLRLRRLLLLRRLRRL,blank,highway,period dx dy,232 -2 2,
 LLRRLLRRRRLLRLLR/inventory,LLRRLLRRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLRRLRRL/inventory,LRLLRRLLLLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRLLRLLR/inventory,LRRRLLRRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLRRLRRL/inventory,LLLLRRLLLLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLRRLRRL/excluded,LLLLRRLLLLRRLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLRLRRRRLLRLLR/inventory,LLLLRLRRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLRRLRRL/inventory,LRRRLRLLLLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRLLRLLR/inventory,LRLLRLRRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -48885,7 +48885,7 @@ LLRLLRRRRRLLRLLR/pose_onset,LLRLLRRRRRLLRLLR,blank,pose_onset,equals,39,
 LLRLLRRRRRLLRLLR/read_onset,LLRLLRRRRRLLRLLR,blank,read_onset,equals,55,
 LRLRRLLLLLRRLRRL/inventory,LRLRRLLLLLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRLLRLLR/inventory,LRRLLRRRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLRRLRRL/inventory,LLLRRLLLLLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLRRLRRL/excluded,LLLRRLLLLLRRLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLRLRRRRRLLRLLR/inventory,LLLRLRRRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLRRLRRL/inventory,LRRLRLLLLLRRLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRLLRLLR/inventory,LRLRLRRRRRLLRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -49610,7 +49610,7 @@ LLRLLLLLLRLRLRRL/excluded,LLRLLLLLLRLRLRRL,blank,excluded,no translated tail,eas
 LLRRRRRRRLRLRLLR/inventory,LLRRRRRRRLRLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLRLRRL/excluded,LRLLLLLLLRLRLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLRLRLLR/inventory,LRRRRRRRRLRLRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRLRLRRL/inventory,LLLLLLLLLRLRLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRLRLRRL/excluded,LLLLLLLLLRLRLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLLLRRLRLLR/inventory,LLLLLLLLLRRLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRLLRLRRL/inventory,LRRRRRRRRLLRLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRLRLLR/excluded,LRLLLLLLLRRLRLLR,blank,excluded,no translated tail,clockwise square,
@@ -50726,7 +50726,7 @@ LLRLLLRRLRRLLRRL/inventory,LLRLLLRRLRRLLRRL,blank,inventory,recorded,finite,revi
 LLRRRRLLRLLRRLLR/inventory,LLRRRRLLRLLRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLRRLLRRL/excluded,LRLLLLRRLRRLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRLLRRLLR/inventory,LRRRRRLLRLLRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLRRLLRRL/inventory,LLLLLLRRLRRLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLRRLLRRL/excluded,LLLLLLRRLRRLLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLRLRLLRRLLR/inventory,LLLLLLRLRLLRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLRRLLRRL/inventory,LRRRRRLRLRRLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRLLRRLLR/excluded,LRLLLLRLRLLRRLLR,blank,excluded,no translated tail,clockwise square,
@@ -50918,7 +50918,7 @@ LRLLRRLLLRRLLRRL/path_onset,LRLLRRLLLRRLLRRL,blank,path_onset,equals,2158971724,
 LRLLRRLLLRRLLRRL/pose_onset,LRLLRRLLLRRLLRRL,blank,pose_onset,equals,2158971725,
 LRLLRRLLLRRLLRRL/read_onset,LRLLRRLLLRRLLRRL,blank,read_onset,equals,2158971729,
 LRRRLLRRRLLRRLLR/inventory,LRRRLLRRRLLRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLRRLLRRL/inventory,LLLLRRLLLRRLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLRRLLRRL/excluded,LLLLRRLLLRRLLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLRLRRRLLRRLLR/inventory,LLLLRLRRRLLRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLRRLLRRL/inventory,LRRRLRLLLRRLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRLLRRLLR/inventory,LRLLRLRRRLLRRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -51338,7 +51338,7 @@ LLRLLLLLRLRLLRRL/excluded,LLRLLLLLRLRLLRRL,blank,excluded,no translated tail,eas
 LLRRRRRRLRLRRLLR/inventory,LLRRRRRRLRLRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRLLRRL/excluded,LRLLLLLLRLRLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLRLRRLLR/inventory,LRRRRRRRLRLRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRLRLLRRL/inventory,LLLLLLLLRLRLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRLRLLRRL/excluded,LLLLLLLLRLRLLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLLRRLRRLLR/highway,LLLLLLLLRRLRRLLR,blank,highway,period dx dy,202 -1 -1,
 LRRRRRRRLLRLLRRL/inventory,LRRRRRRRLLRLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLRRLLR/excluded,LRLLLLLLRRLRRLLR,blank,excluded,no translated tail,clockwise square,
@@ -51902,7 +51902,7 @@ LLRLLRRLRRLLLRRL/read_onset,LLRLLRRLRRLLLRRL,blank,read_onset,equals,55,
 LLRRRLLRLLRRRLLR/inventory,LLRRRLLRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLRRLLLRRL/excluded,LRLLLRRLRRLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRLLRRRLLR/inventory,LRRRRLLRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLRRLLLRRL/inventory,LLLLLRRLRRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLRRLLLRRL/excluded,LLLLLRRLRRLLLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLRLRLLRRRLLR/inventory,LLLLLRLRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLRRLLLRRL/inventory,LRRRRLRLRRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRLLRRRLLR/inventory,LRLLLRLRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -51958,7 +51958,7 @@ LLRLRRLLRRLLLRRL/inventory,LLRLRRLLRRLLLRRL,blank,inventory,recorded,finite,revi
 LLRRLLRRLLRRRLLR/inventory,LLRRLLRRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLRRLLLRRL/inventory,LRLLRRLLRRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRLLRRRLLR/inventory,LRRRLLRRLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLRRLLLRRL/inventory,LLLLRRLLRRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLRRLLLRRL/excluded,LLLLRRLLRRLLLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLRLRRLLRRRLLR/highway,LLLLRLRRLLRRRLLR,blank,highway,period dx dy,196 2 -2,
 LRRRLRLLRRLLLRRL/inventory,LRRRLRLLRRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRLLRRRLLR/highway,LRLLRLRRLLRRRLLR,blank,highway,period dx dy,152 -2 2,
@@ -52202,7 +52202,7 @@ LLRLLLLRLRLLLRRL/inventory,LLRLLLLRLRLLLRRL,blank,inventory,recorded,finite,revi
 LLRRRRRLRLRRRLLR/inventory,LLRRRRRLRLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRLLLRRL/excluded,LRLLLLLRLRLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLRRRLLR/inventory,LRRRRRRLRLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRLRLLLRRL/inventory,LLLLLLLRLRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRLRLLLRRL/excluded,LLLLLLLRLRLLLRRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLRRLRRRLLR/inventory,LLLLLLLRRLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLLRLLLRRL/inventory,LRRRRRRLLRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLRRRLLR/excluded,LRLLLLLRRLRRRLLR,blank,excluded,no translated tail,clockwise square,
@@ -53156,7 +53156,7 @@ LLRRLRLLLLLLLRLR/inventory,LLRRLRLLLLLLLRLR,blank,inventory,recorded,finite,revi
 LRLLRLRRRRRRRLRL/inventory,LRLLRLRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLLLRLR/inventory,LRRRLRLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRLRRRRRRRLRL/inventory,LLLLRLRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLLLLRLR/inventory,LLLLRRLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLLLLRLR/excluded,LLLLRRLLLLLLLRLR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRLLRRRRRRRLRL/inventory,LRRRLLRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLLLRLR/inventory,LRLLRRLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLLRRRRRRRLRL/inventory,LLRRLLRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -53216,7 +53216,7 @@ LLRRRLRLLLLLLRLR/inventory,LLRRRLRLLLLLLRLR,blank,inventory,recorded,finite,revi
 LRLLLRLRRRRRRLRL/inventory,LRLLLRLRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLLLRLR/inventory,LRRRRLRLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRRRRRRLRL/inventory,LLLLLRLRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLLLLRLR/inventory,LLLLLRRLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLLLLRLR/excluded,LLLLLRRLLLLLLRLR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRLLRRRRRRLRL/inventory,LRRRRLLRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLLLLRLR/excluded,LRLLLRRLLLLLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRLLRRRRRRLRL/inventory,LLRRRLLRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -53340,7 +53340,7 @@ LLRRRRLRLLLLLRLR/inventory,LLRRRRLRLLLLLRLR,blank,inventory,recorded,finite,revi
 LRLLLLRLRRRRRLRL/inventory,LRLLLLRLRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLLLLRLR/inventory,LRRRRRLRLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRLRRRRRLRL/inventory,LLLLLLRLRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLLLLRLR/inventory,LLLLLLRRLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLLLLRLR/excluded,LLLLLLRRLLLLLRLR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRLLRRRRRLRL/inventory,LRRRRRLLRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLLLRLR/excluded,LRLLLLRRLLLLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLLRRRRRLRL/inventory,LLRRRRLLRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -53588,7 +53588,7 @@ LLRRRRRLRLLLLRLR/inventory,LLRRRRRLRLLLLRLR,blank,inventory,recorded,finite,revi
 LRLLLLLRLRRRRLRL/excluded,LRLLLLLRLRRRRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLLLLRLR/inventory,LRRRRRRLRLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRLRRRRLRL/inventory,LLLLLLLRLRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLLLLRLR/inventory,LLLLLLLRRLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLLLLRLR/excluded,LLLLLLLRRLLLLRLR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRLLRRRRLRL/inventory,LRRRRRRLLRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLLLLRLR/excluded,LRLLLLLRRLLLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLLRRRRLRL/inventory,LLRRRRRLLRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -54100,7 +54100,7 @@ LLRRRRRRLRLLLRLR/inventory,LLRRRRRRLRLLLRLR,blank,inventory,recorded,finite,revi
 LRLLLLLLRLRRRLRL/excluded,LRLLLLLLRLRRRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLRLLLRLR/inventory,LRRRRRRRLRLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLRLRRRLRL/highway,LLLLLLLLRLRRRLRL,blank,highway,period dx dy,380 2 2,
-LLLLLLLLRRLLLRLR/inventory,LLLLLLLLRRLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRLLLRLR/excluded,LLLLLLLLRRLLLRLR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRLLRRRLRL/inventory,LRRRRRRRLLRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLLLRLR/excluded,LRLLLLLLRRLLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRLLRRRLRL/inventory,LLRRRRRRLLRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -54443,7 +54443,7 @@ LLRLLLLLLLRRRLRL/excluded,LLRLLLLLLLRRRLRL,blank,excluded,no translated tail,eas
 LLRRRRRRRRLLLRLR/inventory,LLRRRRRRRRLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRRRLRL/excluded,LRLLLLLLLLRRRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRLLLRLR/inventory,LRRRRRRRRRLLLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLRRRLRL/inventory,LLLLLLLLLLRRRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLRRRLRL/excluded,LLLLLLLLLLRRRLRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLLLLRLLRLR/inventory,LLLLLLLLLLRLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRRLRRLRL/inventory,LRRRRRRRRRLRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRLLRLR/excluded,LRLLLLLLLLRLLRLR,blank,excluded,no translated tail,clockwise square,
@@ -55128,7 +55128,7 @@ LLRRRRRRRLRLLRLR/inventory,LLRRRRRRRLRLLRLR,blank,inventory,recorded,finite,revi
 LRLLLLLLLRLRRLRL/excluded,LRLLLLLLLRLRRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLRLLRLR/inventory,LRRRRRRRRLRLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLRLRRLRL/inventory,LLLLLLLLLRLRRLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRRLLRLR/inventory,LLLLLLLLLRRLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRRLLRLR/excluded,LLLLLLLLLRRLLRLR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRRLLRRLRL/inventory,LRRRRRRRRLLRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRLLRLR/excluded,LRLLLLLLLRRLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRLLRRLRL/inventory,LLRRRRRRRLLRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -56539,7 +56539,7 @@ LLRLLLLLLRRLRLRL/excluded,LLRLLLLLLRRLRLRL,blank,excluded,no translated tail,eas
 LLRRRRRRRLLRLRLR/inventory,LLRRRRRRRLLRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRLRLRL/excluded,LRLLLLLLLRRLRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLLRLRLR/inventory,LRRRRRRRRLLRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRRLRLRL/inventory,LLLLLLLLLRRLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRRLRLRL/excluded,LLLLLLLLLRRLRLRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLLLRLRLRLR/inventory,LLLLLLLLLRLRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRLRLRLRL/inventory,LRRRRRRRRLRLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLRLRLR/excluded,LRLLLLLLLRLRLRLR,blank,excluded,no translated tail,clockwise square,
@@ -57192,7 +57192,7 @@ LLRRRRRRRRLRLRLR/inventory,LLRRRRRRRRLRLRLR,blank,inventory,recorded,finite,revi
 LRLLLLLLLLRLRLRL/excluded,LRLLLLLLLLRLRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRLRLRLR/inventory,LRRRRRRRRRLRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLLRLRLRL/inventory,LLLLLLLLLLRLRLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLRRLRLR/inventory,LLLLLLLLLLRRLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLRRLRLR/excluded,LLLLLLLLLLRRLRLR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRRRLLRLRL/inventory,LRRRRRRRRRLLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRRLRLR/excluded,LRLLLLLLLLRRLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRLLRLRL/inventory,LLRRRRRRRRLLRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -57523,7 +57523,7 @@ LLRLLLLLRRLLRLRL/excluded,LLRLLLLLRRLLRLRL,blank,excluded,no translated tail,eas
 LLRRRRRRLLRRLRLR/inventory,LLRRRRRRLLRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLLRLRL/excluded,LRLLLLLLRRLLRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLRRLRLR/inventory,LRRRRRRRLLRRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRLLRLRL/inventory,LLLLLLLLRRLLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRLLRLRL/excluded,LLLLLLLLRRLLRLRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLLRLRRLRLR/highway,LLLLLLLLRLRRLRLR,blank,highway,period dx dy,460 2 2,
 LLLLLLLLRLRRLRLR/least_period,LLLLLLLLRLRRLRLR,blank,least_period,equals,460,
 LLLLLLLLRLRRLRLR/path_onset,LLLLLLLLRLRRLRLR,blank,path_onset,equals,101217737,
@@ -58063,7 +58063,7 @@ LLRLLLLRRLLLRLRL/excluded,LLRLLLLRRLLLRLRL,blank,excluded,no translated tail,eas
 LLRRRRRLLRRRLRLR/inventory,LLRRRRRLLRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLLLRLRL/excluded,LRLLLLLRRLLLRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRRRLRLR/inventory,LRRRRRRLLRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLLLRLRL/inventory,LLLLLLLRRLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLLLRLRL/excluded,LLLLLLLRRLLLRLRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLRLRRRLRLR/inventory,LLLLLLLRLRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRLLLRLRL/inventory,LRRRRRRLRLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRRRLRLR/excluded,LRLLLLLRLRRRLRLR,blank,excluded,no translated tail,clockwise square,
@@ -58299,7 +58299,7 @@ LLRLLLRRLLLLRLRL/inventory,LLRLLLRRLLLLRLRL,blank,inventory,recorded,finite,revi
 LLRRRRLLRRRRLRLR/inventory,LLRRRRLLRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLLRLRL/excluded,LRLLLLRRLLLLRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRRRRLRLR/inventory,LRRRRRLLRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLLLRLRL/inventory,LLLLLLRRLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLLLRLRL/excluded,LLLLLLRRLLLLRLRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLRLRRRRLRLR/inventory,LLLLLLRLRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLLLRLRL/inventory,LRRRRRLRLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRRRRLRLR/excluded,LRLLLLRLRRRRLRLR,blank,excluded,no translated tail,clockwise square,
@@ -58423,7 +58423,7 @@ LLRLLRRLLLLLRLRL/read_onset,LLRLLRRLLLLLRLRL,blank,read_onset,equals,55,
 LLRRRLLRRRRRLRLR/inventory,LLRRRLLRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLLLRLRL/excluded,LRLLLRRLLLLLRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRRRLRLR/inventory,LRRRRLLRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLLLRLRL/inventory,LLLLLRRLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLLLRLRL/excluded,LLLLLRRLLLLLRLRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLRLRRRRRLRLR/inventory,LLLLLRLRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLLRLRL/inventory,LRRRRLRLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRRRLRLR/inventory,LRLLLRLRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
@@ -58483,7 +58483,7 @@ LLRLRRLLLLLLRLRL/excluded,LLRLRRLLLLLLRLRL,blank,excluded,no translated tail,exp
 LLRRLLRRRRRRLRLR/inventory,LLRRLLRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLLRLRL/inventory,LRLLRRLLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRRRLRLR/inventory,LRRRLLRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLLLRLRL/inventory,LLLLRRLLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLLLRLRL/excluded,LLLLRRLLLLLLRLRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLRLRRRRRRLRLR/inventory,LLLLRLRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLLRLRL/inventory,LRRRLRLLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRRRLRLR/inventory,LRLLRLRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
@@ -61228,8 +61228,8 @@ LLRLLLLLLLLRLLRL/excluded,LLRLLLLLLLLRLLRL,blank,excluded,no translated tail,eas
 LLRRRRRRRRRLRRLR/inventory,LLRRRRRRRRRLRRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLRLLRL/excluded,LRLLLLLLLLLRLLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRRLRRLR/inventory,LRRRRRRRRRRLRRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLLRLLRL/inventory,LLLLLLLLLLLRLLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLLRRRLR/inventory,LLLLLLLLLLLRRRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLLRLLRL/excluded,LLLLLLLLLLLRLLRL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
+LLLLLLLLLLLRRRLR/excluded,LLLLLLLLLLLRRRLR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRRRRLLLRL/inventory,LRRRRRRRRRRLLLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLRRRLR/excluded,LRLLLLLLLLLRRRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRRLLLRL/inventory,LLRRRRRRRRRLLLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -64833,7 +64833,7 @@ LLRRRRRLLRLLLLRR/inventory,LLRRRRRLLRLLLLRR,blank,inventory,recorded,finite,revi
 LRLLLLLRRLRRRRLL/excluded,LRLLLLLRRLRRRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRLLLLRR/inventory,LRRRRRRLLRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRRLRRRRLL/inventory,LLLLLLLRRLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRLRLLLLRR/inventory,LLLLLLLRLRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRLRLLLLRR/excluded,LLLLLLLRLRLLLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRLRLRRRRLL/inventory,LRRRRRRLRLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRLLLLRR/excluded,LRLLLLLRLRLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLRLRRRRLL/inventory,LLRRRRRLRLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -65149,7 +65149,7 @@ LLRRRLRLRRLLLLRR/highway,LLRRRLRLRRLLLLRR,blank,highway,period dx dy,258 -5 -5,
 LRLLLRLRLLRRRRLL/inventory,LRLLLRLRLLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLRRLLLLRR/inventory,LRRRRLRLRRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRLLRRRRLL/inventory,LLLLLRLRLLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLRRLLLLRR/inventory,LLLLLRRLRRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLRRLLLLRR/excluded,LLLLLRRLRRLLLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRLLRLLRRRRLL/inventory,LRRRRLLRLLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLRRLLLLRR/excluded,LRLLLRRLRRLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRLLRLLRRRRLL/inventory,LLRRRLLRLLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -65697,7 +65697,7 @@ LLRRRRRRLLRLLLRR/inventory,LLRRRRRRLLRLLLRR,blank,inventory,recorded,finite,revi
 LRLLLLLLRRLRRRLL/excluded,LRLLLLLLRRLRRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLRLLLRR/inventory,LRRRRRRRLLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLRRLRRRLL/highway,LLLLLLLLRRLRRRLL,blank,highway,period dx dy,436 -2 -2,
-LLLLLLLLRLRLLLRR/inventory,LLLLLLLLRLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRLRLLLRR/excluded,LLLLLLLLRLRLLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRLRLRRRLL/inventory,LRRRRRRRLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRLLLRR/excluded,LRLLLLLLRLRLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRLRLRRRLL/inventory,LLRRRRRRLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -66199,7 +66199,7 @@ LLRRRLRLLRRLLLRR/highway,LLRRRLRLLRRLLLRR,blank,highway,period dx dy,398 -7 -7,
 LRLLLRLRRLLRRRLL/inventory,LRLLLRLRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLRRLLLRR/inventory,LRRRRLRLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRRLLRRRLL/inventory,LLLLLRLRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLRRLLLRR/inventory,LLLLLRRLLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLRRLLLRR/excluded,LLLLLRRLLRRLLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRLLRRLLRRRLL/inventory,LRRRRLLRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLRRLLLRR/excluded,LRLLLRRLLRRLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRLLRRLLRRRLL/inventory,LLRRRLLRRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -66323,7 +66323,7 @@ LLRRRRLRLRRLLLRR/inventory,LLRRRRLRLRRLLLRR,blank,inventory,recorded,finite,revi
 LRLLLLRLRLLRRRLL/excluded,LRLLLLRLRLLRRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLRLRRLLLRR/inventory,LRRRRRLRLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRLRLLRRRLL/inventory,LLLLLLRLRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLRRLLLRR/inventory,LLLLLLRRLRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLRRLLLRR/excluded,LLLLLLRRLRRLLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRLLRLLRRRLL/inventory,LRRRRRLLRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLRRLLLRR/excluded,LRLLLLRRLRRLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLLRLLRRRLL/inventory,LLRRRRLLRLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -66583,7 +66583,7 @@ LLRRRRRLRRRLLLRR/inventory,LLRRRRRLRRRLLLRR,blank,inventory,recorded,finite,revi
 LRLLLLLRLLLRRRLL/inventory,LRLLLLLRLLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRRRLLLRR/inventory,LRRRRRRLRRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRLLLRRRLL/inventory,LLLLLLLRLLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRRRLLLRR/inventory,LLLLLLLRRRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRRRLLLRR/excluded,LLLLLLLRRRRLLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRLLLLRRRLL/inventory,LRRRRRRLLLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRRRLLLRR/excluded,LRLLLLLRRRRLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLLLLRRRLL/inventory,LLRRRRRLLLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -67438,8 +67438,8 @@ LLRLLLLLLRRLRRLL/excluded,LLRLLLLLLRRLRRLL,blank,excluded,no translated tail,eas
 LLRRRRRRRLLRLLRR/inventory,LLRRRRRRRLLRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRLRRLL/excluded,LRLLLLLLLRRLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLLRLLRR/inventory,LRRRRRRRRLLRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRRLRRLL/inventory,LLLLLLLLLRRLRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRLRLLRR/inventory,LLLLLLLLLRLRLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRRLRRLL/excluded,LLLLLLLLLRRLRRLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
+LLLLLLLLLRLRLLRR/excluded,LLLLLLLLLRLRLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRRLRLRRLL/inventory,LRRRRRRRRLRLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLRLLRR/excluded,LRLLLLLLLRLRLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRLRLRRLL/inventory,LLRRRRRRRLRLRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -68147,7 +68147,7 @@ LLRLRLLLLLRRLLRR/inventory,LLRLRLLLLLRRLLRR,blank,inventory,recorded,finite,revi
 LRLRLRRRRRLLRRLL/inventory,LRLRLRRRRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLRRLLRR/inventory,LRRLRLLLLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRRRLLRRLL/inventory,LLLRLRRRRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLRRLLRR/inventory,LLLRRLLLLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLRRLLRR/excluded,LLLRRLLLLLRRLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRLLRRRRRLLRRLL/inventory,LRRLLRRRRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLLLRRLLRR/inventory,LRLRRLLLLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRLLRRRRRLLRRLL/highway,LLRLLRRRRRLLRRLL,blank,highway,period dx dy,18 -1 -1,
@@ -68239,7 +68239,7 @@ LLRRRLRLLLRRLLRR/inventory,LLRRRLRLLLRRLLRR,blank,inventory,recorded,finite,revi
 LRLLLRLRRRLLRRLL/inventory,LRLLLRLRRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLRRLLRR/inventory,LRRRRLRLLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRRRLLRRLL/inventory,LLLLLRLRRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLRRLLRR/inventory,LLLLLRRLLLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLRRLLRR/excluded,LLLLLRRLLLRRLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRLLRRRLLRRLL/inventory,LRRRRLLRRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLRRLLRR/excluded,LRLLLRRLLLRRLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRLLRRRLLRRLL/inventory,LLRRRLLRRRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -68647,7 +68647,7 @@ LLRRRRRLRLRRLLRR/inventory,LLRRRRRLRLRRLLRR,blank,inventory,recorded,finite,revi
 LRLLLLLRLRLLRRLL/excluded,LRLLLLLRLRLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLRRLLRR/inventory,LRRRRRRLRLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRLRLLRRLL/inventory,LLLLLLLRLRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLRRLLRR/inventory,LLLLLLLRRLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLRRLLRR/excluded,LLLLLLLRRLRRLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRLLRLLRRLL/inventory,LRRRRRRLLRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLRRLLRR/excluded,LRLLLLLRRLRRLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLLRLLRRLL/inventory,LLRRRRRLLRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -70895,7 +70895,7 @@ LLRRRRRRRRLLRLRR/inventory,LLRRRRRRRRLLRLRR,blank,inventory,recorded,finite,revi
 LRLLLLLLLLRRLRLL/excluded,LRLLLLLLLLRRLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRLLRLRR/inventory,LRRRRRRRRRLLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLLRRLRLL/excluded,LLLLLLLLLLRRLRLL,blank,excluded,no translated tail,widening strip,
-LLLLLLLLLLRLRLRR/inventory,LLLLLLLLLLRLRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLRLRLRR/excluded,LLLLLLLLLLRLRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRRRLRLRLL/inventory,LRRRRRRRRRLRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRLRLRR/excluded,LRLLLLLLLLRLRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRLRLRLL/inventory,LLRRRRRRRRLRLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -72285,7 +72285,7 @@ LLRLRLLLLLLRRLRR/inventory,LLRLRLLLLLLRRLRR,blank,inventory,recorded,finite,revi
 LRLRLRRRRRRLLRLL/inventory,LRLRLRRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLRRLRR/inventory,LRRLRLLLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRRRRLLRLL/inventory,LLLRLRRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLLRRLRR/inventory,LLLRRLLLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLLRRLRR/excluded,LLLRRLLLLLLRRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRLLRRRRRRLLRLL/inventory,LRRLLRRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLLLLRRLRR/inventory,LRLRRLLLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRLLRRRRRRLLRLL/highway,LLRLLRRRRRRLLRLL,blank,highway,period dx dy,18 -1 -1,
@@ -72325,7 +72325,7 @@ LLRRLRLLLLLRRLRR/inventory,LLRRLRLLLLLRRLRR,blank,inventory,recorded,finite,revi
 LRLLRLRRRRRLLRLL/inventory,LRLLRLRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLRRLRR/inventory,LRRRLRLLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRLRRRRRLLRLL/inventory,LLLLRLRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLLRRLRR/inventory,LLLLRRLLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLLRRLRR/excluded,LLLLRRLLLLLRRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRLLRRRRRLLRLL/inventory,LRRRLLRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLRRLRR/inventory,LRLLRRLLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLLRRRRRLLRLL/inventory,LLRRLLRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -72381,7 +72381,7 @@ LLRRRLRLLLLRRLRR/highway,LLRRRLRLLLLRRLRR,blank,highway,period dx dy,82 -1 -1,
 LRLLLRLRRRRLLRLL/inventory,LRLLLRLRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLRRLRR/inventory,LRRRRLRLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRRRRLLRLL/inventory,LLLLLRLRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLLRRLRR/inventory,LLLLLRRLLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLLRRLRR/excluded,LLLLLRRLLLLRRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRLLRRRRLLRLL/inventory,LRRRRLLRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLLRRLRR/excluded,LRLLLRRLLLLRRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRLLRRRRLLRLL/inventory,LLRRRLLRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -72509,7 +72509,7 @@ LLRRRRLRLLLRRLRR/read_onset,LLRRRRLRLLLRRLRR,blank,read_onset,equals,2945538,
 LRLLLLRLRRRLLRLL/inventory,LRLLLLRLRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLLRRLRR/inventory,LRRRRRLRLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRLRRRLLRLL/inventory,LLLLLLRLRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLLRRLRR/inventory,LLLLLLRRLLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLLRRLRR/excluded,LLLLLLRRLLLRRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRLLRRRLLRLL/inventory,LRRRRRLLRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLRRLRR/excluded,LRLLLLRRLLLRRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLLRRRLLRLL/inventory,LLRRRRLLRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -72761,7 +72761,7 @@ LLRRRRRLRLLRRLRR/inventory,LLRRRRRLRLLRRLRR,blank,inventory,recorded,finite,revi
 LRLLLLLRLRRLLRLL/excluded,LRLLLLLRLRRLLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLLRRLRR/inventory,LRRRRRRLRLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRLRRLLRLL/inventory,LLLLLLLRLRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLLRRLRR/inventory,LLLLLLLRRLLRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLLRRLRR/excluded,LLLLLLLRRLLRRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRLLRRLLRLL/inventory,LRRRRRRLLRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLLRRLRR/excluded,LRLLLLLRRLLRRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLLRRLLRLL/inventory,LLRRRRRLLRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -73285,7 +73285,7 @@ LLRRRRRRLRLRRLRR/inventory,LLRRRRRRLRLRRLRR,blank,inventory,recorded,finite,revi
 LRLLLLLLRLRLLRLL/excluded,LRLLLLLLRLRLLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLRLRRLRR/inventory,LRRRRRRRLRLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLRLRLLRLL/highway,LLLLLLLLRLRLLRLL,blank,highway,period dx dy,484 -2 -2,
-LLLLLLLLRRLRRLRR/inventory,LLLLLLLLRRLRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRLRRLRR/excluded,LLLLLLLLRRLRRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRLLRLLRLL/inventory,LRRRRRRRLLRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLRRLRR/excluded,LRLLLLLLRRLRRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRLLRLLRLL/inventory,LLRRRRRRLLRLLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -73608,7 +73608,7 @@ LLRLLLLLLLRLLRLL/excluded,LLRLLLLLLLRLLRLL,blank,excluded,no translated tail,eas
 LLRRRRRRRRLRRLRR/inventory,LLRRRRRRRRLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRLLRLL/excluded,LRLLLLLLLLRLLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRRLRRLRR/inventory,LRRRRRRRRRLRRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLLRLLRLL/inventory,LLLLLLLLLLRLLRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLRLLRLL/excluded,LLLLLLLLLLRLLRLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLLLLRRRLRR/highway,LLLLLLLLLLRRRLRR,blank,highway,period dx dy,424 -2 -2,
 LRRRRRRRRRLLLRLL/inventory,LRRRRRRRRRLLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLRRRLRR/excluded,LRLLLLLLLLRRRLRR,blank,excluded,no translated tail,clockwise square,
@@ -74293,7 +74293,7 @@ LLRRRRRRRLRRRLRR/inventory,LLRRRRRRRLRRRLRR,blank,inventory,recorded,finite,revi
 LRLLLLLLLRLLLRLL/excluded,LRLLLLLLLRLLLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLRRRLRR/inventory,LRRRRRRRRLRRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLRLLLRLL/inventory,LLLLLLLLLRLLLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRRRRLRR/inventory,LLLLLLLLLRRRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRRRRLRR/excluded,LLLLLLLLLRRRRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRRLLLLRLL/inventory,LRRRRRRRRLLLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRRRLRR/excluded,LRLLLLLLLRRRRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRLLLLRLL/inventory,LLRRRRRRRLLLLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -76684,7 +76684,7 @@ LLRLLLLLRRLRRLLL/excluded,LLRLLLLLRRLRRLLL,blank,excluded,no translated tail,eas
 LLRRRRRRLLRLLRRR/inventory,LLRRRRRRLLRLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLRRLLL/excluded,LRLLLLLLRRLRRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLRLLRRR/inventory,LRRRRRRRLLRLLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRLRRLLL/inventory,LLLLLLLLRRLRRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRLRRLLL/excluded,LLLLLLLLRRLRRLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLLRLRLLRRR/highway,LLLLLLLLRLRLLRRR,blank,highway,period dx dy,760 -4 4,
 LRRRRRRRLRLRRLLL/inventory,LRRRRRRRLRLRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRLLRRR/excluded,LRLLLLLLRLRLLRRR,blank,excluded,no translated tail,clockwise square,
@@ -77759,7 +77759,7 @@ LLLLLLLLLLLRRLLL/seeded_radius_order,LLLLLLLLLLLRRLLL,"any valid finite seed, an
 LLLLLLLLLLLRRLLL/seeded_recurring_site,LLLLLLLLLLLRRLLL,"any valid finite seed, any pose",seeded_recurring_site,some fixed site is visited arbitrarily late,exists,
 LLLLLLLLLLLRRLLL/seeded_deep_reads,LLLLLLLLLLLRRLLL,"any valid finite seed, any pose",seeded_deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLLLRRLLL/seeded_excluded,LLLLLLLLLLLRRLLL,"any valid finite seed, any pose",seeded_excluded,no translated tail,logarithmic radius for finite seeds (Lean),
-LLLLLLLLLLLRLRRR/inventory,LLLLLLLLLLLRLRRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLLLRLRRR/excluded,LLLLLLLLLLLRLRRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRRRRLRLLL/inventory,LRRRRRRRRRRLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLLLRLRRR/excluded,LRLLLLLLLLLRLRRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRRRLRLLL/inventory,LLRRRRRRRRRLRLLL,blank,inventory,recorded,finite,reviewed searches only
@@ -80608,7 +80608,7 @@ LLRRRLRLLLLLRRRR/inventory,LLRRRLRLLLLLRRRR,blank,inventory,recorded,finite,revi
 LRLLLRLRRRRRLLLL/inventory,LRLLLRLRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLLRRRR/inventory,LRRRRLRLLLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRRRRRLLLL/inventory,LLLLLRLRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLLLRRRR/inventory,LLLLLRRLLLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLLLRRRR/excluded,LLLLLRRLLLLLRRRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRLLRRRRRLLLL/inventory,LRRRRLLRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLLLRRRR/excluded,LRLLLRRLLLLLRRRR,blank,excluded,no translated tail,clockwise square,
 LLRRRLLRRRRRLLLL/inventory,LLRRRLLRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
@@ -81024,7 +81024,7 @@ LLRRRRRLRLLLRRRR/inventory,LLRRRRRLRLLLRRRR,blank,inventory,recorded,finite,revi
 LRLLLLLRLRRRLLLL/excluded,LRLLLLLRLRRRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLLLRRRR/inventory,LRRRRRRLRLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRLRRRLLLL/inventory,LLLLLLLRLRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLLLRRRR/inventory,LLLLLLLRRLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLLLRRRR/excluded,LLLLLLLRRLLLRRRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRLLRRRLLLL/inventory,LRRRRRRLLRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLLLRRRR/excluded,LRLLLLLRRLLLRRRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLLRRRLLLL/inventory,LLRRRRRLLRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
@@ -81407,7 +81407,7 @@ LLRLLLLRRLRRLLLL/excluded,LLRLLLLRRLRRLLLL,blank,excluded,no translated tail,eas
 LLRRRRRLLRLLRRRR/inventory,LLRRRRRLLRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLRRLLLL/excluded,LRLLLLLRRLRRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRLLRRRR/inventory,LRRRRRRLLRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLRRLLLL/inventory,LLLLLLLRRLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLRRLLLL/excluded,LLLLLLLRRLRRLLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLRLRLLRRRR/inventory,LLLLLLLRLRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRLRRLLLL/inventory,LRRRRRRLRLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRLLRRRR/excluded,LRLLLLLRLRLLRRRR,blank,excluded,no translated tail,clockwise square,
@@ -82617,7 +82617,7 @@ LRLLLLLLLRLRLLLL/excluded,LRLLLLLLLRLRLLLL,blank,excluded,no translated tail,clo
 LRRRRRRRRLRLRRRR/inventory,LRRRRRRRRLRLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLRLRLLLL/excluded,LLLLLLLLLRLRLLLL,blank,excluded,no translated tail,starting-room recurrence (Lean),
 LLLLLLLLLRLRLLLL/home_frequency,LLLLLLLLLRLRLLLL,blank,home_frequency,minimum fraction of pre-turn ticks in the starting room for every nonempty prefix,1/12,
-LLLLLLLLLRRLRRRR/inventory,LLLLLLLLLRRLRRRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRRLRRRR/excluded,LLLLLLLLLRRLRRRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRRRLLRLLLL/inventory,LRRRRRRRRLLRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRLRRRR/excluded,LRLLLLLLLRRLRRRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRLLRLLLL/inventory,LLRRRRRRRLLRLLLL,blank,inventory,recorded,finite,reviewed searches only
@@ -83768,7 +83768,7 @@ LLRLLLRRLRRLLLLL/inventory,LLRLLLRRLRRLLLLL,blank,inventory,recorded,finite,revi
 LLRRRRLLRLLRRRRR/inventory,LLRRRRLLRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLRRLLLLL/excluded,LRLLLLRRLRRLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRLLRRRRR/inventory,LRRRRRLLRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLRRLLLLL/inventory,LLLLLLRRLRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLRRLLLLL/excluded,LLLLLLRRLRRLLLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLRLRLLRRRRR/inventory,LLLLLLRLRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLRRLLLLL/inventory,LRRRRRLRLRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRLLRRRRR/inventory,LRLLLLRLRLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -84370,7 +84370,7 @@ LLRLLLLLRLRLLLLL/excluded,LLRLLLLLRLRLLLLL,blank,excluded,no translated tail,eas
 LLRRRRRRLRLRRRRR/inventory,LLRRRRRRLRLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRLLLLL/excluded,LRLLLLLLRLRLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLRLRRRRR/inventory,LRRRRRRRLRLRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRLRLLLLL/inventory,LLLLLLLLRLRLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRLRLLLLL/excluded,LLLLLLLLRLRLLLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLLRRLRRRRR/highway,LLLLLLLLRRLRRRRR,blank,highway,period dx dy,524 2 -2,
 LRRRRRRRLLRLLLLL/inventory,LRRRRRRRLLRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLRRRRR/excluded,LRLLLLLLRRLRRRRR,blank,excluded,no translated tail,clockwise square,
@@ -84942,7 +84942,7 @@ LLRLLRRLRRLLLLLL/read_onset,LLRLLRRLRRLLLLLL,blank,read_onset,equals,55,
 LLRRRLLRLLRRRRRR/inventory,LLRRRLLRLLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLRRLLLLLL/excluded,LRLLLRRLRRLLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRLLRRRRRR/inventory,LRRRRLLRLLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLRRLLLLLL/inventory,LLLLLRRLRRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLRRLLLLLL/excluded,LLLLLRRLRRLLLLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLRLRLLRRRRRR/inventory,LLLLLRLRLLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLRRLLLLLL/inventory,LRRRRLRLRRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRLLRRRRRR/inventory,LRLLLRLRLLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -85238,7 +85238,7 @@ LLRLLLLRLRLLLLLL/inventory,LLRLLLLRLRLLLLLL,blank,inventory,recorded,finite,revi
 LLRRRRRLRLRRRRRR/inventory,LLRRRRRLRLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRLLLLLL/excluded,LRLLLLLRLRLLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLRRRRRR/inventory,LRRRRRRLRLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRLRLLLLLL/inventory,LLLLLLLRLRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRLRLLLLLL/excluded,LLLLLLLRLRLLLLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LLLLLLLRRLRRRRRR/inventory,LLLLLLLRRLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLLRLLLLLL/inventory,LRRRRRRLLRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLRRRRRR/excluded,LRLLLLLRRLRRRRRR,blank,excluded,no translated tail,clockwise square,

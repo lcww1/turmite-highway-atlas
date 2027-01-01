@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 1 January 2027 · 134 highway exclusions from Josh Miller’s homing theorem
+
+[Josh Miller’s Homing Ants](https://github.com/josh150/homing-ants/tree/676973e9749ace20fe60731800acd8915ff425cd) and the [Lean transfer to the Atlas walker](https://github.com/lcww1/turmite-lean/tree/0cd7bc4133dc38b270885f8316db51aa4316c7a7/studies/face-parity/atlas) exclude nonzero translation for [360 L-first words](data/coverage/homing.csv). Of these, 226 already had exclusions. The other 134 move from finite evidence to proved non-highway, including 47 from the ten-billion-move frontier. The ledger now contains 9,364 highways, 4,045 exclusions and 52,126 finite-only entries. All measured search clocks are preserved.
+
 ## 1 January 2027 · Ten changes between losses
 
 [Follow the ten changes](https://lcww1.github.io/turmite-highway-atlas/switch48.html) during the long interval between the 17th and 18th losses of sites present at move 50,331,648. The [Lean study](https://github.com/lcww1/turmite-lean-interop/blob/6d97ee1a2ff46b8a24d24a8afa71a147406fdd1e/studies/atlas-cohort/RESULTS-SWITCH48.md) follows the blank walk through two consecutive double losses at 52,337,058 and 52,337,059. The later rectangle switch remains conditional. The [path reader](https://lcww1.github.io/turmite-highway-atlas/paths348.html) adds 17 primitive paths, bringing the sample to 348.

@@ -25,7 +25,7 @@ function loadLength(length) {
     if (!loading.has(length)) {
         const pending = new Promise((resolve, reject) => {
             const script = document.createElement("script");
-            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=four-edges";
+            script.src = "data/coverage/browser/" + String(length).padStart(2, "0") + ".js?v=homing";
             script.onload = () => groups.has(length) ? resolve(groups.get(length)) : reject(Error("Missing rule table"));
             script.onerror = () => reject(Error("The rule table could not be loaded."));
             document.head.append(script);
@@ -173,6 +173,13 @@ function renderRecord(r) {
                     link(root + shortProof, "Lean continuation assuming that entrance"));
             else cite(link(root + shortProof, "Lean proof from blank for " + r.proof_basis));
             if (r.rule !== r.proof_basis) cite("Exact repetition preserves the path of ", link("#" + r.proof_basis, r.proof_basis), ".");
+        } else if (homingRates[r.rule]) {
+            const proof = "https://github.com/lcww1/turmite-lean/tree/" + homingRevision + "/studies/face-parity/atlas";
+            cite(link("https://github.com/josh150/homing-ants/tree/676973e9749ace20fe60731800acd8915ff425cd", "Josh Miller’s Homing Ants"),
+                 " bounds the maximum room distance logarithmically with θ = " + homingRates[r.rule]
+                 + ". A nonzero translating path would grow at least linearly. ",
+                 link(proof, "Lean proof for the Atlas walker"), " · ",
+                 link("coverage-notes.html#homing", "Words, conventions and credits"));
         } else if (faceRates[r.rule]) {
             const proof = "https://github.com/lcww1/turmite-lean/tree/" + faceRevision + "/studies/face-parity";
             cite("The ant occupies its starting room for at least 1/" + faceRates[r.rule]

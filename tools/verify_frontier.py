@@ -3,6 +3,7 @@
 from collections import Counter
 from hashlib import sha256
 import json
+from build_coverage import HOMING_FAMILY, HOMING_WORDS
 from build_coverage import FACE_WORDS, FACE_FAMILY, LOG_WORDS, LOG_FAMILY, EDGE_WORD, EDGE_FAMILY
 from build_frontier import ROOT, DATA, BATCH, STATUS, METHOD, KEYS, read
 from build_shape_index import draw_id, digest
@@ -94,7 +95,12 @@ def main():
     assert all(ledger[w]["status"] == "excluded" and ledger[w]["exclusion"] == FACE_FAMILY
                and ledger[w]["proof_basis"] == w for w in recurring)
     remaining = survivors - settled - {EDGE_WORD} - recurring
-    assert len(remaining) == 20467 and all(ledger[w]["status"] == "finite" for w in remaining)
+    homing = remaining & HOMING_WORDS.keys()
+    assert len(homing) == 47
+    assert all(ledger[w]["status"] == "excluded" and ledger[w]["exclusion"] == HOMING_FAMILY
+               and ledger[w]["proof_basis"] == w for w in homing)
+    remaining -= homing
+    assert len(remaining) == 20420 and all(ledger[w]["status"] == "finite" for w in remaining)
     atlas = indexed(read(DATA / "highways.csv"))
     members = indexed(read(DATA / "shape-members.csv"))
     proofs = indexed(
@@ -223,7 +229,7 @@ def main():
                 int(trace[i]["incoming_heading"]),
             )
     print(
-        "838 frontier records and 48 twelve-letter rules with conditional Lean certificates, 802 endpoint predictions and 20,493 historical survivors checked (26 later exclusions)."
+        "838 frontier records and 48 twelve-letter rules with conditional Lean certificates, 802 endpoint predictions and 20,493 historical survivors checked (73 later exclusions)."
     )
 
 

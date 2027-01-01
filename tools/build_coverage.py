@@ -87,6 +87,26 @@ def face_parity():
 
 
 FACE_WORDS = face_parity()
+HOMING_REV = "0cd7bc4133dc38b270885f8316db51aa4316c7a7"
+HOMING_FAMILY = "homing ants (Miller, positional transfer in Lean)"
+
+
+def homing():
+    """Literal WordWalker theorems from studies/face-parity/atlas at HOMING_REV."""
+    path = DATA / "homing.csv"
+    assert sha256(path.read_bytes()).hexdigest() == "0b8b6d71afc4c563bff8a715f9007099c80ed953479f0ffbbae52b03d3a5de12"
+    rows = {}
+    for row in records(path):
+        word = row["word"]
+        assert word not in rows and re.fullmatch(r"L[LR]{4,15}", word)
+        assert row["mirror"] == word.translate(MIRROR)
+        assert row["theorem"] == "AtlasBridge.atlas_" + word
+        rows[word] = row
+    assert len(rows) == 360
+    return rows
+
+
+HOMING_WORDS = homing()
 
 
 def number(word):
@@ -261,6 +281,11 @@ def build():
         if word in FACE_WORDS:
             assert not proofs and not family and primitive(word) == word
             family = FACE_FAMILY
+        if word in HOMING_WORDS:
+            assert not proofs
+            # Retain all prior families, including the inherited LLLRR powers.
+            if not family and primitive(word) == word:
+                family = HOMING_FAMILY
         if family:
             negative[word] = family
         root = primitive(word)
@@ -385,6 +410,9 @@ def products(rows):
     files["data/coverage/fields.js"] = "const coverageFields = " + json.dumps(FIELDS) + ";\nconst coverageLabels = " + json.dumps(LABELS) + ";\n"
     files["data/coverage/fields.js"] += (
         "const logarithmicWords = new Set(" + json.dumps(list(LOG_WORDS)) + ");\n"
+        "const homingRevision = " + json.dumps(HOMING_REV) + ";\n"
+        "const homingRates = " + json.dumps({r["rule"]: HOMING_WORDS[r["rule"]]["theta"]
+                                             for r in rows if r["exclusion"] == HOMING_FAMILY}) + ";\n"
         "const faceRevision = " + json.dumps(FACE_REV) + ";\n"
         "const faceRates = " + json.dumps({w: int(r["rate"]) for w, r in FACE_WORDS.items()}) + ";\n"
         "const edgeRevision = " + json.dumps(EDGE_REV) + ";\n"

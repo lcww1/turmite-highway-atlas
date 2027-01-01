@@ -514,6 +514,18 @@ class AtlasPages(unittest.TestCase):
         self.page.locator("#LRLRLRRL th a").click()
         expect(self.page.locator("#record h3")).to_have_text("LRLRLRRL")
 
+    def test_homing(self):
+        for word, theta in (("LLLLLLLRLR", "9/10"), ("LLLLLRRLRR", "44/45")):
+            self.load("coverage.html#" + word)
+            record = self.page.locator("#record")
+            expect(record).to_contain_text("Proved non-highway")
+            expect(record).to_contain_text("θ = " + theta)
+            expect(record).to_contain_text("100,000,000,000")
+            expect(record.locator('a[href*="/josh150/homing-ants/"]')).to_have_count(1)
+            expect(record.locator('a[href$="/studies/face-parity/atlas"]')).to_have_count(1)
+            expect(record.locator('a[href="coverage-notes.html#homing"]')).to_have_count(1)
+            expect(record).not_to_contain_text("Proof roster")
+
     def test_face_parity(self):
         for word, rate in (("L" * 9 + "RLR", 12), ("L" * 12 + "RLLR", 16)):
             self.load("coverage.html#" + word)

@@ -11,6 +11,7 @@ from pathlib import Path
 from compact_periods import LONG, trace_link
 from coverage_summary import ROOT, read, block
 
+from build_coverage import HOMING_FAMILY, HOMING_REV, HOMING_WORDS
 from build_coverage import FACE_WORDS, FACE_FAMILY, FACE_REV
 from build_coverage import SHORT_EXCLUSIONS, LOG_WORDS, LOG_REV, DELAYED_REV, LOG_FAMILY
 from build_coverage import EDGE_WORD, EDGE_REV, EDGE_FAMILY
@@ -239,7 +240,16 @@ def exclusions(c, row, cid, roster, extras):
     if w != basis:
         c.cite(cid, "repetition", "same path", "coverage-notes.html", basis=basis + "/excluded")
         return
-    if family == FACE_FAMILY:
+    if family == HOMING_FAMILY:
+        folder = "studies/face-parity/atlas/"
+        c.lean(cid, HOMING_REV, folder + "AtlasLiteral.lean", HOMING_WORDS[w]["theorem"],
+               "blank north, no nonzero translated tail of positions", folder + "axioms.txt",
+               "python3 -B " + folder + "check.py ../homing-ants")
+        c.cite(cid, "lean", "Josh Miller (Wander), logarithmic room bound used by the transfer",
+               "Solution.lean", repo="josh150/homing-ants", rev="676973e9749ace20fe60731800acd8915ff425cd",
+               decl="WordAnt.distance_upper", command="sh replay.sh", audit="verification/replay.log",
+               access="pinned-source", locator="left side, " + HOMING_WORDS[w]["mirror"])
+    elif family == FACE_FAMILY:
         proof = FACE_WORDS[w]
         frequency = c.add(w, "home_frequency", "1/" + proof["rate"],
                           "minimum fraction of pre-turn ticks in the starting room for every nonempty prefix")

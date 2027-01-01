@@ -7,6 +7,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from build_coverage import products, LOG_WORDS, LOG_REV, DELAYED_REV, LOG_FAMILY, primitive
+from build_coverage import HOMING_FAMILY, HOMING_REV, HOMING_WORDS
 from build_coverage import FACE_WORDS, FACE_FAMILY, FACE_REV
 from build_claims import Catalogue
 from coverage_summary import ROOT, read
@@ -51,6 +52,54 @@ class EvidenceTest(unittest.TestCase):
         for k in (2, 3):
             child = self.evidence["LLLRR" * k + "/excluded"]
             self.assertEqual([(r["method"], r["basis_claim_id"]) for r in child], [("repetition", root)])
+
+    def test_homing(self):
+        rules = {r["rule"]: r for r in read("data/coverage/rules.csv")}
+        # Use the pair inequalities independently of the prefix prices in Lean.
+        def qualifies(word):
+            left = [i for i, turn in enumerate(word) if turn == "R"]  # L in Miller's mirror
+            if not left or len(left) % 2:
+                return False
+            pairs = list(zip(left[::2], left[1::2]))
+            separate = all(j == i+1 and word[(j+1) % len(word)] == "L" for i, j in pairs)
+            inside = 0
+            for k, (i, j) in enumerate(pairs, 1):
+                inside += j-i-1
+                outside = j+1-2*k-inside
+                if (9*outside <= 26*k if separate else outside <= 3*(inside+k)):
+                    return False
+            return True
+
+        self.assertEqual(set(HOMING_WORDS), {w for w in rules if qualifies(w)})
+        new = {w for w, r in rules.items() if r["exclusion"] == HOMING_FAMILY}
+        self.assertEqual(len(new), 134)
+        self.assertTrue(new <= HOMING_WORDS.keys())
+        self.assertTrue(all(rules[w]["status"] == "excluded" for w in HOMING_WORDS))
+        for w in new:
+            self.assertEqual(rules[w]["proof_basis"], w)
+            self.assertNotIn(w + "/inventory", self.claims)
+            cid = w + "/excluded"
+            self.assertEqual(self.claims[cid]["value"], HOMING_FAMILY)
+            self.assertEqual(self.claims[cid]["start"], "blank")
+            self.assertFalse(self.claims[cid]["assumptions"])
+            records = self.evidence[cid]
+            self.assertEqual(len(records), 2)
+            proof, source = records
+            self.assertEqual(proof["repo"], "lcww1/turmite-lean")
+            self.assertEqual(proof["commit"], HOMING_REV)
+            self.assertEqual(proof["path"], "studies/face-parity/atlas/AtlasLiteral.lean")
+            self.assertEqual(proof["declaration"], "AtlasBridge.atlas_" + w)
+            self.assertEqual(source["repo"], "josh150/homing-ants")
+            self.assertEqual(source["commit"], "676973e9749ace20fe60731800acd8915ff425cd")
+            self.assertEqual(source["declaration"], "WordAnt.distance_upper")
+            self.assertEqual(source["locator"], "left side, " + HOMING_WORDS[w]["mirror"])
+            for row in records:
+                self.assertEqual(row["method"], "lean")
+                self.assertTrue(row["audit_path"] and row["command"])
+        for w, theta in (("LLLLLLLRLR", "9/10"), ("LLLLLRRLRR", "44/45")):
+            self.assertIn(w, new)
+            self.assertEqual(HOMING_WORDS[w]["theta"], theta)
+            self.assertEqual(rules[w]["mc_long"], "100000000000")
 
     def test_face_parity(self):
         rules = {r["rule"]: r for r in read("data/coverage/rules.csv")}
