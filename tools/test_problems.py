@@ -288,6 +288,19 @@ class RegisterTests(unittest.TestCase):
         self.assertEqual([int(rounds[-1][k]) for k in ("labels", "max_length", "added")],
                          [4149, 14, 0])
 
+    def test_local_return_arguments(self):
+        research = DATA / "research"
+        for folder, name, message in [
+            (research / "sweeps", "east.py", "corner moves 10 164 depth 14 handoff passed"),
+            (research / "sweeps", "edge.py", "initial X = -187"),
+            (research / "sweeps", "turns.py", "18 word 2 turns, at most 64 first reads"),
+            (research, "waves.py", "303 connected histories checked"),
+            (ROOT / "data/family-24/period-812/common", "tails226.py", "(110, (1, 3, 0)"),
+        ]:
+            with self.subTest(script=name):
+                result = subprocess.check_output([sys.executable, "-B", name], cwd=folder, text=True)
+                self.assertIn(message, result)
+
     def test_questions(self):
         problems = json.loads((DATA / "problems.json").read_text())
         self.assertTrue(all(p["sources"] and p["progress"] and p["known"] and p["scope"] and p["resolve"] for p in problems))

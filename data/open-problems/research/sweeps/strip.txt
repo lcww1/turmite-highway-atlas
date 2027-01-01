@@ -1,0 +1,3 @@
+'TurmiteLean.Highways.Strip.passage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Strip.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strip

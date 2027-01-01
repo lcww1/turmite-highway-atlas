@@ -1,6 +1,6 @@
 # OP-06 · A single first-exit test
 
-[Open problems](../../../../OPEN_PROBLEMS.md) · [Sweep pieces](README.md) · [Alternative boundary counts](gates.md) · [Lean](Exits.lean) · [Local checks](handoff.py)
+[Open problems](../../../../OPEN_PROBLEMS.md) · [Sweep pieces](README.md) · [Lower-field induction](turns.md) · [Alternative boundary counts](gates.md) · [Lean](Exits.lean) · [Local checks](handoff.py)
 
 **It suffices to prove where the irregular excursion first leaves a finite rectangle.** The exit exists. Given its location, the next climb, the long sweeps and the approach to the next irregular excursion are forced. The exit location is still unproved in general.
 

@@ -12,6 +12,8 @@ Download all 280 rules at [166](words166.csv), [167](words167.csv), [168](words1
 
 To reproduce 136, take the first 150 letters of the [order 176 prefix](../lengths.csv), change letters 142 and 144 from R to L counting from one, then append `RLRLRLLRRLLLLLL`. Selected prefix, mutation and rotated-pose searches for 226 found no witness within their budgets. Other approaches remain open.
 
+[Three exact entrance tests](suffix226.md) now exclude all 3,145,728 completions of the specified 145-letter prefixes at their respective poses. Other poses, phases and prefixes remain open.
+
 ## The 166-letter witnesses
 
 At 166 letters, 260 original histories work and [20 entrances](shorter.csv) change. All 20 have individual Lean proofs, including the four orders highlighted below. For example, take the first 150 letters of order 236 in [the 167-letter table](words167.csv) and append `RLLLRRRLLLRLRLRL` to get order 206 at 166. The clocks identify certified entrances.
