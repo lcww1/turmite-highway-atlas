@@ -318,7 +318,7 @@ LLRRRRLLR,9,finite,,,,,316,0,,,,,,,,100000,1000000000,completed,,100000000,,1000
 LRLLLLRRL,9,excluded,LRLLLLRRL,,,,317,0,,,,,,clockwise square,1924,100000,1302834432,resource_paused,,100000000,,100000000,1000000000,4293362120,,0
 LRRRRRLLR,9,finite,,,,,318,0,,,,,,,,100000,1412861440,resource_paused,,100000000,,100000000,1000000000,4252720599,,0
 LLLLLLRRL,9,excluded,LLLLLLRRL,,,,319,0,,,,,,logarithmic radius (Lean),,100000,1000000000,completed,,100000000,,100000000,1000000000,100000000000,,0
-LLLLLLRLR,9,finite,,,,,320,0,,,,,,,,100000,1000000000,completed,,100000000,,100000000,1000000000,100000000000,,0
+LLLLLLRLR,9,excluded,LLLLLLRLR,,,,320,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,1000000000,completed,,100000000,,100000000,1000000000,100000000000,,0
 LRRRRRLRL,9,finite,,,,,321,0,,,,,,,,100000,1000000000,completed,,100000000,,100000000,537328723,,,0
 LRLLLLRLR,9,excluded,LRLLLLRLR,,,,322,0,,,,,,clockwise square,1744,100000,1302834432,resource_paused,,100000000,,100000000,1000000000,4294148983,,0
 LLRRRRLRL,9,finite,,,,,323,0,,,,,,,,100000,1000000000,completed,,100000000,,100000000,1000000000,100000000000,,0
@@ -701,7 +701,7 @@ LLRLLLRLRL,10,finite,,,,,699,0,,,,,,,,100000,1000000000,completed,,100000000,,10
 LLRRRRLRLR,10,finite,,,,,700,0,,,,,,,,100000,1000000000,completed,,100000000,,100000000,1000000000,100000000000,,0
 LRLLLLRLRL,10,excluded,LRLLLLRLRL,,,,701,0,,,,,,clockwise square,1745,100000,1000000000,completed,,100000000,,100000000,1000000000,4292725139,,0
 LRRRRRLRLR,10,finite,,,,,702,0,,,,,,,,100000,1000000000,completed,,100000000,,100000000,542507580,,,0
-LLLLLLRLRL,10,finite,,,,,703,0,,,,,,,,100000,1000000000,completed,,100000000,,100000000,1000000000,100000000000,,0
+LLLLLLRLRL,10,excluded,LLLLLLRLRL,,,,703,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,1000000000,completed,,100000000,,100000000,1000000000,100000000000,,0
 LLLLLLRRLR,10,replay,LLLLLLRRLR,564,2,2,704,0,,ten/certificates.csv:12,293,,,,,100000,100000000,completed,,100000000,,100000000,1000000000,6347177822,6351798110,0
 LRRRRRLLRL,10,finite,,,,,705,0,,,,,,,,100000,100000000,completed,,100000000,,100000000,1000000000,100000000000,,0
 LRLLLLRRLR,10,excluded,LRLLLLRRLR,,,,706,0,,,,,,clockwise square,2059,100000,1000000000,completed,,100000000,,100000000,1000000000,4293509000,,0
@@ -1085,7 +1085,7 @@ LLRLLLRRRRL,11,finite,,,,,1083,0,,,,,,,,100000,1000000000,completed,,0,,10000000
 LLRRRRLLLLR,11,finite,,,,,1084,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLLLLRRRRL,11,excluded,LRLLLLRRRRL,,,,1085,0,,,,,,clockwise square,2337,100000,1000000000,completed,,0,,100000000,,,,0
 LRRRRRLLLLR,11,finite,,,,,1086,0,,,,,,,,100000,10000000000,completed,,0,,100000000,,,,0
-LLLLLLRRRRL,11,finite,,,,,1087,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
+LLLLLLRRRRL,11,excluded,LLLLLLRRRRL,,,,1087,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,100000000,completed,,0,,100000000,,,,0
 LLLLLLRLLLR,11,finite,,,,,1088,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRRRRRLRRRL,11,finite,,,,,1089,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLLLLRLLLR,11,excluded,LRLLLLRLLLR,,,,1090,0,,,,,,clockwise square,1709,100000,1000000000,completed,,0,,100000000,,,,0
@@ -1725,7 +1725,7 @@ LLRLLLRLRLL,11,finite,,,,,1723,0,,,,,,,,100000,1000000000,completed,,0,,10000000
 LLRRRRLRLRR,11,finite,,,,,1724,0,,,,,,,,100000,1000000000,completed,,0,,100000000,,,,0
 LRLLLLRLRLL,11,excluded,LRLLLLRLRLL,,,,1725,0,,,,,,clockwise square,1746,100000,1000000000,completed,,0,,100000000,,,,0
 LRRRRRLRLRR,11,finite,,,,,1726,0,,,,,,,,100000,10000000000,completed,,0,,100000000,,,,0
-LLLLLLRLRLL,11,finite,,,,,1727,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
+LLLLLLRLRLL,11,excluded,LLLLLLRLRLL,,,,1727,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,100000000,completed,,0,,100000000,,,,0
 LLLLLLRRLRR,11,excluded,LLLLLLRRLRR,,,,1728,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,100000000,completed,,0,,100000000,,,,0
 LRRRRRLLRLL,11,finite,,,,,1729,0,,,,,,,,100000,10000000000,completed,,0,,100000000,,,,1
 LRLLLLRRLRR,11,excluded,LRLLLLRRLRR,,,,1730,0,,,,,,clockwise square,2128,100000,1000000000,completed,,0,,100000000,,,,0
@@ -3773,7 +3773,7 @@ LLRLLLRLRLLL,12,finite,,,,,3771,0,,,,,,,,100000,100000000,completed,,0,,10000000
 LLRRRRLRLRRR,12,finite,,,,,3772,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLLLLRLRLLL,12,excluded,LRLLLLRLRLLL,,,,3773,0,,,,,,clockwise square,1747,100000,1000000000,completed,,0,,100000000,,,,0
 LRRRRRLRLRRR,12,finite,,,,,3774,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
-LLLLLLRLRLLL,12,finite,,,,,3775,0,,,,,,,,100000,1000000000,completed,,0,,100000000,,,,0
+LLLLLLRLRLLL,12,excluded,LLLLLLRLRLLL,,,,3775,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,1000000000,completed,,0,,100000000,,,,0
 LLLLLLRRLRRR,12,atlas,LLLLLLRRLRRR,98,1,1,3776,315,309,,308,,,,,100000,100000000,candidate_pending,,0,,955605,,,,0
 LRRRRRLLRLLL,12,finite,,,,,3777,0,,,,,,,,100000,100000000,completed,,0,,100000000,,,,0
 LRLLLLRRLRRR,12,excluded,LRLLLLRRLRRR,,,,3778,0,,,,,,clockwise square,2165,100000,1000000000,completed,,0,,100000000,,,,0
@@ -4606,7 +4606,7 @@ LLRRRRRRRLLLR,13,finite,,,,,4604,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLLLLLRRRL,13,excluded,LRLLLLLLLRRRL,,,,4605,0,,,,,,clockwise square,941,100000,1000000000,completed,,0,,,,,,0
 LRRRRRRRRLLLR,13,finite,,,,,4606,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRRRL,13,finite,,,,,4607,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLRLLR,13,finite,,,,,4608,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRLLR,13,excluded,LLLLLLLLLRLLR,,,,4608,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLRRL,13,finite,,,,,4609,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLLRLLR,13,excluded,LRLLLLLLLRLLR,,,,4610,0,,,,,,clockwise square,859,100000,1000000000,completed,,0,,,,,,0
 LLRRRRRRRLRRL,13,finite,,,,,4611,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
@@ -7229,7 +7229,7 @@ LLRLLLRRRRLLL,13,finite,,,,,7227,0,,,,,,,,100000,10000000,completed,1000000000,0
 LLRRRRLLLLRRR,13,finite,,,,,7228,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLLLLRRRRLLL,13,excluded,LRLLLLRRRRLLL,,,,7229,0,,,,,,clockwise square,2339,100000,100000000,completed,,0,,,,,,0
 LRRRRRLLLLRRR,13,finite,,,,,7230,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLLLLLRRRRLLL,13,finite,,,,,7231,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRRRLLL,13,excluded,LLLLLLRRRRLLL,,,,7231,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLLLRRR,13,finite,,,,,7232,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRRRLLL,13,finite,,,,,7233,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLLRLLLRRR,13,finite,,,,,7234,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
@@ -7869,7 +7869,7 @@ LLRLLLRLRLLLL,13,finite,,,,,7867,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRRRLRLRRRR,13,finite,,,,,7868,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLLLLRLRLLLL,13,excluded,LRLLLLRLRLLLL,,,,7869,0,,,,,,clockwise square,1748,100000,100000000,completed,,0,,,,,,0
 LRRRRRLRLRRRR,13,finite,,,,,7870,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLLLLLRLRLLLL,13,finite,,,,,7871,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRLRLLLL,13,excluded,LLLLLLRLRLLLL,,,,7871,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLRRLRRRR,13,finite,,,,,7872,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLRLLLL,13,finite,,,,,7873,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLLRRLRRRR,13,excluded,LRLLLLRRLRRRR,,,,7874,0,,,,,,clockwise square,2187,100000,100000000,completed,,0,,,,,,0
@@ -10262,7 +10262,7 @@ LLRLRLLLLLLRLR,14,finite,,,,,10260,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRRRRRRLRL,14,finite,,,,,10261,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLLLLRLR,14,finite,,,,,10262,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRRRRRLRL,14,finite,,,,,10263,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRRLLLLLLRLR,14,finite,,,,,10264,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLRRLLLLLLRLR,14,excluded,LLLRRLLLLLLRLR,,,,10264,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRLLRRRRRRLRL,14,finite,,,,,10265,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLRRLLLLLLRLR,14,finite,,,,,10266,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLRLLRRRRRRLRL,14,atlas,LLRLLRRRRRRLRL,18,-1,-1,10267,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -10286,7 +10286,7 @@ LLRRLRLLLLLRLR,14,finite,,,,,10284,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRRRRRLRL,14,finite,,,,,10285,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLLLLRLR,14,finite,,,,,10286,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLLRLRRRRRLRL,14,finite,,,,,10287,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLRRLLLLLRLR,14,finite,,,,,10288,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRRLLLLLRLR,14,excluded,LLLLRRLLLLLRLR,,,,10288,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRLRL,14,finite,,,,,10289,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLRLR,14,finite,,,,,10290,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRRLRL,14,finite,,,,,10291,0,,,,,,,,100000,10000000000,completed,,0,,,,,,0
@@ -10334,7 +10334,7 @@ LLRRRLRLLLLRLR,14,replay,LLRRRLRLLLLRLR,70,-1,1,10332,673,,fourteen/certificates
 LRLLLRLRRRRLRL,14,finite,,,,,10333,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLLLLRLR,14,finite,,,,,10334,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRRRLRL,14,finite,,,,,10335,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLLLLRLR,14,finite,,,,,10336,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLLLLRLR,14,excluded,LLLLLRRLLLLRLR,,,,10336,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRLLRRRRLRL,14,finite,,,,,10337,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLRRLLLLRLR,14,excluded,LRLLLRRLLLLRLR,,,,10338,0,,,,,,clockwise square,2656,100000,100000000,completed,,0,,,,,,0
 LLRRRLLRRRRLRL,14,finite,,,,,10339,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
@@ -10430,7 +10430,7 @@ LLRRRRLRLLLRLR,14,finite,,,,,10428,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRRRLRL,14,excluded,LRLLLLRLRRRLRL,,,,10429,0,,,,,,clockwise square,1904,100000,100000000,completed,,0,,,,,,0
 LRRRRRLRLLLRLR,14,finite,,,,,10430,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLRRRLRL,14,replay,LLLLLLRLRRRLRL,324,-2,2,10431,680,,volunteer-replays.csv.gz:3,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLLLLLRRLLLRLR,14,finite,,,,,10432,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRLLLRLR,14,excluded,LLLLLLRRLLLRLR,,,,10432,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLRRRLRL,14,finite,,,,,10433,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLLLRLR,14,excluded,LRLLLLRRLLLRLR,,,,10434,0,,,,,,clockwise square,1967,100000,100000000,completed,,0,,,,,,0
 LLRRRRLLRRRLRL,14,finite,,,,,10435,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
@@ -10622,7 +10622,7 @@ LLRRRRRLRLLRLR,14,finite,,,,,10620,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLLLRLRRLRL,14,excluded,LRLLLLLRLRRLRL,,,,10621,0,,,,,,clockwise square,1361,100000,100000000,completed,,0,,,,,,0
 LRRRRRRLRLLRLR,14,finite,,,,,10622,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLRRLRL,14,finite,,,,,10623,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRRLLRLR,14,finite,,,,,10624,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLLLLLLRRLLRLR,14,excluded,LLLLLLLRRLLRLR,,,,10624,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,1000000000,completed,,0,,,,,,0
 LRRRRRRLLRRLRL,14,finite,,,,,10625,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLLRLR,14,excluded,LRLLLLLRRLLRLR,,,,10626,0,,,,,,clockwise square,1453,100000,100000000,completed,,0,,,,,,0
 LLRRRRRLLRRLRL,14,finite,,,,,10627,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
@@ -11006,7 +11006,7 @@ LLRRRRRRLRLRLR,14,finite,,,,,11004,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLRLRL,14,excluded,LRLLLLLLRLRLRL,,,,11005,0,,,,,,clockwise square,1039,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRLRLRLR,14,finite,,,,,11006,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRLRLRL,14,finite,,,,,11007,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLRRLRLR,14,finite,,,,,11008,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRRLRLR,14,excluded,LLLLLLLLRRLRLR,,,,11008,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLLRLRL,14,finite,,,,,11009,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRRLRLR,14,excluded,LRLLLLLLRRLRLR,,,,11010,0,,,,,,clockwise square,1131,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRLLRLRL,14,finite,,,,,11011,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -11773,8 +11773,8 @@ LLRLLLLLLRLLRL,14,excluded,LLRLLLLLLRLLRL,,,,11771,0,,,,,,east square,144,100000
 LLRRRRRRRLRRLR,14,finite,,,,,11772,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLLRL,14,excluded,LRLLLLLLLRLLRL,,,,11773,0,,,,,,clockwise square,860,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRLRRLR,14,finite,,,,,11774,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
-LLLLLLLLLRLLRL,14,finite,,,,,11775,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLRRRLR,14,finite,,,,,11776,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRLLRL,14,excluded,LLLLLLLLLRLLRL,,,,11775,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRRRLR,14,excluded,LLLLLLLLLRRRLR,,,,11776,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLLLRL,14,finite,,,,,11777,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLLRRRLR,14,excluded,LRLLLLLLLRRRLR,,,,11778,0,,,,,,clockwise square,949,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRRLLLRL,14,finite,,,,,11779,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
@@ -12606,7 +12606,7 @@ LLRRRRLLRLLLRR,14,finite,,,,,12604,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLRRRLL,14,excluded,LRLLLLRRLRRRLL,,,,12605,0,,,,,,clockwise square,2168,100000,100000000,completed,,0,,,,,,0
 LRRRRRLLRLLLRR,14,finite,,,,,12606,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLRRLRRRLL,14,replay,LLLLLLRRLRRRLL,384,2,-2,12607,794,,fourteen/certificates.csv:517,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLLLLLRLRLLLRR,14,finite,,,,,12608,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
+LLLLLLRLRLLLRR,14,excluded,LLLLLLRLRLLLRR,,,,12608,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,100000000,completed,,0,,,,,,0
 LRRRRRLRLRRRLL,14,finite,,,,,12609,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRLLLRR,14,excluded,LRLLLLRLRLLLRR,,,,12610,0,,,,,,clockwise square,1770,100000,100000000,completed,,0,,,,,,0
 LLRRRRLRLRRRLL,14,finite,,,,,12611,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -12926,7 +12926,7 @@ LLRRRRRLLRLLRR,14,finite,,,,,12924,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLRRLL,14,excluded,LRLLLLLRRLRRLL,,,,12925,0,,,,,,clockwise square,1517,100000,100000000,completed,,0,,,,,,0
 LRRRRRRLLRLLRR,14,finite,,,,,12926,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LLLLLLLRRLRRLL,14,excluded,LLLLLLLRRLRRLL,,,,12927,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRLRLLRR,14,finite,,,,,12928,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRLRLLRR,14,excluded,LLLLLLLRLRLLRR,,,,12928,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLRLRRLL,14,finite,,,,,12929,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRLLRR,14,excluded,LRLLLLLRLRLLRR,,,,12930,0,,,,,,clockwise square,1304,100000,100000000,completed,,0,,,,,,0
 LLRRRRRLRLRRLL,14,finite,,,,,12931,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -13566,7 +13566,7 @@ LLRRRRRRLLRLRR,14,finite,,,,,13564,0,,,,,,,,100000,10000000,completed,100000000,
 LRLLLLLLRRLRLL,14,excluded,LRLLLLLLRRLRLL,,,,13565,0,,,,,,clockwise square,1122,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRLLRLRR,14,finite,,,,,13566,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLLLLLLRRLRLL,14,excluded,LLLLLLLLRRLRLL,,,,13567,0,,,,,,widening strip,5,100000,10000000000,completed,,0,,,,,,0
-LLLLLLLLRLRLRR,14,finite,,,,,13568,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRLRLRR,14,excluded,LLLLLLLLRLRLRR,,,,13568,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLRLRLL,14,finite,,,,,13569,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLLLLRLRLRR,14,excluded,LRLLLLLLRLRLRR,,,,13570,0,,,,,,clockwise square,1046,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRLRLRLL,14,finite,,,,,13571,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -14846,7 +14846,7 @@ LLRRRRRRRLLRRR,14,finite,,,,,14844,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRRLLL,14,excluded,LRLLLLLLLRRLLL,,,,14845,0,,,,,,clockwise square,910,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRLLRRR,14,finite,,,,,14846,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRRLLL,14,excluded,LLLLLLLLLRRLLL,,,,14847,0,,,,,,even cyclic runs,,100000,0,excluded,,0,,,,,,0
-LLLLLLLLLRLRRR,14,finite,,,,,14848,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRLRRR,14,excluded,LLLLLLLLLRLRRR,,,,14848,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLRLLL,14,finite,,,,,14849,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLLRLRRR,14,excluded,LRLLLLLLLRLRRR,,,,14850,0,,,,,,clockwise square,899,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRRLRLLL,14,finite,,,,,14851,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -16061,7 +16061,7 @@ LLRLLLRLRLLLLL,14,finite,,,,,16059,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRRRLRLRRRRR,14,finite,,,,,16060,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLLRLRLLLLL,14,excluded,LRLLLLRLRLLLLL,,,,16061,0,,,,,,clockwise square,1749,100000,100000000,completed,,0,,,,,,0
 LRRRRRLRLRRRRR,14,finite,,,,,16062,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
-LLLLLLRLRLLLLL,14,finite,,,,,16063,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRLRLLLLL,14,excluded,LLLLLLRLRLLLLL,,,,16063,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLRRLRRRRR,14,replay,LLLLLLRRLRRRRR,268,-2,-2,16064,969,,fourteen/certificates.csv:451,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRLLRLLLLL,14,finite,,,,,16065,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLRRRRR,14,excluded,LRLLLLRRLRRRRR,,,,16066,0,,,,,,clockwise square,2195,100000,100000000,completed,,0,,,,,,0
@@ -17917,7 +17917,7 @@ LLRLLLLLLRLRRRL,15,excluded,LLRLLLLLLRLRRRL,,,,17915,0,,,,,,east square,180,1000
 LLRRRRRRRLRLLLR,15,finite,,,,,17916,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLRRRL,15,excluded,LRLLLLLLLRLRRRL,,,,17917,0,,,,,,clockwise square,900,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRLRLLLR,15,finite,,,,,17918,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
-LLLLLLLLLRLRRRL,15,finite,,,,,17919,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRLRRRL,15,excluded,LLLLLLLLLRLRRRL,,,,17919,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRRLLLR,15,finite,,,,,17920,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLLRRRL,15,finite,,,,,17921,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRRLLLR,15,excluded,LRLLLLLLLRRLLLR,,,,17922,0,,,,,,clockwise square,914,100000,10000000,completed,100000000,0,,,,,,0
@@ -19197,7 +19197,7 @@ LLRLLLLLRLRLRRL,15,excluded,LLRLLLLLRLRLRRL,,,,19195,0,,,,,,east square,281,1000
 LLRRRRRRLRLRLLR,15,finite,,,,,19196,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLRLRRL,15,excluded,LRLLLLLLRLRLRRL,,,,19197,0,,,,,,clockwise square,1047,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRLRLRLLR,15,finite,,,,,19198,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
-LLLLLLLLRLRLRRL,15,finite,,,,,19199,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRLRLRRL,15,excluded,LLLLLLLLRLRLRRL,,,,19199,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRRLRLLR,15,finite,,,,,19200,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLLRLRRL,15,finite,,,,,19201,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRRLRLLR,15,excluded,LRLLLLLLRRLRLLR,,,,19202,0,,,,,,clockwise square,1128,100000,10000000,completed,100000000,0,,,,,,0
@@ -19837,7 +19837,7 @@ LLRLLLLRLRLLRRL,15,finite,,,,,19835,0,,,,,,,,100000,10000000,completed,,0,400000
 LLRRRRRLRLRRLLR,15,finite,,,,,19836,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRLLRRL,15,excluded,LRLLLLLRLRLLRRL,,,,19837,0,,,,,,clockwise square,1305,100000,100000000,completed,,0,,,,,,0
 LRRRRRRLRLRRLLR,15,finite,,,,,19838,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRLRLLRRL,15,finite,,,,,19839,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRLRLLRRL,15,excluded,LLLLLLLRLRLLRRL,,,,19839,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRRLRRLLR,15,finite,,,,,19840,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLLRLLRRL,15,finite,,,,,19841,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLRRLLR,15,excluded,LRLLLLLRRLRRLLR,,,,19842,0,,,,,,clockwise square,1521,100000,100000000,completed,,0,,,,,,0
@@ -20157,7 +20157,7 @@ LLRLLLRLRLLLRRL,15,finite,,,,,20155,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRRRLRLRRRLLR,15,finite,,,,,20156,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRLLLRRL,15,excluded,LRLLLLRLRLLLRRL,,,,20157,0,,,,,,clockwise square,1771,100000,100000000,completed,,0,,,,,,0
 LRRRRRLRLRRRLLR,15,finite,,,,,20158,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRLRLLLRRL,15,finite,,,,,20159,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRLRLLLRRL,15,excluded,LLLLLLRLRLLLRRL,,,,20159,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLRRLRRRLLR,15,finite,,,,,20160,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLRLLLRRL,15,finite,,,,,20161,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLRRRLLR,15,excluded,LRLLLLRRLRRRLLR,,,,20162,0,,,,,,clockwise square,2174,100000,100000000,completed,,0,,,,,,0
@@ -20502,7 +20502,7 @@ LLRLRLLLLLLLRLR,15,finite,,,,,20500,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRRRRRRRLRL,15,finite,,,,,20501,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLLLLLRLR,15,finite,,,,,20502,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRRRRRRLRL,15,finite,,,,,20503,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRRLLLLLLLRLR,15,finite,,,,,20504,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLRRLLLLLLLRLR,15,excluded,LLLRRLLLLLLLRLR,,,,20504,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRLLRRRRRRRLRL,15,finite,,,,,20505,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLLLLLLLRLR,15,finite,,,,,20506,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRRRRRRRLRL,15,atlas,LLRLLRRRRRRRLRL,18,-1,-1,20507,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -20989,7 +20989,7 @@ LLRLLLLLLRRRLRL,15,excluded,LLRLLLLLLRRRLRL,,,,20987,0,,,,,,east square,227,1000
 LLRRRRRRRLLLRLR,15,finite,,,,,20988,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRRRLRL,15,excluded,LRLLLLLLLRRRLRL,,,,20989,0,,,,,,clockwise square,950,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRLLLRLR,15,finite,,,,,20990,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
-LLLLLLLLLRRRLRL,15,finite,,,,,20991,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRRRLRL,15,excluded,LLLLLLLLLRRRLRL,,,,20991,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRLLRLR,15,finite,,,,,20992,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLRRLRL,15,finite,,,,,20993,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLLRLR,15,excluded,LRLLLLLLLRLLRLR,,,,20994,0,,,,,,clockwise square,864,100000,10000000,completed,100000000,0,,,,,,0
@@ -21757,7 +21757,7 @@ LLRLLLLLRRLRLRL,15,excluded,LLRLLLLLRRLRLRL,,,,21755,0,,,,,,east square,347,1000
 LLRRRRRRLLRLRLR,15,finite,,,,,21756,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRRLRLRL,15,excluded,LRLLLLLLRRLRLRL,,,,21757,0,,,,,,clockwise square,1132,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRLLRLRLR,15,finite,,,,,21758,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
-LLLLLLLLRRLRLRL,15,finite,,,,,21759,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRRLRLRL,15,excluded,LLLLLLLLRRLRLRL,,,,21759,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRLRLRLR,15,finite,,,,,21760,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLRLRLRL,15,finite,,,,,21761,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLRLRLR,15,excluded,LRLLLLLLRLRLRLR,,,,21762,0,,,,,,clockwise square,1043,100000,100000000,completed,,0,,,,,,0
@@ -22141,7 +22141,7 @@ LLRLLLLRRLLRLRL,15,excluded,LLRLLLLRRLLRLRL,,,,22139,0,,,,,,east square,506,1000
 LLRRRRRLLRRLRLR,15,finite,,,,,22140,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLLRLRL,15,excluded,LRLLLLLRRLLRLRL,,,,22141,0,,,,,,clockwise square,1454,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRLLRRLRLR,15,finite,,,,,22142,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRRLLRLRL,15,finite,,,,,22143,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRLLRLRL,15,excluded,LLLLLLLRRLLRLRL,,,,22143,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLRRLRLR,15,finite,,,,,22144,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRLRLLRLRL,15,finite,,,,,22145,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRRLRLR,15,excluded,LRLLLLLRLRRLRLR,,,,22146,0,,,,,,clockwise square,1365,100000,10000000,completed,100000000,0,,,,,,0
@@ -22333,7 +22333,7 @@ LLRLLLRRLLLRLRL,15,finite,,,,,22331,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRRRLLRRRLRLR,15,finite,,,,,22332,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLLLRLRL,15,excluded,LRLLLLRRLLLRLRL,,,,22333,0,,,,,,clockwise square,1968,100000,100000000,completed,,0,,,,,,0
 LRRRRRLLRRRLRLR,15,finite,,,,,22334,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRRLLLRLRL,15,finite,,,,,22335,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRLLLRLRL,15,excluded,LLLLLLRRLLLRLRL,,,,22335,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLRRRLRLR,15,finite,,,,,22336,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRLLLRLRL,15,finite,,,,,22337,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRRRLRLR,15,excluded,LRLLLLRLRRRLRLR,,,,22338,0,,,,,,clockwise square,1907,100000,100000000,completed,,0,,,,,,0
@@ -22429,7 +22429,7 @@ LLRLLRRLLLLRLRL,15,atlas,LLRLLRRLLLLRLRL,18,-1,-1,22427,14,,,,,,,,100000,1000000
 LLRRRLLRRRRLRLR,15,finite,,,,,22428,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLLLLRLRL,15,excluded,LRLLLRRLLLLRLRL,,,,22429,0,,,,,,clockwise square,2657,100000,100000000,completed,,0,,,,,,0
 LRRRRLLRRRRLRLR,15,finite,,,,,22430,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLLLLRLRL,15,finite,,,,,22431,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLLLLRLRL,15,excluded,LLLLLRRLLLLRLRL,,,,22431,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRRRLRLR,15,finite,,,,,22432,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLLLLRLRL,15,finite,,,,,22433,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLRRRRLRLR,15,finite,,,,,22434,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -22477,7 +22477,7 @@ LLRLRRLLLLLRLRL,15,excluded,LLRLRRLLLLLRLRL,,,,22475,0,,,,,,expanding path (inte
 LLRRLLRRRRRLRLR,15,finite,,,,,22476,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLRLRL,15,finite,,,,,22477,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRLRLR,15,finite,,,,,22478,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLRRLLLLLRLRL,15,finite,,,,,22479,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRRLLLLLRLRL,15,excluded,LLLLRRLLLLLRLRL,,,,22479,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRRRRLRLR,15,finite,,,,,22480,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLLLLRLRL,15,finite,,,,,22481,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRRRRRLRLR,15,finite,,,,,22482,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -22501,7 +22501,7 @@ LLRRRLLLLLLRLRL,15,replay,LLRRRLLLLLLRLRL,196,-2,2,22499,906,,fifteen/certificat
 LLRLLRRRRRRLRLR,15,atlas,LLRLLRRRRRRLRLR,18,-1,-1,22500,5,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRRLLLLLLRLRL,15,finite,,,,,22501,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRRRRRRLRLR,15,finite,,,,,22502,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRRLLLLLLRLRL,15,finite,,,,,22503,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLRRLLLLLLRLRL,15,excluded,LLLRRLLLLLLRLRL,,,,22503,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLRLRRRRRRLRLR,15,finite,,,,,22504,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLLLLRLRL,15,finite,,,,,22505,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRRRRRRLRLR,15,finite,,,,,22506,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -24894,7 +24894,7 @@ LLRRRRLLRLLLLRR,15,finite,,,,,24892,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLRRRRLL,15,excluded,LRLLLLRRLRRRRLL,,,,24893,0,,,,,,clockwise square,2189,100000,100000000,completed,,0,,,,,,0
 LRRRRRLLRLLLLRR,15,finite,,,,,24894,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLRRLRRRRLL,15,finite,,,,,24895,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRLRLLLLRR,15,finite,,,,,24896,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRLRLLLLRR,15,excluded,LLLLLLRLRLLLLRR,,,,24896,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRLRRRRLL,15,finite,,,,,24897,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLLLLRLRLLLLRR,15,excluded,LRLLLLRLRLLLLRR,,,,24898,0,,,,,,clockwise square,1759,100000,100000000,completed,,0,,,,,,0
 LLRRRRLRLRRRRLL,15,finite,,,,,24899,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -25534,7 +25534,7 @@ LLRRRRLRRRLLLRR,15,finite,,,,,25532,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLLLRRRLL,15,finite,,,,,25533,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRRRLLLRR,15,finite,,,,,25534,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLLLRRRLL,15,finite,,,,,25535,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRRRRLLLRR,15,finite,,,,,25536,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRRRLLLRR,15,excluded,LLLLLLRRRRLLLRR,,,,25536,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLLLRRRLL,15,finite,,,,,25537,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRRRLLLRR,15,excluded,LRLLLLRRRRLLLRR,,,,25538,0,,,,,,clockwise square,2351,100000,100000000,completed,,0,,,,,,0
 LLRRRRLLLLRRRLL,15,finite,,,,,25539,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -26494,7 +26494,7 @@ LLRRRRRLRRRLLRR,15,finite,,,,,26492,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLLLRRLL,15,finite,,,,,26493,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLRRRLLRR,15,finite,,,,,26494,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLLLRRLL,15,finite,,,,,26495,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRRRRLLRR,15,finite,,,,,26496,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRRRLLRR,15,excluded,LLLLLLLRRRRLLRR,,,,26496,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLLLLRRLL,15,finite,,,,,26497,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRRRLLRR,15,excluded,LRLLLLLRRRRLLRR,,,,26498,0,,,,,,clockwise square,1635,100000,100000000,completed,,0,,,,,,0
 LLRRRRRLLLLRRLL,15,finite,,,,,26499,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -28157,7 +28157,7 @@ LLRLLLLLLRLLRLL,15,excluded,LLRLLLLLLRLLRLL,,,,28155,0,,,,,,east square,145,1000
 LLRRRRRRRLRRLRR,15,finite,,,,,28156,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLLRLLRLL,15,excluded,LRLLLLLLLRLLRLL,,,,28157,0,,,,,,clockwise square,861,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRRLRRLRR,15,finite,,,,,28158,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLRLLRLL,15,finite,,,,,28159,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRLLRLL,15,excluded,LLLLLLLLLRLLRLL,,,,28159,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRRRLRR,15,replay,LLLLLLLLLRRRLRR,1392,-4,4,28160,1491,,spatial-replays.csv.gz:385,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRRRRLLLRLL,15,finite,,,,,28161,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRRRLRR,15,excluded,LRLLLLLLLRRRLRR,,,,28162,0,,,,,,clockwise square,953,100000,100000000,completed,,0,,,,,,0
@@ -28414,7 +28414,7 @@ LLRRRRRRLRRRLRR,15,finite,,,,,28412,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLLLRLL,15,excluded,LRLLLLLLRLLLRLL,,,,28413,0,,,,,,clockwise square,979,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRLRRRLRR,15,finite,,,,,28414,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRLLLRLL,15,finite,,,,,28415,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLRRRRLRR,15,finite,,,,,28416,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRRRRLRR,15,excluded,LLLLLLLLRRRRLRR,,,,28416,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLLLLRLL,15,finite,,,,,28417,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLRRRRLRR,15,excluded,LRLLLLLLRRRRLRR,,,,28418,0,,,,,,clockwise square,1201,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRLLLLRLL,15,finite,,,,,28419,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -30742,7 +30742,7 @@ LLRLRLLLLLLRRRR,15,finite,,,,,30740,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRRRRRRLLLL,15,finite,,,,,30741,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLLLLRRRR,15,finite,,,,,30742,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRRRRRLLLL,15,finite,,,,,30743,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRRLLLLLLRRRR,15,finite,,,,,30744,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLRRLLLLLLRRRR,15,excluded,LLLRRLLLLLLRRRR,,,,30744,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRLLRRRRRRLLLL,15,finite,,,,,30745,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLLLLLLRRRR,15,finite,,,,,30746,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRRRRRRLLLL,15,atlas,LLRLLRRRRRRLLLL,18,-1,-1,30747,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -30766,7 +30766,7 @@ LLRRLRLLLLLRRRR,15,finite,,,,,30764,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRRRRRLLLL,15,finite,,,,,30765,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLLLLRRRR,15,finite,,,,,30766,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRRRRLLLL,15,finite,,,,,30767,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLRRLLLLLRRRR,15,finite,,,,,30768,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRRLLLLLRRRR,15,excluded,LLLLRRLLLLLRRRR,,,,30768,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRLLLL,15,finite,,,,,30769,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLRRRR,15,finite,,,,,30770,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRLLRRRRRLLLL,15,finite,,,,,30771,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -30814,7 +30814,7 @@ LLRRRLRLLLLRRRR,15,finite,,,,,30812,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLRRRRLLLL,15,finite,,,,,30813,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLLLLRRRR,15,finite,,,,,30814,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRRRLLLL,15,finite,,,,,30815,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLLLLRRRR,15,finite,,,,,30816,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLLLLRRRR,15,excluded,LLLLLRRLLLLRRRR,,,,30816,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRLLRRRRLLLL,15,finite,,,,,30817,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLLLLRRRR,15,excluded,LRLLLRRLLLLRRRR,,,,30818,0,,,,,,clockwise square,2677,100000,100000000,completed,,0,,,,,,0
 LLRRRLLRRRRLLLL,15,finite,,,,,30819,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -30910,7 +30910,7 @@ LLRRRRLRLLLRRRR,15,finite,,,,,30908,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRRRLLLL,15,excluded,LRLLLLRLRRRLLLL,,,,30909,0,,,,,,clockwise square,1896,100000,100000000,completed,,0,,,,,,0
 LRRRRRLRLLLRRRR,15,finite,,,,,30910,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLRRRLLLL,15,finite,,,,,30911,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRRLLLRRRR,15,finite,,,,,30912,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRLLLRRRR,15,excluded,LLLLLLRRLLLRRRR,,,,30912,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLRRRLLLL,15,finite,,,,,30913,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLLLRRRR,15,excluded,LRLLLLRRLLLRRRR,,,,30914,0,,,,,,clockwise square,1987,100000,100000000,completed,,0,,,,,,0
 LLRRRRLLRRRLLLL,15,finite,,,,,30915,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -31102,7 +31102,7 @@ LLRRRRRLRLLRRRR,15,finite,,,,,31100,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRRLLLL,15,excluded,LRLLLLLRLRRLLLL,,,,31101,0,,,,,,clockwise square,1346,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRLRLLRRRR,15,finite,,,,,31102,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LLLLLLLRLRRLLLL,15,replay,LLLLLLLRLRRLLLL,192,-2,2,31103,806,,fifteen/certificates.csv:601,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
-LLLLLLLRRLLRRRR,15,finite,,,,,31104,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRLLRRRR,15,excluded,LLLLLLLRRLLRRRR,,,,31104,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLLRRLLLL,15,finite,,,,,31105,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLLRRRR,15,excluded,LRLLLLLRRLLRRRR,,,,31106,0,,,,,,clockwise square,1472,100000,100000000,completed,,0,,,,,,0
 LLRRRRRLLRRLLLL,15,finite,,,,,31107,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -31486,7 +31486,7 @@ LLRRRRRRLRLRRRR,15,finite,,,,,31484,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLRLLLL,15,excluded,LRLLLLLLRLRLLLL,,,,31485,0,,,,,,clockwise square,1025,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRLRLRRRR,15,finite,,,,,31486,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRLRLLLL,15,excluded,LLLLLLLLRLRLLLL,,,,31487,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLRRLRRRR,15,finite,,,,,31488,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRRLRRRR,15,excluded,LLLLLLLLRRLRRRR,,,,31488,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLLRLLLL,15,finite,,,,,31489,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
 LRLLLLLLRRLRRRR,15,excluded,LRLLLLLLRRLRRRR,,,,31490,0,,,,,,clockwise square,1150,100000,100000000,completed,,0,,,,,,0
 LLRRRRRRLLRLLLL,15,finite,,,,,31491,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -31805,7 +31805,7 @@ LLRLLLRRRRLLLLL,15,finite,,,,,31803,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRRRLLLLRRRRR,15,finite,,,,,31804,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLLLLRRRRLLLLL,15,excluded,LRLLLLRRRRLLLLL,,,,31805,0,,,,,,clockwise square,2341,100000,100000000,completed,,0,,,,,,0
 LRRRRRLLLLRRRRR,15,finite,,,,,31806,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRRRRLLLLL,15,finite,,,,,31807,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRRRLLLLL,15,excluded,LLLLLLRRRRLLLLL,,,,31807,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLLLRRRRR,15,finite,,,,,31808,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRRRLLLLL,15,finite,,,,,31809,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLLLRRRRR,15,finite,,,,,31810,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -32254,7 +32254,7 @@ LLRRRRRRRLRRRRR,15,finite,,,,,32252,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLLLLL,15,finite,,,,,32253,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLRRRRR,15,finite,,,,,32254,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRLLLLL,15,finite,,,,,32255,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
-LLLLLLLLLRRRRRR,15,finite,,,,,32256,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRRRRRR,15,excluded,LLLLLLLLLRRRRRR,,,,32256,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLLLLLL,15,finite,,,,,32257,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRRRRRR,15,excluded,LRLLLLLLLRRRRRR,,,,32258,0,,,,,,clockwise square,969,100000,10000000,completed,100000000,0,,,,,,0
 LLRRRRRRRLLLLLL,15,finite,,,,,32259,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -32445,7 +32445,7 @@ LLRLLLRLRLLLLLL,15,finite,,,,,32443,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRRRRLRLRRRRRR,15,finite,,,,,32444,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRLLLLLL,15,excluded,LRLLLLRLRLLLLLL,,,,32445,0,,,,,,clockwise square,1750,100000,100000000,completed,,0,,,,,,0
 LRRRRRLRLRRRRRR,15,finite,,,,,32446,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRLRLLLLLL,15,finite,,,,,32447,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRLRLLLLLL,15,excluded,LLLLLLRLRLLLLLL,,,,32447,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLRRLRRRRRR,15,finite,,,,,32448,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLRLLLLLL,15,finite,,,,,32449,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLRRRRRR,15,excluded,LRLLLLRRLRRRRRR,,,,32450,0,,,,,,clockwise square,2199,100000,10000000,completed,100000000,0,,,,,,0
@@ -34045,7 +34045,7 @@ LLRLLLLLRRLRRRRL,16,excluded,LLRLLLLLRRLRRRRL,,,,34043,0,,,,,,east square,365,10
 LLRRRRRRLLRLLLLR,16,finite,,,,,34044,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRRLRRRRL,16,excluded,LRLLLLLLRRLRRRRL,,,,34045,0,,,,,,clockwise square,1151,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRLLRLLLLR,16,finite,,,,,34046,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLRRLRRRRL,16,finite,,,,,34047,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRRLRRRRL,16,excluded,LLLLLLLLRRLRRRRL,,,,34047,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRLRLLLLR,16,finite,,,,,34048,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLRLRRRRL,16,finite,,,,,34049,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLRLLLLR,16,excluded,LRLLLLLLRLRLLLLR,,,,34050,0,,,,,,clockwise square,1027,100000,10000000,completed,100000000,0,,,,,,0
@@ -34621,7 +34621,7 @@ LLRLLLRRLLLRRRRL,16,finite,,,,,34619,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LLRRRRLLRRRLLLLR,16,finite,,,,,34620,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLLLRRRRL,16,excluded,LRLLLLRRLLLRRRRL,,,,34621,0,,,,,,clockwise square,1989,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLRRRLLLLR,16,finite,,,,,34622,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRRLLLRRRRL,16,finite,,,,,34623,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRLLLRRRRL,16,excluded,LLLLLLRRLLLRRRRL,,,,34623,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLRRRLLLLR,16,finite,,,,,34624,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRLLLRRRRL,16,finite,,,,,34625,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRRRLLLLR,16,finite,,,,,34626,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -34765,7 +34765,7 @@ LLRLRRLLLLLRRRRL,16,replay,LLRLRRLLLLLRRRRL,324,2,-2,34763,1763,,sixteen/certifi
 LLRRLLRRRRRLLLLR,16,finite,,,,,34764,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLRRRRL,16,finite,,,,,34765,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRLLLLR,16,finite,,,,,34766,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLRRLLLLLRRRRL,16,finite,,,,,34767,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRRLLLLLRRRRL,16,excluded,LLLLRRLLLLLRRRRL,,,,34767,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRRRRLLLLR,16,finite,,,,,34768,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLLLLRRRRL,16,finite,,,,,34769,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRRRRRLLLLR,16,finite,,,,,34770,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -37117,7 +37117,7 @@ LLRLLLLLRRRRLRRL,16,excluded,LLRLLLLLRRRRLRRL,,,,37115,0,,,,,,east square,413,10
 LLRRRRRRLLLLRLLR,16,finite,,,,,37116,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRRRRLRRL,16,excluded,LRLLLLLLRRRRLRRL,,,,37117,0,,,,,,clockwise square,1202,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRLLLLRLLR,16,finite,,,,,37118,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLRRRRLRRL,16,finite,,,,,37119,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRRRRLRRL,16,excluded,LLLLLLLLRRRRLRRL,,,,37119,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRLLLRLLR,16,atlas,LLLLLLLLRLLLRLLR,380,-2,2,37120,1852,,sixteen/certificates.csv:1842,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRRRLRRRLRRL,16,finite,,,,,37121,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLLLRLLR,16,excluded,LRLLLLLLRLLLRLLR,,,,37122,0,,,,,,clockwise square,981,100000,10000000,completed,100000000,0,,,,,,0
@@ -39997,7 +39997,7 @@ LLRLLLRRRRLLLRRL,16,finite,,,,,39995,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LLRRRRLLLLRRRLLR,16,finite,,,,,39996,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRRRLLLRRL,16,excluded,LRLLLLRRRRLLLRRL,,,,39997,0,,,,,,clockwise square,2352,100000,100000000,completed,,0,,,,,,0
 LRRRRRLLLLRRRLLR,16,finite,,,,,39998,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRRRRLLLRRL,16,finite,,,,,39999,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRRRLLLRRL,16,excluded,LLLLLLRRRRLLLRRL,,,,39999,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLLLRRRLLR,16,finite,,,,,40000,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRRRLLLRRL,16,finite,,,,,40001,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLLLRRRLLR,16,finite,,,,,40002,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -40637,7 +40637,7 @@ LLRLLLRLRLLLLRRL,16,finite,,,,,40635,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LLRRRRLRLRRRRLLR,16,finite,,,,,40636,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRLLLLRRL,16,excluded,LRLLLLRLRLLLLRRL,,,,40637,0,,,,,,clockwise square,1760,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRLRRRRLLR,16,finite,,,,,40638,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRLRLLLLRRL,16,finite,,,,,40639,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRLRLLLLRRL,16,excluded,LLLLLLRLRLLLLRRL,,,,40639,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLRRLRRRRLLR,16,finite,,,,,40640,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLRLLLLRRL,16,finite,,,,,40641,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLRRRRLLR,16,excluded,LRLLLLRRLRRRRLLR,,,,40642,0,,,,,,clockwise square,2191,100000,10000000,completed,,0,,,,,,0
@@ -40982,7 +40982,7 @@ LLRLRLLLLLLLLRLR,16,finite,,,,,40980,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLRLRRRRRRRRLRL,16,finite,,,,,40981,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLLLLLLRLR,16,finite,,,,,40982,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRRRRRRRLRL,16,finite,,,,,40983,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRRLLLLLLLLRLR,16,finite,,,,,40984,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLRRLLLLLLLLRLR,16,excluded,LLLRRLLLLLLLLRLR,,,,40984,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRLLRRRRRRRRLRL,16,finite,,,,,40985,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLLLLLLLLRLR,16,finite,,,,,40986,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRRRRRRRRLRL,16,atlas,LLRLLRRRRRRRRLRL,18,-1,-1,40987,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -45029,7 +45029,7 @@ LLRRRLLLLLLLRLRL,16,finite,,,,,45027,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LLRLLRRRRRRRLRLR,16,atlas,LLRLLRRRRRRRLRLR,18,-1,-1,45028,5,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRRLLLLLLLRLRL,16,finite,,,,,45029,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRRRRRRRLRLR,16,finite,,,,,45030,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRRLLLLLLLRLRL,16,finite,,,,,45031,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLRRLLLLLLLRLRL,16,excluded,LLLRRLLLLLLLRLRL,,,,45031,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLRLRRRRRRRLRLR,16,finite,,,,,45032,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLLLLLRLRL,16,finite,,,,,45033,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRRRRRRRLRLR,16,finite,,,,,45034,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -49470,7 +49470,7 @@ LLRRRRLLRLLLLLRR,16,finite,,,,,49468,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLLLLRRLRRRRRLL,16,excluded,LRLLLLRRLRRRRRLL,,,,49469,0,,,,,,clockwise square,2197,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRLLRLLLLLRR,16,finite,,,,,49470,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLLLLRRLRRRRRLL,16,atlas,LLLLLLRRLRRRRRLL,18996,42,-42,49471,2256,,sixteen/certificates.csv:2212,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRLRLLLLLRR,16,finite,,,,,49472,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRLRLLLLLRR,16,excluded,LLLLLLRLRLLLLLRR,,,,49472,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRLRRRRRLL,16,finite,,,,,49473,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLLRLRLLLLLRR,16,excluded,LRLLLLRLRLLLLLRR,,,,49474,0,,,,,,clockwise square,1754,100000,10000000,completed,,0,,,,,,0
 LLRRRRLRLRRRRRLL,16,finite,,,,,49475,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -50685,7 +50685,7 @@ LLRLLLLLLRLRRRLL,16,excluded,LLRLLLLLLRLRRRLL,,,,50683,0,,,,,,east square,181,10
 LLRRRRRRRLRLLLRR,16,finite,,,,,50684,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLRRRLL,16,excluded,LRLLLLLLLRLRRRLL,,,,50685,0,,,,,,clockwise square,901,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRRLRLLLRR,16,finite,,,,,50686,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
-LLLLLLLLLRLRRRLL,16,finite,,,,,50687,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRLRRRLL,16,excluded,LLLLLLLLLRLRRRLL,,,,50687,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRRLLLRR,16,excluded,LLLLLLLLLRRLLLRR,,,,50688,0,,,,,,logarithmic radius (Lean),,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLLRRRLL,16,finite,,,,,50689,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRRLLLRR,16,excluded,LRLLLLLLLRRLLLRR,,,,50690,0,,,,,,clockwise square,916,100000,10000000,completed,100000000,0,,,,,,0
@@ -51965,7 +51965,7 @@ LLRLLLLLRLRLRRLL,16,excluded,LLRLLLLLRLRLRRLL,,,,51963,0,,,,,,east square,282,10
 LLRRRRRRLRLRLLRR,16,finite,,,,,51964,0,,,,,,,,100000,10000000,completed,100000000,0,,,,,,0
 LRLLLLLLRLRLRRLL,16,excluded,LRLLLLLLRLRLRRLL,,,,51965,0,,,,,,clockwise square,1048,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRLRLRLLRR,16,finite,,,,,51966,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLRLRLRRLL,16,finite,,,,,51967,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRLRLRRLL,16,excluded,LLLLLLLLRLRLRRLL,,,,51967,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRRLRLLRR,16,replay,LLLLLLLLRRLRLLRR,412,2,-2,51968,2333,,sixteen/certificates.csv:1886,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRRRRRRRLLRLRRLL,16,finite,,,,,51969,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRRLRLLRR,16,excluded,LRLLLLLLRRLRLLRR,,,,51970,0,,,,,,clockwise square,1130,100000,100000000,completed,,0,,,,,,0
@@ -52605,7 +52605,7 @@ LLRLLLLRLRLLRRLL,16,finite,,,,,52603,0,,,,,,,,100000,10000000,completed,,0,40000
 LLRRRRRLRLRRLLRR,16,finite,,,,,52604,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
 LRLLLLLRLRLLRRLL,16,excluded,LRLLLLLRLRLLRRLL,,,,52605,0,,,,,,clockwise square,1306,100000,100000000,completed,,0,,,,,,0
 LRRRRRRLRLRRLLRR,16,finite,,,,,52606,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRLRLLRRLL,16,finite,,,,,52607,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRLRLLRRLL,16,excluded,LLLLLLLRLRLLRRLL,,,,52607,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRRLRRLLRR,16,excluded,LLLLLLLRRLRRLLRR,,,,52608,0,,,,,,"homing ants (Miller, positional transfer in Lean)",,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLLRLLRRLL,16,finite,,,,,52609,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLRRLLRR,16,excluded,LRLLLLLRRLRRLLRR,,,,52610,0,,,,,,clockwise square,1523,100000,100000000,completed,,0,,,,,,0
@@ -52925,7 +52925,7 @@ LLRLLLRLRLLLRRLL,16,finite,,,,,52923,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LLRRRRLRLRRRLLRR,16,finite,,,,,52924,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRLLLRRLL,16,excluded,LRLLLLRLRLLLRRLL,,,,52925,0,,,,,,clockwise square,1772,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRLRLRRRLLRR,16,finite,,,,,52926,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRLRLLLRRLL,16,finite,,,,,52927,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRLRLLLRRLL,16,excluded,LLLLLLRLRLLLRRLL,,,,52927,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLRRLRRRLLRR,16,finite,,,,,52928,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLRLLLRRLL,16,finite,,,,,52929,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLRRRLLRR,16,excluded,LRLLLLRRLRRRLLRR,,,,52930,0,,,,,,clockwise square,2176,100000,10000000,completed,,0,,,,,,0
@@ -53757,7 +53757,7 @@ LLRLLLLLLRRRLRLL,16,excluded,LLRLLLLLLRRRLRLL,,,,53755,0,,,,,,east square,228,10
 LLRRRRRRRLLLRLRR,16,finite,,,,,53756,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRRRLRLL,16,excluded,LRLLLLLLLRRRLRLL,,,,53757,0,,,,,,clockwise square,951,100000,100000000,completed,,0,,,,,,0
 LRRRRRRRRLLLRLRR,16,finite,,,,,53758,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLLRRRLRLL,16,finite,,,,,53759,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRRRLRLL,16,excluded,LLLLLLLLLRRRLRLL,,,,53759,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRLLRLRR,16,finite,,,,,53760,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLRRLRLL,16,finite,,,,,53761,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLLRLRR,16,excluded,LRLLLLLLLRLLRLRR,,,,53762,0,,,,,,clockwise square,866,100000,10000000,completed,,0,,,,,,0
@@ -54525,7 +54525,7 @@ LLRLLLLLRRLRLRLL,16,excluded,LLRLLLLLRRLRLRLL,,,,54523,0,,,,,,east square,348,10
 LLRRRRRRLLRLRLRR,16,finite,,,,,54524,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRRLRLRLL,16,excluded,LRLLLLLLRRLRLRLL,,,,54525,0,,,,,,clockwise square,1133,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRRRRLLRLRLRR,16,finite,,,,,54526,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLLRRLRLRLL,16,finite,,,,,54527,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRRLRLRLL,16,excluded,LLLLLLLLRRLRLRLL,,,,54527,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLRLRLRLRR,16,finite,,,,,54528,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRLRLRLRLL,16,finite,,,,,54529,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLRLRLRLRR,16,excluded,LRLLLLLLRLRLRLRR,,,,54530,0,,,,,,clockwise square,1045,100000,10000000,completed,,0,,,,,,0
@@ -54909,7 +54909,7 @@ LLRLLLLRRLLRLRLL,16,excluded,LLRLLLLRRLLRLRLL,,,,54907,0,,,,,,east square,507,10
 LLRRRRRLLRRLRLRR,16,finite,,,,,54908,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRRLLRLRLL,16,excluded,LRLLLLLRRLLRLRLL,,,,54909,0,,,,,,clockwise square,1455,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLLRRLRLRR,16,finite,,,,,54910,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLLRRLLRLRLL,16,finite,,,,,54911,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLRRLLRLRLL,16,excluded,LLLLLLLRRLLRLRLL,,,,54911,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLRLRRLRLRR,16,finite,,,,,54912,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRLRLLRLRLL,16,finite,,,,,54913,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLRLRRLRLRR,16,excluded,LRLLLLLRLRRLRLRR,,,,54914,0,,,,,,clockwise square,1367,100000,100000000,completed,,0,,,,,,0
@@ -55101,7 +55101,7 @@ LLRLLLRRLLLRLRLL,16,finite,,,,,55099,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LLRRRRLLRRRLRLRR,16,finite,,,,,55100,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLLLRLRLL,16,excluded,LRLLLLRRLLLRLRLL,,,,55101,0,,,,,,clockwise square,1969,100000,100000000,completed,,0,,,,,,0
 LRRRRRLLRRRLRLRR,16,finite,,,,,55102,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRRLLLRLRLL,16,finite,,,,,55103,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRRLLLRLRLL,16,excluded,LLLLLLRRLLLRLRLL,,,,55103,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLRLRRRLRLRR,16,finite,,,,,55104,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRLLLRLRLL,16,finite,,,,,55105,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRRRLRLRR,16,finite,,,,,55106,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -55197,7 +55197,7 @@ LLRLLRRLLLLRLRLL,16,atlas,LLRLLRRLLLLRLRLL,18,-1,-1,55195,14,,,,,,,,100000,10000
 LLRRRLLRRRRLRLRR,16,finite,,,,,55196,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRRLLLLRLRLL,16,excluded,LRLLLRRLLLLRLRLL,,,,55197,0,,,,,,clockwise square,2658,100000,10000000,completed,100000000,0,,,,,,0
 LRRRRLLRRRRLRLRR,16,finite,,,,,55198,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLRRLLLLRLRLL,16,finite,,,,,55199,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRRLLLLRLRLL,16,excluded,LLLLLRRLLLLRLRLL,,,,55199,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLRLRRRRLRLRR,16,finite,,,,,55200,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRLRLLLLRLRLL,16,finite,,,,,55201,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLRLRRRRLRLRR,16,finite,,,,,55202,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -55245,7 +55245,7 @@ LLRLRRLLLLLRLRLL,16,replay,LLRLRRLLLLLRLRLL,232,-2,2,55243,417,,sixteen/certific
 LLRRLLRRRRRLRLRR,16,finite,,,,,55244,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRRLLLLLRLRLL,16,finite,,,,,55245,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLLRRRRRLRLRR,16,finite,,,,,55246,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLRRLLLLLRLRLL,16,finite,,,,,55247,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRRLLLLLRLRLL,16,excluded,LLLLRRLLLLLRLRLL,,,,55247,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLRLRRRRRLRLRR,16,finite,,,,,55248,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRLRLLLLLRLRLL,16,finite,,,,,55249,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLRLRRRRRLRLRR,16,finite,,,,,55250,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -55269,7 +55269,7 @@ LLRRRLLLLLLRLRLL,16,atlas,LLRRRLLLLLLRLRLL,228,-2,2,55267,0,,,,,,,,100000,100000
 LLRLLRRRRRRLRLRR,16,atlas,LLRLLRRRRRRLRLRR,18,-1,-1,55268,5,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
 LRLRRLLLLLLRLRLL,16,finite,,,,,55269,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLLRRRRRRLRLRR,16,finite,,,,,55270,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRRLLLLLLRLRLL,16,finite,,,,,55271,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLRRLLLLLLRLRLL,16,excluded,LLLRRLLLLLLRLRLL,,,,55271,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLRLRRRRRRLRLRR,16,finite,,,,,55272,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLLLLRLRLL,16,finite,,,,,55273,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRLRRRRRRLRLRR,16,finite,,,,,55274,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
@@ -60925,7 +60925,7 @@ LLRLLLLLLRLLRLLL,16,excluded,LLRLLLLLLRLLRLLL,,,,60923,0,,,,,,east square,146,10
 LLRRRRRRRLRRLRRR,16,finite,,,,,60924,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRLLRLLL,16,excluded,LRLLLLLLLRLLRLLL,,,,60925,0,,,,,,clockwise square,862,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLRRLRRR,16,finite,,,,,60926,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
-LLLLLLLLLRLLRLLL,16,finite,,,,,60927,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRLLRLLL,16,excluded,LLLLLLLLLRLLRLLL,,,,60927,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLLLLRRRLRRR,16,finite,,,,,60928,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRRRRLLLRLLL,16,finite,,,,,60929,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLLLLRRRLRRR,16,excluded,LRLLLLLLLRRRLRRR,,,,60930,0,,,,,,clockwise square,955,100000,10000000,completed,,0,,,,,,0
@@ -61462,7 +61462,7 @@ LLRLRLLLLLLLRRRR,16,finite,,,,,61460,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LRLRLRRRRRRRLLLL,16,finite,,,,,61461,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRLRLLLLLLLRRRR,16,finite,,,,,61462,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLLRLRRRRRRRLLLL,16,finite,,,,,61463,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLRRLLLLLLLRRRR,16,finite,,,,,61464,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLRRLLLLLLLRRRR,16,excluded,LLLRRLLLLLLLRRRR,,,,61464,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LRRLLRRRRRRRLLLL,16,finite,,,,,61465,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLRRLLLLLLLRRRR,16,finite,,,,,61466,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LLRLLRRRRRRRLLLL,16,atlas,LLRLLRRRRRRRLLLL,18,-1,-1,61467,14,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
@@ -65213,7 +65213,7 @@ LLRLLLRLRLLLLLLL,16,finite,,,,,65211,0,,,,,,,,100000,10000000,completed,,0,,,,,,
 LLRRRRLRLRRRRRRR,16,finite,,,,,65212,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRLRLLLLLLL,16,excluded,LRLLLLRLRLLLLLLL,,,,65213,0,,,,,,clockwise square,1751,100000,10000000,completed,,0,,,,,,0
 LRRRRRLRLRRRRRRR,16,finite,,,,,65214,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
-LLLLLLRLRLLLLLLL,16,finite,,,,,65215,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRLRLLLLLLL,16,excluded,LLLLLLRLRLLLLLLL,,,,65215,0,,,,,,homing ants at θ = 1 (square-root bound in Lean),,100000,10000000,completed,,0,,,,,,0
 LLLLLLRRLRRRRRRR,16,finite,,,,,65216,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRRRRRLLRLLLLLLL,16,finite,,,,,65217,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
 LRLLLLRRLRRRRRRR,16,excluded,LRLLLLRRLRRRRRRR,,,,65218,0,,,,,,clockwise square,2201,100000,10000000,completed,,0,,,,,,0

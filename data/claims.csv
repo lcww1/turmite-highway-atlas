@@ -616,7 +616,7 @@ LLLLLLRRL/seeded_radius_order,LLLLLLRRL,"any valid finite seed, any pose",seeded
 LLLLLLRRL/seeded_recurring_site,LLLLLLRRL,"any valid finite seed, any pose",seeded_recurring_site,some fixed site is visited arbitrarily late,exists,
 LLLLLLRRL/seeded_deep_reads,LLLLLLRRL,"any valid finite seed, any pose",seeded_deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLRRL/seeded_excluded,LLLLLLRRL,"any valid finite seed, any pose",seeded_excluded,no translated tail,logarithmic radius for finite seeds (Lean),
-LLLLLLRLR/inventory,LLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRLR/excluded,LLLLLLRLR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRRLRL/inventory,LRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLR/excluded,LRLLLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLRL/inventory,LLRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -1153,7 +1153,7 @@ LLRLLLRLRL/inventory,LLRLLLRLRL,blank,inventory,recorded,finite,reviewed searche
 LLRRRRLRLR/inventory,LLRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRL/excluded,LRLLLLRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLRLR/inventory,LRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRLRL/inventory,LLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRLRL/excluded,LLLLLLRLRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLRRLR/highway,LLLLLLRRLR,blank,highway,period dx dy,564 2 2,
 LRRRRRLLRL/inventory,LRRRRRLLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLR/excluded,LRLLLLRRLR,blank,excluded,no translated tail,clockwise square,
@@ -1669,7 +1669,7 @@ LLRLLLRRRRL/inventory,LLRLLLRRRRL,blank,inventory,recorded,finite,reviewed searc
 LLRRRRLLLLR/inventory,LLRRRRLLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRRRL/excluded,LRLLLLRRRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLLLR/inventory,LRRRRRLLLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRRRL/inventory,LLLLLLRRRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRRRL/excluded,LLLLLLRRRRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLRLLLR/inventory,LLLLLLRLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRRRL/inventory,LRRRRRLRRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLLLR/excluded,LRLLLLRLLLR,blank,excluded,no translated tail,clockwise square,
@@ -2537,7 +2537,7 @@ LLRLLLRLRLL/inventory,LLRLLLRLRLL,blank,inventory,recorded,finite,reviewed searc
 LLRRRRLRLRR/inventory,LLRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRLL/excluded,LRLLLLRLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLRLRR/inventory,LRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRLRLL/inventory,LLLLLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRLRLL/excluded,LLLLLLRLRLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLRRLRR/excluded,LLLLLLRRLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRLLRLL/inventory,LRRRRRLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLRR/excluded,LRLLLLRRLRR,blank,excluded,no translated tail,clockwise square,
@@ -5342,7 +5342,7 @@ LLRLLLRLRLLL/inventory,LLRLLLRLRLLL,blank,inventory,recorded,finite,reviewed sea
 LLRRRRLRLRRR/inventory,LLRRRRLRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRLLL/excluded,LRLLLLRLRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLRLRRR/inventory,LRRRRRLRLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRLRLLL/inventory,LLLLLLRLRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRLRLLL/excluded,LLLLLLRLRLLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLRRLRRR/highway,LLLLLLRRLRRR,blank,highway,period dx dy,98 1 1,
 LLLLLLRRLRRR/least_period,LLLLLLRRLRRR,blank,least_period,equals,98,
 LLLLLLRRLRRR/path_onset,LLLLLLRRLRRR,blank,path_onset,equals,560147,
@@ -6419,7 +6419,7 @@ LLRRRRRRRLLLR/inventory,LLRRRRRRRLLLR,blank,inventory,recorded,finite,reviewed s
 LRLLLLLLLRRRL/excluded,LRLLLLLLLRRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLLLR/inventory,LRRRRRRRRLLLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLRRRL/inventory,LLLLLLLLLRRRL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRLLR/inventory,LLLLLLLLLRLLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRLLR/excluded,LLLLLLLLLRLLR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRRRRRLRRL/inventory,LRRRRRRRRLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLLR/excluded,LRLLLLLLLRLLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRLRRL/inventory,LLRRRRRRRLRRL,blank,inventory,recorded,finite,reviewed searches only
@@ -9868,7 +9868,7 @@ LLRLLLRRRRLLL/inventory,LLRLLLRRRRLLL,blank,inventory,recorded,finite,reviewed s
 LLRRRRLLLLRRR/inventory,LLRRRRLLLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRRRLLL/excluded,LRLLLLRRRRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLLLRRR/inventory,LRRRRRLLLLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRRRLLL/inventory,LLLLLLRRRRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRRRLLL/excluded,LLLLLLRRRRLLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLRLLLRRR/inventory,LLLLLLRLLLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRRRLLL/inventory,LRRRRRLRRRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLLLRRR/inventory,LRLLLLRLLLRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -10750,7 +10750,7 @@ LLRLLLRLRLLLL/inventory,LLRLLLRLRLLLL,blank,inventory,recorded,finite,reviewed s
 LLRRRRLRLRRRR/inventory,LLRRRRLRLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRLLLL/excluded,LRLLLLRLRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLRLRRRR/inventory,LRRRRRLRLRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRLRLLLL/inventory,LLLLLLRLRLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRLRLLLL/excluded,LLLLLLRLRLLLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLRRLRRRR/inventory,LLLLLLRRLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLLRLLLL/inventory,LRRRRRLLRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLRRRR/excluded,LRLLLLRRLRRRR,blank,excluded,no translated tail,clockwise square,
@@ -13826,7 +13826,7 @@ LLRLRLLLLLLRLR/inventory,LLRLRLLLLLLRLR,blank,inventory,recorded,finite,reviewed
 LRLRLRRRRRRLRL/inventory,LRLRLRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLRLR/inventory,LRRLRLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRRRRLRL/inventory,LLLRLRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLLRLR/inventory,LLLRRLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLLRLR/excluded,LLLRRLLLLLLRLR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRLLRRRRRRLRL/inventory,LRRLLRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLLLLRLR/inventory,LRLRRLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLRLLRRRRRRLRL/highway,LLRLLRRRRRRLRL,blank,highway,period dx dy,18 -1 -1,
@@ -13862,7 +13862,7 @@ LLRRLRLLLLLRLR/inventory,LLRRLRLLLLLRLR,blank,inventory,recorded,finite,reviewed
 LRLLRLRRRRRLRL/inventory,LRLLRLRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLRLR/inventory,LRRRLRLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRLRRRRRLRL/inventory,LLLLRLRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLLRLR/inventory,LLLLRRLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLLRLR/excluded,LLLLRRLLLLLRLR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRLLRRRRRLRL/inventory,LRRRLLRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLRLR/inventory,LRLLRRLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLLRRRRRLRL/inventory,LLRRLLRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -13918,7 +13918,7 @@ LLRRRLRLLLLRLR/highway,LLRRRLRLLLLRLR,blank,highway,period dx dy,70 -1 1,
 LRLLLRLRRRRLRL/inventory,LRLLLRLRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLRLR/inventory,LRRRRLRLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRRRRLRL/inventory,LLLLLRLRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLLRLR/inventory,LLLLLRRLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLLRLR/excluded,LLLLLRRLLLLRLR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRLLRRRRLRL/inventory,LRRRRLLRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLLRLR/excluded,LRLLLRRLLLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRLLRRRRLRL/inventory,LLRRRLLRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -14042,7 +14042,7 @@ LLRRRRLRLLLRLR/inventory,LLRRRRLRLLLRLR,blank,inventory,recorded,finite,reviewed
 LRLLLLRLRRRLRL/excluded,LRLLLLRLRRRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLRLLLRLR/inventory,LRRRRRLRLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRLRRRLRL/highway,LLLLLLRLRRRLRL,blank,highway,period dx dy,324 -2 2,
-LLLLLLRRLLLRLR/inventory,LLLLLLRRLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLLRLR/excluded,LLLLLLRRLLLRLR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRRLLRRRLRL/inventory,LRRRRRLLRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLRLR/excluded,LRLLLLRRLLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLLRRRLRL/inventory,LLRRRRLLRRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -14270,7 +14270,7 @@ LLRRRRRLRLLRLR/inventory,LLRRRRRLRLLRLR,blank,inventory,recorded,finite,reviewed
 LRLLLLLRLRRLRL/excluded,LRLLLLLRLRRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLLRLR/inventory,LRRRRRRLRLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRLRRLRL/inventory,LLLLLLLRLRRLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLLRLR/inventory,LLLLLLLRRLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLLRLR/excluded,LLLLLLLRRLLRLR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRRRLLRRLRL/inventory,LRRRRRRLLRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLLRLR/excluded,LRLLLLLRRLLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLLRRLRL/inventory,LLRRRRRLLRRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -14762,7 +14762,7 @@ LLRRRRRRLRLRLR/inventory,LLRRRRRRLRLRLR,blank,inventory,recorded,finite,reviewed
 LRLLLLLLRLRLRL/excluded,LRLLLLLLRLRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLRLRLR/inventory,LRRRRRRRLRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLRLRLRL/inventory,LLLLLLLLRLRLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRLRLR/inventory,LLLLLLLLRRLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRLRLR/excluded,LLLLLLLLRRLRLR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRRRRLLRLRL/inventory,LRRRRRRRLLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLRLR/excluded,LRLLLLLLRRLRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRLLRLRL/inventory,LLRRRRRRLLRLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -15722,8 +15722,8 @@ LLRLLLLLLRLLRL/excluded,LLRLLLLLLRLLRL,blank,excluded,no translated tail,east sq
 LLRRRRRRRLRRLR/inventory,LLRRRRRRRLRRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLLRL/excluded,LRLLLLLLLRLLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLRRLR/inventory,LRRRRRRRRLRRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRLLRL/inventory,LLLLLLLLLRLLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRRRLR/inventory,LLLLLLLLLRRRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRLLRL/excluded,LLLLLLLLLRLLRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
+LLLLLLLLLRRRLR/excluded,LLLLLLLLLRRRLR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRRRRRLLLRL/inventory,LRRRRRRRRLLLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRRLR/excluded,LRLLLLLLLRRRLR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRLLLRL/inventory,LLRRRRRRRLLLRL,blank,inventory,recorded,finite,reviewed searches only
@@ -16781,7 +16781,7 @@ LLRRRRLLRLLLRR/inventory,LLRRRRLLRLLLRR,blank,inventory,recorded,finite,reviewed
 LRLLLLRRLRRRLL/excluded,LRLLLLRRLRRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRLLLRR/inventory,LRRRRRLLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRRLRRRLL/highway,LLLLLLRRLRRRLL,blank,highway,period dx dy,384 2 -2,
-LLLLLLRLRLLLRR/inventory,LLLLLLRLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRLRLLLRR/excluded,LLLLLLRLRLLLRR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRRLRLRRRLL/inventory,LRRRRRLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRLLLRR/excluded,LRLLLLRLRLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLRLRRRLL/inventory,LLRRRRLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -17207,7 +17207,7 @@ LLRRRRRLLRLLRR/inventory,LLRRRRRLLRLLRR,blank,inventory,recorded,finite,reviewed
 LRLLLLLRRLRRLL/excluded,LRLLLLLRRLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRLLRR/inventory,LRRRRRRLLRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRRLRRLL/excluded,LLLLLLLRRLRRLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
-LLLLLLLRLRLLRR/inventory,LLLLLLLRLRLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRLRLLRR/excluded,LLLLLLLRLRLLRR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRRRLRLRRLL/inventory,LRRRRRRLRLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRLLRR/excluded,LRLLLLLRLRLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLRLRRLL/inventory,LLRRRRRLRLRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -18019,7 +18019,7 @@ LLRRRRRRLLRLRR/inventory,LLRRRRRRLLRLRR,blank,inventory,recorded,finite,reviewed
 LRLLLLLLRRLRLL/excluded,LRLLLLLLRRLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLRLRR/inventory,LRRRRRRRLLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLRRLRLL/excluded,LLLLLLLLRRLRLL,blank,excluded,no translated tail,widening strip,
-LLLLLLLLRLRLRR/inventory,LLLLLLLLRLRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRLRLRR/excluded,LLLLLLLLRLRLRR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRRRRLRLRLL/inventory,LRRRRRRRLRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRLRR/excluded,LRLLLLLLRLRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRLRLRLL/inventory,LLRRRRRRLRLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -19674,7 +19674,7 @@ LLLLLLLLLRRLLL/seeded_radius_order,LLLLLLLLLRRLLL,"any valid finite seed, any po
 LLLLLLLLLRRLLL/seeded_recurring_site,LLLLLLLLLRRLLL,"any valid finite seed, any pose",seeded_recurring_site,some fixed site is visited arbitrarily late,exists,
 LLLLLLLLLRRLLL/seeded_deep_reads,LLLLLLLLLRRLLL,"any valid finite seed, any pose",seeded_deep_reads,ages and radii of nonzero first returns,unbounded,
 LLLLLLLLLRRLLL/seeded_excluded,LLLLLLLLLRRLLL,"any valid finite seed, any pose",seeded_excluded,no translated tail,logarithmic radius for finite seeds (Lean),
-LLLLLLLLLRLRRR/inventory,LLLLLLLLLRLRRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRLRRR/excluded,LLLLLLLLLRLRRR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRRRRRLRLLL/inventory,LRRRRRRRRLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLRRR/excluded,LRLLLLLLLRLRRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRLRLLL/inventory,LLRRRRRRRLRLLL,blank,inventory,recorded,finite,reviewed searches only
@@ -21235,7 +21235,7 @@ LLRLLLRLRLLLLL/inventory,LLRLLLRLRLLLLL,blank,inventory,recorded,finite,reviewed
 LLRRRRLRLRRRRR/inventory,LLRRRRLRLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRLLLLL/excluded,LRLLLLRLRLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLRLRRRRR/inventory,LRRRRRLRLRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRLRLLLLL/inventory,LLLLLLRLRLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRLRLLLLL/excluded,LLLLLLRLRLLLLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLRRLRRRRR/highway,LLLLLLRRLRRRRR,blank,highway,period dx dy,268 -2 -2,
 LRRRRRLLRLLLLL/inventory,LRRRRRLLRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLRRRRR/excluded,LRLLLLRRLRRRRR,blank,excluded,no translated tail,clockwise square,
@@ -23511,7 +23511,7 @@ LLRLLLLLLRLRRRL/excluded,LLRLLLLLLRLRRRL,blank,excluded,no translated tail,east 
 LLRRRRRRRLRLLLR/inventory,LLRRRRRRRLRLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLRRRL/excluded,LRLLLLLLLRLRRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLRLLLR/inventory,LRRRRRRRRLRLLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRLRRRL/inventory,LLLLLLLLLRLRRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRLRRRL/excluded,LLLLLLLLLRLRRRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLLLLRRLLLR/inventory,LLLLLLLLLRRLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRLLRRRL/inventory,LRRRRRRRRLLRRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRLLLR/excluded,LRLLLLLLLRRLLLR,blank,excluded,no translated tail,clockwise square,
@@ -25119,7 +25119,7 @@ LLRLLLLLRLRLRRL/excluded,LLRLLLLLRLRLRRL,blank,excluded,no translated tail,east 
 LLRRRRRRLRLRLLR/inventory,LLRRRRRRLRLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRLRRL/excluded,LRLLLLLLRLRLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLRLRLLR/inventory,LRRRRRRRLRLRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRLRLRRL/inventory,LLLLLLLLRLRLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRLRLRRL/excluded,LLLLLLLLRLRLRRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLLLRRLRLLR/inventory,LLLLLLLLRRLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRLLRLRRL/inventory,LRRRRRRRLLRLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLRLLR/excluded,LRLLLLLLRRLRLLR,blank,excluded,no translated tail,clockwise square,
@@ -25883,7 +25883,7 @@ LLRLLLLRLRLLRRL/inventory,LLRLLLLRLRLLRRL,blank,inventory,recorded,finite,review
 LLRRRRRLRLRRLLR/inventory,LLRRRRRLRLRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRLLRRL/excluded,LRLLLLLRLRLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLRRLLR/inventory,LRRRRRRLRLRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRLRLLRRL/inventory,LLLLLLLRLRLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRLRLLRRL/excluded,LLLLLLLRLRLLRRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLLRRLRRLLR/inventory,LLLLLLLRRLRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLLRLLRRL/inventory,LRRRRRRLLRLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLRRLLR/excluded,LRLLLLLRRLRRLLR,blank,excluded,no translated tail,clockwise square,
@@ -26301,7 +26301,7 @@ LLRLLLRLRLLLRRL/inventory,LLRLLLRLRLLLRRL,blank,inventory,recorded,finite,review
 LLRRRRLRLRRRLLR/inventory,LLRRRRLRLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRLLLRRL/excluded,LRLLLLRLRLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLRLRRRLLR/inventory,LRRRRRLRLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRLRLLLRRL/inventory,LLLLLLRLRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRLRLLLRRL/excluded,LLLLLLRLRLLLRRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLRRLRRRLLR/inventory,LLLLLLRRLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLLRLLLRRL/inventory,LRRRRRLLRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLRRRLLR/excluded,LRLLLLRRLRRRLLR,blank,excluded,no translated tail,clockwise square,
@@ -26737,7 +26737,7 @@ LLRLRLLLLLLLRLR/inventory,LLRLRLLLLLLLRLR,blank,inventory,recorded,finite,review
 LRLRLRRRRRRRLRL/inventory,LRLRLRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLLRLR/inventory,LRRLRLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRRRRRLRL/inventory,LLLRLRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLLLRLR/inventory,LLLRRLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLLLRLR/excluded,LLLRRLLLLLLLRLR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRLLRRRRRRRLRL/inventory,LRRLLRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLLLLLRLR/inventory,LRLRRLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLRLLRRRRRRRLRL/highway,LLRLLRRRRRRRLRL,blank,highway,period dx dy,18 -1 -1,
@@ -27332,7 +27332,7 @@ LLRLLLLLLRRRLRL/excluded,LLRLLLLLLRRRLRL,blank,excluded,no translated tail,east 
 LLRRRRRRRLLLRLR/inventory,LLRRRRRRRLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRRLRL/excluded,LRLLLLLLLRRRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLLLRLR/inventory,LRRRRRRRRLLLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRRRLRL/inventory,LLLLLLLLLRRRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRRRLRL/excluded,LLLLLLLLLRRRLRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLLLLRLLRLR/inventory,LLLLLLLLLRLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRLRRLRL/inventory,LRRRRRRRRLRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLLRLR/excluded,LRLLLLLLLRLLRLR,blank,excluded,no translated tail,clockwise square,
@@ -28264,7 +28264,7 @@ LLRLLLLLRRLRLRL/excluded,LLRLLLLLRRLRLRL,blank,excluded,no translated tail,east 
 LLRRRRRRLLRLRLR/inventory,LLRRRRRRLLRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLRLRL/excluded,LRLLLLLLRRLRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLRLRLR/inventory,LRRRRRRRLLRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRLRLRL/inventory,LLLLLLLLRRLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRLRLRL/excluded,LLLLLLLLRRLRLRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLLLRLRLRLR/inventory,LLLLLLLLRLRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRLRLRLRL/inventory,LRRRRRRRLRLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRLRLR/excluded,LRLLLLLLRLRLRLR,blank,excluded,no translated tail,clockwise square,
@@ -28740,7 +28740,7 @@ LLRLLLLRRLLRLRL/excluded,LLRLLLLRRLLRLRL,blank,excluded,no translated tail,east 
 LLRRRRRLLRRLRLR/inventory,LLRRRRRLLRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLLRLRL/excluded,LRLLLLLRRLLRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRRLRLR/inventory,LRRRRRRLLRRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLLRLRL/inventory,LLLLLLLRRLLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLLRLRL/excluded,LLLLLLLRRLLRLRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLLRLRRLRLR/inventory,LLLLLLLRLRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRLLRLRL/inventory,LRRRRRRLRLLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRRLRLR/excluded,LRLLLLLRLRRLRLR,blank,excluded,no translated tail,clockwise square,
@@ -28968,7 +28968,7 @@ LLRLLLRRLLLRLRL/inventory,LLRLLLRRLLLRLRL,blank,inventory,recorded,finite,review
 LLRRRRLLRRRLRLR/inventory,LLRRRRLLRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLRLRL/excluded,LRLLLLRRLLLRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRRRLRLR/inventory,LRRRRRLLRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLLRLRL/inventory,LLLLLLRRLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLLRLRL/excluded,LLLLLLRRLLLRLRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLRLRRRLRLR/inventory,LLLLLLRLRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLLRLRL/inventory,LRRRRRLRLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRRRLRLR/excluded,LRLLLLRLRRRLRLR,blank,excluded,no translated tail,clockwise square,
@@ -29088,7 +29088,7 @@ LLRLLRRLLLLRLRL/read_onset,LLRLLRRLLLLRLRL,blank,read_onset,equals,55,
 LLRRRLLRRRRLRLR/inventory,LLRRRLLRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLLRLRL/excluded,LRLLLRRLLLLRLRL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRRLRLR/inventory,LRRRRLLRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLLRLRL/inventory,LLLLLRRLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLLRLRL/excluded,LLLLLRRLLLLRLRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLRLRRRRLRLR/inventory,LLLLLRLRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLRLRL/inventory,LRRRRLRLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRRLRLR/inventory,LRLLLRLRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
@@ -29144,7 +29144,7 @@ LLRLRRLLLLLRLRL/excluded,LLRLRRLLLLLRLRL,blank,excluded,no translated tail,expan
 LLRRLLRRRRRLRLR/inventory,LLRRLLRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLRLRL/inventory,LRLLRRLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRRLRLR/inventory,LRRRLLRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLLRLRL/inventory,LLLLRRLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLLRLRL/excluded,LLLLRRLLLLLRLRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLRLRRRRRLRLR/inventory,LLLLRLRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLRLRL/inventory,LRRRLRLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRRLRLR/inventory,LRLLRLRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
@@ -29180,7 +29180,7 @@ LLRLLRRRRRRLRLR/pose_onset,LLRLLRRRRRRLRLR,blank,pose_onset,equals,39,
 LLRLLRRRRRRLRLR/read_onset,LLRLLRRRRRRLRLR,blank,read_onset,equals,55,
 LRLRRLLLLLLRLRL/inventory,LRLRRLLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRRLRLR/inventory,LRRLLRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLLRLRL/inventory,LLLRRLLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLLRLRL/excluded,LLLRRLLLLLLRLRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLRLRRRRRRLRLR/inventory,LLLRLRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLRLRL/inventory,LRRLRLLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRRLRLR/inventory,LRLRLRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
@@ -32196,7 +32196,7 @@ LLRRRRLLRLLLLRR/inventory,LLRRRRLLRLLLLRR,blank,inventory,recorded,finite,review
 LRLLLLRRLRRRRLL/excluded,LRLLLLRRLRRRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRLLLLRR/inventory,LRRRRRLLRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRRLRRRRLL/inventory,LLLLLLRRLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRLRLLLLRR/inventory,LLLLLLRLRLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRLRLLLLRR/excluded,LLLLLLRLRLLLLRR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRRLRLRRRRLL/inventory,LRRRRRLRLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRLLLLRR/excluded,LRLLLLRLRLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLRLRRRRLL/inventory,LLRRRRLRLRRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -33022,7 +33022,7 @@ LLRRRRLRRRLLLRR/inventory,LLRRRRLRRRLLLRR,blank,inventory,recorded,finite,review
 LRLLLLRLLLRRRLL/inventory,LRLLLLRLLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRRRLLLRR/inventory,LRRRRRLRRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRLLLRRRLL/inventory,LLLLLLRLLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRRRLLLRR/inventory,LLLLLLRRRRLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRRRLLLRR/excluded,LLLLLLRRRRLLLRR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRRLLLLRRRLL/inventory,LRRRRRLLLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRRRLLLRR/excluded,LRLLLLRRRRLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLLLLRRRLL/inventory,LLRRRRLLLLRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -34225,7 +34225,7 @@ LLRRRRRLRRRLLRR/inventory,LLRRRRRLRRRLLRR,blank,inventory,recorded,finite,review
 LRLLLLLRLLLRRLL/inventory,LRLLLLLRLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRRRLLRR/inventory,LRRRRRRLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRLLLRRLL/inventory,LLLLLLLRLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRRRLLRR/inventory,LLLLLLLRRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRRRLLRR/excluded,LLLLLLLRRRRLLRR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRRRLLLLRRLL/inventory,LRRRRRRLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRRRLLRR/excluded,LRLLLLLRRRRLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLLLLRRLL/inventory,LLRRRRRLLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -36322,7 +36322,7 @@ LLRLLLLLLRLLRLL/excluded,LLRLLLLLLRLLRLL,blank,excluded,no translated tail,east 
 LLRRRRRRRLRRLRR/inventory,LLRRRRRRRLRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLLRLL/excluded,LRLLLLLLLRLLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLRRLRR/inventory,LRRRRRRRRLRRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRLLRLL/inventory,LLLLLLLLLRLLRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRLLRLL/excluded,LLLLLLLLLRLLRLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLLLLRRRLRR/highway,LLLLLLLLLRRRLRR,blank,highway,period dx dy,1392 -4 4,
 LRRRRRRRRLLLRLL/inventory,LRRRRRRRRLLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRRLRR/excluded,LRLLLLLLLRRRLRR,blank,excluded,no translated tail,clockwise square,
@@ -36639,7 +36639,7 @@ LLRRRRRRLRRRLRR/inventory,LLRRRRRRLRRRLRR,blank,inventory,recorded,finite,review
 LRLLLLLLRLLLRLL/excluded,LRLLLLLLRLLLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLRRRLRR/inventory,LRRRRRRRLRRRLRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLRLLLRLL/inventory,LLLLLLLLRLLLRLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRRRLRR/inventory,LLLLLLLLRRRRLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRRRLRR/excluded,LLLLLLLLRRRRLRR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRRRRLLLLRLL/inventory,LRRRRRRRLLLLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRRRLRR/excluded,LRLLLLLLRRRRLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRLLLLRLL/inventory,LLRRRRRRLLLLRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -39549,7 +39549,7 @@ LLRLRLLLLLLRRRR/inventory,LLRLRLLLLLLRRRR,blank,inventory,recorded,finite,review
 LRLRLRRRRRRLLLL/inventory,LRLRLRRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLRRRR/inventory,LRRLRLLLLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRRRRLLLL/inventory,LLLRLRRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLLRRRR/inventory,LLLRRLLLLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLLRRRR/excluded,LLLRRLLLLLLRRRR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRLLRRRRRRLLLL/inventory,LRRLLRRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLLLLRRRR/inventory,LRLRRLLLLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLRLLRRRRRRLLLL/highway,LLRLLRRRRRRLLLL,blank,highway,period dx dy,18 -1 -1,
@@ -39585,7 +39585,7 @@ LLRRLRLLLLLRRRR/inventory,LLRRLRLLLLLRRRR,blank,inventory,recorded,finite,review
 LRLLRLRRRRRLLLL/inventory,LRLLRLRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLRRRR/inventory,LRRRLRLLLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLRLRRRRRLLLL/inventory,LLLLRLRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLLRRRR/inventory,LLLLRRLLLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLLRRRR/excluded,LLLLRRLLLLLRRRR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRLLRRRRRLLLL/inventory,LRRRLLRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLRRRR/inventory,LRLLRRLLLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLRRLLRRRRRLLLL/inventory,LLRRLLRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
@@ -39649,7 +39649,7 @@ LLRRRLRLLLLRRRR/inventory,LLRRRLRLLLLRRRR,blank,inventory,recorded,finite,review
 LRLLLRLRRRRLLLL/inventory,LRLLLRLRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLRRRR/inventory,LRRRRLRLLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLRLRRRRLLLL/inventory,LLLLLRLRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLLRRRR/inventory,LLLLLRRLLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLLRRRR/excluded,LLLLLRRLLLLRRRR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRLLRRRRLLLL/inventory,LRRRRLLRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLLRRRR/excluded,LRLLLRRLLLLRRRR,blank,excluded,no translated tail,clockwise square,
 LLRRRLLRRRRLLLL/inventory,LLRRRLLRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
@@ -39781,7 +39781,7 @@ LLRRRRLRLLLRRRR/inventory,LLRRRRLRLLLRRRR,blank,inventory,recorded,finite,review
 LRLLLLRLRRRLLLL/excluded,LRLLLLRLRRRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLRLLLRRRR/inventory,LRRRRRLRLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLRLRRRLLLL/inventory,LLLLLLRLRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLLRRRR/inventory,LLLLLLRRLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLLRRRR/excluded,LLLLLLRRLLLRRRR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRRLLRRRLLLL/inventory,LRRRRRLLRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLRRRR/excluded,LRLLLLRRLLLRRRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLLRRRLLLL/inventory,LLRRRRLLRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
@@ -40017,7 +40017,7 @@ LLRRRRRLRLLRRRR/inventory,LLRRRRRLRLLRRRR,blank,inventory,recorded,finite,review
 LRLLLLLRLRRLLLL/excluded,LRLLLLLRLRRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLLRRRR/inventory,LRRRRRRLRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLRLRRLLLL/highway,LLLLLLLRLRRLLLL,blank,highway,period dx dy,192 -2 2,
-LLLLLLLRRLLRRRR/inventory,LLLLLLLRRLLRRRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLLRRRR/excluded,LLLLLLLRRLLRRRR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRRRLLRRLLLL/inventory,LRRRRRRLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLLRRRR/excluded,LRLLLLLRRLLRRRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRLLRRLLLL/inventory,LLRRRRRLLRRLLLL,blank,inventory,recorded,finite,reviewed searches only
@@ -40523,7 +40523,7 @@ LLRRRRRRLRLRRRR/inventory,LLRRRRRRLRLRRRR,blank,inventory,recorded,finite,review
 LRLLLLLLRLRLLLL/excluded,LRLLLLLLRLRLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLRLRRRR/inventory,LRRRRRRRLRLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLRLRLLLL/excluded,LLLLLLLLRLRLLLL,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
-LLLLLLLLRRLRRRR/inventory,LLLLLLLLRRLRRRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRLRRRR/excluded,LLLLLLLLRRLRRRR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRRRRLLRLLLL/inventory,LRRRRRRRLLRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLRRRR/excluded,LRLLLLLLRRLRRRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRLLRLLLL/inventory,LLRRRRRRLLRLLLL,blank,inventory,recorded,finite,reviewed searches only
@@ -40902,7 +40902,7 @@ LLRLLLRRRRLLLLL/inventory,LLRLLLRRRRLLLLL,blank,inventory,recorded,finite,review
 LLRRRRLLLLRRRRR/inventory,LLRRRRLLLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRRRLLLLL/excluded,LRLLLLRRRRLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLLLRRRRR/inventory,LRRRRRLLLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRRRLLLLL/inventory,LLLLLLRRRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRRRLLLLL/excluded,LLLLLLRRRRLLLLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLRLLLRRRRR/inventory,LLLLLLRLLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRRRLLLLL/inventory,LRRRRRLRRRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLLLRRRRR/inventory,LRLLLLRLLLRRRRR,blank,inventory,recorded,finite,reviewed searches only
@@ -41471,7 +41471,7 @@ LLRRRRRRRLRRRRR/inventory,LLRRRRRRRLRRRRR,blank,inventory,recorded,finite,review
 LRLLLLLLLRLLLLL/inventory,LRLLLLLLLRLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRLRRRRR/inventory,LRRRRRRRRLRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLLLLLLLRLLLLL/inventory,LLLLLLLLLRLLLLL,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRRRRRR/inventory,LLLLLLLLLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRRRRRR/excluded,LLLLLLLLLRRRRRR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRRRRRLLLLLL/inventory,LRRRRRRRRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRRRRR/excluded,LRLLLLLLLRRRRRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRRRRLLLLLL/inventory,LLRRRRRRRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
@@ -41724,7 +41724,7 @@ LLRLLLRLRLLLLLL/inventory,LLRLLLRLRLLLLLL,blank,inventory,recorded,finite,review
 LLRRRRLRLRRRRRR/inventory,LLRRRRLRLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRLLLLLL/excluded,LRLLLLRLRLLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLRLRRRRRR/inventory,LRRRRRLRLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRLRLLLLLL/inventory,LLLLLLRLRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRLRLLLLLL/excluded,LLLLLLRLRLLLLLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLRRLRRRRRR/inventory,LLLLLLRRLRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLLRLLLLLL/inventory,LRRRRRLLRLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLRRRRRR/excluded,LRLLLLRRLRRRRRR,blank,excluded,no translated tail,clockwise square,
@@ -43812,7 +43812,7 @@ LLRLLLLLRRLRRRRL/excluded,LLRLLLLLRRLRRRRL,blank,excluded,no translated tail,eas
 LLRRRRRRLLRLLLLR/inventory,LLRRRRRRLLRLLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLRRRRL/excluded,LRLLLLLLRRLRRRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLRLLLLR/inventory,LRRRRRRRLLRLLLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRLRRRRL/inventory,LLLLLLLLRRLRRRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRLRRRRL/excluded,LLLLLLLLRRLRRRRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLLLRLRLLLLR/inventory,LLLLLLLLRLRLLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRLRLRRRRL/inventory,LRRRRRRRLRLRRRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRLLLLR/excluded,LRLLLLLLRLRLLLLR,blank,excluded,no translated tail,clockwise square,
@@ -44580,7 +44580,7 @@ LLRLLLRRLLLRRRRL/inventory,LLRLLLRRLLLRRRRL,blank,inventory,recorded,finite,revi
 LLRRRRLLRRRLLLLR/inventory,LLRRRRLLRRRLLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLRRRRL/excluded,LRLLLLRRLLLRRRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRRRLLLLR/inventory,LRRRRRLLRRRLLLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLLRRRRL/inventory,LLLLLLRRLLLRRRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLLRRRRL/excluded,LLLLLLRRLLLRRRRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLRLRRRLLLLR/inventory,LLLLLLRLRRRLLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLLRRRRL/inventory,LRRRRRLRLLLRRRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRRRLLLLR/inventory,LRLLLLRLRRRLLLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -44772,7 +44772,7 @@ LLRLRRLLLLLRRRRL/highway,LLRLRRLLLLLRRRRL,blank,highway,period dx dy,324 2 -2,
 LLRRLLRRRRRLLLLR/inventory,LLRRLLRRRRRLLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLRRRRL/inventory,LRLLRRLLLLLRRRRL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRRLLLLR/inventory,LRRRLLRRRRRLLLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLLRRRRL/inventory,LLLLRRLLLLLRRRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLLRRRRL/excluded,LLLLRRLLLLLRRRRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLRLRRRRRLLLLR/inventory,LLLLRLRRRRRLLLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLRRRRL/inventory,LRRRLRLLLLLRRRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRRLLLLR/inventory,LRLLRLRRRRRLLLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -47889,7 +47889,7 @@ LLRLLLLLRRRRLRRL/excluded,LLRLLLLLRRRRLRRL,blank,excluded,no translated tail,eas
 LLRRRRRRLLLLRLLR/inventory,LLRRRRRRLLLLRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRRRLRRL/excluded,LRLLLLLLRRRRLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLLLRLLR/inventory,LRRRRRRRLLLLRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRRRLRRL/inventory,LLLLLLLLRRRRLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRRRLRRL/excluded,LLLLLLLLRRRRLRRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLLLRLLLRLLR/highway,LLLLLLLLRLLLRLLR,blank,highway,period dx dy,380 -2 2,
 LLLLLLLLRLLLRLLR/least_period,LLLLLLLLRLLLRLLR,blank,least_period,equals,380,
 LLLLLLLLRLLLRLLR/path_onset,LLLLLLLLRLLLRLLR,blank,path_onset,equals,1266,
@@ -51770,7 +51770,7 @@ LLRLLLRRRRLLLRRL/inventory,LLRLLLRRRRLLLRRL,blank,inventory,recorded,finite,revi
 LLRRRRLLLLRRRLLR/inventory,LLRRRRLLLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRRRLLLRRL/excluded,LRLLLLRRRRLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLLLRRRLLR/inventory,LRRRRRLLLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRRRLLLRRL/inventory,LLLLLLRRRRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRRRLLLRRL/excluded,LLLLLLRRRRLLLRRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLRLLLRRRLLR/inventory,LLLLLLRLLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRRRLLLRRL/inventory,LRRRRRLRRRLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLLLRRRLLR/inventory,LRLLLLRLLLRRRLLR,blank,inventory,recorded,finite,reviewed searches only
@@ -52640,7 +52640,7 @@ LLRLLLRLRLLLLRRL/inventory,LLRLLLRLRLLLLRRL,blank,inventory,recorded,finite,revi
 LLRRRRLRLRRRRLLR/inventory,LLRRRRLRLRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRLLLLRRL/excluded,LRLLLLRLRLLLLRRL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLRLRRRRLLR/inventory,LRRRRRLRLRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRLRLLLLRRL/inventory,LLLLLLRLRLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRLRLLLLRRL/excluded,LLLLLLRLRLLLLRRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLRRLRRRRLLR/inventory,LLLLLLRRLRRRRLLR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLLRLLLLRRL/inventory,LRRRRRLLRLLLLRRL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLRRRRLLR/excluded,LRLLLLRRLRRRRLLR,blank,excluded,no translated tail,clockwise square,
@@ -53124,7 +53124,7 @@ LLRLRLLLLLLLLRLR/inventory,LLRLRLLLLLLLLRLR,blank,inventory,recorded,finite,revi
 LRLRLRRRRRRRRLRL/inventory,LRLRLRRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLLLRLR/inventory,LRRLRLLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRRRRRRLRL/inventory,LLLRLRRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLLLLRLR/inventory,LLLRRLLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLLLLRLR/excluded,LLLRRLLLLLLLLRLR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRLLRRRRRRRRLRL/inventory,LRRLLRRRRRRRRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLLLLLLRLR/inventory,LRLRRLLLLLLLLRLR,blank,inventory,recorded,finite,reviewed searches only
 LLRLLRRRRRRRRLRL/highway,LLRLLRRRRRRRRLRL,blank,highway,period dx dy,18 -1 -1,
@@ -58515,7 +58515,7 @@ LLRLLRRRRRRRLRLR/pose_onset,LLRLLRRRRRRRLRLR,blank,pose_onset,equals,39,
 LLRLLRRRRRRRLRLR/read_onset,LLRLLRRRRRRRLRLR,blank,read_onset,equals,55,
 LRLRRLLLLLLLRLRL/inventory,LRLRRLLLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRRRLRLR/inventory,LRRLLRRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLLLRLRL/inventory,LLLRRLLLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLLLRLRL/excluded,LLLRRLLLLLLLRLRL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLRLRRRRRRRLRLR/inventory,LLLRLRRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLLRLRL/inventory,LRRLRLLLLLLLRLRL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRRRLRLR/inventory,LRLRLRRRRRRRLRLR,blank,inventory,recorded,finite,reviewed searches only
@@ -64391,7 +64391,7 @@ LLLLLLRRLRRRRRLL/least_period,LLLLLLRRLRRRRRLL,blank,least_period,equals,18996,
 LLLLLLRRLRRRRRLL/path_onset,LLLLLLRRLRRRRRLL,blank,path_onset,equals,712769,
 LLLLLLRRLRRRRRLL/pose_onset,LLLLLLRRLRRRRRLL,blank,pose_onset,equals,712770,
 LLLLLLRRLRRRRRLL/read_onset,LLLLLLRRLRRRRRLL,blank,read_onset,equals,712770,
-LLLLLLRLRLLLLLRR/inventory,LLLLLLRLRLLLLLRR,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRLRLLLLLRR/excluded,LLLLLLRLRLLLLLRR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRRRRLRLRRRRRLL/inventory,LRRRRRLRLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRLLLLLRR/excluded,LRLLLLRLRLLLLLRR,blank,excluded,no translated tail,clockwise square,
 LLRRRRLRLRRRRRLL/inventory,LLRRRRLRLRRRRRLL,blank,inventory,recorded,finite,reviewed searches only
@@ -66048,7 +66048,7 @@ LLRLLLLLLRLRRRLL/excluded,LLRLLLLLLRLRRRLL,blank,excluded,no translated tail,eas
 LLRRRRRRRLRLLLRR/inventory,LLRRRRRRRLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLRRRLL/excluded,LRLLLLLLLRLRRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLRLLLRR/inventory,LRRRRRRRRLRLLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRLRRRLL/inventory,LLLLLLLLLRLRRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRLRRRLL/excluded,LLLLLLLLLRLRRRLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLLLLRRLLLRR/excluded,LLLLLLLLLRRLLLRR,blank,excluded,no translated tail,logarithmic radius (Lean),
 LLLLLLLLLRRLLLRR/radius_order,LLLLLLLLLRRLLLRR,blank,radius_order,maximum coordinate distance through T,Theta(log T),
 LLLLLLLLLRRLLLRR/deep_reads,LLLLLLLLLRRLLLRR,blank,deep_reads,ages and radii of nonzero first returns,unbounded,
@@ -67778,7 +67778,7 @@ LLRLLLLLRLRLRRLL/excluded,LLRLLLLLRLRLRRLL,blank,excluded,no translated tail,eas
 LLRRRRRRLRLRLLRR/inventory,LLRRRRRRLRLRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRLRRLL/excluded,LRLLLLLLRLRLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLRLRLLRR/inventory,LRRRRRRRLRLRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRLRLRRLL/inventory,LLLLLLLLRLRLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRLRLRRLL/excluded,LLLLLLLLRLRLRRLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLLLRRLRLLRR/highway,LLLLLLLLRRLRLLRR,blank,highway,period dx dy,412 2 -2,
 LRRRRRRRLLRLRRLL/inventory,LRRRRRRRLLRLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLRLLRR/excluded,LRLLLLLLRRLRLLRR,blank,excluded,no translated tail,clockwise square,
@@ -68646,7 +68646,7 @@ LLRLLLLRLRLLRRLL/inventory,LLRLLLLRLRLLRRLL,blank,inventory,recorded,finite,revi
 LLRRRRRLRLRRLLRR/inventory,LLRRRRRLRLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRLLRRLL/excluded,LRLLLLLRLRLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLRLRRLLRR/inventory,LRRRRRRLRLRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRLRLLRRLL/inventory,LLLLLLLRLRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRLRLLRRLL/excluded,LLLLLLLRLRLLRRLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLLRRLRRLLRR/excluded,LLLLLLLRRLRRLLRR,blank,excluded,no translated tail,"homing ants (Miller, positional transfer in Lean)",
 LRRRRRRLLRLLRRLL/inventory,LRRRRRRLLRLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLRRLLRR/excluded,LRLLLLLRRLRRLLRR,blank,excluded,no translated tail,clockwise square,
@@ -69088,7 +69088,7 @@ LLRLLLRLRLLLRRLL/inventory,LLRLLLRLRLLLRRLL,blank,inventory,recorded,finite,revi
 LLRRRRLRLRRRLLRR/inventory,LLRRRRLRLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRLLLRRLL/excluded,LRLLLLRLRLLLRRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLRLRRRLLRR/inventory,LRRRRRLRLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRLRLLLRRLL/inventory,LLLLLLRLRLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRLRLLLRRLL/excluded,LLLLLLRLRLLLRRLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLRRLRRRLLRR/inventory,LLLLLLRRLRRRLLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLLRLLLRRLL/inventory,LRRRRRLLRLLLRRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLRRRLLRR/excluded,LRLLLLRRLRRRLLRR,blank,excluded,no translated tail,clockwise square,
@@ -70206,7 +70206,7 @@ LLRLLLLLLRRRLRLL/excluded,LLRLLLLLLRRRLRLL,blank,excluded,no translated tail,eas
 LLRRRRRRRLLLRLRR/inventory,LLRRRRRRRLLLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRRLRLL/excluded,LRLLLLLLLRRRLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLLLRLRR/inventory,LRRRRRRRRLLLRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRRRLRLL/inventory,LLLLLLLLLRRRLRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRRRLRLL/excluded,LLLLLLLLLRRRLRLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLLLLRLLRLRR/inventory,LLLLLLLLLRLLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRLRRLRLL/inventory,LRRRRRRRRLRRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLLRLRR/excluded,LRLLLLLLLRLLRLRR,blank,excluded,no translated tail,clockwise square,
@@ -71238,7 +71238,7 @@ LLRLLLLLRRLRLRLL/excluded,LLRLLLLLRRLRLRLL,blank,excluded,no translated tail,eas
 LLRRRRRRLLRLRLRR/inventory,LLRRRRRRLLRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRRLRLRLL/excluded,LRLLLLLLRRLRLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRLLRLRLRR/inventory,LRRRRRRRLLRLRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLRRLRLRLL/inventory,LLLLLLLLRRLRLRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLRRLRLRLL/excluded,LLLLLLLLRRLRLRLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLLLRLRLRLRR/inventory,LLLLLLLLRLRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRLRLRLRLL/inventory,LRRRRRRRLRLRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLRLRLRLRR/excluded,LRLLLLLLRLRLRLRR,blank,excluded,no translated tail,clockwise square,
@@ -71746,7 +71746,7 @@ LLRLLLLRRLLRLRLL/excluded,LLRLLLLRRLLRLRLL,blank,excluded,no translated tail,eas
 LLRRRRRLLRRLRLRR/inventory,LLRRRRRLLRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRRLLRLRLL/excluded,LRLLLLLRRLLRLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRLLRRLRLRR/inventory,LRRRRRRLLRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLRRLLRLRLL/inventory,LLLLLLLRRLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLRRLLRLRLL/excluded,LLLLLLLRRLLRLRLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLLRLRRLRLRR/inventory,LLLLLLLRLRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRLRLLRLRLL/inventory,LRRRRRRLRLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLRLRRLRLRR/excluded,LRLLLLLRLRRLRLRR,blank,excluded,no translated tail,clockwise square,
@@ -72002,7 +72002,7 @@ LLRLLLRRLLLRLRLL/inventory,LLRLLLRRLLLRLRLL,blank,inventory,recorded,finite,revi
 LLRRRRLLRRRLRLRR/inventory,LLRRRRLLRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLLLRLRLL/excluded,LRLLLLRRLLLRLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLLRRRLRLRR/inventory,LRRRRRLLRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRRLLLRLRLL/inventory,LLLLLLRRLLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRRLLLRLRLL/excluded,LLLLLLRRLLLRLRLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLRLRRRLRLRR/inventory,LLLLLLRLRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLRLLLRLRLL/inventory,LRRRRRLRLLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRRRLRLRR/inventory,LRLLLLRLRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -72138,7 +72138,7 @@ LLRLLRRLLLLRLRLL/read_onset,LLRLLRRLLLLRLRLL,blank,read_onset,equals,55,
 LLRRRLLRRRRLRLRR/inventory,LLRRRLLRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRRLLLLRLRLL/excluded,LRLLLRRLLLLRLRLL,blank,excluded,no translated tail,clockwise square,
 LRRRRLLRRRRLRLRR/inventory,LRRRRLLRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLRRLLLLRLRLL/inventory,LLLLLRRLLLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLRRLLLLRLRLL/excluded,LLLLLRRLLLLRLRLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLRLRRRRLRLRR/inventory,LLLLLRLRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRLRLLLLRLRLL/inventory,LRRRRLRLLLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLRLRRRRLRLRR/inventory,LRLLLRLRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -72194,7 +72194,7 @@ LLRLRRLLLLLRLRLL/highway,LLRLRRLLLLLRLRLL,blank,highway,period dx dy,232 -2 2,
 LLRRLLRRRRRLRLRR/inventory,LLRRLLRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLRRLLLLLRLRLL/inventory,LRLLRRLLLLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRRLLRRRRRLRLRR/inventory,LRRRLLRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLRRLLLLLRLRLL/inventory,LLLLRRLLLLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLRRLLLLLRLRLL/excluded,LLLLRRLLLLLRLRLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLRLRRRRRLRLRR/inventory,LLLLRLRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRLRLLLLLRLRLL/inventory,LRRRLRLLLLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLRLRRRRRLRLRR/inventory,LRLLRLRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -72234,7 +72234,7 @@ LLRLLRRRRRRLRLRR/pose_onset,LLRLLRRRRRRLRLRR,blank,pose_onset,equals,39,
 LLRLLRRRRRRLRLRR/read_onset,LLRLLRRRRRRLRLRR,blank,read_onset,equals,55,
 LRLRRLLLLLLRLRLL/inventory,LRLRRLLLLLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLLRRRRRRLRLRR/inventory,LRRLLRRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLLRLRLL/inventory,LLLRRLLLLLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLLRLRLL/excluded,LLLRRLLLLLLRLRLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLRLRRRRRRLRLRR/inventory,LLLRLRRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLRLRLL/inventory,LRRLRLLLLLLRLRLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRLRRRRRRLRLRR/inventory,LRLRLRRRRRRLRLRR,blank,inventory,recorded,finite,reviewed searches only
@@ -79827,7 +79827,7 @@ LLRLLLLLLRLLRLLL/excluded,LLRLLLLLLRLLRLLL,blank,excluded,no translated tail,eas
 LLRRRRRRRLRRLRRR/inventory,LLRRRRRRRLRRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRLLRLLL/excluded,LRLLLLLLLRLLRLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRRRRLRRLRRR/inventory,LRRRRRRRRLRRLRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLLLLRLLRLLL/inventory,LLLLLLLLLRLLRLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLLLLRLLRLLL/excluded,LLLLLLLLLRLLRLLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLLLLRRRLRRR/inventory,LLLLLLLLLRRRLRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRRRRLLLRLLL/inventory,LRRRRRRRRLLLRLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLLLLRRRLRRR/excluded,LRLLLLLLLRRRLRRR,blank,excluded,no translated tail,clockwise square,
@@ -80516,7 +80516,7 @@ LLRLRLLLLLLLRRRR/inventory,LLRLRLLLLLLLRRRR,blank,inventory,recorded,finite,revi
 LRLRLRRRRRRRLLLL/inventory,LRLRLRRRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRRLRLLLLLLLRRRR/inventory,LRRLRLLLLLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLLRLRRRRRRRLLLL/inventory,LLLRLRRRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
-LLLRRLLLLLLLRRRR/inventory,LLLRRLLLLLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
+LLLRRLLLLLLLRRRR/excluded,LLLRRLLLLLLLRRRR,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LRRLLRRRRRRRLLLL/inventory,LRRLLRRRRRRRLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLRRLLLLLLLRRRR/inventory,LRLRRLLLLLLLRRRR,blank,inventory,recorded,finite,reviewed searches only
 LLRLLRRRRRRRLLLL/highway,LLRLLRRRRRRRLLLL,blank,highway,period dx dy,18 -1 -1,
@@ -85668,7 +85668,7 @@ LLRLLLRLRLLLLLLL/inventory,LLRLLLRLRLLLLLLL,blank,inventory,recorded,finite,revi
 LLRRRRLRLRRRRRRR/inventory,LLRRRRLRLRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRLRLLLLLLL/excluded,LRLLLLRLRLLLLLLL,blank,excluded,no translated tail,clockwise square,
 LRRRRRLRLRRRRRRR/inventory,LRRRRRLRLRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
-LLLLLLRLRLLLLLLL/inventory,LLLLLLRLRLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
+LLLLLLRLRLLLLLLL/excluded,LLLLLLRLRLLLLLLL,blank,excluded,no translated tail,homing ants at θ = 1 (square-root bound in Lean),
 LLLLLLRRLRRRRRRR/inventory,LLLLLLRRLRRRRRRR,blank,inventory,recorded,finite,reviewed searches only
 LRRRRRLLRLLLLLLL/inventory,LRRRRRLLRLLLLLLL,blank,inventory,recorded,finite,reviewed searches only
 LRLLLLRRLRRRRRRR/excluded,LRLLLLRRLRRRRRRR,blank,excluded,no translated tail,clockwise square,

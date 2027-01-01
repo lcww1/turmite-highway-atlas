@@ -7,6 +7,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from build_coverage import products, LOG_WORDS, LOG_REV, DELAYED_REV, LOG_FAMILY, primitive
+from build_coverage import EQUALITY_FAMILY, EQUALITY_REV, EQUALITY_WORDS
 from build_coverage import HOMING_FAMILY, HOMING_REV, HOMING_WORDS
 from build_coverage import FACE_WORDS, FACE_FAMILY, FACE_REV
 from build_claims import Catalogue
@@ -100,6 +101,61 @@ class EvidenceTest(unittest.TestCase):
             self.assertIn(w, new)
             self.assertEqual(HOMING_WORDS[w]["theta"], theta)
             self.assertEqual(rules[w]["mc_long"], "100000000000")
+
+    def test_homing_equality(self):
+        rules = {r["rule"]: r for r in read("data/coverage/rules.csv")}
+
+        def boundary(word):
+            # In the L-first Atlas orientation R crosses. Count prices in eighteenths.
+            if word.count("R") == 0 or word.count("R") % 2:
+                return False
+            odd, separate = False, True
+            for i, letter in enumerate(word):
+                if odd and (letter != "R" or word[(i + 1) % len(word)] != "L"):
+                    separate = False
+                odd ^= letter == "R"
+            cost, equal = 0, False
+            for i, letter in enumerate(word, 1):
+                if letter == "R":
+                    cost += 44 if separate else 45
+                    odd = not odd
+                elif odd:
+                    cost += 72
+                if cost > 18 * i:
+                    return False
+                equal |= cost == 18 * i
+            return equal
+
+        self.assertEqual(set(EQUALITY_WORDS), {w for w in rules if boundary(w)})
+        new = {w for w, r in rules.items() if r["exclusion"] == EQUALITY_FAMILY}
+        self.assertEqual(len(new), 70)
+        self.assertTrue(new <= EQUALITY_WORDS.keys())
+        for w in EQUALITY_WORDS:
+            self.assertEqual(rules[w]["status"], "excluded")
+            if w not in new:
+                self.assertEqual(rules[w]["exclusion"], "even cyclic runs")
+                continue
+            self.assertEqual(rules[w]["proof_basis"], w)
+            self.assertNotIn(w + "/inventory", self.claims)
+            cid = w + "/excluded"
+            self.assertEqual(self.claims[cid]["value"], EQUALITY_FAMILY)
+            self.assertEqual(self.claims[cid]["start"], "blank")
+            self.assertFalse(self.claims[cid]["assumptions"])
+            proof, source = self.evidence[cid]
+            self.assertEqual(proof["repo"], "lcww1/turmite-lean")
+            self.assertEqual(proof["commit"], EQUALITY_REV)
+            self.assertEqual(proof["path"], "studies/face-parity/equality/BoundaryCases.lean")
+            self.assertEqual(proof["declaration"], "AtlasBridge.Boundary.atlas_" + w)
+            self.assertEqual(source["repo"], "josh150/homing-ants")
+            self.assertEqual(source["commit"], "676973e9749ace20fe60731800acd8915ff425cd")
+            self.assertEqual(source["path"], "proof/AllFollow.lean")
+            self.assertEqual(source["declaration"], "WordAnt.All.time_le_paid")
+            self.assertEqual(source["locator"], "right rooms on the mirror " + EQUALITY_WORDS[w]["mirror"])
+            for row in (proof, source):
+                self.assertEqual(row["method"], "lean")
+                self.assertTrue(row["audit_path"] and row["command"])
+        self.assertEqual({w for w in new if rules[w]["mc_long"] == "100000000000"},
+                         {"LLLLLLRLR", "LLLLLLRLRL"})
 
     def test_face_parity(self):
         rules = {r["rule"]: r for r in read("data/coverage/rules.csv")}

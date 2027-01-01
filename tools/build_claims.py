@@ -11,6 +11,7 @@ from pathlib import Path
 from compact_periods import LONG, trace_link
 from coverage_summary import ROOT, read, block
 
+from build_coverage import EQUALITY_FAMILY, EQUALITY_REV, EQUALITY_WORDS
 from build_coverage import HOMING_FAMILY, HOMING_REV, HOMING_WORDS
 from build_coverage import FACE_WORDS, FACE_FAMILY, FACE_REV
 from build_coverage import SHORT_EXCLUSIONS, LOG_WORDS, LOG_REV, DELAYED_REV, LOG_FAMILY
@@ -240,7 +241,16 @@ def exclusions(c, row, cid, roster, extras):
     if w != basis:
         c.cite(cid, "repetition", "same path", "coverage-notes.html", basis=basis + "/excluded")
         return
-    if family == HOMING_FAMILY:
+    if family == EQUALITY_FAMILY:
+        folder = "studies/face-parity/equality/"
+        c.lean(cid, EQUALITY_REV, folder + "BoundaryCases.lean", EQUALITY_WORDS[w]["theorem"],
+               "blank north, no nonzero translated tail of positions at θ = 1", folder + "axioms.txt",
+               "python3 -B " + folder + "replay.py ../homing-ants")
+        c.cite(cid, "lean", "Josh Miller (Wander), general table bound on time in uncharged rooms",
+               "proof/AllFollow.lean", repo="josh150/homing-ants", rev="676973e9749ace20fe60731800acd8915ff425cd",
+               decl="WordAnt.All.time_le_paid", command="sh replay.sh", audit="verification/replay.log",
+               access="pinned-source", locator="right rooms on the mirror " + EQUALITY_WORDS[w]["mirror"])
+    elif family == HOMING_FAMILY:
         folder = "studies/face-parity/atlas/"
         c.lean(cid, HOMING_REV, folder + "AtlasLiteral.lean", HOMING_WORDS[w]["theorem"],
                "blank north, no nonzero translated tail of positions", folder + "axioms.txt",

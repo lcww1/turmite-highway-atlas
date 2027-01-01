@@ -526,6 +526,21 @@ class AtlasPages(unittest.TestCase):
             expect(record.locator('a[href="coverage-notes.html#homing"]')).to_have_count(1)
             expect(record).not_to_contain_text("Proof roster")
 
+    def test_homing_equality(self):
+        for word in ("LLLLLLRLR", "LLLLLLRLRL"):
+            self.load("coverage.html#" + word)
+            record = self.page.locator("#record")
+            expect(record).to_contain_text("Proved non-highway")
+            expect(record).to_contain_text("θ = 1")
+            expect(record).to_contain_text("square-root bound")
+            expect(record).to_contain_text("100,000,000,000")
+            expect(record.locator('a[href*="/josh150/homing-ants/"]')).to_have_count(1)
+            expect(record.locator('a[href$="/studies/face-parity/equality"]')).to_have_count(1)
+            expect(record.locator('a[href="coverage-notes.html#homing-equality"]')).to_have_count(1)
+        self.load("coverage.html#LLLLLLRRRR")
+        expect(self.page.locator("#record")).to_contain_text("Even cyclic runs")
+        expect(self.page.locator("#record")).not_to_contain_text("square-root bound")
+
     def test_face_parity(self):
         for word, rate in (("L" * 9 + "RLR", 12), ("L" * 12 + "RLLR", 16)):
             self.load("coverage.html#" + word)

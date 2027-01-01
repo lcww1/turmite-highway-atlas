@@ -2,6 +2,10 @@
 
 [Current ledger and verification guide](README.md) · [Release archive](https://github.com/lcww1/turmite-highway-atlas/releases)
 
+## 1 January 2027 · 70 more highway exclusions at θ = 1
+
+The [Lean extension](https://github.com/lcww1/turmite-lean/tree/d0911a69a5e3dad2768f0755febd9e313f041b9c/studies/face-parity/equality) of [Josh Miller’s room argument](https://github.com/josh150/homing-ants/tree/676973e9749ace20fe60731800acd8915ff425cd) gives a square-root distance bound for [80 literal words](data/coverage/homing-equality.csv). Ten keep earlier even-run proofs. The other 70 move from finite evidence to proved non-highway, including 18 from the ten-billion-move frontier. The ledger now records 9,364 highways, 4,115 exclusions and 52,056 finite-only entries. All search clocks are preserved.
+
 ## 1 January 2027 · 134 highway exclusions from Josh Miller’s homing theorem
 
 [Josh Miller’s Homing Ants](https://github.com/josh150/homing-ants/tree/676973e9749ace20fe60731800acd8915ff425cd) and the [Lean transfer to the Atlas walker](https://github.com/lcww1/turmite-lean/tree/0cd7bc4133dc38b270885f8316db51aa4316c7a7/studies/face-parity/atlas) exclude nonzero translation for [360 L-first words](data/coverage/homing.csv). Of these, 226 already had exclusions. The other 134 move from finite evidence to proved non-highway, including 47 from the ten-billion-move frontier. The ledger now contains 9,364 highways, 4,045 exclusions and 52,126 finite-only entries. All measured search clocks are preserved.

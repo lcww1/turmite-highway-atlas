@@ -1,10 +1,10 @@
 {
   "atlas": 4880,
   "date": "2027-01-01",
-  "decided": 13409,
+  "decided": 13479,
   "drawings": 911,
   "earlier_drawings": 29,
-  "excluded": 4045,
+  "excluded": 4115,
   "exclusions": {
     "clockwise square": 2493,
     "column sweeper (external entrance + Lean)": 2,
@@ -17,6 +17,7 @@
     "four-cell square": 16,
     "four-sided expansion (compiled entrance + Lean)": 1,
     "homing ants (Miller, positional transfer in Lean)": 134,
+    "homing ants at \u03b8 = 1 (square-root bound in Lean)": 70,
     "logarithmic growth (Miller, reflected in Lean)": 3,
     "logarithmic radius (Lean)": 102,
     "starting-room recurrence (Lean)": 21,
@@ -24,7 +25,7 @@
     "widening west strip (Lean)": 2
   },
   "external": 309,
-  "finite": 52126,
+  "finite": 52056,
   "highways": 9364,
   "new_orders": 12,
   "orders": 1584,

@@ -107,6 +107,27 @@ def homing():
 
 
 HOMING_WORDS = homing()
+EQUALITY_REV = "d0911a69a5e3dad2768f0755febd9e313f041b9c"
+EQUALITY_FAMILY = "homing ants at θ = 1 (square-root bound in Lean)"
+
+
+def homing_equality():
+    """Exact copy of studies/face-parity/equality/theorems.csv at EQUALITY_REV."""
+    path = DATA / "homing-equality.csv"
+    assert sha256(path.read_bytes()).hexdigest() == "9aff036d391e789a9ee9edf15eb567fd32ae44d67d58177860c1e9481abfeb33"
+    rows = {}
+    for row in records(path):
+        word = row["word"]
+        assert word not in rows and word not in HOMING_WORDS
+        assert re.fullmatch(r"L[LR]{8,15}", word)
+        assert row["mirror"] == word.translate(MIRROR) and row["theta"] == "1"
+        assert row["theorem"] == "AtlasBridge.Boundary.atlas_" + word
+        rows[word] = row
+    assert len(rows) == 80
+    return rows
+
+
+EQUALITY_WORDS = homing_equality()
 
 
 def number(word):
@@ -286,6 +307,14 @@ def build():
             # Retain all prior families, including the inherited LLLRR powers.
             if not family and primitive(word) == word:
                 family = HOMING_FAMILY
+        if word in EQUALITY_WORDS:
+            assert not proofs
+            # Ten entries already have an even cyclic runs proof.
+            if not family:
+                assert primitive(word) == word
+                family = EQUALITY_FAMILY
+            else:
+                assert family == "even cyclic runs"
         if family:
             negative[word] = family
         root = primitive(word)
@@ -410,6 +439,9 @@ def products(rows):
     files["data/coverage/fields.js"] = "const coverageFields = " + json.dumps(FIELDS) + ";\nconst coverageLabels = " + json.dumps(LABELS) + ";\n"
     files["data/coverage/fields.js"] += (
         "const logarithmicWords = new Set(" + json.dumps(list(LOG_WORDS)) + ");\n"
+        "const equalityRevision = " + json.dumps(EQUALITY_REV) + ";\n"
+        "const equalityWords = " + json.dumps([r["rule"] for r in rows
+                                              if r["exclusion"] == EQUALITY_FAMILY]) + ";\n"
         "const homingRevision = " + json.dumps(HOMING_REV) + ";\n"
         "const homingRates = " + json.dumps({r["rule"]: HOMING_WORDS[r["rule"]]["theta"]
                                              for r in rows if r["exclusion"] == HOMING_FAMILY}) + ";\n"
