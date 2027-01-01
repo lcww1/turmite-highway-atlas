@@ -12,6 +12,8 @@ Download all 280 rules at [166](words166.csv), [167](words167.csv), [168](words1
 
 To reproduce 136, take the first 150 letters of the [order 176 prefix](../lengths.csv), change letters 142 and 144 from R to L counting from one, then append `RLRLRLLRRLLLLLL`. Selected prefix, mutation and rotated-pose searches for 226 found no witness within their budgets. Other approaches remain open.
 
+The [deletion and onset study](delete226.md) brings the all-pose total to 1,948,738 rules through turn onset 120,000. Under this deadline the minimum common length is at least 82.
+
 The [all-pose test](angles226.md) excludes an order-226 onset through move 120,000 for 655,360 completions. Of these, 130,541 have incompatible certified translations. The same study excludes two exact phases on specified diagonal rays at every clock.
 
 [Three exact entrance tests](suffix226.md) now exclude all 3,145,728 completions of the specified 145-letter prefixes at their respective poses. Other poses, phases and prefixes remain open.

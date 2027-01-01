@@ -92,8 +92,8 @@ def short_rules():
             window_radius5=280 if root=="LRL" else "",
             window_radius6=105850 if root=="LRL" else "",
             window_radius7=3636021 if root=="LRL" else "",
-            period_min_mod0=2*int(bound["period_factor"]) if root in ("LRL","LRLL") else "",
-            period_min_mod2=3*int(bound["period_factor"]) if root in ("LRL","LRLL") else "",
+            period_min_mod0=2*int(bound["period_factor"]) if root in ("LRL","LRLL","LLRRL") else "",
+            period_min_mod2=110 if root=="LLRRL" else 3*int(bound["period_factor"]) if root in ("LRL","LRLL") else "",
             return_claim_id=f"{w}/deep_reads" if w in EXPANDING or w in LOG_WORDS else (f"{w}/age_limsup" if bound else "")))
     return result, Counter(r["status"] for r in live.values())
 

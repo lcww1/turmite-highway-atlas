@@ -41,7 +41,13 @@ def bounds():
     fresh = "data/open-problems/research/fresh.csv"
     if sha256((ROOT / fresh).read_bytes()).hexdigest() != "886f87aacd270d9aa81a9a2c906cc4c85f3684a3b0a346a68777cccbf2c0a9e0":
         raise ValueError("Review the LLRRL extension")
-    k = int(read(fresh)[-1]["k"])
+    reach = "data/open-problems/research/reach.csv"
+    if sha256((ROOT / reach).read_bytes()).hexdigest() != "a52ea82e92077713769f11bf8a527644e72a53ecde43bc53292524f159d4d8fb":
+        raise ValueError("Review the streamed LLRRL extension")
+    last, extra = read(reach)[-2:]
+    k = int(last["k"])
+    if extra["k"] != "extension" or extra["returns"] != extra["trials"] or k != int(read(fresh)[-1]["k"]) + 1:
+        raise ValueError("Incomplete final return level")
     for row in rows:
         if row["rule"] == "LLRRL":
             row.update(return_count=str(k), period_factor=str(4*k+2))
@@ -71,7 +77,11 @@ def add_excursions(c, words):
                 continue
             if root == "LLRRL" and key == "period_factor":
                 folder = "data/open-problems/research/"
-                c.cite(cid,"derivation","25 returns across a fresh cut",folder+"fresh.md")
+                c.cite(cid,"derivation","26 returns across a fresh cut",folder+"reach.md")
+                c.cite(cid,"exhaustive-search","streamed extensions through entry 26",
+                       folder+"reach.cpp",audit=folder+"reach.csv",
+                       command="c++ -std=c++17 -O3 "+folder+"reach.cpp -o reach && ./reach 26")
+                c.cite(cid,"derivation","previous return argument",folder+"fresh.md")
                 c.cite(cid,"exhaustive-search","connected components through entry 25",
                        folder+"fresh.cpp",audit=folder+"fresh.csv",
                        command="c++ -std=c++17 -O3 "+folder+"fresh.cpp -o fresh && ./fresh 25")
@@ -97,6 +107,15 @@ def add_excursions(c, words):
                 c.cite(cid,"exhaustive-search","external finite search and proof in "+folder+"/README.md",
                        directory+program+".cpp",repo="lcww1/turmite-field-atlas",rev=FIELD,
                        audit=directory+audit,access="pinned-source",command="python3 -B "+FOLDER+"verify.py --full")
+        if root=="LLRRL":
+            for residue,minimum in [(0,212),(2,110)]:
+                cid = c.add(w,"period_mod_"+str(residue),str(minimum),"period >=",
+                            "if translating and P mod 4 = "+str(residue))
+                c.cite(cid,"derivation","crossing count and displacement parity",
+                       "data/open-problems/research/reach.md",basis=w+"/period_factor")
+                if residue:
+                    c.cite(cid,"derivation","diagonal span excludes equality for unit drift",
+                           "data/open-problems/research/reach.md",basis=w+"/diagonal_span")
         if root in ("LRL","LRLL"):
             factor = int(r["period_factor"])
             unit = c.add(w,"unit_diagonal","impossible","translation with both drift components of magnitude one")

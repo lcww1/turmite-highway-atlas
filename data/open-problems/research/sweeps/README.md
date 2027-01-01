@@ -2,7 +2,7 @@
 
 [Open problems](../../../../OPEN_PROBLEMS.md) · [Earlier timing work](../README.md) · [Kernel replay](kernel.txt) · [Finite results](stats.txt)
 
-For word 1 see the [twelve-row checkpoints and weaker speed test](epochs.md) and the [four patch states](stair.md).
+See the [two switch proofs](switch.md) and the [single-column criterion](frontier.md). For word 1 see the [twelve-row checkpoints and weaker speed test](epochs.md) and the [four patch states](stair.md).
 
 The [lower-field induction](turns.md) now reduces the [first-exit test](exits.md) to one western contact. The [four boundary counts](gates.md) give another sufficient test.
 

@@ -138,7 +138,11 @@ class RegisterTests(unittest.TestCase):
             root = row["primitive_root"]
             for r in (5,6,7):
                 self.assertEqual(bool(row["window_radius"+str(r)]), root=="LRL")
-            self.assertEqual(bool(row["period_min_mod2"]), root in ("LRL","LRLL"))
+            self.assertEqual(bool(row["period_min_mod2"]), root in ("LRL","LRLL","LLRRL"))
+            if root=="LLRRL":
+                for residue,value in [(0,"212"),(2,"110")]:
+                    self.assertEqual(row["period_min_mod"+str(residue)],value)
+                    self.assertEqual(claims[word+"/period_mod_"+str(residue)]["value"],value)
             if root=="LRL":
                 self.assertEqual(row["axis_span_ge"],"7")
                 self.assertEqual(row["return_radius_limsup_ge"],"7")
@@ -244,14 +248,18 @@ class RegisterTests(unittest.TestCase):
     def test_first_exits_and_fresh_cuts(self):
         research = DATA / "research"
         for script, stamp in [("fresh.py", "coefficient 102 loss 301"),
+                              ("reach.py", "coefficient 106 loss 317"),
                               ("sweeps/cap.py", "both prepared counterexamples checked"),
                               ("sweeps/handoff.py", "2 base release 2814373 checked")]:
             output = subprocess.check_output([sys.executable, "-B", str(research / script)], text=True)
             self.assertIn(stamp, output)
-        self.assertEqual(self.lookup["LLRRL"]["period_factor_ge"], "102")
+        self.assertEqual(self.lookup["LLRRL"]["period_factor_ge"], "106")
         log = (research / "sweeps/exits.txt").read_text()
         self.assertNotIn("sorry", log)
         self.assertIn("replaying Exits", log.splitlines())
+        pair = (research / "sweeps/pair.txt").read_text()
+        self.assertNotIn("sorry", pair)
+        self.assertIn("replaying Pair", pair.splitlines())
 
     def test_three_level_retreat(self):
         research = DATA / "research"
@@ -294,6 +302,8 @@ class RegisterTests(unittest.TestCase):
             (research / "sweeps", "east.py", "corner moves 10 164 depth 14 handoff passed"),
             (research / "sweeps", "edge.py", "initial X = -187"),
             (research / "sweeps", "turns.py", "18 word 2 turns, at most 64 first reads"),
+            (research / "sweeps", "switch.py", "S input cells 3457 of 8000"),
+            (research / "sweeps", "tiles.py", "width 12 sites 79 moves 164"),
             (research / "sweeps", "stair.py", "accepted local sequences 1470"),
             (research / "sweeps", "dyad.py", "record 98303 98127975434"),
             (research, "ordered.py", "6,6,9066,132125,1"),

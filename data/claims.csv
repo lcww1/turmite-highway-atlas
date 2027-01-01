@@ -113242,9 +113242,11 @@ LLLRR/axis_span,LLLRR,blank,axis_span,span of either coordinate in every tail >=
 LLLRR/diagonal_span,LLLRR,blank,diagonal_span,span of either x+y or x-y in every tail >=,10,
 LLRRL/age_limsup,LLRRL,blank,age_limsup,nonzero read age limsup >=,36,
 LLRRL/return_radius_limsup,LLRRL,blank,return_radius_limsup,nonzero first-return radius limsup >=,4,
-LLRRL/period_factor,LLRRL,blank,period_factor,period / maximum absolute drift component >=,102,if the path translates with nonzero drift
+LLRRL/period_factor,LLRRL,blank,period_factor,period / maximum absolute drift component >=,106,if the path translates with nonzero drift
 LLRRL/axis_span,LLRRL,blank,axis_span,span of either coordinate in every tail >=,6,
 LLRRL/diagonal_span,LLRRL,blank,diagonal_span,span of either x+y or x-y in every tail >=,10,
+LLRRL/period_mod_0,LLRRL,blank,period_mod_0,period >=,212,if translating and P mod 4 = 0
+LLRRL/period_mod_2,LLRRL,blank,period_mod_2,period >=,110,if translating and P mod 4 = 2
 LLRRR/age_limsup,LLRRR,blank,age_limsup,nonzero read age limsup >=,36,
 LLRRR/return_radius_limsup,LLRRR,blank,return_radius_limsup,nonzero first-return radius limsup >=,4,
 LLRRR/period_factor,LLRRR,blank,period_factor,period / maximum absolute drift component >=,74,if the path translates with nonzero drift

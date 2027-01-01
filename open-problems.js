@@ -104,9 +104,11 @@ function updateBound() {
     if (valid && p < Number(factor)) {
         speed = "A nonzero displacement needs at least " + factor + " moves. This period is impossible.";
         answer = "No onset can work for a period of " + format(p) + " moves.";
-    } else if (valid && parity && drift === 1 && option.dataset.min2) {
+    } else if (valid && parity && p < Number(option.dataset.min2)) {
         answer = "No onset can work for a period of " + format(p) + " moves.";
-        speed += " Both components would have to be ±1. That diagonal displacement is impossible for " + root + ".";
+        speed += root === "LLRRL"
+            ? " At 106 moves the only possible drift would be a unit diagonal, excluded by the diagonal span bound."
+            : " Both components would have to be ±1. That diagonal displacement is impossible for " + root + ".";
     } else if (valid) {
         if (drift === 0) {
             answer = "No onset can work for a period of " + format(p) + " moves.";

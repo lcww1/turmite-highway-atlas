@@ -1,0 +1,17 @@
+width 2 sites 6 moves 12
+7 R R
+8 RLL RLL
+9 LR LR
+width 12 sites 79 moves 164
+7 R R R R R R . . R R R R
+8 RLL RLL RLL RLL RLL R . . R RLL RLL RLL
+9 LR LR LR LRLL RLLLR RR . . R LLLR LRLL LR
+10 . . . LLR RLLLR RR . . LLR LLLLL LL .
+11 . . . LLR RLLL R R R RLL LLL . .
+12 . . . LRL RLLL R R LL L . . .
+13 . . . RL RLL R R L . . . .
+14 . . L R R R LLR LLL . . . .
+15 . LL LLLR RR R R RLL LLL . . . .
+16 . LL RLLL RR R LL L . . . . .
+17 . . L R R L . . . . . .
+18 . . . L L . . . . . . .
